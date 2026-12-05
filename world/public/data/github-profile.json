@@ -1,13 +1,103 @@
 {
-  "generatedAt": "2026-12-04T05:55:15.652Z",
+  "generatedAt": "2026-12-05T14:19:06.225Z",
   "source": "GitHub REST API public profile and repositories",
   "profile": {
     "login": "brajesh31-dev",
-    "publicRepos": 1,
+    "publicRepos": 11,
     "followers": 0,
     "following": 2
   },
   "repositories": [
+    {
+      "name": "FailureLens-AI",
+      "url": "https://github.com/brajesh31-dev/FailureLens-AI",
+      "description": "FailureLens AI is an evidence-driven business failure intelligence platform combining financial analysis, AI agents, source-linked timelines and conversational research tools, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-05T12:02:20Z"
+    },
+    {
+      "name": "Portfolio-Evolution",
+      "url": "https://github.com/brajesh31-dev/Portfolio-Evolution",
+      "description": "Portfolio Evolution is the second-generation personal developer portfolio of Brajesh Kumar (brajesh31, brajesh31-dev), showcasing technical expertise, projects and professional growth.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-05T11:35:27Z"
+    },
+    {
+      "name": "GitScope",
+      "url": "https://github.com/brajesh31-dev/GitScope",
+      "description": "Browser-based GitHub user finder and public profile explorer built with HTML, Tailwind CSS and vanilla JavaScript.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-05T10:41:33Z"
+    },
+    {
+      "name": "VerityCore",
+      "url": "https://github.com/brajesh31-dev/VerityCore",
+      "description": "VerityCore is a Next.js demo for timed online exams with webcam-based proctoring, score reports, and an invigilator dashboard.",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "updatedAt": "2026-12-05T10:01:35Z"
+    },
+    {
+      "name": "Blogora",
+      "url": "https://github.com/brajesh31-dev/Blogora",
+      "description": "Blogora is a responsive fashion-agency layout study built with HTML, CSS, and SCSS, maintained by Brajesh Kumar.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-04T22:59:56Z"
+    },
+    {
+      "name": "Flexora",
+      "url": "https://github.com/brajesh31-dev/Flexora",
+      "description": "Mobile-first responsive web design study in HTML, CSS and SCSS",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-04T20:10:27Z"
+    },
+    {
+      "name": "Portfolio-Genesis",
+      "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
+      "description": "BrajeshFolio developer portfolio and selected projects by Brajesh Kumar",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-04T19:36:43Z"
+    },
+    {
+      "name": "SkyCast",
+      "url": "https://github.com/brajesh31-dev/SkyCast",
+      "description": "SkyCast is a React app for current city weather using OpenWeather.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-04T18:42:40Z"
+    },
+    {
+      "name": "Taskora",
+      "url": "https://github.com/brajesh31-dev/Taskora",
+      "description": "Taskora is a browser-based to-do list with local storage, maintained by Brajesh Kumar.",
+      "stars": 0,
+      "forks": 0,
+      "language": "PowerShell",
+      "updatedAt": "2026-12-04T18:09:49Z"
+    },
+    {
+      "name": "EduNexus",
+      "url": "https://github.com/brajesh31-dev/EduNexus",
+      "description": "EduNexus student management system with a portable C++17 console and browser roster demo.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-04T17:50:51Z"
+    },
     {
       "name": "brajesh31-dev",
       "url": "https://github.com/brajesh31-dev/brajesh31-dev",
@@ -19,9 +109,15 @@
     }
   ],
   "languages": {
-    "TypeScript": 32826,
-    "Python": 3560,
-    "JavaScript": 2416,
-    "HTML": 462
+    "Python": 180182,
+    "TypeScript": 281946,
+    "CSS": 46029,
+    "HTML": 67507,
+    "JavaScript": 201552,
+    "Dockerfile": 1450,
+    "PowerShell": 29926,
+    "SCSS": 7828,
+    "C++": 4058,
+    "CMake": 1388
   }
 }
