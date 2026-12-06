@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "activeProject": "autonomous-self-healing",
+  "projects": {
+    "autonomous-self-healing": {
+      "name": "Autonomous Self-Healing Network Security Framework",
+      "metrics": {
+        "detection-accuracy": null,
+        "response-performance": null,
+        "traffic-classes": {
+          "value": 10,
+          "unit": "classes",
+          "description": "Dataset taxonomy · Normal + 9 attack families",
+          "samples": [
+            1,
+            9
+          ],
+          "source": "UNSW-NB15 dataset documentation",
+          "scope": "Dataset taxonomy, project configuration unverified",
+          "verificationStatus": "dataset-verified",
+          "evidenceUrl": "https://research.unsw.edu.au/projects/unsw-nb15-dataset"
+        },
+        "security-tiers": null
+      }
+    }
+  }
+}
