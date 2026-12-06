@@ -1,35 +1,61 @@
-"""Animate a data-sized system of language planets, moons and push comets."""
+"""Render bounded orbital regions with one planet per detected language."""
 import math
 from html import escape
 
+REGION_HEIGHT = 412
+LANGUAGES_PER_REGION = 6
+
+
+def inventory(data):
+    languages = dict(data["languages"])
+    for repo in data["moons"]:
+        if repo["language"] not in languages:
+            languages[repo["language"]] = None
+    return list(languages.items())
+
+
+def height(data):
+    return 137 + REGION_HEIGHT * max(1, math.ceil(len(inventory(data))/LANGUAGES_PER_REGION))
+
 
 def draw(c, snapshot, data):
-    c.title("04 / ORBITAL INVENTORY", "Planet radius and inventory report detected source-code bytes")
-    c.avatar_at(500, 354, 52, c.color("Sun"))
-    total = sum(size for _, size in data["languages"])
-    languages = data["languages"]
-    for i, (language, size) in enumerate(languages):
-        rx = 91 + 348 * (i+1) / max(1,len(languages))
-        ry = 51 + 121 * (i+1) / max(1,len(languages))
-        cx, cy = 500, 354
-        route = f"M{cx-rx:.1f} {cy}a{rx:.1f} {ry:.1f} 0 1 0 {2*rx:.1f} 0a{rx:.1f} {ry:.1f} 0 1 0 {-2*rx:.1f} 0"
-        color = c.color(language)
-        c.path(route, color, 1, 'opacity=".32"')
-        c.add(f'<g class="signal" style="offset-path:path(\'{route}\');--duration:{43+i%18*3}s;animation-delay:{-i*7}s;--rest:{(i*37)%100}%">')
-        c.badge(0, 0, language, 12+22*math.sqrt(size/max(total,1)))
-        for moon_index, repo in enumerate(r for r in data["moons"] if r["language"] == language):
-            c.add(f'<g class="spin" style="--duration:{12+moon_index*3}s;--origin:0px 0px">')
-            c.circle(34+moon_index*5, 0, 3, color)
-            c.add(f'<title>{escape(repo["name"])}</title>')
-            c.add('</g>')
-        c.add('</g>')
-        c.label(39+(i%4)*235, 604+(i//4)*28, f'{language} · {100*size/max(total,1):.1f}%', 27, size=16, color=color, mono=True)
-    for i, repo in enumerate(data["comets"]):
-        route = f"M-140 {195+i*50}Q490 {130+i*57} 1140 {330+i*47}"
-        duration = 12+i*4
-        c.add(f'<g class="signal" style="offset-path:path(\'{route}\');--duration:{duration}s;animation-delay:{-i*5}s;--rest:{28+i*16}%">')
-        c.path("M-60 8L0 0", c.blue, 2, 'opacity=".6"')
-        c.circle(0, 0, 4, c.blue)
-        c.label(9, -6, repo["name"], 24, size=13)
-        c.add('</g>')
+    c.title("DEVELOPER SOLAR SYSTEM", "Languages in orbit", "Planet sizes reflect detected source-code bytes")
+    entries = inventory(data)
+    if not entries:
+        c.avatar_at(376, 301, 39, c.gold, solar=True)
+        c.text(675, 295, "No detected languages", 24, c.muted)
+        return
+    total = sum(count for _,count in data["languages"])
+    for region, start in enumerate(range(0,len(entries),LANGUAGES_PER_REGION)):
+        band = entries[start:start+LANGUAGES_PER_REGION]
+        cx,cy=368, 335+region*REGION_HEIGHT
+        c.avatar_at(cx, cy, 38, c.gold, solar=True)
+        for i,(language,size) in enumerate(band):
+            rx,ry=94+i*43,61+i*24
+            orbit = f"M{cx-rx} {cy}a{rx} {ry} 0 1 0 {2*rx} 0a{rx} {ry} 0 1 0 {-2*rx} 0"
+            color = c.color(language)
+            c.path(orbit,color,1.2,'opacity=".46"')
+            radius = 8+7*math.sqrt((size or 0)/max(total,1))
+            c.moving(orbit,42+i*10,-(i*13+3),rest=(12+i*19)%100)
+            c.badge(0,0,language,radius)
+            moons = [r for r in data["moons"] if r["language"]==language]
+            for j, repo in enumerate(moons):
+                moon_radius = radius+4+(j//3)*3
+                c.add(f'<g class="spin" style="--origin:0px 0px;--duration:{8+j%4*2}s;animation-delay:{-j*2}s">')
+                c.add(f'<title>{escape(repo["name"])}</title>')
+                c.circle(moon_radius,0,2.5,c.ink,extra='stroke-width="1"')
+                c.add("</g>")
+            c.add("</g>")
+            label_y = cy-102+i*49
+            c.circle(728,label_y-6,5,color)
+            c.text(744,label_y,language or "Unclassified",21,color,fit=213,weight=650)
+            summary = f"{100*size/max(total,1):.1f}% · {size:,} bytes" if size is not None else "Language bytes unavailable"
+            c.text(744,label_y+20,summary,15,c.muted,fit=216)
+    for i,repo in enumerate(data["comets"]):
+        route=f"M-165 {172+i*45}Q283 {151+i*47} 717 {283+i*60}"
+        c.moving(route,13+i*5,-i*4,rest=44+i*12,fade=True)
+        c.path("M-58 11Q-24 2 0 0",c.blue,2,'opacity=".65"')
+        c.circle(0,0,4,c.blue)
+        c.text(8,-7,repo["name"],16,fit=147,weight=650)
+        c.add("</g>")
 
