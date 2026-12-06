@@ -6754,6 +6754,398 @@
       ],
       "external_runtime_dependencies": [],
       "status": "implemented"
+    },
+    {
+      "id": "language-analytics-language-spectrum-dark",
+      "name": "Top Programming Languages",
+      "path": "generated/language-analytics/language-spectrum/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E09",
+      "subsection": "language-analytics-language-spectrum",
+      "format": "svg",
+      "generator": "generators/sections/language_analytics/generate.py",
+      "configuration": [
+        "config/layout/language-analytics/design.json",
+        "config/layout/project-universe/linguist-colors.json"
+      ],
+      "dimensions": {
+        "width": 520,
+        "height": 590
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "language-analytics-repository-distribution-dark",
+      "name": "Repository Language Distribution",
+      "path": "generated/language-analytics/repository-distribution/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E09",
+      "subsection": "language-analytics-repository-distribution",
+      "format": "svg",
+      "generator": "generators/sections/language_analytics/generate.py",
+      "configuration": [
+        "config/layout/language-analytics/design.json",
+        "config/layout/project-universe/linguist-colors.json"
+      ],
+      "dimensions": {
+        "width": 520,
+        "height": 590
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "language-analytics-language-timeline-dark",
+      "name": "Programming Language Timeline",
+      "path": "generated/language-analytics/language-timeline/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E09",
+      "subsection": "language-analytics-language-timeline",
+      "format": "svg",
+      "generator": "generators/sections/language_analytics/generate.py",
+      "configuration": [
+        "config/layout/language-analytics/design.json",
+        "config/layout/project-universe/linguist-colors.json"
+      ],
+      "dimensions": {
+        "width": 610,
+        "height": 510
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "language-analytics-activity-radar-dark",
+      "name": "Developer Activity Radar",
+      "path": "generated/language-analytics/activity-radar/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E09",
+      "subsection": "language-analytics-activity-radar",
+      "format": "svg",
+      "generator": "generators/sections/language_analytics/generate.py",
+      "configuration": [
+        "config/layout/language-analytics/design.json",
+        "config/layout/project-universe/linguist-colors.json"
+      ],
+      "dimensions": {
+        "width": 442,
+        "height": 510
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "language-analytics-latest-projects-matrix-dark",
+      "name": "Latest projects. Every language.",
+      "path": "generated/language-analytics/latest-projects-matrix/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E09",
+      "subsection": "language-analytics-latest-projects-matrix",
+      "format": "svg",
+      "generator": "generators/sections/language_analytics/generate.py",
+      "configuration": [
+        "config/layout/language-analytics/design.json",
+        "config/layout/project-universe/linguist-colors.json"
+      ],
+      "dimensions": {
+        "width": 1040,
+        "height": 545
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "language-analytics-language-territory-dark",
+      "name": "The shape of my codebase",
+      "path": "generated/language-analytics/language-territory/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E09",
+      "subsection": "language-analytics-language-territory",
+      "format": "svg",
+      "generator": "generators/sections/language_analytics/generate.py",
+      "configuration": [
+        "config/layout/language-analytics/design.json",
+        "config/layout/project-universe/linguist-colors.json"
+      ],
+      "dimensions": {
+        "width": 1040,
+        "height": 485
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "language-analytics-divider-dark",
+      "name": "Section divider",
+      "path": "generated/language-analytics/divider/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E09",
+      "subsection": "language-analytics-divider",
+      "format": "svg",
+      "generator": "generators/sections/language_analytics/generate.py",
+      "configuration": [
+        "config/layout/language-analytics/design.json",
+        "config/layout/project-universe/linguist-colors.json"
+      ],
+      "dimensions": {
+        "width": 1040,
+        "height": 28
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "language-analytics-language-spectrum-light",
+      "name": "Top Programming Languages",
+      "path": "generated/language-analytics/language-spectrum/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E09",
+      "subsection": "language-analytics-language-spectrum",
+      "format": "svg",
+      "generator": "generators/sections/language_analytics/generate.py",
+      "configuration": [
+        "config/layout/language-analytics/design.json",
+        "config/layout/project-universe/linguist-colors.json"
+      ],
+      "dimensions": {
+        "width": 520,
+        "height": 590
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "language-analytics-repository-distribution-light",
+      "name": "Repository Language Distribution",
+      "path": "generated/language-analytics/repository-distribution/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E09",
+      "subsection": "language-analytics-repository-distribution",
+      "format": "svg",
+      "generator": "generators/sections/language_analytics/generate.py",
+      "configuration": [
+        "config/layout/language-analytics/design.json",
+        "config/layout/project-universe/linguist-colors.json"
+      ],
+      "dimensions": {
+        "width": 520,
+        "height": 590
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "language-analytics-language-timeline-light",
+      "name": "Programming Language Timeline",
+      "path": "generated/language-analytics/language-timeline/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E09",
+      "subsection": "language-analytics-language-timeline",
+      "format": "svg",
+      "generator": "generators/sections/language_analytics/generate.py",
+      "configuration": [
+        "config/layout/language-analytics/design.json",
+        "config/layout/project-universe/linguist-colors.json"
+      ],
+      "dimensions": {
+        "width": 610,
+        "height": 510
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "language-analytics-activity-radar-light",
+      "name": "Developer Activity Radar",
+      "path": "generated/language-analytics/activity-radar/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E09",
+      "subsection": "language-analytics-activity-radar",
+      "format": "svg",
+      "generator": "generators/sections/language_analytics/generate.py",
+      "configuration": [
+        "config/layout/language-analytics/design.json",
+        "config/layout/project-universe/linguist-colors.json"
+      ],
+      "dimensions": {
+        "width": 442,
+        "height": 510
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "language-analytics-latest-projects-matrix-light",
+      "name": "Latest projects. Every language.",
+      "path": "generated/language-analytics/latest-projects-matrix/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E09",
+      "subsection": "language-analytics-latest-projects-matrix",
+      "format": "svg",
+      "generator": "generators/sections/language_analytics/generate.py",
+      "configuration": [
+        "config/layout/language-analytics/design.json",
+        "config/layout/project-universe/linguist-colors.json"
+      ],
+      "dimensions": {
+        "width": 1040,
+        "height": 545
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "language-analytics-language-territory-light",
+      "name": "The shape of my codebase",
+      "path": "generated/language-analytics/language-territory/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E09",
+      "subsection": "language-analytics-language-territory",
+      "format": "svg",
+      "generator": "generators/sections/language_analytics/generate.py",
+      "configuration": [
+        "config/layout/language-analytics/design.json",
+        "config/layout/project-universe/linguist-colors.json"
+      ],
+      "dimensions": {
+        "width": 1040,
+        "height": 485
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "language-analytics-divider-light",
+      "name": "Section divider",
+      "path": "generated/language-analytics/divider/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E09",
+      "subsection": "language-analytics-divider",
+      "format": "svg",
+      "generator": "generators/sections/language_analytics/generate.py",
+      "configuration": [
+        "config/layout/language-analytics/design.json",
+        "config/layout/project-universe/linguist-colors.json"
+      ],
+      "dimensions": {
+        "width": 1040,
+        "height": 28
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
     }
   ]
 }
