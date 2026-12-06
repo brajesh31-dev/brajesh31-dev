@@ -4,8 +4,8 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-06T17:00:38+00:00",
-      "lastSuccessfulAt": "2026-12-06T17:00:38+00:00",
+      "lastAttemptedAt": "2026-12-06T17:15:59+00:00",
+      "lastSuccessfulAt": "2026-12-06T17:15:59+00:00",
       "errorCategory": null,
       "data": {
         "followers": 1,
@@ -43,8 +43,8 @@
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-06T17:00:38+00:00",
-      "lastSuccessfulAt": "2026-12-06T17:00:38+00:00",
+      "lastAttemptedAt": "2026-12-06T17:15:59+00:00",
+      "lastSuccessfulAt": "2026-12-06T17:15:59+00:00",
       "errorCategory": null,
       "data": {
         "total": 0,
@@ -55,11 +55,11 @@
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "current",
-      "lastAttemptedAt": "2026-12-06T17:00:38+00:00",
-      "lastSuccessfulAt": "2026-12-06T17:00:38+00:00",
+      "lastAttemptedAt": "2026-12-06T17:15:59+00:00",
+      "lastSuccessfulAt": "2026-12-06T17:15:59+00:00",
       "errorCategory": null,
       "data": {
-        "total": 1419,
+        "total": 1567,
         "from": "2025-12-07",
         "to": "2026-12-06"
       }
@@ -91,8 +91,8 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-06T17:00:38+00:00",
-      "lastSuccessfulAt": "2026-12-06T17:00:38+00:00",
+      "lastAttemptedAt": "2026-12-06T17:15:59+00:00",
+      "lastSuccessfulAt": "2026-12-06T17:15:59+00:00",
       "errorCategory": null,
       "data": {
         "packages": [
@@ -106,8 +106,8 @@
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-06T17:00:38+00:00",
-      "lastSuccessfulAt": "2026-12-06T17:00:38+00:00",
+      "lastAttemptedAt": "2026-12-06T17:15:59+00:00",
+      "lastSuccessfulAt": "2026-12-06T17:15:59+00:00",
       "errorCategory": null,
       "data": {
         "from": "2026-09-07",
