@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="268" height="40" viewBox="0 0 268 40" role="img" aria-labelledby="title description">
+  <title id="title">YOUTUBE · Life Between Commits</title>
+  <desc id="description">Link to Life Between Commits on YOUTUBE.</desc>
+  <rect x="0.5" y="0.5" width="267" height="39" rx="4" fill="#F6F8FA" stroke="#C5CDD8" />
+  <path d="M5 1H120V38H5Q1 38 1 34V5Q1 1 5 1" fill="#EAF0F5" />
+  <path d="M120 2V38" stroke="#C5CDD8" />
+  <path d="M4 38H264" stroke="#AC2330" stroke-width="2" />
+  <g transform="translate(10 11) scale(0.708333)">
+    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" fill="#AC2330" />
+  </g>
+  <g font-family="system-ui, sans-serif">
+    <text x="34" y="25" fill="#AC2330" font-size="12" font-weight="750" letter-spacing="0.5">YOUTUBE</text>
+    <text x="130" y="25" fill="#1F2328" font-size="13" font-weight="650">Life Between Commits</text>
+  </g>
+</svg>
