@@ -9,3 +9,5 @@ This directory contains the source, configuration and generated artwork for Braj
 - [Professional availability card](documentation/sections/header/professional-status.md) · [Dark preview](generated/header/professional-status/dark/status.svg) · [Light preview](generated/header/professional-status/light/status.svg)
 - [Professional header and dashboards](documentation/sections/header/professional-header.md) · [Data integrations and credentials](documentation/integrations/header-sources.md)
 - [Asset manifest](ASSET_MANIFEST.json) and [maintenance instructions](documentation/maintenance/asset-generation.md)
+
+- [Public profile data](documentation/seo/README.md) · [E03 visual specification](documentation/design-system/enhancement-03/VISUAL_SPECIFICATION.md)
