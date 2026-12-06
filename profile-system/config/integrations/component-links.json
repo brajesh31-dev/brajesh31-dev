@@ -1,0 +1,28 @@
+{
+  "metrics": {
+    "followers": "?tab=followers",
+    "repositories": "?tab=repositories",
+    "profile-views": "profile-views.md",
+    "total-stars": "github-statistics.md",
+    "contributions": "github-statistics.md#contributions",
+    "pull-requests": "pull-requests",
+    "wakatime": "wakatime",
+    "github-since": "developer-activity.md",
+    "github-time": "developer-activity.md",
+    "hackathon-awards": "achievements.md#events",
+    "hackathons": "achievements.md#events",
+    "npm-packages": "npm-packages",
+    "npm-downloads": "engineering-impact.md"
+  },
+  "dashboards": {
+    "engineering-impact": "engineering-impact.md",
+    "impact-in-production": "production-metrics.md",
+    "project-performance": "project-performance.md"
+  },
+  "about": {
+    "developer-identity": "developer-profile.md",
+    "developer-passport": "https://brajesh31.com",
+    "developer-mixtape": "latest-repositories.md",
+    "engineering-mindset": "engineering-philosophy.md"
+  }
+}
