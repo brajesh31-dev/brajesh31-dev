@@ -13,3 +13,5 @@ This directory contains the source, configuration and generated artwork for Braj
 - [Public profile data](documentation/seo/README.md) · [E03 visual specification](documentation/design-system/enhancement-03/VISUAL_SPECIFICATION.md)
 
 - [About Me graphics and generation](documentation/sections/about/README.md)
+
+- [Complete engineering profile](documentation/engineering/README.md)
