@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Public profile header source snapshot",
+  "type": "object",
+  "required": [
+    "version",
+    "sources"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "sources": {
+      "type": "object",
+      "required": [
+        "github",
+        "pullRequests",
+        "graphql",
+        "wakatime",
+        "githubTime",
+        "views",
+        "registry",
+        "downloads"
+      ],
+      "additionalProperties": {
+        "$ref": "#/$defs/source"
+      },
+      "minProperties": 8,
+      "maxProperties": 8
+    }
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "status",
+        "lastAttemptedAt",
+        "lastSuccessfulAt",
+        "errorCategory",
+        "data"
+      ],
+      "properties": {
+        "source": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "current",
+            "failed",
+            "pending_setup",
+            "not_configured",
+            "unavailable",
+            "live_badge"
+          ]
+        },
+        "lastAttemptedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "lastSuccessfulAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "errorCategory": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "data": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}
