@@ -77,25 +77,25 @@ The complete E03 cards and dashboards retain their design and use native links t
 | E04.04 Avatar retrieval and cache | Verified | Current REST avatar downloaded, bounded and hashed |
 | E04.05 ASCII portrait | Verified | Rendered from the shared photo and inspected in browser |
 | E04.06 Developer Identity Studio | Verified | Both variants and embedded photo |
-| E04.07 Expanded system information | Implemented | 12 rows and five metrics. Detailed contribution data verified separately |
+| E04.07 Expanded system information | Verified | 12 rows and five metrics, including actual active days |
 | E04.08 Developer Passport | Verified | Three stamps, emblem, barcode and native portfolio link |
 | E04.09 Latest-created selection | Verified | Real eligible repository metadata, sorted by creation date and ID |
 | E04.10 Cassette renderer | Verified | Both reels and tape moving in Chrome |
 | E04.11 Mixtape timeline | Verified | All ten slots, progress and wrap verified in Chrome |
 | E04.12 Repository tracklist | Verified | Ten public repositories in snapshot |
 | E04.13 Track information | Verified | Shares timing and metadata with highlight and side |
-| E04.14 Contribution equalizer | Implemented | Real GraphQL day coverage and published bars require successful refresh |
+| E04.14 Contribution equalizer | Verified | GraphQL supplied 52 bins and 1,684 contributions across 12 active days in the first refreshed snapshot |
 | E04.15 Engineering Mindset | Verified | Four original technical illustrations in both themes |
-| E04.16 Animated dividers | Implemented | Four independent animated graphics in both themes |
-| E04.17 Theme validation | Verified | Local Chrome checked 840 px and 390 px in both themes |
-| E04.18 E03 clickable graphics | Implemented | Native anchors tested locally; hosted validation follows |
-| E04.19 E04 component hyperlinks | Implemented | Four meaningful anchors and decorative images unlinked |
-| E04.20 Public data and SEO | Implemented | Playlist, identity, calendar, passport and philosophy |
-| E04.21 Workflow integration | Implemented | Existing refresh extended with cached and live avatar support |
+| E04.16 Animated dividers | Verified | Four independent graphics loaded on hosted dark and light profiles |
+| E04.17 Theme validation | Verified | Local Chrome at 840 and 390 px, hosted Chrome at 846 px desktop content and 390 px mobile viewport |
+| E04.18 E03 clickable graphics | Verified | 19 hosted E03 card and dashboard links |
+| E04.19 E04 component hyperlinks | Verified | Four hosted destinations returned HTTP 200, dividers remain unlinked |
+| E04.20 Public data and SEO | Verified | Playlist, identity, calendar, passport and philosophy published |
+| E04.21 Workflow integration | Verified | Existing workflow refreshed and published both sections successfully |
 | E04.22 Automated tests | Verified | 28 header and About tests passed locally |
-| E04.23 Visual and animation validation | Verified | All components inspected locally; exact screenshot parity unavailable |
+| E04.23 Visual and animation validation | Verified | Hosted themes checked and 60-second continuous cassette loop observed. Exact reference-image parity unavailable |
 | E04.24 Documentation and manifest | Verified | 16 About SVGs registered and specifications recorded |
-| E04.25 Final publication | Pending | Awaiting live workflow result and hosted visual check |
+| E04.25 Final publication | Verified | [Successful refresh](https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/47682369689) and live GitHub checks passed |
 
 ## Existing profile sections
 
