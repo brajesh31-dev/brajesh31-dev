@@ -11,3 +11,5 @@ This directory contains the source, configuration and generated artwork for Braj
 - [Asset manifest](ASSET_MANIFEST.json) and [maintenance instructions](documentation/maintenance/asset-generation.md)
 
 - [Public profile data](documentation/seo/README.md) · [E03 visual specification](documentation/design-system/enhancement-03/VISUAL_SPECIFICATION.md)
+
+- [About Me graphics and generation](documentation/sections/about/README.md)
