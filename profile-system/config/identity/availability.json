@@ -1,0 +1,20 @@
+{
+  "confirmed": false,
+  "status": "OPEN TO WORK",
+  "neutral_status": "OPEN TO CONNECT",
+  "neutral_context": "Professional inquiries",
+  "workplace_preferences": ["Remote"],
+  "employment_types": ["Full-time", "Internship"],
+  "professional_title": null,
+  "specialization_label": "AI & Full-Stack",
+  "chips": [
+    {"label": "AI & Agents", "accent": "green"},
+    {"label": "Full-Stack Engineering", "accent": "blue"},
+    {"label": "Open Source", "accent": "purple"},
+    {"label": "Developer Tools", "accent": "amber"}
+  ],
+  "status_indicator_accent": "green",
+  "professional_email": null,
+  "contact_url": "https://brajesh31.com/#contact",
+  "contact_display_text": "Get in touch"
+}
