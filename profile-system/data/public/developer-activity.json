@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "title": "Developer Experience & Activity",
+  "developer": "Brajesh Kumar",
+  "github": "brajesh31-dev",
+  "metrics": [
+    {
+      "metricId": "wakatime",
+      "label": "WakaTime",
+      "value": null,
+      "displayValue": "Official badge",
+      "unit": "seconds",
+      "source": "WakaTime",
+      "scope": "Tracking since Sep 9, 2025",
+      "measurementPeriod": null,
+      "lastSuccessfulAt": null,
+      "lastAttemptedAt": null,
+      "verificationStatus": "official-badge",
+      "status": "live_badge",
+      "evidenceUrl": "https://wakatime.com/@d55f1647-8848-4cc5-accd-7347e1a3d7b8"
+    },
+    {
+      "metricId": "github-since",
+      "label": "GitHub Since",
+      "value": "2025-01-27",
+      "displayValue": "2025-01-27",
+      "unit": "date",
+      "source": "GitHub REST",
+      "scope": "Current account · 1 y 10 mo",
+      "measurementPeriod": null,
+      "lastSuccessfulAt": "2026-12-06T17:00:38+00:00",
+      "lastAttemptedAt": "2026-12-06T17:00:38+00:00",
+      "verificationStatus": "verified",
+      "status": "current",
+      "evidenceUrl": "https://api.github.com/users/brajesh31-dev"
+    },
+    {
+      "metricId": "github-time",
+      "label": "GitHub Time",
+      "value": null,
+      "displayValue": "Not configured",
+      "unit": "seconds",
+      "source": "GitHub Time",
+      "scope": "Active browser time · github.com",
+      "measurementPeriod": null,
+      "lastSuccessfulAt": null,
+      "lastAttemptedAt": null,
+      "verificationStatus": "pending",
+      "status": "not_configured",
+      "evidenceUrl": null
+    }
+  ]
+}
