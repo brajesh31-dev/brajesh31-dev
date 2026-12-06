@@ -34,6 +34,7 @@ CONFIG_PATHS = {
     "dividers": "config/animations/header-dividers.json",
     "waka": "config/integrations/wakatime.json",
     "views": "config/integrations/profile-views.json",
+    "componentLinks": "config/integrations/component-links.json",
     "npm": "config/integrations/npm.json",
     "achievements": "data/achievements/hackathons.json",
     "project": "data/projects/engineering-performance.json",
