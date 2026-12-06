@@ -1,5 +1,12 @@
 # Profile system changelog
 
+## Enhancement 03 · 2026-12-06
+
+- Added the native professional header, nine independent buttons, three dashboards, recent repositories and source freshness status.
+- Added 78 theme-specific graphics including the four animated dividers and 20-statement typing animation.
+- Added paginated GitHub and npm collection, evidence records, WakaTime fallback and an optional aggregate GitHub Time integration.
+- Added validated scheduled refresh and single-file automated commits.
+
 ## Enhancement 02 · 2026-12-06
 
 - Added dark and light animated professional availability cards below the hero.
