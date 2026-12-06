@@ -158,6 +158,6 @@
     <text x="14" y="-22" font-size="6.3" fill="#BC8CFF" font-weight="740" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">MFCC → EMOTION MODEL</text>
   </g>
   <circle cx="123" cy="218" r="3.6" fill="#BC8CFF" stroke="none" class="glow" />
-  <text x="123" y="235" font-size="11.9" fill="#F0F6FC" font-weight="750" font-family="system-ui, Helvetica, sans-serif" text-anchor="middle">Speech Emotion Detection</text>
-  <text x="123" y="272" font-size="7.5" fill="#BC8CFF" font-weight="650" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">DEEP LEARNING / AUDIO AI</text>
+  <text x="123" y="235" font-size="14" fill="#F0F6FC" font-weight="750" font-family="system-ui, Helvetica, sans-serif" text-anchor="middle">Speech Emotion Detection</text>
+  <text x="123" y="272" font-size="8.7" fill="#BC8CFF" font-weight="650" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">DEEP LEARNING / AUDIO AI</text>
 </svg>
