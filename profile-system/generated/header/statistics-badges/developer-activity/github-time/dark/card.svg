@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="145" viewBox="0 0 380 145" role="img" aria-labelledby="title description">
+  <title id="title">GitHub Time</title>
+  <desc id="description">GitHub Time: Not configured. Active browser time · github.com.</desc>
+  <metadata>{"displayValue":"Not configured","evidenceUrl":null,"label":"GitHub Time","lastAttemptedAt":null,"lastSuccessfulAt":null,"measurementPeriod":null,"metricId":"github-time","scope":"Active browser time · github.com","source":"GitHub Time","status":"not_configured","unit":"seconds","value":null,"verificationStatus":"pending"}</metadata>
+  <rect x="0.5" y="0.5" width="379" height="144" rx="8" fill="#161B22" stroke="#30363D" />
+  <path d="M9 143H371" fill="none" stroke="#BC8CFF" stroke-width="3" />
+  <g transform="translate(20 20) scale(1)">
+    <path d="M2 12h4l2-6 4 12 4-12 2 6h4" fill="none" stroke="#BC8CFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text x="55" y="38" font-size="17" fill="#F0F6FC" font-weight="760" font-family="system-ui, Helvetica, Arial, sans-serif" letter-spacing="0.8">GITHUB TIME</text>
+  <text x="20" y="94" font-size="30" fill="#BC8CFF" font-weight="790" font-family="system-ui, Helvetica, Arial, sans-serif">Not configured</text>
+  <text x="21" y="117" font-size="12" fill="#8B949E" font-weight="500" font-family="ui-monospace, Consolas, monospace">Active browser time · github.com</text>
+</svg>
