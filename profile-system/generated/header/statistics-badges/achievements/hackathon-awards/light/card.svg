@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="150" viewBox="0 0 280 150" role="img" aria-labelledby="title description">
+  <title id="title">Hackathon awards</title>
+  <desc id="description">Hackathon awards: 6. Developer-supplied records.</desc>
+  <metadata>{"displayValue":"6","evidenceUrl":null,"label":"Hackathon awards","lastAttemptedAt":null,"lastSuccessfulAt":null,"measurementPeriod":null,"metricId":"hackathon-awards","scope":"Developer-supplied records","source":"Achievement records","status":"developer_supplied","unit":"count","value":6,"verificationStatus":"developer-supplied"}</metadata>
+  <rect x="0.5" y="0.5" width="279" height="149" rx="8" fill="#F6F8FA" stroke="#C5CDD8" />
+  <path d="M9 148H271" fill="none" stroke="#785100" stroke-width="3" />
+  <g transform="translate(128.0 14) scale(1)">
+    <path d="M7 3h10v7a5 5 0 0 1-10 0Zm0 2H3v3a4 4 0 0 0 4 4m10-7h4v3a4 4 0 0 1-4 4m-5 3v6m-5 0h10" fill="none" stroke="#785100" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text x="140.0" y="86" font-size="43" fill="#785100" font-weight="780" font-family="system-ui, Helvetica, Arial, sans-serif" text-anchor="middle">6</text>
+  <text x="140.0" y="111" font-size="14" fill="#1F2328" font-weight="740" font-family="system-ui, Helvetica, Arial, sans-serif" text-anchor="middle">HACKATHON AWARDS</text>
+  <text x="140.0" y="133" font-size="11" fill="#57606A" font-weight="500" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">Developer-supplied records</text>
+</svg>
