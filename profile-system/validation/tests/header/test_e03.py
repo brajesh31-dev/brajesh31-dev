@@ -1,0 +1,196 @@
+import json
+import re
+import subprocess
+import sys
+import tempfile
+import unittest
+from datetime import date
+from pathlib import Path
+from unittest.mock import patch
+from xml.etree import ElementTree as ET
+
+SYSTEM = Path(__file__).resolve().parents[3]
+SECTION = SYSTEM / "generators/sections/header"
+sys.path[:0] = [str(SYSTEM), str(SECTION)]
+
+import runpy
+header = runpy.run_path(str(SECTION / "generate.py"))
+from generators.analytics import header_sources as api
+from header_readme import END, START, hour_minutes, present, replace_header, source_state
+from validation.checks.validate_svg import SVG, validate_svg
+
+
+class HeaderTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.config = header["read_settings"]()
+        cls.snapshot = json.loads((SYSTEM / header["SNAPSHOT"]).read_bytes())
+        cls.assets = [entry for entry in json.loads((SYSTEM / "ASSET_MANIFEST.json").read_bytes())["assets"]
+                      if entry.get("enhancement") == "E03"]
+        cls.readme = (SYSTEM.parent / "README.md").read_bytes()
+        cls.block = cls.readme.split(START)[1].split(END)[0].decode()
+
+    def test_markers_fail_closed_and_preserve_original_bytes(self):
+        original = b"\xef\xbb\xbfprefix\r\n" + START + b"\r\nold\r\n" + END + b"\r\nsuffix"
+        self.assertEqual(replace_header(original, "foo\nbar"),
+                         b"\xef\xbb\xbfprefix\r\n" + START + b"\r\n\r\nfoo\r\nbar\r\n\r\n" + END + b"\r\nsuffix")
+        for bad in (original + START, original.replace(END, b""), END + b"\nfoo\n" + START):
+            with self.assertRaises(ValueError):
+                replace_header(bad, "foo")
+        self.assertNotIn("interactive Developer Universe", self.block)
+        self.assertIn(b"interactive Developer Universe", self.readme.split(END)[1])
+
+    def test_inventory_links_and_escaped_metadata(self):
+        self.assertEqual(self.block.count("/button.svg\" width="), 9)
+        self.assertEqual(self.block.count("/icon.svg\" width="), 13)
+        self.assertEqual(self.block.count("/chart.svg\" width="), 12)
+        self.assertEqual(self.block.count("/divider.svg\" width="), 4)
+        self.assertEqual(self.block.count('alt="Think'), 1)
+        for handle in ("brajesh31.com", "brajesh31-dev", "Brajesh Kumar", "Life Between Commits", "@lord_Brajesh",
+                       "@brajesh31", "@_brajesh31", "Brajesh31"):
+            self.assertIn(handle, self.block)
+        for _, _, _, url, _, _ in self.config["links"]:
+            self.assertIn(f'href="{url}"', self.block)
+        for text in ("-40%", "−40%", "98.47%", "15 ms", "SOC 2", "ISO 27001"):
+            self.assertNotIn(text, self.block)
+
+    def test_manifest_svg_accessibility_and_theming(self):
+        self.assertEqual(len(self.assets), 78)
+        self.assertEqual(len({asset["id"] for asset in self.assets}), 78)
+        themes = {}
+        for asset in self.assets:
+            svg = validate_svg(SYSTEM / asset["path"])
+            self.assertEqual(int(svg.get("width")), asset["dimensions"]["width"])
+            self.assertEqual(int(svg.get("height")), asset["dimensions"]["height"])
+            self.assertEqual(asset["external_runtime_dependencies"], [])
+            themes.setdefault(asset["component"], set()).add(asset["theme"])
+            for path in asset["configuration"] + asset["dataDependencies"]:
+                self.assertTrue((SYSTEM / path).is_file())
+        self.assertTrue(all(variants == {"dark", "light"} for variants in themes.values()))
+
+    def test_typing_sequence_and_reduced_motion(self):
+        svg = ET.parse(SYSTEM / "generated/header/typing-animation/dark/typing.svg").getroot()
+        phrases = [node.text for node in svg.iter(SVG + "text")][2:]
+        self.assertEqual(phrases, self.config["typing"]["statements"])
+        styles = svg.find(f".//{SVG}style").text
+        for index in range(20):
+            self.assertIn(f"@keyframes wipe-{index}", styles)
+            self.assertIn(f"@keyframes caret-{index}", styles)
+            self.assertIn(f"@keyframes show-{index}", styles)
+        self.assertIn("prefers-reduced-motion: reduce", styles)
+        self.assertIn("steps(1,end) infinite", styles)
+
+    def test_determinism_and_fixture_isolation(self):
+        with tempfile.TemporaryDirectory() as folder:
+            output = Path(folder)
+            subprocess.run([sys.executable, "-B", str(SECTION / "generate.py"), "--output", folder], check=True)
+            self.assertEqual((output / "README.md").read_bytes(), self.readme)
+            for asset in self.assets:
+                path = asset["path"]
+                self.assertEqual((output / path).read_bytes(), (SYSTEM / path).read_bytes())
+        with self.assertRaises(ValueError):
+            header["generate"](fixture=SYSTEM / header["SNAPSHOT"])
+
+    def test_award_recalculation_and_unverified_metrics(self):
+        public = header["local_records"](self.config, self.snapshot)
+        args = self.config["project"], self.config["production"]
+        records = self.config["achievements"]
+        view = present(self.config, public, records, *args)
+        self.assertEqual(view["panels"]["award-distribution"]["samples"], [3, 2, 1])
+        self.assertEqual(view["panels"]["event-distribution"]["samples"], [6, 2])
+        extra = {**records, "events": records["events"] + [records["events"][0]]}
+        self.assertEqual(present(self.config, public, extra, *args)["values"]["hackathon-awards"], 7)
+        self.assertIsNone(view["panels"]["detection-accuracy"]["value"])
+        self.assertEqual(view["panels"]["traffic-classes"]["samples"], [1, 9])
+        self.assertEqual(hour_minutes(7562), "2 h 06 min")
+
+
+class SourceTests(unittest.TestCase):
+    def test_github_pagination_filters_private_and_deduplicates(self):
+        def repo(identifier, **overrides):
+            return dict(id=identifier, private=False, owner={"login": "demo"}, fork=False,
+                        name=f"repo-{identifier}", archived=False, disabled=False,
+                        pushed_at="2026-12-05T12:00:00Z", size=5, description="<script> unsafe",
+                        language="Python", stargazers_count=2, **overrides)
+        first = [repo(i) for i in range(100)]
+        second = [repo(0), {**repo(190), "private": True}, {**repo(100), "fork": True}]
+        replies = iter([dict(login="demo", public_repos=101, followers=0, created_at="2025-01-01"),
+                        first, second])
+        data = api.github_rest({"username": "demo"}, {"excludedRepositories": [], "includeForks": False},
+                               None, date(2026, 12, 6), lambda *_: next(replies))
+        self.assertEqual((data["followers"], data["repositories"], data["stars"]), (0, 101, 200))
+        self.assertEqual(len(data["recent"]), 3)
+        self.assertNotIn("repo-190", str(data))
+
+    def test_graphql_and_public_pull_request_period(self):
+        today = date(2026, 12, 6)
+        scoped = {"totalContributions": 0}
+        greg = lambda *_: {"data": {"user": {"contributionsCollection": {
+            "contributionCalendar": scoped, "restrictedContributionsCount": 0}}}}
+        data = api.github_calendar("demo", 365, "token", today, greg)
+        self.assertEqual(data, {"total": 0, "from": "2025-12-07", "to": "2026-12-06"})
+        def search(url, _):
+            self.assertIn("is%3Apublic", url)
+            self.assertIn("2025-12-07..2026-12-06", url)
+            return {"total_count": 0, "incomplete_results": False}
+        self.assertEqual(api.github_pull_requests("demo", 365, None, today, search)["total"], 0)
+
+    def test_failures_preserve_last_success_and_valid_zero(self):
+        timestamp = "2026-12-06T12:00:00+00:00"
+        prior = api.tracked({}, timestamp, lambda: {"count": 0})
+        for kind in ("rate_limited", "authentication", "network", "invalid_json"):
+            def fail():
+                raise api.SourceError(kind)
+            result = api.tracked(prior, "2026-12-06T13:00:00+00:00", fail, source="fixture")
+            self.assertEqual(result["data"], {"count": 0})
+            self.assertEqual(result["errorCategory"], kind)
+            self.assertEqual(result["lastSuccessfulAt"], timestamp)
+            from datetime import timedelta
+            self.assertEqual(source_state(result, result["lastAttemptedAt"], timedelta(hours=18)), "stale")
+        self.assertEqual(api.tracked({}, timestamp)["status"], "not_configured")
+        self.assertEqual(api.tracked({}, timestamp, lambda: {}["bad"])["errorCategory"], "unexpected_schema")
+
+    def test_registry_ownership_download_coverage_and_name_deduplication(self):
+        package = dict(name="test", maintainer="owner", repository="github.com/owner/test",
+                       evidence="https://registry.npmjs.org/test")
+        registry = api.package_registry({"packages": [package, package]}, lambda *_: {
+            "name": "test", "repository": {"url": "git+https://github.com/owner/test.git"},
+            "maintainers": [{"name": "owner"}],
+        })
+        self.assertEqual(len(registry["packages"]), 1)
+        dates = [dict(day="2026-12-04", downloads=0), dict(day="2026-12-05", downloads=4)]
+        data = api.npm_downloads(registry, [1, 2], date(2026, 12, 6),
+                                 lambda *_: {"package": "test", "downloads": dates})
+        self.assertEqual(data["totals"], {"1": 4, "2": 4})
+        with self.assertRaises(api.SourceError):
+            api.npm_downloads(registry, [1, 2], date(2026, 12, 6),
+                              lambda *_: {"package": "test", "downloads": dates[:1]})
+
+    def test_workflow_publication_is_scoped(self):
+        workflow = (SYSTEM.parent / ".github/workflows/update-profile-header.yml").read_text(encoding="utf-8")
+        publish = (SYSTEM / "generators/utilities/publish-header.sh").read_text(encoding="utf-8")
+        for item in ('"17 */6 * * *"', "workflow_dispatch:", "group: profile-generated-writers",
+                     "contents: write", "cancel-in-progress: false"):
+            self.assertIn(item, workflow)
+        self.assertRegex(workflow, r"uses: actions/checkout@[a-f0-9]{40}")
+        self.assertNotIn("profile-system/generated/**", workflow)
+        self.assertNotIn("--force", publish)
+        self.assertIn("git push origin HEAD:main", publish)
+        self.assertIn('git commit -m "chore(profile):', publish)
+        self.assertLess(publish.index("unittest discover"), publish.index("git commit -m"))
+
+    def test_wakatime_requires_matching_account_and_all_time(self):
+        requested = []
+        def fetch(url, _):
+            requested.append(url)
+            if url.endswith("/current"):
+                return {"data": {"id": "fixture-id"}}
+            return {"data": {"is_up_to_date": True, "total_seconds": 3661}}
+        self.assertEqual(api.wakatime("fixture-id", "synthetic-key", fetch)["seconds"], 3661)
+        self.assertTrue(requested[-1].endswith("/all_time_since_today"))
+        with self.assertRaises(api.SourceError):
+            api.wakatime("wrong-id", "synthetic-key", fetch)
+
+
+if __name__ == "__main__":
+    unittest.main()
