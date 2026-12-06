@@ -1,0 +1,331 @@
+{
+  "version": 1,
+  "username": "brajesh31-dev",
+  "source": "project-universe.json",
+  "generatedAt": "2026-12-06T22:34:40+00:00",
+  "cached": false,
+  "repositoryCount": 13,
+  "totalBytes": 1261454,
+  "languages": {
+    "Python": 488760,
+    "JavaScript": 301187,
+    "TypeScript": 286865,
+    "HTML": 86426,
+    "CSS": 49762,
+    "PowerShell": 29926,
+    "SCSS": 7828,
+    "C++": 4058,
+    "Shell": 3804,
+    "Dockerfile": 1450,
+    "CMake": 1388
+  },
+  "primaryLanguages": {
+    "JavaScript": 6,
+    "Python": 4,
+    "HTML": 1,
+    "PowerShell": 1,
+    "TypeScript": 1
+  },
+  "cohortUnit": "day",
+  "cohorts": [
+    {
+      "period": "2026-11-25",
+      "repositories": 1,
+      "languages": {
+        "HTML": 1,
+        "JavaScript": 1,
+        "Python": 1,
+        "Shell": 1,
+        "TypeScript": 1
+      }
+    },
+    {
+      "period": "2026-12-04",
+      "repositories": 7,
+      "languages": {
+        "HTML": 7,
+        "CSS": 6,
+        "JavaScript": 6,
+        "PowerShell": 4,
+        "Python": 2,
+        "SCSS": 2,
+        "C++": 1,
+        "CMake": 1,
+        "Dockerfile": 1,
+        "TypeScript": 1
+      }
+    },
+    {
+      "period": "2026-12-05",
+      "repositories": 5,
+      "languages": {
+        "HTML": 5,
+        "JavaScript": 5,
+        "CSS": 4,
+        "Python": 2,
+        "Dockerfile": 1,
+        "TypeScript": 1
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "group": "Web",
+      "languages": [
+        "HTML",
+        "CSS",
+        "SCSS",
+        "Sass",
+        "Less",
+        "Vue",
+        "Svelte"
+      ],
+      "repositories": 13
+    },
+    {
+      "group": "JS / TS",
+      "languages": [
+        "JavaScript",
+        "TypeScript"
+      ],
+      "repositories": 12
+    },
+    {
+      "group": "Python",
+      "languages": [
+        "Python"
+      ],
+      "repositories": 5
+    },
+    {
+      "group": "Automation",
+      "languages": [
+        "Shell",
+        "PowerShell",
+        "Batchfile",
+        "Makefile"
+      ],
+      "repositories": 5
+    },
+    {
+      "group": "Systems",
+      "languages": [
+        "C++",
+        "C",
+        "CMake",
+        "Rust",
+        "Go",
+        "Assembly",
+        "Zig"
+      ],
+      "repositories": 1
+    },
+    {
+      "group": "Containers",
+      "languages": [
+        "Dockerfile",
+        "Containerfile"
+      ],
+      "repositories": 2
+    }
+  ],
+  "matrixLimit": 10,
+  "latestRepositoryIds": [
+    1485082357,
+    1484781631,
+    1484616590,
+    1484585433,
+    1484552471,
+    1484011856,
+    1483995155,
+    1483944082,
+    1483906437,
+    1483864278
+  ],
+  "repositories": [
+    {
+      "id": 1485082357,
+      "name": "AirKey-Vision",
+      "url": "https://github.com/brajesh31-dev/AirKey-Vision",
+      "lang": "Python",
+      "created": "2026-12-05T20:22:07+00:00",
+      "pushed": "2026-12-06T12:25:59+00:00",
+      "bytes": {
+        "CSS": 2172,
+        "HTML": 8824,
+        "JavaScript": 587,
+        "Python": 25824
+      }
+    },
+    {
+      "id": 1484781631,
+      "name": "ChatterSphere",
+      "url": "https://github.com/brajesh31-dev/ChatterSphere",
+      "lang": "JavaScript",
+      "created": "2026-12-05T14:46:52+00:00",
+      "pushed": "2026-12-05T22:26:09+00:00",
+      "bytes": {
+        "CSS": 1561,
+        "HTML": 5799,
+        "JavaScript": 99048
+      }
+    },
+    {
+      "id": 1484616590,
+      "name": "FailureLens-AI",
+      "url": "https://github.com/brajesh31-dev/FailureLens-AI",
+      "lang": "Python",
+      "created": "2026-12-05T11:41:27+00:00",
+      "pushed": "2026-12-05T22:26:01+00:00",
+      "bytes": {
+        "CSS": 22335,
+        "Dockerfile": 857,
+        "HTML": 10255,
+        "JavaScript": 2773,
+        "Python": 167462,
+        "TypeScript": 76752
+      }
+    },
+    {
+      "id": 1484585433,
+      "name": "Portfolio-Evolution",
+      "url": "https://github.com/brajesh31-dev/Portfolio-Evolution",
+      "lang": "JavaScript",
+      "created": "2026-12-05T11:02:48+00:00",
+      "pushed": "2026-12-05T22:26:02+00:00",
+      "bytes": {
+        "CSS": 4018,
+        "HTML": 5760,
+        "JavaScript": 59287
+      }
+    },
+    {
+      "id": 1484552471,
+      "name": "GitScope",
+      "url": "https://github.com/brajesh31-dev/GitScope",
+      "lang": "JavaScript",
+      "created": "2026-12-05T10:22:22+00:00",
+      "pushed": "2026-12-05T10:54:50+00:00",
+      "bytes": {
+        "HTML": 4476,
+        "JavaScript": 22329
+      }
+    },
+    {
+      "id": 1484011856,
+      "name": "VerityCore",
+      "url": "https://github.com/brajesh31-dev/VerityCore",
+      "lang": "TypeScript",
+      "created": "2026-12-04T21:05:47+00:00",
+      "pushed": "2026-12-05T09:42:57+00:00",
+      "bytes": {
+        "CSS": 2254,
+        "HTML": 2747,
+        "JavaScript": 7208,
+        "TypeScript": 172368
+      }
+    },
+    {
+      "id": 1483995155,
+      "name": "Blogora",
+      "url": "https://github.com/brajesh31-dev/Blogora",
+      "lang": "JavaScript",
+      "created": "2026-12-04T20:45:55+00:00",
+      "pushed": "2026-12-05T12:21:59+00:00",
+      "bytes": {
+        "CSS": 3715,
+        "HTML": 6086,
+        "JavaScript": 11167,
+        "PowerShell": 6049,
+        "SCSS": 4880
+      }
+    },
+    {
+      "id": 1483944082,
+      "name": "Flexora",
+      "url": "https://github.com/brajesh31-dev/Flexora",
+      "lang": "Python",
+      "created": "2026-12-04T19:47:40+00:00",
+      "pushed": "2026-12-04T20:16:50+00:00",
+      "bytes": {
+        "HTML": 4868,
+        "JavaScript": 3272,
+        "PowerShell": 6140,
+        "Python": 10116,
+        "SCSS": 2948
+      }
+    },
+    {
+      "id": 1483906437,
+      "name": "Portfolio-Genesis",
+      "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
+      "lang": "HTML",
+      "created": "2026-12-04T19:06:59+00:00",
+      "pushed": "2026-12-05T22:26:03+00:00",
+      "bytes": {
+        "CSS": 2751,
+        "HTML": 21269,
+        "PowerShell": 8987
+      }
+    },
+    {
+      "id": 1483864278,
+      "name": "SkyCast",
+      "url": "https://github.com/brajesh31-dev/SkyCast",
+      "lang": "JavaScript",
+      "created": "2026-12-04T18:23:07+00:00",
+      "pushed": "2026-12-05T12:24:09+00:00",
+      "bytes": {
+        "CSS": 3302,
+        "HTML": 3215,
+        "JavaScript": 78603
+      }
+    },
+    {
+      "id": 1483840760,
+      "name": "Taskora",
+      "url": "https://github.com/brajesh31-dev/Taskora",
+      "lang": "PowerShell",
+      "created": "2026-12-04T17:59:16+00:00",
+      "pushed": "2026-12-04T18:16:41+00:00",
+      "bytes": {
+        "CSS": 2604,
+        "HTML": 3098,
+        "JavaScript": 4284,
+        "PowerShell": 8750
+      }
+    },
+    {
+      "id": 1483809650,
+      "name": "EduNexus",
+      "url": "https://github.com/brajesh31-dev/EduNexus",
+      "lang": "JavaScript",
+      "created": "2026-12-04T17:29:39+00:00",
+      "pushed": "2026-12-05T12:20:15+00:00",
+      "bytes": {
+        "C++": 4058,
+        "CMake": 1388,
+        "CSS": 5050,
+        "Dockerfile": 593,
+        "HTML": 6580,
+        "JavaScript": 10213,
+        "Python": 1926
+      }
+    },
+    {
+      "id": 1471106616,
+      "name": "brajesh31-dev",
+      "url": "https://github.com/brajesh31-dev/brajesh31-dev",
+      "lang": "Python",
+      "created": "2026-11-25T02:17:28+00:00",
+      "pushed": "2026-12-06T22:34:15+00:00",
+      "bytes": {
+        "HTML": 3449,
+        "JavaScript": 2416,
+        "Python": 283432,
+        "Shell": 3804,
+        "TypeScript": 37745
+      }
+    }
+  ]
+}
