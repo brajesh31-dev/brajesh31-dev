@@ -2,11 +2,15 @@ name: GitHub Achievements
 
 on:
   schedule:
-    - cron: '0 3 * * *'
+    - cron: '15 3-23/6 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: profile-generated-writers
+  cancel-in-progress: false
 
 jobs:
   achievements:
