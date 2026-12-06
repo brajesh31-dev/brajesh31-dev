@@ -2,11 +2,15 @@ name: Space Shooter Contribution Game
 
 on:
   schedule:
-    - cron: '41 4 * * *'
+    - cron: '15 5-23/6 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: profile-generated-writers
+  cancel-in-progress: false
 
 jobs:
   generate:
@@ -44,13 +48,5 @@ jobs:
             exit 0
           fi
 
-          last_message="$(git log -1 --pretty=%s)"
-          last_files="$(git diff-tree --no-commit-id --name-only -r HEAD)"
-          if [[ "$last_message" == "Update space shooter game GIF" && "$last_files" == "game.gif" ]]; then
-            previous_sha="$(git rev-parse HEAD)"
-            git commit --amend --no-edit
-            git push --force-with-lease="main:$previous_sha" origin HEAD:main
-          else
-            git commit -m "Update space shooter game GIF"
-            git push origin HEAD:main
-          fi
+          git commit -m 'chore: refresh blue Space Shooter GIF'
+          git push origin HEAD:main
