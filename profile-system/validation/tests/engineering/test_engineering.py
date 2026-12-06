@@ -32,7 +32,8 @@ class EngineeringTests(unittest.TestCase):
         self.assertGreater(second.index(b"<ul>"),second.index(b"./assets/git-header.svg"))
         self.assertEqual(self.readme.count(GEN["START"]),1)
         self.assertEqual(self.readme.count(GEN["END"]),1)
-        self.assertTrue(self.readme.split(GEN["END"])[1].lstrip().startswith("## 🧬 Developer DNA".encode()))
+        self.assertTrue(self.readme.split(GEN["END"])[1].lstrip().startswith(
+            b"<!-- PROFILE-SYSTEM:PROJECT-UNIVERSE-E07:START -->"))
         with self.assertRaises(ValueError):
             GEN["replace_section"](self.readme+GEN["END"],b"duplicate")
 
