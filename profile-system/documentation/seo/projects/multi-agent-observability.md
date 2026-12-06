@@ -22,7 +22,7 @@ Python, LangGraph, OpenTelemetry, OTLP
 ## Project links
 
 - [Developer Universe project page](https://brajesh31-dev.github.io/brajesh31-dev/flagship-projects/multi-agent-observability/)
-- [README Project Atlas](https://github.com/brajesh31-dev#flagship-multi-agent-observability)
+- [README Project Atlas](https://github.com/brajesh31-dev#user-content-flagship-multi-agent-observability)
 - [Brajesh Kumar’s GitHub profile](https://github.com/brajesh31-dev)
 - [Portfolio](https://brajesh31.com)
 - [Flagship project index](../flagship-projects.md)
