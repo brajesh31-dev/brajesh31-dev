@@ -96,7 +96,9 @@ class HeaderTests(unittest.TestCase):
                 groups = [child for child in root if child.get("id", "").startswith("panel-")]
                 self.assertEqual(len(groups), 4)
                 for group, metric in zip(groups, pages[page]["metrics"], strict=True):
-                    values = [element.text for element in group.findall(SVG + "text")]
+                    text_nodes = group.findall(SVG + "text")
+                    values = [element.text for element in text_nodes]
+                    self.assertGreaterEqual(int(text_nodes[1].get("y")) - int(text_nodes[0].get("y")), 34)
                     self.assertEqual(values[0], metric["displayValue"])
                     self.assertIn(metric["displayValue"], self.block)
                 if page == "production-metrics":
