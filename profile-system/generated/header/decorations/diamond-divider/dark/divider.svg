@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="24" viewBox="0 0 840 24" role="img" aria-labelledby="title description">
+  <title id="title">Diamond divider</title>
+  <desc id="description">Decorative engineering divider.</desc>
+  <defs>
+    <linearGradient id="fade" x1="0%" x2="100%">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0" />
+      <stop offset="0.3" stop-color="#22D3EE" />
+      <stop offset="0.7" stop-color="#BC8CFF" />
+      <stop offset="1" stop-color="#BC8CFF" stop-opacity="0" />
+    </linearGradient>
+    <style>.energy { animation: flow 3.2s ease-in-out infinite 0s; }
+@keyframes flow { 0%,100% { opacity: 0.28; } 50% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce){.energy{animation:none}}</style>
+  </defs>
+  <path d="M4 12H408M432 12H836M420 3l9 9-9 9-9-9Z" fill="none" stroke="url(#fade)" stroke-width="1.4" />
+  <circle cx="420" cy="12" r="3" fill="#22D3EE" class="energy" />
+</svg>
