@@ -2,8 +2,8 @@
   "releases": {
     "source": "GitHub public releases",
     "status": "current",
-    "lastAttemptedAt": "2026-12-06T21:40:55+00:00",
-    "lastSuccessfulAt": "2026-12-06T21:40:55+00:00",
+    "lastAttemptedAt": "2026-12-06T21:57:04+00:00",
+    "lastSuccessfulAt": "2026-12-06T21:57:04+00:00",
     "errorCategory": null,
     "data": [
       {
@@ -59,10 +59,28 @@
   "workflows": {
     "source": "GitHub public workflow results",
     "status": "current",
-    "lastAttemptedAt": "2026-12-06T21:40:55+00:00",
-    "lastSuccessfulAt": "2026-12-06T21:40:55+00:00",
+    "lastAttemptedAt": "2026-12-06T21:57:04+00:00",
+    "lastSuccessfulAt": "2026-12-06T21:57:04+00:00",
     "errorCategory": null,
     "data": [
+      {
+        "name": "Deploy Developer Universe",
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/47705416897",
+        "conclusion": "success",
+        "updatedAt": "2026-12-06T21:41:38Z"
+      },
+      {
+        "name": "Deploy Developer Universe",
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/47705370393",
+        "conclusion": "failure",
+        "updatedAt": "2026-12-06T21:41:09Z"
+      },
+      {
+        "name": "Update profile header",
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/47705370461",
+        "conclusion": "success",
+        "updatedAt": "2026-12-06T21:41:09Z"
+      },
       {
         "name": "Latest Blog Posts Workflow",
         "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/47705298401",
@@ -74,24 +92,6 @@
         "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/47704275139",
         "conclusion": "success",
         "updatedAt": "2026-12-06T21:30:36Z"
-      },
-      {
-        "name": "Deploy Developer Universe",
-        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/47704218742",
-        "conclusion": "success",
-        "updatedAt": "2026-12-06T21:30:01Z"
-      },
-      {
-        "name": "Update profile header",
-        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/47704218798",
-        "conclusion": "success",
-        "updatedAt": "2026-12-06T21:30:04Z"
-      },
-      {
-        "name": "Deploy Developer Universe",
-        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/47704135539",
-        "conclusion": "success",
-        "updatedAt": "2026-12-06T21:29:13Z"
       }
     ]
   }
