@@ -10,6 +10,8 @@ ABOUT_START = b"<!-- PROFILE-SYSTEM:ABOUT-E04:START -->"
 ABOUT_END = b"<!-- PROFILE-SYSTEM:ABOUT-E04:END -->"
 ENGINEERING_START = b"<!-- PROFILE-SYSTEM:ENGINEERING-E05:START -->"
 ENGINEERING_END = b"<!-- PROFILE-SYSTEM:ENGINEERING-E05:END -->"
+FLAGSHIP_START = b"<!-- PROFILE-SYSTEM:FLAGSHIP-PROJECTS-E06:START -->"
+FLAGSHIP_END = b"<!-- PROFILE-SYSTEM:FLAGSHIP-PROJECTS-E06:END -->"
 
 
 def exclude(document, start, end):
@@ -23,6 +25,9 @@ def exclude(document, start, end):
 
 def outside(document):
     prefix, tail = exclude(document, START, END)
+    if FLAGSHIP_START in document or FLAGSHIP_END in document:
+        middle, suffix = exclude(tail, FLAGSHIP_START, FLAGSHIP_END)
+        prefix, tail = (prefix, middle), suffix
     if ABOUT_START in document or ABOUT_END in document:
         middle, suffix = exclude(tail, ABOUT_START, ABOUT_END)
         if ENGINEERING_START in document or ENGINEERING_END in document:
