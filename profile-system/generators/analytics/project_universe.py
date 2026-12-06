@@ -86,9 +86,10 @@ def collect(username, previous, fetch=request):
         "avatarUrl": user.get("avatar_url") or previous.get("avatarUrl"),
         "publicRepositoryCount": user["public_repos"], "repositories": sorted(records.values(), key=lambda r: r["id"]),
     }
-    snapshot["generatedAt"] = (previous["generatedAt"] if all(previous.get(k) == v for k, v in snapshot.items())
-                               else now.isoformat())
-    snapshot["lastSuccessfulRefresh"] = now.isoformat()
+    changed = any(previous.get(k) != v for k, v in snapshot.items())
+    snapshot["generatedAt"] = now.isoformat() if changed else previous["generatedAt"]
+    snapshot["lastSuccessfulRefresh"] = (now.isoformat() if changed or previous.get("cached")
+                                         else previous.get("lastSuccessfulRefresh", now.isoformat()))
     snapshot["cached"] = False
     return snapshot
 
