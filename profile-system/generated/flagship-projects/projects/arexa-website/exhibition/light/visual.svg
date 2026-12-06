@@ -130,6 +130,6 @@
     <path d="M-51 -15h102" fill="none" stroke="#8D4009" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
   </g>
   <circle cx="123" cy="218" r="3.6" fill="#8D4009" stroke="none" class="glow" />
-  <text x="123" y="235" font-size="11.9" fill="#1F2328" font-weight="750" font-family="system-ui, Helvetica, sans-serif" text-anchor="middle">Arexa Website</text>
-  <text x="123" y="272" font-size="7.5" fill="#8D4009" font-weight="650" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">XR / WEB EXPERIENCE</text>
+  <text x="123" y="235" font-size="14" fill="#1F2328" font-weight="750" font-family="system-ui, Helvetica, sans-serif" text-anchor="middle">Arexa Website</text>
+  <text x="123" y="272" font-size="8.7" fill="#8D4009" font-weight="650" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">XR / WEB EXPERIENCE</text>
 </svg>
