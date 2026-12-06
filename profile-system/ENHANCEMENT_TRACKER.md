@@ -166,3 +166,43 @@ These details are user-provided. Verify supporting evidence and publication word
 2. Check `git status -sb` on `main` and review recent commits and the current root README.
 3. Run the generation, validation and test commands in [maintenance](documentation/maintenance/asset-generation.md). Also run the professional status generator described in the card specification and verify that both generators leave the checkout clean.
 4. Use the next user-approved enhancement brief to select the relevant directories and extend the manifest and tracker after validation.
+
+## E06 · Flagship Projects & Proof of Work
+
+- E06.01 Repository analysis · Implemented
+- E06.02 Original data · Implemented
+- E06.03 Curated configuration · Implemented
+- E06.04 Migration · Implemented
+- E06.05 Shared themes · Implemented
+- E06.06 Header · Implemented
+- E06.07 Engineering core · Implemented
+- E06.08 Categories · Implemented
+- E06.09 Exhibition platforms · Implemented
+- E06.10 Exhibit artwork · Implemented
+- E06.11 Exhibit motion · Implemented
+- E06.12 Exhibit links · Implemented
+- E06.13 Atlas layout · Implemented
+- E06.14 Atlas rail · Implemented
+- E06.15 Technical artwork · Implemented
+- E06.16 Technology tags · Implemented
+- E06.17 Descriptions and highlights · Implemented
+- E06.18 Destinations · Implemented
+- E06.19 Documentation fallback · Implemented
+- E06.20 Dark · Implemented
+- E06.21 Light · Implemented
+- E06.22 Responsive · Implemented
+- E06.23 Project index · Implemented
+- E06.24 Project documents · Implemented
+- E06.25 SEO · Implemented
+- E06.26 Structured metadata · Implemented
+- E06.27 Developer Universe · Implemented
+- E06.28 Automation · Verification pending
+- E06.29 Accessibility · Implemented
+- E06.30 Asset size · Implemented
+- E06.31 README placement · Implemented
+- E06.32 Reference comparison · Verification pending
+- E06.33 Regression tests · Implemented
+- E06.34 Hosted render · Verification pending
+- E06.35 Handoff · Verification pending
+
+Project 11 awaits approved information.
