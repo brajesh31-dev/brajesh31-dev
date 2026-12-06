@@ -1,5 +1,11 @@
 # Profile system changelog
 
+## Enhancement 03 visual correction · 2026-12-06
+
+- Replaced the E03 tables with complete themed cards and three independently rendered monitoring dashboards.
+- Added compact dashboard variants, public textual equivalents and synchronized JSON exports.
+- Extended the existing refresh workflow to publish supporting data and documentation.
+
 ## Enhancement 03 · 2026-12-06
 
 - Added the native professional header, nine independent buttons, three dashboards, recent repositories and source freshness status.
