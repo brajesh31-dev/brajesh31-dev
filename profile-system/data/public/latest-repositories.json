@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "developer": "Brajesh Kumar",
+  "github": "brajesh31-dev",
+  "lastSuccessfulAt": "2026-12-06T17:49:01+00:00",
+  "selection": "Public owned non-forks, newest created first",
+  "repositories": [
+    {
+      "id": 1485082357,
+      "name": "AirKey-Vision",
+      "url": "https://github.com/brajesh31-dev/AirKey-Vision",
+      "description": "AirKey Vision is a Python-based gesture-controlled virtual keyboard using OpenCV, MediaPipe and real-time hand tracking for touchless human-computer interaction, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).",
+      "language": "Python",
+      "createdAt": "2026-12-05T20:22:07+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1484781631,
+      "name": "ChatterSphere",
+      "url": "https://github.com/brajesh31-dev/ChatterSphere",
+      "description": "ChatterSphere is a full-stack real-time communication application built with React, JavaScript, Express, Socket.IO and PeerJS, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).",
+      "language": "JavaScript",
+      "createdAt": "2026-12-05T14:46:52+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1484616590,
+      "name": "FailureLens-AI",
+      "url": "https://github.com/brajesh31-dev/FailureLens-AI",
+      "description": "FailureLens AI is an evidence-driven business failure intelligence platform combining financial analysis, AI agents, source-linked timelines and conversational research tools, maintained by Brajesh Kumar (brajesh31, braj",
+      "language": "Python",
+      "createdAt": "2026-12-05T11:41:27+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1484585433,
+      "name": "Portfolio-Evolution",
+      "url": "https://github.com/brajesh31-dev/Portfolio-Evolution",
+      "description": "Portfolio Evolution is the second-generation personal developer portfolio of Brajesh Kumar (brajesh31, brajesh31-dev), showcasing technical expertise, projects and professional growth.",
+      "language": "JavaScript",
+      "createdAt": "2026-12-05T11:02:48+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1484552471,
+      "name": "GitScope",
+      "url": "https://github.com/brajesh31-dev/GitScope",
+      "description": "Browser-based GitHub user finder and public profile explorer built with HTML, Tailwind CSS and vanilla JavaScript.",
+      "language": "JavaScript",
+      "createdAt": "2026-12-05T10:22:22+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1484011856,
+      "name": "VerityCore",
+      "url": "https://github.com/brajesh31-dev/VerityCore",
+      "description": "VerityCore is a Next.js demo for timed online exams with webcam-based proctoring, score reports, and an invigilator dashboard.",
+      "language": "TypeScript",
+      "createdAt": "2026-12-04T21:05:47+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1483995155,
+      "name": "Blogora",
+      "url": "https://github.com/brajesh31-dev/Blogora",
+      "description": "Blogora is a responsive fashion-agency layout study built with HTML, CSS, and SCSS, maintained by Brajesh Kumar.",
+      "language": "JavaScript",
+      "createdAt": "2026-12-04T20:45:55+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1483944082,
+      "name": "Flexora",
+      "url": "https://github.com/brajesh31-dev/Flexora",
+      "description": "Mobile-first responsive web design study in HTML, CSS and SCSS",
+      "language": "Python",
+      "createdAt": "2026-12-04T19:47:40+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1483906437,
+      "name": "Portfolio-Genesis",
+      "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
+      "description": "BrajeshFolio developer portfolio and selected projects by Brajesh Kumar",
+      "language": "HTML",
+      "createdAt": "2026-12-04T19:06:59+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1483864278,
+      "name": "SkyCast",
+      "url": "https://github.com/brajesh31-dev/SkyCast",
+      "description": "SkyCast is a React app for current city weather using OpenWeather.",
+      "language": "JavaScript",
+      "createdAt": "2026-12-04T18:23:07+00:00",
+      "stars": 0
+    }
+  ]
+}
