@@ -196,13 +196,13 @@ These details are user-provided. Verify supporting evidence and publication word
 - E06.25 SEO · Implemented
 - E06.26 Structured metadata · Implemented
 - E06.27 Developer Universe · Implemented
-- E06.28 Automation · Verification pending
+- E06.28 Automation · Verified profile refresh and Pages deployment
 - E06.29 Accessibility · Implemented
 - E06.30 Asset size · Implemented
 - E06.31 README placement · Implemented
-- E06.32 Reference comparison · Verification pending
+- E06.32 Reference comparison · Compared hosted exhibition and Atlas with references 01–04 and used reference 05 for lighting, depth, and materials
 - E06.33 Regression tests · Implemented
-- E06.34 Hosted render · Verification pending
-- E06.35 Handoff · Verification pending
+- E06.34 Hosted render · Verified dark and light themes, desktop and mobile layouts, and Atlas anchor targets on GitHub
+- E06.35 Handoff · Published to main
 
 Project 11 awaits approved information.
