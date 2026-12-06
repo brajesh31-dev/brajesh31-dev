@@ -2,7 +2,7 @@ name: Contribution City
 
 on:
   schedule:
-    - cron: '0 18 * * *'
+    - cron: '15 2-23/6 * * *'
   workflow_dispatch:
 
 permissions:
