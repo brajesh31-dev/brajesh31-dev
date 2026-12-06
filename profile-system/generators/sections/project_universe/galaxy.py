@@ -1,37 +1,78 @@
-"""Rotate the galaxy geometry and labels around the same galactic center."""
+"""Use a shared spiral equation for the arms, repositories and rotating dust."""
 import math
+from collections import defaultdict
 from .canvas import point
+
+PERIOD = 108
+FRAMES = 36
+CENTER = (646, 241)
+
+
+def span(c, name, property_name, values):
+    frames = "".join(f"{i*100/FRAMES:.5f}%{{{property_name}:{value}}}" for i, value in enumerate(values))
+    c.add(f'<style>@keyframes {name}{{{frames}}}</style>')
+
+
+def arm_position(base_angle, radius, phase=0):
+    return point(*CENTER, radius, radius, base_angle + .0115*radius + phase)
 
 
 def draw(c, snapshot, data):
-    c.title("03 / GALACTIC SURVEY", f'@{snapshot["username"]} · {data["count"]} eligible repositories · {data["stars"]} stars in scope')
-    cx, cy = 500, 456
-    c.circle(cx, cy, 164, "url(#halo)")
-    c.circle(cx, cy, 17, c.blue, extra='class="pulse"')
-    c.ring(cx, cy, 39, c.blue, 34)
-    c.add('<g class="spin" style="--origin:500px 456px;--duration:108s">')
-    groups = list(dict.fromkeys(r["language"] for r in data["galaxy"]))
-    for i, language in enumerate(groups):
-        angle = i * math.tau / len(groups)
-        coords = [point(cx, cy, radius, radius, angle + .009 * radius) for radius in range(20, 232, 4)]
-        route = "M" + "L".join(f"{x:.1f} {y:.1f}" for x, y in coords)
-        c.path(route, c.color(language), 7, 'opacity=".25"')
-        c.path(route, c.color(language), 1.3, 'stroke-dasharray="2 4"')
-    for i, repo in enumerate(data["galaxy"]):
-        angle = i * math.tau / len(data["galaxy"])
-        radius = 159 if i % 2 else 220
-        x, y = point(cx, cy, radius, radius, angle)
-        color = c.color(repo["language"])
-        ax, ay = point(cx, cy, 111, 111, angle-.68)
-        bx, by = point(cx, cy, 168, 168, angle-.29)
-        c.path(f"M{ax:.1f} {ay:.1f}Q{bx:.1f} {by:.1f} {x:.1f} {y:.1f}", color, 1.2, 'opacity=".6"')
-        c.circle(x, y, 20, "url(#halo)", extra='class="pulse"')
-        c.circle(x, y, min(12, 4 + math.sqrt(repo["stars"])), color)
-        c.add(f'<g class="spin" style="--origin:{x:.1f}px {y:.1f}px;--duration:108s;animation-direction:reverse">')
-        c.path(f"M{x:.1f} {y:.1f}l12 -10h9", color)
-        c.label(x+24, y-9, f'{repo["name"]} ★{repo["stars"]}', 24, size=15)
-        c.add('</g>')
-    c.add('</g>')
-    for i, language in enumerate(groups):
-        c.label(43+(i%5)*188, 758+(i//5)*21, language or "Unclassified", 22, size=15, color=c.color(language), mono=True)
+    c.text(36, 44, "REPO GALAXY", 15, c.blue, mono=True, weight=720)
+    c.text(34, 92, "@"+snapshot["username"], 34, fit=284, weight=730)
+    c.text(36, 124, f'{data["count"]} eligible repositories · {data["stars"]} stars', 17, c.muted, fit=282)
+    c.text(36, 153, "Each arm is a primary language.", 16, c.muted)
+    c.text(36, 175, "Each labeled star is a repository.", 16, c.muted)
+    groups = defaultdict(list)
+    for repo in data["galaxy"]:
+        groups[repo["language"]].append(repo)
+    c.circle(*CENTER, 192, "url(#halo)")
+    c.circle(*CENTER, 48, "url(#halo)")
+    c.circle(*CENTER, 8, c.blue, extra='class="pulse"')
+    c.add('<g class="spin" style="--origin:646px 241px;--duration:108s">')
+    stars = []
+    for j, (language, repos) in enumerate(groups.items()):
+        color = c.color(language)
+        angle = j*math.tau/len(groups)
+        samples = [arm_position(angle, r) for r in range(17,167,3)]
+        route = "M" + "L".join(f"{x:.1f} {y:.1f}" for x,y in samples)
+        c.path(route, color, 20, 'opacity=".08" stroke-linecap="round"')
+        c.path(route, color, 2.2, 'opacity=".54" stroke-linecap="round"')
+        for _ in range(52):
+            radius = c.rng.uniform(13,172)
+            dx, dy = arm_position(angle+c.rng.gauss(0,.09),radius)
+            c.circle(dx,dy,c.rng.choice([.5,.8,1.2,1.7]),color,extra=f'opacity="{c.rng.uniform(.19,.70):.2f}"')
+        for i, repo in enumerate(repos):
+            radius = 57 + i*104/max(1,len(repos)-1)
+            if len(repos)==1:
+                radius = 98 + 16*(j%4)
+            x,y=arm_position(angle,radius)
+            c.circle(x,y,13,"url(#halo)",extra='class="pulse"')
+            c.circle(x,y,min(9,3.6+math.sqrt(repo["stars"])),color,extra='stroke-width="1"')
+            stars.append((repo,angle,radius,color))
+    c.add("</g>")
+    c.add(f'<style>.galaxy-track{{animation:var(--track) {PERIOD}s linear infinite}}@media(prefers-reduced-motion:reduce){{.galaxy-track{{animation:none}}}}</style>')
+    for j, language in enumerate(groups):
+        x, y = 37+(j%2)*137, 235+(j//2)*32
+        c.circle(x+5,y-5,4,c.color(language))
+        c.text(x+15,y,language or "Unclassified",16,c.color(language),fit=115)
+    for i,(repo,angle,radius,color) in enumerate(stars):
+        side = -1 if i%2 else 1
+        slot=138+(i//2)*51
+        labels, edges = [], []
+        for frame in range(FRAMES+1):
+            x,y=arm_position(angle,radius,frame*math.tau/FRAMES)
+            lx=(474 if side<0 else 827)+(x-CENTER[0])*.07
+            ly=slot+(y-CENTER[1])*.065
+            labels.append((lx,ly))
+            edges.append(f"M{x:.1f} {y:.1f}Q{(x+lx)/2:.1f} {ly-6:.1f} {lx-side*3:.1f} {ly-6:.1f}")
+        a,b=f"galaxyLabel{i}",f"galaxyEdge{i}"
+        span(c,a,"transform",[f"translate({x:.1f}px,{y:.1f}px)" for x,y in labels])
+        span(c,b,"d",[f"path('{d}')" for d in edges])
+        c.path(edges[0],color,1,'class="galaxy-track" '+f'style="--track:{b}" opacity=".62"')
+        x,y=labels[0]
+        c.add(f'<g class="galaxy-track" style="--track:{a};transform:translate({x:.1f}px,{y:.1f}px)">')
+        c.text(0,0,repo["name"],16,anchor="end" if side<0 else "start",fit=135,weight=650)
+        c.text(0,17,f'★ {repo["stars"]}',14,color,"end" if side<0 else "start")
+        c.add("</g>")
 
