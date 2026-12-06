@@ -144,40 +144,40 @@ def cards(d,theme,known):
         c.t(402,y,n,14,weight=700,anchor='end');c.t(491,y,f'{pct(n,R):.1f}%',13,'muted',anchor='end')
     c.footer(pair_h-51,'MOST COMMON PRIMARY',dist[0][0] if dist else "Unavailable",'SCOPE','Public repositories')
     yield "repository-distribution",c
-    c=C(610,pair2_h,'Programming Language Timeline','Current language presence by actual repository creation cohorts; not historical learning dates. '+json.dumps(d["cohorts"],ensure_ascii=False))
+    c=C(520,pair2_h,'Programming Language Timeline','Current language presence by actual repository creation cohorts; not historical learning dates. '+json.dumps(d["cohorts"],ensure_ascii=False))
     c.head('LANGUAGE CHRONOLOGY / 03',c.title,'Current language presence in repository creation cohorts')
-    cohorts=d["cohorts"];m=len(cohorts);xs=[365] if m==1 else [205+i*320/max(1,m-1) for i in range(m)]
-    end=pair2_h-67;c.rect(169,117,392,end-111,'surface',5,opacity=.5)
+    cohorts=d["cohorts"];m=len(cohorts);xs=[325] if m==1 else [184+i*282/max(1,m-1) for i in range(m)]
+    end=pair2_h-67;c.rect(151,117,340,end-111,'surface',5,opacity=.5)
     for x,co in zip(xs,cohorts):
         name=co["period"]
         label=dt(name+"T00:00:00Z",False) if len(name)==10 else name
         c.t(x,139,label,13 if m<=3 else 10,weight=700,anchor='middle',maxw=65);n=co["repositories"];c.t(x,156,f'{n} '+('REPO' if n==1 else 'REPOS'),9.5,'muted',anchor='middle',mono=True);c.line(f'M{x} 166V{end}','grid',extra='stroke-dasharray="2 5"')
     if m:
-        scan_w=min(50,320/max(1,m-1)*.8)
+        scan_w=min(50,282/max(1,m-1)*.8)
         c.rect(xs[0]-scan_w/2,166,scan_w,end-166,'cyan',6,opacity=.075,extra=f'class="motion" style="animation:cohort {4*m}s steps(1,end) infinite"')
         c.css.append('@keyframes cohort{'+''.join(f'{j/m*100:.7f}%{{transform:translateX({x-xs[0]}px)}}' for j,x in enumerate(xs))+'100%{transform:translateX(0)}}')
     for i,(k,_) in enumerate(rank):
-        y=185+i*24.5;vs=[co["languages"].get(k,0) for co in cohorts];c.circ(35,y,4,k);c.t(47,y+4,k,12,weight=600,maxw=115);c.line(f'M169 {y}H561','grid',extra='stroke-opacity=".75"');present=[j for j,v in enumerate(vs) if v]
+        y=185+i*24.5;vs=[co["languages"].get(k,0) for co in cohorts];c.circ(35,y,4,k);c.t(47,y+4,k,12,weight=600,maxw=100);c.line(f'M151 {y}H491','grid',extra='stroke-opacity=".75"');present=[j for j,v in enumerate(vs) if v]
         if len(present)>1:c.line(f'M{xs[present[0]]} {y}H{xs[present[-1]]}',k,1.5,'stroke-dasharray="4 5" stroke-opacity=".75"')
         for x,v in zip(xs,vs):
             if v:
                 radius=min(11,5+math.sqrt(v)*2.1);c.circ(x,y,radius,k);c.t(x,y+3.6,v,9 if v>=100 else 10.5,'#111b27' if theme=='dark' else '#ffffff',750,'middle',maxw=22)
             else:c.circ(x,y,2.7,'grid')
     if not rank:c.t(29,210,"No detected language data",16,'muted')
-    c.line(f'M29 {pair2_h-48}H581');c.t(29,pair2_h-28,'NODE COUNT = REPOSITORIES',10,'cyan',mono=True);c.t(29,pair2_h-11,f'Creation cohorts ({d["cohortUnit"]}) · not language-learning dates',10.5,'muted')
+    c.line(f'M29 {pair2_h-48}H491');c.t(29,pair2_h-28,'NODE COUNT = REPOSITORIES',10,'cyan',mono=True);c.t(29,pair2_h-11,f'Creation cohorts ({d["cohortUnit"]}) · not language-learning dates',10.5,'muted')
     yield "language-timeline",c
-    groups=d["coverage"];g=len(groups);c=C(442,pair2_h,'Developer Activity Radar',', '.join(f'{v["group"]}: {v["repositories"]}/{R}' for v in groups)+'; overlapping technology groups, not proficiency.')
-    c.head('TECHNOLOGY COVERAGE / 04',c.title,'Repository technology-group presence',24);x,y,r=221,265,103
+    groups=d["coverage"];g=len(groups);c=C(520,pair2_h,'Developer Activity Radar',', '.join(f'{v["group"]}: {v["repositories"]}/{R}' for v in groups)+'; overlapping technology groups, not proficiency.')
+    c.head('TECHNOLOGY COVERAGE / 04',c.title,'Repository technology-group presence',24);x,y,r=260,265,112
     def pt(rad,i):return (x+rad*math.sin(i*2*math.pi/g),y-rad*math.cos(i*2*math.pi/g))
     def poly(pts,fill,opacity,stroke,w=1,extra=''):c.add(f'<polygon points="{" ".join(f"{a:.3f},{b:.3f}" for a,b in pts)}" fill="{c.c(fill)}" fill-opacity="{opacity}" stroke="{c.c(stroke)}" stroke-width="{w}" {extra}/>')
     for i in range(1,5):poly([pt(r*i/4,j) for j in range(g)],'surface' if i==4 else 'none',.22,'grid',extra='stroke-dasharray="3 3"' if i<4 else '')
     for i in range(g):
         a,b=pt(r,i);c.line(f'M{x} {y}L{a} {b}','grid')
-    c.defs.append('<clipPath id="radclip"><circle cx="221" cy="265" r="103"/></clipPath>');c.add('<g clip-path="url(#radclip)"><g class="motion" style="transform-origin:221px 265px;animation:sweep 12s linear infinite">');c.add(f'<path d="M221 265L221 162A103 103 0 0 1 272.5 175.8Z" fill="{c.c("cyan")}" opacity=".10"/>');c.line('M221 265V162','cyan',extra='opacity=".5"');c.add('</g></g>');c.css.append('@keyframes sweep{to{transform:rotate(360deg)}}@keyframes pulse{0%{r:5;opacity:.48}100%{r:14;opacity:0}}')
+    c.defs.append('<clipPath id="radclip"><circle cx="260" cy="265" r="112"/></clipPath>');c.add('<g clip-path="url(#radclip)"><g class="motion" style="transform-origin:260px 265px;animation:sweep 12s linear infinite">');c.add(f'<path d="M260 265L260 153A112 112 0 0 1 316 168.0Z" fill="{c.c("cyan")}" opacity=".10"/>');c.line('M260 265V153','cyan',extra='opacity=".5"');c.add('</g></g>');c.css.append('@keyframes sweep{to{transform:rotate(360deg)}}@keyframes pulse{0%{r:5;opacity:.48}100%{r:14;opacity:0}}')
     points=[pt(r*v["repositories"]/max(1,R),i) for i,v in enumerate(groups)];poly(points,'cyan',.2,'cyan',2.2,extra='stroke-linejoin="round"')
     for i,(v,(a,b)) in enumerate(zip(groups,points)):
-        lx,ly=pt(137,i);anchor='middle' if abs(lx-221)<20 else 'start' if lx>221 else 'end';c.circ(a,b,4.6,'cyan','panel',1.4);c.circ(a,b,7,'none','cyan',extra=f'class="motion" opacity=".35" style="animation:pulse 3.5s {-i*.56}s linear infinite"');c.t(lx,ly-3,v["group"],12.2,weight=700,anchor=anchor,maxw=85);c.t(lx,ly+12,f'{v["repositories"]}/{R}',11,'muted',anchor=anchor,mono=True)
-    c.circ(x,y,3,'cyan');c.t(221,438,f'COVERAGE SCALE: 0–{R} REPOSITORIES',10,'muted',anchor='middle',mono=True);c.line(f'M29 {pair2_h-48}H413');c.t(29,pair2_h-28,'EVIDENCE, NOT SKILL SCORES',10,'cyan',mono=True);c.t(29,pair2_h-11,'Overlapping technology groups · repository presence',10,'muted')
+        lx,ly=pt(149,i);anchor='middle' if abs(lx-260)<20 else 'start' if lx>260 else 'end';c.circ(a,b,4.6,'cyan','panel',1.4);c.circ(a,b,7,'none','cyan',extra=f'class="motion" opacity=".35" style="animation:pulse 3.5s {-i*.56}s linear infinite"');c.t(lx,ly-3,v["group"],12.2,weight=700,anchor=anchor,maxw=85);c.t(lx,ly+12,f'{v["repositories"]}/{R}',11,'muted',anchor=anchor,mono=True)
+    c.circ(x,y,3,'cyan');c.t(260,438,f'COVERAGE SCALE: 0–{R} REPOSITORIES',10,'muted',anchor='middle',mono=True);c.line(f'M29 {pair2_h-48}H491');c.t(29,pair2_h-28,'EVIDENCE, NOT SKILL SCORES',10,'cyan',mono=True);c.t(29,pair2_h-11,'Overlapping technology groups · repository presence',10,'muted')
     yield "activity-radar",c
     latest=repos[:d["matrixLimit"]];sums=Counter()
     for repo in latest:sums.update(repo["bytes"])
