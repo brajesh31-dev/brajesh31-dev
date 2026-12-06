@@ -1,7 +1,7 @@
 """Regression checks for E07's public data, eligibility and generated assets."""
-import colorsys
 import json
 from pathlib import Path
+import re
 import sys
 import unittest
 
@@ -12,7 +12,8 @@ from generators.sections.project_universe.generate import (
 )
 from generators.analytics.header_sources import SourceError
 from generators.analytics.project_universe import collect, selections
-from generators.sections.project_universe.canvas import Canvas
+from generators.sections.project_universe.canvas import Canvas, linguist_colors, luminance, rgb
+from generators.sections.project_universe import map as project_map, solar
 from validation.checks.validate_svg import validate_svg
 
 USERNAME = "brajesh31-dev"
@@ -42,13 +43,13 @@ def provider(batches, public, byte_data=None):
 
 class ProjectUniverseTests(unittest.TestCase):
     def test_pagination_and_unrestricted_language_bytes(self):
-        batches = [[repo(i) for i in range(start, start+100)] for start in range(1, 501, 100)] + [[]]
-        fetch, calls = provider(batches, 500)
+        batches = [[repo(i) for i in range(start, start+100)] for start in range(1, 501, 100)] + [[repo(501)]]
+        fetch, calls = provider(batches, 501)
         data = collect(USERNAME, {}, fetch)
         self.assertEqual(sum("per_page" in url for url in calls), 6)
         selected = selections(data, LIMITS)
-        self.assertEqual([r["id"] for r in selected["constellation"]], [500, 499, 498, 497])
-        self.assertEqual(dict(selected["languages"]), {"New Language": 15500, "Zig": 3500})
+        self.assertEqual([r["id"] for r in selected["constellation"]], [501, 500, 499, 498])
+        self.assertEqual(dict(selected["languages"]), {"New Language": 15531, "Zig": 3507})
 
     def test_add_delete_rename_visibility_and_incremental_refresh(self):
         fetch, _ = provider([[repo(1), repo(2), repo(3)]], 3)
@@ -124,6 +125,23 @@ class ProjectUniverseTests(unittest.TestCase):
             self.assertNotIn(f"assets/{name}.svg".encode(), current)
             self.assertTrue((SYSTEM.parent / f"assets/{name}.svg").is_file())
 
+    def test_readme_contains_only_heading_and_seven_independent_pictures(self):
+        current = (SYSTEM.parent / "README.md").read_bytes()
+        self.assertEqual((current.count(START), current.count(END)), (1, 1))
+        prefix, section = current.split(START)
+        section, suffix = section.split(END)
+        lines = section.decode().strip().split("\n\n")
+        self.assertEqual(lines[0], "## 🌌 My Project Universe")
+        self.assertEqual(len(lines), 8)
+        for key, line in zip(COMPONENTS, lines[1:], strict=True):
+            self.assertIsNotNone(re.fullmatch(r'<p align="center">(?:<a href="[^"]+">)?<picture>.+</picture>(?:</a>)?</p>', line))
+            for theme in ("dark", "light"):
+                self.assertIn(f'project-universe/{key}/{theme}/visual.svg', line)
+            self.assertEqual(line.count("project-universe.md#"), int(key != "divider"))
+        replaced = replace(current, "E07 verification sentinel")
+        self.assertEqual(replaced.split(START)[0], prefix)
+        self.assertEqual(replaced.split(END)[1], suffix)
+
     def test_all_themed_assets_are_safe_and_include_reduced_motion(self):
         for key in COMPONENTS:
             for theme in ("dark", "light"):
@@ -136,17 +154,45 @@ class ProjectUniverseTests(unittest.TestCase):
                     self.assertLess(len(content), 140000)
 
     def test_language_colors_remain_legible(self):
-        def luminance(rgb):
-            channels = [c / 12.92 if c <= .04045 else ((c + .055) / 1.055) ** 2.4 for c in rgb]
-            return sum(c * k for c, k in zip(channels, (.2126, .7152, .0722)))
-
+        known = linguist_colors()
+        self.assertEqual(known["javascript"], "#f1e05a")
+        self.assertEqual(known["python"], "#3572a5")
+        self.assertIn("c++", known)
+        self.assertIn("c#", known)
         for theme in ("dark", "light"):
             palette = json.loads((SYSTEM / f"config/themes/{theme}.json").read_bytes())["professional_status"]
             canvas = Canvas("solar", theme, palette, "", 640, {})
-            bg = luminance([c / 255 for c in bytes.fromhex(canvas.bg[1:])])
-            _, saturation, lightness = canvas.color("Unseen language")[4:-1].replace("%", "").split(",")
-            for hue in range(360):
-                level = luminance(colorsys.hls_to_rgb(hue / 360, int(lightness) / 100, int(saturation) / 100))
-                contrast = (max(bg, level) + .05) / (min(bg, level) + .05)
-                self.assertGreaterEqual(contrast, 4.5)
+            languages = list(known) + [f"Unseen {idx}" for idx in range(256)]
+            for language in languages:
+                level = luminance(rgb(canvas.color(language)))
+                for bg in (luminance(rgb(canvas.bg)), luminance(rgb(canvas.surface))):
+                    contrast = (max(bg, level) + .05) / (min(bg, level) + .05)
+                    self.assertGreaterEqual(contrast, 4.5, (language, theme))
+            canvas.badge(0, 0, "C++", 20)
+            self.assertIn("C++", "".join(canvas.parts))
+
+    def test_timestamp_normalization_and_typical_inventory_sizes(self):
+        for count in (0, 1, 4, 6, 10, 38):
+            fetch, _ = provider([[repo(i, created_at="2025-01-01T05:30:00+05:30") for i in range(count)]], count)
+            value = collect(USERNAME, {}, fetch)
+            self.assertTrue(all(r["createdAt"] == "2025-01-01T00:00:00+00:00" for r in value["repositories"]))
+            self.assertEqual(len(selections(value, LIMITS)["map"]), min(count, 10))
+        fetch, _ = provider([[repo(1, created_at="unparseable")]], 1)
+        with self.assertRaisesRegex(SourceError, "invalid_repository_timestamp"):
+            collect(USERNAME, {}, fetch)
+
+    def test_extended_solar_inventory_and_map_topics(self):
+        languages = [(f"Unseen Language {idx}", 200+idx) for idx in range(48)]
+        data = {"languages": languages, "moons": [], "comets": []}
+        palette = json.loads((SYSTEM / "config/themes/dark.json").read_bytes())["professional_status"]
+        c = Canvas("solar", "dark", palette, "", solar.height(data), {})
+        solar.draw(c, {}, data)
+        art = c.image("Expanded language inventory")
+        self.assertEqual(art.count(b'class="signal"'), len(languages))
+        self.assertLess(len(art), 140000)
+        self.assertEqual(project_map.meaningful_topics(["Brajesh-Kumar", "portfolio", "Computer Vision"]),
+                         {"computer-vision"})
+        items = [{"id": idx, "language": "C++", "name": "repository-name-"*6, "topics": ["vision"]}
+                 for idx in range(10)]
+        self.assertEqual(len(set(project_map.occupy(items))), 10)
 
