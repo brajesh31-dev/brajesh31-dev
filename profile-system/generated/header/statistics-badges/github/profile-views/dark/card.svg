@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="145" viewBox="0 0 380 145" role="img" aria-labelledby="title description">
+  <title id="title">Profile views</title>
+  <desc id="description">Profile views: Live badge. Live badge requests.</desc>
+  <metadata>{"displayValue":"Live badge","evidenceUrl":null,"label":"Profile views","lastAttemptedAt":null,"lastSuccessfulAt":null,"measurementPeriod":null,"metricId":"profile-views","scope":"Live badge requests","source":"Profile views","status":"live_badge","unit":"count","value":null,"verificationStatus":"official-badge"}</metadata>
+  <rect x="0.5" y="0.5" width="379" height="144" rx="8" fill="#161B22" stroke="#30363D" />
+  <path d="M9 143H371" fill="none" stroke="#BC8CFF" stroke-width="3" />
+  <g transform="translate(20 20) scale(1)">
+    <path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Zm13 0a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" fill="none" stroke="#BC8CFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text x="55" y="38" font-size="17" fill="#F0F6FC" font-weight="760" font-family="system-ui, Helvetica, Arial, sans-serif" letter-spacing="0.8">PROFILE VIEWS</text>
+  <text x="20" y="94" font-size="44" fill="#F0F6FC" font-weight="790" font-family="system-ui, Helvetica, Arial, sans-serif">Live badge</text>
+  <text x="21" y="117" font-size="12" fill="#8B949E" font-weight="500" font-family="ui-monospace, Consolas, monospace">Live badge requests</text>
+</svg>
