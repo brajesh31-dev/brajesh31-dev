@@ -1,0 +1,6 @@
+{
+  "matrixLimit": 10,
+  "assetSizeLimit": 240000,
+  "reference": "E09 Final V2",
+  "refresh": "shared E07 inventory"
+}
