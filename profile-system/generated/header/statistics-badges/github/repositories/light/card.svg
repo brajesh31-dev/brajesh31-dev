@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="145" viewBox="0 0 380 145" role="img" aria-labelledby="title description">
   <title id="title">Public repositories</title>
   <desc id="description">Public repositories: 13. Owned public repositories.</desc>
-  <metadata>{"displayValue":"13","evidenceUrl":"https://api.github.com/users/brajesh31-dev","label":"Public repositories","lastAttemptedAt":"2026-12-06T22:34:31+00:00","lastSuccessfulAt":"2026-12-06T22:34:31+00:00","measurementPeriod":null,"metricId":"repositories","scope":"Owned public repositories","source":"GitHub REST","status":"current","unit":"count","value":13,"verificationStatus":"verified"}</metadata>
+  <metadata>{"displayValue":"13","evidenceUrl":"https://api.github.com/users/brajesh31-dev","label":"Public repositories","lastAttemptedAt":"2026-12-06T22:41:51+00:00","lastSuccessfulAt":"2026-12-06T22:41:51+00:00","measurementPeriod":null,"metricId":"repositories","scope":"Owned public repositories","source":"GitHub REST","status":"current","unit":"count","value":13,"verificationStatus":"verified"}</metadata>
   <rect x="0.5" y="0.5" width="379" height="144" rx="8" fill="#F6F8FA" stroke="#C5CDD8" />
   <path d="M9 143H371" fill="none" stroke="#135BA3" stroke-width="3" />
   <g transform="translate(20 20) scale(1)">
