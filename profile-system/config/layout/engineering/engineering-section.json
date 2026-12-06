@@ -1,0 +1,510 @@
+{
+  "sections": [
+    [
+      "how-i-design",
+      "How I Design",
+      "architecture",
+      1200,
+      520
+    ],
+    [
+      "how-i-ship",
+      "How I Ship",
+      "pipeline",
+      1260,
+      700
+    ],
+    [
+      "how-i-secure",
+      "How I Secure",
+      "security",
+      1200,
+      475
+    ],
+    [
+      "how-i-innovate",
+      "How I Innovate",
+      "innovation",
+      1200,
+      425
+    ],
+    [
+      "how-i-make-decisions",
+      "How I Make Decisions",
+      "decision-framework",
+      1200,
+      550
+    ]
+  ],
+  "dividers": [
+    [
+      "engineering-circuit",
+      "cyan",
+      "blue"
+    ],
+    [
+      "architecture-signal",
+      "blue",
+      "cyan"
+    ],
+    [
+      "delivery-pulse",
+      "cyan",
+      "purple"
+    ],
+    [
+      "security-energy",
+      "amber",
+      "green"
+    ],
+    [
+      "innovation-particles",
+      "cyan",
+      "purple"
+    ],
+    [
+      "decision-circuit",
+      "blue",
+      "cyan"
+    ],
+    [
+      "closing-wave",
+      "cyan",
+      "purple"
+    ]
+  ],
+  "design": {
+    "inputs": [
+      [
+        "Requirements",
+        "Problem & scope"
+      ],
+      [
+        "User experience",
+        "Usability & needs"
+      ],
+      [
+        "Constraints",
+        "Cost & resources"
+      ],
+      [
+        "System quality",
+        "Reliability & scale"
+      ]
+    ],
+    "layers": [
+      [
+        "Experience",
+        "cyan",
+        "Web",
+        "Mobile",
+        "Developer UI"
+      ],
+      [
+        "Application",
+        "blue",
+        "Frontend",
+        "Backend",
+        "APIs"
+      ],
+      [
+        "Intelligence",
+        "purple",
+        "AI Models",
+        "LLMs & RAG",
+        "Agents"
+      ],
+      [
+        "Data",
+        "amber",
+        "Databases",
+        "Cache",
+        "Storage"
+      ],
+      [
+        "Platform",
+        "green",
+        "Cloud",
+        "Containers",
+        "CI/CD"
+      ]
+    ],
+    "outputs": [
+      [
+        "Modularity",
+        "Reusable components"
+      ],
+      [
+        "Scalability",
+        "Growth-ready design"
+      ],
+      [
+        "Security",
+        "Controlled boundaries"
+      ],
+      [
+        "Maintainability",
+        "Clear system structure"
+      ]
+    ],
+    "workflow": [
+      "UNDERSTAND",
+      "MODEL",
+      "ARCHITECT",
+      "VALIDATE",
+      "REFINE"
+    ]
+  },
+  "delivery": {
+    "travelSeconds": 24,
+    "scenarioSeconds": 30,
+    "stages": [
+      [
+        "Commit",
+        "pull request",
+        "branch protection",
+        "blue",
+        "git"
+      ],
+      [
+        "Secret scan",
+        "Gitleaks",
+        "no creds in git",
+        "amber",
+        "lock"
+      ],
+      [
+        "Unit tests",
+        "pytest · Jest",
+        "coverage gate",
+        "blue",
+        "pytest"
+      ],
+      [
+        "Code quality",
+        "SonarQube",
+        "quality gate",
+        "blue",
+        "sonarqube"
+      ],
+      [
+        "Dependencies",
+        "Trivy SCA",
+        "SBOM · licences",
+        "amber",
+        "trivy"
+      ],
+      [
+        "Policy as code",
+        "Terraform plan",
+        "Kyverno CLI",
+        "amber",
+        "terraform"
+      ],
+      [
+        "Docker build",
+        "multi-stage",
+        "distroless base",
+        "blue",
+        "docker"
+      ],
+      [
+        "Image scan",
+        "Trivy image",
+        "fail on HIGH/CRIT",
+        "amber",
+        "trivy"
+      ],
+      [
+        "Sign + push",
+        "cosign signature",
+        "DockerHub/ECR/ACR",
+        "blue",
+        "signature"
+      ],
+      [
+        "Config repo",
+        "Helm values bump",
+        "pin image digest",
+        "purple",
+        "helm"
+      ],
+      [
+        "Argo CD sync",
+        "pull-based GitOps",
+        "drift auto-heal",
+        "purple",
+        "argo"
+      ],
+      [
+        "Admission",
+        "Kyverno: signed,",
+        "non-root, limits",
+        "amber",
+        "kyverno"
+      ],
+      [
+        "Canary",
+        "Argo Rollouts",
+        "10 → 50 → 100%",
+        "purple",
+        "argo"
+      ],
+      [
+        "Production",
+        "AKS · EKS · GKE",
+        "DOKS · Key Vault",
+        "green",
+        "kubernetes"
+      ],
+      [
+        "Observe",
+        "Prometheus · Loki",
+        "Tempo · Grafana",
+        "cyan",
+        "prometheus"
+      ],
+      [
+        "SLO analysis",
+        "AnalysisRun",
+        "error rate · p99",
+        "cyan",
+        "grafana"
+      ]
+    ],
+    "cloud": [
+      [
+        "AWS",
+        "EKS",
+        "amazonaws",
+        "orange"
+      ],
+      [
+        "Azure",
+        "AKS",
+        "microsoftazure",
+        "blue"
+      ],
+      [
+        "Google Cloud",
+        "GKE",
+        "googlecloud",
+        "blue"
+      ],
+      [
+        "DigitalOcean",
+        "DOKS",
+        "digitalocean",
+        "cyan"
+      ],
+      [
+        "LiveKit",
+        "LiveKit",
+        "livekit",
+        "purple"
+      ]
+    ],
+    "legend": [
+      [
+        "security gate",
+        "amber"
+      ],
+      [
+        "build + release",
+        "blue"
+      ],
+      [
+        "GitOps (pull)",
+        "purple"
+      ],
+      [
+        "observe",
+        "cyan"
+      ],
+      [
+        "live",
+        "green"
+      ],
+      [
+        "self-heal path",
+        "red"
+      ]
+    ]
+  },
+  "security": [
+    [
+      "Secure coding",
+      "Input validation · safe defaults",
+      "cyan"
+    ],
+    [
+      "Secret detection",
+      "Credentials · secret scanning",
+      "amber"
+    ],
+    [
+      "Dependency security",
+      "SCA · vulnerability management",
+      "blue"
+    ],
+    [
+      "Supply-chain integrity",
+      "SBOM · signing · provenance",
+      "green"
+    ],
+    [
+      "Identity & access",
+      "Least privilege · authorization",
+      "blue"
+    ],
+    [
+      "Infrastructure security",
+      "Isolation · policy controls",
+      "green"
+    ],
+    [
+      "Security monitoring",
+      "Logs · alerts · detection",
+      "cyan"
+    ],
+    [
+      "Incident response",
+      "Containment · recovery · RCA",
+      "amber"
+    ]
+  ],
+  "innovation": [
+    [
+      "Identify",
+      "Real-world problem"
+    ],
+    [
+      "Investigate",
+      "Existing solutions"
+    ],
+    [
+      "Research",
+      "Emerging technologies"
+    ],
+    [
+      "Prototype",
+      "Proof of concept"
+    ],
+    [
+      "Experiment",
+      "Alternative approaches"
+    ],
+    [
+      "Evaluate",
+      "Results & evidence"
+    ],
+    [
+      "Refine",
+      "Iterative improvements"
+    ],
+    [
+      "Apply",
+      "Practical applications"
+    ]
+  ],
+  "decisions": [
+    [
+      "Performance",
+      "Speed & efficiency",
+      "cyan"
+    ],
+    [
+      "Scalability",
+      "Growth & capacity",
+      "blue"
+    ],
+    [
+      "Reliability",
+      "Stability & resilience",
+      "green"
+    ],
+    [
+      "Security",
+      "Risk & protection",
+      "amber"
+    ],
+    [
+      "Maintainability",
+      "Long-term development",
+      "purple"
+    ],
+    [
+      "Complexity",
+      "Simplicity & clarity",
+      "blue"
+    ],
+    [
+      "Cost",
+      "Resource efficiency",
+      "orange"
+    ],
+    [
+      "User Experience",
+      "Practical usability",
+      "cyan"
+    ]
+  ],
+  "evidence": [
+    [
+      "automation",
+      "Automation",
+      "GitHub Actions",
+      "CI/CD & workflows",
+      "blue"
+    ],
+    [
+      "validation",
+      "Validation",
+      "Quality assurance",
+      "Tests & verification",
+      "green"
+    ],
+    [
+      "open-source",
+      "Open Source",
+      "Public development",
+      "Repositories & code",
+      "purple"
+    ],
+    [
+      "deployment",
+      "Deployment",
+      "Developer Universe",
+      "Published experience",
+      "amber"
+    ],
+    [
+      "releases",
+      "Releases",
+      "Software delivery",
+      "Versions & changelogs",
+      "cyan"
+    ],
+    [
+      "packages",
+      "Packages",
+      "Developer libraries",
+      "Published software",
+      "orange"
+    ],
+    [
+      "documentation",
+      "Documentation",
+      "Technical knowledge",
+      "Architecture & guides",
+      "blue"
+    ],
+    [
+      "research",
+      "Research",
+      "Applied innovation",
+      "Research & experiments",
+      "purple"
+    ]
+  ]
+}
