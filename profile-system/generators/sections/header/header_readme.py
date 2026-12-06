@@ -134,7 +134,7 @@ def render_header(config, snapshot, presentation):
             chart, name, default, _, _ = spec
             entry = panels[chart]
             desc = entry.get("description", default)
-            value = displayed(entry["value"])
+            value = displayed(entry.get("displayValue", entry["value"]))
             if entry.get("evidenceUrl") and entry["value"] is not None:
                 value = link(entry["evidenceUrl"], value)
             graphic = picture(f"dashboards/{key}/{chart}", "chart.svg", width="148")
@@ -250,7 +250,10 @@ def present(config, snapshot, achievements, project, production):
         if current else "🟠 Partial data · awards developer-supplied",
         "impact-in-production": "⚪ Measurements unavailable" if not any(
             panels[key]["value"] is not None for key in production["metrics"]) else "Measured scope shown per panel",
-        "project-performance": "⚪ Dataset taxonomy only · benchmark evidence pending",
+        "project-performance": "Measured project scope shown per panel" if any(
+            metric.get("verificationStatus") == "verified" for key, metric in panels.items()
+            if key in selected["metrics"]
+        ) else "⚪ Dataset taxonomy only · benchmark evidence pending",
     }
     if github_status:
         descriptions["followers"] = "Current account · cached"
