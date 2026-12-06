@@ -106,8 +106,23 @@
       ]
     ]
   ],
-  "chart": [
-    156,
-    27
-  ]
+  "canvas": [
+    1200,
+    250
+  ],
+  "padding": 28,
+  "gap": 16,
+  "panelTop": 66,
+  "panelHeight": 169,
+  "compact": {
+    "canvas": [
+      640,
+      440
+    ],
+    "padding": 24,
+    "gap": 16,
+    "panelTop": 65,
+    "panelHeight": 169,
+    "columns": 2
+  }
 }
