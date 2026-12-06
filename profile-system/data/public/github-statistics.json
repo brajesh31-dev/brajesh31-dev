@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "title": "GitHub & Open-Source Activity",
+  "developer": "Brajesh Kumar",
+  "github": "brajesh31-dev",
+  "metrics": [
+    {
+      "metricId": "followers",
+      "label": "Followers",
+      "value": 1,
+      "displayValue": "1",
+      "unit": "count",
+      "source": "GitHub REST",
+      "scope": "Current account",
+      "measurementPeriod": null,
+      "lastSuccessfulAt": "2026-12-06T17:00:38+00:00",
+      "lastAttemptedAt": "2026-12-06T17:00:38+00:00",
+      "verificationStatus": "verified",
+      "status": "current",
+      "evidenceUrl": "https://api.github.com/users/brajesh31-dev"
+    },
+    {
+      "metricId": "repositories",
+      "label": "Public repositories",
+      "value": 13,
+      "displayValue": "13",
+      "unit": "count",
+      "source": "GitHub REST",
+      "scope": "Owned public repositories",
+      "measurementPeriod": null,
+      "lastSuccessfulAt": "2026-12-06T17:00:38+00:00",
+      "lastAttemptedAt": "2026-12-06T17:00:38+00:00",
+      "verificationStatus": "verified",
+      "status": "current",
+      "evidenceUrl": "https://api.github.com/users/brajesh31-dev"
+    },
+    {
+      "metricId": "profile-views",
+      "label": "Profile views",
+      "value": null,
+      "displayValue": "Live badge",
+      "unit": "count",
+      "source": "Profile views",
+      "scope": "Live badge requests",
+      "measurementPeriod": null,
+      "lastSuccessfulAt": null,
+      "lastAttemptedAt": null,
+      "verificationStatus": "official-badge",
+      "status": "live_badge",
+      "evidenceUrl": null
+    },
+    {
+      "metricId": "total-stars",
+      "label": "Total stars",
+      "value": 0,
+      "displayValue": "0",
+      "unit": "count",
+      "source": "GitHub REST",
+      "scope": "Owned public non-forks",
+      "measurementPeriod": null,
+      "lastSuccessfulAt": "2026-12-06T17:00:38+00:00",
+      "lastAttemptedAt": "2026-12-06T17:00:38+00:00",
+      "verificationStatus": "verified",
+      "status": "current",
+      "evidenceUrl": "https://api.github.com/users/brajesh31-dev"
+    },
+    {
+      "metricId": "contributions",
+      "label": "Contributions",
+      "value": 1419,
+      "displayValue": "1,419",
+      "unit": "count",
+      "source": "GitHub GraphQL",
+      "scope": "Public contribution calendar · 365 days",
+      "measurementPeriod": {
+        "from": "2025-12-07",
+        "through": "2026-12-06"
+      },
+      "lastSuccessfulAt": "2026-12-06T17:00:38+00:00",
+      "lastAttemptedAt": "2026-12-06T17:00:38+00:00",
+      "verificationStatus": "verified",
+      "status": "current",
+      "evidenceUrl": "https://docs.github.com/en/graphql/reference/objects#contributionscollection"
+    },
+    {
+      "metricId": "pull-requests",
+      "label": "Pull requests",
+      "value": 0,
+      "displayValue": "0",
+      "unit": "count",
+      "source": "GitHub public PR search",
+      "scope": "Public PRs authored · 365 days",
+      "measurementPeriod": {
+        "from": "2025-12-07",
+        "through": "2026-12-06"
+      },
+      "lastSuccessfulAt": "2026-12-06T17:00:38+00:00",
+      "lastAttemptedAt": "2026-12-06T17:00:38+00:00",
+      "verificationStatus": "verified",
+      "status": "current",
+      "evidenceUrl": "https://github.com/search?q=author%3Abrajesh31-dev+is%3Apr+is%3Apublic&type=pullrequests"
+    }
+  ]
+}
