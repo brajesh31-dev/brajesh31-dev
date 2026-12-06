@@ -67,5 +67,21 @@
         "text": "#754710"
       }
     }
+  },
+  "header_e03": {
+    "background": "#FFFFFF",
+    "surface": "#F6F8FA",
+    "inner": "#EAF0F5",
+    "border": "#C5CDD8",
+    "primary": "#1F2328",
+    "muted": "#57606A",
+    "cyan": "#00677B",
+    "blue": "#135BA3",
+    "purple": "#6941A5",
+    "green": "#196B37",
+    "amber": "#785100",
+    "orange": "#8D4009",
+    "red": "#AC2330",
+    "pink": "#9B285E"
   }
 }
