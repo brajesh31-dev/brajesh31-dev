@@ -1,0 +1,176 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="655" viewBox="0 0 1200 655" role="img" aria-labelledby="title description">
+  <title id="title">Developer Identity Studio</title>
+  <desc id="description">Brajesh Kumar, brajesh31-dev. Avatar-based ASCII portrait, twelve identity rows and GitHub activity statistics.</desc>
+  <defs>
+    <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#22D3EE" />
+      <stop offset="0.55" stop-color="#58A6FF" />
+      <stop offset="1" stop-color="#BC8CFF" />
+    </linearGradient>
+    <linearGradient id="face" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#0F141B" />
+      <stop offset="1" stop-color="#161B22" />
+    </linearGradient>
+    <radialGradient id="radial">
+      <stop offset="0" stop-color="#58A6FF" />
+      <stop offset="1" stop-color="#0F141B" />
+    </radialGradient>
+    <linearGradient id="ascii" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#22D3EE" />
+      <stop offset="0.52" stop-color="#58A6FF" />
+      <stop offset="1" stop-color="#56D364" />
+    </linearGradient>
+    <style>
+@keyframes spin {to{transform:rotate(360deg)}}
+@keyframes breathe {0%,100%{opacity:.48}50%{opacity:1}}
+@keyframes scan {0%{transform:translateY(0);opacity:0}10%,90%{opacity:.8}100%{transform:translateY(var(--travel));opacity:0}}
+@keyframes sweep {0%{transform:translateX(0);opacity:0}12%,88%{opacity:.62}100%{transform:translateX(var(--travel));opacity:0}}
+@keyframes signal {to{stroke-dashoffset:-68}}
+@keyframes reveal {0%{opacity:.32}35%,100%{opacity:1}}
+@keyframes grow {from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.rotate{transform-box:fill-box;transform-origin:center;animation:spin var(--speed,18s) linear infinite}
+.reverse{animation-direction:reverse}
+.glow{animation:breathe var(--speed,4s) ease-in-out infinite;animation-delay:var(--delay,0s)}
+.scan{animation:scan var(--speed,6s) ease-in-out infinite}
+.sweep{animation:sweep var(--speed,9s) linear infinite}
+.signal{stroke-dasharray:5 12;animation:signal var(--speed,1.6s) linear infinite}
+.reveal{animation:reveal 4.8s ease both;animation-delay:var(--delay,0s)}
+.progress{transform-box:fill-box;transform-origin:left;animation:grow var(--duration) linear infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.scan,.sweep,.progress{display:none}}
+
+.portrait{animation:portrait-glow 10s ease-in-out infinite}
+@keyframes portrait-glow{0%,100%{opacity:.89}50%{opacity:1}}</style>
+    <clipPath id="avatar-crop">
+      <circle cx="464" cy="458" r="27" fill="none" stroke="none" />
+    </clipPath>
+  </defs>
+  <rect x="1" y="1" width="1198" height="653" rx="15" fill="url(#face)" stroke="url(#edge)" stroke-width="1.4" />
+  <circle cx="28" cy="30" r="5" fill="#F85149" stroke="none" />
+  <circle cx="50" cy="30" r="5" fill="#E3B341" stroke="none" />
+  <circle cx="72" cy="30" r="5" fill="#56D364" stroke="none" />
+  <text x="105" y="36" font-size="15" fill="#F0F6FC" font-weight="650" font-family="ui-monospace, Consolas, monospace">brajesh31-dev@github ~ $ ./developer-identity --scan</text>
+  <circle cx="1052" cy="30" r="4" fill="#22D3EE" stroke="none" class="glow" />
+  <text x="1064" y="36" font-size="14" fill="#22D3EE" font-weight="740" font-family="ui-monospace, Consolas, monospace">IDENTITY</text>
+  <path d="M20 53H1180" fill="none" stroke="#30363D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="25" y="70" width="505" height="464" rx="11" fill="#0F141B" stroke="#30363D" />
+  <rect x="550" y="70" width="625" height="464" rx="11" fill="#0F141B" stroke="#30363D" />
+  <text x="43" y="98" font-size="14" fill="#22D3EE" font-weight="760" font-family="ui-monospace, Consolas, monospace">VISUAL.IDENTITY / ASCII</text>
+  <path d="M45 112v380M69 112v380M93 112v380M117 112v380M141 112v380M165 112v380M189 112v380M213 112v380M237 112v380M261 112v380M285 112v380M309 112v380M333 112v380M357 112v380M381 112v380M405 112v380M429 112v380M453 112v380M477 112v380M501 112v380M45 112h456M45 136h456M45 160h456M45 184h456M45 208h456M45 232h456M45 256h456M45 280h456M45 304h456M45 328h456M45 352h456M45 376h456M45 400h456M45 424h456M45 448h456M45 472h456" fill="none" stroke="#58A6FF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.28" />
+  <circle cx="271" cy="304" r="182" fill="url(#radial)" stroke="none" opacity="0.15" />
+  <circle cx="271" cy="303" r="75" fill="none" stroke="#58A6FF" opacity="0.28" />
+  <circle cx="271" cy="303" r="125" fill="none" stroke="#58A6FF" opacity="0.28" />
+  <circle cx="271" cy="303" r="178" fill="none" stroke="#58A6FF" opacity="0.28" />
+  <g class="rotate" style="--speed:22s">
+    <circle cx="271" cy="303" r="176" fill="none" stroke="#22D3EE" stroke-dasharray="5 8" opacity="0.65" />
+    <circle cx="447" cy="303" r="4" fill="#22D3EE" stroke="none" />
+    <circle cx="95" cy="303" r="2.5" fill="#22D3EE" stroke="none" />
+  </g>
+  <path d="M66 303H481M271 118V487" fill="none" stroke="#58A6FF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.4" stroke-dasharray="2 6" />
+  <path d="M52 146v-24h24m401 0h24v24M52 466v24h24m401 0h24v-24" fill="none" stroke="#22D3EE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="portrait">
+    <text x="58" y="139.0" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.000s" xml:space="preserve">###%%%%%%%%%%%%%%%@@@%%%%%%%%%%%%%%############SSSSSSSSss</text>
+    <text x="58" y="149.75" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.035s" xml:space="preserve">######%%%%%%%%%%%%%@@%%%%%@%@@@%%%%%%%%%%#######SSSSSSSSs</text>
+    <text x="58" y="160.5" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.070s" xml:space="preserve">SSSS####%%%%%%%%%%%%%%%%%%@@%##%@@@%%%%%%%%%%####SSSSSSSS</text>
+    <text x="58" y="171.25" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.105s" xml:space="preserve">SSSSSSS#####%%%%%%%%%%%%%%@s-::-S@%%%%%%%%%%%######SSSSSS</text>
+    <text x="58" y="182.0" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.140s" xml:space="preserve">sSSSSSSS######%%%%%%%%%%%%#-:`.. c%%%%%%%%%%%#######SSSSS</text>
+    <text x="58" y="192.75" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.175s" xml:space="preserve">ssssssssSSSSS####%%%%####%*:`.. . S%%%%%%%###########SSSS</text>
+    <text x="58" y="203.5" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.210s" xml:space="preserve">cccccsssssssSSS#######SSSS-`..... s%################SSSSS</text>
+    <text x="58" y="214.25" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.245s" xml:space="preserve">*****cccsssssssSSSSSSSSSSS:....  =######SSSSSSSS###SSSSSS</text>
+    <text x="58" y="225.0" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.280s" xml:space="preserve">*********cccssssssSSSSsc*=-:`.. -SSSSSSSSSSSSSSSSSSSSSSSS</text>
+    <text x="58" y="235.75" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.315s" xml:space="preserve">*************ccssssssc-..`-:::`...:*sssssssssssssssssssss</text>
+    <text x="58" y="246.5" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.350s" xml:space="preserve">=-===+******+**cccss=::.........  ..:sSsssssscccsssssssss</text>
+    <text x="58" y="257.25" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.385s" xml:space="preserve">`````:-=+**++*****c*:.`........  ... =Ssccccccccccccccccc</text>
+    <text x="58" y="268.0" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.420s" xml:space="preserve">````````:=++******c=. .``......    ..:Ss*+***++++******cc</text>
+    <text x="58" y="278.75" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.455s" xml:space="preserve">``````::``:-+**++**:. .`.......     .:sc+=+++++++++++****</text>
+    <text x="58" y="289.5" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.490s" xml:space="preserve">``````````:-+++++*+`  ..             .++=======++++++++++</text>
+    <text x="58" y="300.25" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.525s" xml:space="preserve">```````````:++++++-.  ..          ` ..`c*+========+++++++</text>
+    <text x="58" y="311.0" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.560s" xml:space="preserve">``````````-=**++**:.  .           *. .`+c+===========--=-</text>
+    <text x="58" y="321.75" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.595s" xml:space="preserve">..`..`````:-+*ccc*=:. .           *s:`--**======---------</text>
+    <text x="58" y="332.5" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.630s" xml:space="preserve">:`:`..``````-*ccss+-`             :ss=::=***=------------</text>
+    <text x="58" y="343.25" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.665s" xml:space="preserve">::::``.`````:+*cs+`:=             `ccs*::=**+==----------</text>
+    <text x="58" y="354.0" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.700s" xml:space="preserve">``````````::-*scc+:.c:            -sssSs::+*+++=---------</text>
+    <text x="58" y="364.75" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.735s" xml:space="preserve">``````````:=*sSsc*:`=:            :Sssss-:-**+**=--------</text>
+    <text x="58" y="375.5" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.770s" xml:space="preserve">``````:```:-*ssSSS=-*.     `      `###Ss*-:scccc+---===--</text>
+    <text x="58" y="386.25" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.805s" xml:space="preserve">``````.`:--=*cssSS#S*      #-     :######csSssSsc*++*++==</text>
+    <text x="58" y="397.0" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.840s" xml:space="preserve">``````*#%%%###SSSSS#+     +@*     -%#######SS##Ssssc**+=-</text>
+    <text x="58" y="407.75" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.875s" xml:space="preserve">....:s@#S#%%%%######=    `###.    *%#%%%%#S######Sssc**+-</text>
+    <text x="58" y="418.5" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.910s" xml:space="preserve">:--+#%#SSS#%####%#Ss:.   s##%-    #@%%%%%%%%%##Ss*++*+===</text>
+    <text x="58" y="429.25" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.945s" xml:space="preserve">SSSSsssS#ScsSS#####=    *%#%@*    cs**csSSScc*+==---=====</text>
+    <text x="58" y="440.0" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:0.980s" xml:space="preserve">S#SSSs*cssc*ccssss*``. `#s*++=    -==---==---=====---=---</text>
+    <text x="58" y="450.75" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:1.015s" xml:space="preserve">SSsSsc****cc++*++*+++=:=ssSSc=    :=------------------:--</text>
+    <text x="58" y="461.5" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:1.050s" xml:space="preserve">*+**c*cc*=====++****+-=sssS###-.``cc+*c***c*++*=-=-::---=</text>
+    <text x="58" y="472.25" font-size="11" fill="url(#ascii)" font-weight="650" font-family="ui-monospace, Consolas, monospace" textLength="405" lengthAdjust="spacingAndGlyphs" class="reveal" style="--delay:1.085s" xml:space="preserve">++==*+**+=------=++*+-++**ccss+-:=###%%%%@%%%@%Sc#%S*+=-=</text>
+  </g>
+  <path d="M52 132H502" fill="none" stroke="#56D364" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="scan" style="--travel:348px;--speed:6.4s" />
+  <circle cx="464" cy="458" r="30" fill="none" stroke="#22D3EE" stroke-width="1.6" />
+  <image x="437" y="431" width="54" height="54" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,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" clip-path="url(#avatar-crop)" />
+  <text x="43" y="516" font-size="12" fill="#22D3EE" font-weight="690" font-family="ui-monospace, Consolas, monospace">DEVELOPER PORTRAIT</text>
+  <text x="572" y="99" font-size="14" fill="#22D3EE" font-weight="740" font-family="ui-monospace, Consolas, monospace">DEVELOPER / IDENTITY PROFILE</text>
+  <text x="572" y="150" font-size="43" fill="#F0F6FC" font-weight="820" font-family="system-ui, Helvetica, sans-serif">Brajesh Kumar</text>
+  <text x="575" y="178" font-size="17" fill="#58A6FF" font-weight="650" font-family="ui-monospace, Consolas, monospace">@brajesh31-dev</text>
+  <text x="575" y="205" font-size="17" fill="#F0F6FC" font-weight="640" font-family="system-ui, Helvetica, sans-serif">Software Engineer | AI &amp; Full-Stack Products</text>
+  <path d="M572 222H1150" fill="none" stroke="#30363D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="574" y="247.0" font-size="12" fill="#8B949E" font-weight="690" font-family="ui-monospace, Consolas, monospace">IDENTITY</text>
+  <path d="M685 244.0H716" fill="none" stroke="#30363D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4" />
+  <text x="728" y="247.0" font-size="13" fill="#F0F6FC" font-weight="500" font-family="ui-monospace, Consolas, monospace">Engineer · Creator · Problem Solver</text>
+  <text x="574" y="270.5" font-size="12" fill="#8B949E" font-weight="690" font-family="ui-monospace, Consolas, monospace">FOCUS</text>
+  <path d="M685 267.5H716" fill="none" stroke="#30363D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4" />
+  <text x="728" y="270.5" font-size="13" fill="#F0F6FC" font-weight="500" font-family="ui-monospace, Consolas, monospace">AI/ML · Full-Stack · Platform Engineering</text>
+  <text x="574" y="294.0" font-size="12" fill="#8B949E" font-weight="690" font-family="ui-monospace, Consolas, monospace">SPECIALIZATION</text>
+  <path d="M685 291.0H716" fill="none" stroke="#30363D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4" />
+  <text x="728" y="294.0" font-size="13" fill="#F0F6FC" font-weight="500" font-family="ui-monospace, Consolas, monospace">LLMs · AI Agents · RAG · Developer Tools</text>
+  <text x="574" y="317.5" font-size="12" fill="#8B949E" font-weight="690" font-family="ui-monospace, Consolas, monospace">ENGINEERING</text>
+  <path d="M685 314.5H716" fill="none" stroke="#30363D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4" />
+  <text x="728" y="317.5" font-size="13" fill="#F0F6FC" font-weight="500" font-family="ui-monospace, Consolas, monospace">DevOps · Infrastructure · Automation</text>
+  <text x="574" y="341.0" font-size="12" fill="#8B949E" font-weight="690" font-family="ui-monospace, Consolas, monospace">DEVELOPMENT</text>
+  <path d="M685 338.0H716" fill="none" stroke="#30363D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4" />
+  <text x="728" y="341.0" font-size="13" fill="#F0F6FC" font-weight="500" font-family="ui-monospace, Consolas, monospace">Open Source · Libraries · Software Products</text>
+  <text x="574" y="364.5" font-size="12" fill="#8B949E" font-weight="690" font-family="ui-monospace, Consolas, monospace">LANGUAGES</text>
+  <path d="M685 361.5H716" fill="none" stroke="#30363D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4" />
+  <text x="728" y="364.5" font-size="13" fill="#F0F6FC" font-weight="500" font-family="ui-monospace, Consolas, monospace">JavaScript · Python · HTML · PowerShell · TypeScript</text>
+  <text x="574" y="388.0" font-size="12" fill="#8B949E" font-weight="690" font-family="ui-monospace, Consolas, monospace">INTERESTS</text>
+  <path d="M685 385.0H716" fill="none" stroke="#30363D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4" />
+  <text x="728" y="388.0" font-size="13" fill="#F0F6FC" font-weight="500" font-family="ui-monospace, Consolas, monospace">Research · Innovation · Emerging Technology</text>
+  <text x="574" y="411.5" font-size="12" fill="#8B949E" font-weight="690" font-family="ui-monospace, Consolas, monospace">COMMUNITY</text>
+  <path d="M685 408.5H716" fill="none" stroke="#30363D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4" />
+  <text x="728" y="411.5" font-size="13" fill="#F0F6FC" font-weight="500" font-family="ui-monospace, Consolas, monospace">Hackathons · Developer Communities</text>
+  <text x="574" y="435.0" font-size="12" fill="#8B949E" font-weight="690" font-family="ui-monospace, Consolas, monospace">MINDSET</text>
+  <path d="M685 432.0H716" fill="none" stroke="#30363D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4" />
+  <text x="728" y="435.0" font-size="13" fill="#F0F6FC" font-weight="500" font-family="ui-monospace, Consolas, monospace">Curiosity · Creativity · Continuous Learning</text>
+  <text x="574" y="458.5" font-size="12" fill="#8B949E" font-weight="690" font-family="ui-monospace, Consolas, monospace">STATUS</text>
+  <path d="M685 455.5H716" fill="none" stroke="#30363D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4" />
+  <text x="728" y="458.5" font-size="13" fill="#F0F6FC" font-weight="500" font-family="ui-monospace, Consolas, monospace">Building · Learning · Shipping</text>
+  <text x="574" y="482.0" font-size="12" fill="#8B949E" font-weight="690" font-family="ui-monospace, Consolas, monospace">GITHUB SINCE</text>
+  <path d="M685 479.0H716" fill="none" stroke="#30363D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4" />
+  <text x="728" y="482.0" font-size="13" fill="#F0F6FC" font-weight="500" font-family="ui-monospace, Consolas, monospace">2025-01-27</text>
+  <text x="574" y="505.5" font-size="12" fill="#8B949E" font-weight="690" font-family="ui-monospace, Consolas, monospace">CONTACT</text>
+  <path d="M685 502.5H716" fill="none" stroke="#30363D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4" />
+  <text x="728" y="505.5" font-size="13" fill="#F0F6FC" font-weight="500" font-family="ui-monospace, Consolas, monospace">brajesh31.com</text>
+  <rect x="25" y="547" width="220" height="53" rx="11" fill="#0F141B" stroke="#30363D" />
+  <text x="37" y="568" font-size="10.5" fill="#8B949E" font-weight="680" font-family="ui-monospace, Consolas, monospace">PUBLIC REPOSITORIES</text>
+  <text x="37" y="589" font-size="17" fill="#22D3EE" font-weight="760" font-family="ui-monospace, Consolas, monospace">13</text>
+  <rect x="256" y="547" width="220" height="53" rx="11" fill="#0F141B" stroke="#30363D" />
+  <text x="268" y="568" font-size="10.5" fill="#8B949E" font-weight="680" font-family="ui-monospace, Consolas, monospace">CONTRIBUTIONS</text>
+  <text x="268" y="589" font-size="17" fill="#22D3EE" font-weight="760" font-family="ui-monospace, Consolas, monospace">1,587</text>
+  <rect x="487" y="547" width="220" height="53" rx="11" fill="#0F141B" stroke="#30363D" />
+  <text x="499" y="568" font-size="10.5" fill="#8B949E" font-weight="680" font-family="ui-monospace, Consolas, monospace">TOTAL STARS</text>
+  <text x="499" y="589" font-size="17" fill="#22D3EE" font-weight="760" font-family="ui-monospace, Consolas, monospace">0</text>
+  <rect x="718" y="547" width="220" height="53" rx="11" fill="#0F141B" stroke="#30363D" />
+  <text x="730" y="568" font-size="10.5" fill="#8B949E" font-weight="680" font-family="ui-monospace, Consolas, monospace">FOLLOWERS</text>
+  <text x="730" y="589" font-size="17" fill="#22D3EE" font-weight="760" font-family="ui-monospace, Consolas, monospace">1</text>
+  <rect x="949" y="547" width="220" height="53" rx="11" fill="#0F141B" stroke="#30363D" />
+  <text x="961" y="568" font-size="10.5" fill="#8B949E" font-weight="680" font-family="ui-monospace, Consolas, monospace">ACTIVE DAYS</text>
+  <text x="961" y="589" font-size="17" fill="#22D3EE" font-weight="760" font-family="ui-monospace, Consolas, monospace">Unavailable</text>
+  <circle cx="612" cy="621" r="3" fill="#22D3EE" stroke="none" class="glow" style="--delay:0.0s" />
+  <text x="622" y="626" font-size="11" fill="#22D3EE" font-weight="740" font-family="ui-monospace, Consolas, monospace">THINK</text>
+  <circle cx="752" cy="621" r="3" fill="#58A6FF" stroke="none" class="glow" style="--delay:0.45s" />
+  <text x="762" y="626" font-size="11" fill="#58A6FF" font-weight="740" font-family="ui-monospace, Consolas, monospace">BUILD</text>
+  <circle cx="892" cy="621" r="3" fill="#BC8CFF" stroke="none" class="glow" style="--delay:0.9s" />
+  <text x="902" y="626" font-size="11" fill="#BC8CFF" font-weight="740" font-family="ui-monospace, Consolas, monospace">INNOVATE</text>
+  <circle cx="1032" cy="621" r="3" fill="#56D364" stroke="none" class="glow" style="--delay:1.35s" />
+  <text x="1042" y="626" font-size="11" fill="#56D364" font-weight="740" font-family="ui-monospace, Consolas, monospace">SHIP</text>
+  <text x="27" y="625" font-size="11" fill="#22D3EE" font-weight="700" font-family="ui-monospace, Consolas, monospace">IDENTITY CORE / BRAJESH31-DEV</text>
+  <text x="27" y="643" font-size="10" fill="#8B949E" font-weight="500" font-family="ui-monospace, Consolas, monospace">CONTRIBUTIONS · TRAILING 365 DAYS</text>
+  <text x="1171" y="643" font-size="10" fill="#8B949E" font-weight="500" font-family="ui-monospace, Consolas, monospace" text-anchor="end">brajesh31.com</text>
+</svg>
