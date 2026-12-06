@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 50" role="img" aria-labelledby="title desc"><title id="title">Section divider</title><desc id="desc">Animated section divider</desc><defs><radialGradient id="halo"><stop stop-color="#2864aa" stop-opacity=".36"/><stop offset="1" stop-color="#2864aa" stop-opacity="0"/></radialGradient></defs><style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 50" role="img" aria-labelledby="title desc"><title id="title">Section divider</title><desc id="desc">Animated section divider</desc><defs><radialGradient id="surface"><stop stop-color="#edf3fa"/><stop offset="1" stop-color="#f6f9fe"/></radialGradient><radialGradient id="halo"><stop stop-color="#2864aa" stop-opacity=".38"/><stop offset="1" stop-color="#2864aa" stop-opacity="0"/></radialGradient><radialGradient id="sunlight"><stop stop-color="#a3660c" stop-opacity=".85"/><stop offset="1" stop-color="#a3660c" stop-opacity="0"/></radialGradient></defs><style>
         .spin{transform-origin:var(--origin);animation:spin var(--duration) linear infinite}
-        .signal{animation:travel var(--duration) linear infinite;offset-rotate:0deg}
+        .signal{offset-distance:var(--rest,50%);animation:travel var(--duration) linear infinite}
+        .vanish{animation-name:travel,visibility-cycle}
         .pulse{animation:pulse var(--duration,4s) ease-in-out infinite alternate}
-        .drift{animation:drift var(--duration,18s) ease-in-out infinite alternate}
         @keyframes spin{to{transform:rotate(360deg)}}
         @keyframes travel{from{offset-distance:0%}to{offset-distance:100%}}
-        @keyframes pulse{from{opacity:.35}to{opacity:1}}
-        @keyframes drift{to{transform:translate(var(--dx),var(--dy))}}
-        @media(prefers-reduced-motion:reduce){.spin,.signal,.pulse,.drift{animation:none}.signal{offset-distance:var(--rest,50%)}}
-        </style><g font-family="system-ui,sans-serif"><rect x="1" y="1" width="998" height="48" rx="19" fill="#f8faff" stroke="#2864aa" stroke-opacity=".56"/><path d="M24 21V29M56 21V29M88 21V29M120 21V29M152 21V29M184 21V29M216 21V29M248 21V29M280 21V29M312 21V29M344 21V29M376 21V29M408 21V29M440 21V29M472 21V29M504 21V29M536 21V29M568 21V29M600 21V29M632 21V29M664 21V29M696 21V29M728 21V29M760 21V29M792 21V29M824 21V29M856 21V29M888 21V29M920 21V29M952 21V29M984 21V29M22 24H978" fill="none" stroke="#2864aa" opacity=".10"/><path d="M18 25H417L442 13H558L583 25H982" fill="none" stroke="#2864aa" stroke-width="2" opacity=".55"/><circle class="signal" r="4" fill="#2864aa" style="offset-path:path('M18 25H417L442 13H558L583 25H982');--duration:9s;animation-delay:0s"/><circle class="signal" r="4" fill="#2864aa" style="offset-path:path('M18 25H417L442 13H558L583 25H982');--duration:9s;animation-delay:-4.5s"/></g></svg>
+        @keyframes visibility-cycle{0%,100%{opacity:0}9%,91%{opacity:1}}
+        @keyframes pulse{from{opacity:.32}to{opacity:.9}}
+        @media(prefers-reduced-motion:reduce){.spin,.signal,.pulse{animation:none}}
+        </style><g font-family="system-ui,sans-serif"><rect width="1000" height="50" rx="15" fill="url(#surface)"/><path d="M18 25H417L442 13H558L583 25H982" fill="none" stroke="#2864aa" stroke-width="2" opacity=".55"/><g class="signal vanish" style="offset-path:path('M18 25H417L442 13H558L583 25H982');--duration:9s;animation-delay:0s;--rest:50%;offset-rotate:0deg"><circle cx="0.0" cy="0.0" r="4.0" fill="#2864aa" stroke="none" /></g><g class="signal vanish" style="offset-path:path('M18 25H417L442 13H558L583 25H982');--duration:9s;animation-delay:-4.5s;--rest:50%;offset-rotate:0deg"><circle cx="0.0" cy="0.0" r="4.0" fill="#2864aa" stroke="none" /></g></g></svg>
