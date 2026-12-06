@@ -5,8 +5,13 @@ on:
     branches: [main]
     paths:
       - "world/**"
+      - "profile-system/data/public/flagship-projects.json"
       - ".github/workflows/deploy-developer-universe.yml"
   workflow_dispatch:
+  workflow_run:
+    workflows: ["Update profile header"]
+    types: [completed]
+    branches: [main]
 
 permissions:
   contents: read
@@ -19,6 +24,7 @@ concurrency:
 
 jobs:
   build:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     environment:
@@ -27,22 +33,42 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Check whether the project dataset changed
+        id: changes
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          if [[ "$EVENT" == workflow_run ]] &&
+             curl -fsS --max-time 12 -H 'Cache-Control: no-cache' 'https://brajesh31-dev.github.io/brajesh31-dev/data/flagship-projects.json' -o "$RUNNER_TEMP/deployed-flagship.json" &&
+             python3 -c 'import json,sys; sys.exit(json.load(open(sys.argv[1], encoding="utf-8")) != json.load(open(sys.argv[2], encoding="utf-8")))' "$RUNNER_TEMP/deployed-flagship.json" profile-system/data/public/flagship-projects.json; then
+            echo 'publish=false' >> "$GITHUB_OUTPUT"
+          else
+            echo 'publish=true' >> "$GITHUB_OUTPUT"
+          fi
       - name: Setup Node
+        if: steps.changes.outputs.publish == 'true'
         uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
           cache-dependency-path: world/package-lock.json
       - name: Install dependencies
+        if: steps.changes.outputs.publish == 'true'
         working-directory: world
         run: npm ci
       - name: Build
+        if: steps.changes.outputs.publish == 'true'
         working-directory: world
         run: npm run build
       - name: Upload Pages artifact
+        if: steps.changes.outputs.publish == 'true'
         uses: actions/upload-pages-artifact@v3
         with:
           path: world/dist
       - name: Deploy to GitHub Pages
+        if: steps.changes.outputs.publish == 'true'
         id: deployment
         uses: actions/deploy-pages@v4
