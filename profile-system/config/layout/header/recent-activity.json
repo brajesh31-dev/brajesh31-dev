@@ -7,5 +7,9 @@
     "TypeScript": "cyan",
     "HTML": "orange",
     "CSS": "purple"
-  }
+  },
+  "canvas": [
+    380,
+    145
+  ]
 }
