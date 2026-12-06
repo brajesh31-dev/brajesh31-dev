@@ -7146,6 +7146,1024 @@
       ],
       "external_runtime_dependencies": [],
       "status": "implemented"
+    },
+    {
+      "id": "github-insights-overview-dark",
+      "name": "GitHub Overview",
+      "path": "generated/github-insights/overview/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E10",
+      "subsection": "github-insights-overview",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 520,
+        "height": 392
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-rhythm-dark",
+      "name": "Contribution Rhythm",
+      "path": "generated/github-insights/rhythm/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E10",
+      "subsection": "github-insights-rhythm",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 520,
+        "height": 392
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-summary-dark",
+      "name": "GitHub Summary Stats",
+      "path": "generated/github-insights/summary/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E10",
+      "subsection": "github-insights-summary",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 520,
+        "height": 390
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-productive-time-dark",
+      "name": "Productive Time",
+      "path": "generated/github-insights/productive-time/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E10",
+      "subsection": "github-insights-productive-time",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 520,
+        "height": 390
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-breakdown-dark",
+      "name": "Contribution Breakdown",
+      "path": "generated/github-insights/breakdown/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E10",
+      "subsection": "github-insights-breakdown",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 520,
+        "height": 390
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-monthly-dark",
+      "name": "Monthly Activity Comparison",
+      "path": "generated/github-insights/monthly/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E10",
+      "subsection": "github-insights-monthly",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 520,
+        "height": 390
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-chronicle-dark",
+      "name": "Contribution Activity",
+      "path": "generated/github-insights/chronicle/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E10",
+      "subsection": "github-insights-chronicle",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 1040,
+        "height": 350
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-contribution-dna-dark",
+      "name": "Contribution DNA",
+      "path": "generated/github-insights/contribution-dna/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E10",
+      "subsection": "github-insights-contribution-dna",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 520,
+        "height": 390
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-fingerprint-dark",
+      "name": "GitHub Activity Fingerprint",
+      "path": "generated/github-insights/fingerprint/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E10",
+      "subsection": "github-insights-fingerprint",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 520,
+        "height": 390
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-pulse-dark",
+      "name": "Engineering Pulse",
+      "path": "generated/github-insights/pulse/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E10",
+      "subsection": "github-insights-pulse",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 1040,
+        "height": 416
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-growth-dark",
+      "name": "Repository Growth",
+      "path": "generated/github-insights/growth/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E10",
+      "subsection": "github-insights-growth",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 520,
+        "height": 412
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-freshness-dark",
+      "name": "Repository Activity Monitor",
+      "path": "generated/github-insights/freshness/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E10",
+      "subsection": "github-insights-freshness",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 520,
+        "height": 412
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-engineering-health-dark",
+      "name": "Repository Engineering Health",
+      "path": "generated/github-insights/engineering-health/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E10",
+      "subsection": "github-insights-engineering-health",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 1040,
+        "height": 504
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-open-source-dark",
+      "name": "Open Source Contributions",
+      "path": "generated/github-insights/open-source/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E10",
+      "subsection": "github-insights-open-source",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 1040,
+        "height": 390
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-release-timeline-dark",
+      "name": "Release Timeline",
+      "path": "generated/github-insights/release-timeline/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E10",
+      "subsection": "github-insights-release-timeline",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 1040,
+        "height": 375
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-packages-dark",
+      "name": "Package Intelligence",
+      "path": "generated/github-insights/packages/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E10",
+      "subsection": "github-insights-packages",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 1040,
+        "height": 405
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-workflows-dark",
+      "name": "Workflow Operations",
+      "path": "generated/github-insights/workflows/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E10",
+      "subsection": "github-insights-workflows",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 1040,
+        "height": 350
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-milestones-dark",
+      "name": "Developer Milestone Tracker",
+      "path": "generated/github-insights/milestones/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E10",
+      "subsection": "github-insights-milestones",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 1040,
+        "height": 542
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-impact-dark",
+      "name": "Developer Impact Dashboard",
+      "path": "generated/github-insights/impact/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E10",
+      "subsection": "github-insights-impact",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 1040,
+        "height": 365
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-divider-dark",
+      "name": "Animated divider",
+      "path": "generated/github-insights/divider/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E10",
+      "subsection": "github-insights-divider",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 1040,
+        "height": 28
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-awesome-fallback-dark",
+      "name": "Developer Statistics",
+      "path": "generated/github-insights/awesome-fallback/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E10",
+      "subsection": "github-insights-awesome-fallback",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 624,
+        "height": 320
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-overview-light",
+      "name": "GitHub Overview",
+      "path": "generated/github-insights/overview/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E10",
+      "subsection": "github-insights-overview",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 520,
+        "height": 392
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-rhythm-light",
+      "name": "Contribution Rhythm",
+      "path": "generated/github-insights/rhythm/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E10",
+      "subsection": "github-insights-rhythm",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 520,
+        "height": 392
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-summary-light",
+      "name": "GitHub Summary Stats",
+      "path": "generated/github-insights/summary/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E10",
+      "subsection": "github-insights-summary",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 520,
+        "height": 390
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-productive-time-light",
+      "name": "Productive Time",
+      "path": "generated/github-insights/productive-time/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E10",
+      "subsection": "github-insights-productive-time",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 520,
+        "height": 390
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-breakdown-light",
+      "name": "Contribution Breakdown",
+      "path": "generated/github-insights/breakdown/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E10",
+      "subsection": "github-insights-breakdown",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 520,
+        "height": 390
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-monthly-light",
+      "name": "Monthly Activity Comparison",
+      "path": "generated/github-insights/monthly/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E10",
+      "subsection": "github-insights-monthly",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 520,
+        "height": 390
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-chronicle-light",
+      "name": "Contribution Activity",
+      "path": "generated/github-insights/chronicle/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E10",
+      "subsection": "github-insights-chronicle",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 1040,
+        "height": 350
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-contribution-dna-light",
+      "name": "Contribution DNA",
+      "path": "generated/github-insights/contribution-dna/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E10",
+      "subsection": "github-insights-contribution-dna",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 520,
+        "height": 390
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-fingerprint-light",
+      "name": "GitHub Activity Fingerprint",
+      "path": "generated/github-insights/fingerprint/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E10",
+      "subsection": "github-insights-fingerprint",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 520,
+        "height": 390
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-pulse-light",
+      "name": "Engineering Pulse",
+      "path": "generated/github-insights/pulse/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E10",
+      "subsection": "github-insights-pulse",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 1040,
+        "height": 416
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-growth-light",
+      "name": "Repository Growth",
+      "path": "generated/github-insights/growth/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E10",
+      "subsection": "github-insights-growth",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 520,
+        "height": 412
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-freshness-light",
+      "name": "Repository Activity Monitor",
+      "path": "generated/github-insights/freshness/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E10",
+      "subsection": "github-insights-freshness",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 520,
+        "height": 412
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-engineering-health-light",
+      "name": "Repository Engineering Health",
+      "path": "generated/github-insights/engineering-health/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E10",
+      "subsection": "github-insights-engineering-health",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 1040,
+        "height": 504
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-open-source-light",
+      "name": "Open Source Contributions",
+      "path": "generated/github-insights/open-source/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E10",
+      "subsection": "github-insights-open-source",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 1040,
+        "height": 390
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-release-timeline-light",
+      "name": "Release Timeline",
+      "path": "generated/github-insights/release-timeline/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E10",
+      "subsection": "github-insights-release-timeline",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 1040,
+        "height": 375
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-packages-light",
+      "name": "Package Intelligence",
+      "path": "generated/github-insights/packages/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E10",
+      "subsection": "github-insights-packages",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 1040,
+        "height": 405
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-workflows-light",
+      "name": "Workflow Operations",
+      "path": "generated/github-insights/workflows/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E10",
+      "subsection": "github-insights-workflows",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 1040,
+        "height": 350
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-milestones-light",
+      "name": "Developer Milestone Tracker",
+      "path": "generated/github-insights/milestones/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E10",
+      "subsection": "github-insights-milestones",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 1040,
+        "height": 542
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-impact-light",
+      "name": "Developer Impact Dashboard",
+      "path": "generated/github-insights/impact/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E10",
+      "subsection": "github-insights-impact",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 1040,
+        "height": 365
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-divider-light",
+      "name": "Animated divider",
+      "path": "generated/github-insights/divider/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E10",
+      "subsection": "github-insights-divider",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 1040,
+        "height": 28
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-awesome-fallback-light",
+      "name": "Developer Statistics",
+      "path": "generated/github-insights/awesome-fallback/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E10",
+      "subsection": "github-insights-awesome-fallback",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 624,
+        "height": 320
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
     }
   ]
 }
