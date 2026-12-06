@@ -199,7 +199,8 @@ def ambassador(g,t,tone):
 
 
 def ar_core(g,t,tone):
-    moving=node(g,"g",class_="float",transform="translate(-18 -108)")
+    mount=node(g,"g",transform="translate(-18 -108)")
+    moving=node(mount,"g",class_="float")
     device=panel(moving,-10,4,47,86,t,tone,"AR STUDIO","none")
     prism(device,17,-19,41,19,18,16,tone,"glass")
     line(device,"M14 77H33",tone,1.2)
@@ -289,10 +290,10 @@ def tile(project,t,position):
     line(root,"M36 19h27",tone,1)
     scene(root,project,t,"translate(123 154) scale(1.25)")
     circle(root,123,218,3.6,tone,class_="glow")
-    lines=wrap(name,width=29,break_on_hyphens=False)
+    lines=wrap(name,width=26,break_on_hyphens=False)
     for n,text in enumerate(lines):
-        label(root,text,123,235+n*12,11.9,t["primary"],750,SANS,text_anchor="middle")
-    label(root,project["category"].upper(),123,272,7.5,tone,650,text_anchor="middle")
+        label(root,text,123,235+n*13,14,t["primary"],750,SANS,text_anchor="middle")
+    label(root,project["category"].upper(),123,272,8.7,tone,650,text_anchor="middle")
     return serialize(root)
 
 
@@ -305,7 +306,7 @@ def technical(project,t):
     grid(root,12,41,596,259,t["border"])
     label(root,f'TECHNICAL VIEW / {project["order"]:02}',19,28,13,tone,760)
     label(root,project["category"].upper(),601,28,10,t["muted"],650,text_anchor="end")
-    scene(root,project,t,"translate(310 238) scale(2.05)")
+    scene(root,project,t,"translate(310 221) scale(1.77)")
     line(root,"M21 302H599",t["border"])
     terms=TECHNICAL[project["illustration"]]
     for i,term in enumerate(terms):
