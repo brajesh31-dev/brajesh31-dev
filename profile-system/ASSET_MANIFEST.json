@@ -6191,12 +6191,13 @@
       "generator": "generators/sections/project_universe/generate.py",
       "configuration": [
         "config/layout/project-universe/limits.json",
-        "config/themes/dark.json"
+        "config/themes/dark.json",
+        "config/layout/project-universe/linguist-colors.json"
       ],
       "format": "svg",
       "dimensions": {
         "width": 1000,
-        "height": 610
+        "height": 405
       },
       "animation": [
         "CSS"
@@ -6219,12 +6220,13 @@
       "generator": "generators/sections/project_universe/generate.py",
       "configuration": [
         "config/layout/project-universe/limits.json",
-        "config/themes/dark.json"
+        "config/themes/dark.json",
+        "config/layout/project-universe/linguist-colors.json"
       ],
       "format": "svg",
       "dimensions": {
         "width": 1000,
-        "height": 480
+        "height": 360
       },
       "animation": [
         "CSS"
@@ -6247,12 +6249,13 @@
       "generator": "generators/sections/project_universe/generate.py",
       "configuration": [
         "config/layout/project-universe/limits.json",
-        "config/themes/dark.json"
+        "config/themes/dark.json",
+        "config/layout/project-universe/linguist-colors.json"
       ],
       "format": "svg",
       "dimensions": {
         "width": 1000,
-        "height": 807
+        "height": 440
       },
       "animation": [
         "CSS"
@@ -6275,12 +6278,13 @@
       "generator": "generators/sections/project_universe/generate.py",
       "configuration": [
         "config/layout/project-universe/limits.json",
-        "config/themes/dark.json"
+        "config/themes/dark.json",
+        "config/layout/project-universe/linguist-colors.json"
       ],
       "format": "svg",
       "dimensions": {
         "width": 1000,
-        "height": 688
+        "height": 961
       },
       "animation": [
         "CSS"
@@ -6303,12 +6307,13 @@
       "generator": "generators/sections/project_universe/generate.py",
       "configuration": [
         "config/layout/project-universe/limits.json",
-        "config/themes/dark.json"
+        "config/themes/dark.json",
+        "config/layout/project-universe/linguist-colors.json"
       ],
       "format": "svg",
       "dimensions": {
         "width": 1000,
-        "height": 711
+        "height": 508
       },
       "animation": [
         "CSS"
@@ -6331,12 +6336,13 @@
       "generator": "generators/sections/project_universe/generate.py",
       "configuration": [
         "config/layout/project-universe/limits.json",
-        "config/themes/dark.json"
+        "config/themes/dark.json",
+        "config/layout/project-universe/linguist-colors.json"
       ],
       "format": "svg",
       "dimensions": {
         "width": 1000,
-        "height": 640
+        "height": 535
       },
       "animation": [
         "CSS"
@@ -6359,7 +6365,8 @@
       "generator": "generators/sections/project_universe/generate.py",
       "configuration": [
         "config/layout/project-universe/limits.json",
-        "config/themes/dark.json"
+        "config/themes/dark.json",
+        "config/layout/project-universe/linguist-colors.json"
       ],
       "format": "svg",
       "dimensions": {
@@ -6387,12 +6394,13 @@
       "generator": "generators/sections/project_universe/generate.py",
       "configuration": [
         "config/layout/project-universe/limits.json",
-        "config/themes/light.json"
+        "config/themes/light.json",
+        "config/layout/project-universe/linguist-colors.json"
       ],
       "format": "svg",
       "dimensions": {
         "width": 1000,
-        "height": 610
+        "height": 405
       },
       "animation": [
         "CSS"
@@ -6415,12 +6423,13 @@
       "generator": "generators/sections/project_universe/generate.py",
       "configuration": [
         "config/layout/project-universe/limits.json",
-        "config/themes/light.json"
+        "config/themes/light.json",
+        "config/layout/project-universe/linguist-colors.json"
       ],
       "format": "svg",
       "dimensions": {
         "width": 1000,
-        "height": 480
+        "height": 360
       },
       "animation": [
         "CSS"
@@ -6443,12 +6452,13 @@
       "generator": "generators/sections/project_universe/generate.py",
       "configuration": [
         "config/layout/project-universe/limits.json",
-        "config/themes/light.json"
+        "config/themes/light.json",
+        "config/layout/project-universe/linguist-colors.json"
       ],
       "format": "svg",
       "dimensions": {
         "width": 1000,
-        "height": 807
+        "height": 440
       },
       "animation": [
         "CSS"
@@ -6471,12 +6481,13 @@
       "generator": "generators/sections/project_universe/generate.py",
       "configuration": [
         "config/layout/project-universe/limits.json",
-        "config/themes/light.json"
+        "config/themes/light.json",
+        "config/layout/project-universe/linguist-colors.json"
       ],
       "format": "svg",
       "dimensions": {
         "width": 1000,
-        "height": 688
+        "height": 961
       },
       "animation": [
         "CSS"
@@ -6499,12 +6510,13 @@
       "generator": "generators/sections/project_universe/generate.py",
       "configuration": [
         "config/layout/project-universe/limits.json",
-        "config/themes/light.json"
+        "config/themes/light.json",
+        "config/layout/project-universe/linguist-colors.json"
       ],
       "format": "svg",
       "dimensions": {
         "width": 1000,
-        "height": 711
+        "height": 508
       },
       "animation": [
         "CSS"
@@ -6527,12 +6539,13 @@
       "generator": "generators/sections/project_universe/generate.py",
       "configuration": [
         "config/layout/project-universe/limits.json",
-        "config/themes/light.json"
+        "config/themes/light.json",
+        "config/layout/project-universe/linguist-colors.json"
       ],
       "format": "svg",
       "dimensions": {
         "width": 1000,
-        "height": 640
+        "height": 535
       },
       "animation": [
         "CSS"
@@ -6555,7 +6568,8 @@
       "generator": "generators/sections/project_universe/generate.py",
       "configuration": [
         "config/layout/project-universe/limits.json",
-        "config/themes/light.json"
+        "config/themes/light.json",
+        "config/layout/project-universe/linguist-colors.json"
       ],
       "format": "svg",
       "dimensions": {
