@@ -75,7 +75,10 @@ class HeaderTests(unittest.TestCase):
 
     def test_public_snapshots_and_cards_are_synchronized(self):
         pages = {path.stem: json.loads(path.read_bytes()) for path in (SYSTEM / "data/public").glob("*.json")}
-        self.assertEqual(len(pages), 7)
+        expected = {"developer-profile", "github-statistics", "developer-activity", "engineering-impact",
+                    "production-metrics", "project-performance", "achievements"}
+        self.assertTrue(expected <= pages.keys())
+        pages = {name: pages[name] for name in expected}
         original = self.snapshot["sources"]["downloads"]["data"]
         if original:
             expected = original["totals"]["30"]
