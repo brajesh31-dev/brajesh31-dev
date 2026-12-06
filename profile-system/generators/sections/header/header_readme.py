@@ -97,9 +97,9 @@ def render_header(config, snapshot, presentation, metrics, dashboards):
             badge = "https://wakatime.com/badge/user/" + config["waka"]["account"] + ".svg"
             sections.append(center([link(waka_url, external_badge(badge, "Official WakaTime accumulated coding duration"))]))
     sections.append(divider("circuit"))
-    for key, _, title, _ in config["dashboards"]["dashboards"]:
+    for key, _, _, _ in config["dashboards"]["dashboards"]:
         sections.append(center([picture(f"dashboards/{key}", "dashboard.svg",
-                                        dashboard_description(title, identity, dashboards[key]), compact=True)]))
+                                        dashboard_description(identity, dashboards[key]), compact=True)]))
 
     sections.extend((divider("pulse"), "## Recently Updated Projects"))
     recent = presentation["recent"][:config["recent"]["limit"]]
