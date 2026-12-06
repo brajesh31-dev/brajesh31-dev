@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://www.gitskins.com/api/readme-reference/hero?username=brajesh31-dev&amp;theme=github-dark&amp;role=Software%20Engineer%20%7C%20AI%20%26%20Full-Stack%20Products&amp;v=readme-reference-2" width="100%" alt="Brajesh Kumar profile banner" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/hero-banner/dark/hero.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/hero-banner/light/hero.svg" />
+  <img src="./profile-system/generated/header/hero-banner/dark/hero.svg" width="100%" alt="Brajesh Kumar — Software Engineer | AI &amp; Full-Stack Products" />
+</picture>
 
 </div>
 
