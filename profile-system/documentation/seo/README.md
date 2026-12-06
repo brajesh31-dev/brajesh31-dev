@@ -10,3 +10,9 @@ These documents expose the text and measurement scope behind the [graphical GitH
 - [Project performance](project-performance.md)
 - [Achievements](achievements.md)
 - [Data sources and limitations](data-sources.md)
+
+- [Latest created repositories](latest-repositories.md)
+- [Contribution activity](contribution-activity.md)
+- [Developer Passport](developer-passport.md)
+- [Engineering philosophy](engineering-philosophy.md)
+- [Profile views](profile-views.md)
