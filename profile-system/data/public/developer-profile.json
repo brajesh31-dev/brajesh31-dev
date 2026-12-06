@@ -91,24 +91,48 @@
       "url": "https://wakatime.com/@d55f1647-8848-4cc5-accd-7347e1a3d7b8"
     }
   ],
+  "avatarUrl": "https://avatars.githubusercontent.com/u/196661072?v=4",
+  "languages": [
+    {
+      "name": "JavaScript",
+      "repositories": 6
+    },
+    {
+      "name": "Python",
+      "repositories": 4
+    },
+    {
+      "name": "HTML",
+      "repositories": 1
+    },
+    {
+      "name": "PowerShell",
+      "repositories": 1
+    },
+    {
+      "name": "TypeScript",
+      "repositories": 1
+    }
+  ],
+  "githubSince": "2025-01-27",
   "sourceStatus": {
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-06T17:19:37+00:00",
-      "lastSuccessfulAt": "2026-12-06T17:19:37+00:00",
+      "lastAttemptedAt": "2026-12-06T17:49:01+00:00",
+      "lastSuccessfulAt": "2026-12-06T17:49:01+00:00",
       "errorCategory": null
     },
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-06T17:19:37+00:00",
-      "lastSuccessfulAt": "2026-12-06T17:19:37+00:00",
+      "lastAttemptedAt": "2026-12-06T17:49:01+00:00",
+      "lastSuccessfulAt": "2026-12-06T17:49:01+00:00",
       "errorCategory": null
     },
     "graphql": {
       "source": "GitHub GraphQL",
-      "status": "current",
+      "status": "pending_setup",
       "lastAttemptedAt": "2026-12-06T17:19:37+00:00",
       "lastSuccessfulAt": "2026-12-06T17:19:37+00:00",
       "errorCategory": null
@@ -137,15 +161,15 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-06T17:19:37+00:00",
-      "lastSuccessfulAt": "2026-12-06T17:19:37+00:00",
+      "lastAttemptedAt": "2026-12-06T17:49:01+00:00",
+      "lastSuccessfulAt": "2026-12-06T17:49:01+00:00",
       "errorCategory": null
     },
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-06T17:19:37+00:00",
-      "lastSuccessfulAt": "2026-12-06T17:19:37+00:00",
+      "lastAttemptedAt": "2026-12-06T17:49:01+00:00",
+      "lastSuccessfulAt": "2026-12-06T17:49:01+00:00",
       "errorCategory": null
     },
     "achievements": {
