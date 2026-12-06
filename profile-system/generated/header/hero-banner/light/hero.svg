@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" fill="none" role="img" aria-labelledby="hero-title hero-description">
+  <title id="hero-title">Brajesh Kumar — Software Engineer | AI &amp; Full-Stack Products</title>
+  <desc id="hero-description">Profile banner with a glowing border and stars. The centered name is followed by the professional role.</desc>
+  <defs>
+    <radialGradient id="backdrop" cx="50%" cy="38%" r="80%">
+      <stop offset="0" stop-color="#fbfaff" />
+      <stop offset="0.42" stop-color="#eeebfa" />
+      <stop offset="1" stop-color="#e0dcf1" />
+    </radialGradient>
+    <linearGradient id="name" x1="350" x2="850" y1="0" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="repeat">
+      <stop offset="0" stop-color="#174a88" />
+      <stop offset="0.25" stop-color="#4e5268" />
+      <stop offset="0.5" stop-color="#126438" />
+      <stop offset="0.75" stop-color="#4e5268" />
+      <stop offset="1" stop-color="#174a88" />
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="500 0" dur="6s" repeatCount="indefinite" />
+    </linearGradient>
+    <linearGradient id="name-still" x1="350" x2="850" y1="0" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="repeat">
+      <stop offset="0" stop-color="#174a88" />
+      <stop offset="0.25" stop-color="#4e5268" />
+      <stop offset="0.5" stop-color="#126438" />
+      <stop offset="0.75" stop-color="#4e5268" />
+      <stop offset="1" stop-color="#174a88" />
+    </linearGradient>
+    <linearGradient id="border" x1="0" x2="600" y1="0" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="repeat">
+      <stop offset="0" stop-color="#174a88" />
+      <stop offset="0.5" stop-color="#4e5268" />
+      <stop offset="1" stop-color="#174a88" />
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="600 0" dur="5s" repeatCount="indefinite" />
+    </linearGradient>
+    <linearGradient id="border-still" x1="0" x2="600" y1="0" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="repeat">
+      <stop offset="0" stop-color="#174a88" />
+      <stop offset="0.5" stop-color="#4e5268" />
+      <stop offset="1" stop-color="#174a88" />
+    </linearGradient>
+    <filter id="crackle" x="-30%" y="-30%" width="160%" height="160%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.013" numOctaves="2" seed="2" result="field">
+        <animate attributeName="baseFrequency" dur="9s" values="0.012;0.021;0.012" calcMode="linear" repeatCount="indefinite" />
+        <animate attributeName="seed" dur="3s" values="2;9;4;11;2" calcMode="discrete" repeatCount="indefinite" />
+      </feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="field" scale="16" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+    <filter id="crackle-still" x="-30%" y="-30%" width="160%" height="160%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.013" numOctaves="2" seed="2" result="field" />
+      <feDisplacementMap in="SourceGraphic" in2="field" scale="16" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+    <filter id="edge-halo" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="halo" />
+      <feMerge>
+        <feMergeNode in="halo" />
+        <feMergeNode in="halo" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="title-halo" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="6" result="halo" />
+      <feMerge>
+        <feMergeNode in="halo" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>.spark-a { animation: spark 3s ease-in-out infinite 0s; }
+.spark-b { animation: spark 2.2s ease-in-out infinite 0.6s; }
+.spark-c { animation: spark 3.7s ease-in-out infinite 1.1s; }
+.bolt-a { animation: bolt 2.6s steps(1) infinite 0s; }
+.bolt-b { animation: bolt 3.4s steps(1) infinite 0.8s; }
+.corner { animation: corner 3.2s ease-in-out infinite 0s; }
+.float { animation: float 7s ease-in-out infinite 0s; }
+.dash { animation: dash 1.6s linear infinite 0s; }
+@keyframes spark { 0%,100% { opacity: 0.12; } 50% { opacity: 1; } }
+@keyframes bolt { 0%,7%,12%,100% { opacity: 0.28; } 9%,55% { opacity: 0.06; } 60%,70% { opacity: 0.4; } }
+@keyframes corner { 0%,100% { opacity: 0.45; } 50% { opacity: 1; } }
+@keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+@keyframes dash { 100% { stroke-dashoffset: -48; } }
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; }
+  [class^="spark"] { opacity: 0.55; }
+[class^="bolt"] { opacity: 0.28; }
+[class^="corner"] { opacity: 0.7; }
+  .name-paint { fill: url(#name-still); }
+  .border-paint { stroke: url(#border-still); }
+  .electric { filter: url(#crackle-still); }
+}</style>
+  </defs>
+  <rect width="1200" height="400" rx="30" fill="url(#backdrop)" />
+  <g fill="#465e8a">
+    <circle cx="90" cy="70" r="1.6" class="spark-a" />
+    <circle cx="300" cy="86" r="1.9" class="spark-b" />
+    <circle cx="560" cy="64" r="1.4" class="spark-c" />
+    <circle cx="840" cy="96" r="1.3" class="spark-a" />
+    <circle cx="1100" cy="78" r="1.7" class="spark-b" />
+    <circle cx="180" cy="312" r="1.5" class="spark-c" />
+    <circle cx="430" cy="332" r="1.3" class="spark-a" />
+    <circle cx="700" cy="320" r="1.7" class="spark-b" />
+    <circle cx="980" cy="316" r="1.4" class="spark-c" />
+    <circle cx="1132" cy="322" r="1.5" class="spark-a" />
+    <circle cx="60" cy="208" r="1.2" class="spark-b" />
+    <circle cx="1150" cy="190" r="1.5" class="spark-c" />
+    <circle cx="250" cy="180" r="1" class="spark-a" />
+    <circle cx="380" cy="58" r="1.1" class="spark-b" />
+    <circle cx="760" cy="56" r="1.2" class="spark-c" />
+    <circle cx="1040" cy="176" r="1.4" class="spark-a" />
+  </g>
+  <g stroke-width="2" filter="url(#edge-halo)" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="120,40 150,120 122,132 168,230 138,244 182,340" stroke="#174a88" class="bolt-a" />
+    <polyline points="1080,44 1052,118 1082,130 1040,224 1070,238 1028,336" stroke="#4e5268" class="bolt-b" />
+  </g>
+  <g filter="url(#edge-halo)">
+    <rect x="26" y="26" width="1148" height="348" rx="26" stroke-width="2.4" stroke="url(#border)" filter="url(#crackle)" class="border-paint electric" />
+  </g>
+  <g stroke="#126438" stroke-width="2.4" stroke-linecap="round" class="corner">
+    <polyline points="54,86 54,54 86,54" />
+    <polyline points="54,314 54,346 86,346" />
+    <polyline points="1146,86 1146,54 1114,54" />
+    <polyline points="1146,314 1146,346 1114,346" />
+  </g>
+  <g class="float" font-family="'Trebuchet MS', 'Segoe UI', Verdana, sans-serif">
+    <text x="600" y="150" text-anchor="middle" font-size="15" letter-spacing="7" opacity="0.9" fill="#126438">‹ BRAJESH31-DEV ›</text>
+    <text x="600" y="244" text-anchor="middle" font-size="96" letter-spacing="6" font-weight="800" fill="url(#name)" filter="url(#title-halo)" class="name-paint">Brajesh Kumar</text>
+    <line x1="372" x2="828" y1="270" y2="270" stroke-width="2.2" stroke-linecap="round" stroke="url(#border)" stroke-dasharray="14 10" class="border-paint dash" />
+    <text x="600" y="312" text-anchor="middle" font-size="18" letter-spacing="5" opacity="0.92" fill="#243958">Software Engineer | AI &amp; Full-Stack Products</text>
+  </g>
+</svg>
