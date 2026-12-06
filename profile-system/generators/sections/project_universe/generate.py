@@ -1,0 +1,183 @@
+"""Generate and validate the E07 public data, SVGs, and controlled README section."""
+import argparse
+import json
+from pathlib import Path
+import re
+import sys
+from tempfile import TemporaryDirectory
+
+SYSTEM = Path(__file__).resolve().parents[3]
+ROOT = SYSTEM.parent
+sys.path[:0] = [str(SYSTEM), str(SYSTEM / "generators/sections/header")]
+
+from generators.analytics.header_sources import SourceError
+from generators.analytics.project_universe import collect, selections
+from generators.core.svg.builder import load_config, write_asset
+from generators.components.portraits.avatar import refresh
+from generators.sections.project_universe import constellation, galaxy, launch, map, metro, solar
+from generators.sections.project_universe.canvas import Canvas, TITLES
+from header_readme import link, picture
+from validation.checks.validate_svg import validate_svg
+
+START = b"<!-- PROFILE-SYSTEM:PROJECT-UNIVERSE-E07:START -->"
+END = b"<!-- PROFILE-SYSTEM:PROJECT-UNIVERSE-E07:END -->"
+AFTER = b"<!-- PROFILE-SYSTEM:ENGINEERING-E05:END -->"
+FOLDER = "generated/project-universe"
+PUBLIC = "data/public/project-universe.json"
+DOC = "documentation/seo/project-universe.md"
+CONFIG = "config/layout/project-universe/limits.json"
+COMPONENTS = {"constellation": constellation, "launch": launch, "galaxy": galaxy,
+              "solar": solar, "metro": metro, "map": map, "divider": None}
+
+
+def encode(value):
+    return (json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False) + "\n").encode()
+
+
+def replace(document, section):
+    before, marker, after = document.partition(AFTER)
+    if not marker or document.count(AFTER) != 1:
+        raise ValueError("Missing unique E05 end marker")
+    eol = b"\r\n" if after.startswith(b"\r\n") else b"\n"
+    if START in document or END in document:
+        if (document.count(START) != 1 or document.count(END) != 1
+                or not after.lstrip().startswith(START) or END not in after.split(START, 1)[1]):
+            raise ValueError("Invalid E07 section boundaries")
+        after = after.split(END, 1)[1]
+    else:
+        for title, assets in (
+            ("Developer DNA", (b"developer-dna.svg",)),
+            ("GitHub Network Graph & Developer Activity Timeline", (b"github-network.svg", b"developer-activity-timeline.svg")),
+        ):
+            pattern = rb"(?m)^## [^\r\n]*" + re.escape(title.encode()) + rb"\r?\n.*?(?=^## |\Z)"
+            matches = list(re.finditer(pattern, after, re.S))
+            if matches:
+                if len(matches) != 1 or not all(asset in matches[0].group() for asset in assets):
+                    raise ValueError(f"Unexpected legacy {title} block")
+                after = after[:matches[0].start()] + after[matches[0].end():]
+        after = eol * 2 + after.lstrip(b"\r\n")
+    block = section.strip().encode().replace(b"\n", eol)
+    return before + marker + eol * 2 + START + eol * 2 + block + eol * 2 + END + after
+
+
+def repository_rows(key, data):
+    if key == "solar":
+        return list({r["id"]: r for r in data["moons"] + data["comets"]}.values())
+    return list(reversed(data[key])) if key == "launch" else data[key]
+
+
+def descriptions(key, data):
+    if key == "divider":
+        return ""
+    if key == "solar":
+        return "Source-code bytes by language: " + ", ".join(f"{name} ({size:,} bytes)" for name, size in data["languages"])
+    return TITLES[key] + ". " + ", ".join(r["name"] for r in repository_rows(key, data))
+
+
+def readme(data):
+    lines = ["## 🌌 My Project Universe"]
+    for key in COMPONENTS:
+        art = picture(key, "visual.svg", descriptions(key, data)).replace("/generated/header/", f"/{FOLDER}/")
+        if key != "divider":
+            lines.append(f"### {TITLES[key]}")
+            art = link(f"./profile-system/{DOC}#{TITLES[key].lower().replace(' ', '-')}", art)
+        lines.append(f'<p align="center">{art}</p>')
+        if key != "divider":
+            rows = repository_rows(key, data)
+            if rows:
+                lines.append(" · ".join(link(r["url"], r["name"]) for r in rows))
+    return "\n\n".join(lines)
+
+
+def documentation(snapshot, data):
+    lines = ["# My Project Universe", "",
+             f'Animated repository visualizations for [{snapshot["displayName"]}]({snapshot["profileUrl"]}).', "",
+             f'{snapshot["publicRepositoryCount"]} public repositories on GitHub. The visualization inventory covers '
+             f'{data["count"]} eligible repositories with {data["stars"]} stars.', "",
+             "The inventory includes the profile repository when eligible. Recent views exclude forks, archived and disabled repositories. "
+             "Newness follows repository creation time. Language totals sum GitHub language bytes across eligible repositories.", ""]
+    for key in COMPONENTS:
+        if key == "divider":
+            continue
+        lines.extend((f"## {TITLES[key]}", "", descriptions(key, data), ""))
+        for repo in repository_rows(key, data):
+            lines.append(f'- [{repo["name"]}]({repo["url"]}) · {repo["createdAt"][:10]} · {repo["language"] or "Unclassified"} · {repo["stars"]} stars')
+        lines.append("")
+    lines.extend(("## Public inventory", "", "[Machine-readable repository snapshot](../../data/public/project-universe.json)", ""))
+    return "\n".join(lines).encode()
+
+
+def divider(c):
+    route = "M18 25H417L442 13H558L583 25H982"
+    c.path(route, c.blue, 2, 'opacity=".55"')
+    c.signal(route, c.blue, 9)
+    c.signal(route, c.blue, 9, -4.5)
+
+
+def generate(live=False):
+    snapshot_path = SYSTEM / PUBLIC
+    previous = load_config(snapshot_path) if snapshot_path.exists() else {}
+    identity = load_config(SYSTEM / "config/identity/developer.json")
+    snapshot = previous
+    if live:
+        try:
+            snapshot = collect(identity["username"], previous)
+        except (SourceError, KeyError, TypeError, ValueError) as exc:
+            if not previous:
+                raise
+            print(f"E07 inventory refresh unavailable ({type(exc).__name__}); retaining the complete cached snapshot.")
+    if not snapshot or snapshot["username"] != identity["username"]:
+        raise ValueError("A verified public E07 snapshot is required")
+    data = selections(snapshot, load_config(SYSTEM / CONFIG))
+    snapshot["eligibleRepositoryCount"] = data["count"]
+    snapshot["eligibleRepositoryStars"] = data["stars"]
+    portrait = load_config(SYSTEM / "resources/identity/avatar.json")
+    if live and snapshot["avatarUrl"] != portrait.get("source"):
+        portrait = refresh(snapshot["avatarUrl"], portrait)
+    avatar = portrait.get("image", "")
+    icons = load_config(SYSTEM / "resources/icons/platforms/about-languages.json")
+    heights = {"constellation": 610, "launch": 480 + 240 * ((max(len(data["launch"]), 1)-1)//6),
+               "galaxy": 807, "solar": 632 + 28 * ((max(len(data["languages"]), 1)-1)//4),
+               "metro": 231 + 120*len({r["language"] for r in data["metro"]}), "map": 640, "divider": 50}
+    original = (ROOT / "README.md").read_bytes()
+    output = {ROOT / "README.md": replace(original, readme(data)),
+              snapshot_path: encode(snapshot), SYSTEM / DOC: documentation(snapshot, data)}
+    manifest_path = SYSTEM / "ASSET_MANIFEST.json"
+    manifest = load_config(manifest_path)
+    entries = [a for a in manifest["assets"] if not a["path"].startswith(FOLDER + "/")]
+    with TemporaryDirectory() as tmp:
+        candidate = Path(tmp) / "visual.svg"
+        for theme in ("dark", "light"):
+            theme_path = f"config/themes/{theme}.json"
+            palette = load_config(SYSTEM / theme_path)["professional_status"]
+            for key, module in COMPONENTS.items():
+                canvas = Canvas(key, theme, palette, avatar, heights[key], icons)
+                if module:
+                    module.draw(canvas, snapshot, data)
+                else:
+                    divider(canvas)
+                content = canvas.image(descriptions(key, data) or "Animated section divider")
+                candidate.write_bytes(content)
+                validate_svg(candidate)
+                if len(content) > 140_000:
+                    raise ValueError(f"E07 asset exceeds size budget: {key}")
+                path = f"{FOLDER}/{key}/{theme}/visual.svg"
+                output[SYSTEM / path] = content
+                entries.append({"id": f"project-universe-{key}-{theme}", "name": TITLES[key], "path": path, "theme": theme,
+                                "enhancement": "E07", "subsection": f"project-universe-{key}",
+                                "generator": "generators/sections/project_universe/generate.py",
+                                "configuration": [CONFIG, theme_path], "format": "svg",
+                                "dimensions": {"width": 1000, "height": heights[key]},
+                                "animation": ["CSS"], "accessibility": ["title", "description", "reduced-motion"],
+                                "external_runtime_dependencies": [], "status": "implemented"})
+    manifest["assets"] = entries
+    output[manifest_path] = encode(manifest)
+    for path, content in output.items():
+        write_asset(path, content)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--live", action="store_true")
+    generate(parser.parse_args().live)
+
