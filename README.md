@@ -131,8 +131,6 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/typing-animation/dark/typing.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/typing-animation/light/typing.svg"><img src="./profile-system/generated/header/typing-animation/dark/typing.svg" width="100%" alt="Think · Build · Innovate · Ship. Building intelligent AI systems."></picture>
 </p>
 
-<p align="center"><sub>GitHub · WakaTime · npm · Last successful sync 2026-12-06 17:17 UTC · <a href="./profile-system/documentation/seo/README.md">Profile data</a></sub></p>
-
 <!-- PROFILE-SYSTEM:HEADER-E03:END -->
 
 <p align="center">
