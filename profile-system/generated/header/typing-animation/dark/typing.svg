@@ -1,0 +1,315 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="61" viewBox="0 0 840 61" role="img" aria-labelledby="title description">
+  <title id="title">Engineering focus</title>
+  <desc id="description">THINK · BUILD · INNOVATE · SHIP. Building intelligent AI systems. Engineering scalable full-stack products. Creating open-source UI libraries. Developing tools for developers. Building autonomous AI agents. Automating complex engineering workflows. Engineering reliable software architectures. Exploring machine learning and deep learning. Transforming research into practical solutions. Building modern digital experiences. Developing intelligent security systems. Contributing to the open-source ecosystem. Experimenting with emerging technologies. Turning complex problems into simple solutions. Connecting AI with real-world applications. Building reusable engineering components. Learning. Experimenting. Innovating. Turning ideas into products people use. Building today for the technology of tomorrow. Designing. Building. Shipping.</desc>
+  <defs>
+    <clipPath id="clip-0">
+      <rect x="228.0" y="22" width="0" height="32" class="wipe-0" />
+    </clipPath>
+    <clipPath id="clip-1">
+      <rect x="174.0" y="22" width="0" height="32" class="wipe-1" />
+    </clipPath>
+    <clipPath id="clip-2">
+      <rect x="216.0" y="22" width="0" height="32" class="wipe-2" />
+    </clipPath>
+    <clipPath id="clip-3">
+      <rect x="228.0" y="22" width="0" height="32" class="wipe-3" />
+    </clipPath>
+    <clipPath id="clip-4">
+      <rect x="240.0" y="22" width="0" height="32" class="wipe-4" />
+    </clipPath>
+    <clipPath id="clip-5">
+      <rect x="174.0" y="22" width="0" height="32" class="wipe-5" />
+    </clipPath>
+    <clipPath id="clip-6">
+      <rect x="156.0" y="22" width="0" height="32" class="wipe-6" />
+    </clipPath>
+    <clipPath id="clip-7">
+      <rect x="150.0" y="22" width="0" height="32" class="wipe-7" />
+    </clipPath>
+    <clipPath id="clip-8">
+      <rect x="138.0" y="22" width="0" height="32" class="wipe-8" />
+    </clipPath>
+    <clipPath id="clip-9">
+      <rect x="204.0" y="22" width="0" height="32" class="wipe-9" />
+    </clipPath>
+    <clipPath id="clip-10">
+      <rect x="180.0" y="22" width="0" height="32" class="wipe-10" />
+    </clipPath>
+    <clipPath id="clip-11">
+      <rect x="168.0" y="22" width="0" height="32" class="wipe-11" />
+    </clipPath>
+    <clipPath id="clip-12">
+      <rect x="174.0" y="22" width="0" height="32" class="wipe-12" />
+    </clipPath>
+    <clipPath id="clip-13">
+      <rect x="138.0" y="22" width="0" height="32" class="wipe-13" />
+    </clipPath>
+    <clipPath id="clip-14">
+      <rect x="162.0" y="22" width="0" height="32" class="wipe-14" />
+    </clipPath>
+    <clipPath id="clip-15">
+      <rect x="174.0" y="22" width="0" height="32" class="wipe-15" />
+    </clipPath>
+    <clipPath id="clip-16">
+      <rect x="204.0" y="22" width="0" height="32" class="wipe-16" />
+    </clipPath>
+    <clipPath id="clip-17">
+      <rect x="186.0" y="22" width="0" height="32" class="wipe-17" />
+    </clipPath>
+    <clipPath id="clip-18">
+      <rect x="144.0" y="22" width="0" height="32" class="wipe-18" />
+    </clipPath>
+    <clipPath id="clip-19">
+      <rect x="240.0" y="22" width="0" height="32" class="wipe-19" />
+    </clipPath>
+    <style>.static{display:none}
+@keyframes blink{50%{opacity:0}}
+.cursor{animation:blink 850ms steps(1,end) infinite}
+@keyframes show-0{0.00000000%{visibility:visible}4.42563897%{visibility:hidden}100%{visibility:hidden}}
+.line-0{animation:show-0 104934ms steps(1,end) infinite}
+@keyframes wipe-0{0%,0.00000000%{width:0px;animation-timing-function:steps(32,end)}1.58575867%,3.30112261%{width:384px;animation-timing-function:steps(32,end)}4.21598338%,100%{width:0px}}
+.wipe-0{animation:wipe-0 104934ms linear infinite}
+@keyframes caret-0{0%,0.00000000%{transform:translateX(0px);animation-timing-function:steps(32,end)}1.58575867%,3.30112261%{transform:translateX(384px);animation-timing-function:steps(32,end)}4.21598338%,100%{transform:translateX(0px)}}
+.caret-0{animation:caret-0 104934ms linear infinite}
+@keyframes show-1{0%{visibility:hidden}4.42563897%{visibility:visible}9.55457716%{visibility:hidden}100%{visibility:hidden}}
+.line-1{animation:show-1 104934ms steps(1,end) infinite}
+@keyframes wipe-1{0%,4.42563897%{width:0px;animation-timing-function:steps(41,end)}6.45739227%,8.17275621%{width:492px;animation-timing-function:steps(41,end)}9.34492157%,100%{width:0px}}
+.wipe-1{animation:wipe-1 104934ms linear infinite}
+@keyframes caret-1{0%,4.42563897%{transform:translateX(0px);animation-timing-function:steps(41,end)}6.45739227%,8.17275621%{transform:translateX(492px);animation-timing-function:steps(41,end)}9.34492157%,100%{transform:translateX(0px)}}
+.caret-1{animation:caret-1 104934ms linear infinite}
+@keyframes show-2{0%{visibility:hidden}9.55457716%{visibility:visible}14.13650485%{visibility:hidden}100%{visibility:hidden}}
+.line-2{animation:show-2 104934ms steps(1,end) infinite}
+@keyframes wipe-2{0%,9.55457716%{width:0px;animation-timing-function:steps(34,end)}11.23944575%,12.95480969%{width:408px;animation-timing-function:steps(34,end)}13.92684926%,100%{width:0px}}
+.wipe-2{animation:wipe-2 104934ms linear infinite}
+@keyframes caret-2{0%,9.55457716%{transform:translateX(0px);animation-timing-function:steps(34,end)}11.23944575%,12.95480969%{transform:translateX(408px);animation-timing-function:steps(34,end)}13.92684926%,100%{transform:translateX(0px)}}
+.caret-2{animation:caret-2 104934ms linear infinite}
+@keyframes show-3{0%{visibility:hidden}14.13650485%{visibility:visible}18.56214382%{visibility:hidden}100%{visibility:hidden}}
+.line-3{animation:show-3 104934ms steps(1,end) infinite}
+@keyframes wipe-3{0%,14.13650485%{width:0px;animation-timing-function:steps(32,end)}15.72226352%,17.43762746%{width:384px;animation-timing-function:steps(32,end)}18.35248823%,100%{width:0px}}
+.wipe-3{animation:wipe-3 104934ms linear infinite}
+@keyframes caret-3{0%,14.13650485%{transform:translateX(0px);animation-timing-function:steps(32,end)}15.72226352%,17.43762746%{transform:translateX(384px);animation-timing-function:steps(32,end)}18.35248823%,100%{transform:translateX(0px)}}
+.caret-3{animation:caret-3 104934ms linear infinite}
+@keyframes show-4{0%{visibility:hidden}18.56214382%{visibility:visible}22.83149408%{visibility:hidden}100%{visibility:hidden}}
+.line-4{animation:show-4 104934ms steps(1,end) infinite}
+@keyframes wipe-4{0%,18.56214382%{width:0px;animation-timing-function:steps(30,end)}20.04879257%,21.76415652%{width:360px;animation-timing-function:steps(30,end)}22.62183849%,100%{width:0px}}
+.wipe-4{animation:wipe-4 104934ms linear infinite}
+@keyframes caret-4{0%,18.56214382%{transform:translateX(0px);animation-timing-function:steps(30,end)}20.04879257%,21.76415652%{transform:translateX(360px);animation-timing-function:steps(30,end)}22.62183849%,100%{transform:translateX(0px)}}
+.caret-4{animation:caret-4 104934ms linear infinite}
+@keyframes show-5{0%{visibility:hidden}22.83149408%{visibility:visible}27.96043227%{visibility:hidden}100%{visibility:hidden}}
+.line-5{animation:show-5 104934ms steps(1,end) infinite}
+@keyframes wipe-5{0%,22.83149408%{width:0px;animation-timing-function:steps(41,end)}24.86324737%,26.57861132%{width:492px;animation-timing-function:steps(41,end)}27.75077668%,100%{width:0px}}
+.wipe-5{animation:wipe-5 104934ms linear infinite}
+@keyframes caret-5{0%,22.83149408%{transform:translateX(0px);animation-timing-function:steps(41,end)}24.86324737%,26.57861132%{transform:translateX(492px);animation-timing-function:steps(41,end)}27.75077668%,100%{transform:translateX(0px)}}
+.caret-5{animation:caret-5 104934ms linear infinite}
+@keyframes show-6{0%{visibility:hidden}27.96043227%{visibility:visible}33.32380353%{visibility:hidden}100%{visibility:hidden}}
+.line-6{animation:show-6 104934ms steps(1,end) infinite}
+@keyframes wipe-6{0%,27.96043227%{width:0px;animation-timing-function:steps(44,end)}30.14085044%,31.85621438%{width:528px;animation-timing-function:steps(44,end)}33.11414794%,100%{width:0px}}
+.wipe-6{animation:wipe-6 104934ms linear infinite}
+@keyframes caret-6{0%,27.96043227%{transform:translateX(0px);animation-timing-function:steps(44,end)}30.14085044%,31.85621438%{transform:translateX(528px);animation-timing-function:steps(44,end)}33.11414794%,100%{transform:translateX(0px)}}
+.caret-6{animation:caret-6 104934ms linear infinite}
+@keyframes show-7{0%{visibility:hidden}33.32380353%{visibility:visible}38.76531915%{visibility:hidden}100%{visibility:hidden}}
+.line-7{animation:show-7 104934ms steps(1,end) infinite}
+@keyframes wipe-7{0%,33.32380353%{width:0px;animation-timing-function:steps(45,end)}35.55377666%,37.26914060%{width:540px;animation-timing-function:steps(45,end)}38.55566356%,100%{width:0px}}
+.wipe-7{animation:wipe-7 104934ms linear infinite}
+@keyframes caret-7{0%,33.32380353%{transform:translateX(0px);animation-timing-function:steps(45,end)}35.55377666%,37.26914060%{transform:translateX(540px);animation-timing-function:steps(45,end)}38.55566356%,100%{transform:translateX(0px)}}
+.caret-7{animation:caret-7 104934ms linear infinite}
+@keyframes show-8{0%{visibility:hidden}38.76531915%{visibility:visible}44.36312349%{visibility:hidden}100%{visibility:hidden}}
+.line-8{animation:show-8 104934ms steps(1,end) infinite}
+@keyframes wipe-8{0%,38.76531915%{width:0px;animation-timing-function:steps(47,end)}41.09440220%,42.80976614%{width:564px;animation-timing-function:steps(47,end)}44.15346789%,100%{width:0px}}
+.wipe-8{animation:wipe-8 104934ms linear infinite}
+@keyframes caret-8{0%,38.76531915%{transform:translateX(0px);animation-timing-function:steps(47,end)}41.09440220%,42.80976614%{transform:translateX(564px);animation-timing-function:steps(47,end)}44.15346789%,100%{transform:translateX(0px)}}
+.caret-8{animation:caret-8 104934ms linear infinite}
+@keyframes show-9{0%{visibility:hidden}44.36312349%{visibility:visible}49.10133989%{visibility:hidden}100%{visibility:hidden}}
+.line-9{animation:show-9 104934ms steps(1,end) infinite}
+@keyframes wipe-9{0%,44.36312349%{width:0px;animation-timing-function:steps(36,end)}46.14710199%,47.86246593%{width:432px;animation-timing-function:steps(36,end)}48.89168430%,100%{width:0px}}
+.wipe-9{animation:wipe-9 104934ms linear infinite}
+@keyframes caret-9{0%,44.36312349%{transform:translateX(0px);animation-timing-function:steps(36,end)}46.14710199%,47.86246593%{transform:translateX(432px);animation-timing-function:steps(36,end)}48.89168430%,100%{transform:translateX(0px)}}
+.caret-9{animation:caret-9 104934ms linear infinite}
+@keyframes show-10{0%{visibility:hidden}49.10133989%{visibility:visible}54.15213372%{visibility:hidden}100%{visibility:hidden}}
+.line-10{animation:show-10 104934ms steps(1,end) infinite}
+@keyframes wipe-10{0%,49.10133989%{width:0px;animation-timing-function:steps(40,end)}51.08353822%,52.79890217%{width:480px;animation-timing-function:steps(40,end)}53.94247813%,100%{width:0px}}
+.wipe-10{animation:wipe-10 104934ms linear infinite}
+@keyframes caret-10{0%,49.10133989%{transform:translateX(0px);animation-timing-function:steps(40,end)}51.08353822%,52.79890217%{transform:translateX(480px);animation-timing-function:steps(40,end)}53.94247813%,100%{transform:translateX(0px)}}
+.caret-10{animation:caret-10 104934ms linear infinite}
+@keyframes show-11{0%{visibility:hidden}54.15213372%{visibility:visible}59.35921627%{visibility:hidden}100%{visibility:hidden}}
+.line-11{animation:show-11 104934ms steps(1,end) infinite}
+@keyframes wipe-11{0%,54.15213372%{width:0px;animation-timing-function:steps(42,end)}56.23344197%,57.94880592%{width:504px;animation-timing-function:steps(42,end)}59.14956068%,100%{width:0px}}
+.wipe-11{animation:wipe-11 104934ms linear infinite}
+@keyframes caret-11{0%,54.15213372%{transform:translateX(0px);animation-timing-function:steps(42,end)}56.23344197%,57.94880592%{transform:translateX(504px);animation-timing-function:steps(42,end)}59.14956068%,100%{transform:translateX(0px)}}
+.caret-11{animation:caret-11 104934ms linear infinite}
+@keyframes show-12{0%{visibility:hidden}59.35921627%{visibility:visible}64.48815446%{visibility:hidden}100%{visibility:hidden}}
+.line-12{animation:show-12 104934ms steps(1,end) infinite}
+@keyframes wipe-12{0%,59.35921627%{width:0px;animation-timing-function:steps(41,end)}61.39096956%,63.10633350%{width:492px;animation-timing-function:steps(41,end)}64.27849887%,100%{width:0px}}
+.wipe-12{animation:wipe-12 104934ms linear infinite}
+@keyframes caret-12{0%,59.35921627%{transform:translateX(0px);animation-timing-function:steps(41,end)}61.39096956%,63.10633350%{transform:translateX(492px);animation-timing-function:steps(41,end)}64.27849887%,100%{transform:translateX(0px)}}
+.caret-12{animation:caret-12 104934ms linear infinite}
+@keyframes show-13{0%{visibility:hidden}64.48815446%{visibility:visible}70.08595879%{visibility:hidden}100%{visibility:hidden}}
+.line-13{animation:show-13 104934ms steps(1,end) infinite}
+@keyframes wipe-13{0%,64.48815446%{width:0px;animation-timing-function:steps(47,end)}66.81723750%,68.53260144%{width:564px;animation-timing-function:steps(47,end)}69.87630320%,100%{width:0px}}
+.wipe-13{animation:wipe-13 104934ms linear infinite}
+@keyframes caret-13{0%,64.48815446%{transform:translateX(0px);animation-timing-function:steps(47,end)}66.81723750%,68.53260144%{transform:translateX(564px);animation-timing-function:steps(47,end)}69.87630320%,100%{transform:translateX(0px)}}
+.caret-13{animation:caret-13 104934ms linear infinite}
+@keyframes show-14{0%{visibility:hidden}70.08595879%{visibility:visible}75.37118570%{visibility:hidden}100%{visibility:hidden}}
+.line-14{animation:show-14 104934ms steps(1,end) infinite}
+@keyframes wipe-14{0%,70.08595879%{width:0px;animation-timing-function:steps(43,end)}72.21682200%,73.93218595%{width:516px;animation-timing-function:steps(43,end)}75.16153010%,100%{width:0px}}
+.wipe-14{animation:wipe-14 104934ms linear infinite}
+@keyframes caret-14{0%,70.08595879%{transform:translateX(0px);animation-timing-function:steps(43,end)}72.21682200%,73.93218595%{transform:translateX(516px);animation-timing-function:steps(43,end)}75.16153010%,100%{transform:translateX(0px)}}
+.caret-14{animation:caret-14 104934ms linear infinite}
+@keyframes show-15{0%{visibility:hidden}75.37118570%{visibility:visible}80.50012389%{visibility:hidden}100%{visibility:hidden}}
+.line-15{animation:show-15 104934ms steps(1,end) infinite}
+@keyframes wipe-15{0%,75.37118570%{width:0px;animation-timing-function:steps(41,end)}77.40293899%,79.11830293%{width:492px;animation-timing-function:steps(41,end)}80.29046829%,100%{width:0px}}
+.wipe-15{animation:wipe-15 104934ms linear infinite}
+@keyframes caret-15{0%,75.37118570%{transform:translateX(0px);animation-timing-function:steps(41,end)}77.40293899%,79.11830293%{transform:translateX(492px);animation-timing-function:steps(41,end)}80.29046829%,100%{transform:translateX(0px)}}
+.caret-15{animation:caret-15 104934ms linear infinite}
+@keyframes show-16{0%{visibility:hidden}80.50012389%{visibility:visible}85.23834029%{visibility:hidden}100%{visibility:hidden}}
+.line-16{animation:show-16 104934ms steps(1,end) infinite}
+@keyframes wipe-16{0%,80.50012389%{width:0px;animation-timing-function:steps(36,end)}82.28410239%,83.99946633%{width:432px;animation-timing-function:steps(36,end)}85.02868470%,100%{width:0px}}
+.wipe-16{animation:wipe-16 104934ms linear infinite}
+@keyframes caret-16{0%,80.50012389%{transform:translateX(0px);animation-timing-function:steps(36,end)}82.28410239%,83.99946633%{transform:translateX(432px);animation-timing-function:steps(36,end)}85.02868470%,100%{transform:translateX(0px)}}
+.caret-16{animation:caret-16 104934ms linear infinite}
+@keyframes show-17{0%{visibility:hidden}85.23834029%{visibility:visible}90.21098976%{visibility:hidden}100%{visibility:hidden}}
+.line-17{animation:show-17 104934ms steps(1,end) infinite}
+@keyframes wipe-17{0%,85.23834029%{width:0px;animation-timing-function:steps(39,end)}87.17098367%,88.88634761%{width:468px;animation-timing-function:steps(39,end)}90.00133417%,100%{width:0px}}
+.wipe-17{animation:wipe-17 104934ms linear infinite}
+@keyframes caret-17{0%,85.23834029%{transform:translateX(0px);animation-timing-function:steps(39,end)}87.17098367%,88.88634761%{transform:translateX(468px);animation-timing-function:steps(39,end)}90.00133417%,100%{transform:translateX(0px)}}
+.caret-17{animation:caret-17 104934ms linear infinite}
+@keyframes show-18{0%{visibility:hidden}90.21098976%{visibility:visible}95.73064974%{visibility:hidden}100%{visibility:hidden}}
+.line-18{animation:show-18 104934ms steps(1,end) infinite}
+@keyframes wipe-18{0%,90.21098976%{width:0px;animation-timing-function:steps(46,end)}92.49051785%,94.20588179%{width:552px;animation-timing-function:steps(46,end)}95.52099415%,100%{width:0px}}
+.wipe-18{animation:wipe-18 104934ms linear infinite}
+@keyframes caret-18{0%,90.21098976%{transform:translateX(0px);animation-timing-function:steps(46,end)}92.49051785%,94.20588179%{transform:translateX(552px);animation-timing-function:steps(46,end)}95.52099415%,100%{transform:translateX(0px)}}
+.caret-18{animation:caret-18 104934ms linear infinite}
+@keyframes show-19{0%{visibility:hidden}95.73064974%{visibility:visible}100.00000000%{visibility:hidden}100%{visibility:hidden}}
+.line-19{animation:show-19 104934ms steps(1,end) infinite}
+@keyframes wipe-19{0%,95.73064974%{width:0px;animation-timing-function:steps(30,end)}97.21729849%,98.93266244%{width:360px;animation-timing-function:steps(30,end)}99.79034441%,100%{width:0px}}
+.wipe-19{animation:wipe-19 104934ms linear infinite}
+@keyframes caret-19{0%,95.73064974%{transform:translateX(0px);animation-timing-function:steps(30,end)}97.21729849%,98.93266244%{transform:translateX(360px);animation-timing-function:steps(30,end)}99.79034441%,100%{transform:translateX(0px)}}
+.caret-19{animation:caret-19 104934ms linear infinite}
+@media (prefers-reduced-motion: reduce){.animated,.cursor{display:none}.static{display:inline}*{animation:none!important}}</style>
+  </defs>
+  <g font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="#22D3EE">
+    <text x="420" y="15" font-size="11" letter-spacing="3">THINK · BUILD · INNOVATE · SHIP</text>
+    <text x="420" y="45" font-size="20" class="static">Building intelligent AI systems.</text>
+    <g class="animated line-0">
+      <text x="420" y="45" font-size="20" textLength="384" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-0)">Building intelligent AI systems.</text>
+      <g class="caret-0">
+        <rect x="228.0" y="27" width="2" height="20" fill="#22D3EE" class="cursor" />
+      </g>
+    </g>
+    <g class="animated line-1">
+      <text x="420" y="45" font-size="20" textLength="492" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-1)">Engineering scalable full-stack products.</text>
+      <g class="caret-1">
+        <rect x="174.0" y="27" width="2" height="20" fill="#22D3EE" class="cursor" />
+      </g>
+    </g>
+    <g class="animated line-2">
+      <text x="420" y="45" font-size="20" textLength="408" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-2)">Creating open-source UI libraries.</text>
+      <g class="caret-2">
+        <rect x="216.0" y="27" width="2" height="20" fill="#22D3EE" class="cursor" />
+      </g>
+    </g>
+    <g class="animated line-3">
+      <text x="420" y="45" font-size="20" textLength="384" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-3)">Developing tools for developers.</text>
+      <g class="caret-3">
+        <rect x="228.0" y="27" width="2" height="20" fill="#22D3EE" class="cursor" />
+      </g>
+    </g>
+    <g class="animated line-4">
+      <text x="420" y="45" font-size="20" textLength="360" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-4)">Building autonomous AI agents.</text>
+      <g class="caret-4">
+        <rect x="240.0" y="27" width="2" height="20" fill="#22D3EE" class="cursor" />
+      </g>
+    </g>
+    <g class="animated line-5">
+      <text x="420" y="45" font-size="20" textLength="492" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-5)">Automating complex engineering workflows.</text>
+      <g class="caret-5">
+        <rect x="174.0" y="27" width="2" height="20" fill="#22D3EE" class="cursor" />
+      </g>
+    </g>
+    <g class="animated line-6">
+      <text x="420" y="45" font-size="20" textLength="528" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-6)">Engineering reliable software architectures.</text>
+      <g class="caret-6">
+        <rect x="156.0" y="27" width="2" height="20" fill="#22D3EE" class="cursor" />
+      </g>
+    </g>
+    <g class="animated line-7">
+      <text x="420" y="45" font-size="20" textLength="540" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-7)">Exploring machine learning and deep learning.</text>
+      <g class="caret-7">
+        <rect x="150.0" y="27" width="2" height="20" fill="#22D3EE" class="cursor" />
+      </g>
+    </g>
+    <g class="animated line-8">
+      <text x="420" y="45" font-size="20" textLength="564" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-8)">Transforming research into practical solutions.</text>
+      <g class="caret-8">
+        <rect x="138.0" y="27" width="2" height="20" fill="#22D3EE" class="cursor" />
+      </g>
+    </g>
+    <g class="animated line-9">
+      <text x="420" y="45" font-size="20" textLength="432" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-9)">Building modern digital experiences.</text>
+      <g class="caret-9">
+        <rect x="204.0" y="27" width="2" height="20" fill="#22D3EE" class="cursor" />
+      </g>
+    </g>
+    <g class="animated line-10">
+      <text x="420" y="45" font-size="20" textLength="480" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-10)">Developing intelligent security systems.</text>
+      <g class="caret-10">
+        <rect x="180.0" y="27" width="2" height="20" fill="#22D3EE" class="cursor" />
+      </g>
+    </g>
+    <g class="animated line-11">
+      <text x="420" y="45" font-size="20" textLength="504" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-11)">Contributing to the open-source ecosystem.</text>
+      <g class="caret-11">
+        <rect x="168.0" y="27" width="2" height="20" fill="#22D3EE" class="cursor" />
+      </g>
+    </g>
+    <g class="animated line-12">
+      <text x="420" y="45" font-size="20" textLength="492" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-12)">Experimenting with emerging technologies.</text>
+      <g class="caret-12">
+        <rect x="174.0" y="27" width="2" height="20" fill="#22D3EE" class="cursor" />
+      </g>
+    </g>
+    <g class="animated line-13">
+      <text x="420" y="45" font-size="20" textLength="564" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-13)">Turning complex problems into simple solutions.</text>
+      <g class="caret-13">
+        <rect x="138.0" y="27" width="2" height="20" fill="#22D3EE" class="cursor" />
+      </g>
+    </g>
+    <g class="animated line-14">
+      <text x="420" y="45" font-size="20" textLength="516" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-14)">Connecting AI with real-world applications.</text>
+      <g class="caret-14">
+        <rect x="162.0" y="27" width="2" height="20" fill="#22D3EE" class="cursor" />
+      </g>
+    </g>
+    <g class="animated line-15">
+      <text x="420" y="45" font-size="20" textLength="492" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-15)">Building reusable engineering components.</text>
+      <g class="caret-15">
+        <rect x="174.0" y="27" width="2" height="20" fill="#22D3EE" class="cursor" />
+      </g>
+    </g>
+    <g class="animated line-16">
+      <text x="420" y="45" font-size="20" textLength="432" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-16)">Learning. Experimenting. Innovating.</text>
+      <g class="caret-16">
+        <rect x="204.0" y="27" width="2" height="20" fill="#22D3EE" class="cursor" />
+      </g>
+    </g>
+    <g class="animated line-17">
+      <text x="420" y="45" font-size="20" textLength="468" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-17)">Turning ideas into products people use.</text>
+      <g class="caret-17">
+        <rect x="186.0" y="27" width="2" height="20" fill="#22D3EE" class="cursor" />
+      </g>
+    </g>
+    <g class="animated line-18">
+      <text x="420" y="45" font-size="20" textLength="552" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-18)">Building today for the technology of tomorrow.</text>
+      <g class="caret-18">
+        <rect x="144.0" y="27" width="2" height="20" fill="#22D3EE" class="cursor" />
+      </g>
+    </g>
+    <g class="animated line-19">
+      <text x="420" y="45" font-size="20" textLength="360" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip-19)">Designing. Building. Shipping.</text>
+      <g class="caret-19">
+        <rect x="240.0" y="27" width="2" height="20" fill="#22D3EE" class="cursor" />
+      </g>
+    </g>
+  </g>
+</svg>
