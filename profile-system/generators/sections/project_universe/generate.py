@@ -1,5 +1,6 @@
 """Generate and validate the E07 public data, SVGs, and controlled README section."""
 import argparse
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -28,6 +29,14 @@ DOC = "documentation/seo/project-universe.md"
 CONFIG = "config/layout/project-universe/limits.json"
 COMPONENTS = {"constellation": constellation, "launch": launch, "galaxy": galaxy,
               "solar": solar, "metro": metro, "map": map, "divider": None}
+EXPLANATIONS = {
+    "constellation": "Orbit rings and signals connect the newest public repositories around the profile avatar.",
+    "launch": "An animated timeline shows the selected repositories in creation order, oldest first.",
+    "galaxy": "Repository stars rotate with colored language arms, and star size reflects GitHub stargazers.",
+    "solar": "Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes.",
+    "metro": "Trains travel along primary-language routes with repository stations and a shared profile interchange.",
+    "map": "Repository nodes drift while connections follow them. Solid edges indicate shared topics and dashed edges indicate a shared primary language.",
+}
 
 
 def encode(value):
@@ -70,8 +79,9 @@ def descriptions(key, data):
     if key == "divider":
         return ""
     if key == "solar":
-        return "Source-code bytes by language: " + ", ".join(f"{name} ({size:,} bytes)" for name, size in data["languages"])
-    return TITLES[key] + ". " + ", ".join(r["name"] for r in repository_rows(key, data))
+        return EXPLANATIONS[key] + " Source-code bytes by language: " + ", ".join(
+            f"{name} ({size:,} bytes)" for name, size in data["languages"])
+    return EXPLANATIONS[key] + " Repositories: " + ", ".join(r["name"] for r in repository_rows(key, data))
 
 
 def readme(data):
@@ -96,12 +106,19 @@ def documentation(snapshot, data):
              f'{data["count"]} eligible repositories with {data["stars"]} stars.', "",
              "The inventory includes the profile repository when eligible. Recent views exclude forks, archived and disabled repositories. "
              "Newness follows repository creation time. Language totals sum GitHub language bytes across eligible repositories.", ""]
+    lines.extend((f'Inventory last changed at {snapshot["generatedAt"]}. An incomplete refresh retains the last complete public snapshot.',
+                  "The graphics respect reduced-motion preferences. The links and repository details below are available independently of the animations.", "",
+                  "[Interactive profile on GitHub](https://github.com/brajesh31-dev) · "
+                  "[Portfolio](https://brajesh31.com/) · "
+                  "[Developer Universe archive](https://brajesh31-dev.github.io/brajesh31-dev/project-universe/)", ""))
     for key in COMPONENTS:
         if key == "divider":
             continue
         lines.extend((f"## {TITLES[key]}", "", descriptions(key, data), ""))
         for repo in repository_rows(key, data):
             lines.append(f'- [{repo["name"]}]({repo["url"]}) · {repo["createdAt"][:10]} · {repo["language"] or "Unclassified"} · {repo["stars"]} stars')
+            if key == "launch" and repo["description"]:
+                lines.append(f'  {repo["description"]}')
         lines.append("")
     lines.extend(("## Public inventory", "", "[Machine-readable repository snapshot](../../data/public/project-universe.json)", ""))
     return "\n".join(lines).encode()
@@ -141,10 +158,11 @@ def generate(live=False):
                "metro": 231 + 120*len({r["language"] for r in data["metro"]}), "map": 640, "divider": 50}
     original = (ROOT / "README.md").read_bytes()
     output = {ROOT / "README.md": replace(original, readme(data)),
-              snapshot_path: encode(snapshot), SYSTEM / DOC: documentation(snapshot, data)}
+              SYSTEM / DOC: documentation(snapshot, data)}
     manifest_path = SYSTEM / "ASSET_MANIFEST.json"
     manifest = load_config(manifest_path)
     entries = [a for a in manifest["assets"] if not a["path"].startswith(FOLDER + "/")]
+    artwork_digest = hashlib.sha256()
     with TemporaryDirectory() as tmp:
         candidate = Path(tmp) / "visual.svg"
         for theme in ("dark", "light"):
@@ -163,6 +181,8 @@ def generate(live=False):
                     raise ValueError(f"E07 asset exceeds size budget: {key}")
                 path = f"{FOLDER}/{key}/{theme}/visual.svg"
                 output[SYSTEM / path] = content
+                artwork_digest.update(path.encode())
+                artwork_digest.update(content)
                 entries.append({"id": f"project-universe-{key}-{theme}", "name": TITLES[key], "path": path, "theme": theme,
                                 "enhancement": "E07", "subsection": f"project-universe-{key}",
                                 "generator": "generators/sections/project_universe/generate.py",
@@ -172,6 +192,8 @@ def generate(live=False):
                                 "external_runtime_dependencies": [], "status": "implemented"})
     manifest["assets"] = entries
     output[manifest_path] = encode(manifest)
+    snapshot["artworkSha256"] = artwork_digest.hexdigest()
+    output[snapshot_path] = encode(snapshot)
     for path, content in output.items():
         write_asset(path, content)
 
