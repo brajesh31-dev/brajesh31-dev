@@ -1,5 +1,11 @@
 # Profile system changelog
 
+## Enhancement 04 · 2026-12-06
+
+- Added the animated Identity Studio, Developer Passport, latest-created Developer Mixtape and Engineering Mindset.
+- Extended the existing refresh to publish the avatar cache, public playlist and contribution calendar.
+- Added the independent E03 clickable graphics and navigation correction.
+
 ## Enhancement 03 visual correction · 2026-12-06
 
 - Replaced the E03 tables with complete themed cards and three independently rendered monitoring dashboards.
