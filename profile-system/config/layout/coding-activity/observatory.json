@@ -1,0 +1,19 @@
+{
+  "width": 520,
+  "height": 610,
+  "timezone": "Asia/Kolkata",
+  "timezoneLabel": "UTC+05:30",
+  "commitDays": 365,
+  "chartWeeks": 8,
+  "baselineWeeks": 26,
+  "scanSeconds": 48,
+  "dividerSeconds": 3,
+  "assetSizeLimit": 90000,
+  "weather": {
+    "minimumWeeks": 6,
+    "elevatedRatio": 1.5,
+    "auroraRatio": 1.5,
+    "surgeRatio": 3.5,
+    "steadyRatio": 0.65
+  }
+}
