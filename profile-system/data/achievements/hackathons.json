@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "events": [
+    {
+      "event": "Technova Hackathon",
+      "achievementType": "award",
+      "awardCategory": "third",
+      "participationType": "participant",
+      "result": "Third Prize",
+      "date": null,
+      "eventUrl": null,
+      "evidenceUrl": null,
+      "verificationStatus": "developer-supplied",
+      "publicationStatus": "publish"
+    },
+    {
+      "event": "Lines of Code (LOC) Hackathon",
+      "achievementType": "award",
+      "awardCategory": "track-win",
+      "participationType": "participant",
+      "result": "Track Winner",
+      "date": null,
+      "eventUrl": null,
+      "evidenceUrl": null,
+      "verificationStatus": "developer-supplied",
+      "publicationStatus": "publish"
+    },
+    {
+      "event": "ERR_404 National Level Hackathon",
+      "achievementType": "award",
+      "awardCategory": "runner-up",
+      "participationType": "participant",
+      "result": "First Runner-up",
+      "date": null,
+      "eventUrl": null,
+      "evidenceUrl": null,
+      "verificationStatus": "developer-supplied",
+      "publicationStatus": "publish"
+    },
+    {
+      "event": "CodeSprint Hackathon",
+      "achievementType": "award",
+      "awardCategory": "win",
+      "participationType": "participant",
+      "result": "Winner",
+      "date": null,
+      "eventUrl": null,
+      "evidenceUrl": null,
+      "verificationStatus": "developer-supplied",
+      "publicationStatus": "publish"
+    },
+    {
+      "event": "Technovate Hackathon",
+      "achievementType": "award",
+      "awardCategory": "track-win",
+      "participationType": "participant",
+      "result": "AI/ML Track Winner",
+      "date": null,
+      "eventUrl": null,
+      "evidenceUrl": null,
+      "verificationStatus": "developer-supplied",
+      "publicationStatus": "publish"
+    },
+    {
+      "event": "Pixel Paranoia UI/UX Hackathon",
+      "achievementType": "award",
+      "awardCategory": "runner-up",
+      "participationType": "participant",
+      "result": "First Runner-up",
+      "date": null,
+      "eventUrl": null,
+      "evidenceUrl": null,
+      "verificationStatus": "developer-supplied",
+      "publicationStatus": "publish"
+    },
+    {
+      "event": "NASA Space Apps Challenge",
+      "achievementType": "participation",
+      "awardCategory": null,
+      "participationType": "participant",
+      "result": "Built a data-driven space exploration prototype in a cross-functional team of five.",
+      "date": null,
+      "eventUrl": null,
+      "evidenceUrl": null,
+      "verificationStatus": "developer-supplied",
+      "publicationStatus": "publish"
+    },
+    {
+      "event": "SUNHACKS 2025",
+      "achievementType": "participation",
+      "awardCategory": null,
+      "participationType": "participant",
+      "result": "Delivered a functional Generative AI prototype within 24 hours.",
+      "date": null,
+      "eventUrl": null,
+      "evidenceUrl": null,
+      "verificationStatus": "developer-supplied",
+      "publicationStatus": "publish"
+    }
+  ]
+}
