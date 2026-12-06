@@ -23,7 +23,7 @@ React, TypeScript, PHP, MySQL, PDO, REST APIs
 
 - [Explore project](https://ambassador.bharatxr.co/)
 - [Developer Universe project page](https://brajesh31-dev.github.io/brajesh31-dev/flagship-projects/bharatxr-ambassador-portal/)
-- [README Project Atlas](https://github.com/brajesh31-dev#flagship-bharatxr-ambassador-portal)
+- [README Project Atlas](https://github.com/brajesh31-dev#user-content-flagship-bharatxr-ambassador-portal)
 - [Brajesh Kumar’s GitHub profile](https://github.com/brajesh31-dev)
 - [Portfolio](https://brajesh31.com)
 - [Flagship project index](../flagship-projects.md)
