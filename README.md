@@ -8,6 +8,16 @@
 
 </div>
 
+<div align="center">
+  <a href="https://brajesh31.com/#contact">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/professional-status/dark/status.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/professional-status/light/status.svg" />
+      <img src="./profile-system/generated/header/professional-status/dark/status.svg" width="100%" alt="Brajesh Kumar — Open to connect. Software Engineer, AI and Full-Stack. AI and Agents, Full-Stack Engineering, Open Source, and Developer Tools. Contact through the portfolio." />
+    </picture>
+  </a>
+</div>
+
 # Hey, I'm Brajesh Kumar 👋
 
 > I build software at the intersection of **A.I, full-stack engineering, and developer experience**.<br>
