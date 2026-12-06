@@ -1,0 +1,36 @@
+{
+  "background": [
+    "#fbfaff",
+    "#eeebfa",
+    "#e0dcf1"
+  ],
+  "surface": "#eeebfa",
+  "text": {
+    "primary": "#174a88",
+    "secondary": "#243958",
+    "muted": "#4e5268"
+  },
+  "accents": {
+    "blue": "#174a88",
+    "green": "#126438"
+  },
+  "border": [
+    "#174a88",
+    "#4e5268"
+  ],
+  "name_gradient": [
+    "#174a88",
+    "#4e5268",
+    "#126438"
+  ],
+  "particle": "#465e8a",
+  "glow": "#174a88",
+  "shadow": "#4e5268",
+  "status": "#126438",
+  "typography": {
+    "family": "'Trebuchet MS', 'Segoe UI', Verdana, sans-serif"
+  },
+  "contrast": {
+    "minimum_text_ratio": 4.5
+  }
+}
