@@ -14,7 +14,7 @@ for attempt in 1 2 3; do
     python3 -B -m unittest discover -s profile-system/validation/tests/header -v
     git diff --check
     git add -- profile-system/data/analytics/status/header-snapshot.json profile-system/generated/header \
-        profile-system/ASSET_MANIFEST.json README.md
+        profile-system/data/public profile-system/documentation/seo/*.md profile-system/ASSET_MANIFEST.json README.md
     git diff --cached --exit-code -- profile-system/generated/header/hero-banner \
         profile-system/generated/header/professional-status
     python3 -B profile-system/validation/checks/validate_header_scope.py "$base"
@@ -27,7 +27,7 @@ for attempt in 1 2 3; do
     fi
     for file in "${files[@]}"; do
         case "$file" in
-            README.md|profile-system/ASSET_MANIFEST.json|profile-system/data/analytics/status/header-snapshot.json|profile-system/generated/header/*.svg) ;;
+            README.md|profile-system/ASSET_MANIFEST.json|profile-system/data/analytics/status/header-snapshot.json|profile-system/generated/header/*.svg|profile-system/data/public/*.json|profile-system/documentation/seo/*.md) ;;
             *) printf 'Unexpected generated path: %s\n' "$file" >&2; exit 1 ;;
         esac
         git commit -m "chore(profile): refresh ${file#profile-system/}" -- "$file"
