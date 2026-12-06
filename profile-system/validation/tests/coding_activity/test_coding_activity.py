@@ -114,6 +114,8 @@ class CodingActivityTests(unittest.TestCase):
             self.assertLess(path.stat().st_size,CONFIG["assetSizeLimit"])
             self.assertIn(b"prefers-reduced-motion",path.read_bytes())
             self.assertEqual(root.attrib["viewBox"],"0 0 1040 28" if "divider" in asset["path"] else "0 0 520 610")
+            self.assertEqual((int(root.get("width")), int(root.get("height"))),
+                             (asset["dimensions"]["width"], asset["dimensions"]["height"]))
             if "commit-clock" in asset["path"]:
                 self.assertEqual(len(root.findall(".//*[@data-tick]")),96)
                 self.assertEqual(len(root.findall(".//*[@data-bar]")),24)
