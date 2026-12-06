@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="268" height="40" viewBox="0 0 268 40" role="img" aria-labelledby="title description">
+  <title id="title">AI ATLAS · brajesh31-dev</title>
+  <desc id="description">Link to brajesh31-dev on AI ATLAS.</desc>
+  <rect x="0.5" y="0.5" width="267" height="39" rx="4" fill="#F6F8FA" stroke="#C5CDD8" />
+  <path d="M5 1H120V38H5Q1 38 1 34V5Q1 1 5 1" fill="#EAF0F5" />
+  <path d="M120 2V38" stroke="#C5CDD8" />
+  <path d="M4 38H264" stroke="#6941A5" stroke-width="2" />
+  <g transform="translate(10 11) scale(0.708333)">
+    <path d="M12 2 22 12 12 22 2 12ZM15 9l-2 5-4 1 2-5Z" fill="none" stroke="#6941A5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g font-family="system-ui, sans-serif">
+    <text x="34" y="25" fill="#6941A5" font-size="12" font-weight="750" letter-spacing="0.5">AI ATLAS</text>
+    <text x="130" y="25" fill="#1F2328" font-size="13" font-weight="650">brajesh31-dev</text>
+  </g>
+</svg>
