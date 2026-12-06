@@ -78,6 +78,10 @@ def build(config, snapshot, view):
                                   professionalLinks=[{"platform": item[1], "identity": item[2], "url": item[3]}
                                                      for item in config["links"]]),
     }
+    github = snapshot["sources"]["github"]["data"] or {}
+    pages["developer-profile"]["avatarUrl"] = github.get("avatarUrl")
+    pages["developer-profile"]["languages"] = github.get("languages", [])
+    pages["developer-profile"]["githubSince"] = github.get("createdAt")
     titles = ("GitHub & Open-Source Activity", "Developer Experience & Activity", "Achievements & Developer Ecosystem")
     metrics = {}
     for (group, specs), title in zip(config["statistics"].items(), titles, strict=True):
@@ -128,6 +132,9 @@ def build(config, snapshot, view):
                       metrics=items, visualStatus=status)
         if key == "project-performance":
             result["project"] = view["projectName"]
+        if key == "engineering-impact":
+            result["packages"] = (snapshot["sources"]["registry"]["data"] or {}).get("packages", [])
+            result["events"] = pages["achievements"]["events"]
         filename = "production-metrics" if key == "impact-in-production" else key
         pages[filename] = dashboards[key] = result
     return pages, metrics, dashboards
@@ -171,5 +178,13 @@ def markdown(page):
         lines.extend(("", "## Events", ""))
         for event in page["events"]:
             lines.append(f'- **{cell(event["event"])}** · {cell(event["result"])} ({cell(event["verificationStatus"])})')
+    if "packages" in page:
+        lines.extend(("", "## Published packages", ""))
+        for package in page["packages"]:
+            lines.append(f'- [{cell(package["name"])}](https://www.npmjs.com/package/{package["name"]})')
+    if any(metric["metricId"] == "contributions" for metric in page.get("metrics", [])):
+        lines.extend(("", "## Contributions", "",
+                      "See the contribution calendar on the GitHub profile for day-by-day activity. "
+                      "The table above records the trailing 365-day reporting window."))
     lines.extend(("", "See the [public documentation index](README.md) and [data sources](data-sources.md).", ""))
     return "\n".join(lines)
