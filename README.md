@@ -182,6 +182,8 @@ I enjoy moving between different layers of technology, understanding how systems
 
 <!-- PROFILE-SYSTEM:ABOUT-E04:END -->
 
+<!-- PROFILE-SYSTEM:ENGINEERING-E05:START -->
+
 <table width="100%">
   <tr>
     <td width="64%" valign="top">
@@ -216,6 +218,78 @@ I enjoy moving between different layers of technology, understanding how systems
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/engineering/decorations/engineering-circuit/dark/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/engineering/decorations/engineering-circuit/light/divider.svg"><img src="./profile-system/generated/engineering/decorations/engineering-circuit/dark/divider.svg" width="100%" alt=""></picture>
+</p>
+
+## How I Design
+
+<p align="center">
+  <a href="./profile-system/documentation/engineering/how-i-design.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/engineering/how-i-design/dark/architecture.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/engineering/how-i-design/light/architecture.svg"><img src="./profile-system/generated/engineering/how-i-design/dark/architecture.svg" width="100%" alt="System architecture blueprint with four inputs, five technical layers and four outcomes."></picture></a>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/engineering/decorations/architecture-signal/dark/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/engineering/decorations/architecture-signal/light/divider.svg"><img src="./profile-system/generated/engineering/decorations/architecture-signal/dark/divider.svg" width="100%" alt=""></picture>
+</p>
+
+## How I Ship
+
+<p align="center">
+  <a href="./profile-system/documentation/engineering/how-i-ship.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/engineering/how-i-ship/dark/pipeline.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/engineering/how-i-ship/light/pipeline.svg"><img src="./profile-system/generated/engineering/how-i-ship/dark/pipeline.svg" width="100%" alt="Sixteen-stage three-dimensional GitOps reference, with serpentine CI and delivery, SLO verification, promotion and conditional rollback."></picture></a>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/engineering/decorations/delivery-pulse/dark/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/engineering/decorations/delivery-pulse/light/divider.svg"><img src="./profile-system/generated/engineering/decorations/delivery-pulse/dark/divider.svg" width="100%" alt=""></picture>
+</p>
+
+## How I Secure
+
+<p align="center">
+  <a href="./profile-system/documentation/engineering/how-i-secure.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/engineering/how-i-secure/dark/security.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/engineering/how-i-secure/light/security.svg"><img src="./profile-system/generated/engineering/how-i-secure/dark/security.svg" width="100%" alt="Defense-in-depth architecture with a secure core and eight connected practices."></picture></a>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/engineering/decorations/security-energy/dark/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/engineering/decorations/security-energy/light/divider.svg"><img src="./profile-system/generated/engineering/decorations/security-energy/dark/divider.svg" width="100%" alt=""></picture>
+</p>
+
+## How I Innovate
+
+<p align="center">
+  <a href="./profile-system/documentation/engineering/how-i-innovate.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/engineering/how-i-innovate/dark/innovation.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/engineering/how-i-innovate/light/innovation.svg"><img src="./profile-system/generated/engineering/how-i-innovate/dark/innovation.svg" width="100%" alt="Eight-stage research lab with notes, connected experimental models and an innovation core."></picture></a>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/engineering/decorations/innovation-particles/dark/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/engineering/decorations/innovation-particles/light/divider.svg"><img src="./profile-system/generated/engineering/decorations/innovation-particles/dark/divider.svg" width="100%" alt=""></picture>
+</p>
+
+## How I Make Decisions
+
+<p align="center">
+  <a href="./profile-system/documentation/engineering/how-i-make-decisions.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/engineering/how-i-make-decisions/dark/decision-framework.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/engineering/how-i-make-decisions/light/decision-framework.svg"><img src="./profile-system/generated/engineering/how-i-make-decisions/dark/decision-framework.svg" width="100%" alt="Decision engine connecting eight engineering trade-off criteria."></picture></a>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/engineering/decorations/decision-circuit/dark/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/engineering/decorations/decision-circuit/light/divider.svg"><img src="./profile-system/generated/engineering/decorations/decision-circuit/dark/divider.svg" width="100%" alt=""></picture>
+</p>
+
+## Engineering in Practice
+
+<p align="center"><code>engineering / proof-of-work</code> · <strong>PUBLIC EVIDENCE</strong></p>
+
+<p align="center">
+  <a href="https://github.com/brajesh31-dev/brajesh31-dev/actions"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/engineering/engineering-in-practice/automation/dark/evidence.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/engineering/engineering-in-practice/automation/light/evidence.svg"><img src="./profile-system/generated/engineering/engineering-in-practice/automation/dark/evidence.svg" width="24%" alt="Automation · GitHub Actions. Public Actions history available."></picture></a> <a href="https://github.com/brajesh31-dev/brajesh31-dev/tree/main/profile-system/validation"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/engineering/engineering-in-practice/validation/dark/evidence.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/engineering/engineering-in-practice/validation/light/evidence.svg"><img src="./profile-system/generated/engineering/engineering-in-practice/validation/dark/evidence.svg" width="24%" alt="Validation · Quality assurance. Repository validation suites and scope checks."></picture></a> <a href="https://github.com/brajesh31-dev?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/engineering/engineering-in-practice/open-source/dark/evidence.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/engineering/engineering-in-practice/open-source/light/evidence.svg"><img src="./profile-system/generated/engineering/engineering-in-practice/open-source/dark/evidence.svg" width="24%" alt="Open Source · Public development. Public owned repositories."></picture></a> <a href="https://brajesh31-dev.github.io/brajesh31-dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/engineering/engineering-in-practice/deployment/dark/evidence.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/engineering/engineering-in-practice/deployment/light/evidence.svg"><img src="./profile-system/generated/engineering/engineering-in-practice/deployment/dark/evidence.svg" width="24%" alt="Deployment · Developer Universe. Public GitHub Pages deployment."></picture></a>
+</p>
+
+<p align="center">
+  <a href="./profile-system/documentation/engineering/public-releases.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/engineering/engineering-in-practice/releases/dark/evidence.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/engineering/engineering-in-practice/releases/light/evidence.svg"><img src="./profile-system/generated/engineering/engineering-in-practice/releases/dark/evidence.svg" width="24%" alt="Releases · Software delivery. Public releases verified."></picture></a> <a href="./profile-system/documentation/engineering/published-packages.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/engineering/engineering-in-practice/packages/dark/evidence.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/engineering/engineering-in-practice/packages/light/evidence.svg"><img src="./profile-system/generated/engineering/engineering-in-practice/packages/dark/evidence.svg" width="24%" alt="Packages · Developer libraries. Registry-verified npm packages."></picture></a> <a href="https://github.com/brajesh31-dev/brajesh31-dev/tree/main/profile-system/documentation/engineering"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/engineering/engineering-in-practice/documentation/dark/evidence.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/engineering/engineering-in-practice/documentation/light/evidence.svg"><img src="./profile-system/generated/engineering/engineering-in-practice/documentation/dark/evidence.svg" width="24%" alt="Documentation · Technical knowledge. Public architecture, implementation and maintenance documentation."></picture></a> <a href="./profile-system/documentation/engineering/research-evidence.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/engineering/engineering-in-practice/research/dark/evidence.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/engineering/engineering-in-practice/research/light/evidence.svg"><img src="./profile-system/generated/engineering/engineering-in-practice/research/dark/evidence.svg" width="24%" alt="Research · Applied innovation. Public project evidence. Publication and benchmark claims require independent sources."></picture></a>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/engineering/decorations/closing-wave/dark/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/engineering/decorations/closing-wave/light/divider.svg"><img src="./profile-system/generated/engineering/decorations/closing-wave/dark/divider.svg" width="100%" alt="Explore the engineering behind the code."></picture>
+</p>
+
+<!-- PROFILE-SYSTEM:ENGINEERING-E05:END -->
 
 ## 🧬 Developer DNA
 
