@@ -15,3 +15,5 @@ This directory contains the source, configuration and generated artwork for Braj
 - [About Me graphics and generation](documentation/sections/about/README.md)
 
 - [Complete engineering profile](documentation/engineering/README.md)
+
+- [Flagship Projects](documentation/seo/flagship-projects.md) · [E06 visual specification](documentation/design-system/enhancement-06/VISUAL_SPECIFICATION.md)
