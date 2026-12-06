@@ -1,0 +1,214 @@
+{
+  "version": 1,
+  "sources": {
+    "github": {
+      "source": "GitHub REST",
+      "status": "current",
+      "lastAttemptedAt": "2026-12-06T16:50:57+00:00",
+      "lastSuccessfulAt": "2026-12-06T16:50:57+00:00",
+      "errorCategory": null,
+      "data": {
+        "followers": 1,
+        "repositories": 13,
+        "stars": 0,
+        "createdAt": "2025-01-27",
+        "recent": [
+          {
+            "name": "AirKey-Vision",
+            "url": "https://github.com/brajesh31-dev/AirKey-Vision",
+            "description": "AirKey Vision is a Python-based gesture-controlled virtual keyboard using OpenCV, MediaPipe and real-time hand tracking for touchless human-computer interaction, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).",
+            "language": "Python",
+            "pushedAt": "2026-12-06T12:25:59+00:00",
+            "stars": 0
+          },
+          {
+            "name": "ChatterSphere",
+            "url": "https://github.com/brajesh31-dev/ChatterSphere",
+            "description": "ChatterSphere is a full-stack real-time communication application built with React, JavaScript, Express, Socket.IO and PeerJS, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).",
+            "language": "JavaScript",
+            "pushedAt": "2026-12-05T22:26:09+00:00",
+            "stars": 0
+          },
+          {
+            "name": "Portfolio-Genesis",
+            "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
+            "description": "BrajeshFolio developer portfolio and selected projects by Brajesh Kumar",
+            "language": "HTML",
+            "pushedAt": "2026-12-05T22:26:03+00:00",
+            "stars": 0
+          }
+        ]
+      }
+    },
+    "pullRequests": {
+      "source": "GitHub public PR search",
+      "status": "current",
+      "lastAttemptedAt": "2026-12-06T16:50:57+00:00",
+      "lastSuccessfulAt": "2026-12-06T16:50:57+00:00",
+      "errorCategory": null,
+      "data": {
+        "total": 0,
+        "from": "2025-12-07",
+        "to": "2026-12-06"
+      }
+    },
+    "graphql": {
+      "source": "GitHub GraphQL",
+      "status": "pending_setup",
+      "lastAttemptedAt": null,
+      "lastSuccessfulAt": null,
+      "errorCategory": null,
+      "data": null
+    },
+    "wakatime": {
+      "source": "WakaTime",
+      "status": "pending_setup",
+      "lastAttemptedAt": null,
+      "lastSuccessfulAt": null,
+      "errorCategory": null,
+      "data": null
+    },
+    "githubTime": {
+      "source": "GitHub Time",
+      "status": "not_configured",
+      "lastAttemptedAt": null,
+      "lastSuccessfulAt": null,
+      "errorCategory": null,
+      "data": null
+    },
+    "views": {
+      "source": "Profile views",
+      "status": "live_badge",
+      "lastAttemptedAt": null,
+      "lastSuccessfulAt": null,
+      "errorCategory": null,
+      "data": null
+    },
+    "registry": {
+      "source": "npm Registry",
+      "status": "current",
+      "lastAttemptedAt": "2026-12-06T16:50:57+00:00",
+      "lastSuccessfulAt": "2026-12-06T16:50:57+00:00",
+      "errorCategory": null,
+      "data": {
+        "packages": [
+          {
+            "name": "vfx-ui-anime",
+            "evidence": "https://registry.npmjs.org/vfx-ui-anime/latest"
+          }
+        ]
+      }
+    },
+    "downloads": {
+      "source": "npm Downloads",
+      "status": "current",
+      "lastAttemptedAt": "2026-12-06T16:50:57+00:00",
+      "lastSuccessfulAt": "2026-12-06T16:50:57+00:00",
+      "errorCategory": null,
+      "data": {
+        "from": "2026-09-07",
+        "to": "2026-12-05",
+        "packages": [
+          "vfx-ui-anime"
+        ],
+        "daily": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          315,
+          19,
+          11,
+          10,
+          3,
+          1,
+          1,
+          6,
+          5,
+          5,
+          1,
+          12,
+          7,
+          2,
+          5,
+          7
+        ],
+        "totals": {
+          "7": 39,
+          "30": 410,
+          "90": 410
+        }
+      }
+    }
+  }
+}
