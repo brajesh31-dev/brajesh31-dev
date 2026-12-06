@@ -12,13 +12,17 @@ Implementation is complete. The root README hero uses repository-hosted dark and
 
 Created files are the entries under `profile-system/` listed by `git ls-files profile-system`, including the two [manifest](ASSET_MANIFEST.json) assets, shared generator code, section entry point and renderer, five configuration files, validation check and tests, and architecture, design, hero and maintenance documentation. The existing file modified by Enhancement 01 is the root `README.md`.
 
-Completed enhancements: **01 · Self-hosted animated hero and profile-system foundation**.
+## Enhancement 02
 
-Pending enhancements: professional status, typing animation, achievement summary, social cards, developer identity and DNA, engineering visuals, project and package showcases, engineering and DevOps sections, experience and education, achievements, research, analytics, Developer Universe, contributions, decorations, and footer. The folder blueprint records the planned taxonomy. Enhancement 02 awaits a scope brief.
+Implementation is complete. The card follows the hero and displays OPEN TO CONNECT with four specialties and a link to the verified portfolio contact form. Proposed employment preferences are configured with confirmation disabled. Both themes are registered. The [card specification](documentation/sections/header/professional-status.md) records 10 passing header tests and Chrome validation at 840 px and 390 px, including reduced motion. The hero generator and generated hero assets were verified against Enhancement 01. Its manifest test now selects hero records from the expanded registry.
+
+Completed enhancements: **01 · Self-hosted animated hero and profile-system foundation** and **02 · Professional availability card**.
+
+Pending enhancements: typing animation, achievement summary, social cards, developer identity and DNA, engineering visuals, project and package showcases, engineering and DevOps sections, experience and education, achievements, research, analytics, Developer Universe, contributions, decorations, and footer. The folder blueprint records the planned taxonomy. Enhancement 03 awaits a scope brief.
 
 ## Existing profile sections
 
-The current README includes the hero, introduction and “What I Build,” About Me and executive summary, Developer DNA, Developer World and Space Station, journey map, flagship projects, coding activity and language radar, blog posts, 3D contribution map, GitHub stats and trophies, Developer Impact Dashboard, network and timeline, Terminal, Achievement Museum, RPG and Git Animals, expertise, quotes, Koi Pond, contribution games and contact sections.
+The current README includes the hero, professional availability card, introduction and “What I Build,” About Me and executive summary, Developer DNA, Developer World and Space Station, journey map, flagship projects, coding activity and language radar, blog posts, 3D contribution map, GitHub stats and trophies, Developer Impact Dashboard, network and timeline, Terminal, Achievement Museum, RPG and Git Animals, expertise, quotes, Koi Pond, contribution games and contact sections.
 
 ## Reference profiles
 
@@ -46,5 +50,5 @@ These details are user-provided. Verify supporting evidence and publication word
 
 1. Open this tracker, [architecture](ARCHITECTURE.md), [blueprint](documentation/architecture/folder-structure.md) and [manifest](ASSET_MANIFEST.json). If the enhancement exists only locally, provide the local checkout or its commit range to the next session.
 2. Check `git status -sb` on `main` and review recent commits and the current root README.
-3. Run the generation, validation and test commands in [maintenance](documentation/maintenance/asset-generation.md). Check that regenerating the hero produces no changes.
+3. Run the generation, validation and test commands in [maintenance](documentation/maintenance/asset-generation.md). Also run the professional status generator described in the card specification and verify that both generators leave the checkout clean.
 4. Use the next user-approved enhancement brief to select the relevant directories and extend the manifest and tracker after validation.
