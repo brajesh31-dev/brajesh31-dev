@@ -59,7 +59,43 @@ Use the [header guide](documentation/sections/header/professional-header.md) and
 
 The written specification was implemented with complete independent graphical cards and dashboards. The 1200 × 250 dashboards have compact 2 × 2 alternatives. The 13 metric cards, three dashboards, recent repositories, and public documentation share one normalized snapshot. The live Komarev and official WakaTime fallback remain independent images. E01, E02 and sections outside the E03 boundaries are unchanged.
 
-Chrome verified the published GitHub page in dark and light modes at 846 px desktop content width and a 390 px mobile viewport. GitHub selected all three compact variants on mobile. All 33 E03 pictures loaded and the block has zero tables, zero expandable details and no horizontal overflow. The [automated visual-correction refresh](https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/47678045780) succeeded and republished 31 synchronized files. The design brief supplied written dimensions, but the comparison screenshot was unavailable. Reference-image parity remains unverified. See the [E03 design specification](documentation/design-system/enhancement-03/VISUAL_SPECIFICATION.md), [generation guide](documentation/sections/header/E03-generation.md) and [public profile index](documentation/seo/README.md). Enhancement 04 is pending.
+Chrome verified the published GitHub page in dark and light modes at 846 px desktop content width and a 390 px mobile viewport. GitHub selected all three compact variants on mobile. All 33 E03 pictures loaded and the block has zero tables, zero expandable details and no horizontal overflow. The [automated visual-correction refresh](https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/47678045780) succeeded and republished 31 synchronized files. The design brief supplied written dimensions, but the comparison screenshot was unavailable. Reference-image parity remains unverified. See the [E03 design specification](documentation/design-system/enhancement-03/VISUAL_SPECIFICATION.md), [generation guide](documentation/sections/header/E03-generation.md) and [public profile index](documentation/seo/README.md). Enhancement 04 is tracked below.
+
+## E03 clickable graphics and navigation correction
+
+The complete E03 cards and dashboards retain their design and use native links to the scoped public destinations. Recent cards retain the existing push-based selection.
+
+## Enhancement 04
+
+[About Me guide](documentation/sections/about/README.md) · [Public data index](documentation/seo/README.md)
+
+| Phase | Status | Evidence or dependency |
+| --- | --- | --- |
+| E04.01 Existing implementation audit | Verified | Hosted profile, existing terminal assets and both GitSkins reference responses reviewed |
+| E04.02 Scope and README markers | Verified | Controlled block begins at existing About heading and ends before the original What I Work On table |
+| E04.03 Executive Summary | Verified | All four supplied paragraphs in native Markdown |
+| E04.04 Avatar retrieval and cache | Verified | Current REST avatar downloaded, bounded and hashed |
+| E04.05 ASCII portrait | Verified | Rendered from the shared photo and inspected in browser |
+| E04.06 Developer Identity Studio | Verified | Both variants and embedded photo |
+| E04.07 Expanded system information | Implemented | 12 rows and five metrics. Detailed contribution data verified separately |
+| E04.08 Developer Passport | Verified | Three stamps, emblem, barcode and native portfolio link |
+| E04.09 Latest-created selection | Verified | Real eligible repository metadata, sorted by creation date and ID |
+| E04.10 Cassette renderer | Verified | Both reels and tape moving in Chrome |
+| E04.11 Mixtape timeline | Verified | All ten slots, progress and wrap verified in Chrome |
+| E04.12 Repository tracklist | Verified | Ten public repositories in snapshot |
+| E04.13 Track information | Verified | Shares timing and metadata with highlight and side |
+| E04.14 Contribution equalizer | Implemented | Real GraphQL day coverage and published bars require successful refresh |
+| E04.15 Engineering Mindset | Verified | Four original technical illustrations in both themes |
+| E04.16 Animated dividers | Implemented | Four independent animated graphics in both themes |
+| E04.17 Theme validation | Verified | Local Chrome checked 840 px and 390 px in both themes |
+| E04.18 E03 clickable graphics | Implemented | Native anchors tested locally; hosted validation follows |
+| E04.19 E04 component hyperlinks | Implemented | Four meaningful anchors and decorative images unlinked |
+| E04.20 Public data and SEO | Implemented | Playlist, identity, calendar, passport and philosophy |
+| E04.21 Workflow integration | Implemented | Existing refresh extended with cached and live avatar support |
+| E04.22 Automated tests | Verified | 28 header and About tests passed locally |
+| E04.23 Visual and animation validation | Verified | All components inspected locally; exact screenshot parity unavailable |
+| E04.24 Documentation and manifest | Verified | 16 About SVGs registered and specifications recorded |
+| E04.25 Final publication | Pending | Awaiting live workflow result and hosted visual check |
 
 ## Existing profile sections
 
