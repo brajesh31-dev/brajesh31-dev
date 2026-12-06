@@ -6,7 +6,7 @@ from xml.etree import ElementTree as ET
 
 SVG = "{http://www.w3.org/2000/svg}"
 ALLOWED = frozenset("""
-svg title desc defs style g rect circle line path polyline polygon text tspan
+svg title desc metadata defs style g rect circle line path polyline polygon text tspan
 linearGradient radialGradient stop filter feGaussianBlur feMerge feMergeNode
 feTurbulence feDisplacementMap animateTransform animate mask clipPath symbol use
 """.split())
