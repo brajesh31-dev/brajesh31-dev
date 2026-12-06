@@ -2,6 +2,8 @@
 
 The root profile README consumes checked-in graphics under `generated/`. A section entry point loads UTF-8 JSON from `config/`, passes plain values into a renderer, then writes serialized SVG output. The hero uses one renderer for both themes. Generation runs offline with Python 3.10 or later.
 
+Enhancement 03 adds a public, versioned source snapshot under `data/analytics/status/`. Collectors are independent of the native README renderer, which replaces only the marked header block. The workflow validates the complete snapshot, SVGs and README scopes before publishing single-file commits together. See the [header implementation](documentation/sections/header/professional-header.md) and [source contracts](documentation/integrations/header-sources.md).
+
 | Directory | Responsibility |
 | --- | --- |
 | `generated/` | Versioned assets consumed by the profile README |
