@@ -6,8 +6,8 @@ Public profile information for Brajesh Kumar (`brajesh31-dev`).
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hackathon awards | 6 | count | Wins · Runner-ups · Third: 3 / 2 / 1 | — | Achievement records | developer-supplied · developer_supplied | — |
 | Hackathons | 8 | count | Awards &amp; participation · 6 / 2 | — | Achievement records | developer-supplied · developer_supplied | — |
-| npm packages | 1 | count | Published libraries | — | [npm Registry](<https://registry.npmjs.org/vfx-ui-anime/latest>) | verified · current | 2026-12-06T22:16:27+00:00 |
-| npm downloads | 410 | count | Package adoption · 30 days through 2026-12-05 | 2026-11-06 through 2026-12-05 | [npm Downloads](<https://api.npmjs.org/downloads/point/last-month/vfx-ui-anime>) | verified · current | 2026-12-06T22:16:27+00:00 |
+| npm packages | 1 | count | Published libraries | — | [npm Registry](<https://registry.npmjs.org/vfx-ui-anime/latest>) | verified · current | 2026-12-06T22:34:31+00:00 |
+| npm downloads | 410 | count | Package adoption · 30 days through 2026-12-05 | 2026-11-06 through 2026-12-05 | [npm Downloads](<https://api.npmjs.org/downloads/point/last-month/vfx-ui-anime>) | verified · current | 2026-12-06T22:34:31+00:00 |
 
 The companion JSON preserves raw normalized values, chart samples when available, and source fields. A live badge is delivered independently. A missing observation has a null raw value.
 
