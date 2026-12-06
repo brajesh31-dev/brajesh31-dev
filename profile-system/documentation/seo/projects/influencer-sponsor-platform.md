@@ -22,7 +22,7 @@ Python, Flask, Flask-RESTful, Flask-SQLAlchemy, SQLite, APScheduler
 ## Project links
 
 - [Developer Universe project page](https://brajesh31-dev.github.io/brajesh31-dev/flagship-projects/influencer-sponsor-platform/)
-- [README Project Atlas](https://github.com/brajesh31-dev#flagship-influencer-sponsor-platform)
+- [README Project Atlas](https://github.com/brajesh31-dev#user-content-flagship-influencer-sponsor-platform)
 - [Brajesh Kumar’s GitHub profile](https://github.com/brajesh31-dev)
 - [Portfolio](https://brajesh31.com)
 - [Flagship project index](../flagship-projects.md)
