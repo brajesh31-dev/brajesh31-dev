@@ -52,32 +52,19 @@ def button(link, palette, layout, logos):
     node(root, "path", d=f"M4 {height-2}H{width-4}", stroke=palette[accent], stroke_width=2)
     icon(root, logo, 10, 11, 17, palette[accent], logos)
     group = node(root, "g", font_family="system-ui, sans-serif")
-    node(group, "text", label, x=34, y=25, fill=palette[accent], font_size=12,
+    node(group, "text", label, x=34, y=25, fill=palette["primary"], font_size=12,
          font_weight=750, letter_spacing=0.5)
-    node(group, "text", identity, x=split+10, y=25, fill=palette["primary"], font_size=13, font_weight=650)
+    node(group, "text", identity, x=split+10, y=25, fill=palette[accent], font_size=12 if len(identity) > 17 else 13, font_weight=650)
     return serialize(root)
 
 
-def metric_icon(metric, palette, logos):
-    identifier, label, _, accent = metric
-    root = svg(36, 29, label, "Decorative metric icon.")
-    node(root, "rect", x=0.5, y=0.5, width=35, height=28, rx=5,
-         fill=palette["surface"], stroke=palette["border"])
-    node(root, "path", d="M5 27H31", stroke=palette[accent], stroke_width=2)
-    name = {"wakatime": "wakatime"}.get(identifier, identifier)
-    icon(root, name, 9, 4, 18, palette[accent], logos)
-    return serialize(root)
-
-
-def chart(panel, layout, palette, values):
+def draw_chart(root, panel, layout, palette, values):
     key, label, _, accent, kind = panel
     width, height = layout
-    description = "Verified values for the scope stated in the panel." if values else "No verified measurements available."
-    root = svg(width, height, label, description)
     color = palette[accent]
     if kind == "line":
         for y in (5, 13, 21):
-            node(root, "line", x1=1, x2=width-1, y1=y, y2=y, stroke=palette["border"])
+            node(root, "line", x1=1, x2=width-1, y1=y, y2=y, stroke=palette["border"], stroke_dasharray="3 4")
         if values:
             minimum, maximum = min(values), max(values)
             span = maximum - minimum
@@ -86,7 +73,7 @@ def chart(panel, layout, palette, values):
             node(root, "polyline", points=" ".join(points), fill="none", stroke=color, stroke_width=1.7)
     elif kind == "segments":
         if key == "availability-bars" and not values:
-            segments = [(palette["border"], False)] * 9 + [(palette["amber"], False)]
+            segments = [(palette["muted"], False)] * 10
         else:
             keys = {"award-distribution": ("cyan", "blue", "purple"), "event-distribution": ("amber", "muted"),
                     "traffic-classes": ("blue", "green"),
@@ -113,7 +100,6 @@ def chart(panel, layout, palette, values):
                 node(root, "path", d=f"M{x-4} 13l3 3 5-6", fill="none", stroke=color)
             else:
                 node(root, "line", x1=x-3, x2=x+3, y1=13, y2=13, stroke=color)
-    return serialize(root)
 
 
 def divider(identifier, seconds, palette):
