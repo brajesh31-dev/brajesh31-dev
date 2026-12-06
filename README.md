@@ -408,13 +408,49 @@ I enjoy moving between different layers of technology, understanding how systems
 
 <!-- PROFILE-SYSTEM:ENGINEERING-E05:END -->
 
-## 🧬 Developer DNA
+<!-- PROFILE-SYSTEM:PROJECT-UNIVERSE-E07:START -->
 
-My developer identity is a connected system: full-stack engineering, AI/ML, developer tools, automation, cloud/DevOps, and open-source development reinforce one another.
+## 🌌 My Project Universe
 
-<p align="center">
-  <img src="./assets/developer-dna.svg" width="100%" alt="Animated Developer DNA map for Brajesh Kumar" />
-</p>
+### Project Constellation
+
+<p align="center"><a href="./profile-system/documentation/seo/project-universe.md#project-constellation"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/project-universe/constellation/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/project-universe/constellation/light/visual.svg"><img src="./profile-system/generated/project-universe/constellation/dark/visual.svg" width="100%" alt="Project Constellation. AirKey-Vision, ChatterSphere, FailureLens-AI, Portfolio-Evolution"></picture></a></p>
+
+<a href="https://github.com/brajesh31-dev/AirKey-Vision">AirKey-Vision</a> · <a href="https://github.com/brajesh31-dev/ChatterSphere">ChatterSphere</a> · <a href="https://github.com/brajesh31-dev/FailureLens-AI">FailureLens-AI</a> · <a href="https://github.com/brajesh31-dev/Portfolio-Evolution">Portfolio-Evolution</a>
+
+### Project Launch Sequence
+
+<p align="center"><a href="./profile-system/documentation/seo/project-universe.md#project-launch-sequence"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/project-universe/launch/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/project-universe/launch/light/visual.svg"><img src="./profile-system/generated/project-universe/launch/dark/visual.svg" width="100%" alt="Project Launch Sequence. VerityCore, GitScope, Portfolio-Evolution, FailureLens-AI, ChatterSphere, AirKey-Vision"></picture></a></p>
+
+<a href="https://github.com/brajesh31-dev/VerityCore">VerityCore</a> · <a href="https://github.com/brajesh31-dev/GitScope">GitScope</a> · <a href="https://github.com/brajesh31-dev/Portfolio-Evolution">Portfolio-Evolution</a> · <a href="https://github.com/brajesh31-dev/FailureLens-AI">FailureLens-AI</a> · <a href="https://github.com/brajesh31-dev/ChatterSphere">ChatterSphere</a> · <a href="https://github.com/brajesh31-dev/AirKey-Vision">AirKey-Vision</a>
+
+### Developer Repo Galaxy
+
+<p align="center"><a href="./profile-system/documentation/seo/project-universe.md#developer-repo-galaxy"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/project-universe/galaxy/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/project-universe/galaxy/light/visual.svg"><img src="./profile-system/generated/project-universe/galaxy/dark/visual.svg" width="100%" alt="Developer Repo Galaxy. AirKey-Vision, ChatterSphere, FailureLens-AI, Portfolio-Evolution, GitScope, VerityCore, Blogora, Flexora, Portfolio-Genesis, SkyCast"></picture></a></p>
+
+<a href="https://github.com/brajesh31-dev/AirKey-Vision">AirKey-Vision</a> · <a href="https://github.com/brajesh31-dev/ChatterSphere">ChatterSphere</a> · <a href="https://github.com/brajesh31-dev/FailureLens-AI">FailureLens-AI</a> · <a href="https://github.com/brajesh31-dev/Portfolio-Evolution">Portfolio-Evolution</a> · <a href="https://github.com/brajesh31-dev/GitScope">GitScope</a> · <a href="https://github.com/brajesh31-dev/VerityCore">VerityCore</a> · <a href="https://github.com/brajesh31-dev/Blogora">Blogora</a> · <a href="https://github.com/brajesh31-dev/Flexora">Flexora</a> · <a href="https://github.com/brajesh31-dev/Portfolio-Genesis">Portfolio-Genesis</a> · <a href="https://github.com/brajesh31-dev/SkyCast">SkyCast</a>
+
+### Developer Solar System
+
+<p align="center"><a href="./profile-system/documentation/seo/project-universe.md#developer-solar-system"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/project-universe/solar/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/project-universe/solar/light/visual.svg"><img src="./profile-system/generated/project-universe/solar/dark/visual.svg" width="100%" alt="Source-code bytes by language: Python (445,212 bytes), JavaScript (301,187 bytes), TypeScript (284,285 bytes), HTML (86,426 bytes), CSS (49,762 bytes), PowerShell (29,926 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), Shell (3,098 bytes), Dockerfile (1,450 bytes), CMake (1,388 bytes)"></picture></a></p>
+
+<a href="https://github.com/brajesh31-dev/AirKey-Vision">AirKey-Vision</a> · <a href="https://github.com/brajesh31-dev/ChatterSphere">ChatterSphere</a> · <a href="https://github.com/brajesh31-dev/FailureLens-AI">FailureLens-AI</a> · <a href="https://github.com/brajesh31-dev/Portfolio-Evolution">Portfolio-Evolution</a> · <a href="https://github.com/brajesh31-dev/GitScope">GitScope</a> · <a href="https://github.com/brajesh31-dev/VerityCore">VerityCore</a> · <a href="https://github.com/brajesh31-dev/Blogora">Blogora</a> · <a href="https://github.com/brajesh31-dev/Flexora">Flexora</a> · <a href="https://github.com/brajesh31-dev/Portfolio-Genesis">Portfolio-Genesis</a> · <a href="https://github.com/brajesh31-dev/SkyCast">SkyCast</a> · <a href="https://github.com/brajesh31-dev/brajesh31-dev">brajesh31-dev</a>
+
+### Commit Metro
+
+<p align="center"><a href="./profile-system/documentation/seo/project-universe.md#commit-metro"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/project-universe/metro/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/project-universe/metro/light/visual.svg"><img src="./profile-system/generated/project-universe/metro/dark/visual.svg" width="100%" alt="Commit Metro. AirKey-Vision, ChatterSphere, FailureLens-AI, Portfolio-Evolution, GitScope, VerityCore, Blogora, Flexora, Portfolio-Genesis, SkyCast"></picture></a></p>
+
+<a href="https://github.com/brajesh31-dev/AirKey-Vision">AirKey-Vision</a> · <a href="https://github.com/brajesh31-dev/ChatterSphere">ChatterSphere</a> · <a href="https://github.com/brajesh31-dev/FailureLens-AI">FailureLens-AI</a> · <a href="https://github.com/brajesh31-dev/Portfolio-Evolution">Portfolio-Evolution</a> · <a href="https://github.com/brajesh31-dev/GitScope">GitScope</a> · <a href="https://github.com/brajesh31-dev/VerityCore">VerityCore</a> · <a href="https://github.com/brajesh31-dev/Blogora">Blogora</a> · <a href="https://github.com/brajesh31-dev/Flexora">Flexora</a> · <a href="https://github.com/brajesh31-dev/Portfolio-Genesis">Portfolio-Genesis</a> · <a href="https://github.com/brajesh31-dev/SkyCast">SkyCast</a>
+
+### Project Map
+
+<p align="center"><a href="./profile-system/documentation/seo/project-universe.md#project-map"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/project-universe/map/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/project-universe/map/light/visual.svg"><img src="./profile-system/generated/project-universe/map/dark/visual.svg" width="100%" alt="Project Map. AirKey-Vision, ChatterSphere, FailureLens-AI, Portfolio-Evolution, GitScope, VerityCore, Blogora, Flexora, Portfolio-Genesis, SkyCast"></picture></a></p>
+
+<a href="https://github.com/brajesh31-dev/AirKey-Vision">AirKey-Vision</a> · <a href="https://github.com/brajesh31-dev/ChatterSphere">ChatterSphere</a> · <a href="https://github.com/brajesh31-dev/FailureLens-AI">FailureLens-AI</a> · <a href="https://github.com/brajesh31-dev/Portfolio-Evolution">Portfolio-Evolution</a> · <a href="https://github.com/brajesh31-dev/GitScope">GitScope</a> · <a href="https://github.com/brajesh31-dev/VerityCore">VerityCore</a> · <a href="https://github.com/brajesh31-dev/Blogora">Blogora</a> · <a href="https://github.com/brajesh31-dev/Flexora">Flexora</a> · <a href="https://github.com/brajesh31-dev/Portfolio-Genesis">Portfolio-Genesis</a> · <a href="https://github.com/brajesh31-dev/SkyCast">SkyCast</a>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/project-universe/divider/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/project-universe/divider/light/visual.svg"><img src="./profile-system/generated/project-universe/divider/dark/visual.svg" width="100%" alt=""></picture></p>
+
+<!-- PROFILE-SYSTEM:PROJECT-UNIVERSE-E07:END -->
 
 ## 🌌 My Developer World
 
@@ -653,15 +689,6 @@ My developer identity is a connected system: full-stack engineering, AI/ML, deve
 </p>
 
 <p align="center"><em>Live repository, contribution, pull request, issue, star, follower and language signals remain in the GitHub cards above and below. No static numbers are invented here.</em></p>
-
-## 🕸️ GitHub Network Graph & Developer Activity Timeline
-
-<table width="100%">
-  <tr>
-    <td width="55%" align="center"><img src="./assets/github-network.svg" width="100%" alt="GitHub network graph connecting projects, technologies and development areas" /></td>
-    <td width="45%" align="center"><img src="./assets/developer-activity-timeline.svg" width="100%" alt="Developer activity timeline distinct from the contribution calendar" /></td>
-  </tr>
-</table>
 
 ## 🖥️ Developer Terminal
 
