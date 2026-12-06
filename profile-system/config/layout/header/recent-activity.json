@@ -1,0 +1,11 @@
+{
+  "limit": 3,
+  "descriptionLength": 96,
+  "language": {
+    "Python": "blue",
+    "JavaScript": "amber",
+    "TypeScript": "cyan",
+    "HTML": "orange",
+    "CSS": "purple"
+  }
+}
