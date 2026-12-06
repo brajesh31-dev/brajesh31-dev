@@ -22,7 +22,7 @@ React, TypeScript, Snap Camera Kit, PHP, MySQL, Push2Web
 ## Project links
 
 - [Developer Universe project page](https://brajesh31-dev.github.io/brajesh31-dev/flagship-projects/ar-core-studio/)
-- [README Project Atlas](https://github.com/brajesh31-dev#flagship-ar-core-studio)
+- [README Project Atlas](https://github.com/brajesh31-dev#user-content-flagship-ar-core-studio)
 - [Brajesh Kumar’s GitHub profile](https://github.com/brajesh31-dev)
 - [Portfolio](https://brajesh31.com)
 - [Flagship project index](../flagship-projects.md)
