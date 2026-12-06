@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "windows": [
+    7,
+    30,
+    90
+  ],
+  "primaryWindow": 30
+}
