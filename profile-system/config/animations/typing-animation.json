@@ -1,0 +1,30 @@
+{
+  "typeMs": 52,
+  "deleteMs": 30,
+  "pauseMs": 1800,
+  "gapMs": 220,
+  "cursorMs": 850,
+  "caption": "THINK · BUILD · INNOVATE · SHIP",
+  "statements": [
+    "Building intelligent AI systems.",
+    "Engineering scalable full-stack products.",
+    "Creating open-source UI libraries.",
+    "Developing tools for developers.",
+    "Building autonomous AI agents.",
+    "Automating complex engineering workflows.",
+    "Engineering reliable software architectures.",
+    "Exploring machine learning and deep learning.",
+    "Transforming research into practical solutions.",
+    "Building modern digital experiences.",
+    "Developing intelligent security systems.",
+    "Contributing to the open-source ecosystem.",
+    "Experimenting with emerging technologies.",
+    "Turning complex problems into simple solutions.",
+    "Connecting AI with real-world applications.",
+    "Building reusable engineering components.",
+    "Learning. Experimenting. Innovating.",
+    "Turning ideas into products people use.",
+    "Building today for the technology of tomorrow.",
+    "Designing. Building. Shipping."
+  ]
+}
