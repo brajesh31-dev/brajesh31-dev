@@ -1,0 +1,21 @@
+# Profile system architecture
+
+The root profile README consumes checked-in graphics under `generated/`. A section entry point loads UTF-8 JSON from `config/`, passes plain values into a renderer, then writes serialized SVG output. The hero uses one renderer for both themes. Generation runs offline with Python 3.10 or later.
+
+| Directory | Responsibility |
+| --- | --- |
+| `generated/` | Versioned assets consumed by the profile README |
+| `generators/core/` | Low-level document construction, serialization and file I/O |
+| `generators/components/` | Reusable typography, paint, motion and effect primitives |
+| `generators/sections/` | Section-owned composition and entry points |
+| `config/` | Static identity, themes, animation timing and layout |
+| `data/` | Future inputs that can change independently of design configuration |
+| `resources/` | Future source artwork, icons and templates with provenance |
+| `validation/` | Tests and checks for configuration, output and integration |
+| `documentation/` | Section specifications, design foundations and maintenance |
+
+The XML builder constructs elements and escapes identity text using ElementTree. Standard elements and definitions can express paths, symbols, masks and clip paths when a section needs them. Effects, gradients, typography and animation helpers handle the reusable behavior exercised by the hero. File replacement is atomic per SVG. The entry point renders both variants before writing either file.
+
+Register each generated asset in [the manifest](ASSET_MANIFEST.json). Paths are relative to this directory. Each record identifies a section, subsection, asset name and theme, plus its generator, configuration inputs, format, canvas dimensions, animation and accessibility features, runtime dependencies and status. Each variant has its own stable identifier.
+
+Use lowercase kebab case for section and visual directories. Store theme variants under separate theme directories with the same filename. Build each future section in its relevant directories as the need arises. See the [complete blueprint](documentation/architecture/folder-structure.md).
