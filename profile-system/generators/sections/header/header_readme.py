@@ -2,7 +2,7 @@
 
 from datetime import date, datetime, timedelta
 from html import escape
-import re
+from header_cards import dashboard_description, metric_description, repository_description
 from urllib.parse import urlsplit
 
 START = b"<!-- PROFILE-SYSTEM:HEADER-E03:START -->"
@@ -27,34 +27,19 @@ def link(url, inner):
     return f'<a href="{escape(url, quote=True)}">{inner}</a>'
 
 
-def picture(component, filename, alt="", width="100%"):
+def picture(component, filename, alt="", width="100%", compact=False):
     base = f"./profile-system/generated/header/{component}"
-    return (f'<picture><source media="(prefers-color-scheme: dark)" srcset="{base}/dark/{filename}">'
+    mobile = "".join(
+        f'<source media="(max-width: 560px) and (prefers-color-scheme: {theme})" '
+        f'srcset="{base}/{theme}/dashboard-compact.svg">' for theme in ("dark", "light")
+    ) if compact else ""
+    return (f'<picture>{mobile}<source media="(prefers-color-scheme: dark)" srcset="{base}/dark/{filename}">'
             f'<source media="(prefers-color-scheme: light)" srcset="{base}/light/{filename}">'
             f'<img src="{base}/dark/{filename}" width="{width}" alt="{escape(alt, quote=True)}"></picture>')
 
 
 def external_badge(url, alt):
     return f'<img src="{escape(url, quote=True)}" alt="{escape(alt, quote=True)}">'
-
-
-def compact_text(value):
-    # GitHub tables use min-content sizing inside a scroll container.
-    # Optional breaks let long labels wrap without widening the columns.
-    pieces = re.split(r"([A-Za-z]{8,})", value)
-    for index in range(1, len(pieces), 2):
-        word = pieces[index]
-        pieces[index] = "&#8203;".join(word[i:i+5] for i in range(0, len(word), 5))
-    return "".join(piece if index % 2 else escape(piece) for index, piece in enumerate(pieces))
-
-
-def table(rows):
-    result = ['<table width="100%">']
-    for row in rows:
-        result.append("  <tr>")
-        result.extend(f'    <td width="{100//len(row)}%" align="center" valign="top">{cell}</td>' for cell in row)
-        result.append("  </tr>")
-    return "\n".join(result + ["</table>"])
 
 
 def hour_minutes(seconds):
@@ -66,12 +51,6 @@ def elapsed(start, end):
     months = (end.year - start.year)*12 + end.month - start.month - (end.day < start.day)
     years, months = divmod(max(months, 0), 12)
     return f"{years} y {months} mo"
-
-
-def displayed(value):
-    if value is None:
-        return "Unavailable"
-    return f"{value:,}" if type(value) is int else escape(str(value))
 
 
 def time_label(stamp):
@@ -86,100 +65,58 @@ def source_state(record, at, fresh):
     return status
 
 
-def status_strip(snapshot, settings):
-    sources = snapshot["sources"]
-    last = max((s["lastSuccessfulAt"] for s in sources.values() if s["lastSuccessfulAt"]), default=None)
-    at = max((s["lastAttemptedAt"] for s in sources.values() if s["lastAttemptedAt"]), default=last)
-    threshold = timedelta(hours=settings["freshHours"])
-    states = {"current": "🟢 Current", "stale": "🟠 Stale (cached)", "pending_setup": "⚪ Pending setup",
-              "not_configured": "⚪ Not configured", "failed": "🟠 Failed", "unavailable": "⚪ Unavailable",
-              "live_badge": "⚪ Live badge requests", "developer_supplied": "⚪ Developer-supplied"}
-    rows = []
-    for name, entry in sources.items():
-        state = source_state(entry, at, threshold)
-        error = f' · {escape(entry["errorCategory"])}' if entry["errorCategory"] else ""
-        rows.append(f'<li>{escape(entry["source"])} · {states[state]}{error} · '
-                    f'last success {time_label(entry["lastSuccessfulAt"])} · '
-                    f'last attempt {time_label(entry["lastAttemptedAt"])}</li>')
-    return (f'**GitHub · WakaTime · npm** · Last successful sync: {time_label(last)}\n\n'
-            "<details>\n<summary>Data source freshness</summary>\n<ul>\n" +
-            "\n".join(rows) + "\n</ul>\n</details>")
-
-
-def render_header(config, snapshot, presentation):
+def render_header(config, snapshot, presentation, metrics, dashboards):
     identity, settings, links = (config[key] for key in ("identity", "header", "links"))
-    values, descriptions, panels = (presentation[key] for key in ("values", "descriptions", "panels"))
     sections = [f'# Hey, I\'m {identity["name"]} 👋',
                 "\n>\n".join(f"> {line}" for line in settings["introduction"])]
-    buttons = [link(url, picture(f"professional-buttons/{key}", "button.svg", f"{label} · {handle}"))
-               for key, label, handle, url, _, _ in links]
-    sections.append(table([buttons[i:i+3] for i in range(0, len(buttons), 3)]))
+
+    def center(items):
+        return '<p align="center">\n  ' + "\n  ".join(items) + '\n</p>'
 
     def divider(key):
-        return f'<p align="center">{picture(f"decorations/{key}-divider", "divider.svg")}</p>'
+        return center([picture(f"decorations/{key}-divider", "divider.svg")])
 
+    buttons = [link(url, picture(f"professional-buttons/{key}", "button.svg", f"{label} · {handle}", "32%"))
+               for key, label, handle, url, _, _ in links]
+    sections.extend(center(buttons[i:i+3]) for i in range(0, len(buttons), 3))
     sections.append(divider("diamond"))
     headings = ("GitHub & Open-Source Activity", "Developer Experience & Activity",
                 "Achievements & Developer Ecosystem")
-    for (group, metrics), title in zip(config["statistics"].items(), headings, strict=True):
+    for (group, specs), title in zip(config["statistics"].items(), headings, strict=True):
         sections.append(f"## {title}")
-        cells = []
-        for key, label, default, _ in metrics:
-            description = descriptions.get(key, default)
-            value = values[key] if key in ("profile-views", "wakatime") else displayed(values[key])
-            icon = picture(f"statistics-badges/{group}/{key}", "icon.svg", width="36")
-            label_text = compact_text(label.upper()) if group == "achievements" else escape(label.upper())
-            desc_text = compact_text(description) if group == "achievements" else escape(description)
-            cells.append(f'{icon}<br><sub>{label_text}</sub><br><strong>{value}</strong>'
-                         f'<br><sub>{desc_text}</sub>')
         columns = 4 if group == "achievements" else 3
-        sections.append(table([cells[i:i+columns] for i in range(0, len(cells), columns)]))
+        width = "24%" if columns == 4 else "32%"
+        cards = [picture(f"statistics-badges/{group}/{key}", "card.svg", metric_description(metrics[key]), width)
+                 for key, *_ in specs]
+        sections.extend(center(cards[i:i+columns]) for i in range(0, len(cards), columns))
+        if group == "github":
+            sections.append(center([link(identity["github_url"], external_badge(
+                config["views"]["badge"], "Live Komarev profile badge requests"))]))
+        if group == "developer-activity" and metrics["wakatime"]["value"] is None:
+            waka_url = "https://wakatime.com/@" + config["waka"]["account"]
+            badge = "https://wakatime.com/badge/user/" + config["waka"]["account"] + ".svg"
+            sections.append(center([link(waka_url, external_badge(badge, "Official WakaTime accumulated coding duration"))]))
     sections.append(divider("circuit"))
+    for key, _, title, _ in config["dashboards"]["dashboards"]:
+        sections.append(center([picture(f"dashboards/{key}", "dashboard.svg",
+                                        dashboard_description(title, identity, dashboards[key]), compact=True)]))
 
-    for key, title, label, specs in config["dashboards"]["dashboards"]:
-        sections.append(f"## `{title}`")
-        status = presentation["dashboardStatus"][key]
-        sections.append(f'**{label}** · {status}')
-        if key == "project-performance":
-            sections.append(escape(presentation["projectName"]))
-        cells = []
-        for spec in specs:
-            chart, name, default, _, _ = spec
-            entry = panels[chart]
-            desc = entry.get("description", default)
-            value = displayed(entry.get("displayValue", entry["value"])) if entry["value"] is not None else "No data"
-            if entry.get("evidenceUrl") and entry["value"] is not None:
-                value = link(entry["evidenceUrl"], value)
-            graphic = picture(f"dashboards/{key}/{chart}", "chart.svg")
-            cells.append(f'<sub><strong>{compact_text(name)}</strong></sub><br><strong>{value}</strong>'
-                         f'<br>{graphic}<br><sub>{compact_text(desc)}</sub>')
-        sections.append(table([cells]))
-
-    sections.extend((divider("pulse"), f'## `{identity["username"]} / recently-updated`'))
-    sections.append("Most recently pushed eligible public repositories.")
-    repos = presentation["recent"]
-    if repos:
-        colors = {"blue": "🔵", "amber": "🟡", "cyan": "🔹", "orange": "🟠", "purple": "🟣"}
-        recent_cfg = config["recent"]
-        cells = []
-        for repo in repos[:recent_cfg["limit"]]:
-            desc = repo["description"]
-            if len(desc) > recent_cfg["descriptionLength"]:
-                desc = desc[:recent_cfg["descriptionLength"]].rsplit(" ", 1)[0] + "…"
-            language = repo["language"] or "Language unlisted"
-            color = colors.get(recent_cfg["language"].get(language), "⚪")
-            cells.append(f'<strong>{link(repo["url"], compact_text(repo["name"]))}</strong><br><sub>{compact_text(desc)}</sub>'
-                         f'<br><sub>{color} {escape(language)} · {repo["pushedAt"][:10]} · ★ {repo["stars"]:,}</sub>')
-        sections.append(table([cells]))
-    else:
-        sections.append("Repository activity unavailable.")
-    sections.append(link(identity["github_url"] + "?tab=repositories", "Explore all repositories"))
+    sections.extend((divider("pulse"), "## Recently Updated Projects"))
+    recent = presentation["recent"][:config["recent"]["limit"]]
+    if recent:
+        cards = [link(repo["url"], picture(f"recent-activity/repository-cards/slot-{index}", "repository.svg",
+                                         repository_description(repo), "32%"))
+                 for index, repo in enumerate(recent, 1)]
+        sections.append(center(cards))
+    sections.append(center([link(identity["github_url"] + "?tab=repositories", "Explore all repositories")]))
     sections.extend((divider("signal"),
-                     f'<p align="center">{picture("typing-animation", "typing.svg", "Think · Build · Innovate · Ship. " + config["typing"]["statements"][0])}</p>',
-                     status_strip(snapshot, settings)))
+                     center([picture("typing-animation", "typing.svg",
+                                     "Think · Build · Innovate · Ship. " + config["typing"]["statements"][0])])))
+    last = max((record["lastSuccessfulAt"] for record in snapshot["sources"].values()
+                if record["lastSuccessfulAt"]), default=None)
+    sections.append(f'<p align="center"><sub>GitHub · WakaTime · npm · Last successful sync {time_label(last)} · '
+                    '<a href="./profile-system/documentation/seo/README.md">Profile data</a></sub></p>')
     return "\n\n".join(sections)
-
-
 def present(config, snapshot, achievements, project, production):
     sources = snapshot["sources"]
 
@@ -202,14 +139,13 @@ def present(config, snapshot, achievements, project, production):
     participation = len(events)-len(awards)
     window = config["npm"]["primaryWindow"]
     npm_total = downloads.get("totals", {}).get(str(window))
-    waka_url = "https://wakatime.com/badge/user/" + config["waka"]["account"] + ".svg"
     waka_value = (hour_minutes(waka["seconds"]) if waka else
-                  external_badge(waka_url, "Official WakaTime accumulated coding duration"))
+                  "Official badge")
     latest = sources["github"]["lastSuccessfulAt"]
     date_label = github.get("createdAt")
     values = {
         "followers": github.get("followers"), "repositories": github.get("repositories"),
-        "profile-views": external_badge(config["views"]["badge"], "Live Komarev badge request count"),
+        "profile-views": None,
         "total-stars": github.get("stars"), "contributions": graph.get("total"),
         "pull-requests": pull.get("total"), "wakatime": waka_value, "github-since": date_label,
         "github-time": hour_minutes(active["seconds"]) if active else
