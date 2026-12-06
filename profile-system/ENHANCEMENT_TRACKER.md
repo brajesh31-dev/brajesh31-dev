@@ -55,6 +55,12 @@ The first [Actions refresh](https://github.com/brajesh31-dev/brajesh31-dev/actio
 
 Use the [header guide](documentation/sections/header/professional-header.md) and [data and credentials](documentation/integrations/header-sources.md) to continue. Enhancement 04 awaits a scope brief.
 
+### E03 visual fidelity correction
+
+The written specification was implemented with complete independent graphical cards and dashboards. The 1200 × 250 dashboards have compact 2 × 2 alternatives. The 13 metric cards, three dashboards, recent repositories, and public documentation share one normalized snapshot. The live Komarev and official WakaTime fallback remain independent images. E01, E02 and sections outside the E03 boundaries are unchanged.
+
+Local Chrome validation covered dark and light modes at 840 px and 390 px. The design brief supplied written dimensions, but the comparison screenshot was unavailable. Reference-image parity remains unverified. See the [E03 design specification](documentation/design-system/enhancement-03/VISUAL_SPECIFICATION.md), [generation guide](documentation/sections/header/E03-generation.md) and [public profile index](documentation/seo/README.md). Enhancement 04 is pending.
+
 ## Existing profile sections
 
 The current README includes the hero, professional availability card, introduction and “What I Build,” About Me and executive summary, Developer DNA, Developer World and Space Station, journey map, flagship projects, coding activity and language radar, blog posts, 3D contribution map, GitHub stats and trophies, Developer Impact Dashboard, network and timeline, Terminal, Achievement Museum, RPG and Git Animals, expertise, quotes, Koi Pond, contribution games and contact sections.
