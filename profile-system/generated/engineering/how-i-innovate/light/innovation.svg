@@ -1,0 +1,226 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="425" viewBox="0 0 1200 425" role="img" aria-labelledby="title description">
+  <title id="title">research / innovation-lab</title>
+  <desc id="description">Eight-stage research cycle with a notebook, experimental network and animated orbital innovation core.</desc>
+  <defs>
+    <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#00677B" />
+      <stop offset="0.55" stop-color="#135BA3" />
+      <stop offset="1" stop-color="#6941A5" />
+    </linearGradient>
+    <linearGradient id="face" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#EAF0F5" />
+      <stop offset="1" stop-color="#F6F8FA" />
+    </linearGradient>
+    <radialGradient id="radial">
+      <stop offset="0" stop-color="#135BA3" />
+      <stop offset="1" stop-color="#EAF0F5" />
+    </radialGradient>
+    <linearGradient id="ascii" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#00677B" />
+      <stop offset="0.52" stop-color="#135BA3" />
+      <stop offset="1" stop-color="#196B37" />
+    </linearGradient>
+    <style>
+@keyframes spin {to{transform:rotate(360deg)}}
+@keyframes breathe {0%,100%{opacity:.48}50%{opacity:1}}
+@keyframes scan {0%{transform:translateY(0);opacity:0}10%,90%{opacity:.8}100%{transform:translateY(var(--travel));opacity:0}}
+@keyframes sweep {0%{transform:translateX(0);opacity:0}12%,88%{opacity:.62}100%{transform:translateX(var(--travel));opacity:0}}
+@keyframes signal {to{stroke-dashoffset:-68}}
+@keyframes reveal {0%{opacity:.32}35%,100%{opacity:1}}
+@keyframes grow {from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.rotate{transform-box:fill-box;transform-origin:center;animation:spin var(--speed,18s) linear infinite}
+.reverse{animation-direction:reverse}
+.glow{animation:breathe var(--speed,4s) ease-in-out infinite;animation-delay:var(--delay,0s)}
+.scan{animation:scan var(--speed,6s) ease-in-out infinite}
+.sweep{animation:sweep var(--speed,9s) linear infinite}
+.signal{stroke-dasharray:5 12;animation:signal var(--speed,1.6s) linear infinite}
+.reveal{animation:reveal 4.8s ease both;animation-delay:var(--delay,0s)}
+.progress{transform-box:fill-box;transform-origin:left;animation:grow var(--duration) linear infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.scan,.sweep,.progress{display:none}}
+
+@keyframes sequence{0%,20%{opacity:1}38%,100%{opacity:.32}}
+.sequence{animation:sequence var(--period,8s) ease-in-out infinite;animation-delay:var(--delay,0s)}
+@media(prefers-reduced-motion:reduce){.sequence{animation:none}}
+</style>
+  </defs>
+  <rect x="1" y="1" width="1198" height="423" rx="15" fill="url(#face)" stroke="url(#edge)" stroke-width="1.4" />
+  <path d="M21 66v326M45 66v326M69 66v326M93 66v326M117 66v326M141 66v326M165 66v326M189 66v326M213 66v326M237 66v326M261 66v326M285 66v326M309 66v326M333 66v326M357 66v326M381 66v326M405 66v326M429 66v326M453 66v326M477 66v326M501 66v326M525 66v326M549 66v326M573 66v326M597 66v326M621 66v326M645 66v326M669 66v326M693 66v326M717 66v326M741 66v326M765 66v326M789 66v326M813 66v326M837 66v326M861 66v326M885 66v326M909 66v326M933 66v326M957 66v326M981 66v326M1005 66v326M1029 66v326M1053 66v326M1077 66v326M1101 66v326M1125 66v326M1149 66v326M1173 66v326M21 66h1158M21 90h1158M21 114h1158M21 138h1158M21 162h1158M21 186h1158M21 210h1158M21 234h1158M21 258h1158M21 282h1158M21 306h1158M21 330h1158M21 354h1158M21 378h1158" fill="none" stroke="#C5CDD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.28" />
+  <text x="25" y="36" font-size="24" fill="#1F2328" font-weight="800" font-family="ui-monospace, Consolas, monospace">research / innovation-lab</text>
+  <text x="1173" y="34" font-size="12" fill="#00677B" font-weight="680" font-family="ui-monospace, Consolas, monospace" text-anchor="end">IDEAS → EXPERIMENTS → PRACTICAL SOLUTIONS</text>
+  <path d="M25 56H1175" fill="none" stroke="#C5CDD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M45 144H1148Q1173 144 1173 169V286Q1173 311 1148 311H45" fill="none" stroke="#00677B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M45 144H1148Q1173 144 1173 169V286Q1173 311 1148 311H45" fill="none" stroke="#00677B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <g transform="translate(25 79)" id="research-stage-1">
+    <rect x="0" y="0" width="270" height="55" rx="11" fill="#EAF0F5" stroke="#C5CDD8" />
+    <path d="M2 8V47" fill="none" stroke="#00677B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" class="sequence" style="--delay:0.0s" />
+    <text x="13" y="19" font-size="10" fill="#00677B" font-weight="730" font-family="ui-monospace, Consolas, monospace">01</text>
+    <text x="39" y="21" font-size="14" fill="#1F2328" font-weight="740" font-family="system-ui, Helvetica, sans-serif">Identify</text>
+    <text x="13" y="43" font-size="11" fill="#57606A" font-weight="500" font-family="ui-monospace, Consolas, monospace">Real-world problem</text>
+  </g>
+  <path d="M160 134v10" fill="none" stroke="#00677B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(318 79)" id="research-stage-2">
+    <rect x="0" y="0" width="270" height="55" rx="11" fill="#EAF0F5" stroke="#C5CDD8" />
+    <path d="M2 8V47" fill="none" stroke="#00677B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" class="sequence" style="--delay:0.72s" />
+    <text x="13" y="19" font-size="10" fill="#00677B" font-weight="730" font-family="ui-monospace, Consolas, monospace">02</text>
+    <text x="39" y="21" font-size="14" fill="#1F2328" font-weight="740" font-family="system-ui, Helvetica, sans-serif">Investigate</text>
+    <text x="13" y="43" font-size="11" fill="#57606A" font-weight="500" font-family="ui-monospace, Consolas, monospace">Existing solutions</text>
+  </g>
+  <path d="M453 134v10" fill="none" stroke="#00677B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(611 79)" id="research-stage-3">
+    <rect x="0" y="0" width="270" height="55" rx="11" fill="#EAF0F5" stroke="#C5CDD8" />
+    <path d="M2 8V47" fill="none" stroke="#00677B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" class="sequence" style="--delay:1.44s" />
+    <text x="13" y="19" font-size="10" fill="#00677B" font-weight="730" font-family="ui-monospace, Consolas, monospace">03</text>
+    <text x="39" y="21" font-size="14" fill="#1F2328" font-weight="740" font-family="system-ui, Helvetica, sans-serif">Research</text>
+    <text x="13" y="43" font-size="11" fill="#57606A" font-weight="500" font-family="ui-monospace, Consolas, monospace">Emerging technologies</text>
+  </g>
+  <path d="M746 134v10" fill="none" stroke="#00677B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(904 79)" id="research-stage-4">
+    <rect x="0" y="0" width="270" height="55" rx="11" fill="#EAF0F5" stroke="#C5CDD8" />
+    <path d="M2 8V47" fill="none" stroke="#00677B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" class="sequence" style="--delay:2.16s" />
+    <text x="13" y="19" font-size="10" fill="#00677B" font-weight="730" font-family="ui-monospace, Consolas, monospace">04</text>
+    <text x="39" y="21" font-size="14" fill="#1F2328" font-weight="740" font-family="system-ui, Helvetica, sans-serif">Prototype</text>
+    <text x="13" y="43" font-size="11" fill="#57606A" font-weight="500" font-family="ui-monospace, Consolas, monospace">Proof of concept</text>
+  </g>
+  <path d="M1039 134v10" fill="none" stroke="#00677B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(904 319)" id="research-stage-5">
+    <rect x="0" y="0" width="270" height="55" rx="11" fill="#EAF0F5" stroke="#C5CDD8" />
+    <path d="M2 8V47" fill="none" stroke="#6941A5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" class="sequence" style="--delay:2.88s" />
+    <text x="13" y="19" font-size="10" fill="#6941A5" font-weight="730" font-family="ui-monospace, Consolas, monospace">05</text>
+    <text x="39" y="21" font-size="14" fill="#1F2328" font-weight="740" font-family="system-ui, Helvetica, sans-serif">Experiment</text>
+    <text x="13" y="43" font-size="11" fill="#57606A" font-weight="500" font-family="ui-monospace, Consolas, monospace">Alternative approaches</text>
+  </g>
+  <path d="M1039 311v8" fill="none" stroke="#00677B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(611 319)" id="research-stage-6">
+    <rect x="0" y="0" width="270" height="55" rx="11" fill="#EAF0F5" stroke="#C5CDD8" />
+    <path d="M2 8V47" fill="none" stroke="#6941A5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" class="sequence" style="--delay:3.5999999999999996s" />
+    <text x="13" y="19" font-size="10" fill="#6941A5" font-weight="730" font-family="ui-monospace, Consolas, monospace">06</text>
+    <text x="39" y="21" font-size="14" fill="#1F2328" font-weight="740" font-family="system-ui, Helvetica, sans-serif">Evaluate</text>
+    <text x="13" y="43" font-size="11" fill="#57606A" font-weight="500" font-family="ui-monospace, Consolas, monospace">Results &amp; evidence</text>
+  </g>
+  <path d="M746 311v8" fill="none" stroke="#00677B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(318 319)" id="research-stage-7">
+    <rect x="0" y="0" width="270" height="55" rx="11" fill="#EAF0F5" stroke="#C5CDD8" />
+    <path d="M2 8V47" fill="none" stroke="#6941A5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" class="sequence" style="--delay:4.32s" />
+    <text x="13" y="19" font-size="10" fill="#6941A5" font-weight="730" font-family="ui-monospace, Consolas, monospace">07</text>
+    <text x="39" y="21" font-size="14" fill="#1F2328" font-weight="740" font-family="system-ui, Helvetica, sans-serif">Refine</text>
+    <text x="13" y="43" font-size="11" fill="#57606A" font-weight="500" font-family="ui-monospace, Consolas, monospace">Iterative improvements</text>
+  </g>
+  <path d="M453 311v8" fill="none" stroke="#00677B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(25 319)" id="research-stage-8">
+    <rect x="0" y="0" width="270" height="55" rx="11" fill="#EAF0F5" stroke="#C5CDD8" />
+    <path d="M2 8V47" fill="none" stroke="#6941A5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" class="sequence" style="--delay:5.04s" />
+    <text x="13" y="19" font-size="10" fill="#6941A5" font-weight="730" font-family="ui-monospace, Consolas, monospace">08</text>
+    <text x="39" y="21" font-size="14" fill="#1F2328" font-weight="740" font-family="system-ui, Helvetica, sans-serif">Apply</text>
+    <text x="13" y="43" font-size="11" fill="#57606A" font-weight="500" font-family="ui-monospace, Consolas, monospace">Practical applications</text>
+  </g>
+  <path d="M160 311v8" fill="none" stroke="#00677B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="116" y="170" width="340" height="112" rx="11" fill="#EAF0F5" stroke="#C5CDD8" />
+  <text x="133" y="191" font-size="12" fill="#00677B" font-weight="740" font-family="ui-monospace, Consolas, monospace">RESEARCH NOTES</text>
+  <circle cx="140" cy="208" r="2" fill="#00677B" stroke="none" class="glow" style="--delay:0.0s" />
+  <path d="M151 208h220" fill="none" stroke="#57606A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <path d="M151 208h73" fill="none" stroke="#00677B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="sequence" style="--delay:0.0s" />
+  <circle cx="140" cy="224" r="2" fill="#00677B" stroke="none" class="glow" style="--delay:0.35s" />
+  <path d="M151 224h255" fill="none" stroke="#57606A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <path d="M151 224h85" fill="none" stroke="#00677B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="sequence" style="--delay:0.5s" />
+  <circle cx="140" cy="240" r="2" fill="#00677B" stroke="none" class="glow" style="--delay:0.7s" />
+  <path d="M151 240h180" fill="none" stroke="#57606A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <path d="M151 240h60" fill="none" stroke="#00677B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="sequence" style="--delay:1.0s" />
+  <circle cx="140" cy="256" r="2" fill="#00677B" stroke="none" class="glow" style="--delay:1.0499999999999998s" />
+  <path d="M151 256h240" fill="none" stroke="#57606A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <path d="M151 256h80" fill="none" stroke="#00677B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="sequence" style="--delay:1.5s" />
+  <rect x="743" y="170" width="340" height="112" rx="11" fill="#EAF0F5" stroke="#C5CDD8" />
+  <text x="760" y="191" font-size="12" fill="#6941A5" font-weight="730" font-family="ui-monospace, Consolas, monospace">EXPERIMENTAL MODELS</text>
+  <circle cx="780" cy="207" r="3" fill="#6941A5" stroke="none" class="glow" />
+  <path d="M780 207L861 207" fill="none" stroke="#00677B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M780 207L861 207" fill="none" stroke="#00677B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <path d="M780 207L861 223" fill="none" stroke="#00677B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M780 207L861 223" fill="none" stroke="#00677B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <path d="M780 207L861 239" fill="none" stroke="#00677B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M780 207L861 239" fill="none" stroke="#00677B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <path d="M780 207L861 255" fill="none" stroke="#00677B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M780 207L861 255" fill="none" stroke="#00677B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <circle cx="780" cy="223" r="3" fill="#6941A5" stroke="none" class="glow" />
+  <path d="M780 223L861 207" fill="none" stroke="#00677B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M780 223L861 207" fill="none" stroke="#00677B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <path d="M780 223L861 223" fill="none" stroke="#00677B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M780 223L861 223" fill="none" stroke="#00677B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <path d="M780 223L861 239" fill="none" stroke="#00677B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M780 223L861 239" fill="none" stroke="#00677B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <path d="M780 223L861 255" fill="none" stroke="#00677B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M780 223L861 255" fill="none" stroke="#00677B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <circle cx="780" cy="239" r="3" fill="#6941A5" stroke="none" class="glow" />
+  <path d="M780 239L861 207" fill="none" stroke="#00677B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M780 239L861 207" fill="none" stroke="#00677B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <path d="M780 239L861 223" fill="none" stroke="#00677B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M780 239L861 223" fill="none" stroke="#00677B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <path d="M780 239L861 239" fill="none" stroke="#00677B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M780 239L861 239" fill="none" stroke="#00677B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <path d="M780 239L861 255" fill="none" stroke="#00677B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M780 239L861 255" fill="none" stroke="#00677B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <circle cx="861" cy="207" r="3" fill="#00677B" stroke="none" class="glow" />
+  <path d="M861 207L942 207" fill="none" stroke="#6941A5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M861 207L942 207" fill="none" stroke="#6941A5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <path d="M861 207L942 223" fill="none" stroke="#6941A5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M861 207L942 223" fill="none" stroke="#6941A5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <path d="M861 207L942 239" fill="none" stroke="#6941A5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M861 207L942 239" fill="none" stroke="#6941A5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <circle cx="861" cy="223" r="3" fill="#00677B" stroke="none" class="glow" />
+  <path d="M861 223L942 207" fill="none" stroke="#6941A5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M861 223L942 207" fill="none" stroke="#6941A5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <path d="M861 223L942 223" fill="none" stroke="#6941A5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M861 223L942 223" fill="none" stroke="#6941A5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <path d="M861 223L942 239" fill="none" stroke="#6941A5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M861 223L942 239" fill="none" stroke="#6941A5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <circle cx="861" cy="239" r="3" fill="#00677B" stroke="none" class="glow" />
+  <path d="M861 239L942 207" fill="none" stroke="#6941A5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M861 239L942 207" fill="none" stroke="#6941A5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <path d="M861 239L942 223" fill="none" stroke="#6941A5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M861 239L942 223" fill="none" stroke="#6941A5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <path d="M861 239L942 239" fill="none" stroke="#6941A5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M861 239L942 239" fill="none" stroke="#6941A5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <circle cx="861" cy="255" r="3" fill="#00677B" stroke="none" class="glow" />
+  <path d="M861 255L942 207" fill="none" stroke="#6941A5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M861 255L942 207" fill="none" stroke="#6941A5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <path d="M861 255L942 223" fill="none" stroke="#6941A5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M861 255L942 223" fill="none" stroke="#6941A5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <path d="M861 255L942 239" fill="none" stroke="#6941A5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M861 255L942 239" fill="none" stroke="#6941A5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <circle cx="942" cy="207" r="3" fill="#6941A5" stroke="none" class="glow" />
+  <path d="M942 207L1023 207" fill="none" stroke="#00677B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M942 207L1023 207" fill="none" stroke="#00677B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <path d="M942 207L1023 223" fill="none" stroke="#00677B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M942 207L1023 223" fill="none" stroke="#00677B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <circle cx="942" cy="223" r="3" fill="#6941A5" stroke="none" class="glow" />
+  <path d="M942 223L1023 207" fill="none" stroke="#00677B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M942 223L1023 207" fill="none" stroke="#00677B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <path d="M942 223L1023 223" fill="none" stroke="#00677B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M942 223L1023 223" fill="none" stroke="#00677B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <circle cx="942" cy="239" r="3" fill="#6941A5" stroke="none" class="glow" />
+  <path d="M942 239L1023 207" fill="none" stroke="#00677B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M942 239L1023 207" fill="none" stroke="#00677B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <path d="M942 239L1023 223" fill="none" stroke="#00677B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M942 239L1023 223" fill="none" stroke="#00677B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <circle cx="1023" cy="207" r="3" fill="#6941A5" stroke="none" />
+  <circle cx="1023" cy="223" r="3" fill="#6941A5" stroke="none" />
+  <circle cx="600" cy="225" r="66" fill="url(#radial)" stroke="none" opacity="0.25" />
+  <g class="rotate" style="--speed:7s">
+    <circle cx="600" cy="225" r="28" fill="none" stroke="#6941A5" stroke-dasharray="5 8" opacity="0.65" />
+    <circle cx="628" cy="225" r="4" fill="#6941A5" stroke="none" />
+    <circle cx="572" cy="225" r="2.5" fill="#6941A5" stroke="none" />
+  </g>
+  <g class="rotate" style="--speed:12s">
+    <circle cx="600" cy="225" r="44" fill="none" stroke="#00677B" stroke-dasharray="5 8" opacity="0.65" />
+    <circle cx="644" cy="225" r="4" fill="#00677B" stroke="none" />
+    <circle cx="556" cy="225" r="2.5" fill="#00677B" stroke="none" />
+  </g>
+  <g class="rotate" style="--speed:17s">
+    <circle cx="600" cy="225" r="63" fill="none" stroke="#135BA3" stroke-dasharray="5 8" opacity="0.65" />
+    <circle cx="663" cy="225" r="4" fill="#135BA3" stroke="none" />
+    <circle cx="537" cy="225" r="2.5" fill="#135BA3" stroke="none" />
+  </g>
+  <circle cx="600" cy="225" r="15" fill="#6941A5" stroke="none" class="glow" />
+  <path d="M456 225H533M666 225H743" fill="none" stroke="#6941A5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.27" />
+  <path d="M456 225H533M666 225H743" fill="none" stroke="#6941A5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.81" class="signal" style="--speed:2.6s;--delay:0s" />
+  <text x="600" y="405" font-size="14" fill="#1F2328" font-weight="740" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">QUESTION THE EXISTING · EXPERIMENT WITH THE NEW</text>
+</svg>
