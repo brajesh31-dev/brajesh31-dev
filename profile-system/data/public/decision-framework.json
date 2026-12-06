@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "developer": "Brajesh Kumar",
+  "github": "brajesh31-dev",
+  "factors": [
+    [
+      "Performance",
+      "Speed & efficiency",
+      "cyan"
+    ],
+    [
+      "Scalability",
+      "Growth & capacity",
+      "blue"
+    ],
+    [
+      "Reliability",
+      "Stability & resilience",
+      "green"
+    ],
+    [
+      "Security",
+      "Risk & protection",
+      "amber"
+    ],
+    [
+      "Maintainability",
+      "Long-term development",
+      "purple"
+    ],
+    [
+      "Complexity",
+      "Simplicity & clarity",
+      "blue"
+    ],
+    [
+      "Cost",
+      "Resource efficiency",
+      "orange"
+    ],
+    [
+      "User Experience",
+      "Practical usability",
+      "cyan"
+    ]
+  ]
+}
