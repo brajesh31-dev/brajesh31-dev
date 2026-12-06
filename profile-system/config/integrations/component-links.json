@@ -11,7 +11,7 @@
     "github-time": "developer-activity.md",
     "hackathon-awards": "achievements.md#events",
     "hackathons": "achievements.md#events",
-    "npm-packages": "npm-packages",
+    "npm-packages": "engineering-impact.md#published-packages",
     "npm-downloads": "engineering-impact.md"
   },
   "dashboards": {
