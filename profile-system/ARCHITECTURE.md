@@ -25,3 +25,5 @@ Use lowercase kebab case for section and visual directories. Store theme variant
 Enhancement 04 shares the E03 REST and GraphQL snapshots. The About generator adds a validated current-avatar cache, starter and carousel animations, native picture anchors, and public Markdown and JSON equivalents. The same refresh workflow publishes both guarded README ranges. See the [About Me architecture and commands](documentation/sections/about/README.md).
 
 Enhancement 05 reads the shared repository snapshot. Its independent public-evidence adapter checks GitHub releases and completed workflow results. The Engineering generator verifies the byte-identical original HTML and asset hashes before rendering its guarded block, themed SVGs, and public equivalents. The existing refresh publishes all three guarded sections. [Engineering profile](documentation/engineering/README.md)
+
+E06 uses curated records, independent SVGs, a guarded README range, link verification, public Markdown and JSON. The existing profile refresh republishes the showcase, and Developer Universe builds searchable project routes from the shared data.
