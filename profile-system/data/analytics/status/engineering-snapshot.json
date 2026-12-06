@@ -1,0 +1,90 @@
+{
+  "releases": {
+    "source": "GitHub public releases",
+    "status": "current",
+    "lastAttemptedAt": "2026-12-06T18:20:39+00:00",
+    "lastSuccessfulAt": "2026-12-06T18:20:39+00:00",
+    "errorCategory": null,
+    "data": [
+      {
+        "repository": "FailureLens-AI",
+        "tag": "v0.1.1",
+        "name": "FailureLens AI v0.1.1",
+        "url": "https://github.com/brajesh31-dev/FailureLens-AI/releases/tag/v0.1.1",
+        "publishedAt": "2026-12-05T14:31:37Z",
+        "prerelease": true
+      },
+      {
+        "repository": "FailureLens-AI",
+        "tag": "v0.1.0",
+        "name": "FailureLens AI v0.1.0",
+        "url": "https://github.com/brajesh31-dev/FailureLens-AI/releases/tag/v0.1.0",
+        "publishedAt": "2026-12-05T12:17:16Z",
+        "prerelease": true
+      },
+      {
+        "repository": "GitScope",
+        "tag": "v1.0.1",
+        "name": "GitScope v1.0.1",
+        "url": "https://github.com/brajesh31-dev/GitScope/releases/tag/v1.0.1",
+        "publishedAt": "2026-12-05T10:54:03Z",
+        "prerelease": false
+      },
+      {
+        "repository": "GitScope",
+        "tag": "v1.0.0",
+        "name": "GitScope v1.0.0",
+        "url": "https://github.com/brajesh31-dev/GitScope/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-05T10:47:19Z",
+        "prerelease": false
+      },
+      {
+        "repository": "VerityCore",
+        "tag": "v1.0.0",
+        "name": "v1.0.0",
+        "url": "https://github.com/brajesh31-dev/VerityCore/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-05T09:41:48Z",
+        "prerelease": false
+      }
+    ]
+  },
+  "workflows": {
+    "source": "GitHub public workflow results",
+    "status": "current",
+    "lastAttemptedAt": "2026-12-06T18:20:39+00:00",
+    "lastSuccessfulAt": "2026-12-06T18:20:39+00:00",
+    "errorCategory": null,
+    "data": [
+      {
+        "name": "Update profile header",
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/47682590871",
+        "conclusion": "success",
+        "updatedAt": "2026-12-06T18:01:11Z"
+      },
+      {
+        "name": "Update profile header",
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/47682369689",
+        "conclusion": "success",
+        "updatedAt": "2026-12-06T17:59:08Z"
+      },
+      {
+        "name": "Update profile header",
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/47678414418",
+        "conclusion": "success",
+        "updatedAt": "2026-12-06T17:19:44Z"
+      },
+      {
+        "name": "Update profile header",
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/47678177537",
+        "conclusion": "success",
+        "updatedAt": "2026-12-06T17:17:28Z"
+      },
+      {
+        "name": "Update profile header",
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/47678045780",
+        "conclusion": "success",
+        "updatedAt": "2026-12-06T17:16:06Z"
+      }
+    ]
+  }
+}
