@@ -75,7 +75,7 @@
   <path d="M12 41v259M36 41v259M60 41v259M84 41v259M108 41v259M132 41v259M156 41v259M180 41v259M204 41v259M228 41v259M252 41v259M276 41v259M300 41v259M324 41v259M348 41v259M372 41v259M396 41v259M420 41v259M444 41v259M468 41v259M492 41v259M516 41v259M540 41v259M564 41v259M588 41v259M12 41h596M12 65h596M12 89h596M12 113h596M12 137h596M12 161h596M12 185h596M12 209h596M12 233h596M12 257h596M12 281h596" fill="none" stroke="#30363D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.28" />
   <text x="19" y="28" font-size="13" fill="#E3B341" font-weight="760" font-family="ui-monospace, Consolas, monospace">TECHNICAL VIEW / 08</text>
   <text x="601" y="28" font-size="10" fill="#8B949E" font-weight="650" font-family="ui-monospace, Consolas, monospace" text-anchor="end">AUGMENTED REALITY</text>
-  <g transform="translate(310 238) scale(2.05)">
+  <g transform="translate(310 221) scale(1.77)">
     <ellipse cx="2" cy="27" rx="94" ry="22" fill="#0F141B" opacity="0.55" />
     <ellipse cx="0" cy="14" rx="106" ry="37" fill="url(#halo)" opacity="0.36" />
     <g opacity="1">
@@ -114,19 +114,21 @@
     <circle cx="69.66" cy="-8.27" r="1.8" fill="#E3B341" stroke="none" />
     <circle cx="9.459999999999999" cy="21.83" r="1.8" fill="#E3B341" stroke="none" />
     <circle cx="-71.38" cy="-18.59" r="1.8" fill="#E3B341" stroke="none" />
-    <g class="float" transform="translate(-18 -108)">
-      <g transform="translate(-10 4)">
-        <polygon points="4.00,0.00 51.00,-4.00 51.00,82.00 47.00,86.00 0.00,86.00 0.00,3.00" fill="url(#side)" stroke="#E3B341" stroke-linejoin="round" stroke-width="1" />
-        <rect x="0" y="0" width="47" height="86" rx="3" fill="#0F141B" stroke="#E3B341" />
-        <rect x="2" y="2" width="43" height="10" rx="2" fill="url(#glass)" stroke="none" opacity="0.64" />
-        <text x="6" y="10" font-size="6.4" fill="#F0F6FC" font-weight="760" font-family="ui-monospace, Consolas, monospace">AR STUDIO</text>
-        <g opacity="1">
-          <polygon points="47.30,-49.69 31.82,-41.95 31.82,-25.95 47.30,-33.69" fill="url(#edge)" stroke="#E3B341" stroke-linejoin="round" stroke-width="0.7" />
-          <polygon points="31.82,-41.95 15.48,-50.12 15.48,-34.12 31.82,-25.95" fill="url(#side)" stroke="#E3B341" stroke-linejoin="round" stroke-width="0.7" />
-          <polygon points="30.96,-57.86 47.30,-49.69 31.82,-41.95 15.48,-50.12" fill="url(#glass)" stroke="#E3B341" stroke-linejoin="round" stroke-width="0.85" />
-          <path d="M30.96 -57.86L47.30 -49.69L31.82 -41.95" fill="none" stroke="#E3B341" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+    <g transform="translate(-18 -108)">
+      <g class="float">
+        <g transform="translate(-10 4)">
+          <polygon points="4.00,0.00 51.00,-4.00 51.00,82.00 47.00,86.00 0.00,86.00 0.00,3.00" fill="url(#side)" stroke="#E3B341" stroke-linejoin="round" stroke-width="1" />
+          <rect x="0" y="0" width="47" height="86" rx="3" fill="#0F141B" stroke="#E3B341" />
+          <rect x="2" y="2" width="43" height="10" rx="2" fill="url(#glass)" stroke="none" opacity="0.64" />
+          <text x="6" y="10" font-size="6.4" fill="#F0F6FC" font-weight="760" font-family="ui-monospace, Consolas, monospace">AR STUDIO</text>
+          <g opacity="1">
+            <polygon points="47.30,-49.69 31.82,-41.95 31.82,-25.95 47.30,-33.69" fill="url(#edge)" stroke="#E3B341" stroke-linejoin="round" stroke-width="0.7" />
+            <polygon points="31.82,-41.95 15.48,-50.12 15.48,-34.12 31.82,-25.95" fill="url(#side)" stroke="#E3B341" stroke-linejoin="round" stroke-width="0.7" />
+            <polygon points="30.96,-57.86 47.30,-49.69 31.82,-41.95 15.48,-50.12" fill="url(#glass)" stroke="#E3B341" stroke-linejoin="round" stroke-width="0.85" />
+            <path d="M30.96 -57.86L47.30 -49.69L31.82 -41.95" fill="none" stroke="#E3B341" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+          </g>
+          <path d="M14 77H33" fill="none" stroke="#E3B341" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
         </g>
-        <path d="M14 77H33" fill="none" stroke="#E3B341" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
       </g>
     </g>
     <circle cx="-51" cy="-41" r="16" fill="#0F141B" stroke="#E3B341" />
