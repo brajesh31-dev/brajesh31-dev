@@ -6180,6 +6180,398 @@
       ],
       "external_runtime_dependencies": [],
       "status": "implemented"
+    },
+    {
+      "id": "project-universe-constellation-dark",
+      "name": "Project Constellation",
+      "path": "generated/project-universe/constellation/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E07",
+      "subsection": "project-universe-constellation",
+      "generator": "generators/sections/project_universe/generate.py",
+      "configuration": [
+        "config/layout/project-universe/limits.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 1000,
+        "height": 610
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "project-universe-launch-dark",
+      "name": "Project Launch Sequence",
+      "path": "generated/project-universe/launch/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E07",
+      "subsection": "project-universe-launch",
+      "generator": "generators/sections/project_universe/generate.py",
+      "configuration": [
+        "config/layout/project-universe/limits.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 1000,
+        "height": 480
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "project-universe-galaxy-dark",
+      "name": "Developer Repo Galaxy",
+      "path": "generated/project-universe/galaxy/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E07",
+      "subsection": "project-universe-galaxy",
+      "generator": "generators/sections/project_universe/generate.py",
+      "configuration": [
+        "config/layout/project-universe/limits.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 1000,
+        "height": 807
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "project-universe-solar-dark",
+      "name": "Developer Solar System",
+      "path": "generated/project-universe/solar/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E07",
+      "subsection": "project-universe-solar",
+      "generator": "generators/sections/project_universe/generate.py",
+      "configuration": [
+        "config/layout/project-universe/limits.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 1000,
+        "height": 688
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "project-universe-metro-dark",
+      "name": "Commit Metro",
+      "path": "generated/project-universe/metro/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E07",
+      "subsection": "project-universe-metro",
+      "generator": "generators/sections/project_universe/generate.py",
+      "configuration": [
+        "config/layout/project-universe/limits.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 1000,
+        "height": 711
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "project-universe-map-dark",
+      "name": "Project Map",
+      "path": "generated/project-universe/map/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E07",
+      "subsection": "project-universe-map",
+      "generator": "generators/sections/project_universe/generate.py",
+      "configuration": [
+        "config/layout/project-universe/limits.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 1000,
+        "height": 640
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "project-universe-divider-dark",
+      "name": "Section divider",
+      "path": "generated/project-universe/divider/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E07",
+      "subsection": "project-universe-divider",
+      "generator": "generators/sections/project_universe/generate.py",
+      "configuration": [
+        "config/layout/project-universe/limits.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 1000,
+        "height": 50
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "project-universe-constellation-light",
+      "name": "Project Constellation",
+      "path": "generated/project-universe/constellation/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E07",
+      "subsection": "project-universe-constellation",
+      "generator": "generators/sections/project_universe/generate.py",
+      "configuration": [
+        "config/layout/project-universe/limits.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 1000,
+        "height": 610
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "project-universe-launch-light",
+      "name": "Project Launch Sequence",
+      "path": "generated/project-universe/launch/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E07",
+      "subsection": "project-universe-launch",
+      "generator": "generators/sections/project_universe/generate.py",
+      "configuration": [
+        "config/layout/project-universe/limits.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 1000,
+        "height": 480
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "project-universe-galaxy-light",
+      "name": "Developer Repo Galaxy",
+      "path": "generated/project-universe/galaxy/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E07",
+      "subsection": "project-universe-galaxy",
+      "generator": "generators/sections/project_universe/generate.py",
+      "configuration": [
+        "config/layout/project-universe/limits.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 1000,
+        "height": 807
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "project-universe-solar-light",
+      "name": "Developer Solar System",
+      "path": "generated/project-universe/solar/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E07",
+      "subsection": "project-universe-solar",
+      "generator": "generators/sections/project_universe/generate.py",
+      "configuration": [
+        "config/layout/project-universe/limits.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 1000,
+        "height": 688
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "project-universe-metro-light",
+      "name": "Commit Metro",
+      "path": "generated/project-universe/metro/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E07",
+      "subsection": "project-universe-metro",
+      "generator": "generators/sections/project_universe/generate.py",
+      "configuration": [
+        "config/layout/project-universe/limits.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 1000,
+        "height": 711
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "project-universe-map-light",
+      "name": "Project Map",
+      "path": "generated/project-universe/map/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E07",
+      "subsection": "project-universe-map",
+      "generator": "generators/sections/project_universe/generate.py",
+      "configuration": [
+        "config/layout/project-universe/limits.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 1000,
+        "height": 640
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "project-universe-divider-light",
+      "name": "Section divider",
+      "path": "generated/project-universe/divider/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E07",
+      "subsection": "project-universe-divider",
+      "generator": "generators/sections/project_universe/generate.py",
+      "configuration": [
+        "config/layout/project-universe/limits.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 1000,
+        "height": 50
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
     }
   ]
 }
