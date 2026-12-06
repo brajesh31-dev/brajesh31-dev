@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "developer": "Brajesh Kumar",
+  "github": "brajesh31-dev",
+  "stages": [
+    [
+      "Identify",
+      "Real-world problem"
+    ],
+    [
+      "Investigate",
+      "Existing solutions"
+    ],
+    [
+      "Research",
+      "Emerging technologies"
+    ],
+    [
+      "Prototype",
+      "Proof of concept"
+    ],
+    [
+      "Experiment",
+      "Alternative approaches"
+    ],
+    [
+      "Evaluate",
+      "Results & evidence"
+    ],
+    [
+      "Refine",
+      "Iterative improvements"
+    ],
+    [
+      "Apply",
+      "Practical applications"
+    ]
+  ]
+}
