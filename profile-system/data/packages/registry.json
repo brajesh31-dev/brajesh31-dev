@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "packages": [
+    {
+      "name": "vfx-ui-anime",
+      "maintainer": "brajesh31",
+      "repository": "github.com/Brajesh31/vfx-ui-anime",
+      "evidence": "https://registry.npmjs.org/vfx-ui-anime/latest"
+    }
+  ],
+  "candidates": [
+    "mechmotion-ui",
+    "grainmotion-ui",
+    "pinmotion-ui",
+    "prismora-ui"
+  ]
+}
