@@ -418,7 +418,7 @@ I enjoy moving between different layers of technology, understanding how systems
 
 <p align="center"><a href="./profile-system/documentation/seo/project-universe.md#developer-repo-galaxy"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/project-universe/galaxy/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/project-universe/galaxy/light/visual.svg"><img src="./profile-system/generated/project-universe/galaxy/dark/visual.svg" width="100%" alt="Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: AirKey-Vision, ChatterSphere, FailureLens-AI, Portfolio-Evolution, GitScope, VerityCore, Blogora, Flexora, Portfolio-Genesis, SkyCast"></picture></a></p>
 
-<p align="center"><a href="./profile-system/documentation/seo/project-universe.md#developer-solar-system"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/project-universe/solar/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/project-universe/solar/light/visual.svg"><img src="./profile-system/generated/project-universe/solar/dark/visual.svg" width="100%" alt="Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: Python (591,896 bytes), JavaScript (301,187 bytes), TypeScript (286,865 bytes), HTML (86,426 bytes), CSS (49,762 bytes), PowerShell (29,926 bytes), SCSS (7,828 bytes), Shell (4,362 bytes), C++ (4,058 bytes), Dockerfile (1,450 bytes), CMake (1,388 bytes)"></picture></a></p>
+<p align="center"><a href="./profile-system/documentation/seo/project-universe.md#developer-solar-system"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/project-universe/solar/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/project-universe/solar/light/visual.svg"><img src="./profile-system/generated/project-universe/solar/dark/visual.svg" width="100%" alt="Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: Python (636,041 bytes), JavaScript (301,187 bytes), TypeScript (286,865 bytes), HTML (86,426 bytes), CSS (49,762 bytes), PowerShell (29,926 bytes), SCSS (7,828 bytes), Shell (4,635 bytes), C++ (4,058 bytes), Dockerfile (1,450 bytes), CMake (1,388 bytes)"></picture></a></p>
 
 <p align="center"><a href="./profile-system/documentation/seo/project-universe.md#commit-metro"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/project-universe/metro/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/project-universe/metro/light/visual.svg"><img src="./profile-system/generated/project-universe/metro/dark/visual.svg" width="100%" alt="Trains travel along primary-language routes with repository stations and a shared profile interchange. Repositories: AirKey-Vision, ChatterSphere, FailureLens-AI, Portfolio-Evolution, GitScope, VerityCore, Blogora, Flexora, Portfolio-Genesis, SkyCast"></picture></a></p>
 
@@ -481,13 +481,13 @@ I enjoy moving between different layers of technology, understanding how systems
 
 ## 💻 Programming Language Analytics
 
-<p align="center"><a href="./profile-system/documentation/seo/language-analytics.md#language-spectrum"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/language-analytics/language-spectrum/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/language-analytics/language-spectrum/light/visual.svg"><img src="./profile-system/generated/language-analytics/language-spectrum/dark/visual.svg" width="50%" alt="Python: 591,896 bytes, JavaScript: 301,187 bytes, TypeScript: 286,865 bytes, HTML: 86,426 bytes, CSS: 49,762 bytes, PowerShell: 29,926 bytes, SCSS: 7,828 bytes, Shell: 4,362 bytes, C++: 4,058 bytes, Dockerfile: 1,450 bytes, CMake: 1,388 bytes"></picture></a><a href="./profile-system/documentation/seo/language-analytics.md#repository-distribution"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/language-analytics/repository-distribution/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/language-analytics/repository-distribution/light/visual.svg"><img src="./profile-system/generated/language-analytics/repository-distribution/dark/visual.svg" width="50%" alt="JavaScript: 6 repositories, Python: 4 repositories, HTML: 1 repositories, PowerShell: 1 repositories, TypeScript: 1 repositories"></picture></a></p>
+<p align="center"><a href="./profile-system/documentation/seo/language-analytics.md#language-spectrum"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/language-analytics/language-spectrum/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/language-analytics/language-spectrum/light/visual.svg"><img src="./profile-system/generated/language-analytics/language-spectrum/dark/visual.svg" width="50%" alt="Python: 636,041 bytes, JavaScript: 301,187 bytes, TypeScript: 286,865 bytes, HTML: 86,426 bytes, CSS: 49,762 bytes, PowerShell: 29,926 bytes, SCSS: 7,828 bytes, Shell: 4,635 bytes, C++: 4,058 bytes, Dockerfile: 1,450 bytes, CMake: 1,388 bytes"></picture></a><a href="./profile-system/documentation/seo/language-analytics.md#repository-distribution"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/language-analytics/repository-distribution/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/language-analytics/repository-distribution/light/visual.svg"><img src="./profile-system/generated/language-analytics/repository-distribution/dark/visual.svg" width="50%" alt="JavaScript: 6 repositories, Python: 4 repositories, HTML: 1 repositories, PowerShell: 1 repositories, TypeScript: 1 repositories"></picture></a></p>
 
 <p align="center"><a href="./profile-system/documentation/seo/language-analytics.md#language-timeline"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/language-analytics/language-timeline/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/language-analytics/language-timeline/light/visual.svg"><img src="./profile-system/generated/language-analytics/language-timeline/dark/visual.svg" width="50%" alt="Current language presence by actual repository creation cohorts; not historical learning dates. [{&quot;period&quot;: &quot;2026-11-25&quot;, &quot;repositories&quot;: 1, &quot;languages&quot;: {&quot;HTML&quot;: 1, &quot;JavaScript&quot;: 1, &quot;Python&quot;: 1, &quot;Shell&quot;: 1, &quot;TypeScript&quot;: 1}}, {&quot;period&quot;: &quot;2026-12-04&quot;, &quot;repositories&quot;: 7, &quot;languages&quot;: {&quot;HTML&quot;: 7, &quot;CSS&quot;: 6, &quot;JavaScript&quot;: 6, &quot;PowerShell&quot;: 4, &quot;Python&quot;: 2, &quot;SCSS&quot;: 2, &quot;C++&quot;: 1, &quot;CMake&quot;: 1, &quot;Dockerfile&quot;: 1, &quot;TypeScript&quot;: 1}}, {&quot;period&quot;: &quot;2026-12-05&quot;, &quot;repositories&quot;: 5, &quot;languages&quot;: {&quot;HTML&quot;: 5, &quot;JavaScript&quot;: 5, &quot;CSS&quot;: 4, &quot;Python&quot;: 2, &quot;Dockerfile&quot;: 1, &quot;TypeScript&quot;: 1}}]"></picture></a><a href="./profile-system/documentation/seo/language-analytics.md#activity-radar"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/language-analytics/activity-radar/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/language-analytics/activity-radar/light/visual.svg"><img src="./profile-system/generated/language-analytics/activity-radar/dark/visual.svg" width="50%" alt="Web: 13/13, JS / TS: 12/13, Python: 5/13, Automation: 5/13, Systems: 1/13, Containers: 2/13; overlapping technology groups, not proficiency."></picture></a></p>
 
 <p align="center"><a href="./profile-system/documentation/seo/language-analytics.md#latest-projects-matrix"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/language-analytics/latest-projects-matrix/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/language-analytics/latest-projects-matrix/light/visual.svg"><img src="./profile-system/generated/language-analytics/latest-projects-matrix/dark/visual.svg" width="100%" alt="Newest eligible repositories by UTC creation date, each cell a share of repository detected bytes. AirKey-Vision, ChatterSphere, FailureLens-AI, Portfolio-Evolution, GitScope, VerityCore, Blogora, Flexora, Portfolio-Genesis, SkyCast"></picture></a></p>
 
-<p align="center"><a href="./profile-system/documentation/seo/language-analytics.md#language-territory"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/language-analytics/language-territory/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/language-analytics/language-territory/light/visual.svg"><img src="./profile-system/generated/language-analytics/language-territory/dark/visual.svg" width="100%" alt="Proportional territory areas represent GitHub language bytes, with a complete legend. Python: 591896, JavaScript: 301187, TypeScript: 286865, HTML: 86426, CSS: 49762, PowerShell: 29926, SCSS: 7828, Shell: 4362, C++: 4058, Dockerfile: 1450, CMake: 1388"></picture></a></p>
+<p align="center"><a href="./profile-system/documentation/seo/language-analytics.md#language-territory"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/language-analytics/language-territory/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/language-analytics/language-territory/light/visual.svg"><img src="./profile-system/generated/language-analytics/language-territory/dark/visual.svg" width="100%" alt="Proportional territory areas represent GitHub language bytes, with a complete legend. Python: 636041, JavaScript: 301187, TypeScript: 286865, HTML: 86426, CSS: 49762, PowerShell: 29926, SCSS: 7828, Shell: 4635, C++: 4058, Dockerfile: 1450, CMake: 1388"></picture></a></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/language-analytics/divider/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/language-analytics/divider/light/visual.svg"><img src="./profile-system/generated/language-analytics/divider/dark/visual.svg" width="100%" alt="Decorative moving cyan signals."></picture></p>
 
@@ -549,6 +549,95 @@ I enjoy moving between different layers of technology, understanding how systems
 
 <!-- PROFILE-SYSTEM:GITHUB-INSIGHTS-E10:END -->
 
+<!-- PROFILE-SYSTEM:CONTRIBUTION-UNIVERSE-E11:START -->
+
+## 🧊 Contribution Universe
+
+### 🧊 3D Contribution Map
+
+<!-- 3D CONTRIBUTION MAP — generated by GitHub Action -->
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="Brajesh Kumar 3D Contribution Map" />
+</div>
+
+### 🏙️ Contribution City & Achievements
+
+<p align="center"><img src="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/main/contribution-city.svg" alt="brajesh31-dev Contribution City" width="50%" /><img src="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/main/metrics/metrics-achievements.svg" alt="brajesh31-dev GitHub achievements and fortune card" width="50%" /></p>
+
+### Skyline
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/skyline/skyline.svg" alt="brajesh31-dev GitHub contribution skyline" width="100%" />
+</p>
+
+### 📊 Contribution Graph
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/main/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/main/output/github-contribution-grid-snake.svg">
+    <img width="100%" alt="GitHub contribution graph animation" src="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/main/output/github-contribution-grid-snake.svg">
+  </picture>
+</div>
+
+### Pacman
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/pacman/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/pacman/pacman-contribution-graph.svg">
+    <img src="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/pacman/pacman-contribution-graph.svg" alt="brajesh31-dev Pacman contribution graph animation" width="100%" />
+  </picture>
+</p>
+
+### Space Shooter
+
+<p align="center">
+  <img src="./game.gif" alt="brajesh31-dev GitHub contribution Space Shooter game" width="100%" />
+</p>
+
+### GitHub Breakout
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/github-breakout/images/custom.svg" alt="brajesh31-dev GitHub Breakout contribution game" width="100%" />
+</p>
+
+### Minesweeper
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/output/minesweeper-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/output/minesweeper-contribution-graph.svg">
+    <img src="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/output/minesweeper-contribution-graph.svg" alt="brajesh31-dev Minesweeper contribution graph" width="100%" />
+  </picture>
+</p>
+
+### 🐠 The Koi Pond | My Coding Journey
+
+Every contribution leaves a mark. Watch my coding journey take shape through this little koi, growing and swimming with my GitHub activity.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/main/koi/koi.gif" width="256" alt="brajesh31-dev's Git Koi contribution animation" />
+</p>
+
+<p align="center">
+  <i>A little fish. A long coding journey.</i>
+</p>
+
+<p align="center"><a href="./profile-system/documentation/seo/contribution-universe.md#garden"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/contribution-universe/garden/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/contribution-universe/garden/light/visual.svg"><img src="./profile-system/generated/contribution-universe/garden/dark/visual.svg" width="100%" alt="Contribution Garden: 12 active dates · 12 living plants"></picture></a></p>
+
+<p align="center"><a href="./profile-system/documentation/seo/contribution-universe.md#mosaic"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/contribution-universe/mosaic/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/contribution-universe/mosaic/light/visual.svg"><img src="./profile-system/generated/contribution-universe/mosaic/dark/visual.svg" width="100%" alt="Contribution Mosaic: One hexagonal tile for every recorded date"></picture></a></p>
+
+<p align="center"><a href="./profile-system/documentation/seo/contribution-universe.md#lighthouse"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/contribution-universe/lighthouse/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/contribution-universe/lighthouse/light/visual.svg"><img src="./profile-system/generated/contribution-universe/lighthouse/dark/visual.svg" width="100%" alt="Contribution Lighthouse: Illuminating the highest recorded contribution day"></picture></a></p>
+
+<p align="center"><a href="./profile-system/documentation/seo/contribution-universe.md#river"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/contribution-universe/river/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/contribution-universe/river/light/visual.svg"><img src="./profile-system/generated/contribution-universe/river/dark/visual.svg" width="100%" alt="Contribution River: Thirty daily observations flowing through a digital landscape"></picture></a></p>
+
+<p align="center"><a href="./profile-system/documentation/seo/contribution-universe.md#fireflies"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/contribution-universe/fireflies/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/contribution-universe/fireflies/light/visual.svg"><img src="./profile-system/generated/contribution-universe/fireflies/dark/visual.svg" width="100%" alt="Contribution Fireflies: 12 glowing lights representing 12 active dates"></picture></a></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/contribution-universe/divider/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/contribution-universe/divider/light/visual.svg"><img src="./profile-system/generated/contribution-universe/divider/dark/visual.svg" width="100%" alt="Animated divider: Decorative moving cyan signals"></picture></p>
+
+<!-- PROFILE-SYSTEM:CONTRIBUTION-UNIVERSE-E11:END -->
+
 ## 🌌 My Developer World
 
 <p align="center"><a href="https://brajesh31-dev.github.io/brajesh31-dev/#world"><strong>Open the interactive world map →</strong></a></p>
@@ -581,17 +670,6 @@ I enjoy moving between different layers of technology, understanding how systems
 
 <p><em>The map uses verified themes from this profile and repositories. It intentionally avoids invented dates, years of experience, or performance scores.</em></p>
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <h3>🏙️ Contribution City</h3>
-      <img src="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/main/contribution-city.svg" alt="brajesh31-dev Contribution City" width="100%" />
-    </td>
-    <td width="50%" align="center" valign="top">
-      <img src="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/main/metrics/metrics-achievements.svg" alt="brajesh31-dev GitHub achievements and fortune card" width="100%" />
-    </td>
-  </tr>
-</table>
 
 ## ✍️ Latest Blog Posts
 
@@ -611,14 +689,6 @@ I enjoy moving between different layers of technology, understanding how systems
 </p>
 
 
-## 🧊 3D Contribution Map
-
-<!-- 3D CONTRIBUTION MAP — generated by GitHub Action -->
-<div align="center">
-  <img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="Brajesh Kumar 3D Contribution Map" />
-</div>
-
-<br/>
 ## 🖥️ Developer Terminal
 
 <p align="center">
@@ -854,68 +924,6 @@ Keep stacking and clearing lines! 🚀<br/>
 
 
 -->
-## 🐠 The Koi Pond | My Coding Journey
-
-Every contribution leaves a mark. Watch my coding journey take shape through this little koi, growing and swimming with my GitHub activity.
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/main/koi/koi.gif" width="256" alt="brajesh31-dev's Git Koi contribution animation" />
-</p>
-
-<p align="center">
-  <i>A little fish. A long coding journey.</i>
-</p>
-
-## 📊 Contribution Graph
-
-I contribute regularly to open-source projects and share my work with the GitHub community.
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/main/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/main/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub contribution graph animation" src="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/main/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
-
-### Skyline
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/skyline/skyline.svg" alt="brajesh31-dev GitHub contribution skyline" width="100%" />
-</p>
-
-### Pacman
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/pacman/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/pacman/pacman-contribution-graph.svg">
-    <img src="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/pacman/pacman-contribution-graph.svg" alt="brajesh31-dev Pacman contribution graph animation" width="100%" />
-  </picture>
-</p>
-
-### Space Shooter
-
-<p align="center">
-  <img src="./game.gif" alt="brajesh31-dev GitHub contribution Space Shooter game" width="100%" />
-</p>
-
-### GitHub Breakout
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/github-breakout/images/custom.svg" alt="brajesh31-dev GitHub Breakout contribution game" width="100%" />
-</p>
-
-### Minesweeper
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/output/minesweeper-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/output/minesweeper-contribution-graph.svg">
-    <img src="https://raw.githubusercontent.com/brajesh31-dev/brajesh31-dev/output/minesweeper-contribution-graph.svg" alt="brajesh31-dev Minesweeper contribution graph" width="100%" />
-  </picture>
-</p>
-
 <h2 id="profile-count-views" align="center">Profile Views</h2>
 
 <p align="center">A small counter showing visits to my profile.</p>
