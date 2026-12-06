@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="27" viewBox="0 0 156 27" role="img" aria-labelledby="title description">
+  <title id="title">GPU cluster availability</title>
+  <desc id="description">No verified measurements available.</desc>
+  <rect x="1.00" y="7" width="12.60" height="13" rx="2" fill="none" stroke="#30363D" />
+  <rect x="16.60" y="7" width="12.60" height="13" rx="2" fill="none" stroke="#30363D" />
+  <rect x="32.20" y="7" width="12.60" height="13" rx="2" fill="none" stroke="#30363D" />
+  <rect x="47.80" y="7" width="12.60" height="13" rx="2" fill="none" stroke="#30363D" />
+  <rect x="63.40" y="7" width="12.60" height="13" rx="2" fill="none" stroke="#30363D" />
+  <rect x="79.00" y="7" width="12.60" height="13" rx="2" fill="none" stroke="#30363D" />
+  <rect x="94.60" y="7" width="12.60" height="13" rx="2" fill="none" stroke="#30363D" />
+  <rect x="110.20" y="7" width="12.60" height="13" rx="2" fill="none" stroke="#30363D" />
+  <rect x="125.80" y="7" width="12.60" height="13" rx="2" fill="none" stroke="#30363D" />
+  <rect x="141.40" y="7" width="12.60" height="13" rx="2" fill="none" stroke="#E3B341" />
+</svg>
