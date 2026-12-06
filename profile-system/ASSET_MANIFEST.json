@@ -6586,6 +6586,174 @@
       ],
       "external_runtime_dependencies": [],
       "status": "implemented"
+    },
+    {
+      "id": "coding-activity-commit-clock-dark",
+      "name": "Commit Clock",
+      "path": "generated/coding-activity/commit-clock/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E08",
+      "subsection": "coding-activity-commit-clock",
+      "format": "svg",
+      "generator": "generators/sections/coding_activity/generate.py",
+      "configuration": [
+        "config/layout/coding-activity/observatory.json",
+        "config/themes/dark.json"
+      ],
+      "dimensions": {
+        "width": 520,
+        "height": 610
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "coding-activity-commit-weather-dark",
+      "name": "Commit Weather",
+      "path": "generated/coding-activity/commit-weather/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E08",
+      "subsection": "coding-activity-commit-weather",
+      "format": "svg",
+      "generator": "generators/sections/coding_activity/generate.py",
+      "configuration": [
+        "config/layout/coding-activity/observatory.json",
+        "config/themes/dark.json"
+      ],
+      "dimensions": {
+        "width": 520,
+        "height": 610
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "coding-activity-divider-dark",
+      "name": "Divider",
+      "path": "generated/coding-activity/divider/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E08",
+      "subsection": "coding-activity-divider",
+      "format": "svg",
+      "generator": "generators/sections/coding_activity/generate.py",
+      "configuration": [
+        "config/layout/coding-activity/observatory.json",
+        "config/themes/dark.json"
+      ],
+      "dimensions": {
+        "width": 1040,
+        "height": 28
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "coding-activity-commit-clock-light",
+      "name": "Commit Clock",
+      "path": "generated/coding-activity/commit-clock/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E08",
+      "subsection": "coding-activity-commit-clock",
+      "format": "svg",
+      "generator": "generators/sections/coding_activity/generate.py",
+      "configuration": [
+        "config/layout/coding-activity/observatory.json",
+        "config/themes/light.json"
+      ],
+      "dimensions": {
+        "width": 520,
+        "height": 610
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "coding-activity-commit-weather-light",
+      "name": "Commit Weather",
+      "path": "generated/coding-activity/commit-weather/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E08",
+      "subsection": "coding-activity-commit-weather",
+      "format": "svg",
+      "generator": "generators/sections/coding_activity/generate.py",
+      "configuration": [
+        "config/layout/coding-activity/observatory.json",
+        "config/themes/light.json"
+      ],
+      "dimensions": {
+        "width": 520,
+        "height": 610
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "coding-activity-divider-light",
+      "name": "Divider",
+      "path": "generated/coding-activity/divider/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E08",
+      "subsection": "coding-activity-divider",
+      "format": "svg",
+      "generator": "generators/sections/coding_activity/generate.py",
+      "configuration": [
+        "config/layout/coding-activity/observatory.json",
+        "config/themes/light.json"
+      ],
+      "dimensions": {
+        "width": 1040,
+        "height": 28
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
     }
   ]
 }
