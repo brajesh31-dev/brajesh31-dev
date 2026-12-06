@@ -13,9 +13,9 @@
       "url": "https://github.com/brajesh31-dev/brajesh31-dev",
       "description": "",
       "homepage": null,
-      "createdAt": "2026-11-25T02:17:28Z",
-      "updatedAt": "2026-12-06T16:44:05Z",
-      "pushedAt": "2026-12-06T21:29:34Z",
+      "createdAt": "2026-11-25T02:17:28+00:00",
+      "updatedAt": "2026-12-06T16:44:05+00:00",
+      "pushedAt": "2026-12-06T21:30:57+00:00",
       "language": "Python",
       "languages": {
         "HTML": 3449,
@@ -24,6 +24,7 @@
         "Shell": 3098,
         "TypeScript": 35165
       },
+      "languageCheckedAt": "2026-12-06T21:35:51+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [],
@@ -40,9 +41,9 @@
       "url": "https://github.com/brajesh31-dev/EduNexus",
       "description": "EduNexus student management system with a portable C++17 console and browser roster demo.",
       "homepage": "https://brajesh31-dev.github.io/EduNexus/",
-      "createdAt": "2026-12-04T17:29:39Z",
-      "updatedAt": "2026-12-04T17:50:51Z",
-      "pushedAt": "2026-12-05T12:20:15Z",
+      "createdAt": "2026-12-04T17:29:39+00:00",
+      "updatedAt": "2026-12-04T17:50:51+00:00",
+      "pushedAt": "2026-12-05T12:20:15+00:00",
       "language": "JavaScript",
       "languages": {
         "C++": 4058,
@@ -53,6 +54,7 @@
         "JavaScript": 10213,
         "Python": 1926
       },
+      "languageCheckedAt": "2026-12-06T21:35:51+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -77,9 +79,9 @@
       "url": "https://github.com/brajesh31-dev/Taskora",
       "description": "Taskora is a browser-based to-do list with local storage, maintained by Brajesh Kumar.",
       "homepage": "https://brajesh31-dev.github.io/Taskora/",
-      "createdAt": "2026-12-04T17:59:16Z",
-      "updatedAt": "2026-12-04T18:09:49Z",
-      "pushedAt": "2026-12-04T18:16:41Z",
+      "createdAt": "2026-12-04T17:59:16+00:00",
+      "updatedAt": "2026-12-04T18:09:49+00:00",
+      "pushedAt": "2026-12-04T18:16:41+00:00",
       "language": "PowerShell",
       "languages": {
         "CSS": 2604,
@@ -87,6 +89,7 @@
         "JavaScript": 4284,
         "PowerShell": 8750
       },
+      "languageCheckedAt": "2026-12-06T21:35:51+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -110,15 +113,16 @@
       "url": "https://github.com/brajesh31-dev/SkyCast",
       "description": "SkyCast is a React app for current city weather using OpenWeather.",
       "homepage": "https://brajesh31-dev.github.io/SkyCast/",
-      "createdAt": "2026-12-04T18:23:07Z",
-      "updatedAt": "2026-12-04T18:42:40Z",
-      "pushedAt": "2026-12-05T12:24:09Z",
+      "createdAt": "2026-12-04T18:23:07+00:00",
+      "updatedAt": "2026-12-04T18:42:40+00:00",
+      "pushedAt": "2026-12-05T12:24:09+00:00",
       "language": "JavaScript",
       "languages": {
         "CSS": 3302,
         "HTML": 3215,
         "JavaScript": 78603
       },
+      "languageCheckedAt": "2026-12-06T21:35:51+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -144,15 +148,16 @@
       "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
       "description": "BrajeshFolio developer portfolio and selected projects by Brajesh Kumar",
       "homepage": "https://brajesh31-dev.github.io/Portfolio-Genesis/",
-      "createdAt": "2026-12-04T19:06:59Z",
-      "updatedAt": "2026-12-04T19:36:43Z",
-      "pushedAt": "2026-12-05T22:26:03Z",
+      "createdAt": "2026-12-04T19:06:59+00:00",
+      "updatedAt": "2026-12-04T19:36:43+00:00",
+      "pushedAt": "2026-12-05T22:26:03+00:00",
       "language": "HTML",
       "languages": {
         "CSS": 2751,
         "HTML": 21269,
         "PowerShell": 8987
       },
+      "languageCheckedAt": "2026-12-06T21:35:51+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [],
@@ -169,9 +174,9 @@
       "url": "https://github.com/brajesh31-dev/Flexora",
       "description": "Mobile-first responsive web design study in HTML, CSS and SCSS",
       "homepage": "https://brajesh31-dev.github.io/Flexora/",
-      "createdAt": "2026-12-04T19:47:40Z",
-      "updatedAt": "2026-12-04T20:10:27Z",
-      "pushedAt": "2026-12-04T20:16:50Z",
+      "createdAt": "2026-12-04T19:47:40+00:00",
+      "updatedAt": "2026-12-04T20:10:27+00:00",
+      "pushedAt": "2026-12-04T20:16:50+00:00",
       "language": "Python",
       "languages": {
         "HTML": 4868,
@@ -180,6 +185,7 @@
         "Python": 10116,
         "SCSS": 2948
       },
+      "languageCheckedAt": "2026-12-06T21:35:51+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -208,9 +214,9 @@
       "url": "https://github.com/brajesh31-dev/Blogora",
       "description": "Blogora is a responsive fashion-agency layout study built with HTML, CSS, and SCSS, maintained by Brajesh Kumar.",
       "homepage": "https://brajesh31-dev.github.io/Blogora/",
-      "createdAt": "2026-12-04T20:45:55Z",
-      "updatedAt": "2026-12-04T22:59:56Z",
-      "pushedAt": "2026-12-05T12:21:59Z",
+      "createdAt": "2026-12-04T20:45:55+00:00",
+      "updatedAt": "2026-12-04T22:59:56+00:00",
+      "pushedAt": "2026-12-05T12:21:59+00:00",
       "language": "JavaScript",
       "languages": {
         "CSS": 3715,
@@ -219,6 +225,7 @@
         "PowerShell": 6049,
         "SCSS": 4880
       },
+      "languageCheckedAt": "2026-12-06T21:35:51+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -247,9 +254,9 @@
       "url": "https://github.com/brajesh31-dev/VerityCore",
       "description": "VerityCore is a Next.js demo for timed online exams with webcam-based proctoring, score reports, and an invigilator dashboard.",
       "homepage": "https://brajesh31-dev.github.io/VerityCore/",
-      "createdAt": "2026-12-04T21:05:47Z",
-      "updatedAt": "2026-12-05T10:01:35Z",
-      "pushedAt": "2026-12-05T09:42:57Z",
+      "createdAt": "2026-12-04T21:05:47+00:00",
+      "updatedAt": "2026-12-05T10:01:35+00:00",
+      "pushedAt": "2026-12-05T09:42:57+00:00",
       "language": "TypeScript",
       "languages": {
         "CSS": 2254,
@@ -257,6 +264,7 @@
         "JavaScript": 7208,
         "TypeScript": 172368
       },
+      "languageCheckedAt": "2026-12-06T21:35:51+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -284,14 +292,15 @@
       "url": "https://github.com/brajesh31-dev/GitScope",
       "description": "Browser-based GitHub user finder and public profile explorer built with HTML, Tailwind CSS and vanilla JavaScript.",
       "homepage": "https://brajesh31-dev.github.io/GitScope/",
-      "createdAt": "2026-12-05T10:22:22Z",
-      "updatedAt": "2026-12-05T10:41:33Z",
-      "pushedAt": "2026-12-05T10:54:50Z",
+      "createdAt": "2026-12-05T10:22:22+00:00",
+      "updatedAt": "2026-12-05T10:41:33+00:00",
+      "pushedAt": "2026-12-05T10:54:50+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 4476,
         "JavaScript": 22329
       },
+      "languageCheckedAt": "2026-12-06T21:35:51+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -325,15 +334,16 @@
       "url": "https://github.com/brajesh31-dev/Portfolio-Evolution",
       "description": "Portfolio Evolution is the second-generation personal developer portfolio of Brajesh Kumar (brajesh31, brajesh31-dev), showcasing technical expertise, projects and professional growth.",
       "homepage": "https://brajesh31-dev.github.io/Portfolio-Evolution/",
-      "createdAt": "2026-12-05T11:02:48Z",
-      "updatedAt": "2026-12-05T11:35:27Z",
-      "pushedAt": "2026-12-05T22:26:02Z",
+      "createdAt": "2026-12-05T11:02:48+00:00",
+      "updatedAt": "2026-12-05T11:35:27+00:00",
+      "pushedAt": "2026-12-05T22:26:02+00:00",
       "language": "JavaScript",
       "languages": {
         "CSS": 4018,
         "HTML": 5760,
         "JavaScript": 59287
       },
+      "languageCheckedAt": "2026-12-06T21:35:51+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -367,9 +377,9 @@
       "url": "https://github.com/brajesh31-dev/FailureLens-AI",
       "description": "FailureLens AI is an evidence-driven business failure intelligence platform combining financial analysis, AI agents, source-linked timelines and conversational research tools, maintained by Brajesh Kumar (brajesh31, braj",
       "homepage": "https://brajesh31-dev.github.io/FailureLens-AI/",
-      "createdAt": "2026-12-05T11:41:27Z",
-      "updatedAt": "2026-12-05T22:36:52Z",
-      "pushedAt": "2026-12-05T22:26:01Z",
+      "createdAt": "2026-12-05T11:41:27+00:00",
+      "updatedAt": "2026-12-05T22:36:52+00:00",
+      "pushedAt": "2026-12-05T22:26:01+00:00",
       "language": "Python",
       "languages": {
         "CSS": 22335,
@@ -379,6 +389,7 @@
         "Python": 167462,
         "TypeScript": 76752
       },
+      "languageCheckedAt": "2026-12-06T21:35:51+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -416,15 +427,16 @@
       "url": "https://github.com/brajesh31-dev/ChatterSphere",
       "description": "ChatterSphere is a full-stack real-time communication application built with React, JavaScript, Express, Socket.IO and PeerJS, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).",
       "homepage": "https://brajesh31-dev.github.io/ChatterSphere/",
-      "createdAt": "2026-12-05T14:46:52Z",
-      "updatedAt": "2026-12-05T15:15:58Z",
-      "pushedAt": "2026-12-05T22:26:09Z",
+      "createdAt": "2026-12-05T14:46:52+00:00",
+      "updatedAt": "2026-12-05T15:15:58+00:00",
+      "pushedAt": "2026-12-05T22:26:09+00:00",
       "language": "JavaScript",
       "languages": {
         "CSS": 1561,
         "HTML": 5799,
         "JavaScript": 99048
       },
+      "languageCheckedAt": "2026-12-06T21:35:51+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -462,9 +474,9 @@
       "url": "https://github.com/brajesh31-dev/AirKey-Vision",
       "description": "AirKey Vision is a Python-based gesture-controlled virtual keyboard using OpenCV, MediaPipe and real-time hand tracking for touchless human-computer interaction, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).",
       "homepage": "https://brajesh31-dev.github.io/AirKey-Vision/",
-      "createdAt": "2026-12-05T20:22:07Z",
-      "updatedAt": "2026-12-05T20:29:27Z",
-      "pushedAt": "2026-12-06T12:25:59Z",
+      "createdAt": "2026-12-05T20:22:07+00:00",
+      "updatedAt": "2026-12-05T20:29:27+00:00",
+      "pushedAt": "2026-12-06T12:25:59+00:00",
       "language": "Python",
       "languages": {
         "CSS": 2172,
@@ -472,6 +484,7 @@
         "JavaScript": 587,
         "Python": 25824
       },
+      "languageCheckedAt": "2026-12-06T21:35:51+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -503,8 +516,10 @@
       "defaultBranch": "main"
     }
   ],
-  "generatedAt": "2026-12-06T21:29:58+00:00",
+  "generatedAt": "2026-12-06T21:35:51+00:00",
+  "lastSuccessfulRefresh": "2026-12-06T21:35:51+00:00",
+  "cached": false,
   "eligibleRepositoryCount": 13,
   "eligibleRepositoryStars": 0,
-  "artworkSha256": "75aa95988630471de95c003f98129183014c6757ef74a38399d15c4eac7786f4"
+  "artworkSha256": "ab74b335bc24f0694baf9cb801576f041332c4053851f5d6583a76e66a0871fb"
 }
