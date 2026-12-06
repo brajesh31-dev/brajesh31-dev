@@ -477,13 +477,23 @@ I enjoy moving between different layers of technology, understanding how systems
 
 <!-- PROFILE-SYSTEM:CODING-ACTIVITY-E08:END -->
 
-## 🌌 My Developer World
+<!-- PROFILE-SYSTEM:LANGUAGE-ANALYTICS-E09:START -->
 
-<p align="center">
-  <a href="https://brajesh31-dev.github.io/brajesh31-dev/#world">
-    <img src="./assets/pixel-world.svg" width="100%" alt="Pixel-art Developer World with AI Lab, Full-Stack HQ and Cloud Deck" />
-  </a>
-</p>
+## 💻 Programming Language Analytics
+
+<table width="100%"><tr><td width="50%" align="center" valign="top"><a href="./profile-system/documentation/seo/language-analytics.md#language-spectrum"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/language-analytics/language-spectrum/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/language-analytics/language-spectrum/light/visual.svg"><img src="./profile-system/generated/language-analytics/language-spectrum/dark/visual.svg" width="100%" alt="Python: 488,760 bytes, JavaScript: 301,187 bytes, TypeScript: 286,865 bytes, HTML: 86,426 bytes, CSS: 49,762 bytes, PowerShell: 29,926 bytes, SCSS: 7,828 bytes, C++: 4,058 bytes, Shell: 3,804 bytes, Dockerfile: 1,450 bytes, CMake: 1,388 bytes"></picture></a></td><td width="50%" align="center" valign="top"><a href="./profile-system/documentation/seo/language-analytics.md#repository-distribution"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/language-analytics/repository-distribution/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/language-analytics/repository-distribution/light/visual.svg"><img src="./profile-system/generated/language-analytics/repository-distribution/dark/visual.svg" width="100%" alt="JavaScript: 6 repositories, Python: 4 repositories, HTML: 1 repositories, PowerShell: 1 repositories, TypeScript: 1 repositories"></picture></a></td></tr></table>
+
+<table width="100%"><tr><td width="58%" align="center" valign="top"><a href="./profile-system/documentation/seo/language-analytics.md#language-timeline"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/language-analytics/language-timeline/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/language-analytics/language-timeline/light/visual.svg"><img src="./profile-system/generated/language-analytics/language-timeline/dark/visual.svg" width="100%" alt="Current language presence by actual repository creation cohorts; not historical learning dates. [{&quot;period&quot;: &quot;2026-11-25&quot;, &quot;repositories&quot;: 1, &quot;languages&quot;: {&quot;HTML&quot;: 1, &quot;JavaScript&quot;: 1, &quot;Python&quot;: 1, &quot;Shell&quot;: 1, &quot;TypeScript&quot;: 1}}, {&quot;period&quot;: &quot;2026-12-04&quot;, &quot;repositories&quot;: 7, &quot;languages&quot;: {&quot;HTML&quot;: 7, &quot;CSS&quot;: 6, &quot;JavaScript&quot;: 6, &quot;PowerShell&quot;: 4, &quot;Python&quot;: 2, &quot;SCSS&quot;: 2, &quot;C++&quot;: 1, &quot;CMake&quot;: 1, &quot;Dockerfile&quot;: 1, &quot;TypeScript&quot;: 1}}, {&quot;period&quot;: &quot;2026-12-05&quot;, &quot;repositories&quot;: 5, &quot;languages&quot;: {&quot;HTML&quot;: 5, &quot;JavaScript&quot;: 5, &quot;CSS&quot;: 4, &quot;Python&quot;: 2, &quot;Dockerfile&quot;: 1, &quot;TypeScript&quot;: 1}}]"></picture></a></td><td width="42%" align="center" valign="top"><a href="./profile-system/documentation/seo/language-analytics.md#activity-radar"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/language-analytics/activity-radar/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/language-analytics/activity-radar/light/visual.svg"><img src="./profile-system/generated/language-analytics/activity-radar/dark/visual.svg" width="100%" alt="Web: 13/13, JS / TS: 12/13, Python: 5/13, Automation: 5/13, Systems: 1/13, Containers: 2/13; overlapping technology groups, not proficiency."></picture></a></td></tr></table>
+
+<p align="center"><a href="./profile-system/documentation/seo/language-analytics.md#latest-projects-matrix"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/language-analytics/latest-projects-matrix/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/language-analytics/latest-projects-matrix/light/visual.svg"><img src="./profile-system/generated/language-analytics/latest-projects-matrix/dark/visual.svg" width="100%" alt="Newest eligible repositories by UTC creation date, each cell a share of repository detected bytes. AirKey-Vision, ChatterSphere, FailureLens-AI, Portfolio-Evolution, GitScope, VerityCore, Blogora, Flexora, Portfolio-Genesis, SkyCast"></picture></a></p>
+
+<p align="center"><a href="./profile-system/documentation/seo/language-analytics.md#language-territory"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/language-analytics/language-territory/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/language-analytics/language-territory/light/visual.svg"><img src="./profile-system/generated/language-analytics/language-territory/dark/visual.svg" width="100%" alt="Proportional territory areas represent GitHub language bytes, with a complete legend. Python: 488760, JavaScript: 301187, TypeScript: 286865, HTML: 86426, CSS: 49762, PowerShell: 29926, SCSS: 7828, C++: 4058, Shell: 3804, Dockerfile: 1450, CMake: 1388"></picture></a></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/language-analytics/divider/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/language-analytics/divider/light/visual.svg"><img src="./profile-system/generated/language-analytics/divider/dark/visual.svg" width="100%" alt="Decorative moving cyan signals."></picture></p>
+
+<!-- PROFILE-SYSTEM:LANGUAGE-ANALYTICS-E09:END -->
+
+## 🌌 My Developer World
 
 <p align="center"><a href="https://brajesh31-dev.github.io/brajesh31-dev/#world"><strong>Open the interactive world map →</strong></a></p>
 
@@ -526,21 +536,6 @@ I enjoy moving between different layers of technology, understanding how systems
     </td>
   </tr>
 </table>
-
-### 🧭 Programming Language Analytics & Activity Radar
-
-<table width="100%">
-  <tr>
-    <td width="58%" align="center" valign="top">
-      <img src="./assets/language-timeline.svg" width="100%" alt="Programming language timeline grounded in repository technologies" />
-    </td>
-    <td width="42%" align="center" valign="top">
-      <img src="./assets/activity-radar.svg" width="100%" alt="Qualitative developer focus radar for frontend, backend, AI, cloud, DevOps and automation" />
-    </td>
-  </tr>
-</table>
-
-<p><em>Repository language distribution and existing technology sections are the source of truth; the radar is a focus map, not a proficiency assessment.</em></p>
 
 ## ✍️ Latest Blog Posts
 
@@ -598,23 +593,6 @@ I enjoy moving between different layers of technology, understanding how systems
     <img src="https://github-trophies.vercel.app/?username=brajesh31-dev&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=2&column=6&cache=latest1" alt="GitHub Trophies for brajesh31-dev" width="100%" />
   </a>
 </p>
-
-### 💻 Language Statistics
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/brajesh31-dev?tab=repositories">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=brajesh31-dev&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;title_color=00C7FF&amp;text_color=C9D1D9&amp;bg_color=0D1117&amp;cache_seconds=21600&amp" alt="Brajesh Kumar Top Languages" width="100%" />
-      </a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/brajesh31-dev?tab=repositories">
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=brajesh31-dev&amp;theme=github_dark&amp" alt="Repository Language Distribution for brajesh31-dev" width="100%" />
-      </a>
-    </td>
-  </tr>
-</table>
 
 ### 📊 GitHub Insights
 
@@ -898,7 +876,6 @@ Keep stacking and clearing lines! 🚀<br/>
 # 📊GitHub Stats :
 ![](https://github-readme-stats.vercel.app/api?username=brajesh31-dev&theme=radical&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://github-readme-streak-stats.herokuapp.com/?user=brajesh31-dev&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=brajesh31-dev&theme=radical&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 ## 🏆GitHub Trophies
 ![]()
