@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="292" viewBox="0 0 1180 292" role="img" aria-labelledby="title description">
+  <title id="title">Developer Passport</title>
+  <desc id="description">Brajesh Kumar’s creative identity. Beyond the Code. Think, Create, Evolve.</desc>
+  <defs>
+    <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#00677B" />
+      <stop offset="0.55" stop-color="#135BA3" />
+      <stop offset="1" stop-color="#6941A5" />
+    </linearGradient>
+    <linearGradient id="face" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#EAF0F5" />
+      <stop offset="1" stop-color="#F6F8FA" />
+    </linearGradient>
+    <radialGradient id="radial">
+      <stop offset="0" stop-color="#135BA3" />
+      <stop offset="1" stop-color="#EAF0F5" />
+    </radialGradient>
+    <linearGradient id="ascii" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#00677B" />
+      <stop offset="0.52" stop-color="#135BA3" />
+      <stop offset="1" stop-color="#196B37" />
+    </linearGradient>
+    <style>
+@keyframes spin {to{transform:rotate(360deg)}}
+@keyframes breathe {0%,100%{opacity:.48}50%{opacity:1}}
+@keyframes scan {0%{transform:translateY(0);opacity:0}10%,90%{opacity:.8}100%{transform:translateY(var(--travel));opacity:0}}
+@keyframes sweep {0%{transform:translateX(0);opacity:0}12%,88%{opacity:.62}100%{transform:translateX(var(--travel));opacity:0}}
+@keyframes signal {to{stroke-dashoffset:-68}}
+@keyframes reveal {0%{opacity:.32}35%,100%{opacity:1}}
+@keyframes grow {from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.rotate{transform-box:fill-box;transform-origin:center;animation:spin var(--speed,18s) linear infinite}
+.reverse{animation-direction:reverse}
+.glow{animation:breathe var(--speed,4s) ease-in-out infinite;animation-delay:var(--delay,0s)}
+.scan{animation:scan var(--speed,6s) ease-in-out infinite}
+.sweep{animation:sweep var(--speed,9s) linear infinite}
+.signal{stroke-dasharray:5 12;animation:signal var(--speed,1.6s) linear infinite}
+.reveal{animation:reveal 4.8s ease both;animation-delay:var(--delay,0s)}
+.progress{transform-box:fill-box;transform-origin:left;animation:grow var(--duration) linear infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.scan,.sweep,.progress{display:none}}
+</style>
+  </defs>
+  <rect x="1" y="1" width="1178" height="290" rx="15" fill="url(#face)" stroke="url(#edge)" stroke-width="1.4" />
+  <path d="M18 18v252M42 18v252M66 18v252M90 18v252M114 18v252M138 18v252M162 18v252M186 18v252M210 18v252M234 18v252M258 18v252M282 18v252M306 18v252M330 18v252M354 18v252M378 18v252M402 18v252M426 18v252M450 18v252M474 18v252M498 18v252M522 18v252M546 18v252M570 18v252M594 18v252M618 18v252M642 18v252M666 18v252M690 18v252M714 18v252M738 18v252M762 18v252M786 18v252M810 18v252M834 18v252M858 18v252M882 18v252M906 18v252M930 18v252M954 18v252M978 18v252M1002 18v252M1026 18v252M1050 18v252M1074 18v252M1098 18v252M1122 18v252M1146 18v252M18 18h1144M18 42h1144M18 66h1144M18 90h1144M18 114h1144M18 138h1144M18 162h1144M18 186h1144M18 210h1144M18 234h1144M18 258h1144" fill="none" stroke="#6941A5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.28" />
+  <text x="28" y="38" font-size="21" fill="#1F2328" font-weight="770" font-family="ui-monospace, Consolas, monospace">DEVELOPER PASSPORT</text>
+  <text x="1150" y="36" font-size="13" fill="#00677B" font-weight="710" font-family="ui-monospace, Consolas, monospace" text-anchor="end">PERSONAL EDITION / BK</text>
+  <rect x="26" y="56" width="265" height="201" rx="11" fill="#EAF0F5" stroke="#C5CDD8" />
+  <rect x="306" y="56" width="481" height="201" rx="11" fill="#EAF0F5" stroke="#C5CDD8" />
+  <rect x="802" y="56" width="352" height="201" rx="11" fill="#EAF0F5" stroke="#C5CDD8" />
+  <g class="rotate" style="--speed:26s">
+    <circle cx="159" cy="149" r="70" fill="none" stroke="#00677B" stroke-dasharray="5 8" opacity="0.65" />
+    <circle cx="229" cy="149" r="4" fill="#00677B" stroke="none" />
+    <circle cx="89" cy="149" r="2.5" fill="#00677B" stroke="none" />
+  </g>
+  <circle cx="159" cy="149" r="54" fill="none" stroke="#135BA3" stroke-dasharray="2 4" />
+  <path d="M159 101l42 24v48l-42 24-42-24v-48Z" fill="none" stroke="#00677B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="159" y="162" font-size="34" fill="#00677B" font-weight="820" font-family="system-ui, Helvetica, sans-serif" text-anchor="middle">BK</text>
+  <text x="159" y="239" font-size="12" fill="#00677B" font-weight="720" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">CREATOR ID</text>
+  <text x="329" y="85" font-size="12" fill="#00677B" font-weight="700" font-family="ui-monospace, Consolas, monospace">CREATIVE IDENTITY</text>
+  <text x="329" y="128" font-size="35" fill="#1F2328" font-weight="800" font-family="system-ui, Helvetica, sans-serif">Beyond the Code</text>
+  <text x="329" y="156" font-size="11" fill="#57606A" font-weight="690" font-family="ui-monospace, Consolas, monospace">DRIVEN BY</text>
+  <text x="450" y="156" font-size="15" fill="#1F2328" font-weight="620" font-family="system-ui, Helvetica, sans-serif">Curiosity &amp; Exploration</text>
+  <text x="329" y="180" font-size="11" fill="#57606A" font-weight="690" font-family="ui-monospace, Consolas, monospace">BUILDS WITH</text>
+  <text x="450" y="180" font-size="15" fill="#1F2328" font-weight="620" font-family="system-ui, Helvetica, sans-serif">Purpose &amp; Imagination</text>
+  <text x="329" y="204" font-size="11" fill="#57606A" font-weight="690" font-family="ui-monospace, Consolas, monospace">BELIEVES IN</text>
+  <text x="450" y="204" font-size="15" fill="#1F2328" font-weight="620" font-family="system-ui, Helvetica, sans-serif">Learning by Creating</text>
+  <text x="329" y="228" font-size="11" fill="#57606A" font-weight="690" font-family="ui-monospace, Consolas, monospace">DIGITAL HOME</text>
+  <text x="450" y="228" font-size="15" fill="#1F2328" font-weight="620" font-family="system-ui, Helvetica, sans-serif">brajesh31.com</text>
+  <g transform="rotate(-9 864 133)">
+    <circle cx="864" cy="133" r="40" fill="none" stroke="#00677B" stroke-dasharray="6 3" stroke-width="1.5" class="glow" style="--delay:0.0s" />
+    <circle cx="864" cy="133" r="33" fill="none" stroke="#00677B" opacity="0.65" />
+    <path d="M851 113h26m-26 38h26" fill="none" stroke="#00677B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="864" y="138" font-size="12" fill="#00677B" font-weight="760" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">THINK</text>
+  </g>
+  <g transform="rotate(7 970 133)">
+    <circle cx="970" cy="133" r="40" fill="none" stroke="#785100" stroke-dasharray="6 3" stroke-width="1.5" class="glow" style="--delay:0.65s" />
+    <circle cx="970" cy="133" r="33" fill="none" stroke="#785100" opacity="0.65" />
+    <path d="M957 113h26m-26 38h26" fill="none" stroke="#785100" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="970" y="138" font-size="12" fill="#785100" font-weight="760" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">CREATE</text>
+  </g>
+  <g transform="rotate(-5 1076 133)">
+    <circle cx="1076" cy="133" r="40" fill="none" stroke="#6941A5" stroke-dasharray="6 3" stroke-width="1.5" class="glow" style="--delay:1.3s" />
+    <circle cx="1076" cy="133" r="33" fill="none" stroke="#6941A5" opacity="0.65" />
+    <path d="M1063 113h26m-26 38h26" fill="none" stroke="#6941A5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="1076" y="138" font-size="12" fill="#6941A5" font-weight="760" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">EVOLVE</text>
+  </g>
+  <rect x="844" y="211" width="2" height="21" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="851" y="211" width="5" height="27" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="858" y="211" width="4" height="27" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="865" y="211" width="3" height="21" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="872" y="211" width="2" height="27" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="879" y="211" width="5" height="27" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="886" y="211" width="4" height="21" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="893" y="211" width="3" height="27" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="900" y="211" width="2" height="27" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="907" y="211" width="5" height="21" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="914" y="211" width="4" height="27" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="921" y="211" width="3" height="27" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="928" y="211" width="2" height="21" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="935" y="211" width="5" height="27" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="942" y="211" width="4" height="27" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="949" y="211" width="3" height="21" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="956" y="211" width="2" height="27" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="963" y="211" width="5" height="27" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="970" y="211" width="4" height="21" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="977" y="211" width="3" height="27" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="984" y="211" width="2" height="27" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="991" y="211" width="5" height="21" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="998" y="211" width="4" height="27" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="1005" y="211" width="3" height="27" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="1012" y="211" width="2" height="21" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="1019" y="211" width="5" height="27" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="1026" y="211" width="4" height="27" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="1033" y="211" width="3" height="21" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="1040" y="211" width="2" height="27" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="1047" y="211" width="5" height="27" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="1054" y="211" width="4" height="21" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="1061" y="211" width="3" height="27" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="1068" y="211" width="2" height="27" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="1075" y="211" width="5" height="21" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="1082" y="211" width="4" height="27" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="1089" y="211" width="3" height="27" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="1096" y="211" width="2" height="21" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="1103" y="211" width="5" height="27" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <rect x="1110" y="211" width="4" height="27" rx="0" fill="#57606A" stroke="none" opacity="0.6" />
+  <path d="M-220 57l100 199" fill="none" stroke="#00677B" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" opacity="0.13" class="sweep" style="--travel:1390px;--speed:10s" />
+  <text x="1150" y="279" font-size="13" fill="#00677B" font-weight="780" font-family="ui-monospace, Consolas, monospace" text-anchor="end">CREATE WITHOUT LIMITS</text>
+</svg>
