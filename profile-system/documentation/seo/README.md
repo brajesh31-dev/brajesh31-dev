@@ -21,3 +21,4 @@ These documents expose the text and measurement scope behind the [graphical GitH
 
 - [Flagship Projects and Proof of Work](flagship-projects.md)
 - [My Project Universe](project-universe.md)
+- [Coding Activity and Developer Activity Observatory](coding-activity.md)
