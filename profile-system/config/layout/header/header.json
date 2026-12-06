@@ -5,5 +5,19 @@
     "I turn ideas into reliable products, intelligent systems, and digital experiences people actually use.",
     "I create **open-source libraries, developer tools, and automation systems** that simplify complex engineering workflows.",
     "Driven by curiosity, research, and innovation, I continuously explore how emerging technologies can solve real-world problems."
-  ]
+  ],
+  "metricDimensions": {
+    "github": [
+      380,
+      145
+    ],
+    "developer-activity": [
+      380,
+      145
+    ],
+    "achievements": [
+      280,
+      150
+    ]
+  }
 }
