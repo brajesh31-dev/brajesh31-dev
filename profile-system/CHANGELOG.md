@@ -1,5 +1,11 @@
 # Profile system changelog
 
+## Enhancement 05 · 2026-12-06
+
+- Migrated both original engineering tables without editing their HTML or image files.
+- Added five engineering diagrams, eight independently linked evidence cards, and seven animated dividers in both themes.
+- Added public releases, package and workflow evidence to the shared refresh.
+
 ## Enhancement 04 · 2026-12-06
 
 - Added the animated Identity Studio, Developer Passport, latest-created Developer Mixtape and Engineering Mindset.
