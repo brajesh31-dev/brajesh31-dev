@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "developer": "Brajesh Kumar",
+  "github": "brajesh31-dev",
+  "travelSeconds": 24,
+  "scenarioSeconds": 30,
+  "stages": [
+    [
+      "Commit",
+      "pull request",
+      "branch protection",
+      "blue",
+      "git"
+    ],
+    [
+      "Secret scan",
+      "Gitleaks",
+      "no creds in git",
+      "amber",
+      "lock"
+    ],
+    [
+      "Unit tests",
+      "pytest · Jest",
+      "coverage gate",
+      "blue",
+      "pytest"
+    ],
+    [
+      "Code quality",
+      "SonarQube",
+      "quality gate",
+      "blue",
+      "sonarqube"
+    ],
+    [
+      "Dependencies",
+      "Trivy SCA",
+      "SBOM · licences",
+      "amber",
+      "trivy"
+    ],
+    [
+      "Policy as code",
+      "Terraform plan",
+      "Kyverno CLI",
+      "amber",
+      "terraform"
+    ],
+    [
+      "Docker build",
+      "multi-stage",
+      "distroless base",
+      "blue",
+      "docker"
+    ],
+    [
+      "Image scan",
+      "Trivy image",
+      "fail on HIGH/CRIT",
+      "amber",
+      "trivy"
+    ],
+    [
+      "Sign + push",
+      "cosign signature",
+      "DockerHub/ECR/ACR",
+      "blue",
+      "signature"
+    ],
+    [
+      "Config repo",
+      "Helm values bump",
+      "pin image digest",
+      "purple",
+      "helm"
+    ],
+    [
+      "Argo CD sync",
+      "pull-based GitOps",
+      "drift auto-heal",
+      "purple",
+      "argo"
+    ],
+    [
+      "Admission",
+      "Kyverno: signed,",
+      "non-root, limits",
+      "amber",
+      "kyverno"
+    ],
+    [
+      "Canary",
+      "Argo Rollouts",
+      "10 → 50 → 100%",
+      "purple",
+      "argo"
+    ],
+    [
+      "Production",
+      "AKS · EKS · GKE",
+      "DOKS · Key Vault",
+      "green",
+      "kubernetes"
+    ],
+    [
+      "Observe",
+      "Prometheus · Loki",
+      "Tempo · Grafana",
+      "cyan",
+      "prometheus"
+    ],
+    [
+      "SLO analysis",
+      "AnalysisRun",
+      "error rate · p99",
+      "cyan",
+      "grafana"
+    ]
+  ],
+  "cloud": [
+    [
+      "AWS",
+      "EKS",
+      "amazonaws",
+      "orange"
+    ],
+    [
+      "Azure",
+      "AKS",
+      "microsoftazure",
+      "blue"
+    ],
+    [
+      "Google Cloud",
+      "GKE",
+      "googlecloud",
+      "blue"
+    ],
+    [
+      "DigitalOcean",
+      "DOKS",
+      "digitalocean",
+      "cyan"
+    ],
+    [
+      "LiveKit",
+      "LiveKit",
+      "livekit",
+      "purple"
+    ]
+  ],
+  "legend": [
+    [
+      "security gate",
+      "amber"
+    ],
+    [
+      "build + release",
+      "blue"
+    ],
+    [
+      "GitOps (pull)",
+      "purple"
+    ],
+    [
+      "observe",
+      "cyan"
+    ],
+    [
+      "live",
+      "green"
+    ],
+    [
+      "self-heal path",
+      "red"
+    ]
+  ],
+  "scope": "Illustrative reference architecture; not production telemetry."
+}
