@@ -137,6 +137,6 @@
     <circle cx="27" cy="-16" r="2.3" fill="#58A6FF" stroke="none" class="glow" style="--delay:1.0499999999999998s" />
   </g>
   <circle cx="123" cy="218" r="3.6" fill="#58A6FF" stroke="none" class="glow" />
-  <text x="123" y="235" font-size="11.9" fill="#F0F6FC" font-weight="750" font-family="system-ui, Helvetica, sans-serif" text-anchor="middle">BharatXR Ambassador Portal</text>
-  <text x="123" y="272" font-size="7.5" fill="#58A6FF" font-weight="650" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">FULL-STACK / COMMUNITY PLATFORM</text>
+  <text x="123" y="235" font-size="14" fill="#F0F6FC" font-weight="750" font-family="system-ui, Helvetica, sans-serif" text-anchor="middle">BharatXR Ambassador Portal</text>
+  <text x="123" y="272" font-size="8.7" fill="#58A6FF" font-weight="650" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">FULL-STACK / COMMUNITY PLATFORM</text>
 </svg>
