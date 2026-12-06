@@ -1,0 +1,173 @@
+{
+  "summary": [
+    "I work across **software engineering, artificial intelligence, machine learning, DevOps, platform engineering, and automation**, building and improving systems from development to deployment.",
+    "My work ranges from designing and shipping **full-stack applications, intelligent agents, developer tools, and open-source libraries** to working with AI/ML models, model training, LLM applications, retrieval-augmented generation, and intelligent automation.",
+    "Beyond individual projects, I'm involved in **developer communities, technical initiatives, research, hackathons, and product development**, where I work across engineering, infrastructure, innovation, and community building.",
+    "I enjoy moving between different layers of technology, understanding how systems fit together, experimenting with emerging technologies, and transforming complex ideas into practical solutions that can be built, deployed, and used in the real world."
+  ],
+  "components": [
+    [
+      "developer-identity",
+      "identity",
+      1200,
+      655
+    ],
+    [
+      "developer-passport",
+      "passport",
+      1180,
+      292
+    ],
+    [
+      "developer-mixtape",
+      "mixtape",
+      1200,
+      674
+    ],
+    [
+      "engineering-mindset",
+      "mindset",
+      1200,
+      780
+    ]
+  ],
+  "dividers": [
+    [
+      "circuit-diamond",
+      4.8
+    ],
+    [
+      "energy-pulse",
+      5.6
+    ],
+    [
+      "signal-divider",
+      3.8
+    ],
+    [
+      "closing-wave",
+      5.2
+    ]
+  ],
+  "rows": [
+    [
+      "Identity",
+      "Engineer · Creator · Problem Solver"
+    ],
+    [
+      "Focus",
+      "AI/ML · Full-Stack · Platform Engineering"
+    ],
+    [
+      "Specialization",
+      "LLMs · AI Agents · RAG · Developer Tools"
+    ],
+    [
+      "Engineering",
+      "DevOps · Infrastructure · Automation"
+    ],
+    [
+      "Development",
+      "Open Source · Libraries · Software Products"
+    ],
+    [
+      "Languages",
+      null
+    ],
+    [
+      "Interests",
+      "Research · Innovation · Emerging Technology"
+    ],
+    [
+      "Community",
+      "Hackathons · Developer Communities"
+    ],
+    [
+      "Mindset",
+      "Curiosity · Creativity · Continuous Learning"
+    ],
+    [
+      "Status",
+      "Building · Learning · Shipping"
+    ],
+    [
+      "GitHub Since",
+      null
+    ],
+    [
+      "Contact",
+      null
+    ]
+  ],
+  "passport": [
+    [
+      "Driven by",
+      "Curiosity & Exploration"
+    ],
+    [
+      "Builds with",
+      "Purpose & Imagination"
+    ],
+    [
+      "Believes in",
+      "Learning by Creating"
+    ],
+    [
+      "Digital home",
+      "brajesh31.com"
+    ]
+  ],
+  "modules": [
+    [
+      "DISCOVERY",
+      "EXPLORE",
+      "cyan",
+      "Curiosity before assumptions.",
+      "Question, investigate and discover new possibilities.",
+      "QUESTION → DISCOVER → UNDERSTAND"
+    ],
+    [
+      "ENGINEERING",
+      "ENGINEER",
+      "blue",
+      "Purpose before complexity.",
+      "Design reliable systems that solve meaningful problems.",
+      "DESIGN → DEVELOP → REFINE"
+    ],
+    [
+      "INNOVATION",
+      "CREATE",
+      "amber",
+      "Imagination beyond boundaries.",
+      "Experiment with ideas and challenge conventional approaches.",
+      "IMAGINE → EXPERIMENT → INNOVATE"
+    ],
+    [
+      "EVOLUTION",
+      "EVOLVE",
+      "purple",
+      "Progress over perfection.",
+      "Learn continuously, adapt and become a better engineer.",
+      "LEARN → ADAPT → IMPROVE"
+    ]
+  ],
+  "motion": {
+    "trackSeconds": 6,
+    "leftReel": 4.4,
+    "rightReel": 3.8,
+    "tape": 1.4,
+    "radar": 22,
+    "scan": 6.4
+  },
+  "language": {
+    "Python": "blue",
+    "JavaScript": "amber",
+    "TypeScript": "blue",
+    "HTML": "orange",
+    "CSS": "purple",
+    "Java": "orange",
+    "C++": "pink",
+    "Go": "cyan",
+    "Rust": "orange"
+  }
+}
