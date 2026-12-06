@@ -75,7 +75,7 @@
   <path d="M12 41v259M36 41v259M60 41v259M84 41v259M108 41v259M132 41v259M156 41v259M180 41v259M204 41v259M228 41v259M252 41v259M276 41v259M300 41v259M324 41v259M348 41v259M372 41v259M396 41v259M420 41v259M444 41v259M468 41v259M492 41v259M516 41v259M540 41v259M564 41v259M588 41v259M12 41h596M12 65h596M12 89h596M12 113h596M12 137h596M12 161h596M12 185h596M12 209h596M12 233h596M12 257h596M12 281h596" fill="none" stroke="#30363D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.28" />
   <text x="19" y="28" font-size="13" fill="#E3B341" font-weight="760" font-family="ui-monospace, Consolas, monospace">TECHNICAL VIEW / 05</text>
   <text x="601" y="28" font-size="10" fill="#8B949E" font-weight="650" font-family="ui-monospace, Consolas, monospace" text-anchor="end">CAMPAIGN MANAGEMENT / FULL-STACK</text>
-  <g transform="translate(310 238) scale(2.05)">
+  <g transform="translate(310 221) scale(1.77)">
     <ellipse cx="2" cy="27" rx="94" ry="22" fill="#0F141B" opacity="0.55" />
     <ellipse cx="0" cy="14" rx="106" ry="37" fill="url(#halo)" opacity="0.36" />
     <g opacity="1">
