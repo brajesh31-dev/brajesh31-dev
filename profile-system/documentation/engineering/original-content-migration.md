@@ -27,4 +27,3 @@ Canonical template SHA-256 `da53ae8803a00ff5fee3195ad45f4d71cb689d95c181672d9960
 - 🎯 I care about the balance between good engineering, thoughtful design, and real-world utility. A technically strong product should also be understandable, usable, and useful.
 - 🤝 I’m open to collaborating on AI products, full-stack applications, developer tools, infrastructure, automation, and open-source projects.
 - 🌍 Outside of engineering, I enjoy exploring new places, riding, gaming, and working on creative ideas.
-
