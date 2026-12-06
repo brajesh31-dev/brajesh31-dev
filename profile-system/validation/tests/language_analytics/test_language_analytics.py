@@ -62,6 +62,12 @@ class TestLanguageAnalytics(unittest.TestCase):
         self.assertEqual(document.count(readme.END),1)
         block=document.split(readme.START,1)[1].split(readme.END,1)[0]
         self.assertEqual(block.count(b"<picture>"),7)
+        self.assertEqual(block.count(b'width="50%"'),4)
+        self.assertEqual(block.count(b'width="100%"'),3)
+        self.assertNotIn(b"<table",block)
+        rows=[line for line in block.splitlines() if line.count(b"<picture>")==2]
+        self.assertEqual(len(rows),2)
+        self.assertTrue(all(row.count(b'width="50%"')==2 and b"</a><a " in row for row in rows))
         self.assertEqual(readme.remove_legacy(readme.outside_block(document)),readme.outside_block(document))
         self.assertEqual(document.count(b"assets/pixel-world.svg"),1)
         for key in readme.KEYS:
@@ -70,6 +76,11 @@ class TestLanguageAnalytics(unittest.TestCase):
         self.assertEqual(readme.replace(document,block.decode()),document)
         manifest=json.loads((SYSTEM/"ASSET_MANIFEST.json").read_text())
         self.assertEqual(sum(a.get("enhancement")=="E09" for a in manifest["assets"]),14)
+        for theme in ("dark","light"):
+            for left,right in ((readme.KEYS[0],readme.KEYS[1]),(readme.KEYS[2],readme.KEYS[3])):
+                roots=[validate_svg(SYSTEM/readme.FOLDER/key/theme/"visual.svg") for key in (left,right)]
+                self.assertEqual(roots[0].get("viewBox"),roots[1].get("viewBox"))
+                self.assertEqual(roots[0].get("viewBox").split()[2],"520")
         d=json.loads((SYSTEM/gen.PUBLIC).read_text())
         self.assertEqual(d["latestRepositoryIds"],[r["id"] for r in d["repositories"][:10]])
 
