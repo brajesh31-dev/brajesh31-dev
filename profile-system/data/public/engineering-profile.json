@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "developer": "Brajesh Kumar",
+  "github": "brajesh31-dev",
+  "originalTemplate": "generators/sections/engineering/templates/original-engineering-content.html",
+  "sections": [
+    "What I Work On",
+    "How I Build",
+    "How I Design",
+    "How I Ship",
+    "How I Secure",
+    "How I Innovate",
+    "How I Make Decisions",
+    "Engineering in Practice"
+  ],
+  "scope": "Conceptual frameworks and verified public engineering evidence."
+}
