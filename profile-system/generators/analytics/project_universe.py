@@ -1,11 +1,25 @@
 """Collect and normalize a complete public repository inventory for E07."""
 from collections import Counter
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 import os
 import re
 from urllib.parse import quote, urlsplit
 
 from generators.analytics.header_sources import SourceError, clean, github_headers, integer, request
+
+
+def timestamp(value, optional=False):
+    if value is None and optional:
+        return None
+    if not isinstance(value, str):
+        raise SourceError("invalid_repository_timestamp")
+    try:
+        parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError as exc:
+        raise SourceError("invalid_repository_timestamp") from exc
+    if parsed.tzinfo is None:
+        raise SourceError("invalid_repository_timestamp")
+    return parsed.astimezone(timezone.utc).isoformat(timespec="seconds")
 
 
 def collect(username, previous, fetch=request):
@@ -15,6 +29,7 @@ def collect(username, previous, fetch=request):
     if user["login"].casefold() != username.casefold():
         raise SourceError("identity_mismatch")
     records = {}
+    now = datetime.now(timezone.utc).replace(microsecond=0)
     old = {r["id"]: r for r in previous.get("repositories", [])}
     for page in range(1, 101):
         batch = fetch(f"{base}/users/{quote(username)}/repos?type=owner&sort=full_name&per_page=100&page={page}", headers)
@@ -28,15 +43,23 @@ def collect(username, previous, fetch=request):
             name = item["name"]
             if repo_id in records or not re.fullmatch(r"[A-Za-z0-9_.-]+", name):
                 raise SourceError("unstable_repository_listing")
-            push = item["pushed_at"]
+            push = timestamp(item["pushed_at"], optional=True)
             cached = old.get(repo_id, {})
-            if push and cached.get("pushedAt") == push and cached.get("language") == item["language"] and cached.get("defaultBranch") == item["default_branch"]:
+            checked = cached.get("languageCheckedAt")
+            cache_age_valid = checked and now - datetime.fromisoformat(checked) < timedelta(days=7)
+            if (not item["disabled"] and cache_age_valid and not cached.get("disabled")
+                    and timestamp(cached.get("pushedAt"), optional=True) == push
+                    and cached.get("language") == item["language"] and cached.get("defaultBranch") == item["default_branch"]):
                 languages = cached["languages"]
             elif item["disabled"]:
                 languages = {}
+                checked = None
             else:
                 result = fetch(f"{base}/repos/{quote(username)}/{quote(name)}/languages", headers)
+                if not isinstance(result, dict):
+                    raise SourceError("unexpected_language_schema")
                 languages = {k: integer(v) for k, v in sorted(result.items())}
+                checked = now.isoformat()
             homepage = clean(item.get("homepage"), 500)
             parts = urlsplit(homepage)
             records[repo_id] = {
@@ -44,8 +67,9 @@ def collect(username, previous, fetch=request):
                 "url": f"https://github.com/{username}/{quote(name)}",
                 "description": clean(item.get("description"), 220),
                 "homepage": homepage if parts.scheme in {"http", "https"} and parts.hostname and not parts.username else None,
-                "createdAt": item["created_at"], "updatedAt": item["updated_at"], "pushedAt": push,
+                "createdAt": timestamp(item["created_at"]), "updatedAt": timestamp(item["updated_at"]), "pushedAt": push,
                 "language": item["language"], "languages": languages,
+                "languageCheckedAt": checked,
                 "stars": integer(item["stargazers_count"]), "forks": integer(item["forks_count"]),
                 "topics": sorted(item.get("topics", [])), "archived": item["archived"], "fork": item["fork"],
                 "disabled": item["disabled"], "visibility": "public", "defaultBranch": item["default_branch"],
@@ -63,7 +87,9 @@ def collect(username, previous, fetch=request):
         "publicRepositoryCount": user["public_repos"], "repositories": sorted(records.values(), key=lambda r: r["id"]),
     }
     snapshot["generatedAt"] = (previous["generatedAt"] if all(previous.get(k) == v for k, v in snapshot.items())
-                               else datetime.now(timezone.utc).isoformat(timespec="seconds"))
+                               else now.isoformat())
+    snapshot["lastSuccessfulRefresh"] = now.isoformat()
+    snapshot["cached"] = False
     return snapshot
 
 
