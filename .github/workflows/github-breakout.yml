@@ -2,11 +2,15 @@ name: GitHub Breakout Contribution Game
 
 on:
   schedule:
-    - cron: '53 4 * * *'
+    - cron: '53 4-23/6 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: github-breakout-contribution-output
+  cancel-in-progress: false
 
 jobs:
   generate:
@@ -27,21 +31,6 @@ jobs:
           ball_color: '#00C7FF'
           bricks_colors: '#0B1020,#123D72,#087FB8,#00A6D6,#00C7FF'
 
-      - name: Publish only custom.svg to the github-breakout branch
+      - name: Publish original Breakout SVG
         shell: bash
-        run: |
-          set -euo pipefail
-          test -s output/custom.svg
-          mkdir -p "$RUNNER_TEMP/github-breakout-publish/images"
-          cp output/custom.svg "$RUNNER_TEMP/github-breakout-publish/images/custom.svg"
-
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout --orphan github-breakout
-          git rm -rf .
-          git clean -fdx
-          mkdir -p images
-          cp "$RUNNER_TEMP/github-breakout-publish/images/custom.svg" images/custom.svg
-          git add -- images/custom.svg
-          git commit -m "chore: update GitHub Breakout visualization"
-          git push --force origin HEAD:github-breakout
+        run: bash scripts/publish-contribution-assets.sh github-breakout output/custom.svg images/custom.svg
