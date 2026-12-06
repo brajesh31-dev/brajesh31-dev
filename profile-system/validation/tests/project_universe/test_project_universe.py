@@ -1,0 +1,94 @@
+"""Regression checks for E07's public data, eligibility and generated assets."""
+import json
+from pathlib import Path
+import sys
+import unittest
+
+SYSTEM = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(SYSTEM))
+from generators.sections.project_universe.generate import (
+    AFTER, COMPONENTS, END, START, readme, replace,
+)
+from generators.analytics.header_sources import SourceError
+from generators.analytics.project_universe import collect, selections
+from validation.checks.validate_svg import validate_svg
+
+USERNAME = "brajesh31-dev"
+LIMITS = dict(constellation=4, launch=6, galaxy=10, metro=10, map=10, moons=10, comets=3)
+
+
+def repo(i, **changes):
+    return {"id": i, "owner": {"login": USERNAME}, "name": f"repo-{i}", "private": False,
+            "created_at": "2025-01-01T00:00:00Z", "updated_at": "2025-01-02T00:00:00Z",
+            "pushed_at": "2025-01-02T00:00:00Z", "default_branch": "main",
+            "language": "New Language", "stargazers_count": i, "forks_count": 0,
+            "archived": False, "fork": False, "disabled": False, **changes}
+
+
+def provider(batches, public, byte_data=None):
+    calls = []
+    def fetch(url, headers):
+        calls.append(url)
+        if url.endswith("/languages"):
+            return byte_data or {"New Language": 31, "Zig": 7}
+        if "per_page" in url:
+            return batches[int(url.rsplit("=", 1)[1]) - 1]
+        return {"login": USERNAME, "name": "Brajesh Kumar", "avatar_url": "https://avatars.githubusercontent.com/u/42",
+                "public_repos": public}
+    return fetch, calls
+
+
+class ProjectUniverseTests(unittest.TestCase):
+    def test_pagination_and_unrestricted_language_bytes(self):
+        batches = [[repo(i) for i in range(start, start+100)] for start in range(1, 501, 100)] + [[]]
+        fetch, calls = provider(batches, 500)
+        data = collect(USERNAME, {}, fetch)
+        self.assertEqual(sum("per_page" in url for url in calls), 6)
+        selected = selections(data, LIMITS)
+        self.assertEqual([r["id"] for r in selected["constellation"]], [500, 499, 498, 497])
+        self.assertEqual(dict(selected["languages"]), {"New Language": 15500, "Zig": 3500})
+
+    def test_add_delete_rename_visibility_and_incremental_refresh(self):
+        fetch, _ = provider([[repo(1), repo(2), repo(3)]], 3)
+        first = collect(USERNAME, {}, fetch)
+        fetch, calls = provider([[repo(2, name="renamed"), repo(3, private=True),
+                                  repo(4, language="Unseen", pushed_at="2025-01-08T00:00:00Z"),
+                                  repo(5, archived=True)]], 3, {"Unseen": 43})
+        second = collect(USERNAME, first, fetch)
+        self.assertEqual([r["id"] for r in second["repositories"]], [2, 4, 5])
+        self.assertEqual(second["repositories"][0]["url"], f"https://github.com/{USERNAME}/renamed")
+        self.assertFalse(any("/renamed/languages" in url for url in calls))
+        selected = selections(second, LIMITS)
+        self.assertEqual([r["id"] for r in selected["galaxy"]], [4, 2])
+        self.assertEqual(selected["comets"][0]["id"], 4)
+        self.assertEqual(dict(selected["languages"])["Unseen"], 43)
+
+    def test_partial_listing_cannot_replace_complete_snapshot(self):
+        fetch, _ = provider([[repo(1)]], 2)
+        with self.assertRaisesRegex(SourceError, "repository_count_mismatch"):
+            collect(USERNAME, {}, fetch)
+
+    def test_readme_generation_preserves_the_protected_prefix_and_suffix(self):
+        base = b"Protected bytes\n" + AFTER + b"\n\n## Unrelated section\n"
+        expected = replace(base, "First version")
+        updated = replace(expected, "Second version")
+        self.assertEqual(updated.split(START)[0], base.split(AFTER)[0] + AFTER + b"\n\n")
+        self.assertEqual(updated.split(END)[1], b"\n\n## Unrelated section\n")
+        current = (SYSTEM.parent / "README.md").read_bytes()
+        snapshot = json.loads((SYSTEM / "data/public/project-universe.json").read_bytes())
+        self.assertEqual(current, replace(current, readme(selections(snapshot, LIMITS))))
+        for name in ("developer-dna", "github-network", "developer-activity-timeline"):
+            self.assertNotIn(f"assets/{name}.svg".encode(), current)
+            self.assertTrue((SYSTEM.parent / f"assets/{name}.svg").is_file())
+
+    def test_all_themed_assets_are_safe_and_include_reduced_motion(self):
+        for key in COMPONENTS:
+            for theme in ("dark", "light"):
+                with self.subTest(key=key, theme=theme):
+                    path = SYSTEM / f"generated/project-universe/{key}/{theme}/visual.svg"
+                    validate_svg(path)
+                    content = path.read_bytes()
+                    self.assertIn(b"prefers-reduced-motion", content)
+                    self.assertIn(b"@keyframes", content)
+                    self.assertLess(len(content), 140000)
+
