@@ -1,0 +1,48 @@
+#!/usr/bin/env bash
+# Only runs in the disposable, freshly checked out CI repository.
+set -euo pipefail
+
+main_ref=refs/remotes/origin/main
+git config user.name 'github-actions[bot]'
+git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+
+for attempt in 1 2 3; do
+    git fetch origin refs/heads/main:"$main_ref"
+    git reset --hard "$main_ref"
+    base=$(git rev-parse HEAD)
+    python3 -B profile-system/generators/sections/header/generate.py --live
+    python3 -B -m unittest discover -s profile-system/validation/tests/header -v
+    git diff --check
+    git add -- profile-system/data/analytics/status/header-snapshot.json profile-system/generated/header \
+        profile-system/ASSET_MANIFEST.json README.md
+    git diff --cached --exit-code -- profile-system/generated/header/hero-banner \
+        profile-system/generated/header/professional-status
+    python3 -B profile-system/validation/checks/validate_header_scope.py "$base"
+
+    files=()
+    while IFS= read -r -d '' file; do files+=("$file"); done < <(git diff --cached --name-only -z)
+    if (("${#files[@]}" == 0)); then
+        echo "The profile header is current." >> "$GITHUB_STEP_SUMMARY"
+        exit 0
+    fi
+    for file in "${files[@]}"; do
+        case "$file" in
+            README.md|profile-system/ASSET_MANIFEST.json|profile-system/data/analytics/status/header-snapshot.json|profile-system/generated/header/*.svg) ;;
+            *) printf 'Unexpected generated path: %s\n' "$file" >&2; exit 1 ;;
+        esac
+        git commit -m "chore(profile): refresh ${file#profile-system/}" -- "$file"
+    done
+    if git push origin HEAD:main; then
+        printf 'Validated and published %s changed files from one header snapshot.\n' "${#files[@]}" >> "$GITHUB_STEP_SUMMARY"
+        exit 0
+    fi
+    git fetch origin refs/heads/main:"$main_ref"
+    if [[ "$(git rev-parse "$main_ref")" == "$base" ]]; then
+        echo "Push failed without a concurrent main update." >&2
+        exit 1
+    fi
+    echo "main advanced while refreshing; regenerating from the new base."
+done
+
+echo "main advanced during each validated refresh attempt." >&2
+exit 1
