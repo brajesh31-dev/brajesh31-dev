@@ -1,4 +1,7 @@
 import type { Plugin } from "vite";
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
+import universe from "../profile-system/data/public/project-universe.json";
 import collection from "../profile-system/data/public/flagship-projects.json";
 
 const base = "https://brajesh31-dev.github.io/brajesh31-dev/";
@@ -67,7 +70,30 @@ export function flagshipPages(): Plugin {
 <section><h2>Technologies</h2>${list(project.technologies)}<h2>Highlights</h2>${list(project.highlights)}</section>
 <p>${htmlLink(project.destination, "Explore Project")} · ${htmlLink(project.atlas, "README Project Atlas")} · ${htmlLink(collection.portfolio, "Portfolio")}</p>`) });
       }
-      const urls = [base, gallery, ...records.map(record => record.url)];
+      const universeUrl = base + "project-universe/";
+      const views = [["constellation", "Project Constellation"], ["launch", "Project Launch Sequence"],
+        ["galaxy", "Developer Repo Galaxy"], ["solar", "Developer Solar System"],
+        ["metro", "Commit Metro"], ["map", "Project Map"]];
+      const universeViews = views.map(([id, title]) => {
+        const path = (theme: string) => `project-universe/${id}/${theme}.svg`;
+        for (const theme of ["dark", "light"]) {
+          this.emitFile({ type: "asset", fileName: path(theme), source: readFileSync(resolve(
+            `../profile-system/generated/project-universe/${id}/${theme}/visual.svg`)) });
+        }
+        return `<section><h2>${escape(title)}</h2><picture><source media="(prefers-color-scheme:light)" srcset="${base + path("light")}"><img alt="${escape(title)}" src="${base + path("dark")}"></picture></section>`;
+      }).join("\n");
+      const inventory = universe.repositories.filter(repo => !repo.disabled && !repo.archived && !repo.fork);
+      const description = "Six animated views of Brajesh Kumar’s public GitHub repositories, languages, and relationships.";
+      this.emitFile({ type: "asset", fileName: "project-universe/index.html",
+        source: page("My Project Universe · Brajesh Kumar", description, universeUrl,
+          { "@context": "https://schema.org", "@type": "CollectionPage", name: "My Project Universe", url: universeUrl,
+            about: person, mainEntity: { "@type": "ItemList", itemListElement: inventory.map((repo, index) =>
+              ({ "@type": "ListItem", position: index + 1, name: repo.name, url: repo.url })) } },
+          `<h1>My Project Universe</h1><p>${description}</p>
+<p>${universe.eligibleRepositoryCount} eligible repositories · ${universe.eligibleRepositoryStars} stars in scope. GitHub account total: ${universe.publicRepositoryCount} public repositories.</p>
+${universeViews}<section><h2>Repository inventory</h2><ul>${inventory.map(repo => `<li>${htmlLink(repo.url, repo.name)} · ${escape(repo.language ?? "Unclassified")} · ${escape(repo.createdAt.slice(0, 10))} · ${repo.stars} stars</li>`).join("")}</ul></section>`) });
+      this.emitFile({ type: "asset", fileName: "data/project-universe.json", source: JSON.stringify(universe) + "\n" });
+      const urls = [base, gallery, universeUrl, ...records.map(record => record.url)];
       this.emitFile({ type: "asset", fileName: "sitemap.xml",
         source: `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map(url => `<url><loc>${escape(url)}</loc></url>`).join("")}</urlset>\n` });
       this.emitFile({ type: "asset", fileName: "data/flagship-projects.json", source: JSON.stringify(collection) + "\n" });
