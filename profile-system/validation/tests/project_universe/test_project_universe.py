@@ -70,6 +70,47 @@ class ProjectUniverseTests(unittest.TestCase):
         with self.assertRaisesRegex(SourceError, "repository_count_mismatch"):
             collect(USERNAME, {}, fetch)
 
+    def test_empty_and_single_repository_with_missing_optional_metadata(self):
+        empty, _ = provider([[]], 0)
+        self.assertEqual(selections(collect(USERNAME, {}, empty), LIMITS)["constellation"], [])
+        single, _ = provider([[repo(1, language=None, description=None, pushed_at=None)]], 1)
+
+        def without_avatar(url, headers):
+            response = single(url, headers)
+            if url.endswith("/users/" + USERNAME):
+                del response["avatar_url"]
+            return response
+
+        snapshot = collect(USERNAME, {}, without_avatar)
+        self.assertIsNone(snapshot["avatarUrl"])
+        self.assertEqual(snapshot["repositories"][0]["description"], "")
+        self.assertIsNone(snapshot["repositories"][0]["language"])
+        self.assertEqual(len(selections(snapshot, LIMITS)["launch"]), 1)
+        self.assertEqual(selections(snapshot, LIMITS)["comets"], [])
+
+    def test_duplicate_and_malformed_pages_fail_without_partial_output(self):
+        for batch, reason in (([repo(1), repo(1)], "unstable_repository_listing"),
+                              ({}, "unexpected_schema")):
+            fetch, _ = provider([batch], 2)
+            with self.assertRaisesRegex(SourceError, reason):
+                collect(USERNAME, {}, fetch)
+        for reason in ("network", "rate_limited"):
+            def unavailable(url, headers):
+                raise SourceError(reason)
+
+            with self.assertRaisesRegex(SourceError, reason):
+                collect(USERNAME, {}, unavailable)
+
+    def test_all_language_names_flow_into_mapping_and_inventory(self):
+        languages = ("R", "Ruby", "Rust", "Kotlin", "Swift", "Zig", "New Language")
+        items = [repo(i, language=name) for i, name in enumerate(languages, 1)]
+        items.append(repo(99, fork=True))
+        fetch, _ = provider([items], len(items), dict.fromkeys(languages, 42))
+        selected = selections(collect(USERNAME, {}, fetch), LIMITS)
+        self.assertEqual(set(dict(selected["languages"])), set(languages))
+        for view in ("galaxy", "metro"):
+            self.assertEqual({r["language"] for r in selected[view]}, set(languages))
+
     def test_readme_generation_preserves_the_protected_prefix_and_suffix(self):
         base = b"Protected bytes\n" + AFTER + b"\n\n## Unrelated section\n"
         expected = replace(base, "First version")
