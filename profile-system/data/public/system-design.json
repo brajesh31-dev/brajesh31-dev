@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "developer": "Brajesh Kumar",
+  "github": "brajesh31-dev",
+  "inputs": [
+    [
+      "Requirements",
+      "Problem & scope"
+    ],
+    [
+      "User experience",
+      "Usability & needs"
+    ],
+    [
+      "Constraints",
+      "Cost & resources"
+    ],
+    [
+      "System quality",
+      "Reliability & scale"
+    ]
+  ],
+  "layers": [
+    [
+      "Experience",
+      "cyan",
+      "Web",
+      "Mobile",
+      "Developer UI"
+    ],
+    [
+      "Application",
+      "blue",
+      "Frontend",
+      "Backend",
+      "APIs"
+    ],
+    [
+      "Intelligence",
+      "purple",
+      "AI Models",
+      "LLMs & RAG",
+      "Agents"
+    ],
+    [
+      "Data",
+      "amber",
+      "Databases",
+      "Cache",
+      "Storage"
+    ],
+    [
+      "Platform",
+      "green",
+      "Cloud",
+      "Containers",
+      "CI/CD"
+    ]
+  ],
+  "outputs": [
+    [
+      "Modularity",
+      "Reusable components"
+    ],
+    [
+      "Scalability",
+      "Growth-ready design"
+    ],
+    [
+      "Security",
+      "Controlled boundaries"
+    ],
+    [
+      "Maintainability",
+      "Clear system structure"
+    ]
+  ],
+  "workflow": [
+    "UNDERSTAND",
+    "MODEL",
+    "ARCHITECT",
+    "VALIDATE",
+    "REFINE"
+  ]
+}
