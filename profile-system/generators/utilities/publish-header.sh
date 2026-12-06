@@ -15,17 +15,20 @@ for attempt in 1 2 3; do
     python3 -B profile-system/generators/sections/engineering/generate.py --live
     python3 -B profile-system/generators/sections/flagship/generate.py --live
     python3 -B profile-system/generators/sections/project_universe/generate.py --live
+    python3 -B profile-system/generators/sections/coding_activity/generate.py --live
     python3 -B -m unittest discover -s profile-system/validation/tests/header -v
     python3 -B -m unittest discover -s profile-system/validation/tests/about -v
     python3 -B -m unittest discover -s profile-system/validation/tests/engineering -v
     python3 -B -m unittest discover -s profile-system/validation/tests/flagship -v
     python3 -B -m unittest discover -s profile-system/validation/tests/project_universe -v
+    python3 -B -m unittest discover -s profile-system/validation/tests/coding_activity -v
     git diff --check
     git add -- profile-system/data/analytics/status/header-snapshot.json profile-system/generated/header \
         profile-system/generated/about profile-system/resources/identity/avatar.json \
         profile-system/generated/engineering profile-system/data/analytics/status/engineering-snapshot.json \
         profile-system/generated/flagship-projects profile-system/data/analytics/status/flagship-links.json \
         profile-system/generated/project-universe \
+        profile-system/generated/coding-activity \
         profile-system/documentation/seo/projects \
         profile-system/documentation/engineering/*.md \
         profile-system/data/public profile-system/documentation/seo/*.md profile-system/ASSET_MANIFEST.json README.md
@@ -41,7 +44,7 @@ for attempt in 1 2 3; do
     fi
     for file in "${files[@]}"; do
         case "$file" in
-            README.md|profile-system/ASSET_MANIFEST.json|profile-system/data/analytics/status/header-snapshot.json|profile-system/data/analytics/status/engineering-snapshot.json|profile-system/data/analytics/status/flagship-links.json|profile-system/generated/header/*.svg|profile-system/generated/about/*.svg|profile-system/generated/engineering/*.svg|profile-system/generated/flagship-projects/*.svg|profile-system/generated/project-universe/*.svg|profile-system/resources/identity/avatar.json|profile-system/data/public/*.json|profile-system/documentation/seo/*.md|profile-system/documentation/engineering/*.md) ;;
+            README.md|profile-system/ASSET_MANIFEST.json|profile-system/data/analytics/status/header-snapshot.json|profile-system/data/analytics/status/engineering-snapshot.json|profile-system/data/analytics/status/flagship-links.json|profile-system/generated/header/*.svg|profile-system/generated/about/*.svg|profile-system/generated/engineering/*.svg|profile-system/generated/flagship-projects/*.svg|profile-system/generated/project-universe/*.svg|profile-system/generated/coding-activity/*.svg|profile-system/resources/identity/avatar.json|profile-system/data/public/*.json|profile-system/documentation/seo/*.md|profile-system/documentation/engineering/*.md) ;;
             *) printf 'Unexpected generated path: %s\n' "$file" >&2; exit 1 ;;
         esac
         git commit -m "chore(profile): refresh ${file#profile-system/}" -- "$file"
