@@ -32,5 +32,40 @@
   },
   "contrast": {
     "minimum_text_ratio": 4.5
+  },
+  "professional_status": {
+    "surface": "#0d141f",
+    "highlight": "#15263a",
+    "title": "#f2f6fd",
+    "muted": "#aebed1",
+    "contact": "#b9e3ff",
+    "edge": [
+      "#45cf86",
+      "#40c7d5",
+      "#629ef9",
+      "#b28af9"
+    ],
+    "accents": {
+      "green": {
+        "tint": "#153427",
+        "outline": "#50c98a",
+        "text": "#9af0b7"
+      },
+      "blue": {
+        "tint": "#122a47",
+        "outline": "#68a9ff",
+        "text": "#a9d5ff"
+      },
+      "purple": {
+        "tint": "#2a2044",
+        "outline": "#b693fb",
+        "text": "#dec8ff"
+      },
+      "amber": {
+        "tint": "#362912",
+        "outline": "#d6a453",
+        "text": "#ffe0a0"
+      }
+    }
   }
 }
