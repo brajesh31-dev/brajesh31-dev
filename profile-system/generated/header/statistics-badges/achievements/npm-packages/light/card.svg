@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="280" height="150" viewBox="0 0 280 150" role="img" aria-labelledby="title description">
   <title id="title">Published npm packages</title>
   <desc id="description">Published npm packages: 1. Registry-verified packages.</desc>
-  <metadata>{"displayValue":"1","evidenceUrl":"https://registry.npmjs.org/vfx-ui-anime/latest","label":"Published npm packages","lastAttemptedAt":"2026-12-06T21:29:45+00:00","lastSuccessfulAt":"2026-12-06T21:29:45+00:00","measurementPeriod":null,"metricId":"npm-packages","scope":"Registry-verified packages","source":"npm Registry","status":"current","unit":"count","value":1,"verificationStatus":"verified"}</metadata>
+  <metadata>{"displayValue":"1","evidenceUrl":"https://registry.npmjs.org/vfx-ui-anime/latest","label":"Published npm packages","lastAttemptedAt":"2026-12-06T21:40:52+00:00","lastSuccessfulAt":"2026-12-06T21:40:52+00:00","measurementPeriod":null,"metricId":"npm-packages","scope":"Registry-verified packages","source":"npm Registry","status":"current","unit":"count","value":1,"verificationStatus":"verified"}</metadata>
   <rect x="0.5" y="0.5" width="279" height="149" rx="8" fill="#F6F8FA" stroke="#C5CDD8" />
   <path d="M9 148H271" fill="none" stroke="#196B37" stroke-width="3" />
   <g transform="translate(128.0 14) scale(1)">
