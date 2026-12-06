@@ -20,3 +20,4 @@ These documents expose the text and measurement scope behind the [graphical GitH
 - [Engineering profile and GitOps reference](../engineering/README.md)
 
 - [Flagship Projects and Proof of Work](flagship-projects.md)
+- [My Project Universe](project-universe.md)
