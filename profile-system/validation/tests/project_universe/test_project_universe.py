@@ -1,4 +1,5 @@
 """Regression checks for E07's public data, eligibility and generated assets."""
+import colorsys
 import json
 from pathlib import Path
 import sys
@@ -11,6 +12,7 @@ from generators.sections.project_universe.generate import (
 )
 from generators.analytics.header_sources import SourceError
 from generators.analytics.project_universe import collect, selections
+from generators.sections.project_universe.canvas import Canvas
 from validation.checks.validate_svg import validate_svg
 
 USERNAME = "brajesh31-dev"
@@ -91,4 +93,19 @@ class ProjectUniverseTests(unittest.TestCase):
                     self.assertIn(b"prefers-reduced-motion", content)
                     self.assertIn(b"@keyframes", content)
                     self.assertLess(len(content), 140000)
+
+    def test_language_colors_remain_legible(self):
+        def luminance(rgb):
+            channels = [c / 12.92 if c <= .04045 else ((c + .055) / 1.055) ** 2.4 for c in rgb]
+            return sum(c * k for c, k in zip(channels, (.2126, .7152, .0722)))
+
+        for theme in ("dark", "light"):
+            palette = json.loads((SYSTEM / f"config/themes/{theme}.json").read_bytes())["professional_status"]
+            canvas = Canvas("solar", theme, palette, "", 640, {})
+            bg = luminance([c / 255 for c in bytes.fromhex(canvas.bg[1:])])
+            _, saturation, lightness = canvas.color("Unseen language")[4:-1].replace("%", "").split(",")
+            for hue in range(360):
+                level = luminance(colorsys.hls_to_rgb(hue / 360, int(lightness) / 100, int(saturation) / 100))
+                contrast = (max(bg, level) + .05) / (min(bg, level) + .05)
+                self.assertGreaterEqual(contrast, 4.5)
 
