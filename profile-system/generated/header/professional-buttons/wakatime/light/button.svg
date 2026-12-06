@@ -10,7 +10,7 @@
     <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 4v6l4 2" fill="none" stroke="#00677B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
   </g>
   <g font-family="system-ui, sans-serif">
-    <text x="34" y="25" fill="#00677B" font-size="12" font-weight="750" letter-spacing="0.5">WAKATIME</text>
-    <text x="130" y="25" fill="#1F2328" font-size="13" font-weight="650">Brajesh31</text>
+    <text x="34" y="25" fill="#1F2328" font-size="12" font-weight="750" letter-spacing="0.5">WAKATIME</text>
+    <text x="130" y="25" fill="#00677B" font-size="13" font-weight="650">Brajesh31</text>
   </g>
 </svg>
