@@ -428,6 +428,55 @@ I enjoy moving between different layers of technology, understanding how systems
 
 <!-- PROFILE-SYSTEM:PROJECT-UNIVERSE-E07:END -->
 
+<!-- PROFILE-SYSTEM:CODING-ACTIVITY-E08:START -->
+
+## ⏱️ Coding Activity
+
+<table width="100%">
+  <tr>
+    <td width="60%" align="center" valign="middle">
+      <a href="https://wakatime.com/@Brajesh31">
+        <img src="https://wakatime.com/share/@Brajesh31/a6325579-60a8-4beb-ab7a-7d680bdbfbac.svg" alt="Brajesh Kumar's WakaTime Coding Activity" width="100%" />
+      </a>
+    </td>
+    <td width="40%" align="center" valign="middle">
+      <img src="./assets/code-mode.gif" alt="Coding mode" width="100%" />
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <i>Tracking the hours behind the code.</i>
+</p>
+
+<table width="100%">
+  <tr>
+    <td width="50%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/coding-activity/commit-clock/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/coding-activity/commit-clock/light/visual.svg"><img src="./profile-system/generated/coding-activity/commit-clock/dark/visual.svg" width="100%" alt="Commit Clock. 527 authored commits across 3 active hourly buckets. Peak hour: 22:00. 2025-12-07 through 2026-12-06 in Asia/Kolkata. Hourly counts from 00 to 23: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 45, 290, 192."></picture></td>
+    <td width="50%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/coding-activity/commit-weather/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/coding-activity/commit-weather/light/visual.svg"><img src="./profile-system/generated/coding-activity/commit-weather/dark/visual.svg" width="100%" alt="Commit Weather. Clear metaphor. 13 contributions for Nov 23 – 29, 2026, compared with 0 for Nov 16 – 22, 2026. Increased activity."></picture></td>
+  </tr>
+</table>
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Git Ranker</th>
+    <th width="50%" align="center">WakaTime Statistics</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <a href="https://www.git-ranker.com/ko/users/brajesh31-dev">
+        <img src="https://www.git-ranker.com/api/v1/badges/U_kgDOC7jPUA" alt="Git Ranker badge for brajesh31-dev" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <img src="https://github-readme-stats.vercel.app/api/wakatime?username=brajesh31&amp;theme=dracula&amp;layout=compact" alt="Brajesh Kumar WakaTime coding statistics" width="100%" />
+    </td>
+  </tr>
+</table>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/coding-activity/divider/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/coding-activity/divider/light/visual.svg"><img src="./profile-system/generated/coding-activity/divider/dark/visual.svg" width="100%" alt=""></picture></p>
+
+<!-- PROFILE-SYSTEM:CODING-ACTIVITY-E08:END -->
+
 ## 🌌 My Developer World
 
 <p align="center">
@@ -465,53 +514,6 @@ I enjoy moving between different layers of technology, understanding how systems
 </table>
 
 <p><em>The map uses verified themes from this profile and repositories. It intentionally avoids invented dates, years of experience, or performance scores.</em></p>
-
-## ⏱️ Coding Activity
-
-<table width="100%">
-  <tr>
-    <td width="60%" align="center" valign="middle">
-      <a href="https://wakatime.com/@Brajesh31">
-        <img src="https://wakatime.com/share/@Brajesh31/a6325579-60a8-4beb-ab7a-7d680bdbfbac.svg" alt="Brajesh Kumar's WakaTime Coding Activity" width="100%" />
-      </a>
-    </td>
-    <td width="40%" align="center" valign="middle">
-      <img src="./assets/code-mode.gif" alt="Coding mode" width="100%" />
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <i>Tracking the hours behind the code.</i>
-</p>
-
-### ⏰ Commit Clock & Commit Weather
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center"><img src="./assets/commit-clock.svg" width="100%" alt="Commit Clock based on WakaTime and GitHub activity signals" /></td>
-    <td width="50%" align="center"><img src="./assets/commit-weather.svg" width="100%" alt="Commit Weather creative coding activity forecast" /></td>
-  </tr>
-</table>
-
-<p><em>These are visual metaphors for the WakaTime and GitHub activity integrations below, not literal weather or fabricated live readings.</em></p>
-
-<table width="100%">
-  <tr>
-    <th width="50%" align="center">Git Ranker</th>
-    <th width="50%" align="center">WakaTime</th>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <a href="https://www.git-ranker.com/ko/users/brajesh31-dev">
-        <img src="https://www.git-ranker.com/api/v1/badges/U_kgDOC7jPUA" alt="Git Ranker badge for brajesh31-dev" width="100%" />
-      </a>
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api/wakatime?username=brajesh31&amp;theme=dracula&amp;layout=compact" alt="Brajesh Kumar WakaTime coding statistics" width="100%" />
-    </td>
-  </tr>
-</table>
 
 <table width="100%">
   <tr>
