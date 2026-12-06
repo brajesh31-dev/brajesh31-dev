@@ -2,8 +2,8 @@
   "releases": {
     "source": "GitHub public releases",
     "status": "current",
-    "lastAttemptedAt": "2026-12-06T18:20:39+00:00",
-    "lastSuccessfulAt": "2026-12-06T18:20:39+00:00",
+    "lastAttemptedAt": "2026-12-06T18:22:33+00:00",
+    "lastSuccessfulAt": "2026-12-06T18:22:33+00:00",
     "errorCategory": null,
     "data": [
       {
@@ -45,14 +45,22 @@
         "url": "https://github.com/brajesh31-dev/VerityCore/releases/tag/v1.0.0",
         "publishedAt": "2026-12-05T09:41:48Z",
         "prerelease": false
+      },
+      {
+        "repository": "EduNexus",
+        "tag": "v1.0.0",
+        "name": "EduNexus v1.0.0",
+        "url": "https://github.com/brajesh31-dev/EduNexus/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-04T17:52:34Z",
+        "prerelease": false
       }
     ]
   },
   "workflows": {
     "source": "GitHub public workflow results",
     "status": "current",
-    "lastAttemptedAt": "2026-12-06T18:20:39+00:00",
-    "lastSuccessfulAt": "2026-12-06T18:20:39+00:00",
+    "lastAttemptedAt": "2026-12-06T18:22:33+00:00",
+    "lastSuccessfulAt": "2026-12-06T18:22:33+00:00",
     "errorCategory": null,
     "data": [
       {
