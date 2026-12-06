@@ -58,7 +58,8 @@ def collect(username, previous, fetch=request):
         raise SourceError("repository_count_mismatch")
     snapshot = {
         "version": 1, "username": username, "displayName": clean(user["name"] or username, 80),
-        "profileUrl": f"https://github.com/{username}", "avatarUrl": user["avatar_url"],
+        "profileUrl": f"https://github.com/{username}",
+        "avatarUrl": user.get("avatar_url") or previous.get("avatarUrl"),
         "publicRepositoryCount": user["public_repos"], "repositories": sorted(records.values(), key=lambda r: r["id"]),
     }
     snapshot["generatedAt"] = (previous["generatedAt"] if all(previous.get(k) == v for k, v in snapshot.items())
