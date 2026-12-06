@@ -198,7 +198,7 @@ def generate(*, live=False, only=None, output=SYSTEM, fixture=None):
     readme_path = SYSTEM.parent / "README.md"
     readme = None
     if only in (None, "readme"):
-        readme = replace_header(readme_path.read_bytes(), render_header(config, public, view, metrics, dashboards))
+        readme = replace_header(readme_path.read_bytes(), render_header(config, view, metrics, dashboards))
     records = render_assets(config, view, metrics, dashboards, output, only)
     if only is None:
         manifest = load_config(SYSTEM / "ASSET_MANIFEST.json")
