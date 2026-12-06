@@ -2,6 +2,7 @@
 
 from datetime import date, datetime, timedelta
 from html import escape
+import re
 from urllib.parse import urlsplit
 
 START = b"<!-- PROFILE-SYSTEM:HEADER-E03:START -->"
@@ -35,6 +36,16 @@ def picture(component, filename, alt="", width="100%"):
 
 def external_badge(url, alt):
     return f'<img src="{escape(url, quote=True)}" alt="{escape(alt, quote=True)}">'
+
+
+def compact_text(value):
+    # GitHub tables use min-content sizing inside a scroll container.
+    # Optional breaks let long labels wrap without widening the columns.
+    pieces = re.split(r"([A-Za-z]{8,})", value)
+    for index in range(1, len(pieces), 2):
+        word = pieces[index]
+        pieces[index] = "&#8203;".join(word[i:i+5] for i in range(0, len(word), 5))
+    return "".join(piece if index % 2 else escape(piece) for index, piece in enumerate(pieces))
 
 
 def table(rows):
@@ -117,8 +128,10 @@ def render_header(config, snapshot, presentation):
             description = descriptions.get(key, default)
             value = values[key] if key in ("profile-views", "wakatime") else displayed(values[key])
             icon = picture(f"statistics-badges/{group}/{key}", "icon.svg", width="36")
-            cells.append(f'{icon}<br><sub>{escape(label.upper())}</sub><br><strong>{value}</strong>'
-                         f'<br><sub>{escape(description)}</sub>')
+            label_text = compact_text(label.upper()) if group == "achievements" else escape(label.upper())
+            desc_text = compact_text(description) if group == "achievements" else escape(description)
+            cells.append(f'{icon}<br><sub>{label_text}</sub><br><strong>{value}</strong>'
+                         f'<br><sub>{desc_text}</sub>')
         columns = 4 if group == "achievements" else 3
         sections.append(table([cells[i:i+columns] for i in range(0, len(cells), columns)]))
     sections.append(divider("circuit"))
@@ -134,12 +147,12 @@ def render_header(config, snapshot, presentation):
             chart, name, default, _, _ = spec
             entry = panels[chart]
             desc = entry.get("description", default)
-            value = displayed(entry.get("displayValue", entry["value"]))
+            value = displayed(entry.get("displayValue", entry["value"])) if entry["value"] is not None else "No data"
             if entry.get("evidenceUrl") and entry["value"] is not None:
                 value = link(entry["evidenceUrl"], value)
-            graphic = picture(f"dashboards/{key}/{chart}", "chart.svg", width="148")
-            cells.append(f'<strong>{escape(name)}</strong><br><strong>{value}</strong>'
-                         f'<br>{graphic}<br><sub>{escape(desc)}</sub>')
+            graphic = picture(f"dashboards/{key}/{chart}", "chart.svg")
+            cells.append(f'<sub><strong>{compact_text(name)}</strong></sub><br><strong>{value}</strong>'
+                         f'<br>{graphic}<br><sub>{compact_text(desc)}</sub>')
         sections.append(table([cells]))
 
     sections.extend((divider("pulse"), f'## `{identity["username"]} / recently-updated`'))
@@ -155,7 +168,7 @@ def render_header(config, snapshot, presentation):
                 desc = desc[:recent_cfg["descriptionLength"]].rsplit(" ", 1)[0] + "…"
             language = repo["language"] or "Language unlisted"
             color = colors.get(recent_cfg["language"].get(language), "⚪")
-            cells.append(f'<strong>{link(repo["url"], escape(repo["name"]))}</strong><br>{escape(desc)}'
+            cells.append(f'<strong>{link(repo["url"], compact_text(repo["name"]))}</strong><br><sub>{compact_text(desc)}</sub>'
                          f'<br><sub>{color} {escape(language)} · {repo["pushedAt"][:10]} · ★ {repo["stars"]:,}</sub>')
         sections.append(table([cells]))
     else:
