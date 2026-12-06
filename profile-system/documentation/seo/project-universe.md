@@ -6,7 +6,7 @@ Animated repository visualizations for [Brajesh Kumar](https://github.com/brajes
 
 The inventory includes the profile repository when eligible. Recent views exclude forks, archived and disabled repositories. Newness follows repository creation time. Language totals sum GitHub language bytes across eligible repositories.
 
-Published snapshot verified 2026-12-06T23:19:07+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
+Published snapshot verified 2026-12-06T23:51:22+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
 The graphics respect reduced-motion preferences. The links and repository details below are available independently of the animations.
 
 [Interactive profile on GitHub](https://github.com/brajesh31-dev) · [Portfolio](https://brajesh31.com/) · [Developer Universe archive](https://brajesh31-dev.github.io/brajesh31-dev/project-universe/)
@@ -54,7 +54,7 @@ Repository stars rotate with colored language arms, and star size reflects GitHu
 
 ## Developer Solar System
 
-Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: Python (591,896 bytes), JavaScript (301,187 bytes), TypeScript (286,865 bytes), HTML (86,426 bytes), CSS (49,762 bytes), PowerShell (29,926 bytes), SCSS (7,828 bytes), Shell (4,362 bytes), C++ (4,058 bytes), Dockerfile (1,450 bytes), CMake (1,388 bytes)
+Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: Python (636,041 bytes), JavaScript (301,187 bytes), TypeScript (286,865 bytes), HTML (86,426 bytes), CSS (49,762 bytes), PowerShell (29,926 bytes), SCSS (7,828 bytes), Shell (4,635 bytes), C++ (4,058 bytes), Dockerfile (1,450 bytes), CMake (1,388 bytes)
 
 - [AirKey-Vision](https://github.com/brajesh31-dev/AirKey-Vision) · 2026-12-05 · Python · 0 stars
 - [ChatterSphere](https://github.com/brajesh31-dev/ChatterSphere) · 2026-12-05 · JavaScript · 0 stars
