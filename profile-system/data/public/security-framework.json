@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "developer": "Brajesh Kumar",
+  "github": "brajesh31-dev",
+  "practices": [
+    [
+      "Secure coding",
+      "Input validation · safe defaults",
+      "cyan"
+    ],
+    [
+      "Secret detection",
+      "Credentials · secret scanning",
+      "amber"
+    ],
+    [
+      "Dependency security",
+      "SCA · vulnerability management",
+      "blue"
+    ],
+    [
+      "Supply-chain integrity",
+      "SBOM · signing · provenance",
+      "green"
+    ],
+    [
+      "Identity & access",
+      "Least privilege · authorization",
+      "blue"
+    ],
+    [
+      "Infrastructure security",
+      "Isolation · policy controls",
+      "green"
+    ],
+    [
+      "Security monitoring",
+      "Logs · alerts · detection",
+      "cyan"
+    ],
+    [
+      "Incident response",
+      "Containment · recovery · RCA",
+      "amber"
+    ]
+  ]
+}
