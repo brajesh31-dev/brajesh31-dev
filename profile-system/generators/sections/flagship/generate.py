@@ -91,7 +91,7 @@ def render_readme(config,projects,checks):
         _,dest=destination(p,checks)
         title=link(dest,escape(p["name"]))
         technical=link(dest,image(f'projects/{p["id"]}/technical-view',
-                                  f'{p["name"]}. Conceptual technical illustration. Open project.', "330","right"))
+                                  f'{p["name"]}. Conceptual technical illustration. Open project.', "40%","right"))
         timeline.extend((f'<a name="flagship-{p["id"]}"></a>',
                          '<h3>'+image(f'projects/{p["id"]}/marker',f'{p["order"]:02}',"34")+" "+title+"</h3>",
                          f'<p><sub>{escape(p["category"].upper())}</sub></p>',
