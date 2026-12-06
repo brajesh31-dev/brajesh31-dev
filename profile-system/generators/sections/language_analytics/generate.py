@@ -80,8 +80,9 @@ class Card:
     def c(self,k):
         if k in self.p:return self.p[k]
         if k in self.colors:return self.colors[k]
-        if k=="none" or k.startswith(("#","url(#")):return k
-        raw=self.known.get(k)
+        if k=="none" or k in ("url(#shine)","url(#tile-shine)"):return k
+        if len(k)==7 and k[0]=="#" and all(v in "0123456789abcdefABCDEF" for v in k[1:]):return k
+        raw=self.known.get(k.casefold())
         if isinstance(raw,str) and len(raw)==7 and raw.startswith("#"):
             try:
                 h,l,s=colorsys.rgb_to_hls(*(int(raw[i:i+2],16)/255 for i in (1,3,5)))
@@ -104,15 +105,15 @@ class Card:
     def chip(self,x,y,w,label,h=23):
         self.rect(x,y,w,h,'surface',5,'edge');self.t(x+w/2,y+h/2+3.5,label,10,'muted',600,'middle',True,maxw=w-10)
     def footer(self,y,l,v,r,rv):
-        self.line(f'M29 {y}H{self.w-29}');self.t(29,y+21,l,10,'muted',mono=True);self.t(29,y+43,v,16,weight=700,maxw=self.w/2-40);self.t(self.w-29,y+21,r,10,'muted',anchor='end',mono=True);self.t(self.w-29,y+43,rv,14.5,weight=700,anchor='end',maxw=self.w/2-30)
+        self.line(f'M29 {y}H{self.w-29}');self.t(29,y+21,l,10,'muted',mono=True);self.t(29,y+43,v,16,weight=700,maxw=self.w/2-40);self.t(self.w-29,y+21,r,10,'muted',anchor='end',mono=True);self.t(self.w-29,y+43,rv,14.5,weight=700,anchor='end',maxw=self.w/2-24)
     def clip(self,id,x,y,w,h):self.defs.append(f'<clipPath id="{id}"><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="4"/></clipPath>')
     def shine(self,id,opacity):self.defs.append(f'<linearGradient id="{id}"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity="{opacity}"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>')
     def render(self):
         return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {self.w} {self.h}" role="img" aria-labelledby="title desc" font-family="Arial,Helvetica,sans-serif"><title id="title">{escape(self.title)}</title><desc id="desc">{escape(self.desc)}</desc><defs>{"".join(self.defs)}</defs><style>{"".join(self.css)}@media(prefers-reduced-motion:reduce){{.motion{{animation:none!important}}}}</style>{"".join(self.b)}</svg>\n'
 def cards(d,theme,known):
     rank=list(d["languages"].items());dist=list(d["primaryLanguages"].items());N=len(rank);R=d["repositoryCount"];total=d["totalBytes"];repos=d["repositories"]
-    pair_h=max(590,282+28*N,449+29*len(dist))
-    pair2_h=max(510,240+25*N)
+    pair_h=max(590,282+28*N,445+29*len(dist))
+    pair2_h=max(510,235+25*N)
     def C(w,h,t,desc):return Card(w,h,t,desc,theme,known)
     c=C(520,pair_h,'Top Programming Languages',', '.join(f'{k}: {n:,} bytes' for k,n in rank) or "No detected language bytes")
     c.head('LANGUAGE SPECTRUM / 01',c.title,'Source-code composition across public repositories')
@@ -181,7 +182,7 @@ def cards(d,theme,known):
     latest=repos[:d["matrixLimit"]];sums=Counter()
     for repo in latest:sums.update(repo["bytes"])
     cols=[k for k,n in ranked(sums)];panels=[cols[i:i+8] for i in range(0,len(cols),8)] or [[]]
-    block_h=51+max(1,len(latest))*31+18;mh=max(545,111+block_h*len(panels)+65)
+    block_h=51+max(1,len(latest))*31+18;mh=max(545,101+block_h*len(panels)+65)
     c=C(1040,mh,'Latest projects. Every language.','Newest eligible repositories by UTC creation date, each cell a share of repository detected bytes. '+', '.join(r["name"] for r in latest))
     c.head('REPOSITORY LANGUAGE MATRIX / 05',c.title,'The newest repositories, ranked by creation date',30);c.chip(812,24,199,f'{len(latest)} OF {R} PROJECTS',34)
     for panel,part in enumerate(panels):
