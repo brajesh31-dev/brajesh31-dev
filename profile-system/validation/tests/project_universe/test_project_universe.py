@@ -13,7 +13,7 @@ from generators.sections.project_universe.generate import (
 from generators.analytics.header_sources import SourceError
 from generators.analytics.project_universe import collect, selections
 from generators.sections.project_universe.canvas import Canvas, linguist_colors, luminance, rgb
-from generators.sections.project_universe import map as project_map, solar
+from generators.sections.project_universe import galaxy, map as project_map, solar
 from validation.checks.validate_svg import validate_svg
 
 USERNAME = "brajesh31-dev"
@@ -160,8 +160,7 @@ class ProjectUniverseTests(unittest.TestCase):
         self.assertIn("c++", known)
         self.assertIn("c#", known)
         for theme in ("dark", "light"):
-            palette = json.loads((SYSTEM / f"config/themes/{theme}.json").read_bytes())["professional_status"]
-            canvas = Canvas("solar", theme, palette, "", 640, {})
+            canvas = Canvas("solar", theme, "", 640, {})
             languages = list(known) + [f"Unseen {idx}" for idx in range(256)]
             for language in languages:
                 level = luminance(rgb(canvas.color(language)))
@@ -184,9 +183,8 @@ class ProjectUniverseTests(unittest.TestCase):
     def test_extended_solar_inventory_and_map_topics(self):
         languages = [(f"Unseen Language {idx}", 200+idx) for idx in range(48)]
         data = {"languages": languages, "moons": [], "comets": []}
-        palette = json.loads((SYSTEM / "config/themes/dark.json").read_bytes())["professional_status"]
-        c = Canvas("solar", "dark", palette, "", solar.height(data), {})
-        solar.draw(c, {}, data)
+        c = Canvas("solar", "dark", "", solar.height(data), {})
+        solar.draw(c, {"username":USERNAME}, data)
         art = c.image("Expanded language inventory")
         self.assertEqual(art.count(b'class="signal"'), len(languages))
         self.assertLess(len(art), 140000)
@@ -195,4 +193,37 @@ class ProjectUniverseTests(unittest.TestCase):
         items = [{"id": idx, "language": "C++", "name": "repository-name-"*6, "topics": ["vision"]}
                  for idx in range(10)]
         self.assertEqual(len(set(project_map.occupy(items))), 10)
+
+    def test_unchanged_snapshot_does_not_advance_publication_metadata(self):
+        fetch, _ = provider([[repo(1)]], 1)
+        initial = collect(USERNAME, {}, fetch)
+        initial["lastSuccessfulRefresh"] = "2025-01-01T00:00:00+00:00"
+        self.assertEqual(collect(USERNAME, initial, fetch), initial)
+
+    def test_reference_canvas_and_ordered_galaxy_labels(self):
+        expected = {"constellation": 460, "launch": 350, "galaxy": 490, "map": 650, "divider": 30}
+        for key,height in expected.items():
+            for theme in ("dark","light"):
+                path=SYSTEM/f"generated/project-universe/{key}/{theme}/visual.svg"
+                self.assertEqual(validate_svg(path).get("viewBox"),f"0 0 1040 {height}")
+        objects=[(dict(name=f"project-{i}-with-a-long-name",stars=10000), "#444444",
+                  89+i*8, i*.68) for i in range(10)]
+        offsets=galaxy.label_positions(objects)
+        for frame in range(galaxy.FRAMES+1):
+            phase=frame*6.283185307179586/galaxy.FRAMES
+            rows=sorted(galaxy.arm_position(angle,radius,phase)[1]+offsets[i][frame][1]
+                        for i,(_,_,radius,angle) in enumerate(objects))
+            self.assertTrue(all(b-a>=18.99 for a,b in zip(rows,rows[1:])))
+
+    def test_dense_map_and_missing_byte_planets_render_without_dummies(self):
+        items=[dict(id=i, name="repo-with-long-name-"*4+str(i), language="Future Language",
+                    stars=100000, topics=["technology"]) for i in range(10)]
+        chart=Canvas("map","dark","",650,{})
+        project_map.draw(chart,{},{"map":items})
+        self.assertLess(len(chart.image("Dense reference map")),140000)
+        unknown={"languages":[],"moons":items,"comets":[]}
+        self.assertEqual(solar.inventory(unknown),[("Future Language",None)])
+        band, _=next(solar.regions(unknown))
+        self.assertIsNone(band[0][1])
+        self.assertEqual(len(band[0][-1]),10)
 
