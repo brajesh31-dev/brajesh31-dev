@@ -12,6 +12,8 @@ ENGINEERING_START = b"<!-- PROFILE-SYSTEM:ENGINEERING-E05:START -->"
 ENGINEERING_END = b"<!-- PROFILE-SYSTEM:ENGINEERING-E05:END -->"
 FLAGSHIP_START = b"<!-- PROFILE-SYSTEM:FLAGSHIP-PROJECTS-E06:START -->"
 FLAGSHIP_END = b"<!-- PROFILE-SYSTEM:FLAGSHIP-PROJECTS-E06:END -->"
+UNIVERSE_START = b"<!-- PROFILE-SYSTEM:PROJECT-UNIVERSE-E07:START -->"
+UNIVERSE_END = b"<!-- PROFILE-SYSTEM:PROJECT-UNIVERSE-E07:END -->"
 
 
 def exclude(document, start, end):
@@ -32,6 +34,9 @@ def outside(document):
         middle, suffix = exclude(tail, ABOUT_START, ABOUT_END)
         if ENGINEERING_START in document or ENGINEERING_END in document:
             gap, remainder = exclude(suffix, ENGINEERING_START, ENGINEERING_END)
+            if UNIVERSE_START in remainder or UNIVERSE_END in remainder:
+                gap_after_engineering, trailing = exclude(remainder, UNIVERSE_START, UNIVERSE_END)
+                return prefix, middle, gap, gap_after_engineering, trailing
             return prefix, middle, gap, remainder
         return prefix, middle, suffix
     return prefix, tail
@@ -40,5 +45,5 @@ def outside(document):
 if __name__ == "__main__":
     reference = subprocess.check_output(["git", "show", f"{sys.argv[1]}:README.md"])
     if outside(reference) != outside(Path("README.md").read_bytes()):
-        raise SystemExit("A refresh changed README content outside the E03 boundary")
+        raise SystemExit("A refresh changed README content outside the controlled boundaries")
     print("Verified README refresh scope")
