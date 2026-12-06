@@ -1,0 +1,7 @@
+# E06 flagship showcase
+
+References 01 and 04 control the continuous raised exhibition decks, numbered exhibit stations and complete project labels. References 02 and 03 control the cyan-and-white header hierarchy, four-category strip and left-rail Atlas with native project copy and right-side artwork. Reference 05 guides the alloy, glass, side faces, contact shadows and controlled edge lighting. The written brief removes the slogans, reserved tile, navigation back-link and source restoration copy.
+
+The title and engineering core are independent 600 × 300 and 560 × 300 SVGs. The category strip is 1200 × 92. Each exhibition tile uses a 246 × 278 canvas with common deck and rail geometry. The ten curated exhibits use two rows of five; when a real eleventh entry is configured, the second row accommodates six. Fixed display widths allow tiles to wrap without overflow on mobile. The 620 × 352 Atlas illustrations use expanded conceptual component views. Native content provides complete project text and conventional accessible links. The original reference screenshots are comparison material. The published graphics are generated vector artwork.
+
+Use the [project index](../../seo/flagship-projects.md) for the public collection. The shared profile refresh verifies destinations, preserves last-known-good results for transient failures, and keeps alternate documents available. Developer Universe builds its static project pages and sitemap from the same public JSON.
