@@ -42,10 +42,14 @@ class HeaderTests(unittest.TestCase):
 
     def test_inventory_links_and_escaped_metadata(self):
         self.assertEqual(self.block.count("/button.svg\" width="), 9)
-        self.assertEqual(self.block.count("/icon.svg\" width="), 13)
-        self.assertEqual(self.block.count("/chart.svg\" width="), 12)
+        self.assertEqual(self.block.count("/card.svg\" width="), 13)
+        self.assertEqual(self.block.count("/dashboard.svg\" width="), 3)
         self.assertEqual(self.block.count("/divider.svg\" width="), 4)
         self.assertEqual(self.block.count('alt="Think'), 1)
+        self.assertNotIn("<table", self.block)
+        self.assertNotIn("<details", self.block)
+        self.assertEqual(self.block.count("/repository.svg\" width="),
+                         len(self.snapshot["sources"]["github"]["data"]["recent"]))
         for handle in ("brajesh31.com", "brajesh31-dev", "Brajesh Kumar", "Life Between Commits", "@lord_Brajesh",
                        "@brajesh31", "@_brajesh31", "Brajesh31"):
             self.assertIn(handle, self.block)
@@ -55,8 +59,9 @@ class HeaderTests(unittest.TestCase):
             self.assertNotIn(text, self.block)
 
     def test_manifest_svg_accessibility_and_theming(self):
-        self.assertEqual(len(self.assets), 78)
-        self.assertEqual(len({asset["id"] for asset in self.assets}), 78)
+        expected = 66 + 2 * len(self.snapshot["sources"]["github"]["data"]["recent"])
+        self.assertEqual(len(self.assets), expected)
+        self.assertEqual(len({asset["id"] for asset in self.assets}), expected)
         themes = {}
         for asset in self.assets:
             svg = validate_svg(SYSTEM / asset["path"])
@@ -67,6 +72,40 @@ class HeaderTests(unittest.TestCase):
             for path in asset["configuration"] + asset["dataDependencies"]:
                 self.assertTrue((SYSTEM / path).is_file())
         self.assertTrue(all(variants == {"dark", "light"} for variants in themes.values()))
+
+    def test_public_snapshots_and_cards_are_synchronized(self):
+        pages = {path.stem: json.loads(path.read_bytes()) for path in (SYSTEM / "data/public").glob("*.json")}
+        self.assertEqual(len(pages), 7)
+        original = self.snapshot["sources"]["downloads"]["data"]
+        if original:
+            expected = original["totals"]["30"]
+            self.assertEqual(pages["engineering-impact"]["metrics"][3]["value"], expected)
+            self.assertEqual(pages["achievements"]["metrics"][3]["value"], expected)
+        for page in pages.values():
+            self.assertEqual(page["github"], "brajesh31-dev")
+            self.assertEqual(page["schemaVersion"], 1)
+        for name, page in pages.items():
+            self.assertTrue((SYSTEM / f"documentation/seo/{name}.md").read_text(encoding="utf8").startswith("# "))
+        for key, page in (("engineering-impact", "engineering-impact"), ("impact-in-production", "production-metrics"),
+                          ("project-performance", "project-performance")):
+            for theme in ("dark", "light"):
+                path = SYSTEM / f"generated/header/dashboards/{key}/{theme}/dashboard.svg"
+                root = validate_svg(path)
+                self.assertEqual(root.get("viewBox"), "0 0 1200 250")
+                self.assertEqual(json.loads(root.find(SVG + "metadata").text), pages[page])
+                groups = [child for child in root if child.get("id", "").startswith("panel-")]
+                self.assertEqual(len(groups), 4)
+                for group, metric in zip(groups, pages[page]["metrics"], strict=True):
+                    values = [element.text for element in group.findall(SVG + "text")]
+                    self.assertEqual(values[0], metric["displayValue"])
+                    self.assertIn(metric["displayValue"], self.block)
+                if page == "production-metrics":
+                    self.assertEqual(len(root.findall(f".//{SVG}polyline")), 0)
+        for asset in self.assets:
+            if asset["subsection"] == "statistics-badges":
+                root = validate_svg(SYSTEM / asset["path"])
+                record = json.loads(root.find(SVG + "metadata").text)
+                self.assertIn(record["displayValue"], [node.text for node in root.iter(SVG + "text")])
 
     def test_typing_sequence_and_reduced_motion(self):
         svg = ET.parse(SYSTEM / "generated/header/typing-animation/dark/typing.svg").getroot()
