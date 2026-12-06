@@ -1,0 +1,113 @@
+{
+  "dashboards": [
+    [
+      "engineering-impact",
+      "brajesh31-dev / engineering-impact",
+      "Profile metrics",
+      [
+        [
+          "award-distribution",
+          "Hackathon awards",
+          "Wins · Runner-ups · Third",
+          "cyan",
+          "segments"
+        ],
+        [
+          "event-distribution",
+          "Hackathons",
+          "Awards & participation",
+          "amber",
+          "segments"
+        ],
+        [
+          "package-activity",
+          "npm packages",
+          "Published libraries",
+          "green",
+          "segments"
+        ],
+        [
+          "download-trend",
+          "npm downloads",
+          "Package adoption · 30 days",
+          "purple",
+          "line"
+        ]
+      ]
+    ],
+    [
+      "impact-in-production",
+      "grafana / impact-in-production",
+      "Production metrics",
+      [
+        [
+          "detection-trend",
+          "Time to detect",
+          "Measured detection delta",
+          "cyan",
+          "line"
+        ],
+        [
+          "cost-trend",
+          "Infrastructure cost",
+          "Measured cost delta",
+          "amber",
+          "line"
+        ],
+        [
+          "availability-bars",
+          "GPU cluster availability",
+          "Measured GPU uptime",
+          "green",
+          "segments"
+        ],
+        [
+          "audit-indicators",
+          "Audit findings",
+          "IAM · logs · crypto",
+          "purple",
+          "circles"
+        ]
+      ]
+    ],
+    [
+      "project-performance",
+      "brajesh31-dev / project-performance",
+      "Project metrics",
+      [
+        [
+          "detection-accuracy",
+          "Detection accuracy",
+          "XGBoost · UNSW-NB15 (proposed benchmark)",
+          "cyan",
+          "progress"
+        ],
+        [
+          "response-performance",
+          "Response target",
+          "Automated security simulation",
+          "amber",
+          "line"
+        ],
+        [
+          "traffic-classes",
+          "Traffic classes",
+          "UNSW-NB15 dataset taxonomy",
+          "green",
+          "segments"
+        ],
+        [
+          "security-tiers",
+          "Security tiers",
+          "Autonomous response framework",
+          "purple",
+          "circles"
+        ]
+      ]
+    ]
+  ],
+  "chart": [
+    156,
+    27
+  ]
+}
