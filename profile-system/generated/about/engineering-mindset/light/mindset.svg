@@ -1,0 +1,216 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title description">
+  <title id="title">Engineering Mindset</title>
+  <desc id="description">Explore, engineer, create and evolve. Think beyond boundaries. Build with purpose.</desc>
+  <defs>
+    <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#00677B" />
+      <stop offset="0.55" stop-color="#135BA3" />
+      <stop offset="1" stop-color="#6941A5" />
+    </linearGradient>
+    <linearGradient id="face" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#EAF0F5" />
+      <stop offset="1" stop-color="#F6F8FA" />
+    </linearGradient>
+    <radialGradient id="radial">
+      <stop offset="0" stop-color="#135BA3" />
+      <stop offset="1" stop-color="#EAF0F5" />
+    </radialGradient>
+    <linearGradient id="ascii" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#00677B" />
+      <stop offset="0.52" stop-color="#135BA3" />
+      <stop offset="1" stop-color="#196B37" />
+    </linearGradient>
+    <style>
+@keyframes spin {to{transform:rotate(360deg)}}
+@keyframes breathe {0%,100%{opacity:.48}50%{opacity:1}}
+@keyframes scan {0%{transform:translateY(0);opacity:0}10%,90%{opacity:.8}100%{transform:translateY(var(--travel));opacity:0}}
+@keyframes sweep {0%{transform:translateX(0);opacity:0}12%,88%{opacity:.62}100%{transform:translateX(var(--travel));opacity:0}}
+@keyframes signal {to{stroke-dashoffset:-68}}
+@keyframes reveal {0%{opacity:.32}35%,100%{opacity:1}}
+@keyframes grow {from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.rotate{transform-box:fill-box;transform-origin:center;animation:spin var(--speed,18s) linear infinite}
+.reverse{animation-direction:reverse}
+.glow{animation:breathe var(--speed,4s) ease-in-out infinite;animation-delay:var(--delay,0s)}
+.scan{animation:scan var(--speed,6s) ease-in-out infinite}
+.sweep{animation:sweep var(--speed,9s) linear infinite}
+.signal{stroke-dasharray:5 12;animation:signal var(--speed,1.6s) linear infinite}
+.reveal{animation:reveal 4.8s ease both;animation-delay:var(--delay,0s)}
+.progress{transform-box:fill-box;transform-origin:left;animation:grow var(--duration) linear infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.scan,.sweep,.progress{display:none}}
+</style>
+  </defs>
+  <rect x="1" y="1" width="1198" height="778" rx="15" fill="url(#face)" stroke="url(#edge)" stroke-width="1.4" />
+  <circle cx="44" cy="35" r="6" fill="none" stroke="#00677B" stroke-dasharray="18 5" />
+  <circle cx="44" cy="35" r="10" fill="none" stroke="#00677B" stroke-dasharray="18 5" />
+  <circle cx="44" cy="35" r="14" fill="none" stroke="#00677B" stroke-dasharray="18 5" />
+  <text x="68" y="44" font-size="24" fill="#1F2328" font-weight="780" font-family="ui-monospace, Consolas, monospace">developer / engineering-mindset</text>
+  <g id="module-01" transform="translate(24 69)">
+    <rect x="0" y="0" width="566" height="288" rx="11" fill="#EAF0F5" stroke="#C5CDD8" />
+    <path d="M16 49v194M40 49v194M64 49v194M88 49v194M112 49v194M136 49v194M160 49v194M184 49v194M208 49v194M16 49h213M16 73h213M16 97h213M16 121h213M16 145h213M16 169h213M16 193h213M16 217h213M16 241h213" fill="none" stroke="#00677B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.28" />
+    <text x="19" y="30" font-size="12" fill="#00677B" font-weight="700" font-family="ui-monospace, Consolas, monospace">MODULE / 01    DISCOVERY</text>
+    <g transform="translate(9 38)">
+      <circle cx="115" cy="120" r="30" fill="none" stroke="#00677B" opacity="0.62" stroke-dasharray="none" />
+      <circle cx="115" cy="120" r="53" fill="none" stroke="#00677B" opacity="0.62" stroke-dasharray="3 5" />
+      <circle cx="115" cy="120" r="78" fill="none" stroke="#00677B" opacity="0.62" stroke-dasharray="none" />
+      <path d="M28 120H202M115 33v174M98 135l25-32-4 20Z" fill="none" stroke="#00677B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+      <g class="rotate" style="--speed:9s">
+        <circle cx="115" cy="120" r="77" fill="none" stroke="#00677B" stroke-dasharray="5 8" opacity="0.65" />
+        <circle cx="192" cy="120" r="4" fill="#00677B" stroke="none" />
+        <circle cx="38" cy="120" r="2.5" fill="#00677B" stroke="none" />
+        <path d="M115 120L115 43A77 77 0 0 1 178 75Z" fill="#00677B" opacity="0.19" />
+      </g>
+      <circle cx="85" cy="75" r="4" fill="#00677B" stroke="none" class="glow" style="--delay:0.0s" />
+      <circle cx="131" cy="157" r="4" fill="#00677B" stroke="none" class="glow" style="--delay:0.37s" />
+      <circle cx="165" cy="123" r="4" fill="#00677B" stroke="none" class="glow" style="--delay:0.74s" />
+      <circle cx="58" cy="133" r="4" fill="#00677B" stroke="none" class="glow" style="--delay:1.1099999999999999s" />
+    </g>
+    <text x="240" y="95" font-size="35" fill="#00677B" font-weight="800" font-family="system-ui, Helvetica, sans-serif">EXPLORE</text>
+    <text x="241" y="129" font-size="18" fill="#1F2328" font-weight="750" font-family="system-ui, Helvetica, sans-serif">Curiosity before assumptions.</text>
+    <text x="241" y="158" font-size="15" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, sans-serif">Question, investigate and discover new</text>
+    <text x="241" y="178" font-size="15" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, sans-serif">possibilities.</text>
+    <path d="M240 210H542" fill="none" stroke="#C5CDD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="241" y="238" font-size="11" fill="#00677B" font-weight="730" font-family="ui-monospace, Consolas, monospace">QUESTION → DISCOVER → UNDERSTAND</text>
+    <path d="M18 286H548" fill="none" stroke="#00677B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="module-02" transform="translate(609 69)">
+    <rect x="0" y="0" width="566" height="288" rx="11" fill="#EAF0F5" stroke="#C5CDD8" />
+    <path d="M16 49v194M40 49v194M64 49v194M88 49v194M112 49v194M136 49v194M160 49v194M184 49v194M208 49v194M16 49h213M16 73h213M16 97h213M16 121h213M16 145h213M16 169h213M16 193h213M16 217h213M16 241h213" fill="none" stroke="#135BA3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.28" />
+    <text x="19" y="30" font-size="12" fill="#135BA3" font-weight="700" font-family="ui-monospace, Consolas, monospace">MODULE / 02    ENGINEERING</text>
+    <g transform="translate(9 38)">
+      <rect x="51" y="55" width="128" height="128" rx="7" fill="none" stroke="#135BA3" stroke-width="1.5" opacity="0.65" />
+      <rect x="64" y="68" width="102" height="102" rx="7" fill="none" stroke="#135BA3" stroke-width="1.5" opacity="0.81" />
+      <rect x="80" y="84" width="70" height="70" rx="7" fill="none" stroke="#135BA3" stroke-width="1.5" opacity="0.97" />
+      <path d="M73 55V38" fill="none" stroke="#135BA3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M73 55V38" fill="none" stroke="#135BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="--speed:1.3s" />
+      <path d="M73 183v16" fill="none" stroke="#135BA3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M73 183v16" fill="none" stroke="#135BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="--speed:1.3s" />
+      <path d="M51 74H27" fill="none" stroke="#135BA3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M51 74H27" fill="none" stroke="#135BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="--speed:1.3s" />
+      <path d="M179 74h23" fill="none" stroke="#135BA3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M179 74h23" fill="none" stroke="#135BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="--speed:1.3s" />
+      <path d="M90 55V30" fill="none" stroke="#135BA3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M90 55V30" fill="none" stroke="#135BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="--speed:1.46s" />
+      <path d="M90 183v24" fill="none" stroke="#135BA3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M90 183v24" fill="none" stroke="#135BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="--speed:1.46s" />
+      <path d="M51 91H19" fill="none" stroke="#135BA3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M51 91H19" fill="none" stroke="#135BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="--speed:1.46s" />
+      <path d="M179 91h31" fill="none" stroke="#135BA3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M179 91h31" fill="none" stroke="#135BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="--speed:1.46s" />
+      <path d="M107 55V38" fill="none" stroke="#135BA3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M107 55V38" fill="none" stroke="#135BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="--speed:1.62s" />
+      <path d="M107 183v16" fill="none" stroke="#135BA3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M107 183v16" fill="none" stroke="#135BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="--speed:1.62s" />
+      <path d="M51 108H27" fill="none" stroke="#135BA3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M51 108H27" fill="none" stroke="#135BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="--speed:1.62s" />
+      <path d="M179 108h23" fill="none" stroke="#135BA3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M179 108h23" fill="none" stroke="#135BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="--speed:1.62s" />
+      <path d="M124 55V30" fill="none" stroke="#135BA3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M124 55V30" fill="none" stroke="#135BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="--speed:1.78s" />
+      <path d="M124 183v24" fill="none" stroke="#135BA3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M124 183v24" fill="none" stroke="#135BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="--speed:1.78s" />
+      <path d="M51 125H19" fill="none" stroke="#135BA3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M51 125H19" fill="none" stroke="#135BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="--speed:1.78s" />
+      <path d="M179 125h31" fill="none" stroke="#135BA3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M179 125h31" fill="none" stroke="#135BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="--speed:1.78s" />
+      <path d="M141 55V38" fill="none" stroke="#135BA3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M141 55V38" fill="none" stroke="#135BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="--speed:1.94s" />
+      <path d="M141 183v16" fill="none" stroke="#135BA3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M141 183v16" fill="none" stroke="#135BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="--speed:1.94s" />
+      <path d="M51 142H27" fill="none" stroke="#135BA3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M51 142H27" fill="none" stroke="#135BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="--speed:1.94s" />
+      <path d="M179 142h23" fill="none" stroke="#135BA3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M179 142h23" fill="none" stroke="#135BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="--speed:1.94s" />
+      <path d="M158 55V30" fill="none" stroke="#135BA3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M158 55V30" fill="none" stroke="#135BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="--speed:2.1s" />
+      <path d="M158 183v24" fill="none" stroke="#135BA3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M158 183v24" fill="none" stroke="#135BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="--speed:2.1s" />
+      <path d="M51 159H19" fill="none" stroke="#135BA3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M51 159H19" fill="none" stroke="#135BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="--speed:2.1s" />
+      <path d="M179 159h31" fill="none" stroke="#135BA3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M179 159h31" fill="none" stroke="#135BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="--speed:2.1s" />
+      <text x="115" y="128" font-size="19" fill="#135BA3" font-weight="750" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" class="glow">&lt; / &gt;</text>
+    </g>
+    <text x="240" y="95" font-size="35" fill="#135BA3" font-weight="800" font-family="system-ui, Helvetica, sans-serif">ENGINEER</text>
+    <text x="241" y="129" font-size="18" fill="#1F2328" font-weight="750" font-family="system-ui, Helvetica, sans-serif">Purpose before complexity.</text>
+    <text x="241" y="158" font-size="15" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, sans-serif">Design reliable systems that solve</text>
+    <text x="241" y="178" font-size="15" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, sans-serif">meaningful problems.</text>
+    <path d="M240 210H542" fill="none" stroke="#C5CDD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="241" y="238" font-size="11" fill="#135BA3" font-weight="730" font-family="ui-monospace, Consolas, monospace">DESIGN → DEVELOP → REFINE</text>
+    <path d="M18 286H548" fill="none" stroke="#135BA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="module-03" transform="translate(24 375)">
+    <rect x="0" y="0" width="566" height="288" rx="11" fill="#EAF0F5" stroke="#C5CDD8" />
+    <path d="M16 49v194M40 49v194M64 49v194M88 49v194M112 49v194M136 49v194M160 49v194M184 49v194M208 49v194M16 49h213M16 73h213M16 97h213M16 121h213M16 145h213M16 169h213M16 193h213M16 217h213M16 241h213" fill="none" stroke="#785100" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.28" />
+    <text x="19" y="30" font-size="12" fill="#785100" font-weight="700" font-family="ui-monospace, Consolas, monospace">MODULE / 03    INNOVATION</text>
+    <g transform="translate(9 38)">
+      <circle cx="115" cy="111" r="79" fill="#785100" stroke="none" opacity="0.065" class="glow" />
+      <path d="M95 169v-17c0-18-32-22-32-57a52 52 0 0 1 104 0c0 35-32 39-32 57v17Zm3 8h34m-31 8h28m-24 8h20" fill="none" stroke="#785100" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M105 155l-9-45 14 9 5-14 6 14 14-9-10 45" fill="none" stroke="#785100" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="glow" />
+      <path d="M52.2148 78.1768L35.7941 73.7768" fill="none" stroke="#785100" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" class="glow" style="--delay:0.0s" />
+      <path d="M61.1126 58.6525L47.0189 49.1462" fill="none" stroke="#785100" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" class="glow" style="--delay:0.13s" />
+      <path d="M75.882 43.0887L65.6512 29.5119" fill="none" stroke="#785100" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" class="glow" style="--delay:0.26s" />
+      <path d="M94.9139 33.1813L89.6606 17.0134" fill="none" stroke="#785100" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" class="glow" style="--delay:0.39s" />
+      <path d="M116.134 30.0099L116.431 13.0125" fill="none" stroke="#785100" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" class="glow" style="--delay:0.52s" />
+      <path d="M137.231 33.92L143.046 17.9452" fill="none" stroke="#785100" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" class="glow" style="--delay:0.65s" />
+      <path d="M155.906 44.4855L166.604 31.274" fill="none" stroke="#785100" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" class="glow" style="--delay:0.78s" />
+      <path d="M170.123 60.5552L184.54 51.5466" fill="none" stroke="#785100" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" class="glow" style="--delay:0.91s" />
+      <path d="M178.334 80.3782L194.898 76.554" fill="none" stroke="#785100" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" class="glow" style="--delay:1.04s" />
+      <circle cx="49" cy="143" r="2.6" fill="#785100" stroke="none" class="glow" />
+      <circle cx="178" cy="144" r="2.6" fill="#785100" stroke="none" class="glow" />
+      <circle cx="185" cy="72" r="2.6" fill="#785100" stroke="none" class="glow" />
+      <circle cx="43" cy="71" r="2.6" fill="#785100" stroke="none" class="glow" />
+      <circle cx="150" cy="198" r="2.6" fill="#785100" stroke="none" class="glow" />
+    </g>
+    <text x="240" y="95" font-size="35" fill="#785100" font-weight="800" font-family="system-ui, Helvetica, sans-serif">CREATE</text>
+    <text x="241" y="129" font-size="18" fill="#1F2328" font-weight="750" font-family="system-ui, Helvetica, sans-serif">Imagination beyond boundaries.</text>
+    <text x="241" y="158" font-size="15" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, sans-serif">Experiment with ideas and challenge</text>
+    <text x="241" y="178" font-size="15" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, sans-serif">conventional approaches.</text>
+    <path d="M240 210H542" fill="none" stroke="#C5CDD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="241" y="238" font-size="11" fill="#785100" font-weight="730" font-family="ui-monospace, Consolas, monospace">IMAGINE → EXPERIMENT → INNOVATE</text>
+    <path d="M18 286H548" fill="none" stroke="#785100" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="module-04" transform="translate(609 375)">
+    <rect x="0" y="0" width="566" height="288" rx="11" fill="#EAF0F5" stroke="#C5CDD8" />
+    <path d="M16 49v194M40 49v194M64 49v194M88 49v194M112 49v194M136 49v194M160 49v194M184 49v194M208 49v194M16 49h213M16 73h213M16 97h213M16 121h213M16 145h213M16 169h213M16 193h213M16 217h213M16 241h213" fill="none" stroke="#6941A5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.28" />
+    <text x="19" y="30" font-size="12" fill="#6941A5" font-weight="700" font-family="ui-monospace, Consolas, monospace">MODULE / 04    EVOLUTION</text>
+    <g transform="translate(9 38)">
+      <circle cx="115" cy="120" r="26" fill="#6941A5" stroke="none" opacity="0.23" class="glow" />
+      <circle cx="115" cy="120" r="13" fill="#6941A5" stroke="none" class="glow" />
+      <g class="rotate" style="--speed:10s">
+        <circle cx="115" cy="120" r="52" fill="none" stroke="#6941A5" stroke-dasharray="5 8" opacity="0.65" />
+        <circle cx="167" cy="120" r="4" fill="#6941A5" stroke="none" />
+        <circle cx="63" cy="120" r="2.5" fill="#6941A5" stroke="none" />
+        <ellipse cx="115" cy="120" rx="52" ry="29.120000000000005" fill="none" stroke="#6941A5" transform="rotate(-25 115 120)" opacity="0.65" />
+      </g>
+      <g class="rotate" style="--speed:15s">
+        <circle cx="115" cy="120" r="67" fill="none" stroke="#6941A5" stroke-dasharray="5 8" opacity="0.65" />
+        <circle cx="182" cy="120" r="4" fill="#6941A5" stroke="none" />
+        <circle cx="48" cy="120" r="2.5" fill="#6941A5" stroke="none" />
+        <ellipse cx="115" cy="120" rx="67" ry="37.52" fill="none" stroke="#6941A5" transform="rotate(30 115 120)" opacity="0.65" />
+      </g>
+      <g class="rotate" style="--speed:20s">
+        <circle cx="115" cy="120" r="80" fill="none" stroke="#6941A5" stroke-dasharray="5 8" opacity="0.65" />
+        <circle cx="195" cy="120" r="4" fill="#6941A5" stroke="none" />
+        <circle cx="35" cy="120" r="2.5" fill="#6941A5" stroke="none" />
+        <ellipse cx="115" cy="120" rx="80" ry="44.800000000000004" fill="none" stroke="#6941A5" transform="rotate(70 115 120)" opacity="0.65" />
+      </g>
+      <path d="M40 180l29-24 21 9 38-56 40-37 28 4" fill="none" stroke="#6941A5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="signal" />
+    </g>
+    <text x="240" y="95" font-size="35" fill="#6941A5" font-weight="800" font-family="system-ui, Helvetica, sans-serif">EVOLVE</text>
+    <text x="241" y="129" font-size="18" fill="#1F2328" font-weight="750" font-family="system-ui, Helvetica, sans-serif">Progress over perfection.</text>
+    <text x="241" y="158" font-size="15" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, sans-serif">Learn continuously, adapt and become a</text>
+    <text x="241" y="178" font-size="15" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, sans-serif">better engineer.</text>
+    <path d="M240 210H542" fill="none" stroke="#C5CDD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="241" y="238" font-size="11" fill="#6941A5" font-weight="730" font-family="ui-monospace, Consolas, monospace">LEARN → ADAPT → IMPROVE</text>
+    <path d="M18 286H548" fill="none" stroke="#6941A5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path d="M28 680H1172" fill="none" stroke="#C5CDD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M28 680H1172" fill="none" stroke="#00677B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="signal" style="--speed:3s" />
+  <circle cx="190" cy="680" r="4" fill="#00677B" stroke="none" class="glow" style="--delay:0.0s" />
+  <circle cx="460" cy="680" r="4" fill="#135BA3" stroke="none" class="glow" style="--delay:0.35s" />
+  <circle cx="730" cy="680" r="4" fill="#785100" stroke="none" class="glow" style="--delay:0.7s" />
+  <circle cx="1000" cy="680" r="4" fill="#6941A5" stroke="none" class="glow" style="--delay:1.0499999999999998s" />
+  <text x="600" y="722" font-size="23" fill="#1F2328" font-weight="780" font-family="system-ui, Helvetica, sans-serif" text-anchor="middle">Think beyond boundaries. Build with purpose.</text>
+  <text x="600" y="753" font-size="15" fill="#00677B" font-weight="620" font-family="system-ui, Helvetica, sans-serif" text-anchor="middle">Explore continuously. Create fearlessly. Evolve endlessly.</text>
+</svg>
