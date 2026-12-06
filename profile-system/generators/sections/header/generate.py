@@ -10,6 +10,8 @@ SYSTEM = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(SYSTEM))
 
 import header_art as art
+import header_cards as cards
+import header_public as publication
 from header_readme import present, render_header, replace_header
 from generators.analytics.header_sources import collect
 from generators.core.svg.builder import load_config, write_asset
@@ -18,7 +20,7 @@ from validation.checks.validate_svg import validate_svg
 SNAPSHOT = "data/analytics/status/header-snapshot.json"
 SOURCES = {"github", "pullRequests", "graphql", "wakatime", "githubTime", "views", "registry", "downloads"}
 STATES = {"current", "failed", "pending_setup", "not_configured", "unavailable", "live_badge"}
-GROUPS = ("buttons", "statistics", "dashboards", "decorations", "typing", "readme")
+GROUPS = ("buttons", "statistics", "dashboards", "decorations", "typing", "recent", "public", "readme")
 SOURCE = "generators/sections/header/generate.py"
 CONFIG_PATHS = {
     "identity": "config/identity/developer.json",
@@ -109,7 +111,7 @@ def encoded(value):
     return (json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False) + "\n").encode()
 
 
-def render_assets(config, view, output, only):
+def render_assets(config, view, metrics, dashboards, output, only):
     records = []
     for theme in ("dark", "light"):
         theme_file = f"config/themes/{theme}.json"
@@ -120,7 +122,7 @@ def render_assets(config, view, output, only):
             write_asset(output / path, blob)
             validate_svg(output / path)
             records.append({
-                "id": f'header.{component.replace("/", ".")}.{theme}', "enhancement": "E03",
+                "id": f'header.{component.replace("/", ".")}.{theme}' + (".compact" if filename == "dashboard-compact" else ""), "enhancement": "E03",
                 "section": "header", "subsection": component.split("/")[0], "component": component,
                 "theme": theme, "path": path, "generator": SOURCE,
                 "configuration": [theme_file, *(CONFIG_PATHS[key] for key in inputs)],
@@ -137,22 +139,36 @@ def render_assets(config, view, output, only):
                 save(f"professional-buttons/{link[0]}", "button", art.button(link, palette, layout, config["logos"]),
                      (layout["width"], layout["height"]), ("identity", "links", "buttons", "logos", "waka"))
         if only in (None, "statistics"):
-            for group, metrics in config["statistics"].items():
-                for metric in metrics:
-                    save(f"statistics-badges/{group}/{metric[0]}", "icon",
-                         art.metric_icon(metric, palette, config["logos"]), (36, 29), ("statistics", "logos"))
+            for group, specs in config["statistics"].items():
+                dimensions = config["header"]["metricDimensions"][group]
+                for spec in specs:
+                    key = spec[0]
+                    save(f"statistics-badges/{group}/{key}", "card", cards.metric_card(
+                        group, spec, metrics[key], palette, dimensions, config["logos"]),
+                        dimensions, ("statistics", "header", "logos"),
+                        dependencies=(SNAPSHOT, CONFIG_PATHS["achievements"]))
         if only in (None, "dashboards"):
-            layout = config["dashboards"]["chart"]
-            for dashboard, _, _, panels in config["dashboards"]["dashboards"]:
-                for panel in panels:
-                    dependencies = {
-                        "engineering-impact": (CONFIG_PATHS["achievements"], SNAPSHOT),
-                        "impact-in-production": (CONFIG_PATHS["production"],),
-                        "project-performance": (CONFIG_PATHS["project"],),
-                    }[dashboard]
-                    save(f"dashboards/{dashboard}/{panel[0]}", "chart",
-                         art.chart(panel, layout, palette, view["panels"][panel[0]]["samples"]),
-                         layout, ("dashboards",), dependencies=dependencies)
+            layout = config["dashboards"]
+            for spec in layout["dashboards"]:
+                key = spec[0]
+                dependencies = {
+                    "engineering-impact": (CONFIG_PATHS["achievements"], SNAPSHOT),
+                    "impact-in-production": (CONFIG_PATHS["production"],),
+                    "project-performance": (CONFIG_PATHS["project"],),
+                }[key]
+                save(f"dashboards/{key}", "dashboard", cards.dashboard(
+                    spec, dashboards[key], config["identity"], palette, layout),
+                    layout["canvas"], ("dashboards", "identity"), dependencies=dependencies)
+                compact = layout["compact"]
+                save(f"dashboards/{key}", "dashboard-compact", cards.dashboard(
+                    spec, dashboards[key], config["identity"], palette, compact),
+                    compact["canvas"], ("dashboards", "identity"), dependencies=dependencies)
+        if only in (None, "recent"):
+            layout = config["recent"]
+            for index, repo in enumerate(view["recent"][:layout["limit"]], 1):
+                save(f"recent-activity/repository-cards/slot-{index}", "repository",
+                     cards.repository_card(repo, palette, layout), layout["canvas"], ("recent",),
+                     dependencies=(SNAPSHOT,))
         if only in (None, "decorations"):
             for name, seconds in config["dividers"].items():
                 save(f"decorations/{name}-divider", "divider", art.divider(name, seconds, palette),
@@ -174,11 +190,16 @@ def generate(*, live=False, only=None, output=SYSTEM, fixture=None):
     validate_snapshot(snapshot)
     public = local_records(config, snapshot)
     view = present(config, public, config["achievements"], config["project"], config["production"])
+    pages, metrics, dashboards = publication.build(config, public, view)
+    if only in (None, "public"):
+        for name, page in pages.items():
+            write_asset(output / f"data/public/{name}.json", encoded(page))
+            write_asset(output / f"documentation/seo/{name}.md", publication.markdown(page).encode())
     readme_path = SYSTEM.parent / "README.md"
     readme = None
     if only in (None, "readme"):
-        readme = replace_header(readme_path.read_bytes(), render_header(config, public, view))
-    records = render_assets(config, view, output, only)
+        readme = replace_header(readme_path.read_bytes(), render_header(config, public, view, metrics, dashboards))
+    records = render_assets(config, view, metrics, dashboards, output, only)
     if only is None:
         manifest = load_config(SYSTEM / "ASSET_MANIFEST.json")
         manifest["assets"] = [asset for asset in manifest["assets"] if asset.get("enhancement") != "E03"] + records
