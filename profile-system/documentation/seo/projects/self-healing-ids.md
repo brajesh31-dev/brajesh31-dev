@@ -22,7 +22,7 @@ Python, Streamlit, XGBoost, scikit-learn, pandas, joblib
 ## Project links
 
 - [Developer Universe project page](https://brajesh31-dev.github.io/brajesh31-dev/flagship-projects/self-healing-ids/)
-- [README Project Atlas](https://github.com/brajesh31-dev#flagship-self-healing-ids)
+- [README Project Atlas](https://github.com/brajesh31-dev#user-content-flagship-self-healing-ids)
 - [Brajesh Kumar’s GitHub profile](https://github.com/brajesh31-dev)
 - [Portfolio](https://brajesh31.com)
 - [Flagship project index](../flagship-projects.md)
