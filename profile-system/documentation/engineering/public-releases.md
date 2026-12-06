@@ -1,0 +1,11 @@
+# Public GitHub releases
+
+Public releases verified.
+
+- [FailureLens-AI v0.1.1](<https://github.com/brajesh31-dev/FailureLens-AI/releases/tag/v0.1.1>) · 2026-12-05
+- [FailureLens-AI v0.1.0](<https://github.com/brajesh31-dev/FailureLens-AI/releases/tag/v0.1.0>) · 2026-12-05
+- [GitScope v1.0.1](<https://github.com/brajesh31-dev/GitScope/releases/tag/v1.0.1>) · 2026-12-05
+- [GitScope v1.0.0](<https://github.com/brajesh31-dev/GitScope/releases/tag/v1.0.0>) · 2026-12-05
+- [VerityCore v1.0.0](<https://github.com/brajesh31-dev/VerityCore/releases/tag/v1.0.0>) · 2026-12-05
+
+Scope is published releases from eligible owned public non-fork repositories, including prereleases without drafts.
