@@ -21,3 +21,5 @@ The XML builder constructs elements and escapes identity text using ElementTree.
 Register each generated asset in [the manifest](ASSET_MANIFEST.json). Paths are relative to this directory. Each record identifies a section, subsection, asset name and theme, plus its generator, configuration inputs, format, canvas dimensions, animation and accessibility features, runtime dependencies and status. Each variant has its own stable identifier.
 
 Use lowercase kebab case for section and visual directories. Store theme variants under separate theme directories with the same filename. Build each future section in its relevant directories as the need arises. See the [complete blueprint](documentation/architecture/folder-structure.md).
+
+Enhancement 04 shares the E03 REST and GraphQL snapshots. The About generator adds a validated current-avatar cache, starter and carousel animations, native picture anchors, and public Markdown and JSON equivalents. The same refresh workflow publishes both guarded README ranges. See the [About Me architecture and commands](documentation/sections/about/README.md).
