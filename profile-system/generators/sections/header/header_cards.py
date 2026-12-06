@@ -59,14 +59,14 @@ def metric_card(group, spec, record, palette, dimensions, logos):
     return serialize(root)
 
 
-def dashboard_description(label, identity, page):
-    return f'{identity["name"]}, {label}. ' + " ".join(metric_description(panel) for panel in page["metrics"])
+def dashboard_description(identity, page):
+    return f'{identity["name"]}, {page["title"]}. ' + " ".join(metric_description(panel) for panel in page["metrics"])
 
 
 def dashboard(spec, page, identity, palette, layout):
-    key, heading, label, panels = spec
+    key, heading, _, panels = spec
     width, height = layout["canvas"]
-    root = svg(width, height, heading, dashboard_description(label, identity, page))
+    root = svg(width, height, heading, dashboard_description(identity, page))
     metadata(root, page)
     frame(root, 0, 0, width, height, palette, 16)
     text(root, heading, 28, 40, 22, palette["primary"], 690, MONO)
@@ -88,7 +88,7 @@ def dashboard(spec, page, identity, palette, layout):
                      transform=f"translate({left + column*(panel_width+gap):g} {top})")
         frame(group, 0, 0, panel_width, layout["panelHeight"], palette, 12, inner=True)
         value = record["displayValue"]
-        text(group, value, 18, 57, 42 if len(value) < 9 else 30, palette[accent], 800)
+        text(group, value, 18, 49, 42 if len(value) < 9 else 30, palette[accent], 800)
         text(group, title, 18, 83, 15, palette["primary"], 730)
         scope = record["scope"]
         lines = scope.split(": ", 1) if panel_id == "award-distribution" else wrap(scope, width=35)
