@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "title": "Brajesh Kumar developer profile",
+  "developer": "Brajesh Kumar",
+  "github": "brajesh31-dev",
+  "identity": {
+    "name": "Brajesh Kumar",
+    "username": "brajesh31-dev",
+    "previous_username": "Brajesh31",
+    "designation": "Software Engineer",
+    "specialization": "AI & Full-Stack Products",
+    "github_url": "https://github.com/brajesh31-dev"
+  },
+  "portfolio": "https://brajesh31.com",
+  "introduction": [
+    "I build software at the intersection of **AI, full-stack engineering, and developer experience.**",
+    "I turn ideas into reliable products, intelligent systems, and digital experiences people actually use.",
+    "I create **open-source libraries, developer tools, and automation systems** that simplify complex engineering workflows.",
+    "Driven by curiosity, research, and innovation, I continuously explore how emerging technologies can solve real-world problems."
+  ],
+  "recentRepositories": [
+    {
+      "name": "AirKey-Vision",
+      "url": "https://github.com/brajesh31-dev/AirKey-Vision",
+      "description": "AirKey Vision is a Python-based gesture-controlled virtual keyboard using OpenCV, MediaPipe and real-time hand tracking for touchless human-computer interaction, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).",
+      "language": "Python",
+      "pushedAt": "2026-12-06T12:25:59+00:00",
+      "stars": 0
+    },
+    {
+      "name": "ChatterSphere",
+      "url": "https://github.com/brajesh31-dev/ChatterSphere",
+      "description": "ChatterSphere is a full-stack real-time communication application built with React, JavaScript, Express, Socket.IO and PeerJS, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-05T22:26:09+00:00",
+      "stars": 0
+    },
+    {
+      "name": "Portfolio-Genesis",
+      "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
+      "description": "BrajeshFolio developer portfolio and selected projects by Brajesh Kumar",
+      "language": "HTML",
+      "pushedAt": "2026-12-05T22:26:03+00:00",
+      "stars": 0
+    }
+  ],
+  "professionalLinks": [
+    {
+      "platform": "PORTFOLIO",
+      "identity": "brajesh31.com",
+      "url": "https://brajesh31.com"
+    },
+    {
+      "platform": "GITHUB",
+      "identity": "brajesh31-dev",
+      "url": "https://github.com/brajesh31-dev"
+    },
+    {
+      "platform": "LINKEDIN",
+      "identity": "Brajesh Kumar",
+      "url": "https://www.linkedin.com/in/brajesh31/"
+    },
+    {
+      "platform": "YOUTUBE",
+      "identity": "Life Between Commits",
+      "url": "https://www.youtube.com/@lifebetweencommit"
+    },
+    {
+      "platform": "X",
+      "identity": "@lord_Brajesh",
+      "url": "https://x.com/lord_Brajesh"
+    },
+    {
+      "platform": "MEDIUM",
+      "identity": "@brajesh31",
+      "url": "https://medium.com/@brajesh31"
+    },
+    {
+      "platform": "AI ATLAS",
+      "identity": "brajesh31-dev",
+      "url": "https://getaiatlas.com/u/brajesh31-dev"
+    },
+    {
+      "platform": "INSTAGRAM",
+      "identity": "@_brajesh31",
+      "url": "https://www.instagram.com/_brajesh31/"
+    },
+    {
+      "platform": "WAKATIME",
+      "identity": "Brajesh31",
+      "url": "https://wakatime.com/@d55f1647-8848-4cc5-accd-7347e1a3d7b8"
+    }
+  ],
+  "sourceStatus": {
+    "github": {
+      "source": "GitHub REST",
+      "status": "current",
+      "lastAttemptedAt": "2026-12-06T17:00:38+00:00",
+      "lastSuccessfulAt": "2026-12-06T17:00:38+00:00",
+      "errorCategory": null
+    },
+    "pullRequests": {
+      "source": "GitHub public PR search",
+      "status": "current",
+      "lastAttemptedAt": "2026-12-06T17:00:38+00:00",
+      "lastSuccessfulAt": "2026-12-06T17:00:38+00:00",
+      "errorCategory": null
+    },
+    "graphql": {
+      "source": "GitHub GraphQL",
+      "status": "current",
+      "lastAttemptedAt": "2026-12-06T17:00:38+00:00",
+      "lastSuccessfulAt": "2026-12-06T17:00:38+00:00",
+      "errorCategory": null
+    },
+    "wakatime": {
+      "source": "WakaTime",
+      "status": "pending_setup",
+      "lastAttemptedAt": null,
+      "lastSuccessfulAt": null,
+      "errorCategory": null
+    },
+    "githubTime": {
+      "source": "GitHub Time",
+      "status": "not_configured",
+      "lastAttemptedAt": null,
+      "lastSuccessfulAt": null,
+      "errorCategory": null
+    },
+    "views": {
+      "source": "Profile views",
+      "status": "live_badge",
+      "lastAttemptedAt": null,
+      "lastSuccessfulAt": null,
+      "errorCategory": null
+    },
+    "registry": {
+      "source": "npm Registry",
+      "status": "current",
+      "lastAttemptedAt": "2026-12-06T17:00:38+00:00",
+      "lastSuccessfulAt": "2026-12-06T17:00:38+00:00",
+      "errorCategory": null
+    },
+    "downloads": {
+      "source": "npm Downloads",
+      "status": "current",
+      "lastAttemptedAt": "2026-12-06T17:00:38+00:00",
+      "lastSuccessfulAt": "2026-12-06T17:00:38+00:00",
+      "errorCategory": null
+    },
+    "achievements": {
+      "source": "Achievement records",
+      "status": "developer_supplied",
+      "lastAttemptedAt": null,
+      "lastSuccessfulAt": null,
+      "errorCategory": null
+    },
+    "project": {
+      "source": "Project benchmarks",
+      "status": "unavailable",
+      "lastAttemptedAt": null,
+      "lastSuccessfulAt": null,
+      "errorCategory": null
+    },
+    "production": {
+      "source": "Production metrics",
+      "status": "unavailable",
+      "lastAttemptedAt": null,
+      "lastSuccessfulAt": null,
+      "errorCategory": null
+    }
+  }
+}
