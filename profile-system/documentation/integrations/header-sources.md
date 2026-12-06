@@ -8,6 +8,8 @@ The version 1 snapshot stores bounded public aggregates and 90 daily npm counts.
 
 [Update profile header](https://github.com/brajesh31-dev/brajesh31-dev/actions/workflows/update-profile-header.yml) runs at minute 17 every six hours UTC (05:47, 11:47, 17:47 and 23:47 IST), on manual dispatch, and for profile source changes. The shared `profile-generated-writers` group serializes it with participating writers. It validates before committing, publishes one commit per changed file in a single fast-forward push, regenerates if an independent writer advances `main`, and skips unchanged files. GitHub token pushes and trigger path filters prevent recursion. Credentials stay in the runner environment, and the collector caps requests, rejects redirects and logs only controlled status categories.
 
+The corrected header refresh also publishes synchronized [public JSON and Markdown](../seo/README.md), full dashboards, and individual metric and repository cards. All graphical semantics and alt descriptions use the same normalization step.
+
 ## GitHub and profile views
 
 REST reads public followers, the owned public repository count, stars on owned non-forks and account creation. The current account was created on **2025-01-27**. A historical search result surfaced an old profile, but the previous account endpoint returned 404 and no original creation date or nonoverlapping visitor baseline was verified. The active account and all scheduled GitHub queries use `brajesh31-dev`.
