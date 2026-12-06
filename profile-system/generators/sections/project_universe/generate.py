@@ -30,12 +30,12 @@ CONFIG = "config/layout/project-universe/limits.json"
 COMPONENTS = {"constellation": constellation, "launch": launch, "galaxy": galaxy,
               "solar": solar, "metro": metro, "map": map, "divider": None}
 EXPLANATIONS = {
-    "constellation": "Orbit rings and signals connect the newest public repositories around the profile avatar.",
+    "constellation": "The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account.",
     "launch": "An animated timeline shows the selected repositories in creation order, oldest first.",
     "galaxy": "Repository stars rotate with colored language arms, and star size reflects GitHub stargazers.",
     "solar": "Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes.",
     "metro": "Trains travel along primary-language routes with repository stations and a shared profile interchange.",
-    "map": "Repository nodes drift while connections follow them. Solid edges indicate shared topics and dashed edges indicate a shared primary language.",
+    "map": "Repository nodes drift while connections follow them. Faint edges indicate common ownership, solid edges indicate shared technical topics, and dashed edges indicate a shared primary language. These edges describe relationships between public metadata.",
 }
 
 
@@ -89,24 +89,22 @@ def readme(data):
     for key in COMPONENTS:
         art = picture(key, "visual.svg", descriptions(key, data)).replace("/generated/header/", f"/{FOLDER}/")
         if key != "divider":
-            lines.append(f"### {TITLES[key]}")
             art = link(f"./profile-system/{DOC}#{TITLES[key].lower().replace(' ', '-')}", art)
         lines.append(f'<p align="center">{art}</p>')
-        if key != "divider":
-            rows = repository_rows(key, data)
-            if rows:
-                lines.append(" · ".join(link(r["url"], r["name"]) for r in rows))
     return "\n\n".join(lines)
 
 
 def documentation(snapshot, data):
     lines = ["# My Project Universe", "",
-             f'Animated repository visualizations for [{snapshot["displayName"]}]({snapshot["profileUrl"]}).', "",
+             f'Animated repository visualizations for [{snapshot["displayName"]}]({snapshot["profileUrl"]}) '
+             f'({snapshot["username"]}, previously brajesh31).', "",
              f'{snapshot["publicRepositoryCount"]} public repositories on GitHub. The visualization inventory covers '
              f'{data["count"]} eligible repositories with {data["stars"]} stars.', "",
              "The inventory includes the profile repository when eligible. Recent views exclude forks, archived and disabled repositories. "
              "Newness follows repository creation time. Language totals sum GitHub language bytes across eligible repositories.", ""]
-    lines.extend((f'Inventory last changed at {snapshot["generatedAt"]}. An incomplete refresh retains the last complete public snapshot.',
+    refreshed = snapshot.get("lastSuccessfulRefresh", snapshot["generatedAt"])
+    status = "Retained after a failed refresh." if snapshot.get("cached") else "Complete public snapshot."
+    lines.extend((f'Last successful GitHub refresh {refreshed}. {status}',
                   "The graphics respect reduced-motion preferences. The links and repository details below are available independently of the animations.", "",
                   "[Interactive profile on GitHub](https://github.com/brajesh31-dev) · "
                   "[Portfolio](https://brajesh31.com/) · "
@@ -121,6 +119,12 @@ def documentation(snapshot, data):
                 lines.append(f'  {repo["description"]}')
         lines.append("")
     lines.extend(("## Public inventory", "", "[Machine-readable repository snapshot](../../data/public/project-universe.json)", ""))
+    for repo in sorted(snapshot["repositories"], key=lambda r: (r["createdAt"], r["id"]), reverse=True):
+        titles = ", ".join(repo["languages"]) or "No detected language bytes"
+        description = f' — {repo["description"]}' if repo["description"] else ""
+        lines.append(f'- [{repo["name"]}]({repo["url"]}) · {repo["createdAt"][:10]} · {titles}{description}')
+    lines.extend(("", "Colors use [GitHub Linguist v9.3.0](https://github.com/github-linguist/linguist/blob/v9.3.0/lib/linguist/languages.yml) when available. "
+                  "Other languages use a stable theme-adjusted color. Text initials identify languages without a bundled authentic icon.", ""))
     return "\n".join(lines).encode()
 
 
@@ -142,6 +146,7 @@ def generate(live=False):
         except (SourceError, KeyError, TypeError, ValueError) as exc:
             if not previous:
                 raise
+            snapshot = {**previous, "cached": True}
             print(f"E07 inventory refresh unavailable ({type(exc).__name__}); retaining the complete cached snapshot.")
     if not snapshot or snapshot["username"] != identity["username"]:
         raise ValueError("A verified public E07 snapshot is required")
@@ -153,9 +158,9 @@ def generate(live=False):
         portrait = refresh(snapshot["avatarUrl"], portrait)
     avatar = portrait.get("image", "")
     icons = load_config(SYSTEM / "resources/icons/platforms/about-languages.json")
-    heights = {"constellation": 610, "launch": 480 + 240 * ((max(len(data["launch"]), 1)-1)//6),
-               "galaxy": 807, "solar": 632 + 28 * ((max(len(data["languages"]), 1)-1)//4),
-               "metro": 231 + 120*len({r["language"] for r in data["metro"]}), "map": 640, "divider": 50}
+    heights = {"constellation": 405, "launch": 360 + 236 * ((max(len(data["launch"]), 1)-1)//6),
+               "galaxy": 440, "solar": solar.height(data),
+               "metro": metro.height(data), "map": 535, "divider": 50}
     original = (ROOT / "README.md").read_bytes()
     output = {ROOT / "README.md": replace(original, readme(data)),
               SYSTEM / DOC: documentation(snapshot, data)}
@@ -186,7 +191,7 @@ def generate(live=False):
                 entries.append({"id": f"project-universe-{key}-{theme}", "name": TITLES[key], "path": path, "theme": theme,
                                 "enhancement": "E07", "subsection": f"project-universe-{key}",
                                 "generator": "generators/sections/project_universe/generate.py",
-                                "configuration": [CONFIG, theme_path], "format": "svg",
+                                "configuration": [CONFIG, theme_path, "config/layout/project-universe/linguist-colors.json"], "format": "svg",
                                 "dimensions": {"width": 1000, "height": heights[key]},
                                 "animation": ["CSS"], "accessibility": ["title", "description", "reduced-motion"],
                                 "external_runtime_dependencies": [], "status": "implemented"})
