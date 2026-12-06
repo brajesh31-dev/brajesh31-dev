@@ -18,28 +18,157 @@
   </a>
 </div>
 
+<!-- PROFILE-SYSTEM:HEADER-E03:START -->
+
 # Hey, I'm Brajesh Kumar 👋
 
-> I build software at the intersection of **A.I, full-stack engineering, and developer experience**.<br>
+> I build software at the intersection of **AI, full-stack engineering, and developer experience.**
+>
 > I turn ideas into reliable products, intelligent systems, and digital experiences people actually use.
+>
+> I create **open-source libraries, developer tools, and automation systems** that simplify complex engineering workflows.
+>
+> Driven by curiosity, research, and innovation, I continuously explore how emerging technologies can solve real-world problems.
 
-<p align="center">
-  <a href="https://brajesh31.com"><img src="https://img.shields.io/badge/Portfolio-brajesh31.com-00C7FF?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio: brajesh31.com" /></a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/brajesh-kumar-9b58651a8"><img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn profile" /></a>&nbsp;&nbsp;
-  <a href="https://www.youtube.com/@lifebetweencommit"><img src="https://img.shields.io/badge/YouTube-Life%20Between%20Commits-FF0000?style=flat-square&amp;logo=youtube&amp;logoColor=white" alt="YouTube: Life Between Commits" /></a>&nbsp;&nbsp;
-  <a href="https://x.com/lord_Brajesh"><img src="https://img.shields.io/badge/X-Follow-000000?style=flat-square&amp;logo=x&amp;logoColor=white" alt="Follow on X" /></a>
-</p>
+<table width="100%">
+  <tr>
+    <td width="33%" align="center" valign="top"><a href="https://brajesh31.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/professional-buttons/portfolio/dark/button.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/professional-buttons/portfolio/light/button.svg"><img src="./profile-system/generated/header/professional-buttons/portfolio/dark/button.svg" width="100%" alt="PORTFOLIO · brajesh31.com"></picture></a></td>
+    <td width="33%" align="center" valign="top"><a href="https://github.com/brajesh31-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/professional-buttons/github/dark/button.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/professional-buttons/github/light/button.svg"><img src="./profile-system/generated/header/professional-buttons/github/dark/button.svg" width="100%" alt="GITHUB · brajesh31-dev"></picture></a></td>
+    <td width="33%" align="center" valign="top"><a href="https://www.linkedin.com/in/brajesh31/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/professional-buttons/linkedin/dark/button.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/professional-buttons/linkedin/light/button.svg"><img src="./profile-system/generated/header/professional-buttons/linkedin/dark/button.svg" width="100%" alt="LINKEDIN · Brajesh Kumar"></picture></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top"><a href="https://www.youtube.com/@lifebetweencommit"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/professional-buttons/youtube/dark/button.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/professional-buttons/youtube/light/button.svg"><img src="./profile-system/generated/header/professional-buttons/youtube/dark/button.svg" width="100%" alt="YOUTUBE · Life Between Commits"></picture></a></td>
+    <td width="33%" align="center" valign="top"><a href="https://x.com/lord_Brajesh"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/professional-buttons/x/dark/button.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/professional-buttons/x/light/button.svg"><img src="./profile-system/generated/header/professional-buttons/x/dark/button.svg" width="100%" alt="X · @lord_Brajesh"></picture></a></td>
+    <td width="33%" align="center" valign="top"><a href="https://medium.com/@brajesh31"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/professional-buttons/medium/dark/button.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/professional-buttons/medium/light/button.svg"><img src="./profile-system/generated/header/professional-buttons/medium/dark/button.svg" width="100%" alt="MEDIUM · @brajesh31"></picture></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top"><a href="https://getaiatlas.com/u/brajesh31-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/professional-buttons/ai-atlas/dark/button.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/professional-buttons/ai-atlas/light/button.svg"><img src="./profile-system/generated/header/professional-buttons/ai-atlas/dark/button.svg" width="100%" alt="AI ATLAS · brajesh31-dev"></picture></a></td>
+    <td width="33%" align="center" valign="top"><a href="https://www.instagram.com/_brajesh31/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/professional-buttons/instagram/dark/button.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/professional-buttons/instagram/light/button.svg"><img src="./profile-system/generated/header/professional-buttons/instagram/dark/button.svg" width="100%" alt="INSTAGRAM · @_brajesh31"></picture></a></td>
+    <td width="33%" align="center" valign="top"><a href="https://wakatime.com/@d55f1647-8848-4cc5-accd-7347e1a3d7b8"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/professional-buttons/wakatime/dark/button.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/professional-buttons/wakatime/light/button.svg"><img src="./profile-system/generated/header/professional-buttons/wakatime/dark/button.svg" width="100%" alt="WAKATIME · Brajesh31"></picture></a></td>
+  </tr>
+</table>
 
-<p align="center">
-  <a href="https://github.com/brajesh31-dev?tab=followers"><img src="https://img.shields.io/github/followers/brajesh31-dev?style=flat-square&amp;color=00C7FF&amp;label=Followers" alt="GitHub followers" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/brajesh31-dev?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fbrajesh31-dev&amp;query=%24.public_repos&amp;label=Repositories&amp;color=00C7FF&amp;logo=github&amp;style=flat-square" alt="Public GitHub repositories" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/brajesh31-dev"><img src="https://komarev.com/ghpvc/?username=brajesh31-dev&amp;style=flat-square&amp;color=00C7FF&amp;label=Profile+Views" alt="GitHub profile views" /></a>&nbsp;&nbsp;
-  <a href="https://wakatime.com/@d55f1647-8848-4cc5-accd-7347e1a3d7b8"><img src="https://wakatime.com/badge/user/d55f1647-8848-4cc5-accd-7347e1a3d7b8.svg" alt="Total time coded since Sep 9 2025" /></a>
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/decorations/diamond-divider/dark/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/decorations/diamond-divider/light/divider.svg"><img src="./profile-system/generated/header/decorations/diamond-divider/dark/divider.svg" width="100%" alt=""></picture></p>
 
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&amp;weight=600&amp;size=18&amp;pause=1200&amp;color=00C7FF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Building+practical+AI+systems.;Shipping+full-stack+products.;Improving+developer+workflows.;Turning+ideas+into+software+people+use.;Designing.+Building.+Shipping." alt="" /></a>
-</p>
+## GitHub & Open-Source Activity
+
+<table width="100%">
+  <tr>
+    <td width="33%" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/statistics-badges/github/followers/dark/icon.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/statistics-badges/github/followers/light/icon.svg"><img src="./profile-system/generated/header/statistics-badges/github/followers/dark/icon.svg" width="36" alt=""></picture><br><sub>FOLLOWERS</sub><br><strong>1</strong><br><sub>Current account</sub></td>
+    <td width="33%" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/statistics-badges/github/repositories/dark/icon.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/statistics-badges/github/repositories/light/icon.svg"><img src="./profile-system/generated/header/statistics-badges/github/repositories/dark/icon.svg" width="36" alt=""></picture><br><sub>PUBLIC REPOSITORIES</sub><br><strong>13</strong><br><sub>Owned public repositories</sub></td>
+    <td width="33%" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/statistics-badges/github/profile-views/dark/icon.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/statistics-badges/github/profile-views/light/icon.svg"><img src="./profile-system/generated/header/statistics-badges/github/profile-views/dark/icon.svg" width="36" alt=""></picture><br><sub>PROFILE VIEWS</sub><br><strong><img src="https://komarev.com/ghpvc/?username=brajesh31-dev&amp;style=flat-square&amp;color=00C7FF&amp;label=Profile+Views" alt="Live Komarev badge request count"></strong><br><sub>Live badge requests</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/statistics-badges/github/total-stars/dark/icon.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/statistics-badges/github/total-stars/light/icon.svg"><img src="./profile-system/generated/header/statistics-badges/github/total-stars/dark/icon.svg" width="36" alt=""></picture><br><sub>TOTAL STARS</sub><br><strong>0</strong><br><sub>Owned public non-forks</sub></td>
+    <td width="33%" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/statistics-badges/github/contributions/dark/icon.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/statistics-badges/github/contributions/light/icon.svg"><img src="./profile-system/generated/header/statistics-badges/github/contributions/dark/icon.svg" width="36" alt=""></picture><br><sub>CONTRIBUTIONS</sub><br><strong>Unavailable</strong><br><sub>Public 365-day calendar · collection pending</sub></td>
+    <td width="33%" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/statistics-badges/github/pull-requests/dark/icon.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/statistics-badges/github/pull-requests/light/icon.svg"><img src="./profile-system/generated/header/statistics-badges/github/pull-requests/dark/icon.svg" width="36" alt=""></picture><br><sub>PULL REQUESTS</sub><br><strong>0</strong><br><sub>Public PRs authored · 365 days</sub></td>
+  </tr>
+</table>
+
+## Developer Experience & Activity
+
+<table width="100%">
+  <tr>
+    <td width="33%" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/statistics-badges/developer-activity/wakatime/dark/icon.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/statistics-badges/developer-activity/wakatime/light/icon.svg"><img src="./profile-system/generated/header/statistics-badges/developer-activity/wakatime/dark/icon.svg" width="36" alt=""></picture><br><sub>WAKATIME</sub><br><strong><img src="https://wakatime.com/badge/user/d55f1647-8848-4cc5-accd-7347e1a3d7b8.svg" alt="Official WakaTime accumulated coding duration"></strong><br><sub>Tracking since Sep 9, 2025</sub></td>
+    <td width="33%" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/statistics-badges/developer-activity/github-since/dark/icon.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/statistics-badges/developer-activity/github-since/light/icon.svg"><img src="./profile-system/generated/header/statistics-badges/developer-activity/github-since/dark/icon.svg" width="36" alt=""></picture><br><sub>GITHUB SINCE</sub><br><strong>2025-01-27</strong><br><sub>Current account · 1 y 10 mo</sub></td>
+    <td width="33%" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/statistics-badges/developer-activity/github-time/dark/icon.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/statistics-badges/developer-activity/github-time/light/icon.svg"><img src="./profile-system/generated/header/statistics-badges/developer-activity/github-time/dark/icon.svg" width="36" alt=""></picture><br><sub>GITHUB TIME</sub><br><strong>Tracking not configured</strong><br><sub>Active browser time · github.com</sub></td>
+  </tr>
+</table>
+
+## Achievements & Developer Ecosystem
+
+<table width="100%">
+  <tr>
+    <td width="25%" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/statistics-badges/achievements/hackathon-awards/dark/icon.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/statistics-badges/achievements/hackathon-awards/light/icon.svg"><img src="./profile-system/generated/header/statistics-badges/achievements/hackathon-awards/dark/icon.svg" width="36" alt=""></picture><br><sub>HACKATHON AWARDS</sub><br><strong>6</strong><br><sub>Developer-supplied records</sub></td>
+    <td width="25%" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/statistics-badges/achievements/hackathons/dark/icon.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/statistics-badges/achievements/hackathons/light/icon.svg"><img src="./profile-system/generated/header/statistics-badges/achievements/hackathons/dark/icon.svg" width="36" alt=""></picture><br><sub>HACKATHONS</sub><br><strong>8</strong><br><sub>Awards and participation</sub></td>
+    <td width="25%" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/statistics-badges/achievements/npm-packages/dark/icon.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/statistics-badges/achievements/npm-packages/light/icon.svg"><img src="./profile-system/generated/header/statistics-badges/achievements/npm-packages/dark/icon.svg" width="36" alt=""></picture><br><sub>PUBLISHED NPM PACKAGES</sub><br><strong>1</strong><br><sub>Registry-verified packages</sub></td>
+    <td width="25%" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/statistics-badges/achievements/npm-downloads/dark/icon.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/statistics-badges/achievements/npm-downloads/light/icon.svg"><img src="./profile-system/generated/header/statistics-badges/achievements/npm-downloads/dark/icon.svg" width="36" alt=""></picture><br><sub>NPM DOWNLOADS</sub><br><strong>410</strong><br><sub>30 days through 2026-12-05</sub></td>
+  </tr>
+</table>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/decorations/circuit-divider/dark/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/decorations/circuit-divider/light/divider.svg"><img src="./profile-system/generated/header/decorations/circuit-divider/dark/divider.svg" width="100%" alt=""></picture></p>
+
+## `brajesh31-dev / engineering-impact`
+
+**Profile metrics** · 🟢 Registry and downloads current · awards developer-supplied
+
+<table width="100%">
+  <tr>
+    <td width="25%" align="center" valign="top"><strong>Hackathon awards</strong><br><strong>6</strong><br><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/dashboards/engineering-impact/award-distribution/dark/chart.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/dashboards/engineering-impact/award-distribution/light/chart.svg"><img src="./profile-system/generated/header/dashboards/engineering-impact/award-distribution/dark/chart.svg" width="148" alt=""></picture><br><sub>Wins · Runner-ups · Third: 3 / 2 / 1</sub></td>
+    <td width="25%" align="center" valign="top"><strong>Hackathons</strong><br><strong>8</strong><br><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/dashboards/engineering-impact/event-distribution/dark/chart.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/dashboards/engineering-impact/event-distribution/light/chart.svg"><img src="./profile-system/generated/header/dashboards/engineering-impact/event-distribution/dark/chart.svg" width="148" alt=""></picture><br><sub>Awards &amp; participation · 6 / 2</sub></td>
+    <td width="25%" align="center" valign="top"><strong>npm packages</strong><br><strong><a href="https://registry.npmjs.org/vfx-ui-anime/latest">1</a></strong><br><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/dashboards/engineering-impact/package-activity/dark/chart.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/dashboards/engineering-impact/package-activity/light/chart.svg"><img src="./profile-system/generated/header/dashboards/engineering-impact/package-activity/dark/chart.svg" width="148" alt=""></picture><br><sub>Published libraries</sub></td>
+    <td width="25%" align="center" valign="top"><strong>npm downloads</strong><br><strong>410</strong><br><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/dashboards/engineering-impact/download-trend/dark/chart.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/dashboards/engineering-impact/download-trend/light/chart.svg"><img src="./profile-system/generated/header/dashboards/engineering-impact/download-trend/dark/chart.svg" width="148" alt=""></picture><br><sub>Package adoption · 30 days through 2026-12-05</sub></td>
+  </tr>
+</table>
+
+## `grafana / impact-in-production`
+
+**Production metrics** · ⚪ Measurements unavailable
+
+<table width="100%">
+  <tr>
+    <td width="25%" align="center" valign="top"><strong>Time to detect</strong><br><strong>Unavailable</strong><br><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/dashboards/impact-in-production/detection-trend/dark/chart.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/dashboards/impact-in-production/detection-trend/light/chart.svg"><img src="./profile-system/generated/header/dashboards/impact-in-production/detection-trend/dark/chart.svg" width="148" alt=""></picture><br><sub>Measured detection delta</sub></td>
+    <td width="25%" align="center" valign="top"><strong>Infrastructure cost</strong><br><strong>Unavailable</strong><br><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/dashboards/impact-in-production/cost-trend/dark/chart.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/dashboards/impact-in-production/cost-trend/light/chart.svg"><img src="./profile-system/generated/header/dashboards/impact-in-production/cost-trend/dark/chart.svg" width="148" alt=""></picture><br><sub>Measured cost delta</sub></td>
+    <td width="25%" align="center" valign="top"><strong>GPU cluster availability</strong><br><strong>Unavailable</strong><br><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/dashboards/impact-in-production/availability-bars/dark/chart.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/dashboards/impact-in-production/availability-bars/light/chart.svg"><img src="./profile-system/generated/header/dashboards/impact-in-production/availability-bars/dark/chart.svg" width="148" alt=""></picture><br><sub>Measured GPU uptime</sub></td>
+    <td width="25%" align="center" valign="top"><strong>Audit findings</strong><br><strong>Unavailable</strong><br><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/dashboards/impact-in-production/audit-indicators/dark/chart.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/dashboards/impact-in-production/audit-indicators/light/chart.svg"><img src="./profile-system/generated/header/dashboards/impact-in-production/audit-indicators/dark/chart.svg" width="148" alt=""></picture><br><sub>IAM · logs · crypto</sub></td>
+  </tr>
+</table>
+
+## `brajesh31-dev / project-performance`
+
+**Project metrics** · ⚪ Dataset taxonomy only · benchmark evidence pending
+
+Autonomous Self-Healing Network Security Framework
+
+<table width="100%">
+  <tr>
+    <td width="25%" align="center" valign="top"><strong>Detection accuracy</strong><br><strong>Unavailable</strong><br><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/dashboards/project-performance/detection-accuracy/dark/chart.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/dashboards/project-performance/detection-accuracy/light/chart.svg"><img src="./profile-system/generated/header/dashboards/project-performance/detection-accuracy/dark/chart.svg" width="148" alt=""></picture><br><sub>XGBoost · UNSW-NB15 (proposed benchmark)</sub></td>
+    <td width="25%" align="center" valign="top"><strong>Response target</strong><br><strong>Unavailable</strong><br><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/dashboards/project-performance/response-performance/dark/chart.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/dashboards/project-performance/response-performance/light/chart.svg"><img src="./profile-system/generated/header/dashboards/project-performance/response-performance/dark/chart.svg" width="148" alt=""></picture><br><sub>Automated security simulation</sub></td>
+    <td width="25%" align="center" valign="top"><strong>Traffic classes</strong><br><strong><a href="https://research.unsw.edu.au/projects/unsw-nb15-dataset">10</a></strong><br><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/dashboards/project-performance/traffic-classes/dark/chart.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/dashboards/project-performance/traffic-classes/light/chart.svg"><img src="./profile-system/generated/header/dashboards/project-performance/traffic-classes/dark/chart.svg" width="148" alt=""></picture><br><sub>Dataset taxonomy · Normal + 9 attack families</sub></td>
+    <td width="25%" align="center" valign="top"><strong>Security tiers</strong><br><strong>Unavailable</strong><br><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/dashboards/project-performance/security-tiers/dark/chart.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/dashboards/project-performance/security-tiers/light/chart.svg"><img src="./profile-system/generated/header/dashboards/project-performance/security-tiers/dark/chart.svg" width="148" alt=""></picture><br><sub>Autonomous response framework</sub></td>
+  </tr>
+</table>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/decorations/pulse-divider/dark/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/decorations/pulse-divider/light/divider.svg"><img src="./profile-system/generated/header/decorations/pulse-divider/dark/divider.svg" width="100%" alt=""></picture></p>
+
+## `brajesh31-dev / recently-updated`
+
+Most recently pushed eligible public repositories.
+
+<table width="100%">
+  <tr>
+    <td width="33%" align="center" valign="top"><strong><a href="https://github.com/brajesh31-dev/AirKey-Vision">AirKey-Vision</a></strong><br>AirKey Vision is a Python-based gesture-controlled virtual keyboard using OpenCV, MediaPipe and…<br><sub>🔵 Python · 2026-12-06 · ★ 0</sub></td>
+    <td width="33%" align="center" valign="top"><strong><a href="https://github.com/brajesh31-dev/ChatterSphere">ChatterSphere</a></strong><br>ChatterSphere is a full-stack real-time communication application built with React, JavaScript,…<br><sub>🟡 JavaScript · 2026-12-05 · ★ 0</sub></td>
+    <td width="33%" align="center" valign="top"><strong><a href="https://github.com/brajesh31-dev/Portfolio-Genesis">Portfolio-Genesis</a></strong><br>BrajeshFolio developer portfolio and selected projects by Brajesh Kumar<br><sub>🟠 HTML · 2026-12-05 · ★ 0</sub></td>
+  </tr>
+</table>
+
+<a href="https://github.com/brajesh31-dev?tab=repositories">Explore all repositories</a>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/decorations/signal-divider/dark/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/decorations/signal-divider/light/divider.svg"><img src="./profile-system/generated/header/decorations/signal-divider/dark/divider.svg" width="100%" alt=""></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/typing-animation/dark/typing.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/typing-animation/light/typing.svg"><img src="./profile-system/generated/header/typing-animation/dark/typing.svg" width="100%" alt="Think · Build · Innovate · Ship. Building intelligent AI systems."></picture></p>
+
+**GitHub · WakaTime · npm** · Last successful sync: 2026-12-06 16:50 UTC
+
+<details>
+<summary>Data source freshness</summary>
+<ul>
+<li>GitHub REST · 🟢 Current · last success 2026-12-06 16:50 UTC · last attempt 2026-12-06 16:50 UTC</li>
+<li>GitHub public PR search · 🟢 Current · last success 2026-12-06 16:50 UTC · last attempt 2026-12-06 16:50 UTC</li>
+<li>GitHub GraphQL · ⚪ Pending setup · last success — · last attempt —</li>
+<li>WakaTime · ⚪ Pending setup · last success — · last attempt —</li>
+<li>GitHub Time · ⚪ Not configured · last success — · last attempt —</li>
+<li>Profile views · ⚪ Live badge requests · last success — · last attempt —</li>
+<li>npm Registry · 🟢 Current · last success 2026-12-06 16:50 UTC · last attempt 2026-12-06 16:50 UTC</li>
+<li>npm Downloads · 🟢 Current · last success 2026-12-06 16:50 UTC · last attempt 2026-12-06 16:50 UTC</li>
+<li>Achievement records · ⚪ Developer-supplied · last success — · last attempt —</li>
+<li>Project benchmarks · ⚪ Unavailable · last success — · last attempt —</li>
+<li>Production metrics · ⚪ Unavailable · last success — · last attempt —</li>
+</ul>
+</details>
+
+<!-- PROFILE-SYSTEM:HEADER-E03:END -->
 
 <p align="center">
   <a href="https://brajesh31-dev.github.io/brajesh31-dev/"><img src="https://img.shields.io/badge/Enter%20the%20Developer%20Universe-0D1117?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB&amp;color=00C7FF" alt="Enter Brajesh Kumar's interactive Developer Universe" /></a>
