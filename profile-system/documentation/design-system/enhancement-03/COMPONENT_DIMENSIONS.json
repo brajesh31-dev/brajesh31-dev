@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "button": {"width": 268, "height": 40, "leftSegment": 120},
+  "metricCard": {"width": 380, "height": 145, "radius": 8, "padding": 20},
+  "achievementCard": {"width": 280, "height": 150, "radius": 8},
+  "dashboard": {"width": 1200, "height": 250, "radius": 16, "padding": 28, "gap": 16,
+                "panelWidth": 274, "panelHeight": 169, "panelRadius": 12},
+  "compactDashboard": {"width": 640, "height": 440, "columns": 2, "padding": 24, "gap": 16},
+  "repositoryCard": {"width": 380, "height": 145, "radius": 8}
+}
