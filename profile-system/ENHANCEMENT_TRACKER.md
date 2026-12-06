@@ -228,3 +228,10 @@ Project 11 awaits approved information.
 - Six redesigned views · Verified embedded animation in both themes at 840, 600, and 390 px
 - Data, accessibility, and scope · Verified 501-repository pagination, 48-language orbital layout, motion fallbacks, and byte-for-byte scope protection on the authored change
 - Profile refresh and Pages · Verified successful runs 47705370461 and 47705416897 and generated revision aa6d577
+
+## E08 · Coding Activity
+
+- Reference Observatory · Verified Clock, Weather, and divider assets in both themes against the Version 2 references
+- Data and animation · Verified IST commit buckets, complete contribution weeks, all 24 scan states, and six atmospheric states
+- README migration · Verified placement immediately after E07 and preservation of the original integrations and unrelated README content
+- Publication · Verified profile refresh run 47707192736 and the six published graphics at generated revision e76032d
