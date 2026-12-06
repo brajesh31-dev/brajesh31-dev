@@ -2916,6 +2916,1242 @@
       ],
       "external_runtime_dependencies": [],
       "status": "implemented"
+    },
+    {
+      "id": "engineering.how-i-design.dark",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "how-i-design",
+      "component": "how-i-design",
+      "theme": "dark",
+      "path": "generated/engineering/how-i-design/dark/architecture.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 1200,
+        "height": 520
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.how-i-ship.dark",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "how-i-ship",
+      "component": "how-i-ship",
+      "theme": "dark",
+      "path": "generated/engineering/how-i-ship/dark/pipeline.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [
+        "resources/icons/platforms/engineering-logos.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 1260,
+        "height": 700
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.how-i-secure.dark",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "how-i-secure",
+      "component": "how-i-secure",
+      "theme": "dark",
+      "path": "generated/engineering/how-i-secure/dark/security.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 1200,
+        "height": 475
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.how-i-innovate.dark",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "how-i-innovate",
+      "component": "how-i-innovate",
+      "theme": "dark",
+      "path": "generated/engineering/how-i-innovate/dark/innovation.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 1200,
+        "height": 425
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.how-i-make-decisions.dark",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "how-i-make-decisions",
+      "component": "how-i-make-decisions",
+      "theme": "dark",
+      "path": "generated/engineering/how-i-make-decisions/dark/decision-framework.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 1200,
+        "height": 550
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.engineering-in-practice.automation.dark",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "engineering-in-practice",
+      "component": "engineering-in-practice/automation",
+      "theme": "dark",
+      "path": "generated/engineering/engineering-in-practice/automation/dark/evidence.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [
+        "data/analytics/status/header-snapshot.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 285,
+        "height": 235
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.engineering-in-practice.validation.dark",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "engineering-in-practice",
+      "component": "engineering-in-practice/validation",
+      "theme": "dark",
+      "path": "generated/engineering/engineering-in-practice/validation/dark/evidence.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [
+        "data/analytics/status/header-snapshot.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 285,
+        "height": 235
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.engineering-in-practice.open-source.dark",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "engineering-in-practice",
+      "component": "engineering-in-practice/open-source",
+      "theme": "dark",
+      "path": "generated/engineering/engineering-in-practice/open-source/dark/evidence.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [
+        "data/analytics/status/header-snapshot.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 285,
+        "height": 235
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.engineering-in-practice.deployment.dark",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "engineering-in-practice",
+      "component": "engineering-in-practice/deployment",
+      "theme": "dark",
+      "path": "generated/engineering/engineering-in-practice/deployment/dark/evidence.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [
+        "data/analytics/status/header-snapshot.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 285,
+        "height": 235
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.engineering-in-practice.releases.dark",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "engineering-in-practice",
+      "component": "engineering-in-practice/releases",
+      "theme": "dark",
+      "path": "generated/engineering/engineering-in-practice/releases/dark/evidence.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [
+        "data/analytics/status/header-snapshot.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 285,
+        "height": 235
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.engineering-in-practice.packages.dark",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "engineering-in-practice",
+      "component": "engineering-in-practice/packages",
+      "theme": "dark",
+      "path": "generated/engineering/engineering-in-practice/packages/dark/evidence.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [
+        "data/analytics/status/header-snapshot.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 285,
+        "height": 235
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.engineering-in-practice.documentation.dark",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "engineering-in-practice",
+      "component": "engineering-in-practice/documentation",
+      "theme": "dark",
+      "path": "generated/engineering/engineering-in-practice/documentation/dark/evidence.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [
+        "data/analytics/status/header-snapshot.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 285,
+        "height": 235
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.engineering-in-practice.research.dark",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "engineering-in-practice",
+      "component": "engineering-in-practice/research",
+      "theme": "dark",
+      "path": "generated/engineering/engineering-in-practice/research/dark/evidence.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [
+        "data/analytics/status/header-snapshot.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 285,
+        "height": 235
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.decorations.engineering-circuit.dark",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "decorations",
+      "component": "decorations/engineering-circuit",
+      "theme": "dark",
+      "path": "generated/engineering/decorations/engineering-circuit/dark/divider.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 30
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.decorations.architecture-signal.dark",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "decorations",
+      "component": "decorations/architecture-signal",
+      "theme": "dark",
+      "path": "generated/engineering/decorations/architecture-signal/dark/divider.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 30
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.decorations.delivery-pulse.dark",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "decorations",
+      "component": "decorations/delivery-pulse",
+      "theme": "dark",
+      "path": "generated/engineering/decorations/delivery-pulse/dark/divider.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 30
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.decorations.security-energy.dark",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "decorations",
+      "component": "decorations/security-energy",
+      "theme": "dark",
+      "path": "generated/engineering/decorations/security-energy/dark/divider.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 30
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.decorations.innovation-particles.dark",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "decorations",
+      "component": "decorations/innovation-particles",
+      "theme": "dark",
+      "path": "generated/engineering/decorations/innovation-particles/dark/divider.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 30
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.decorations.decision-circuit.dark",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "decorations",
+      "component": "decorations/decision-circuit",
+      "theme": "dark",
+      "path": "generated/engineering/decorations/decision-circuit/dark/divider.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 30
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.decorations.closing-wave.dark",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "decorations",
+      "component": "decorations/closing-wave",
+      "theme": "dark",
+      "path": "generated/engineering/decorations/closing-wave/dark/divider.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 52
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.how-i-design.light",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "how-i-design",
+      "component": "how-i-design",
+      "theme": "light",
+      "path": "generated/engineering/how-i-design/light/architecture.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 1200,
+        "height": 520
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.how-i-ship.light",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "how-i-ship",
+      "component": "how-i-ship",
+      "theme": "light",
+      "path": "generated/engineering/how-i-ship/light/pipeline.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [
+        "resources/icons/platforms/engineering-logos.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 1260,
+        "height": 700
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.how-i-secure.light",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "how-i-secure",
+      "component": "how-i-secure",
+      "theme": "light",
+      "path": "generated/engineering/how-i-secure/light/security.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 1200,
+        "height": 475
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.how-i-innovate.light",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "how-i-innovate",
+      "component": "how-i-innovate",
+      "theme": "light",
+      "path": "generated/engineering/how-i-innovate/light/innovation.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 1200,
+        "height": 425
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.how-i-make-decisions.light",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "how-i-make-decisions",
+      "component": "how-i-make-decisions",
+      "theme": "light",
+      "path": "generated/engineering/how-i-make-decisions/light/decision-framework.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 1200,
+        "height": 550
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.engineering-in-practice.automation.light",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "engineering-in-practice",
+      "component": "engineering-in-practice/automation",
+      "theme": "light",
+      "path": "generated/engineering/engineering-in-practice/automation/light/evidence.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [
+        "data/analytics/status/header-snapshot.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 285,
+        "height": 235
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.engineering-in-practice.validation.light",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "engineering-in-practice",
+      "component": "engineering-in-practice/validation",
+      "theme": "light",
+      "path": "generated/engineering/engineering-in-practice/validation/light/evidence.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [
+        "data/analytics/status/header-snapshot.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 285,
+        "height": 235
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.engineering-in-practice.open-source.light",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "engineering-in-practice",
+      "component": "engineering-in-practice/open-source",
+      "theme": "light",
+      "path": "generated/engineering/engineering-in-practice/open-source/light/evidence.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [
+        "data/analytics/status/header-snapshot.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 285,
+        "height": 235
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.engineering-in-practice.deployment.light",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "engineering-in-practice",
+      "component": "engineering-in-practice/deployment",
+      "theme": "light",
+      "path": "generated/engineering/engineering-in-practice/deployment/light/evidence.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [
+        "data/analytics/status/header-snapshot.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 285,
+        "height": 235
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.engineering-in-practice.releases.light",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "engineering-in-practice",
+      "component": "engineering-in-practice/releases",
+      "theme": "light",
+      "path": "generated/engineering/engineering-in-practice/releases/light/evidence.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [
+        "data/analytics/status/header-snapshot.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 285,
+        "height": 235
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.engineering-in-practice.packages.light",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "engineering-in-practice",
+      "component": "engineering-in-practice/packages",
+      "theme": "light",
+      "path": "generated/engineering/engineering-in-practice/packages/light/evidence.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [
+        "data/analytics/status/header-snapshot.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 285,
+        "height": 235
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.engineering-in-practice.documentation.light",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "engineering-in-practice",
+      "component": "engineering-in-practice/documentation",
+      "theme": "light",
+      "path": "generated/engineering/engineering-in-practice/documentation/light/evidence.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [
+        "data/analytics/status/header-snapshot.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 285,
+        "height": 235
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.engineering-in-practice.research.light",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "engineering-in-practice",
+      "component": "engineering-in-practice/research",
+      "theme": "light",
+      "path": "generated/engineering/engineering-in-practice/research/light/evidence.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [
+        "data/analytics/status/header-snapshot.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 285,
+        "height": 235
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.decorations.engineering-circuit.light",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "decorations",
+      "component": "decorations/engineering-circuit",
+      "theme": "light",
+      "path": "generated/engineering/decorations/engineering-circuit/light/divider.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 30
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.decorations.architecture-signal.light",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "decorations",
+      "component": "decorations/architecture-signal",
+      "theme": "light",
+      "path": "generated/engineering/decorations/architecture-signal/light/divider.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 30
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.decorations.delivery-pulse.light",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "decorations",
+      "component": "decorations/delivery-pulse",
+      "theme": "light",
+      "path": "generated/engineering/decorations/delivery-pulse/light/divider.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 30
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.decorations.security-energy.light",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "decorations",
+      "component": "decorations/security-energy",
+      "theme": "light",
+      "path": "generated/engineering/decorations/security-energy/light/divider.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 30
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.decorations.innovation-particles.light",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "decorations",
+      "component": "decorations/innovation-particles",
+      "theme": "light",
+      "path": "generated/engineering/decorations/innovation-particles/light/divider.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 30
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.decorations.decision-circuit.light",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "decorations",
+      "component": "decorations/decision-circuit",
+      "theme": "light",
+      "path": "generated/engineering/decorations/decision-circuit/light/divider.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 30
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "engineering.decorations.closing-wave.light",
+      "enhancement": "E05",
+      "section": "engineering",
+      "subsection": "decorations",
+      "component": "decorations/closing-wave",
+      "theme": "light",
+      "path": "generated/engineering/decorations/closing-wave/light/divider.svg",
+      "generator": "generators/sections/engineering/generate.py",
+      "configuration": [
+        "config/layout/engineering/engineering-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 52
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
     }
   ]
 }
