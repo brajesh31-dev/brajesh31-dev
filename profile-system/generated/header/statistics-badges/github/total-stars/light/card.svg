@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="145" viewBox="0 0 380 145" role="img" aria-labelledby="title description">
+  <title id="title">Total stars</title>
+  <desc id="description">Total stars: 0. Owned public non-forks.</desc>
+  <metadata>{"displayValue":"0","evidenceUrl":"https://api.github.com/users/brajesh31-dev","label":"Total stars","lastAttemptedAt":"2026-12-06T17:00:38+00:00","lastSuccessfulAt":"2026-12-06T17:00:38+00:00","measurementPeriod":null,"metricId":"total-stars","scope":"Owned public non-forks","source":"GitHub REST","status":"current","unit":"count","value":0,"verificationStatus":"verified"}</metadata>
+  <rect x="0.5" y="0.5" width="379" height="144" rx="8" fill="#F6F8FA" stroke="#C5CDD8" />
+  <path d="M9 143H371" fill="none" stroke="#785100" stroke-width="3" />
+  <g transform="translate(20 20) scale(1)">
+    <path d="m12 2 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1Z" fill="none" stroke="#785100" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text x="55" y="38" font-size="17" fill="#1F2328" font-weight="760" font-family="system-ui, Helvetica, Arial, sans-serif" letter-spacing="0.8">TOTAL STARS</text>
+  <text x="20" y="94" font-size="44" fill="#1F2328" font-weight="790" font-family="system-ui, Helvetica, Arial, sans-serif">0</text>
+  <text x="21" y="117" font-size="12" fill="#57606A" font-weight="500" font-family="ui-monospace, Consolas, monospace">Owned public non-forks</text>
+</svg>
