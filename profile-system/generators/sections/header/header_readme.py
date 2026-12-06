@@ -76,11 +76,6 @@ def component_destination(config, metric, record):
         if period:
             query += f' created:{period["from"]}..{period["through"]}'
         return "https://github.com/search?" + urlencode({"q": query, "type": "pullrequests"})
-    if target == "npm-packages":
-        package = record.get("evidenceUrl", "").rsplit("/", 2)[-2] if record.get("evidenceUrl") else ""
-        if record["value"] == 1 and re.fullmatch(r"[a-z0-9-]+", package):
-            return "https://www.npmjs.com/package/" + package
-        target = "engineering-impact.md#published-packages"
     return "./profile-system/documentation/seo/" + target
 
 
