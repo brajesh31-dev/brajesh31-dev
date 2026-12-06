@@ -1,8 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="156" height="27" viewBox="0 0 156 27" role="img" aria-labelledby="title description">
-  <title id="title">Response target</title>
-  <desc id="description">No verified measurements available.</desc>
-  <line x1="1" x2="155" y1="5" y2="5" stroke="#30363D" />
-  <line x1="1" x2="155" y1="13" y2="13" stroke="#30363D" />
-  <line x1="1" x2="155" y1="21" y2="21" stroke="#30363D" />
-</svg>
