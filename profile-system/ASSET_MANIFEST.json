@@ -4152,6 +4152,2034 @@
       ],
       "external_runtime_dependencies": [],
       "status": "implemented"
+    },
+    {
+      "id": "flagship.header.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "header",
+      "component": "header",
+      "theme": "dark",
+      "path": "generated/flagship-projects/header/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 600,
+        "height": 300
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.engineering-core.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "engineering-core",
+      "component": "engineering-core",
+      "theme": "dark",
+      "path": "generated/flagship-projects/engineering-core/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 560,
+        "height": 300
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.category-strip.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "category-strip",
+      "component": "category-strip",
+      "theme": "dark",
+      "path": "generated/flagship-projects/category-strip/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 1200,
+        "height": 92
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.project-atlas.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "project-atlas",
+      "component": "project-atlas",
+      "theme": "dark",
+      "path": "generated/flagship-projects/project-atlas/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 1200,
+        "height": 55
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.decorations.transition.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "decorations",
+      "component": "decorations/transition",
+      "theme": "dark",
+      "path": "generated/flagship-projects/decorations/transition/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 30
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.decorations.closing-divider.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "decorations",
+      "component": "decorations/closing-divider",
+      "theme": "dark",
+      "path": "generated/flagship-projects/decorations/closing-divider/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 30
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.bharat-xr-platform.exhibition.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/bharat-xr-platform/exhibition",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/bharat-xr-platform/exhibition/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 246,
+        "height": 278
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.bharat-xr-platform.technical-view.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/bharat-xr-platform/technical-view",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/bharat-xr-platform/technical-view/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 620,
+        "height": 352
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.bharat-xr-platform.marker.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/bharat-xr-platform/marker",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/bharat-xr-platform/marker/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 44,
+        "height": 44
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.agrotech-ai.exhibition.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/agrotech-ai/exhibition",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/agrotech-ai/exhibition/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 246,
+        "height": 278
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.agrotech-ai.technical-view.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/agrotech-ai/technical-view",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/agrotech-ai/technical-view/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 620,
+        "height": 352
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.agrotech-ai.marker.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/agrotech-ai/marker",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/agrotech-ai/marker/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 44,
+        "height": 44
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.glaucoma-detection.exhibition.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/glaucoma-detection/exhibition",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/glaucoma-detection/exhibition/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 246,
+        "height": 278
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.glaucoma-detection.technical-view.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/glaucoma-detection/technical-view",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/glaucoma-detection/technical-view/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 620,
+        "height": 352
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.glaucoma-detection.marker.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/glaucoma-detection/marker",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/glaucoma-detection/marker/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 44,
+        "height": 44
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.multi-agent-observability.exhibition.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/multi-agent-observability/exhibition",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/multi-agent-observability/exhibition/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 246,
+        "height": 278
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.multi-agent-observability.technical-view.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/multi-agent-observability/technical-view",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/multi-agent-observability/technical-view/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 620,
+        "height": 352
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.multi-agent-observability.marker.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/multi-agent-observability/marker",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/multi-agent-observability/marker/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 44,
+        "height": 44
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.influencer-sponsor-platform.exhibition.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/influencer-sponsor-platform/exhibition",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/influencer-sponsor-platform/exhibition/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 246,
+        "height": 278
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.influencer-sponsor-platform.technical-view.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/influencer-sponsor-platform/technical-view",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/influencer-sponsor-platform/technical-view/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 620,
+        "height": 352
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.influencer-sponsor-platform.marker.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/influencer-sponsor-platform/marker",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/influencer-sponsor-platform/marker/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 44,
+        "height": 44
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.arexa-website.exhibition.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/arexa-website/exhibition",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/arexa-website/exhibition/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 246,
+        "height": 278
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.arexa-website.technical-view.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/arexa-website/technical-view",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/arexa-website/technical-view/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 620,
+        "height": 352
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.arexa-website.marker.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/arexa-website/marker",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/arexa-website/marker/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 44,
+        "height": 44
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.bharatxr-ambassador-portal.exhibition.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/bharatxr-ambassador-portal/exhibition",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/bharatxr-ambassador-portal/exhibition/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 246,
+        "height": 278
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.bharatxr-ambassador-portal.technical-view.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/bharatxr-ambassador-portal/technical-view",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/bharatxr-ambassador-portal/technical-view/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 620,
+        "height": 352
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.bharatxr-ambassador-portal.marker.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/bharatxr-ambassador-portal/marker",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/bharatxr-ambassador-portal/marker/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 44,
+        "height": 44
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.ar-core-studio.exhibition.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/ar-core-studio/exhibition",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/ar-core-studio/exhibition/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 246,
+        "height": 278
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.ar-core-studio.technical-view.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/ar-core-studio/technical-view",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/ar-core-studio/technical-view/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 620,
+        "height": 352
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.ar-core-studio.marker.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/ar-core-studio/marker",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/ar-core-studio/marker/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 44,
+        "height": 44
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.self-healing-ids.exhibition.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/self-healing-ids/exhibition",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/self-healing-ids/exhibition/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 246,
+        "height": 278
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.self-healing-ids.technical-view.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/self-healing-ids/technical-view",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/self-healing-ids/technical-view/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 620,
+        "height": 352
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.self-healing-ids.marker.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/self-healing-ids/marker",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/self-healing-ids/marker/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 44,
+        "height": 44
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.speech-emotion-detection.exhibition.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/speech-emotion-detection/exhibition",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/speech-emotion-detection/exhibition/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 246,
+        "height": 278
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.speech-emotion-detection.technical-view.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/speech-emotion-detection/technical-view",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/speech-emotion-detection/technical-view/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 620,
+        "height": 352
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.speech-emotion-detection.marker.dark",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/speech-emotion-detection/marker",
+      "theme": "dark",
+      "path": "generated/flagship-projects/projects/speech-emotion-detection/marker/dark/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/dark.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 44,
+        "height": 44
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.header.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "header",
+      "component": "header",
+      "theme": "light",
+      "path": "generated/flagship-projects/header/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 600,
+        "height": 300
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.engineering-core.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "engineering-core",
+      "component": "engineering-core",
+      "theme": "light",
+      "path": "generated/flagship-projects/engineering-core/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 560,
+        "height": 300
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.category-strip.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "category-strip",
+      "component": "category-strip",
+      "theme": "light",
+      "path": "generated/flagship-projects/category-strip/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 1200,
+        "height": 92
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.project-atlas.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "project-atlas",
+      "component": "project-atlas",
+      "theme": "light",
+      "path": "generated/flagship-projects/project-atlas/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 1200,
+        "height": 55
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.decorations.transition.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "decorations",
+      "component": "decorations/transition",
+      "theme": "light",
+      "path": "generated/flagship-projects/decorations/transition/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 30
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.decorations.closing-divider.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "decorations",
+      "component": "decorations/closing-divider",
+      "theme": "light",
+      "path": "generated/flagship-projects/decorations/closing-divider/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 30
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.bharat-xr-platform.exhibition.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/bharat-xr-platform/exhibition",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/bharat-xr-platform/exhibition/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 246,
+        "height": 278
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.bharat-xr-platform.technical-view.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/bharat-xr-platform/technical-view",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/bharat-xr-platform/technical-view/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 620,
+        "height": 352
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.bharat-xr-platform.marker.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/bharat-xr-platform/marker",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/bharat-xr-platform/marker/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 44,
+        "height": 44
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.agrotech-ai.exhibition.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/agrotech-ai/exhibition",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/agrotech-ai/exhibition/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 246,
+        "height": 278
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.agrotech-ai.technical-view.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/agrotech-ai/technical-view",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/agrotech-ai/technical-view/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 620,
+        "height": 352
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.agrotech-ai.marker.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/agrotech-ai/marker",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/agrotech-ai/marker/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 44,
+        "height": 44
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.glaucoma-detection.exhibition.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/glaucoma-detection/exhibition",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/glaucoma-detection/exhibition/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 246,
+        "height": 278
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.glaucoma-detection.technical-view.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/glaucoma-detection/technical-view",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/glaucoma-detection/technical-view/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 620,
+        "height": 352
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.glaucoma-detection.marker.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/glaucoma-detection/marker",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/glaucoma-detection/marker/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 44,
+        "height": 44
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.multi-agent-observability.exhibition.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/multi-agent-observability/exhibition",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/multi-agent-observability/exhibition/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 246,
+        "height": 278
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.multi-agent-observability.technical-view.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/multi-agent-observability/technical-view",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/multi-agent-observability/technical-view/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 620,
+        "height": 352
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.multi-agent-observability.marker.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/multi-agent-observability/marker",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/multi-agent-observability/marker/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 44,
+        "height": 44
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.influencer-sponsor-platform.exhibition.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/influencer-sponsor-platform/exhibition",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/influencer-sponsor-platform/exhibition/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 246,
+        "height": 278
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.influencer-sponsor-platform.technical-view.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/influencer-sponsor-platform/technical-view",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/influencer-sponsor-platform/technical-view/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 620,
+        "height": 352
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.influencer-sponsor-platform.marker.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/influencer-sponsor-platform/marker",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/influencer-sponsor-platform/marker/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 44,
+        "height": 44
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.arexa-website.exhibition.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/arexa-website/exhibition",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/arexa-website/exhibition/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 246,
+        "height": 278
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.arexa-website.technical-view.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/arexa-website/technical-view",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/arexa-website/technical-view/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 620,
+        "height": 352
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.arexa-website.marker.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/arexa-website/marker",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/arexa-website/marker/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 44,
+        "height": 44
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.bharatxr-ambassador-portal.exhibition.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/bharatxr-ambassador-portal/exhibition",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/bharatxr-ambassador-portal/exhibition/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 246,
+        "height": 278
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.bharatxr-ambassador-portal.technical-view.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/bharatxr-ambassador-portal/technical-view",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/bharatxr-ambassador-portal/technical-view/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 620,
+        "height": 352
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.bharatxr-ambassador-portal.marker.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/bharatxr-ambassador-portal/marker",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/bharatxr-ambassador-portal/marker/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 44,
+        "height": 44
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.ar-core-studio.exhibition.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/ar-core-studio/exhibition",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/ar-core-studio/exhibition/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 246,
+        "height": 278
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.ar-core-studio.technical-view.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/ar-core-studio/technical-view",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/ar-core-studio/technical-view/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 620,
+        "height": 352
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.ar-core-studio.marker.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/ar-core-studio/marker",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/ar-core-studio/marker/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 44,
+        "height": 44
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.self-healing-ids.exhibition.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/self-healing-ids/exhibition",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/self-healing-ids/exhibition/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 246,
+        "height": 278
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.self-healing-ids.technical-view.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/self-healing-ids/technical-view",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/self-healing-ids/technical-view/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 620,
+        "height": 352
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.self-healing-ids.marker.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/self-healing-ids/marker",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/self-healing-ids/marker/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 44,
+        "height": 44
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.speech-emotion-detection.exhibition.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/speech-emotion-detection/exhibition",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/speech-emotion-detection/exhibition/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 246,
+        "height": 278
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.speech-emotion-detection.technical-view.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/speech-emotion-detection/technical-view",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/speech-emotion-detection/technical-view/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 620,
+        "height": 352
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "flagship.projects.speech-emotion-detection.marker.light",
+      "enhancement": "E06",
+      "section": "flagship-projects",
+      "subsection": "projects",
+      "component": "projects/speech-emotion-detection/marker",
+      "theme": "light",
+      "path": "generated/flagship-projects/projects/speech-emotion-detection/marker/light/visual.svg",
+      "generator": "generators/sections/flagship/generate.py",
+      "configuration": [
+        "config/layout/flagship-projects/projects.json",
+        "config/themes/light.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 44,
+        "height": 44
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
     }
   ]
 }

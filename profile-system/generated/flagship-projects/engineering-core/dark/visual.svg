@@ -1,0 +1,185 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="300" viewBox="0 0 560 300" role="img" aria-labelledby="title description">
+  <title id="title">Engineering project core</title>
+  <desc id="description">10 curated flagship projects represented by a layered processor.</desc>
+  <defs>
+    <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#22D3EE" />
+      <stop offset="0.55" stop-color="#58A6FF" />
+      <stop offset="1" stop-color="#BC8CFF" />
+    </linearGradient>
+    <linearGradient id="face" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#0F141B" />
+      <stop offset="1" stop-color="#161B22" />
+    </linearGradient>
+    <radialGradient id="radial">
+      <stop offset="0" stop-color="#58A6FF" />
+      <stop offset="1" stop-color="#0F141B" />
+    </radialGradient>
+    <linearGradient id="ascii" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#22D3EE" />
+      <stop offset="0.52" stop-color="#58A6FF" />
+      <stop offset="1" stop-color="#56D364" />
+    </linearGradient>
+    <linearGradient id="alloy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#30363D" />
+      <stop offset="0.42" stop-color="#0F141B" />
+      <stop offset="1" stop-color="#161B22" />
+    </linearGradient>
+    <linearGradient id="side" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity=".52" />
+      <stop offset="0.85" stop-color="#0F141B" />
+      <stop offset="1" stop-color="#30363D" />
+    </linearGradient>
+    <linearGradient id="glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity=".62" />
+      <stop offset="0.33" stop-color="#161B22" />
+      <stop offset="1" stop-color="#22D3EE" />
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#22D3EE" />
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="deck" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0" stop-color="#30363D" />
+      <stop offset="1" stop-color="#0F141B" />
+    </linearGradient>
+    <style>
+@keyframes spin {to{transform:rotate(360deg)}}
+@keyframes breathe {0%,100%{opacity:.48}50%{opacity:1}}
+@keyframes scan {0%{transform:translateY(0);opacity:0}10%,90%{opacity:.8}100%{transform:translateY(var(--travel));opacity:0}}
+@keyframes sweep {0%{transform:translateX(0);opacity:0}12%,88%{opacity:.62}100%{transform:translateX(var(--travel));opacity:0}}
+@keyframes signal {to{stroke-dashoffset:-68}}
+@keyframes reveal {0%{opacity:.32}35%,100%{opacity:1}}
+@keyframes grow {from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.rotate{transform-box:fill-box;transform-origin:center;animation:spin var(--speed,18s) linear infinite}
+.reverse{animation-direction:reverse}
+.glow{animation:breathe var(--speed,4s) ease-in-out infinite;animation-delay:var(--delay,0s)}
+.scan{animation:scan var(--speed,6s) ease-in-out infinite}
+.sweep{animation:sweep var(--speed,9s) linear infinite}
+.signal{stroke-dasharray:5 12;animation:signal var(--speed,1.6s) linear infinite}
+.reveal{animation:reveal 4.8s ease both;animation-delay:var(--delay,0s)}
+.progress{transform-box:fill-box;transform-origin:left;animation:grow var(--duration) linear infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.scan,.sweep,.progress{display:none}}
+
+@keyframes drift {0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes scan-beam{0%,100%{transform:translateY(-16px);opacity:.25}50%{transform:translateY(27px);opacity:1}}
+@keyframes lens{0%,100%{opacity:.3}50%{opacity:1}}
+.float{animation:drift 6.4s ease-in-out infinite}
+.scanner{animation:scan-beam 5s ease-in-out infinite}
+.lens{animation:lens 5s ease-in-out infinite;animation-delay:var(--delay,0s)}
+@media(prefers-reduced-motion:reduce){.float,.scanner,.lens{animation:none}}
+</style>
+  </defs>
+  <rect x="1" y="1" width="558" height="298" rx="15" fill="url(#face)" stroke="url(#edge)" stroke-width="1.4" />
+  <path d="M14 14v270M38 14v270M62 14v270M86 14v270M110 14v270M134 14v270M158 14v270M182 14v270M206 14v270M230 14v270M254 14v270M278 14v270M302 14v270M326 14v270M350 14v270M374 14v270M398 14v270M422 14v270M446 14v270M470 14v270M494 14v270M518 14v270M542 14v270M14 14h532M14 38h532M14 62h532M14 86h532M14 110h532M14 134h532M14 158h532M14 182h532M14 206h532M14 230h532M14 254h532M14 278h532" fill="none" stroke="#30363D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.28" />
+  <g transform="translate(279 201) scale(1.66)">
+    <ellipse cx="2" cy="27" rx="94" ry="22" fill="#0F141B" opacity="0.55" />
+    <ellipse cx="0" cy="14" rx="106" ry="37" fill="url(#halo)" opacity="0.36" />
+    <g opacity="1">
+      <polygon points="96.32,1.02 12.04,43.16 12.04,52.16 96.32,10.02" fill="url(#edge)" stroke="#58A6FF" stroke-linejoin="round" stroke-width="0.7" />
+      <polygon points="12.04,43.16 -96.32,-11.02 -96.32,-2.02 12.04,52.16" fill="url(#side)" stroke="#58A6FF" stroke-linejoin="round" stroke-width="0.7" />
+      <polygon points="-12.04,-53.16 96.32,1.02 12.04,43.16 -96.32,-11.02" fill="url(#alloy)" stroke="#58A6FF" stroke-linejoin="round" stroke-width="0.85" />
+      <path d="M-12.04 -53.16L96.32 1.02L12.04 43.16" fill="none" stroke="#58A6FF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+    </g>
+    <g opacity="0.86">
+      <polygon points="82.56,-5.98 12.04,29.28 12.04,36.28 82.56,1.02" fill="url(#edge)" stroke="#58A6FF" stroke-linejoin="round" stroke-width="0.7" />
+      <polygon points="12.04,29.28 -82.56,-18.02 -82.56,-11.02 12.04,36.28" fill="url(#side)" stroke="#58A6FF" stroke-linejoin="round" stroke-width="0.7" />
+      <polygon points="-12.04,-53.28 82.56,-5.98 12.04,29.28 -82.56,-18.02" fill="url(#glass)" stroke="#58A6FF" stroke-linejoin="round" stroke-width="0.85" />
+      <path d="M-12.04 -53.28L82.56 -5.98L12.04 29.28" fill="none" stroke="#58A6FF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+    </g>
+    <path d="M-10.32 -51.96L79.12 -7.24" fill="none" stroke="#58A6FF" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M0.00 -46.80L-68.80 -12.40" fill="none" stroke="#58A6FF" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M-18.92 -47.66L70.52 -2.94" fill="none" stroke="#58A6FF" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M8.60 -42.50L-60.20 -8.10" fill="none" stroke="#58A6FF" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M-27.52 -43.36L61.92 1.36" fill="none" stroke="#58A6FF" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M17.20 -38.20L-51.60 -3.80" fill="none" stroke="#58A6FF" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M-36.12 -39.06L53.32 5.66" fill="none" stroke="#58A6FF" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M25.80 -33.90L-43.00 0.50" fill="none" stroke="#58A6FF" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M-44.72 -34.76L44.72 9.96" fill="none" stroke="#58A6FF" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M34.40 -29.60L-34.40 4.80" fill="none" stroke="#58A6FF" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M-53.32 -30.46L36.12 14.26" fill="none" stroke="#58A6FF" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M43.00 -25.30L-25.80 9.10" fill="none" stroke="#58A6FF" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M-61.92 -26.16L27.52 18.56" fill="none" stroke="#58A6FF" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M51.60 -21.00L-17.20 13.40" fill="none" stroke="#58A6FF" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M-70.52 -21.86L18.92 22.86" fill="none" stroke="#58A6FF" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M60.20 -16.70L-8.60 17.70" fill="none" stroke="#58A6FF" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M-79.12 -17.56L10.32 27.16" fill="none" stroke="#58A6FF" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M68.80 -12.40L0.00 22.00" fill="none" stroke="#58A6FF" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M-13.76 -46.54L58.48 -10.42L6.02 15.81" fill="none" stroke="#58A6FF" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" opacity="0.36" />
+    <path d="M-13.76 -46.54L58.48 -10.42L6.02 15.81" fill="none" stroke="#58A6FF" stroke-width="1.5499999999999998" stroke-linecap="round" stroke-linejoin="round" class="signal" opacity="0.8" />
+    <circle cx="-11.18" cy="-48.69" r="1.8" fill="#58A6FF" stroke="none" />
+    <circle cx="69.66" cy="-8.27" r="1.8" fill="#58A6FF" stroke="none" />
+    <circle cx="9.459999999999999" cy="21.83" r="1.8" fill="#58A6FF" stroke="none" />
+    <circle cx="-71.38" cy="-18.59" r="1.8" fill="#58A6FF" stroke="none" />
+    <g opacity="1">
+      <polygon points="67.08,-13.98 9.46,14.83 9.46,22.83 67.08,-5.98" fill="url(#edge)" stroke="#58A6FF" stroke-linejoin="round" stroke-width="0.7" />
+      <polygon points="9.46,14.83 -69.66,-24.73 -69.66,-16.73 9.46,22.83" fill="url(#side)" stroke="#58A6FF" stroke-linejoin="round" stroke-width="0.7" />
+      <polygon points="-12.04,-53.54 67.08,-13.98 9.46,14.83 -69.66,-24.73" fill="url(#alloy)" stroke="#58A6FF" stroke-linejoin="round" stroke-width="0.85" />
+      <path d="M-12.04 -53.54L67.08 -13.98L9.46 14.83" fill="none" stroke="#58A6FF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+    </g>
+    <g opacity="1">
+      <polygon points="55.04,-26.70 7.74,-3.05 7.74,7.95 55.04,-15.70" fill="url(#edge)" stroke="#22D3EE" stroke-linejoin="round" stroke-width="0.7" />
+      <polygon points="7.74,-3.05 -54.18,-34.01 -54.18,-23.01 7.74,7.95" fill="url(#side)" stroke="#22D3EE" stroke-linejoin="round" stroke-width="0.7" />
+      <polygon points="-6.88,-57.66 55.04,-26.70 7.74,-3.05 -54.18,-34.01" fill="url(#glass)" stroke="#22D3EE" stroke-linejoin="round" stroke-width="0.85" />
+      <path d="M-6.88 -57.66L55.04 -26.70L7.74 -3.05" fill="none" stroke="#22D3EE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+    </g>
+    <g opacity="1">
+      <polygon points="43.86,-39.99 5.16,-20.64 5.16,-8.64 43.86,-27.99" fill="url(#edge)" stroke="#BC8CFF" stroke-linejoin="round" stroke-width="0.7" />
+      <polygon points="5.16,-20.64 -43.00,-44.72 -43.00,-32.72 5.16,-8.64" fill="url(#side)" stroke="#BC8CFF" stroke-linejoin="round" stroke-width="0.7" />
+      <polygon points="-4.30,-64.07 43.86,-39.99 5.16,-20.64 -43.00,-44.72" fill="url(#alloy)" stroke="#BC8CFF" stroke-linejoin="round" stroke-width="0.85" />
+      <path d="M-4.30 -64.07L43.86 -39.99L5.16 -20.64" fill="none" stroke="#BC8CFF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+    </g>
+    <g opacity="1">
+      <polygon points="31.82,-47.71 0.00,-31.80 0.00,-25.80 31.82,-41.71" fill="url(#edge)" stroke="#22D3EE" stroke-linejoin="round" stroke-width="0.7" />
+      <polygon points="0.00,-31.80 -34.40,-49.00 -34.40,-43.00 0.00,-25.80" fill="url(#side)" stroke="#22D3EE" stroke-linejoin="round" stroke-width="0.7" />
+      <polygon points="-2.58,-64.91 31.82,-47.71 0.00,-31.80 -34.40,-49.00" fill="url(#glass)" stroke="#22D3EE" stroke-linejoin="round" stroke-width="0.85" />
+      <path d="M-2.58 -64.91L31.82 -47.71L0.00 -31.80" fill="none" stroke="#22D3EE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+    </g>
+    <g opacity="1">
+      <polygon points="-26.66,-53.81 -40.42,-46.93 -40.42,-36.93 -26.66,-43.81" fill="url(#edge)" stroke="#22D3EE" stroke-linejoin="round" stroke-width="0.7" />
+      <polygon points="-40.42,-46.93 -51.60,-52.52 -51.60,-42.52 -40.42,-36.93" fill="url(#side)" stroke="#22D3EE" stroke-linejoin="round" stroke-width="0.7" />
+      <polygon points="-37.84,-59.40 -26.66,-53.81 -40.42,-46.93 -51.60,-52.52" fill="url(#alloy)" stroke="#22D3EE" stroke-linejoin="round" stroke-width="0.85" />
+      <path d="M-37.84 -59.40L-26.66 -53.81L-40.42 -46.93" fill="none" stroke="#22D3EE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+    </g>
+    <g opacity="1">
+      <polygon points="-13.76,-47.36 -27.52,-40.48 -27.52,-30.48 -13.76,-37.36" fill="url(#edge)" stroke="#BC8CFF" stroke-linejoin="round" stroke-width="0.7" />
+      <polygon points="-27.52,-40.48 -38.70,-46.07 -38.70,-36.07 -27.52,-30.48" fill="url(#side)" stroke="#BC8CFF" stroke-linejoin="round" stroke-width="0.7" />
+      <polygon points="-24.94,-52.95 -13.76,-47.36 -27.52,-40.48 -38.70,-46.07" fill="url(#alloy)" stroke="#BC8CFF" stroke-linejoin="round" stroke-width="0.85" />
+      <path d="M-24.94 -52.95L-13.76 -47.36L-27.52 -40.48" fill="none" stroke="#BC8CFF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+    </g>
+    <g opacity="1">
+      <polygon points="62.78,-9.09 49.02,-2.21 49.02,7.79 62.78,0.91" fill="url(#edge)" stroke="#56D364" stroke-linejoin="round" stroke-width="0.7" />
+      <polygon points="49.02,-2.21 37.84,-7.80 37.84,2.20 49.02,7.79" fill="url(#side)" stroke="#56D364" stroke-linejoin="round" stroke-width="0.7" />
+      <polygon points="51.60,-14.68 62.78,-9.09 49.02,-2.21 37.84,-7.80" fill="url(#alloy)" stroke="#56D364" stroke-linejoin="round" stroke-width="0.85" />
+      <path d="M51.60 -14.68L62.78 -9.09L49.02 -2.21" fill="none" stroke="#56D364" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+    </g>
+    <g opacity="1">
+      <polygon points="75.68,-2.64 61.92,4.24 61.92,14.24 75.68,7.36" fill="url(#edge)" stroke="#58A6FF" stroke-linejoin="round" stroke-width="0.7" />
+      <polygon points="61.92,4.24 50.74,-1.35 50.74,8.65 61.92,14.24" fill="url(#side)" stroke="#58A6FF" stroke-linejoin="round" stroke-width="0.7" />
+      <polygon points="64.50,-8.23 75.68,-2.64 61.92,4.24 50.74,-1.35" fill="url(#alloy)" stroke="#58A6FF" stroke-linejoin="round" stroke-width="0.85" />
+      <path d="M64.50 -8.23L75.68 -2.64L61.92 4.24" fill="none" stroke="#58A6FF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+    </g>
+  </g>
+  <path d="M40 173H108l42-21h65m130 0h69l39 21h57M143 110h45l37 29m119 0 36-29h49" fill="none" stroke="#22D3EE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.36" />
+  <path d="M40 173H108l42-21h65m130 0h69l39 21h57M143 110h45l37 29m119 0 36-29h49" fill="none" stroke="#22D3EE" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" class="signal" opacity="0.8" />
+  <g class="float" style="--delay:0.0s">
+    <rect x="31" y="138" width="88" height="21" rx="4" fill="#161B22" stroke="#BC8CFF" />
+    <text x="75" y="152" font-size="9.9" fill="#BC8CFF" font-weight="760" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">AI / ML</text>
+  </g>
+  <g class="float" style="--delay:0.5s">
+    <rect x="424" y="138" width="88" height="21" rx="4" fill="#161B22" stroke="#58A6FF" />
+    <text x="468" y="152" font-size="9.9" fill="#58A6FF" font-weight="760" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">FULL-STACK</text>
+  </g>
+  <g class="float" style="--delay:1.0s">
+    <rect x="82" y="77" width="88" height="21" rx="4" fill="#161B22" stroke="#22D3EE" />
+    <text x="126" y="91" font-size="9.9" fill="#22D3EE" font-weight="760" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">XR / AR</text>
+  </g>
+  <g class="float" style="--delay:1.5s">
+    <rect x="382" y="77" width="88" height="21" rx="4" fill="#161B22" stroke="#56D364" />
+    <text x="426" y="91" font-size="9.9" fill="#56D364" font-weight="760" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">RESEARCH</text>
+  </g>
+  <rect x="245" y="111" width="70" height="57" rx="7" fill="#0F141B" stroke="#22D3EE" stroke-width="1.5" />
+  <text x="280" y="145" font-size="30" fill="#F0F6FC" font-weight="850" font-family="system-ui, Helvetica, sans-serif" text-anchor="middle">10</text>
+  <text x="280" y="158" font-size="7.8" fill="#22D3EE" font-weight="790" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">PROJECTS</text>
+</svg>

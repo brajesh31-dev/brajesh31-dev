@@ -1,0 +1,151 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="352" viewBox="0 0 620 352" role="img" aria-labelledby="title description">
+  <title id="title">Arexa Website technical view</title>
+  <desc id="description">Arexa Website. Conceptual illustration of the documented project components.</desc>
+  <defs>
+    <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#22D3EE" />
+      <stop offset="0.55" stop-color="#58A6FF" />
+      <stop offset="1" stop-color="#BC8CFF" />
+    </linearGradient>
+    <linearGradient id="face" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#0F141B" />
+      <stop offset="1" stop-color="#161B22" />
+    </linearGradient>
+    <radialGradient id="radial">
+      <stop offset="0" stop-color="#58A6FF" />
+      <stop offset="1" stop-color="#0F141B" />
+    </radialGradient>
+    <linearGradient id="ascii" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#22D3EE" />
+      <stop offset="0.52" stop-color="#58A6FF" />
+      <stop offset="1" stop-color="#56D364" />
+    </linearGradient>
+    <linearGradient id="alloy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#30363D" />
+      <stop offset="0.42" stop-color="#0F141B" />
+      <stop offset="1" stop-color="#161B22" />
+    </linearGradient>
+    <linearGradient id="side" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0" stop-color="#F0883E" stop-opacity=".52" />
+      <stop offset="0.85" stop-color="#0F141B" />
+      <stop offset="1" stop-color="#30363D" />
+    </linearGradient>
+    <linearGradient id="glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#F0883E" stop-opacity=".62" />
+      <stop offset="0.33" stop-color="#161B22" />
+      <stop offset="1" stop-color="#F0883E" />
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#F0883E" />
+      <stop offset="1" stop-color="#F0883E" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="deck" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0" stop-color="#30363D" />
+      <stop offset="1" stop-color="#0F141B" />
+    </linearGradient>
+    <style>
+@keyframes spin {to{transform:rotate(360deg)}}
+@keyframes breathe {0%,100%{opacity:.48}50%{opacity:1}}
+@keyframes scan {0%{transform:translateY(0);opacity:0}10%,90%{opacity:.8}100%{transform:translateY(var(--travel));opacity:0}}
+@keyframes sweep {0%{transform:translateX(0);opacity:0}12%,88%{opacity:.62}100%{transform:translateX(var(--travel));opacity:0}}
+@keyframes signal {to{stroke-dashoffset:-68}}
+@keyframes reveal {0%{opacity:.32}35%,100%{opacity:1}}
+@keyframes grow {from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.rotate{transform-box:fill-box;transform-origin:center;animation:spin var(--speed,18s) linear infinite}
+.reverse{animation-direction:reverse}
+.glow{animation:breathe var(--speed,4s) ease-in-out infinite;animation-delay:var(--delay,0s)}
+.scan{animation:scan var(--speed,6s) ease-in-out infinite}
+.sweep{animation:sweep var(--speed,9s) linear infinite}
+.signal{stroke-dasharray:5 12;animation:signal var(--speed,1.6s) linear infinite}
+.reveal{animation:reveal 4.8s ease both;animation-delay:var(--delay,0s)}
+.progress{transform-box:fill-box;transform-origin:left;animation:grow var(--duration) linear infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.scan,.sweep,.progress{display:none}}
+
+@keyframes drift {0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes scan-beam{0%,100%{transform:translateY(-16px);opacity:.25}50%{transform:translateY(27px);opacity:1}}
+@keyframes lens{0%,100%{opacity:.3}50%{opacity:1}}
+.float{animation:drift 6.4s ease-in-out infinite}
+.scanner{animation:scan-beam 5s ease-in-out infinite}
+.lens{animation:lens 5s ease-in-out infinite;animation-delay:var(--delay,0s)}
+@media(prefers-reduced-motion:reduce){.float,.scanner,.lens{animation:none}}
+</style>
+  </defs>
+  <rect x="1" y="1" width="618" height="350" rx="15" fill="url(#face)" stroke="url(#edge)" stroke-width="1.4" />
+  <path d="M12 41v259M36 41v259M60 41v259M84 41v259M108 41v259M132 41v259M156 41v259M180 41v259M204 41v259M228 41v259M252 41v259M276 41v259M300 41v259M324 41v259M348 41v259M372 41v259M396 41v259M420 41v259M444 41v259M468 41v259M492 41v259M516 41v259M540 41v259M564 41v259M588 41v259M12 41h596M12 65h596M12 89h596M12 113h596M12 137h596M12 161h596M12 185h596M12 209h596M12 233h596M12 257h596M12 281h596" fill="none" stroke="#30363D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.28" />
+  <text x="19" y="28" font-size="13" fill="#F0883E" font-weight="760" font-family="ui-monospace, Consolas, monospace">TECHNICAL VIEW / 06</text>
+  <text x="601" y="28" font-size="10" fill="#8B949E" font-weight="650" font-family="ui-monospace, Consolas, monospace" text-anchor="end">XR / WEB EXPERIENCE</text>
+  <g transform="translate(310 238) scale(2.05)">
+    <ellipse cx="2" cy="27" rx="94" ry="22" fill="#0F141B" opacity="0.55" />
+    <ellipse cx="0" cy="14" rx="106" ry="37" fill="url(#halo)" opacity="0.36" />
+    <g opacity="1">
+      <polygon points="96.32,1.02 12.04,43.16 12.04,52.16 96.32,10.02" fill="url(#edge)" stroke="#F0883E" stroke-linejoin="round" stroke-width="0.7" />
+      <polygon points="12.04,43.16 -96.32,-11.02 -96.32,-2.02 12.04,52.16" fill="url(#side)" stroke="#F0883E" stroke-linejoin="round" stroke-width="0.7" />
+      <polygon points="-12.04,-53.16 96.32,1.02 12.04,43.16 -96.32,-11.02" fill="url(#alloy)" stroke="#F0883E" stroke-linejoin="round" stroke-width="0.85" />
+      <path d="M-12.04 -53.16L96.32 1.02L12.04 43.16" fill="none" stroke="#F0883E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+    </g>
+    <g opacity="0.86">
+      <polygon points="82.56,-5.98 12.04,29.28 12.04,36.28 82.56,1.02" fill="url(#edge)" stroke="#F0883E" stroke-linejoin="round" stroke-width="0.7" />
+      <polygon points="12.04,29.28 -82.56,-18.02 -82.56,-11.02 12.04,36.28" fill="url(#side)" stroke="#F0883E" stroke-linejoin="round" stroke-width="0.7" />
+      <polygon points="-12.04,-53.28 82.56,-5.98 12.04,29.28 -82.56,-18.02" fill="url(#glass)" stroke="#F0883E" stroke-linejoin="round" stroke-width="0.85" />
+      <path d="M-12.04 -53.28L82.56 -5.98L12.04 29.28" fill="none" stroke="#F0883E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+    </g>
+    <path d="M-10.32 -51.96L79.12 -7.24" fill="none" stroke="#F0883E" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M0.00 -46.80L-68.80 -12.40" fill="none" stroke="#F0883E" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M-18.92 -47.66L70.52 -2.94" fill="none" stroke="#F0883E" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M8.60 -42.50L-60.20 -8.10" fill="none" stroke="#F0883E" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M-27.52 -43.36L61.92 1.36" fill="none" stroke="#F0883E" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M17.20 -38.20L-51.60 -3.80" fill="none" stroke="#F0883E" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M-36.12 -39.06L53.32 5.66" fill="none" stroke="#F0883E" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M25.80 -33.90L-43.00 0.50" fill="none" stroke="#F0883E" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M-44.72 -34.76L44.72 9.96" fill="none" stroke="#F0883E" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M34.40 -29.60L-34.40 4.80" fill="none" stroke="#F0883E" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M-53.32 -30.46L36.12 14.26" fill="none" stroke="#F0883E" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M43.00 -25.30L-25.80 9.10" fill="none" stroke="#F0883E" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M-61.92 -26.16L27.52 18.56" fill="none" stroke="#F0883E" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M51.60 -21.00L-17.20 13.40" fill="none" stroke="#F0883E" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M-70.52 -21.86L18.92 22.86" fill="none" stroke="#F0883E" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M60.20 -16.70L-8.60 17.70" fill="none" stroke="#F0883E" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M-79.12 -17.56L10.32 27.16" fill="none" stroke="#F0883E" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M68.80 -12.40L0.00 22.00" fill="none" stroke="#F0883E" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+    <path d="M-13.76 -46.54L58.48 -10.42L6.02 15.81" fill="none" stroke="#F0883E" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" opacity="0.36" />
+    <path d="M-13.76 -46.54L58.48 -10.42L6.02 15.81" fill="none" stroke="#F0883E" stroke-width="1.5499999999999998" stroke-linecap="round" stroke-linejoin="round" class="signal" opacity="0.8" />
+    <circle cx="-11.18" cy="-48.69" r="1.8" fill="#F0883E" stroke="none" />
+    <circle cx="69.66" cy="-8.27" r="1.8" fill="#F0883E" stroke="none" />
+    <circle cx="9.459999999999999" cy="21.83" r="1.8" fill="#F0883E" stroke="none" />
+    <circle cx="-71.38" cy="-18.59" r="1.8" fill="#F0883E" stroke="none" />
+    <g transform="translate(-57 -100)">
+      <polygon points="4.00,0.00 118.00,-4.00 118.00,65.00 114.00,69.00 0.00,69.00 0.00,3.00" fill="url(#side)" stroke="#F0883E" stroke-linejoin="round" stroke-width="1" />
+      <rect x="0" y="0" width="114" height="69" rx="3" fill="#0F141B" stroke="#F0883E" />
+      <rect x="2" y="2" width="110" height="10" rx="2" fill="url(#glass)" stroke="none" opacity="0.64" />
+      <text x="6" y="10" font-size="6.4" fill="#F0F6FC" font-weight="760" font-family="ui-monospace, Consolas, monospace">AREXA</text>
+      <path d="M7 21h60.4" fill="none" stroke="#F0883E" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" opacity="0.73" />
+      <path d="M7 28h50.7" fill="none" stroke="#F0883E" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" opacity="0.73" />
+      <path d="M7 35h41.0" fill="none" stroke="#F0883E" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" opacity="0.73" />
+      <path d="M7 42h60.4" fill="none" stroke="#F0883E" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" opacity="0.73" />
+      <rect x="95" y="59" width="2.5" height="4" rx="0" fill="#F0883E" stroke="none" />
+      <rect x="99" y="57" width="2.5" height="6" rx="0" fill="#F0883E" stroke="none" />
+      <rect x="103" y="55" width="2.5" height="8" rx="0" fill="#F0883E" stroke="none" />
+      <g class="rotate" style="--speed:24s">
+        <ellipse cx="80" cy="35" rx="17" ry="8" transform="rotate(-30 80 35)" fill="none" stroke="#F0883E" opacity="0.85" />
+        <ellipse cx="80" cy="35" rx="17" ry="8" transform="rotate(35 80 35)" fill="none" stroke="#F0883E" opacity="0.85" />
+      </g>
+      <circle cx="80" cy="35" r="3.5" fill="#F0883E" stroke="none" />
+    </g>
+    <polygon points="-57.00,-30.00 57.00,-30.00 70.00,-11.00 -64.00,-11.00" fill="url(#alloy)" stroke="#F0883E" stroke-linejoin="round" />
+    <path d="M-48 -27h96" fill="none" stroke="#F0883E" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+    <path d="M-49 -23h98" fill="none" stroke="#F0883E" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+    <path d="M-50 -19h100" fill="none" stroke="#F0883E" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+    <path d="M-51 -15h102" fill="none" stroke="#F0883E" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  </g>
+  <path d="M21 302H599" fill="none" stroke="#30363D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="15" y="315" width="184" height="22" rx="4" fill="#161B22" stroke="#F0883E" stroke-opacity="0.55" />
+  <circle cx="26" cy="326" r="2" fill="#F0883E" stroke="none" class="glow" />
+  <text x="107" y="330" font-size="9.8" fill="#F0F6FC" font-weight="650" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">Services and work</text>
+  <rect x="217" y="315" width="184" height="22" rx="4" fill="#161B22" stroke="#F0883E" stroke-opacity="0.55" />
+  <circle cx="228" cy="326" r="2" fill="#F0883E" stroke="none" class="glow" />
+  <text x="309" y="330" font-size="9.8" fill="#F0F6FC" font-weight="650" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">React routes</text>
+  <rect x="419" y="315" width="184" height="22" rx="4" fill="#161B22" stroke="#F0883E" stroke-opacity="0.55" />
+  <circle cx="430" cy="326" r="2" fill="#F0883E" stroke="none" class="glow" />
+  <text x="511" y="330" font-size="9.8" fill="#F0F6FC" font-weight="650" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">AR video carousel</text>
+</svg>

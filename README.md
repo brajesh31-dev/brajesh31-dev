@@ -150,6 +150,123 @@
 <p align="center">   <img     src="https://user-images.githubusercontent.com/85225156/171937799-8fc9e255-9889-4642-9c92-6df85fb86e82.gif"     width="100%"     height="2"     alt="Divider"   /> </p>
 
 
+<!-- PROFILE-SYSTEM:FLAGSHIP-PROJECTS-E06:START -->
+
+<a name="flagship-projects"></a>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/header/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/header/light/visual.svg"><img src="./profile-system/generated/flagship-projects/header/dark/visual.svg" width="51%" alt="Flagship Projects"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/engineering-core/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/engineering-core/light/visual.svg"><img src="./profile-system/generated/flagship-projects/engineering-core/dark/visual.svg" width="48%" alt="Layered engineering processor. 10 flagship projects."></picture></h2>
+
+A selection of projects that represent the systems I build across AI, full-stack engineering, automation, and product development.
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/category-strip/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/category-strip/light/visual.svg"><img src="./profile-system/generated/flagship-projects/category-strip/dark/visual.svg" width="100%" alt="AI / ML, Full-Stack, XR / AR and Research"></picture></p>
+
+### Engineering Exhibition
+
+<p align="center"><a href="#flagship-bharat-xr-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/bharat-xr-platform/exhibition/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/bharat-xr-platform/exhibition/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/bharat-xr-platform/exhibition/dark/visual.svg" width="156" alt="Bharat XR Platform exhibit. Open its project entry."></picture></a><a href="#flagship-agrotech-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/agrotech-ai/exhibition/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/agrotech-ai/exhibition/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/agrotech-ai/exhibition/dark/visual.svg" width="156" alt="AgroTech AI exhibit. Open its project entry."></picture></a><a href="#flagship-glaucoma-detection"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/glaucoma-detection/exhibition/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/glaucoma-detection/exhibition/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/glaucoma-detection/exhibition/dark/visual.svg" width="156" alt="Glaucoma Detection using Deep Learning &amp; NSGA-II exhibit. Open its project entry."></picture></a><a href="#flagship-multi-agent-observability"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/multi-agent-observability/exhibition/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/multi-agent-observability/exhibition/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/multi-agent-observability/exhibition/dark/visual.svg" width="156" alt="Multi-Agent Observability with OpenTelemetry exhibit. Open its project entry."></picture></a><a href="#flagship-influencer-sponsor-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/influencer-sponsor-platform/exhibition/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/influencer-sponsor-platform/exhibition/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/influencer-sponsor-platform/exhibition/dark/visual.svg" width="156" alt="Influencer Sponsor Coordination Platform exhibit. Open its project entry."></picture></a></p>
+
+<p align="center"><a href="#flagship-arexa-website"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/arexa-website/exhibition/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/arexa-website/exhibition/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/arexa-website/exhibition/dark/visual.svg" width="156" alt="Arexa Website exhibit. Open its project entry."></picture></a><a href="#flagship-bharatxr-ambassador-portal"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/bharatxr-ambassador-portal/exhibition/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/bharatxr-ambassador-portal/exhibition/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/bharatxr-ambassador-portal/exhibition/dark/visual.svg" width="156" alt="BharatXR Ambassador Portal exhibit. Open its project entry."></picture></a><a href="#flagship-ar-core-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/ar-core-studio/exhibition/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/ar-core-studio/exhibition/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/ar-core-studio/exhibition/dark/visual.svg" width="156" alt="AR Core Studio exhibit. Open its project entry."></picture></a><a href="#flagship-self-healing-ids"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/self-healing-ids/exhibition/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/self-healing-ids/exhibition/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/self-healing-ids/exhibition/dark/visual.svg" width="156" alt="Self-Healing Intrusion Detection System exhibit. Open its project entry."></picture></a><a href="#flagship-speech-emotion-detection"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/speech-emotion-detection/exhibition/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/speech-emotion-detection/exhibition/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/speech-emotion-detection/exhibition/dark/visual.svg" width="156" alt="Speech Emotion Detection exhibit. Open its project entry."></picture></a></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/decorations/transition/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/decorations/transition/light/visual.svg"><img src="./profile-system/generated/flagship-projects/decorations/transition/dark/visual.svg" width="100%" alt=""></picture></p>
+
+### Engineering Project Atlas
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/project-atlas/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/project-atlas/light/visual.svg"><img src="./profile-system/generated/flagship-projects/project-atlas/dark/visual.svg" width="100%" alt="Curated collection, projects 01 through 10."></picture></p>
+
+<blockquote>
+<a name="flagship-bharat-xr-platform"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/bharat-xr-platform/marker/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/bharat-xr-platform/marker/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/bharat-xr-platform/marker/dark/visual.svg" width="34" alt="01"></picture> <a href="https://bharatxr.co/">Bharat XR Platform</a></h3>
+<p><sub>XR / SPATIAL COMPUTING</sub></p>
+<p><a href="https://bharatxr.co/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/bharat-xr-platform/technical-view/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/bharat-xr-platform/technical-view/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/bharat-xr-platform/technical-view/dark/visual.svg" width="330" align="right" alt="Bharat XR Platform. Conceptual technical illustration. Open project."></picture></a>Contributed to its XR web and platform ecosystem, alongside community initiatives.</p>
+<p><code>XR</code> <code>AR/VR</code> <code>Web platforms</code></p>
+<p>Spatial computing · Community programs · Platform initiatives</p>
+<p><a href="https://bharatxr.co/">Explore Project ↗</a></p>
+<br clear="all">
+<hr>
+<a name="flagship-agrotech-ai"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/agrotech-ai/marker/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/agrotech-ai/marker/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/agrotech-ai/marker/dark/visual.svg" width="34" alt="02"></picture> <a href="./profile-system/documentation/seo/projects/agrotech-ai.md">AgroTech AI</a></h3>
+<p><sub>AI / AGRICULTURE</sub></p>
+<p><a href="./profile-system/documentation/seo/projects/agrotech-ai.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/agrotech-ai/technical-view/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/agrotech-ai/technical-view/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/agrotech-ai/technical-view/dark/visual.svg" width="330" align="right" alt="AgroTech AI. Conceptual technical illustration. Open project."></picture></a>Multi-service agriculture platform combining disease and crop APIs with an AI assistant, quiz app, and frontend.</p>
+<p><code>React</code> <code>Vite</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Gemini API</code> <code>Docker</code></p>
+<p>Disease prediction · Crop rotation · Map experiences · OAuth · Docker Compose</p>
+<p><a href="./profile-system/documentation/seo/projects/agrotech-ai.md">Explore Project ↗</a></p>
+<br clear="all">
+<hr>
+<a name="flagship-glaucoma-detection"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/glaucoma-detection/marker/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/glaucoma-detection/marker/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/glaucoma-detection/marker/dark/visual.svg" width="34" alt="03"></picture> <a href="./profile-system/documentation/seo/projects/glaucoma-detection.md">Glaucoma Detection using Deep Learning &amp; NSGA-II</a></h3>
+<p><sub>MEDICAL AI / RESEARCH</sub></p>
+<p><a href="./profile-system/documentation/seo/projects/glaucoma-detection.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/glaucoma-detection/technical-view/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/glaucoma-detection/technical-view/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/glaucoma-detection/technical-view/dark/visual.svg" width="330" align="right" alt="Glaucoma Detection using Deep Learning &amp; NSGA-II. Conceptual technical illustration. Open project."></picture></a>Retinal-image training and inference pipeline with CNN and transfer-learning support, NSGA-II hyperparameter search, and Grad-CAM++ visualizations.</p>
+<p><code>Python</code> <code>PyTorch</code> <code>TorchVision</code> <code>scikit-learn</code> <code>DEAP</code> <code>Flask</code></p>
+<p>Fundus image classification · 5-fold cross-validation · NSGA-II search · Grad-CAM++</p>
+<p><a href="./profile-system/documentation/seo/projects/glaucoma-detection.md">Explore Project ↗</a></p>
+<br clear="all">
+<hr>
+<a name="flagship-multi-agent-observability"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/multi-agent-observability/marker/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/multi-agent-observability/marker/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/multi-agent-observability/marker/dark/visual.svg" width="34" alt="04"></picture> <a href="./profile-system/documentation/seo/projects/multi-agent-observability.md">Multi-Agent Observability with OpenTelemetry</a></h3>
+<p><sub>AGENTIC AI / OBSERVABILITY</sub></p>
+<p><a href="./profile-system/documentation/seo/projects/multi-agent-observability.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/multi-agent-observability/technical-view/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/multi-agent-observability/technical-view/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/multi-agent-observability/technical-view/dark/visual.svg" width="330" align="right" alt="Multi-Agent Observability with OpenTelemetry. Conceptual technical illustration. Open project."></picture></a>LangGraph multi-agent reference system instrumented to trace routing decisions, tool calls, latency, token usage, and failures.</p>
+<p><code>Python</code> <code>LangGraph</code> <code>OpenTelemetry</code> <code>OTLP</code></p>
+<p>Agent-level traces · Custom metrics · Loop guardrails · Error attribution</p>
+<p><a href="./profile-system/documentation/seo/projects/multi-agent-observability.md">Explore Project ↗</a></p>
+<br clear="all">
+<hr>
+<a name="flagship-influencer-sponsor-platform"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/influencer-sponsor-platform/marker/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/influencer-sponsor-platform/marker/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/influencer-sponsor-platform/marker/dark/visual.svg" width="34" alt="05"></picture> <a href="./profile-system/documentation/seo/projects/influencer-sponsor-platform.md">Influencer Sponsor Coordination Platform</a></h3>
+<p><sub>CAMPAIGN MANAGEMENT / FULL-STACK</sub></p>
+<p><a href="./profile-system/documentation/seo/projects/influencer-sponsor-platform.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/influencer-sponsor-platform/technical-view/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/influencer-sponsor-platform/technical-view/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/influencer-sponsor-platform/technical-view/dark/visual.svg" width="330" align="right" alt="Influencer Sponsor Coordination Platform. Conceptual technical illustration. Open project."></picture></a>Campaign app connecting sponsor and influencer accounts through dashboards, REST APIs, and scheduled ad-request checks.</p>
+<p><code>Python</code> <code>Flask</code> <code>Flask-RESTful</code> <code>Flask-SQLAlchemy</code> <code>SQLite</code> <code>APScheduler</code></p>
+<p>Sponsor and influencer roles · Campaign workflows · Ad-request APIs · Scheduled checks</p>
+<p><a href="./profile-system/documentation/seo/projects/influencer-sponsor-platform.md">Explore Project ↗</a></p>
+<br clear="all">
+<hr>
+<a name="flagship-arexa-website"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/arexa-website/marker/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/arexa-website/marker/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/arexa-website/marker/dark/visual.svg" width="34" alt="06"></picture> <a href="https://arexa.co/">Arexa Website</a></h3>
+<p><sub>XR / WEB EXPERIENCE</sub></p>
+<p><a href="https://arexa.co/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/arexa-website/technical-view/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/arexa-website/technical-view/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/arexa-website/technical-view/dark/visual.svg" width="330" align="right" alt="Arexa Website. Conceptual technical illustration. Open project."></picture></a>Built the Arexa XR studio website as a multi-page React application for its services, work, industries, case studies, and contact flows.</p>
+<p><code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Tailwind CSS</code> <code>Framer Motion</code></p>
+<p>Animated route transitions · Responsive AR video carousel · Case-study and services routes · Page metadata and VideoObject schema</p>
+<p><a href="https://arexa.co/">Explore Project ↗</a></p>
+<br clear="all">
+<hr>
+<a name="flagship-bharatxr-ambassador-portal"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/bharatxr-ambassador-portal/marker/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/bharatxr-ambassador-portal/marker/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/bharatxr-ambassador-portal/marker/dark/visual.svg" width="34" alt="07"></picture> <a href="https://ambassador.bharatxr.co/">BharatXR Ambassador Portal</a></h3>
+<p><sub>FULL-STACK / COMMUNITY PLATFORM</sub></p>
+<p><a href="https://ambassador.bharatxr.co/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/bharatxr-ambassador-portal/technical-view/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/bharatxr-ambassador-portal/technical-view/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/bharatxr-ambassador-portal/technical-view/dark/visual.svg" width="330" align="right" alt="BharatXR Ambassador Portal. Conceptual technical illustration. Open project."></picture></a>Built a full-stack ambassador platform with student and admin dashboards for onboarding, tasks, chapters, events, and community operations.</p>
+<p><code>React</code> <code>TypeScript</code> <code>PHP</code> <code>MySQL</code> <code>PDO</code> <code>REST APIs</code></p>
+<p>PHP session authentication · Task and proof submissions · Admin review and analytics · Chapter, event, and finance workflows</p>
+<p><a href="https://ambassador.bharatxr.co/">Explore Project ↗</a></p>
+<br clear="all">
+<hr>
+<a name="flagship-ar-core-studio"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/ar-core-studio/marker/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/ar-core-studio/marker/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/ar-core-studio/marker/dark/visual.svg" width="34" alt="08"></picture> <a href="./profile-system/documentation/seo/projects/ar-core-studio.md">AR Core Studio</a></h3>
+<p><sub>AUGMENTED REALITY</sub></p>
+<p><a href="./profile-system/documentation/seo/projects/ar-core-studio.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/ar-core-studio/technical-view/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/ar-core-studio/technical-view/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/ar-core-studio/technical-view/dark/visual.svg" width="330" align="right" alt="AR Core Studio. Conceptual technical illustration. Open project."></picture></a>Built a browser-based AR viewer and admin portal for grouping Snap lenses and serving shareable AR experiences.</p>
+<p><code>React</code> <code>TypeScript</code> <code>Snap Camera Kit</code> <code>PHP</code> <code>MySQL</code> <code>Push2Web</code></p>
+<p>Camera Kit lens carousel · Snap login and camera permissions · Group and lens management · Image/video capture with chunked uploads</p>
+<p><a href="./profile-system/documentation/seo/projects/ar-core-studio.md">Explore Project ↗</a></p>
+<br clear="all">
+<hr>
+<a name="flagship-self-healing-ids"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/self-healing-ids/marker/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/self-healing-ids/marker/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/self-healing-ids/marker/dark/visual.svg" width="34" alt="09"></picture> <a href="./profile-system/documentation/seo/projects/self-healing-ids.md">Self-Healing Intrusion Detection System</a></h3>
+<p><sub>AI / CYBERSECURITY</sub></p>
+<p><a href="./profile-system/documentation/seo/projects/self-healing-ids.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/self-healing-ids/technical-view/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/self-healing-ids/technical-view/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/self-healing-ids/technical-view/dark/visual.svg" width="330" align="right" alt="Self-Healing Intrusion Detection System. Conceptual technical illustration. Open project."></picture></a>Built a Streamlit IDS prototype that runs bundled demo flows through XGBoost detection and decision-tree playbook selection, then visualizes simulated response actions.</p>
+<p><code>Python</code> <code>Streamlit</code> <code>XGBoost</code> <code>scikit-learn</code> <code>pandas</code> <code>joblib</code></p>
+<p>XGBoost threat classification · Decision-tree playbook selection · Single-flow and 50-packet simulations · Session audit log and threat chart</p>
+<p><a href="./profile-system/documentation/seo/projects/self-healing-ids.md">Explore Project ↗</a></p>
+<br clear="all">
+<hr>
+<a name="flagship-speech-emotion-detection"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/speech-emotion-detection/marker/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/speech-emotion-detection/marker/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/speech-emotion-detection/marker/dark/visual.svg" width="34" alt="10"></picture> <a href="./profile-system/documentation/seo/projects/speech-emotion-detection.md">Speech Emotion Detection</a></h3>
+<p><sub>DEEP LEARNING / AUDIO AI</sub></p>
+<p><a href="./profile-system/documentation/seo/projects/speech-emotion-detection.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/projects/speech-emotion-detection/technical-view/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/projects/speech-emotion-detection/technical-view/light/visual.svg"><img src="./profile-system/generated/flagship-projects/projects/speech-emotion-detection/technical-view/dark/visual.svg" width="330" align="right" alt="Speech Emotion Detection. Conceptual technical illustration. Open project."></picture></a>Built a Flask inference app that processes uploaded or recorded speech with 40-coefficient MFCC features and returns a label with model confidence.</p>
+<p><code>Python</code> <code>Flask</code> <code>TensorFlow/Keras</code> <code>Librosa</code> <code>NumPy</code> <code>joblib</code></p>
+<p>Browser recording and audio uploads · MFCC preprocessing · Fixed-length pad/truncate pipeline · Saved-model inference with label decoding</p>
+<p><a href="./profile-system/documentation/seo/projects/speech-emotion-detection.md">Explore Project ↗</a></p>
+<br clear="all">
+</blockquote>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/flagship-projects/decorations/closing-divider/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/flagship-projects/decorations/closing-divider/light/visual.svg"><img src="./profile-system/generated/flagship-projects/decorations/closing-divider/dark/visual.svg" width="100%" alt=""></picture></p>
+
+<!-- PROFILE-SYSTEM:FLAGSHIP-PROJECTS-E06:END -->
+
 <!-- PROFILE-SYSTEM:ABOUT-E04:START -->
 
 ## 👨🏻‍💻 About Me
@@ -336,34 +453,6 @@ My developer identity is a connected system: full-stack engineering, AI/ML, deve
 </table>
 
 <p><em>The map uses verified themes from this profile and repositories. It intentionally avoids invented dates, years of experience, or performance scores.</em></p>
-
-## 🏗️ Flagship Projects
-
-*A selection of projects that represent the systems I build across AI, full-stack engineering, automation, and product development.*
-
-Project repository links now use **brajesh31-dev**. Repositories are being restored to this account.
-
-| Project | What I Built | Key Technologies | Highlights |
-|---|---|---|---|
-| **[Bharat XR Platform](https://bharatxr.co/)** | Contributed to its XR web and platform ecosystem, alongside community initiatives. | XR · AR/VR · Web platforms | Spatial computing · Community programs · Platform initiatives |
-| **[AgroTech AI](https://github.com/brajesh31-dev/Agro_tech_AI)** | Multi-service agriculture platform combining disease and crop APIs with an AI assistant, quiz app, and frontend. | React · Vite · Node.js · Express · MongoDB · Gemini API · Docker | Disease prediction · Crop rotation · Map experiences · OAuth · Docker Compose |
-| **[Glaucoma Detection using Deep Learning & NSGA-II](https://github.com/brajesh31-dev/Glaucoma-Detection-NSGA)** | Retinal-image training and inference pipeline with CNN and transfer-learning support, NSGA-II hyperparameter search, and Grad-CAM++ visualizations. | Python · PyTorch · TorchVision · scikit-learn · DEAP · Flask | Fundus image classification · 5-fold cross-validation · NSGA-II search · Grad-CAM++ |
-| **[Multi-Agent Observability with OpenTelemetry](https://github.com/brajesh31-dev/multi-agent-observability-opentelemetry)** | LangGraph multi-agent reference system instrumented to trace routing decisions, tool calls, latency, token usage, and failures. | Python · LangGraph · OpenTelemetry · OTLP | Agent-level traces · Custom metrics · Loop guardrails · Error attribution |
-| **[Influencer Sponsor Coordination Platform](https://github.com/brajesh31-dev/Influencer-Sponsor-Coordination-Platform)** | Campaign app connecting sponsor and influencer accounts through dashboards, REST APIs, and scheduled ad-request checks. | Python · Flask · Flask-RESTful · Flask-SQLAlchemy · SQLite · APScheduler | Sponsor and influencer roles · Campaign workflows · Ad-request APIs · Scheduled checks |
-| **[Arexa Website](https://arexa.co/)** | Built the Arexa XR studio website as a multi-page React application for its services, work, industries, case studies, and contact flows. | React · TypeScript · Vite · Tailwind CSS · Framer Motion | Animated route transitions · Responsive AR video carousel · Case-study and services routes · Page metadata and VideoObject schema |
-| **[BharatXR Ambassador Portal](https://ambassador.bharatxr.co/)** | Built a full-stack ambassador platform with student and admin dashboards for onboarding, tasks, chapters, events, and community operations. | React · TypeScript · PHP · MySQL · PDO · REST APIs | PHP session authentication · Task and proof submissions · Admin review and analytics · Chapter, event, and finance workflows |
-| **[AR Core Studio](https://github.com/brajesh31-dev/ar-core-studio)** | Built a browser-based AR viewer and admin portal for grouping Snap lenses and serving shareable AR experiences. | React · TypeScript · Snap Camera Kit · PHP · MySQL · Push2Web | Camera Kit lens carousel · Snap login and camera permissions · Group and lens management · Image/video capture with chunked uploads |
-| **[Self-Healing Intrusion Detection System](https://github.com/brajesh31-dev/self-healing-ids-main)** | Built a Streamlit IDS prototype that runs bundled demo flows through XGBoost detection and decision-tree playbook selection, then visualizes simulated response actions. | Python · Streamlit · XGBoost · scikit-learn · pandas · joblib | XGBoost threat classification · Decision-tree playbook selection · Single-flow and 50-packet simulations · Session audit log and threat chart |
-| **[Speech Emotion Detection](https://github.com/brajesh31-dev/emotion-detector)** | Built a Flask inference app that processes uploaded or recorded speech with 40-coefficient MFCC features and returns a label with model confidence. | Python · Flask · TensorFlow/Keras · Librosa · NumPy · joblib | Browser recording and audio uploads · MFCC preprocessing · Fixed-length pad/truncate pipeline · Saved-model inference with label decoding |
-
-<p align="center">
-  <img
-    src="https://user-images.githubusercontent.com/85225156/171937799-8fc9e255-9889-4642-9c92-6df85fb86e82.gif"
-    width="100%"
-    height="2"
-    alt="Divider"
-  />
-</p>
 
 ## ⏱️ Coding Activity
 

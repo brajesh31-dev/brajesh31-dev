@@ -1,0 +1,72 @@
+{
+  "bharat-xr-platform": {
+    "website": {
+      "url": "https://bharatxr.co/",
+      "valid": true,
+      "status": "verified"
+    }
+  },
+  "agrotech-ai": {
+    "repository": {
+      "url": "https://github.com/brajesh31-dev/Agro_tech_AI",
+      "valid": false,
+      "status": "not_public"
+    }
+  },
+  "glaucoma-detection": {
+    "repository": {
+      "url": "https://github.com/brajesh31-dev/Glaucoma-Detection-NSGA",
+      "valid": false,
+      "status": "not_public"
+    }
+  },
+  "multi-agent-observability": {
+    "repository": {
+      "url": "https://github.com/brajesh31-dev/multi-agent-observability-opentelemetry",
+      "valid": false,
+      "status": "not_public"
+    }
+  },
+  "influencer-sponsor-platform": {
+    "repository": {
+      "url": "https://github.com/brajesh31-dev/Influencer-Sponsor-Coordination-Platform",
+      "valid": false,
+      "status": "not_public"
+    }
+  },
+  "arexa-website": {
+    "website": {
+      "url": "https://arexa.co/",
+      "valid": true,
+      "status": "verified"
+    }
+  },
+  "bharatxr-ambassador-portal": {
+    "website": {
+      "url": "https://ambassador.bharatxr.co/",
+      "valid": true,
+      "status": "verified"
+    }
+  },
+  "ar-core-studio": {
+    "repository": {
+      "url": "https://github.com/brajesh31-dev/ar-core-studio",
+      "valid": false,
+      "status": "not_public"
+    }
+  },
+  "self-healing-ids": {
+    "repository": {
+      "url": "https://github.com/brajesh31-dev/self-healing-ids-main",
+      "valid": false,
+      "status": "not_public"
+    }
+  },
+  "speech-emotion-detection": {
+    "repository": {
+      "url": "https://github.com/brajesh31-dev/emotion-detector",
+      "valid": false,
+      "status": "not_public"
+    }
+  }
+}

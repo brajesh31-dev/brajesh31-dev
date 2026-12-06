@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44" role="img" aria-labelledby="title description">
+  <title id="title">Project 02</title>
+  <desc id="description">Atlas project number 02.</desc>
+  <path d="M22 0v44" fill="none" stroke="#C5CDD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="22" cy="22" r="18" fill="#EAF0F5" stroke="#196B37" stroke-width="1.7" />
+  <text x="22" y="27" font-size="14" fill="#196B37" font-weight="790" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">02</text>
+</svg>

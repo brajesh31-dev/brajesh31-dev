@@ -1,0 +1,294 @@
+{
+  "version": 1,
+  "owner": "Brajesh Kumar",
+  "github": "https://github.com/brajesh31-dev",
+  "portfolio": "https://brajesh31.com",
+  "introduction": "A selection of projects that represent the systems I build across AI, full-stack engineering, automation, and product development.",
+  "projects": [
+    {
+      "id": "bharat-xr-platform",
+      "order": 1,
+      "name": "Bharat XR Platform",
+      "category": "XR / Spatial Computing",
+      "description": "Contributed to its XR web and platform ecosystem, alongside community initiatives.",
+      "technologies": [
+        "XR",
+        "AR/VR",
+        "Web platforms"
+      ],
+      "highlights": [
+        "Spatial computing",
+        "Community programs",
+        "Platform initiatives"
+      ],
+      "contribution": "Documented contributor to the XR web and platform ecosystem and community initiatives.",
+      "seoTitle": "Bharat XR Platform · Brajesh Kumar",
+      "seoDescription": "Contributed to its XR web and platform ecosystem, alongside community initiatives.",
+      "documentation": "documentation/seo/projects/bharat-xr-platform.md",
+      "destination": "https://bharatxr.co/",
+      "destinationType": "website",
+      "atlas": "https://github.com/brajesh31-dev#flagship-bharat-xr-platform",
+      "artwork": "https://github.com/brajesh31-dev/brajesh31-dev/raw/main/profile-system/generated/flagship-projects/projects/bharat-xr-platform/technical-view/dark/visual.svg"
+    },
+    {
+      "id": "agrotech-ai",
+      "order": 2,
+      "name": "AgroTech AI",
+      "category": "AI / Agriculture",
+      "description": "Multi-service agriculture platform combining disease and crop APIs with an AI assistant, quiz app, and frontend.",
+      "technologies": [
+        "React",
+        "Vite",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Gemini API",
+        "Docker"
+      ],
+      "highlights": [
+        "Disease prediction",
+        "Crop rotation",
+        "Map experiences",
+        "OAuth",
+        "Docker Compose"
+      ],
+      "contribution": "The project is included in Brajesh Kumar’s curated portfolio; the description identifies the system’s components rather than an ownership or deployment claim.",
+      "seoTitle": "AgroTech AI · Brajesh Kumar",
+      "seoDescription": "Multi-service agriculture platform combining disease and crop APIs with an AI assistant, quiz app, and frontend.",
+      "documentation": "documentation/seo/projects/agrotech-ai.md",
+      "destination": "https://github.com/brajesh31-dev/brajesh31-dev/blob/main/profile-system/documentation/seo/projects/agrotech-ai.md",
+      "destinationType": "documentation",
+      "atlas": "https://github.com/brajesh31-dev#flagship-agrotech-ai",
+      "artwork": "https://github.com/brajesh31-dev/brajesh31-dev/raw/main/profile-system/generated/flagship-projects/projects/agrotech-ai/technical-view/dark/visual.svg"
+    },
+    {
+      "id": "glaucoma-detection",
+      "order": 3,
+      "name": "Glaucoma Detection using Deep Learning & NSGA-II",
+      "category": "Medical AI / Research",
+      "description": "Retinal-image training and inference pipeline with CNN and transfer-learning support, NSGA-II hyperparameter search, and Grad-CAM++ visualizations.",
+      "technologies": [
+        "Python",
+        "PyTorch",
+        "TorchVision",
+        "scikit-learn",
+        "DEAP",
+        "Flask"
+      ],
+      "highlights": [
+        "Fundus image classification",
+        "5-fold cross-validation",
+        "NSGA-II search",
+        "Grad-CAM++"
+      ],
+      "contribution": "Brajesh Kumar showcases this research pipeline; no clinical validation or diagnostic-performance claim is made.",
+      "seoTitle": "Glaucoma Detection using Deep Learning & NSGA-II · Brajesh Kumar",
+      "seoDescription": "Retinal-image training and inference pipeline with CNN and transfer-learning support, NSGA-II hyperparameter search, and Grad-CAM++ visualizations.",
+      "documentation": "documentation/seo/projects/glaucoma-detection.md",
+      "destination": "https://github.com/brajesh31-dev/brajesh31-dev/blob/main/profile-system/documentation/seo/projects/glaucoma-detection.md",
+      "destinationType": "documentation",
+      "atlas": "https://github.com/brajesh31-dev#flagship-glaucoma-detection",
+      "artwork": "https://github.com/brajesh31-dev/brajesh31-dev/raw/main/profile-system/generated/flagship-projects/projects/glaucoma-detection/technical-view/dark/visual.svg"
+    },
+    {
+      "id": "multi-agent-observability",
+      "order": 4,
+      "name": "Multi-Agent Observability with OpenTelemetry",
+      "category": "Agentic AI / Observability",
+      "description": "LangGraph multi-agent reference system instrumented to trace routing decisions, tool calls, latency, token usage, and failures.",
+      "technologies": [
+        "Python",
+        "LangGraph",
+        "OpenTelemetry",
+        "OTLP"
+      ],
+      "highlights": [
+        "Agent-level traces",
+        "Custom metrics",
+        "Loop guardrails",
+        "Error attribution"
+      ],
+      "contribution": "Brajesh Kumar showcases this instrumented multi-agent reference implementation.",
+      "seoTitle": "Multi-Agent Observability with OpenTelemetry · Brajesh Kumar",
+      "seoDescription": "LangGraph multi-agent reference system instrumented to trace routing decisions, tool calls, latency, token usage, and failures.",
+      "documentation": "documentation/seo/projects/multi-agent-observability.md",
+      "destination": "https://github.com/brajesh31-dev/brajesh31-dev/blob/main/profile-system/documentation/seo/projects/multi-agent-observability.md",
+      "destinationType": "documentation",
+      "atlas": "https://github.com/brajesh31-dev#flagship-multi-agent-observability",
+      "artwork": "https://github.com/brajesh31-dev/brajesh31-dev/raw/main/profile-system/generated/flagship-projects/projects/multi-agent-observability/technical-view/dark/visual.svg"
+    },
+    {
+      "id": "influencer-sponsor-platform",
+      "order": 5,
+      "name": "Influencer Sponsor Coordination Platform",
+      "category": "Campaign Management / Full-Stack",
+      "description": "Campaign app connecting sponsor and influencer accounts through dashboards, REST APIs, and scheduled ad-request checks.",
+      "technologies": [
+        "Python",
+        "Flask",
+        "Flask-RESTful",
+        "Flask-SQLAlchemy",
+        "SQLite",
+        "APScheduler"
+      ],
+      "highlights": [
+        "Sponsor and influencer roles",
+        "Campaign workflows",
+        "Ad-request APIs",
+        "Scheduled checks"
+      ],
+      "contribution": "Brajesh Kumar showcases the campaign application and its coordination workflow.",
+      "seoTitle": "Influencer Sponsor Coordination Platform · Brajesh Kumar",
+      "seoDescription": "Campaign app connecting sponsor and influencer accounts through dashboards, REST APIs, and scheduled ad-request checks.",
+      "documentation": "documentation/seo/projects/influencer-sponsor-platform.md",
+      "destination": "https://github.com/brajesh31-dev/brajesh31-dev/blob/main/profile-system/documentation/seo/projects/influencer-sponsor-platform.md",
+      "destinationType": "documentation",
+      "atlas": "https://github.com/brajesh31-dev#flagship-influencer-sponsor-platform",
+      "artwork": "https://github.com/brajesh31-dev/brajesh31-dev/raw/main/profile-system/generated/flagship-projects/projects/influencer-sponsor-platform/technical-view/dark/visual.svg"
+    },
+    {
+      "id": "arexa-website",
+      "order": 6,
+      "name": "Arexa Website",
+      "category": "XR / Web Experience",
+      "description": "Built the Arexa XR studio website as a multi-page React application for its services, work, industries, case studies, and contact flows.",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "Framer Motion"
+      ],
+      "highlights": [
+        "Animated route transitions",
+        "Responsive AR video carousel",
+        "Case-study and services routes",
+        "Page metadata and VideoObject schema"
+      ],
+      "contribution": "Brajesh Kumar built the multi-page XR studio website.",
+      "seoTitle": "Arexa Website · Brajesh Kumar",
+      "seoDescription": "Built the Arexa XR studio website as a multi-page React application for its services, work, industries, case studies, and contact flows.",
+      "documentation": "documentation/seo/projects/arexa-website.md",
+      "destination": "https://arexa.co/",
+      "destinationType": "website",
+      "atlas": "https://github.com/brajesh31-dev#flagship-arexa-website",
+      "artwork": "https://github.com/brajesh31-dev/brajesh31-dev/raw/main/profile-system/generated/flagship-projects/projects/arexa-website/technical-view/dark/visual.svg"
+    },
+    {
+      "id": "bharatxr-ambassador-portal",
+      "order": 7,
+      "name": "BharatXR Ambassador Portal",
+      "category": "Full-Stack / Community Platform",
+      "description": "Built a full-stack ambassador platform with student and admin dashboards for onboarding, tasks, chapters, events, and community operations.",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "PHP",
+        "MySQL",
+        "PDO",
+        "REST APIs"
+      ],
+      "highlights": [
+        "PHP session authentication",
+        "Task and proof submissions",
+        "Admin review and analytics",
+        "Chapter, event, and finance workflows"
+      ],
+      "contribution": "Brajesh Kumar built the student and administrator ambassador platform.",
+      "seoTitle": "BharatXR Ambassador Portal · Brajesh Kumar",
+      "seoDescription": "Built a full-stack ambassador platform with student and admin dashboards for onboarding, tasks, chapters, events, and community operations.",
+      "documentation": "documentation/seo/projects/bharatxr-ambassador-portal.md",
+      "destination": "https://ambassador.bharatxr.co/",
+      "destinationType": "website",
+      "atlas": "https://github.com/brajesh31-dev#flagship-bharatxr-ambassador-portal",
+      "artwork": "https://github.com/brajesh31-dev/brajesh31-dev/raw/main/profile-system/generated/flagship-projects/projects/bharatxr-ambassador-portal/technical-view/dark/visual.svg"
+    },
+    {
+      "id": "ar-core-studio",
+      "order": 8,
+      "name": "AR Core Studio",
+      "category": "Augmented Reality",
+      "description": "Built a browser-based AR viewer and admin portal for grouping Snap lenses and serving shareable AR experiences.",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Snap Camera Kit",
+        "PHP",
+        "MySQL",
+        "Push2Web"
+      ],
+      "highlights": [
+        "Camera Kit lens carousel",
+        "Snap login and camera permissions",
+        "Group and lens management",
+        "Image/video capture with chunked uploads"
+      ],
+      "contribution": "Brajesh Kumar built the browser-based AR viewer and administration portal.",
+      "seoTitle": "AR Core Studio · Brajesh Kumar",
+      "seoDescription": "Built a browser-based AR viewer and admin portal for grouping Snap lenses and serving shareable AR experiences.",
+      "documentation": "documentation/seo/projects/ar-core-studio.md",
+      "destination": "https://github.com/brajesh31-dev/brajesh31-dev/blob/main/profile-system/documentation/seo/projects/ar-core-studio.md",
+      "destinationType": "documentation",
+      "atlas": "https://github.com/brajesh31-dev#flagship-ar-core-studio",
+      "artwork": "https://github.com/brajesh31-dev/brajesh31-dev/raw/main/profile-system/generated/flagship-projects/projects/ar-core-studio/technical-view/dark/visual.svg"
+    },
+    {
+      "id": "self-healing-ids",
+      "order": 9,
+      "name": "Self-Healing Intrusion Detection System",
+      "category": "AI / Cybersecurity",
+      "description": "Built a Streamlit IDS prototype that runs bundled demo flows through XGBoost detection and decision-tree playbook selection, then visualizes simulated response actions.",
+      "technologies": [
+        "Python",
+        "Streamlit",
+        "XGBoost",
+        "scikit-learn",
+        "pandas",
+        "joblib"
+      ],
+      "highlights": [
+        "XGBoost threat classification",
+        "Decision-tree playbook selection",
+        "Single-flow and 50-packet simulations",
+        "Session audit log and threat chart"
+      ],
+      "contribution": "Brajesh Kumar built the prototype. Response actions are simulations.",
+      "seoTitle": "Self-Healing Intrusion Detection System · Brajesh Kumar",
+      "seoDescription": "Built a Streamlit IDS prototype that runs bundled demo flows through XGBoost detection and decision-tree playbook selection, then visualizes simulated response actions.",
+      "documentation": "documentation/seo/projects/self-healing-ids.md",
+      "destination": "https://github.com/brajesh31-dev/brajesh31-dev/blob/main/profile-system/documentation/seo/projects/self-healing-ids.md",
+      "destinationType": "documentation",
+      "atlas": "https://github.com/brajesh31-dev#flagship-self-healing-ids",
+      "artwork": "https://github.com/brajesh31-dev/brajesh31-dev/raw/main/profile-system/generated/flagship-projects/projects/self-healing-ids/technical-view/dark/visual.svg"
+    },
+    {
+      "id": "speech-emotion-detection",
+      "order": 10,
+      "name": "Speech Emotion Detection",
+      "category": "Deep Learning / Audio AI",
+      "description": "Built a Flask inference app that processes uploaded or recorded speech with 40-coefficient MFCC features and returns a label with model confidence.",
+      "technologies": [
+        "Python",
+        "Flask",
+        "TensorFlow/Keras",
+        "Librosa",
+        "NumPy",
+        "joblib"
+      ],
+      "highlights": [
+        "Browser recording and audio uploads",
+        "MFCC preprocessing",
+        "Fixed-length pad/truncate pipeline",
+        "Saved-model inference with label decoding"
+      ],
+      "contribution": "Brajesh Kumar built the Flask inference application.",
+      "seoTitle": "Speech Emotion Detection · Brajesh Kumar",
+      "seoDescription": "Built a Flask inference app that processes uploaded or recorded speech with 40-coefficient MFCC features and returns a label with model confidence.",
+      "documentation": "documentation/seo/projects/speech-emotion-detection.md",
+      "destination": "https://github.com/brajesh31-dev/brajesh31-dev/blob/main/profile-system/documentation/seo/projects/speech-emotion-detection.md",
+      "destinationType": "documentation",
+      "atlas": "https://github.com/brajesh31-dev#flagship-speech-emotion-detection",
+      "artwork": "https://github.com/brajesh31-dev/brajesh31-dev/raw/main/profile-system/generated/flagship-projects/projects/speech-emotion-detection/technical-view/dark/visual.svg"
+    }
+  ]
+}
