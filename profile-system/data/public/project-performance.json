@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "title": "Project metrics",
+  "developer": "Brajesh Kumar",
+  "github": "brajesh31-dev",
+  "metrics": [
+    {
+      "metricId": "detection-accuracy",
+      "label": "Detection accuracy",
+      "value": null,
+      "displayValue": "No data",
+      "unit": "count",
+      "source": "Project benchmarks",
+      "scope": "XGBoost · UNSW-NB15 (proposed benchmark)",
+      "measurementPeriod": null,
+      "lastSuccessfulAt": null,
+      "lastAttemptedAt": null,
+      "verificationStatus": "pending",
+      "status": "unavailable",
+      "evidenceUrl": null,
+      "samples": []
+    },
+    {
+      "metricId": "response-performance",
+      "label": "Response target",
+      "value": null,
+      "displayValue": "No data",
+      "unit": "count",
+      "source": "Project benchmarks",
+      "scope": "Automated security simulation",
+      "measurementPeriod": null,
+      "lastSuccessfulAt": null,
+      "lastAttemptedAt": null,
+      "verificationStatus": "pending",
+      "status": "unavailable",
+      "evidenceUrl": null,
+      "samples": []
+    },
+    {
+      "metricId": "traffic-classes",
+      "label": "Traffic classes",
+      "value": 10,
+      "displayValue": "10",
+      "unit": "classes",
+      "source": "UNSW-NB15 dataset documentation",
+      "scope": "Dataset only · Normal + 9 attack families",
+      "measurementPeriod": null,
+      "lastSuccessfulAt": null,
+      "lastAttemptedAt": null,
+      "verificationStatus": "dataset-verified",
+      "status": "dataset_reference",
+      "evidenceUrl": "https://research.unsw.edu.au/projects/unsw-nb15-dataset",
+      "samples": [
+        1,
+        9
+      ]
+    },
+    {
+      "metricId": "security-tiers",
+      "label": "Security tiers",
+      "value": null,
+      "displayValue": "No data",
+      "unit": "count",
+      "source": "Project benchmarks",
+      "scope": "Autonomous response framework",
+      "measurementPeriod": null,
+      "lastSuccessfulAt": null,
+      "lastAttemptedAt": null,
+      "verificationStatus": "pending",
+      "status": "unavailable",
+      "evidenceUrl": null,
+      "samples": []
+    }
+  ],
+  "visualStatus": "Dataset reference",
+  "project": "Autonomous Self-Healing Network Security Framework"
+}
