@@ -144,6 +144,10 @@ def github_rest(identity, config, token, today, fetch=request):
         "createdAt": date.fromisoformat(user["created_at"][:10]).isoformat(),
         "recent": recent[:3],
         "latestCreated": created[:10],
+        "releaseRepositories": sorted(
+            repo["name"] for repo in owned if not repo["archived"] and not repo["disabled"]
+            and re.fullmatch(r"[A-Za-z0-9_.-]+", repo["name"])
+        ),
         "languages": [{"name": name, "repositories": languages[name]}
                       for name in sorted(languages, key=lambda name: (-languages[name], name.casefold()))],
         "avatarUrl": user.get("avatar_url"),
