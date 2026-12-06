@@ -200,6 +200,12 @@ def contribution_detail(result, weeks, start, today):
     if len(daily) != extent or sum(daily.values()) != result["total"]:
         raise SourceError("incomplete_contribution_calendar")
     result["activeDays"] = sum(count > 0 for count in daily.values())
+    monday = start + timedelta(days=(-start.weekday()) % 7)
+    result["calendarWeeks"] = [
+        {"from": str(first), "to": str(first + timedelta(days=6)),
+         "count": sum(daily[first + timedelta(days=day)] for day in range(7))}
+        for first in (monday + timedelta(days=offset) for offset in range(0, (today-monday).days-5, 7))
+    ]
     if extent >= 364:
         first = today - timedelta(days=363)
         result.update(weeklyFrom=str(first), weeklyTo=str(today), weekly=[
