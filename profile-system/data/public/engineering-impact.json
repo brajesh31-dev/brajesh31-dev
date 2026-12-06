@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "title": "Engineering Impact",
+  "developer": "Brajesh Kumar",
+  "github": "brajesh31-dev",
+  "metrics": [
+    {
+      "metricId": "award-distribution",
+      "label": "Hackathon awards",
+      "value": 6,
+      "displayValue": "6",
+      "unit": "count",
+      "source": "Achievement records",
+      "scope": "Wins · Runner-ups · Third: 3 / 2 / 1",
+      "measurementPeriod": null,
+      "lastSuccessfulAt": null,
+      "lastAttemptedAt": null,
+      "verificationStatus": "developer-supplied",
+      "status": "developer_supplied",
+      "evidenceUrl": null,
+      "samples": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "metricId": "event-distribution",
+      "label": "Hackathons",
+      "value": 8,
+      "displayValue": "8",
+      "unit": "count",
+      "source": "Achievement records",
+      "scope": "Awards & participation · 6 / 2",
+      "measurementPeriod": null,
+      "lastSuccessfulAt": null,
+      "lastAttemptedAt": null,
+      "verificationStatus": "developer-supplied",
+      "status": "developer_supplied",
+      "evidenceUrl": null,
+      "samples": [
+        6,
+        2
+      ]
+    },
+    {
+      "metricId": "package-activity",
+      "label": "npm packages",
+      "value": 1,
+      "displayValue": "1",
+      "unit": "count",
+      "source": "npm Registry",
+      "scope": "Published libraries",
+      "measurementPeriod": null,
+      "lastSuccessfulAt": "2026-12-06T17:00:38+00:00",
+      "lastAttemptedAt": "2026-12-06T17:00:38+00:00",
+      "verificationStatus": "verified",
+      "status": "current",
+      "evidenceUrl": "https://registry.npmjs.org/vfx-ui-anime/latest",
+      "samples": [
+        1
+      ]
+    },
+    {
+      "metricId": "download-trend",
+      "label": "npm downloads",
+      "value": 410,
+      "displayValue": "410",
+      "unit": "count",
+      "source": "npm Downloads",
+      "scope": "Package adoption · 30 days through 2026-12-05",
+      "measurementPeriod": {
+        "from": "2026-11-06",
+        "through": "2026-12-05"
+      },
+      "lastSuccessfulAt": "2026-12-06T17:00:38+00:00",
+      "lastAttemptedAt": "2026-12-06T17:00:38+00:00",
+      "verificationStatus": "verified",
+      "status": "current",
+      "evidenceUrl": "https://api.npmjs.org/downloads/point/last-month/vfx-ui-anime",
+      "samples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        315,
+        19,
+        11,
+        10,
+        3,
+        1,
+        1,
+        6,
+        5,
+        5,
+        1,
+        12,
+        7,
+        2,
+        5,
+        7
+      ]
+    }
+  ],
+  "visualStatus": "Profile metrics"
+}
