@@ -64,6 +64,17 @@ if __name__ == "__main__":
         print("Verified Coding Activity migration and all unrelated README bytes")
     else:
         sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+        from generators.sections.github_insights import readme as e10
+        if e10.START in current or e10.END in current:
+            current = e10.outside_block(current)
+            if e10.START in reference or e10.END in reference:
+                reference = e10.outside_block(reference)
+            else:
+                reference = e10.remove_legacy(reference)
+            if e10.remove_legacy(current) != current:
+                raise SystemExit("Legacy GitHub statistics reappeared")
+        elif e10.START in reference or e10.END in reference:
+            raise SystemExit("E10 controlled block disappeared")
         from generators.sections.language_analytics import readme as e09
         if e09.START in current or e09.END in current:
             # Strip the new managed block, then compare exactly the authorized initial cleanup.
