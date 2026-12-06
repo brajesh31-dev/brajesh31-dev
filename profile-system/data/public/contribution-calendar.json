@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "developer": "Brajesh Kumar",
+  "github": "brajesh31-dev",
+  "scope": "Trailing 365 UTC dates for totals; latest 364 dates for 52 seven-day bins",
+  "total": 1587,
+  "from": "2025-12-07",
+  "to": "2026-12-06"
+}
