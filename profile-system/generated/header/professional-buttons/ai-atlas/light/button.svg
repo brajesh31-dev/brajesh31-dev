@@ -10,7 +10,7 @@
     <path d="M12 2 22 12 12 22 2 12ZM15 9l-2 5-4 1 2-5Z" fill="none" stroke="#6941A5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
   </g>
   <g font-family="system-ui, sans-serif">
-    <text x="34" y="25" fill="#6941A5" font-size="12" font-weight="750" letter-spacing="0.5">AI ATLAS</text>
-    <text x="130" y="25" fill="#1F2328" font-size="13" font-weight="650">brajesh31-dev</text>
+    <text x="34" y="25" fill="#1F2328" font-size="12" font-weight="750" letter-spacing="0.5">AI ATLAS</text>
+    <text x="130" y="25" fill="#6941A5" font-size="13" font-weight="650">brajesh31-dev</text>
   </g>
 </svg>
