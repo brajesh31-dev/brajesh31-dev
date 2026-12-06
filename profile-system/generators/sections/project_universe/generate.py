@@ -16,7 +16,7 @@ from generators.analytics.project_universe import collect, selections
 from generators.core.svg.builder import load_config, write_asset
 from generators.components.portraits.avatar import refresh
 from generators.sections.project_universe import constellation, galaxy, launch, map, metro, solar
-from generators.sections.project_universe.canvas import Canvas, TITLES
+from generators.sections.project_universe.canvas import Canvas, TITLES, reference_design
 from header_readme import link, picture
 from validation.checks.validate_svg import validate_svg
 
@@ -104,7 +104,7 @@ def documentation(snapshot, data):
              "Newness follows repository creation time. Language totals sum GitHub language bytes across eligible repositories.", ""]
     refreshed = snapshot.get("lastSuccessfulRefresh", snapshot["generatedAt"])
     status = "Retained after a failed refresh." if snapshot.get("cached") else "Complete public snapshot."
-    lines.extend((f'Last successful GitHub refresh {refreshed}. {status}',
+    lines.extend((f'Published snapshot verified {refreshed}. {status} An unchanged check leaves the published timestamp intact.',
                   "The graphics respect reduced-motion preferences. The links and repository details below are available independently of the animations.", "",
                   "[Interactive profile on GitHub](https://github.com/brajesh31-dev) · "
                   "[Portfolio](https://brajesh31.com/) · "
@@ -129,10 +129,22 @@ def documentation(snapshot, data):
 
 
 def divider(c):
-    route = "M18 25H417L442 13H558L583 25H982"
-    c.path(route, c.blue, 2, 'opacity=".55"')
-    c.signal(route, c.blue, 9)
-    c.signal(route, c.blue, 9, -4.5)
+    c.path("M15 15H504 M536 15H1025",c.blue,1,'opacity=".4"')
+    c.path("M520 6L529 15L520 24L511 15Z",c.blue)
+    c.signal("M15 15H504",c.blue,3)
+    c.signal("M1025 15H536",c.blue,3)
+
+
+def render_assets(snapshot, data, avatar, icons):
+    heights = dict(reference_design()["heights"],solar=solar.height(data),metro=metro.height(data))
+    for theme in ("dark","light"):
+        for key,module in COMPONENTS.items():
+            canvas=Canvas(key,theme,avatar,heights[key],icons)
+            if module:
+                module.draw(canvas,snapshot,data)
+            else:
+                divider(canvas)
+            yield theme,key,canvas.width,canvas.height,canvas.image(descriptions(key,data) or "Animated section divider")
 
 
 def generate(live=False):
@@ -158,44 +170,36 @@ def generate(live=False):
         portrait = refresh(snapshot["avatarUrl"], portrait)
     avatar = portrait.get("image", "")
     icons = load_config(SYSTEM / "resources/icons/platforms/about-languages.json")
-    heights = {"constellation": 405, "launch": 360 + 236 * ((max(len(data["launch"]), 1)-1)//6),
-               "galaxy": 440, "solar": solar.height(data),
-               "metro": metro.height(data), "map": 535, "divider": 50}
     original = (ROOT / "README.md").read_bytes()
     output = {ROOT / "README.md": replace(original, readme(data)),
               SYSTEM / DOC: documentation(snapshot, data)}
     manifest_path = SYSTEM / "ASSET_MANIFEST.json"
     manifest = load_config(manifest_path)
-    entries = [a for a in manifest["assets"] if not a["path"].startswith(FOLDER + "/")]
+    original_entries=manifest["assets"]
+    section_at=next((i for i,a in enumerate(original_entries) if a["path"].startswith(FOLDER+"/")),len(original_entries))
+    other_entries=[a for a in original_entries if not a["path"].startswith(FOLDER+"/")]
+    entries=[]
     artwork_digest = hashlib.sha256()
     with TemporaryDirectory() as tmp:
         candidate = Path(tmp) / "visual.svg"
-        for theme in ("dark", "light"):
-            theme_path = f"config/themes/{theme}.json"
-            palette = load_config(SYSTEM / theme_path)["professional_status"]
-            for key, module in COMPONENTS.items():
-                canvas = Canvas(key, theme, palette, avatar, heights[key], icons)
-                if module:
-                    module.draw(canvas, snapshot, data)
-                else:
-                    divider(canvas)
-                content = canvas.image(descriptions(key, data) or "Animated section divider")
-                candidate.write_bytes(content)
-                validate_svg(candidate)
-                if len(content) > 140_000:
-                    raise ValueError(f"E07 asset exceeds size budget: {key}")
-                path = f"{FOLDER}/{key}/{theme}/visual.svg"
-                output[SYSTEM / path] = content
-                artwork_digest.update(path.encode())
-                artwork_digest.update(content)
-                entries.append({"id": f"project-universe-{key}-{theme}", "name": TITLES[key], "path": path, "theme": theme,
-                                "enhancement": "E07", "subsection": f"project-universe-{key}",
-                                "generator": "generators/sections/project_universe/generate.py",
-                                "configuration": [CONFIG, theme_path, "config/layout/project-universe/linguist-colors.json"], "format": "svg",
-                                "dimensions": {"width": 1000, "height": heights[key]},
-                                "animation": ["CSS"], "accessibility": ["title", "description", "reduced-motion"],
-                                "external_runtime_dependencies": [], "status": "implemented"})
-    manifest["assets"] = entries
+        for theme,key,width,height,content in render_assets(snapshot,data,avatar,icons):
+            candidate.write_bytes(content)
+            validate_svg(candidate)
+            if len(content) > 140_000:
+                raise ValueError(f"E07 asset exceeds size budget: {key}")
+            path = f"{FOLDER}/{key}/{theme}/visual.svg"
+            output[SYSTEM / path] = content
+            artwork_digest.update(path.encode())
+            artwork_digest.update(content)
+            entries.append({"id": f"project-universe-{key}-{theme}", "name": TITLES[key], "path": path, "theme": theme,
+                            "enhancement": "E07", "subsection": f"project-universe-{key}",
+                            "generator": "generators/sections/project_universe/generate.py",
+                            "configuration": [CONFIG, "config/layout/project-universe/design.json",
+                                              "config/layout/project-universe/linguist-colors.json"], "format": "svg",
+                            "dimensions": {"width": width, "height": height},
+                            "animation": ["CSS"], "accessibility": ["title", "description", "reduced-motion"],
+                            "external_runtime_dependencies": [], "status": "implemented"})
+    manifest["assets"] = other_entries[:section_at]+entries+other_entries[section_at:]
     output[manifest_path] = encode(manifest)
     snapshot["artworkSha256"] = artwork_digest.hexdigest()
     output[snapshot_path] = encode(snapshot)
