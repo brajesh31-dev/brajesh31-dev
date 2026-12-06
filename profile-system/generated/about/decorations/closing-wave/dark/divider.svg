@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="32" viewBox="0 0 840 32" role="img" aria-labelledby="title description">
+  <title id="title">Engineering divider</title>
+  <desc id="description">Decorative animated signal.</desc>
+  <defs>
+    <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#22D3EE" />
+      <stop offset="0.55" stop-color="#58A6FF" />
+      <stop offset="1" stop-color="#BC8CFF" />
+    </linearGradient>
+    <linearGradient id="face" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#0F141B" />
+      <stop offset="1" stop-color="#161B22" />
+    </linearGradient>
+    <radialGradient id="radial">
+      <stop offset="0" stop-color="#58A6FF" />
+      <stop offset="1" stop-color="#0F141B" />
+    </radialGradient>
+    <linearGradient id="ascii" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#22D3EE" />
+      <stop offset="0.52" stop-color="#58A6FF" />
+      <stop offset="1" stop-color="#56D364" />
+    </linearGradient>
+    <style>.pulse{animation:sweep 5.2s linear infinite}
+@keyframes spin {to{transform:rotate(360deg)}}
+@keyframes breathe {0%,100%{opacity:.48}50%{opacity:1}}
+@keyframes scan {0%{transform:translateY(0);opacity:0}10%,90%{opacity:.8}100%{transform:translateY(var(--travel));opacity:0}}
+@keyframes sweep {0%{transform:translateX(0);opacity:0}12%,88%{opacity:.62}100%{transform:translateX(var(--travel));opacity:0}}
+@keyframes signal {to{stroke-dashoffset:-68}}
+@keyframes reveal {0%{opacity:.32}35%,100%{opacity:1}}
+@keyframes grow {from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.rotate{transform-box:fill-box;transform-origin:center;animation:spin var(--speed,18s) linear infinite}
+.reverse{animation-direction:reverse}
+.glow{animation:breathe var(--speed,4s) ease-in-out infinite;animation-delay:var(--delay,0s)}
+.scan{animation:scan var(--speed,6s) ease-in-out infinite}
+.sweep{animation:sweep var(--speed,9s) linear infinite}
+.signal{stroke-dasharray:5 12;animation:signal var(--speed,1.6s) linear infinite}
+.reveal{animation:reveal 4.8s ease both;animation-delay:var(--delay,0s)}
+.progress{transform-box:fill-box;transform-origin:left;animation:grow var(--duration) linear infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.scan,.sweep,.progress{display:none}}
+</style>
+  </defs>
+  <path d="M3 16H350l8-3h22l8 7 10-14 12 20 14-13 10 4h404" fill="none" stroke="url(#edge)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="358" cy="16" r="2.6" fill="#22D3EE" stroke="none" class="glow" />
+  <circle cx="420" cy="16" r="2.6" fill="#22D3EE" stroke="none" class="glow" />
+  <circle cx="488" cy="16" r="2.6" fill="#22D3EE" stroke="none" class="glow" />
+  <path d="M-30 16H-10" fill="none" stroke="#22D3EE" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" class="sweep" style="--travel:875px;--speed:5.2s" />
+</svg>
