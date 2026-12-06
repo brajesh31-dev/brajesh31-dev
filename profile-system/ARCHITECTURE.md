@@ -23,3 +23,5 @@ Register each generated asset in [the manifest](ASSET_MANIFEST.json). Paths are 
 Use lowercase kebab case for section and visual directories. Store theme variants under separate theme directories with the same filename. Build each future section in its relevant directories as the need arises. See the [complete blueprint](documentation/architecture/folder-structure.md).
 
 Enhancement 04 shares the E03 REST and GraphQL snapshots. The About generator adds a validated current-avatar cache, starter and carousel animations, native picture anchors, and public Markdown and JSON equivalents. The same refresh workflow publishes both guarded README ranges. See the [About Me architecture and commands](documentation/sections/about/README.md).
+
+Enhancement 05 reads the shared repository snapshot. Its independent public-evidence adapter checks GitHub releases and completed workflow results. The Engineering generator verifies the byte-identical original HTML and asset hashes before rendering its guarded block, themed SVGs, and public equivalents. The existing refresh publishes all three guarded sections. [Engineering profile](documentation/engineering/README.md)
