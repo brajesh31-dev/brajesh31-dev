@@ -2,7 +2,11 @@
 
 Enhancement 03 is the native Markdown and HTML block between the two E03 markers in the root README. The profile heading, four introduction lines, all metrics and panel descriptions, repository links and freshness details remain text. The independent picture assets provide nine dual-segment buttons, 13 metric icons, 12 individual charts, four animated dividers and one typing animation. Each has dark and light versions. The developer has one active GitHub identity, `brajesh31-dev`.
 
-## Design
+## Current graphical correction
+
+The final E03 presentation uses complete independent SVG cards and dashboards with descriptive alt text and public structured equivalents. The native-table design documented below records the initial implementation. For current generation and layouts, see the [generator guide](E03-generation.md) and [visual specification](../../design-system/enhancement-03/VISUAL_SPECIFICATION.md).
+
+## Initial design
 
 Buttons use separate platform and identity surfaces, 40 px intrinsic height, an accent baseline and a native link for each button. Portfolio and AI Atlas use generic globe and compass symbols. The other platform marks are from the pinned Simple Icons distribution. The design uses GitHub's native table borders and palette for metric and dashboard surfaces. Native HTML sanitization limits custom card backgrounds, corner rounding and colored text. Color and motion are carried in the independent graphics, while tabular values remain selectable and accessible. The three dashboards have four native panels each.
 
