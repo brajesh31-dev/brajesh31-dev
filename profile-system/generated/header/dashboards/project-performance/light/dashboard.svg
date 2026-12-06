@@ -10,7 +10,7 @@
   <text x="28" y="58" font-size="12" fill="#57606A" font-weight="500" font-family="ui-monospace, Consolas, monospace">Autonomous Self-Healing Network Security Framework</text>
   <g id="panel-detection-accuracy" transform="translate(28 66)">
     <rect x="0.5" y="0.5" width="273.0" height="168" rx="12" fill="#EAF0F5" stroke="#C5CDD8" />
-    <text x="18" y="57" font-size="42" fill="#00677B" font-weight="800" font-family="system-ui, Helvetica, Arial, sans-serif">No data</text>
+    <text x="18" y="49" font-size="42" fill="#00677B" font-weight="800" font-family="system-ui, Helvetica, Arial, sans-serif">No data</text>
     <text x="18" y="83" font-size="15" fill="#1F2328" font-weight="730" font-family="system-ui, Helvetica, Arial, sans-serif">Detection accuracy</text>
     <text x="18" y="105" font-size="11" fill="#57606A" font-weight="500" font-family="ui-monospace, Consolas, monospace">XGBoost · UNSW-NB15 (proposed</text>
     <text x="18" y="118" font-size="11" fill="#57606A" font-weight="500" font-family="ui-monospace, Consolas, monospace">benchmark)</text>
@@ -20,7 +20,7 @@
   </g>
   <g id="panel-response-performance" transform="translate(318 66)">
     <rect x="0.5" y="0.5" width="273.0" height="168" rx="12" fill="#EAF0F5" stroke="#C5CDD8" />
-    <text x="18" y="57" font-size="42" fill="#785100" font-weight="800" font-family="system-ui, Helvetica, Arial, sans-serif">No data</text>
+    <text x="18" y="49" font-size="42" fill="#785100" font-weight="800" font-family="system-ui, Helvetica, Arial, sans-serif">No data</text>
     <text x="18" y="83" font-size="15" fill="#1F2328" font-weight="730" font-family="system-ui, Helvetica, Arial, sans-serif">Response target</text>
     <text x="18" y="105" font-size="11" fill="#57606A" font-weight="500" font-family="ui-monospace, Consolas, monospace">Automated security simulation</text>
     <g transform="translate(18 130)">
@@ -31,7 +31,7 @@
   </g>
   <g id="panel-traffic-classes" transform="translate(608 66)">
     <rect x="0.5" y="0.5" width="273.0" height="168" rx="12" fill="#EAF0F5" stroke="#C5CDD8" />
-    <text x="18" y="57" font-size="42" fill="#196B37" font-weight="800" font-family="system-ui, Helvetica, Arial, sans-serif">10</text>
+    <text x="18" y="49" font-size="42" fill="#196B37" font-weight="800" font-family="system-ui, Helvetica, Arial, sans-serif">10</text>
     <text x="18" y="83" font-size="15" fill="#1F2328" font-weight="730" font-family="system-ui, Helvetica, Arial, sans-serif">Traffic classes</text>
     <text x="18" y="105" font-size="11" fill="#57606A" font-weight="500" font-family="ui-monospace, Consolas, monospace">Dataset only · Normal + 9 attack</text>
     <text x="18" y="118" font-size="11" fill="#57606A" font-weight="500" font-family="ui-monospace, Consolas, monospace">families</text>
@@ -50,7 +50,7 @@
   </g>
   <g id="panel-security-tiers" transform="translate(898 66)">
     <rect x="0.5" y="0.5" width="273.0" height="168" rx="12" fill="#EAF0F5" stroke="#C5CDD8" />
-    <text x="18" y="57" font-size="42" fill="#6941A5" font-weight="800" font-family="system-ui, Helvetica, Arial, sans-serif">No data</text>
+    <text x="18" y="49" font-size="42" fill="#6941A5" font-weight="800" font-family="system-ui, Helvetica, Arial, sans-serif">No data</text>
     <text x="18" y="83" font-size="15" fill="#1F2328" font-weight="730" font-family="system-ui, Helvetica, Arial, sans-serif">Security tiers</text>
     <text x="18" y="105" font-size="11" fill="#57606A" font-weight="500" font-family="ui-monospace, Consolas, monospace">Autonomous response framework</text>
     <g transform="translate(18 130)">
