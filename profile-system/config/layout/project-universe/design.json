@@ -1,0 +1,36 @@
+{
+  "width": 1040,
+  "heights": {
+    "constellation": 460,
+    "launch": 350,
+    "galaxy": 490,
+    "solar": 580,
+    "metro": 445,
+    "map": 650,
+    "divider": 30
+  },
+  "themes": {
+    "dark": {
+      "space": "#090e1a",
+      "organic": "#111a18",
+      "ink": "#e7edf9",
+      "muted": "#9db0cc",
+      "border": "#293b5b",
+      "wire": "#375274",
+      "cyan": "#67d7ee",
+      "green": "#56d364",
+      "gold": "#ffd477"
+    },
+    "light": {
+      "space": "#f7faff",
+      "organic": "#edf4ef",
+      "ink": "#20334a",
+      "muted": "#546b82",
+      "border": "#c0d0df",
+      "wire": "#91a7bd",
+      "cyan": "#007d96",
+      "green": "#168337",
+      "gold": "#a3660c"
+    }
+  }
+}
