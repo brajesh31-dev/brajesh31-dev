@@ -69,8 +69,13 @@ def dashboard(spec, page, identity, palette, layout):
     root = svg(width, height, heading, dashboard_description(identity, page))
     metadata(root, page)
     frame(root, 0, 0, width, height, palette, 16)
-    text(root, heading, 28, 40, 22, palette["primary"], 690, MONO)
     status = page["visualStatus"]
+    # Preserve the original desktop header; reserve room for the compact status badge.
+    heading_size = 22
+    if key == "project-performance" and width < 1200:
+        available = width - 39 - len(status) * 7.8 - 16 - 28
+        heading_size = max(12, min(22, int(available / (len(heading) * .64))))
+    text(root, heading, 28, 40, heading_size, palette["primary"], 690, MONO)
     status_color = palette["green" if status == "Profile metrics" else "muted"]
     text(root, status, width-27, 37, 13, palette["muted"], 650, MONO, text_anchor="end")
     node(root, "circle", cx=width-39-len(status)*7.8, cy=32, r=3.5, fill=status_color)
