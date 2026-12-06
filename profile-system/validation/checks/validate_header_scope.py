@@ -44,6 +44,12 @@ def outside(document):
 
 if __name__ == "__main__":
     reference = subprocess.check_output(["git", "show", f"{sys.argv[1]}:README.md"])
-    if outside(reference) != outside(Path("README.md").read_bytes()):
+    current = Path("README.md").read_bytes()
+    if sys.argv[2:] == ["--e07-only"]:
+        if exclude(reference, UNIVERSE_START, UNIVERSE_END) != exclude(current, UNIVERSE_START, UNIVERSE_END):
+            raise SystemExit("E07.1 changed README bytes outside the Project Universe boundaries")
+        print("Verified E07.1 README scope")
+    elif outside(reference) != outside(current):
         raise SystemExit("A refresh changed README content outside the controlled boundaries")
-    print("Verified README refresh scope")
+    else:
+        print("Verified README refresh scope")
