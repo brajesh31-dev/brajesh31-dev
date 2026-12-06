@@ -61,17 +61,18 @@ def replace(document, section):
         raise ValueError("E09 migration changed unrelated content")
     return result
 
-def picture(key, alt):
+def picture(key, alt, width=100):
     p = f"./profile-system/{FOLDER}/{key}"
     art = (f'<picture><source media="(prefers-color-scheme: dark)" srcset="{p}/dark/visual.svg">'
            f'<source media="(prefers-color-scheme: light)" srcset="{p}/light/visual.svg">'
-           f'<img src="{p}/dark/visual.svg" width="100%" alt="{escape(alt, quote=True)}"></picture>')
+           f'<img src="{p}/dark/visual.svg" width="{width}%" alt="{escape(alt, quote=True)}"></picture>')
     return art if key == "divider" else f'<a href="./profile-system/{DOC}#{key}">{art}</a>'
 
 def render(descriptions):
-    arts = {k: picture(k, descriptions.get(k, "")) for k in KEYS}
-    def pair(a,b,w):
-        return (f'<table width="100%"><tr><td width="{w}%" align="center" valign="top">{arts[a]}</td>'
-                f'<td width="{100-w}%" align="center" valign="top">{arts[b]}</td></tr></table>')
-    return "\n\n".join((HEADING, pair(KEYS[0],KEYS[1],50), pair(KEYS[2],KEYS[3],58),
-                         *(f'<p align="center">{arts[k]}</p>' for k in KEYS[4:]))) + "\n"
+    # Avoid GitHub's content-sized HTML tables. Adjacent images are inline
+    # and the percentage is relative to the full paragraph, not a table cell.
+    # No whitespace between pictures, so the pair occupies exactly 100%.
+    def pair(a, b):
+        return '<p align="center">' + picture(a, descriptions.get(a, ""), 50) + picture(b, descriptions.get(b, ""), 50) + '</p>'
+    return "\n\n".join((HEADING, pair(KEYS[0], KEYS[1]), pair(KEYS[2], KEYS[3]),
+                         *(f'<p align="center">{picture(k, descriptions.get(k, ""))}</p>' for k in KEYS[4:]))) + "\n"
