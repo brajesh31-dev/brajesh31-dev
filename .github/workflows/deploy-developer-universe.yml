@@ -6,6 +6,8 @@ on:
     paths:
       - "world/**"
       - "profile-system/data/public/flagship-projects.json"
+      - "profile-system/data/public/project-universe.json"
+      - "profile-system/generated/project-universe/**"
       - ".github/workflows/deploy-developer-universe.yml"
   workflow_dispatch:
   workflow_run:
@@ -43,7 +45,8 @@ jobs:
           set -euo pipefail
           if [[ "$EVENT" == workflow_run ]] &&
              curl -fsS --max-time 12 -H 'Cache-Control: no-cache' 'https://brajesh31-dev.github.io/brajesh31-dev/data/flagship-projects.json' -o "$RUNNER_TEMP/deployed-flagship.json" &&
-             python3 -c 'import json,sys; sys.exit(json.load(open(sys.argv[1], encoding="utf-8")) != json.load(open(sys.argv[2], encoding="utf-8")))' "$RUNNER_TEMP/deployed-flagship.json" profile-system/data/public/flagship-projects.json; then
+             curl -fsS --max-time 12 -H 'Cache-Control: no-cache' 'https://brajesh31-dev.github.io/brajesh31-dev/data/project-universe.json' -o "$RUNNER_TEMP/deployed-universe.json" &&
+             python3 -c 'import json,sys; files=[json.load(open(path, encoding="utf-8")) for path in sys.argv[1:]]; sys.exit(files[0] != files[1] or files[2] != files[3])' "$RUNNER_TEMP/deployed-flagship.json" profile-system/data/public/flagship-projects.json "$RUNNER_TEMP/deployed-universe.json" profile-system/data/public/project-universe.json; then
             echo 'publish=false' >> "$GITHUB_OUTPUT"
           else
             echo 'publish=true' >> "$GITHUB_OUTPUT"
