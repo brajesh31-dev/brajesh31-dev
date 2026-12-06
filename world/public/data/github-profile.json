@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-05T14:19:06.225Z",
+  "generatedAt": "2026-12-06T14:22:57.221Z",
   "source": "GitHub REST API public profile and repositories",
   "profile": {
     "login": "brajesh31-dev",
-    "publicRepos": 11,
+    "publicRepos": 13,
     "followers": 0,
     "following": 2
   },
@@ -15,7 +15,25 @@
       "stars": 0,
       "forks": 0,
       "language": "Python",
-      "updatedAt": "2026-12-05T12:02:20Z"
+      "updatedAt": "2026-12-05T22:36:52Z"
+    },
+    {
+      "name": "AirKey-Vision",
+      "url": "https://github.com/brajesh31-dev/AirKey-Vision",
+      "description": "AirKey Vision is a Python-based gesture-controlled virtual keyboard using OpenCV, MediaPipe and real-time hand tracking for touchless human-computer interaction, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-05T20:29:27Z"
+    },
+    {
+      "name": "ChatterSphere",
+      "url": "https://github.com/brajesh31-dev/ChatterSphere",
+      "description": "ChatterSphere is a full-stack real-time communication application built with React, JavaScript, Express, Socket.IO and PeerJS, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-05T15:15:58Z"
     },
     {
       "name": "Portfolio-Evolution",
@@ -109,11 +127,11 @@
     }
   ],
   "languages": {
-    "Python": 180182,
+    "Python": 208888,
     "TypeScript": 281946,
-    "CSS": 46029,
-    "HTML": 67507,
-    "JavaScript": 201552,
+    "CSS": 49762,
+    "HTML": 83439,
+    "JavaScript": 301187,
     "Dockerfile": 1450,
     "PowerShell": 29926,
     "SCSS": 7828,
