@@ -33,6 +33,10 @@ jobs:
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           ref: main
+      - name: Install avatar decoder
+        run: |
+          python3 -m pip install --disable-pip-version-check --only-binary=:all: --target "$RUNNER_TEMP/profile-python" Pillow==13.0.0
+          echo "PYTHONPATH=$RUNNER_TEMP/profile-python" >> "$GITHUB_ENV"
       - name: Refresh, validate and publish
         env:
           GITHUB_TOKEN: ${{ github.token }}
