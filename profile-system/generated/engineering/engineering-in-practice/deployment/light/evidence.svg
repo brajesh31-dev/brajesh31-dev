@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="285" height="235" viewBox="0 0 285 235" role="img" aria-labelledby="title description">
+  <title id="title">Deployment — Developer Universe</title>
+  <desc id="description">Published experience. Public GitHub Pages deployment.</desc>
+  <defs>
+    <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#00677B" />
+      <stop offset="0.55" stop-color="#135BA3" />
+      <stop offset="1" stop-color="#6941A5" />
+    </linearGradient>
+    <linearGradient id="face" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#EAF0F5" />
+      <stop offset="1" stop-color="#F6F8FA" />
+    </linearGradient>
+    <radialGradient id="radial">
+      <stop offset="0" stop-color="#135BA3" />
+      <stop offset="1" stop-color="#EAF0F5" />
+    </radialGradient>
+    <linearGradient id="ascii" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#00677B" />
+      <stop offset="0.52" stop-color="#135BA3" />
+      <stop offset="1" stop-color="#196B37" />
+    </linearGradient>
+    <style>
+@keyframes spin {to{transform:rotate(360deg)}}
+@keyframes breathe {0%,100%{opacity:.48}50%{opacity:1}}
+@keyframes scan {0%{transform:translateY(0);opacity:0}10%,90%{opacity:.8}100%{transform:translateY(var(--travel));opacity:0}}
+@keyframes sweep {0%{transform:translateX(0);opacity:0}12%,88%{opacity:.62}100%{transform:translateX(var(--travel));opacity:0}}
+@keyframes signal {to{stroke-dashoffset:-68}}
+@keyframes reveal {0%{opacity:.32}35%,100%{opacity:1}}
+@keyframes grow {from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.rotate{transform-box:fill-box;transform-origin:center;animation:spin var(--speed,18s) linear infinite}
+.reverse{animation-direction:reverse}
+.glow{animation:breathe var(--speed,4s) ease-in-out infinite;animation-delay:var(--delay,0s)}
+.scan{animation:scan var(--speed,6s) ease-in-out infinite}
+.sweep{animation:sweep var(--speed,9s) linear infinite}
+.signal{stroke-dasharray:5 12;animation:signal var(--speed,1.6s) linear infinite}
+.reveal{animation:reveal 4.8s ease both;animation-delay:var(--delay,0s)}
+.progress{transform-box:fill-box;transform-origin:left;animation:grow var(--duration) linear infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.scan,.sweep,.progress{display:none}}
+
+@keyframes sequence{0%,20%{opacity:1}38%,100%{opacity:.32}}
+.sequence{animation:sequence var(--period,8s) ease-in-out infinite;animation-delay:var(--delay,0s)}
+@media(prefers-reduced-motion:reduce){.sequence{animation:none}}
+</style>
+  </defs>
+  <rect x="1" y="1" width="283" height="233" rx="15" fill="url(#face)" stroke="url(#edge)" stroke-width="1.4" />
+  <text x="17" y="26" font-size="10" fill="#785100" font-weight="730" font-family="ui-monospace, Consolas, monospace">EVIDENCE / 04</text>
+  <path d="M245 30l18-16m-12 0h12v11" fill="none" stroke="#785100" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="142.5" cy="101" r="62" fill="url(#radial)" stroke="none" opacity="0.13" />
+  <g class="rotate" style="--speed:17s">
+    <circle cx="142.5" cy="101" r="61" fill="none" stroke="#785100" stroke-dasharray="5 8" opacity="0.65" />
+    <circle cx="203.5" cy="101" r="4" fill="#785100" stroke="none" />
+    <circle cx="81.5" cy="101" r="2.5" fill="#785100" stroke="none" />
+  </g>
+  <circle cx="142.5" cy="101" r="54" fill="none" stroke="#785100" opacity="0.25" />
+  <g transform="translate(92 50) scale(.68)">
+    <path d="M73 18c27 14 27 61 12 78H61C46 79 46 32 73 18ZM55 75 35 99l25-4m31-20 21 24-26-4M73 104v22M63 106l-7 12m27-12 7 12m-26-66a9 9 0 1 0 18 0 9 9 0 1 0-18 0Z" fill="none" stroke="#785100" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M73 18c27 14 27 61 12 78H61C46 79 46 32 73 18ZM55 75 35 99l25-4m31-20 21 24-26-4M73 104v22M63 106l-7 12m27-12 7 12m-26-66a9 9 0 1 0 18 0 9 9 0 1 0-18 0Z" fill="none" stroke="#785100" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" class="signal" opacity="0.7" />
+  </g>
+  <circle cx="62" cy="100" r="3" fill="#785100" stroke="none" class="glow" style="--delay:0.0s" />
+  <circle cx="223" cy="100" r="3" fill="#785100" stroke="none" class="glow" style="--delay:0.37s" />
+  <circle cx="142" cy="47" r="3" fill="#785100" stroke="none" class="glow" style="--delay:0.74s" />
+  <text x="142.5" y="175" font-size="11" fill="#785100" font-weight="790" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">DEPLOYMENT</text>
+  <text x="142.5" y="197" font-size="17" fill="#1F2328" font-weight="780" font-family="system-ui, Helvetica, sans-serif" text-anchor="middle">Developer Universe</text>
+  <text x="142.5" y="217" font-size="10.5" fill="#57606A" font-weight="570" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">Published experience</text>
+  <path d="M17 231H268" fill="none" stroke="#785100" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
