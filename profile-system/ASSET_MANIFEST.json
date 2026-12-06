@@ -2424,6 +2424,498 @@
       "external_runtime_dependencies": [],
       "verificationStatus": "validated-svg",
       "status": "implemented"
+    },
+    {
+      "id": "about.developer-identity.dark",
+      "enhancement": "E04",
+      "section": "about",
+      "subsection": "developer-identity",
+      "component": "developer-identity",
+      "theme": "dark",
+      "path": "generated/about/developer-identity/dark/identity.svg",
+      "generator": "generators/sections/about/generate.py",
+      "configuration": [
+        "config/layout/about/about-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [
+        "data/analytics/status/header-snapshot.json",
+        "resources/identity/avatar.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 1200,
+        "height": 655
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "about.decorations.circuit-diamond.dark",
+      "enhancement": "E04",
+      "section": "about",
+      "subsection": "decorations",
+      "component": "decorations/circuit-diamond",
+      "theme": "dark",
+      "path": "generated/about/decorations/circuit-diamond/dark/divider.svg",
+      "generator": "generators/sections/about/generate.py",
+      "configuration": [
+        "config/layout/about/about-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 32
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "about.developer-identity.light",
+      "enhancement": "E04",
+      "section": "about",
+      "subsection": "developer-identity",
+      "component": "developer-identity",
+      "theme": "light",
+      "path": "generated/about/developer-identity/light/identity.svg",
+      "generator": "generators/sections/about/generate.py",
+      "configuration": [
+        "config/layout/about/about-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [
+        "data/analytics/status/header-snapshot.json",
+        "resources/identity/avatar.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 1200,
+        "height": 655
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "about.decorations.circuit-diamond.light",
+      "enhancement": "E04",
+      "section": "about",
+      "subsection": "decorations",
+      "component": "decorations/circuit-diamond",
+      "theme": "light",
+      "path": "generated/about/decorations/circuit-diamond/light/divider.svg",
+      "generator": "generators/sections/about/generate.py",
+      "configuration": [
+        "config/layout/about/about-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 32
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "about.developer-passport.dark",
+      "enhancement": "E04",
+      "section": "about",
+      "subsection": "developer-passport",
+      "component": "developer-passport",
+      "theme": "dark",
+      "path": "generated/about/developer-passport/dark/passport.svg",
+      "generator": "generators/sections/about/generate.py",
+      "configuration": [
+        "config/layout/about/about-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 1180,
+        "height": 292
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "about.decorations.energy-pulse.dark",
+      "enhancement": "E04",
+      "section": "about",
+      "subsection": "decorations",
+      "component": "decorations/energy-pulse",
+      "theme": "dark",
+      "path": "generated/about/decorations/energy-pulse/dark/divider.svg",
+      "generator": "generators/sections/about/generate.py",
+      "configuration": [
+        "config/layout/about/about-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 32
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "about.developer-passport.light",
+      "enhancement": "E04",
+      "section": "about",
+      "subsection": "developer-passport",
+      "component": "developer-passport",
+      "theme": "light",
+      "path": "generated/about/developer-passport/light/passport.svg",
+      "generator": "generators/sections/about/generate.py",
+      "configuration": [
+        "config/layout/about/about-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 1180,
+        "height": 292
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "about.decorations.energy-pulse.light",
+      "enhancement": "E04",
+      "section": "about",
+      "subsection": "decorations",
+      "component": "decorations/energy-pulse",
+      "theme": "light",
+      "path": "generated/about/decorations/energy-pulse/light/divider.svg",
+      "generator": "generators/sections/about/generate.py",
+      "configuration": [
+        "config/layout/about/about-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 32
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "about.developer-mixtape.dark",
+      "enhancement": "E04",
+      "section": "about",
+      "subsection": "developer-mixtape",
+      "component": "developer-mixtape",
+      "theme": "dark",
+      "path": "generated/about/developer-mixtape/dark/mixtape.svg",
+      "generator": "generators/sections/about/generate.py",
+      "configuration": [
+        "config/layout/about/about-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [
+        "data/analytics/status/header-snapshot.json",
+        "resources/identity/avatar.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 1200,
+        "height": 674
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "about.decorations.signal-divider.dark",
+      "enhancement": "E04",
+      "section": "about",
+      "subsection": "decorations",
+      "component": "decorations/signal-divider",
+      "theme": "dark",
+      "path": "generated/about/decorations/signal-divider/dark/divider.svg",
+      "generator": "generators/sections/about/generate.py",
+      "configuration": [
+        "config/layout/about/about-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 32
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "about.developer-mixtape.light",
+      "enhancement": "E04",
+      "section": "about",
+      "subsection": "developer-mixtape",
+      "component": "developer-mixtape",
+      "theme": "light",
+      "path": "generated/about/developer-mixtape/light/mixtape.svg",
+      "generator": "generators/sections/about/generate.py",
+      "configuration": [
+        "config/layout/about/about-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [
+        "data/analytics/status/header-snapshot.json",
+        "resources/identity/avatar.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 1200,
+        "height": 674
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "about.decorations.signal-divider.light",
+      "enhancement": "E04",
+      "section": "about",
+      "subsection": "decorations",
+      "component": "decorations/signal-divider",
+      "theme": "light",
+      "path": "generated/about/decorations/signal-divider/light/divider.svg",
+      "generator": "generators/sections/about/generate.py",
+      "configuration": [
+        "config/layout/about/about-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 32
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "about.engineering-mindset.dark",
+      "enhancement": "E04",
+      "section": "about",
+      "subsection": "engineering-mindset",
+      "component": "engineering-mindset",
+      "theme": "dark",
+      "path": "generated/about/engineering-mindset/dark/mindset.svg",
+      "generator": "generators/sections/about/generate.py",
+      "configuration": [
+        "config/layout/about/about-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 1200,
+        "height": 780
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "about.decorations.closing-wave.dark",
+      "enhancement": "E04",
+      "section": "about",
+      "subsection": "decorations",
+      "component": "decorations/closing-wave",
+      "theme": "dark",
+      "path": "generated/about/decorations/closing-wave/dark/divider.svg",
+      "generator": "generators/sections/about/generate.py",
+      "configuration": [
+        "config/layout/about/about-section.json",
+        "config/themes/dark.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 32
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "about.engineering-mindset.light",
+      "enhancement": "E04",
+      "section": "about",
+      "subsection": "engineering-mindset",
+      "component": "engineering-mindset",
+      "theme": "light",
+      "path": "generated/about/engineering-mindset/light/mindset.svg",
+      "generator": "generators/sections/about/generate.py",
+      "configuration": [
+        "config/layout/about/about-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 1200,
+        "height": 780
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "about.decorations.closing-wave.light",
+      "enhancement": "E04",
+      "section": "about",
+      "subsection": "decorations",
+      "component": "decorations/closing-wave",
+      "theme": "light",
+      "path": "generated/about/decorations/closing-wave/light/divider.svg",
+      "generator": "generators/sections/about/generate.py",
+      "configuration": [
+        "config/layout/about/about-section.json",
+        "config/themes/light.json"
+      ],
+      "dataDependencies": [],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 32
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
     }
   ]
 }
