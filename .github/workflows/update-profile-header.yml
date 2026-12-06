@@ -1,0 +1,42 @@
+name: Update profile header
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/update-profile-header.yml"
+      - "profile-system/config/**"
+      - "profile-system/data/achievements/**"
+      - "profile-system/data/projects/**"
+      - "profile-system/data/packages/**"
+      - "profile-system/generators/**"
+      - "profile-system/resources/icons/**"
+      - "profile-system/validation/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-generated-writers
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - name: Check out main
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Refresh, validate and publish
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PROFILE_GITHUB_READ_TOKEN: ${{ secrets.PROFILE_GITHUB_READ_TOKEN }}
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          GITHUB_TIME_API_TOKEN: ${{ secrets.GITHUB_TIME_API_TOKEN }}
+        run: bash profile-system/generators/utilities/publish-header.sh
