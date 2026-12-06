@@ -129,6 +129,18 @@
   "workflows": [
     {
       "name": "Deploy Developer Universe",
+      "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/47707064327",
+      "conclusion": "success",
+      "updatedAt": "2026-12-06T21:57:55Z"
+    },
+    {
+      "name": "Update profile header",
+      "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/47707008495",
+      "conclusion": "success",
+      "updatedAt": "2026-12-06T21:57:24Z"
+    },
+    {
+      "name": "Deploy Developer Universe",
       "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/47705416897",
       "conclusion": "success",
       "updatedAt": "2026-12-06T21:41:38Z"
@@ -144,18 +156,6 @@
       "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/47705370461",
       "conclusion": "success",
       "updatedAt": "2026-12-06T21:41:09Z"
-    },
-    {
-      "name": "Latest Blog Posts Workflow",
-      "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/47705298401",
-      "conclusion": "success",
-      "updatedAt": "2026-12-06T21:40:13Z"
-    },
-    {
-      "name": "Deploy Developer Universe",
-      "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/47704275139",
-      "conclusion": "success",
-      "updatedAt": "2026-12-06T21:30:36Z"
     }
   ],
   "packages": [
@@ -186,15 +186,15 @@
   "releasesFreshness": {
     "source": "GitHub public releases",
     "status": "current",
-    "lastAttemptedAt": "2026-12-06T21:57:04+00:00",
-    "lastSuccessfulAt": "2026-12-06T21:57:04+00:00",
+    "lastAttemptedAt": "2026-12-06T21:59:03+00:00",
+    "lastSuccessfulAt": "2026-12-06T21:59:03+00:00",
     "errorCategory": null
   },
   "workflowsFreshness": {
     "source": "GitHub public workflow results",
     "status": "current",
-    "lastAttemptedAt": "2026-12-06T21:57:04+00:00",
-    "lastSuccessfulAt": "2026-12-06T21:57:04+00:00",
+    "lastAttemptedAt": "2026-12-06T21:59:03+00:00",
+    "lastSuccessfulAt": "2026-12-06T21:59:03+00:00",
     "errorCategory": null
   }
 }
