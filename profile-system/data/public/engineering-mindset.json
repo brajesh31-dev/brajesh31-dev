@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "developer": "Brajesh Kumar",
+  "github": "brajesh31-dev",
+  "modules": [
+    {
+      "category": "DISCOVERY",
+      "heading": "EXPLORE",
+      "accent": "cyan",
+      "philosophy": "Curiosity before assumptions.",
+      "description": "Question, investigate and discover new possibilities.",
+      "process": "QUESTION → DISCOVER → UNDERSTAND"
+    },
+    {
+      "category": "ENGINEERING",
+      "heading": "ENGINEER",
+      "accent": "blue",
+      "philosophy": "Purpose before complexity.",
+      "description": "Design reliable systems that solve meaningful problems.",
+      "process": "DESIGN → DEVELOP → REFINE"
+    },
+    {
+      "category": "INNOVATION",
+      "heading": "CREATE",
+      "accent": "amber",
+      "philosophy": "Imagination beyond boundaries.",
+      "description": "Experiment with ideas and challenge conventional approaches.",
+      "process": "IMAGINE → EXPERIMENT → INNOVATE"
+    },
+    {
+      "category": "EVOLUTION",
+      "heading": "EVOLVE",
+      "accent": "purple",
+      "philosophy": "Progress over perfection.",
+      "description": "Learn continuously, adapt and become a better engineer.",
+      "process": "LEARN → ADAPT → IMPROVE"
+    }
+  ]
+}
