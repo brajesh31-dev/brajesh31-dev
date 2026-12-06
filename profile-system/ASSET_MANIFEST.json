@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "header.hero-banner.dark",
+      "section": "header",
+      "subsection": "hero-banner",
+      "name": "hero",
+      "theme": "dark",
+      "path": "generated/header/hero-banner/dark/hero.svg",
+      "generator": "generators/sections/header/hero-banner/generate.py",
+      "configuration": [
+        "config/identity/developer.json",
+        "config/themes/dark.json",
+        "config/animations/hero-banner.json",
+        "config/layout/header/hero-banner.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 1200,
+        "height": 400
+      },
+      "animation": [
+        "CSS",
+        "SVG SMIL"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "header.hero-banner.light",
+      "section": "header",
+      "subsection": "hero-banner",
+      "name": "hero",
+      "theme": "light",
+      "path": "generated/header/hero-banner/light/hero.svg",
+      "generator": "generators/sections/header/hero-banner/generate.py",
+      "configuration": [
+        "config/identity/developer.json",
+        "config/themes/light.json",
+        "config/animations/hero-banner.json",
+        "config/layout/header/hero-banner.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 1200,
+        "height": 400
+      },
+      "animation": [
+        "CSS",
+        "SVG SMIL"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    }
+  ]
+}
