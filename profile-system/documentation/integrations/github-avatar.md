@@ -1,0 +1,3 @@
+# GitHub avatar retrieval
+
+The existing public REST profile response supplies the current avatar URL. The collector admits only HTTPS avatar paths on the official GitHub avatar host, blocks redirects, applies a timeout and limits payload size and image dimensions. It converts the source to a compact embedded JPEG and makes 57 × 32 ASCII rows from its grayscale luminance. A SHA-256 digest detects changes. Failed refreshes retain the last validated snapshot. The generator and SVG validators accept the bounded embedded JPEG without forwarding authentication headers or loading remote images at view time.
