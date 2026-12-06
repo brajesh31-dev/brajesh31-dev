@@ -26,7 +26,8 @@ def luminance(color):
 class HeroBannerTests(unittest.TestCase):
     def setUp(self):
         self.manifest = read_json(SYSTEM / "ASSET_MANIFEST.json")
-        self.assets = self.manifest["assets"]
+        self.assets = [asset for asset in self.manifest["assets"]
+                       if asset["subsection"] == "hero-banner"]
 
     def test_regeneration_is_deterministic_and_current(self):
         with tempfile.TemporaryDirectory() as directory:
