@@ -13,8 +13,8 @@
       "source": "GitHub REST",
       "scope": "Current account",
       "measurementPeriod": null,
-      "lastSuccessfulAt": "2026-12-06T17:19:37+00:00",
-      "lastAttemptedAt": "2026-12-06T17:19:37+00:00",
+      "lastSuccessfulAt": "2026-12-06T17:49:01+00:00",
+      "lastAttemptedAt": "2026-12-06T17:49:01+00:00",
       "verificationStatus": "verified",
       "status": "current",
       "evidenceUrl": "https://api.github.com/users/brajesh31-dev"
@@ -28,8 +28,8 @@
       "source": "GitHub REST",
       "scope": "Owned public repositories",
       "measurementPeriod": null,
-      "lastSuccessfulAt": "2026-12-06T17:19:37+00:00",
-      "lastAttemptedAt": "2026-12-06T17:19:37+00:00",
+      "lastSuccessfulAt": "2026-12-06T17:49:01+00:00",
+      "lastAttemptedAt": "2026-12-06T17:49:01+00:00",
       "verificationStatus": "verified",
       "status": "current",
       "evidenceUrl": "https://api.github.com/users/brajesh31-dev"
@@ -58,8 +58,8 @@
       "source": "GitHub REST",
       "scope": "Owned public non-forks",
       "measurementPeriod": null,
-      "lastSuccessfulAt": "2026-12-06T17:19:37+00:00",
-      "lastAttemptedAt": "2026-12-06T17:19:37+00:00",
+      "lastSuccessfulAt": "2026-12-06T17:49:01+00:00",
+      "lastAttemptedAt": "2026-12-06T17:49:01+00:00",
       "verificationStatus": "verified",
       "status": "current",
       "evidenceUrl": "https://api.github.com/users/brajesh31-dev"
@@ -79,7 +79,7 @@
       "lastSuccessfulAt": "2026-12-06T17:19:37+00:00",
       "lastAttemptedAt": "2026-12-06T17:19:37+00:00",
       "verificationStatus": "verified",
-      "status": "current",
+      "status": "pending_setup",
       "evidenceUrl": "https://docs.github.com/en/graphql/reference/objects#contributionscollection"
     },
     {
@@ -94,8 +94,8 @@
         "from": "2025-12-07",
         "through": "2026-12-06"
       },
-      "lastSuccessfulAt": "2026-12-06T17:19:37+00:00",
-      "lastAttemptedAt": "2026-12-06T17:19:37+00:00",
+      "lastSuccessfulAt": "2026-12-06T17:49:01+00:00",
+      "lastAttemptedAt": "2026-12-06T17:49:01+00:00",
       "verificationStatus": "verified",
       "status": "current",
       "evidenceUrl": "https://github.com/search?q=author%3Abrajesh31-dev+is%3Apr+is%3Apublic&type=pullrequests"
