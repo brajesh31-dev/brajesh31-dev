@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" role="img" aria-labelledby="title description">
+  <title id="title">brajesh31-dev / engineering-impact</title>
+  <desc id="description">Brajesh Kumar, Profile metrics. Hackathon awards: 6. Wins · Runner-ups · Third: 3 / 2 / 1. Hackathons: 8. Awards &amp; participation · 6 / 2. npm packages: 1. Published libraries. npm downloads: 410. Package adoption · 30 days through 2026-12-05.</desc>
+  <metadata>{"developer":"Brajesh Kumar","github":"brajesh31-dev","metrics":[{"displayValue":"6","evidenceUrl":null,"label":"Hackathon awards","lastAttemptedAt":null,"lastSuccessfulAt":null,"measurementPeriod":null,"metricId":"award-distribution","samples":[3,2,1],"scope":"Wins · Runner-ups · Third: 3 / 2 / 1","source":"Achievement records","status":"developer_supplied","unit":"count","value":6,"verificationStatus":"developer-supplied"},{"displayValue":"8","evidenceUrl":null,"label":"Hackathons","lastAttemptedAt":null,"lastSuccessfulAt":null,"measurementPeriod":null,"metricId":"event-distribution","samples":[6,2],"scope":"Awards &amp; participation · 6 / 2","source":"Achievement records","status":"developer_supplied","unit":"count","value":8,"verificationStatus":"developer-supplied"},{"displayValue":"1","evidenceUrl":"https://registry.npmjs.org/vfx-ui-anime/latest","label":"npm packages","lastAttemptedAt":"2026-12-06T17:00:38+00:00","lastSuccessfulAt":"2026-12-06T17:00:38+00:00","measurementPeriod":null,"metricId":"package-activity","samples":[1],"scope":"Published libraries","source":"npm Registry","status":"current","unit":"count","value":1,"verificationStatus":"verified"},{"displayValue":"410","evidenceUrl":"https://api.npmjs.org/downloads/point/last-month/vfx-ui-anime","label":"npm downloads","lastAttemptedAt":"2026-12-06T17:00:38+00:00","lastSuccessfulAt":"2026-12-06T17:00:38+00:00","measurementPeriod":{"from":"2026-11-06","through":"2026-12-05"},"metricId":"download-trend","samples":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,315,19,11,10,3,1,1,6,5,5,1,12,7,2,5,7],"scope":"Package adoption · 30 days through 2026-12-05","source":"npm Downloads","status":"current","unit":"count","value":410,"verificationStatus":"verified"}],"schemaVersion":1,"title":"Engineering Impact","visualStatus":"Profile metrics"}</metadata>
+  <rect x="0.5" y="0.5" width="639" height="439" rx="16" fill="#161B22" stroke="#30363D" />
+  <text x="28" y="40" font-size="22" fill="#F0F6FC" font-weight="690" font-family="ui-monospace, Consolas, monospace">brajesh31-dev / engineering-impact</text>
+  <text x="613" y="37" font-size="13" fill="#8B949E" font-weight="650" font-family="ui-monospace, Consolas, monospace" text-anchor="end">Profile metrics</text>
+  <circle cx="484.0" cy="32" r="3.5" fill="#56D364" />
+  <g id="panel-award-distribution" transform="translate(24 65)">
+    <rect x="0.5" y="0.5" width="287.0" height="168" rx="12" fill="#0F141B" stroke="#30363D" />
+    <text x="18" y="57" font-size="42" fill="#22D3EE" font-weight="800" font-family="system-ui, Helvetica, Arial, sans-serif">6</text>
+    <text x="18" y="83" font-size="15" fill="#F0F6FC" font-weight="730" font-family="system-ui, Helvetica, Arial, sans-serif">Hackathon awards</text>
+    <text x="18" y="105" font-size="11" fill="#8B949E" font-weight="500" font-family="ui-monospace, Consolas, monospace">Wins · Runner-ups · Third</text>
+    <text x="18" y="118" font-size="11" fill="#8B949E" font-weight="500" font-family="ui-monospace, Consolas, monospace">3 / 2 / 1</text>
+    <g transform="translate(18 130)">
+      <rect x="1.00" y="7" width="39.00" height="13" rx="2" fill="#22D3EE" stroke="#22D3EE" />
+      <rect x="43.00" y="7" width="39.00" height="13" rx="2" fill="#22D3EE" stroke="#22D3EE" />
+      <rect x="85.00" y="7" width="39.00" height="13" rx="2" fill="#22D3EE" stroke="#22D3EE" />
+      <rect x="127.00" y="7" width="39.00" height="13" rx="2" fill="#58A6FF" stroke="#58A6FF" />
+      <rect x="169.00" y="7" width="39.00" height="13" rx="2" fill="#58A6FF" stroke="#58A6FF" />
+      <rect x="211.00" y="7" width="39.00" height="13" rx="2" fill="#BC8CFF" stroke="#BC8CFF" />
+    </g>
+  </g>
+  <g id="panel-event-distribution" transform="translate(328 65)">
+    <rect x="0.5" y="0.5" width="287.0" height="168" rx="12" fill="#0F141B" stroke="#30363D" />
+    <text x="18" y="57" font-size="42" fill="#E3B341" font-weight="800" font-family="system-ui, Helvetica, Arial, sans-serif">8</text>
+    <text x="18" y="83" font-size="15" fill="#F0F6FC" font-weight="730" font-family="system-ui, Helvetica, Arial, sans-serif">Hackathons</text>
+    <text x="18" y="105" font-size="11" fill="#8B949E" font-weight="500" font-family="ui-monospace, Consolas, monospace">Awards &amp; participation · 6 / 2</text>
+    <g transform="translate(18 130)">
+      <rect x="1.00" y="7" width="28.50" height="13" rx="2" fill="#E3B341" stroke="#E3B341" />
+      <rect x="32.50" y="7" width="28.50" height="13" rx="2" fill="#E3B341" stroke="#E3B341" />
+      <rect x="64.00" y="7" width="28.50" height="13" rx="2" fill="#E3B341" stroke="#E3B341" />
+      <rect x="95.50" y="7" width="28.50" height="13" rx="2" fill="#E3B341" stroke="#E3B341" />
+      <rect x="127.00" y="7" width="28.50" height="13" rx="2" fill="#E3B341" stroke="#E3B341" />
+      <rect x="158.50" y="7" width="28.50" height="13" rx="2" fill="#E3B341" stroke="#E3B341" />
+      <rect x="190.00" y="7" width="28.50" height="13" rx="2" fill="#8B949E" stroke="#8B949E" />
+      <rect x="221.50" y="7" width="28.50" height="13" rx="2" fill="#8B949E" stroke="#8B949E" />
+    </g>
+  </g>
+  <g id="panel-package-activity" transform="translate(24 250)">
+    <rect x="0.5" y="0.5" width="287.0" height="168" rx="12" fill="#0F141B" stroke="#30363D" />
+    <text x="18" y="57" font-size="42" fill="#56D364" font-weight="800" font-family="system-ui, Helvetica, Arial, sans-serif">1</text>
+    <text x="18" y="83" font-size="15" fill="#F0F6FC" font-weight="730" font-family="system-ui, Helvetica, Arial, sans-serif">npm packages</text>
+    <text x="18" y="105" font-size="11" fill="#8B949E" font-weight="500" font-family="ui-monospace, Consolas, monospace">Published libraries</text>
+    <g transform="translate(18 130)">
+      <rect x="1.00" y="7" width="249.00" height="13" rx="2" fill="#56D364" stroke="#56D364" />
+    </g>
+  </g>
+  <g id="panel-download-trend" transform="translate(328 250)">
+    <rect x="0.5" y="0.5" width="287.0" height="168" rx="12" fill="#0F141B" stroke="#30363D" />
+    <text x="18" y="57" font-size="42" fill="#BC8CFF" font-weight="800" font-family="system-ui, Helvetica, Arial, sans-serif">410</text>
+    <text x="18" y="83" font-size="15" fill="#F0F6FC" font-weight="730" font-family="system-ui, Helvetica, Arial, sans-serif">npm downloads</text>
+    <text x="18" y="105" font-size="11" fill="#8B949E" font-weight="500" font-family="ui-monospace, Consolas, monospace">Package adoption · 30 days through</text>
+    <text x="18" y="118" font-size="11" fill="#8B949E" font-weight="500" font-family="ui-monospace, Consolas, monospace">2026-12-05</text>
+    <g transform="translate(18 130)">
+      <line x1="1" x2="251.0" y1="5" y2="5" stroke="#30363D" stroke-dasharray="3 4" />
+      <line x1="1" x2="251.0" y1="13" y2="13" stroke="#30363D" stroke-dasharray="3 4" />
+      <line x1="1" x2="251.0" y1="21" y2="21" stroke="#30363D" stroke-dasharray="3 4" />
+      <polyline points="2.00,22.00 10.55,22.00 19.10,22.00 27.66,22.00 36.21,22.00 44.76,22.00 53.31,22.00 61.86,22.00 70.41,22.00 78.97,22.00 87.52,22.00 96.07,22.00 104.62,22.00 113.17,22.00 121.72,5.00 130.28,20.97 138.83,21.41 147.38,21.46 155.93,21.84 164.48,21.95 173.03,21.95 181.59,21.68 190.14,21.73 198.69,21.73 207.24,21.95 215.79,21.35 224.34,21.62 232.90,21.89 241.45,21.73 250.00,21.62" fill="none" stroke="#BC8CFF" stroke-width="1.7" />
+    </g>
+  </g>
+</svg>
