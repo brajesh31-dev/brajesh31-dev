@@ -9,11 +9,17 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-generated-writers
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v3
+        with:
+          ref: main
 
       - name: Generate snake animation
         uses: Platane/snk@v3
@@ -22,11 +28,18 @@ jobs:
           outputs: |
             output/github-contribution-grid-snake.svg
             output/github-contribution-grid-snake-dark.svg?palette=github-dark
-        
-      - name: Push generated files
-        uses: stefanzweifel/git-auto-commit-action@v4
-        with:
-          commit_message: "chore: update snake animation"
-          file_pattern: output/*.svg
-          commit_user_name: "github-actions[bot]"
-          commit_user_email: "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Publish original snake SVGs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for file in output/github-contribution-grid-snake.svg output/github-contribution-grid-snake-dark.svg; do
+            test -s "$file"
+            git add -- "$file"
+            if ! git diff --cached --quiet; then
+              git commit -m "chore: refresh $file" -- "$file"
+            fi
+          done
+          git push origin HEAD:main
