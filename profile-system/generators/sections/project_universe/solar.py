@@ -1,61 +1,85 @@
-"""Render bounded orbital regions with one planet per detected language."""
-import math
+"""Use separate orbital regions only when the language inventory needs them."""
+from collections import defaultdict
 from html import escape
+import math
 
-REGION_HEIGHT = 412
-LANGUAGES_PER_REGION = 6
+REGION_LIMIT=12
 
 
 def inventory(data):
-    languages = dict(data["languages"])
+    values=dict(data["languages"])
+    for item in data["moons"]:
+        values.setdefault(item["language"],None)
+    return list(values.items())
+
+
+def regions(data):
+    entries=inventory(data)
+    moons=defaultdict(list)
     for repo in data["moons"]:
-        if repo["language"] not in languages:
-            languages[repo["language"]] = None
-    return list(languages.items())
+        moons[repo["language"]].append(repo)
+    total=sum(value for _,value in data["languages"])
+    for start in range(0,len(entries),REGION_LIMIT):
+        band=[]
+        outer=39
+        for language,size in entries[start:start+REGION_LIMIT]:
+            radius=4.5+14*math.sqrt((size or 0)/max(1,total))
+            satellites=moons[language]
+            envelope=radius+(4.2 if satellites else 0)
+            ry=outer+envelope+1
+            outer=ry+envelope
+            band.append((language,size,radius,ry,satellites))
+        yield band,outer
 
 
 def height(data):
-    return 137 + REGION_HEIGHT * max(1, math.ceil(len(inventory(data))/LANGUAGES_PER_REGION))
+    bands=list(regions(data))
+    return sum(max(580,math.ceil(outer*2+148)) for _,outer in bands) if bands else 580
 
 
-def draw(c, snapshot, data):
-    c.title("DEVELOPER SOLAR SYSTEM", "Languages in orbit", "Planet sizes reflect detected source-code bytes")
-    entries = inventory(data)
-    if not entries:
-        c.avatar_at(376, 301, 39, c.gold, solar=True)
-        c.text(675, 295, "No detected languages", 24, c.muted)
-        return
-    total = sum(count for _,count in data["languages"])
-    for region, start in enumerate(range(0,len(entries),LANGUAGES_PER_REGION)):
-        band = entries[start:start+LANGUAGES_PER_REGION]
-        cx,cy=368, 335+region*REGION_HEIGHT
-        c.avatar_at(cx, cy, 38, c.gold, solar=True)
-        for i,(language,size) in enumerate(band):
-            rx,ry=94+i*43,61+i*24
-            orbit = f"M{cx-rx} {cy}a{rx} {ry} 0 1 0 {2*rx} 0a{rx} {ry} 0 1 0 {-2*rx} 0"
-            color = c.color(language)
-            c.path(orbit,color,1.2,'opacity=".46"')
-            radius = 8+7*math.sqrt((size or 0)/max(total,1))
-            c.moving(orbit,42+i*10,-(i*13+3),rest=(12+i*19)%100)
-            c.badge(0,0,language,radius)
-            moons = [r for r in data["moons"] if r["language"]==language]
-            for j, repo in enumerate(moons):
-                moon_radius = radius+4+(j//3)*3
-                c.add(f'<g class="spin" style="--origin:0px 0px;--duration:{8+j%4*2}s;animation-delay:{-j*2}s">')
-                c.add(f'<title>{escape(repo["name"])}</title>')
-                c.circle(moon_radius,0,2.5,c.ink,extra='stroke-width="1"')
-                c.add("</g>")
+def draw(c,snapshot,data):
+    c.stars(140)
+    c.title("SOLAR SYSTEM · @"+snapshot["username"].upper(),"Developer Solar System")
+    total=sum(value for _,value in data["languages"])
+    offset=0
+    for band,outer in regions(data):
+        h=max(580,math.ceil(outer*2+148))
+        cx,cy=388,offset+h/2+19
+        c.circle(cx,cy,95,"url(#sunlight)")
+        c.avatar_at(cx,cy,39,c.gold,solar=True)
+        c.path(f"M758 {offset+115}V{offset+h-71}",c.border)
+        c.text(780,offset+119,"L A N G U A G E S",11,c.blue,mono=True)
+        for i,(language,size,radius,ry,moons) in enumerate(band):
+            rx=ry+max(22,340-outer)
+            path=f"M{cx-rx:.2f} {cy:.2f}a{rx:.2f} {ry:.2f} 0 1 0 {2*rx:.2f} 0a{rx:.2f} {ry:.2f} 0 1 0 {-2*rx:.2f} 0"
+            color=c.paint(language)
+            c.path(path,c.wire,extra='stroke-dasharray="3 7" stroke-opacity=".6"')
+            rest=(46-i*37.3)%100
+            c.moving(path,31+i*6,-rest*(31+i*6)/100,rest=rest)
+            c.circle(0,0,radius+5,color,extra='opacity=".10"')
+            c.badge(0,0,language,radius,solid=True)
+            for j,repo in enumerate(moons):
+                phase=360*j/len(moons)
+                c.add(f'<g transform="rotate({phase:g})"><g class="spin" style="--origin:0px 0px;--duration:{12+i%4*2}s">')
+                c.circle(radius+2.6,0,1.6,c.ink,extra=f'data-moon="{repo["id"]}"')
+                c.add(f'<title>{escape(repo["name"])}</title></g></g>')
             c.add("</g>")
-            label_y = cy-102+i*49
-            c.circle(728,label_y-6,5,color)
-            c.text(744,label_y,language or "Unclassified",21,color,fit=213,weight=650)
-            summary = f"{100*size/max(total,1):.1f}% · {size:,} bytes" if size is not None else "Language bytes unavailable"
-            c.text(744,label_y+20,summary,15,c.muted,fit=216)
+            yy=offset+148+i*29
+            c.circle(786,yy,5.5,color)
+            c.text(801,yy+4,language or "Unclassified",13,fit=137,weight=700)
+            share=f"{100*size/max(total,1):.1f}%" if size is not None else "—"
+            c.text(1010,yy+4,share,11,c.muted,"end",True)
+        offset+=h
+    if not inventory(data):
+        c.avatar_at(388,309,39,c.gold,solar=True)
+        c.text(780,145,"No detected languages",15,c.muted)
     for i,repo in enumerate(data["comets"]):
-        route=f"M-165 {172+i*45}Q283 {151+i*47} 717 {283+i*60}"
-        c.moving(route,13+i*5,-i*4,rest=44+i*12,fade=True)
-        c.path("M-58 11Q-24 2 0 0",c.blue,2,'opacity=".65"')
-        c.circle(0,0,4,c.blue)
-        c.text(8,-7,repo["name"],16,fit=147,weight=650)
+        route=f"M40 {115+i*22}L635 {147+i*22}"
+        c.moving(route,13+i*5,-.45*i,rest=15+4*i,fade=True)
+        c.path("M-77 -18L0 0",c.muted,1, 'opacity=".6"')
+        c.circle(0,0,3.5,c.ink)
+        c.text(9,-9,repo["name"],11,c.muted,mono=True,fit=160,outline=True)
         c.add("</g>")
+    c.text(34,c.height-40,"Planets = languages · moons = recent repos · comets = recent pushes",10,c.muted,mono=True)
+    c.text(34,c.height-20,"Language shares: GitHub code-byte snapshot",10,c.muted,mono=True)
 
