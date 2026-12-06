@@ -493,6 +493,62 @@ I enjoy moving between different layers of technology, understanding how systems
 
 <!-- PROFILE-SYSTEM:LANGUAGE-ANALYTICS-E09:END -->
 
+<!-- PROFILE-SYSTEM:GITHUB-INSIGHTS-E10:START -->
+
+## 📊 GitHub Statistics & Insights
+
+### Classic GitHub Statistics
+
+<p align="center"><a href="https://github.com/brajesh31-dev"><img src="https://github-readme-stats-fast.vercel.app/api?username=brajesh31-dev&amp;include_all_commits=true&amp;show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&amp;rank_icon=default&amp;theme=github_dark&amp;hide_border=true&amp;show_icons=true&amp;number_format=long&amp;disable_animations=true" alt="Original GitHub Overview" width="50%"></a><a href="https://github.com/brajesh31-dev"><img src="https://streak-stats.demolab.com/?user=brajesh31-dev&amp;theme=neon&amp;hide_border=true&amp;date_format=j%20M%5B%20Y%5D&amp;border_radius=10&amp;background=0D1117&amp;ring=00C7FF&amp;fire=00C7FF&amp;currStreakNum=00C7FF&amp;sideNums=00C7FF&amp;sideLabels=C9D1D9&amp;dates=8B949E&amp;stroke=30363D&amp;cache=latest" alt="Original GitHub Streak" width="50%"></a></p>
+
+<p align="center"><a href="https://github.com/brajesh31-dev"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=brajesh31-dev&amp;theme=github_dark" alt="Original GitHub Summary Stats" width="50%"></a><a href="https://github.com/brajesh31-dev"><img src="./assets/productive-time.svg" alt="Original Commit Hour Chart" width="50%"></a></p>
+
+<p align="center"><a href="https://user-images.githubusercontent.com/74038190/212741999-016fddbd-617a-4448-8042-0ecf907aea25.gif"><img src="https://user-images.githubusercontent.com/74038190/212741999-016fddbd-617a-4448-8042-0ecf907aea25.gif" alt="Original Octocat Activity GIF" width="40%"></a><a href="https://awesome-github-stats.azurewebsites.net/user-stats/brajesh31-dev?cardType=level-alternate&amp;theme=tokyonight&amp;preferLogin=true"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/awesome-fallback/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/awesome-fallback/light/visual.svg"><img src="./profile-system/generated/github-insights/awesome-fallback/dark/visual.svg" width="60%" alt="Developer Statistics — original Awesome GitHub Stats provider unavailable"></picture></a></p>
+
+<p align="center"><a href="https://github.com/brajesh31-dev"><img src="https://github-trophies.vercel.app/?username=brajesh31-dev&amp;theme=darkhub&amp;no-frame=true&amp;no-bg=true&amp;margin-w=8&amp;row=2&amp;column=6&amp;cache=latest1" alt="Original GitHub Trophies" width="100%"></a></p>
+
+<p align="center"><a href="https://github.com/brajesh31-dev"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=brajesh31-dev&amp;theme=github_dark" alt="Original Contribution Activity" width="100%"></a></p>
+
+### GitHub Intelligence Command Center
+
+<p align="center"><a href="./profile-system/documentation/seo/github-insights.md#overview"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/overview/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/overview/light/visual.svg"><img src="./profile-system/generated/github-insights/overview/dark/visual.svg" width="50%" alt="GitHub Overview: Public account and repository statistics"></picture></a><a href="./profile-system/documentation/seo/github-insights.md#rhythm"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/rhythm/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/rhythm/light/visual.svg"><img src="./profile-system/generated/github-insights/rhythm/dark/visual.svg" width="50%" alt="Contribution Rhythm: Recorded active days in reporting window"></picture></a></p>
+
+<p align="center"><a href="./profile-system/documentation/seo/github-insights.md#summary"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/summary/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/summary/light/visual.svg"><img src="./profile-system/generated/github-insights/summary/dark/visual.svg" width="50%" alt="GitHub Summary Stats: Measured activity with explicit reporting scope"></picture></a><a href="./profile-system/documentation/seo/github-insights.md#productive-time"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/productive-time/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/productive-time/light/visual.svg"><img src="./profile-system/generated/github-insights/productive-time/dark/visual.svg" width="50%" alt="Productive Time: Commits by hour · IST (UTC+05:30)"></picture></a></p>
+
+<p align="center"><a href="./profile-system/documentation/seo/github-insights.md#breakdown"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/breakdown/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/breakdown/light/visual.svg"><img src="./profile-system/generated/github-insights/breakdown/dark/visual.svg" width="50%" alt="Contribution Breakdown: GitHub GraphQL contribution categories"></picture></a><a href="./profile-system/documentation/seo/github-insights.md#monthly"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/monthly/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/monthly/light/visual.svg"><img src="./profile-system/generated/github-insights/monthly/dark/visual.svg" width="50%" alt="Monthly Activity Comparison: Recorded daily counts grouped by calendar month"></picture></a></p>
+
+<p align="center"><a href="./profile-system/documentation/seo/github-insights.md#chronicle"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/chronicle/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/chronicle/light/visual.svg"><img src="./profile-system/generated/github-insights/chronicle/dark/visual.svg" width="100%" alt="Contribution Activity: 52-week history of recorded contributions"></picture></a></p>
+
+### Advanced Activity Visualizations
+
+<p align="center"><a href="./profile-system/documentation/seo/github-insights.md#contribution-dna"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/contribution-dna/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/contribution-dna/light/visual.svg"><img src="./profile-system/generated/github-insights/contribution-dna/dark/visual.svg" width="50%" alt="Contribution DNA: Category encoding · decorative double helix"></picture></a><a href="./profile-system/documentation/seo/github-insights.md#fingerprint"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/fingerprint/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/fingerprint/light/visual.svg"><img src="./profile-system/generated/github-insights/fingerprint/dark/visual.svg" width="50%" alt="GitHub Activity Fingerprint: Weekly segments · recorded activity intensity"></picture></a></p>
+
+<p align="center"><a href="./profile-system/documentation/seo/github-insights.md#pulse"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/pulse/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/pulse/light/visual.svg"><img src="./profile-system/generated/github-insights/pulse/dark/visual.svg" width="100%" alt="Engineering Pulse: Recent recorded daily contribution activity"></picture></a></p>
+
+### Repository Intelligence
+
+<p align="center"><a href="./profile-system/documentation/seo/github-insights.md#growth"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/growth/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/growth/light/visual.svg"><img src="./profile-system/generated/github-insights/growth/dark/visual.svg" width="50%" alt="Repository Growth: Creation history of current eligible inventory"></picture></a><a href="./profile-system/documentation/seo/github-insights.md#freshness"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/freshness/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/freshness/light/visual.svg"><img src="./profile-system/generated/github-insights/freshness/dark/visual.svg" width="50%" alt="Repository Activity Monitor: Latest recorded pushes · UTC"></picture></a></p>
+
+<p align="center"><a href="./profile-system/documentation/seo/github-insights.md#engineering-health"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/engineering-health/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/engineering-health/light/visual.svg"><img src="./profile-system/generated/github-insights/engineering-health/dark/visual.svg" width="100%" alt="Repository Engineering Health: Observed file and configuration presence"></picture></a></p>
+
+<p align="center"><a href="./profile-system/documentation/seo/github-insights.md#open-source"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/open-source/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/open-source/light/visual.svg"><img src="./profile-system/generated/github-insights/open-source/dark/visual.svg" width="100%" alt="Open Source Contributions: Public activity in repositories outside this account"></picture></a></p>
+
+### Release & Ecosystem Intelligence
+
+<p align="center"><a href="./profile-system/documentation/seo/github-insights.md#release-timeline"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/release-timeline/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/release-timeline/light/visual.svg"><img src="./profile-system/generated/github-insights/release-timeline/dark/visual.svg" width="100%" alt="Release Timeline: Recorded public releases · stable and prerelease"></picture></a></p>
+
+<p align="center"><a href="./profile-system/documentation/seo/github-insights.md#packages"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/packages/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/packages/light/visual.svg"><img src="./profile-system/generated/github-insights/packages/dark/visual.svg" width="100%" alt="Package Intelligence: Verified npm package download history"></picture></a></p>
+
+<p align="center"><a href="./profile-system/documentation/seo/github-insights.md#workflows"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/workflows/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/workflows/light/visual.svg"><img src="./profile-system/generated/github-insights/workflows/dark/visual.svg" width="100%" alt="Workflow Operations: Recent profile-repository GitHub Actions results"></picture></a></p>
+
+<p align="center"><a href="./profile-system/documentation/seo/github-insights.md#milestones"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/milestones/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/milestones/light/visual.svg"><img src="./profile-system/generated/github-insights/milestones/dark/visual.svg" width="100%" alt="Developer Milestone Tracker: Measured thresholds · independent of skill rankings"></picture></a></p>
+
+<p align="center"><a href="./profile-system/documentation/seo/github-insights.md#impact"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/impact/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/impact/light/visual.svg"><img src="./profile-system/generated/github-insights/impact/dark/visual.svg" width="100%" alt="Developer Impact Dashboard: Public shipping, distribution and repository reach"></picture></a></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/divider/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/divider/light/visual.svg"><img src="./profile-system/generated/github-insights/divider/dark/visual.svg" width="100%" alt="Animated divider: Decorative cyan moving signals"></picture></p>
+
+<!-- PROFILE-SYSTEM:GITHUB-INSIGHTS-E10:END -->
+
 ## 🌌 My Developer World
 
 <p align="center"><a href="https://brajesh31-dev.github.io/brajesh31-dev/#world"><strong>Open the interactive world map →</strong></a></p>
@@ -563,89 +619,6 @@ I enjoy moving between different layers of technology, understanding how systems
 </div>
 
 <br/>
-### 📈 GitHub Stats
-
-### 📊 GitHub Overview
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center" valign="top">
-  <a href="https://github.com/brajesh31-dev">
-    <img
-  src="https://github-readme-stats-fast.vercel.app/api?username=brajesh31-dev&include_all_commits=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&rank_icon=default&theme=github_dark&hide_border=true&show_icons=true&number_format=long&disable_animations=true"
-  alt="Brajesh Kumar GitHub Stats"
-  width="100%"
-/>
-  </a>
-</td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/brajesh31-dev">
-        <img src="https://streak-stats.demolab.com/?user=brajesh31-dev&amp;theme=neon&amp;hide_border=true&amp;date_format=j%20M%5B%20Y%5D&amp;border_radius=10&amp;background=0D1117&amp;border=30363D&amp;ring=00C7FF&amp;fire=00C7FF&amp;currStreakNum=00C7FF&amp;sideNums=00C7FF&amp;currStreakLabel=00C7FF&amp;sideLabels=C9D1D9&amp;dates=8B949E&amp;stroke=30363D&amp&cache=latest" alt="Brajesh Kumar GitHub Streak" width="100%" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <a href="https://github.com/brajesh31-dev">
-    <img src="https://github-trophies.vercel.app/?username=brajesh31-dev&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=2&column=6&cache=latest1" alt="GitHub Trophies for brajesh31-dev" width="100%" />
-  </a>
-</p>
-
-### 📊 GitHub Insights
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/brajesh31-dev">
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=brajesh31-dev&amp;theme=github_dark&amp" alt="Brajesh Kumar GitHub Summary Stats" width="100%" />
-      </a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/brajesh31-dev">
-        <img src="./assets/productive-time.svg" alt="Brajesh Kumar Commits by Hour (UTC+5:30)" width="100%" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-<table width="95%" align="center">
-  <tr>
-    <td width="40%" align="center" valign="middle">
-      <img
-        src="https://user-images.githubusercontent.com/74038190/212741999-016fddbd-617a-4448-8042-0ecf907aea25.gif"
-        alt="GitHub activity animation"
-        width="60%"
-      />
-    </td>
-    <td width="60%" align="center" valign="middle">
-      <img
-        src="https://awesome-github-stats.azurewebsites.net/user-stats/brajesh31-dev?cardType=level-alternate&theme=tokyonight&preferLogin=true"
-        alt="brajesh31-dev GitHub statistics"
-        width="100%"
-      />
-    </td>
-  </tr>
-</table>
-
-### 🔥 Contribution Activity
-
-<p align="center">
-  <a href="https://github.com/brajesh31-dev">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=brajesh31-dev&amp;theme=github_dark&amp" alt="Brajesh Kumar Contribution Activity" width="100%" />
-  </a>
-</p>
-
-## 📡 Developer Impact Dashboard
-
-<p align="center">
-  <img src="./assets/impact-dashboard.svg" width="100%" alt="Developer impact dashboard linking to live GitHub statistics" />
-</p>
-
-<p align="center"><em>Live repository, contribution, pull request, issue, star, follower and language signals remain in the GitHub cards above and below. No static numbers are invented here.</em></p>
-
 ## 🖥️ Developer Terminal
 
 <p align="center">
@@ -873,12 +846,6 @@ Keep stacking and clearing lines! 🚀<br/>
 </p>
 <br/>
 <br />
-# 📊GitHub Stats :
-![](https://github-readme-stats.vercel.app/api?username=brajesh31-dev&theme=radical&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=brajesh31-dev&theme=radical&hide_border=false)<br/>
-
-## 🏆GitHub Trophies
-![]()
 
 ---
 [![](https://visitcount.itsvg.in/api?id=brajesh31-dev&icon=0&color=0)](https://visitcount.itsvg.in)
