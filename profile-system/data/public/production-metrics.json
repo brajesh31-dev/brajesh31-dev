@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "title": "Production metrics",
+  "developer": "Brajesh Kumar",
+  "github": "brajesh31-dev",
+  "metrics": [
+    {
+      "metricId": "detection-trend",
+      "label": "Time to detect",
+      "value": null,
+      "displayValue": "No data",
+      "unit": "count",
+      "source": "Production metrics",
+      "scope": "Measured detection delta",
+      "measurementPeriod": null,
+      "lastSuccessfulAt": null,
+      "lastAttemptedAt": null,
+      "verificationStatus": "pending",
+      "status": "unavailable",
+      "evidenceUrl": null,
+      "samples": []
+    },
+    {
+      "metricId": "cost-trend",
+      "label": "Infrastructure cost",
+      "value": null,
+      "displayValue": "No data",
+      "unit": "count",
+      "source": "Production metrics",
+      "scope": "Measured cost delta",
+      "measurementPeriod": null,
+      "lastSuccessfulAt": null,
+      "lastAttemptedAt": null,
+      "verificationStatus": "pending",
+      "status": "unavailable",
+      "evidenceUrl": null,
+      "samples": []
+    },
+    {
+      "metricId": "availability-bars",
+      "label": "GPU cluster availability",
+      "value": null,
+      "displayValue": "No data",
+      "unit": "count",
+      "source": "Production metrics",
+      "scope": "Measured GPU uptime",
+      "measurementPeriod": null,
+      "lastSuccessfulAt": null,
+      "lastAttemptedAt": null,
+      "verificationStatus": "pending",
+      "status": "unavailable",
+      "evidenceUrl": null,
+      "samples": []
+    },
+    {
+      "metricId": "audit-indicators",
+      "label": "Audit findings",
+      "value": null,
+      "displayValue": "No data",
+      "unit": "count",
+      "source": "Production metrics",
+      "scope": "IAM · logs · crypto",
+      "measurementPeriod": null,
+      "lastSuccessfulAt": null,
+      "lastAttemptedAt": null,
+      "verificationStatus": "pending",
+      "status": "unavailable",
+      "evidenceUrl": null,
+      "samples": []
+    }
+  ],
+  "visualStatus": "Measurements unavailable"
+}
