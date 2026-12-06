@@ -22,14 +22,14 @@ Pending enhancements: typing animation, achievement summary, social cards, devel
 
 ## Enhancement 03
 
-The professional header and automated refresh are implemented. Publication and hosted checks are recorded below. The active GitHub account is `brajesh31-dev`.
+The professional header and automated refresh are published on main and verified on the live GitHub profile. The active GitHub account is `brajesh31-dev`.
 
 | Phase | Status and evidence | Files / dependencies | Key commit |
 | --- | --- | --- | --- |
 | E03.01 Repository audit | Verified existing README scope, workflow groups, source contracts and legacy integrations | Existing README, workflows, Developer Universe JSON and productive-time SVG | [b8f8c8f](https://github.com/brajesh31-dev/brajesh31-dev/commit/b8f8c8f) |
 | E03.02 Introduction | Verified native heading and four requested lines | Root README, header layout | [b8f8c8f](https://github.com/brajesh31-dev/brajesh31-dev/commit/b8f8c8f) |
 | E03.03 Buttons | Verified nine links and both SVG variants at 390 px and 840 px | Professional links, platform icons, professional-buttons assets | [c1d5f09](https://github.com/brajesh31-dev/brajesh31-dev/commit/c1d5f09) |
-| E03.04 GitHub statistics | REST and public PR search verified. Contribution GraphQL is gated on a usable token | GitHub config, header collector and snapshot | [648c967](https://github.com/brajesh31-dev/brajesh31-dev/commit/648c967) |
+| E03.04 GitHub statistics | REST, public PR search and GraphQL verified on Actions with the built-in token | GitHub config, header collector and snapshot | [648c967](https://github.com/brajesh31-dev/brajesh31-dev/commit/648c967) |
 | E03.05 Profile views | Retained live current counter. No verifiable historical migration | Profile views config, root README | [c8da59d](https://github.com/brajesh31-dev/brajesh31-dev/commit/c8da59d) |
 | E03.06 WakaTime | Verified official badge. Authenticated native value waits for the matching account key | WakaTime config and collectors | [d18105d](https://github.com/brajesh31-dev/brajesh31-dev/commit/d18105d) |
 | E03.07 GitHub Since | Current account date verified through REST | Header snapshot, README | [18e21f3](https://github.com/brajesh31-dev/brajesh31-dev/commit/18e21f3) |
@@ -44,12 +44,14 @@ The professional header and automated refresh are implemented. Publication and h
 | E03.16 Typing | Both 20-phrase reveal/pause/delete cycles and wrap tested in Chrome | Typing JSON and SVGs | [0238490](https://github.com/brajesh31-dev/brajesh31-dev/commit/0238490) |
 | E03.17 Freshness | Verified timestamp preservation and partial source states | Status snapshot and README renderer | [a23607a](https://github.com/brajesh31-dev/brajesh31-dev/commit/a23607a) |
 | E03.18 Native README rendering | Marker scope, deterministic output and text inventory tested | Root README, generation and scope validation | [462d084](https://github.com/brajesh31-dev/brajesh31-dev/commit/462d084) |
-| E03.19 Actions | Central refresh uses scheduled, push and manual triggers | Update profile header workflow and publish script | [b96988a](https://github.com/brajesh31-dev/brajesh31-dev/commit/b96988a) |
-| E03.20 Themes | Verified native local harness and 39 themed SVGs per theme | Dark and light config, browser checks | [32131d5](https://github.com/brajesh31-dev/brajesh31-dev/commit/32131d5) |
+| E03.19 Actions | Push-triggered refresh ran successfully twice. Scheduled and manual triggers are configured | Update profile header workflow and publish script | [b96988a](https://github.com/brajesh31-dev/brajesh31-dev/commit/b96988a) |
+| E03.20 Themes | Verified both themes on the live profile at 390 px and 1280 px after a mobile table correction. All eight header tables fit | Dark and light config, browser checks | [32131d5](https://github.com/brajesh31-dev/brajesh31-dev/commit/32131d5) |
 | E03.21 Security and tests | 22 automated tests passed before publication. Source bounds, escaping and no-secret logs checked | Header tests and schema | [603e937](https://github.com/brajesh31-dev/brajesh31-dev/commit/603e937) |
 | E03.22 Documentation and manifest | Registered 78 E03 graphics and documented maintenance and source limits | Manifest, changelog and header docs | [44d239c](https://github.com/brajesh31-dev/brajesh31-dev/commit/44d239c) |
-| E03.23 Publication | See the published commit range and workflow evidence below | `main` only, one file per commit | [0a5d0ff](https://github.com/brajesh31-dev/brajesh31-dev/commit/0a5d0ff) |
+| E03.23 Publication | Published on main. Confirmed live GitHub markup, all graphics, themes and responsive table layout | `main` only, one file per commit | [0a5d0ff](https://github.com/brajesh31-dev/brajesh31-dev/commit/0a5d0ff) |
 
+
+The first [Actions refresh](https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/47676235374) and the [mobile-layout refresh](https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/47676454757) completed successfully. The latest verified public calendar snapshot contained 1,417 contributions for 2025-12-07 through 2026-12-06. The npm snapshot contained 410 downloads over the last 30 complete UTC days. [Published implementation history](https://github.com/brajesh31-dev/brajesh31-dev/compare/7d9f1e2...bc8cdfc)
 
 Use the [header guide](documentation/sections/header/professional-header.md) and [data and credentials](documentation/integrations/header-sources.md) to continue. Enhancement 04 awaits a scope brief.
 
