@@ -37,3 +37,8 @@
 - Introduced repository-hosted animated dark and light hero banners with a reduced-motion display.
 - Updated the root profile README hero slot to select the local assets by color scheme.
 - Added generation checks, section specifications and a continuation tracker.
+
+## Enhancement 06 · 2026-12-07
+
+- Relocated the ten curated flagship projects to the exhibition and Atlas before About Me.
+- Added verified destinations, public project pages and a sitemap.
