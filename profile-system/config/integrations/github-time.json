@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "provider": "activitywatch-aggregate",
+  "domain": "github.com",
+  "endpoint": null,
+  "trackingStart": null
+}
