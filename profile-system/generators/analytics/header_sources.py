@@ -1,6 +1,7 @@
 """Collect bounded public aggregates for the native profile header."""
 
 import base64
+from collections import Counter
 import json
 import math
 import os
@@ -126,11 +127,26 @@ def github_rest(identity, config, token, today, fetch=request):
             "stars": integer(repo["stargazers_count"]),
         })
     recent.sort(key=lambda repo: (repo["pushedAt"], repo["name"].casefold()), reverse=True)
+    created = [
+        {"id": repo["id"], "name": repo["name"], "url": f'https://github.com/{username}/{quote(repo["name"])}',
+         "description": clean(repo["description"], 220), "language": clean(repo["language"], 28),
+         "createdAt": datetime.fromisoformat(repo["created_at"].replace("Z", "+00:00")).isoformat(),
+         "stars": integer(repo["stargazers_count"])}
+        for repo in owned
+        if repo["name"].casefold() not in exclusions and not repo["archived"] and not repo["disabled"]
+        and repo.get("created_at") and re.fullmatch(r"[A-Za-z0-9_.-]+", repo["name"])
+    ]
+    created.sort(key=lambda repo: (repo["createdAt"], repo["id"]), reverse=True)
+    languages = Counter(repo["language"] for repo in owned if repo["language"])
     return {
         "followers": integer(user["followers"]), "repositories": public,
         "stars": sum(integer(repo["stargazers_count"]) for repo in owned),
         "createdAt": date.fromisoformat(user["created_at"][:10]).isoformat(),
         "recent": recent[:3],
+        "latestCreated": created[:10],
+        "languages": [{"name": name, "repositories": languages[name]}
+                      for name in sorted(languages, key=lambda name: (-languages[name], name.casefold()))],
+        "avatarUrl": user.get("avatar_url"),
     }
 
 
@@ -148,7 +164,7 @@ def github_calendar(username, days, token, today, fetch=request):
     query = """query($login:String!,$from:DateTime!,$to:DateTime!) {
       user(login:$login) {
         contributionsCollection(from:$from,to:$to) {
-          contributionCalendar { totalContributions }
+          contributionCalendar { totalContributions weeks { contributionDays { date contributionCount } } }
           restrictedContributionsCount
         }
       }
@@ -162,8 +178,31 @@ def github_calendar(username, days, token, today, fetch=request):
     collection = reply["data"]["user"]["contributionsCollection"]
     if integer(collection["restrictedContributionsCount"]):
         raise SourceError("restricted_calendar")
-    return {"total": integer(collection["contributionCalendar"]["totalContributions"]),
-            "from": str(start), "to": str(today)}
+    calendar = collection["contributionCalendar"]
+    result = {"total": integer(calendar["totalContributions"]), "from": str(start), "to": str(today)}
+    return contribution_detail(result, calendar["weeks"], start, today) if "weeks" in calendar else result
+
+
+def contribution_detail(result, weeks, start, today):
+    daily = {}
+    for week in weeks:
+        for day in week["contributionDays"]:
+            when = date.fromisoformat(day["date"])
+            if start <= when <= today:
+                if when in daily:
+                    raise SourceError("duplicate_contribution_day")
+                daily[when] = integer(day["contributionCount"])
+    extent = (today - start).days + 1
+    if len(daily) != extent or sum(daily.values()) != result["total"]:
+        raise SourceError("incomplete_contribution_calendar")
+    result["activeDays"] = sum(count > 0 for count in daily.values())
+    if extent >= 364:
+        first = today - timedelta(days=363)
+        result.update(weeklyFrom=str(first), weeklyTo=str(today), weekly=[
+            sum(daily[first + timedelta(days=week*7 + day)] for day in range(7))
+            for week in range(52)
+        ])
+    return result
 
 
 def wakatime(account, key, fetch=request):
