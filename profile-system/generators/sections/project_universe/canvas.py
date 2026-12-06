@@ -42,7 +42,7 @@ class Canvas:
     def color(self, language):
         index = int(hashlib.sha256((language or "").encode()).hexdigest()[:6], 16)
         hue = (index * 137) % 360
-        return f"hsl({hue},68%,{70 if self.theme == 'dark' else 34}%)"
+        return f"hsl({hue},68%,{70 if self.theme == 'dark' else 27}%)"
 
     def circle(self, x, y, r, fill="none", stroke="none", extra=""):
         self.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{fill}" stroke="{stroke}" {extra}/>')
