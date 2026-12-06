@@ -18,7 +18,40 @@ Implementation is complete. The card follows the hero and displays OPEN TO CONNE
 
 Completed enhancements: **01 · Self-hosted animated hero and profile-system foundation** and **02 · Professional availability card**.
 
-Pending enhancements: typing animation, achievement summary, social cards, developer identity and DNA, engineering visuals, project and package showcases, engineering and DevOps sections, experience and education, achievements, research, analytics, Developer Universe, contributions, decorations, and footer. The folder blueprint records the planned taxonomy. Enhancement 03 awaits a scope brief.
+Pending enhancements: typing animation, achievement summary, social cards, developer identity and DNA, engineering visuals, project and package showcases, engineering and DevOps sections, experience and education, achievements, research, analytics, Developer Universe, contributions, decorations, and footer. The folder blueprint records the planned taxonomy. Enhancement 03 details follow.
+
+## Enhancement 03
+
+The professional header and automated refresh are implemented. Publication and hosted checks are recorded below. The active GitHub account is `brajesh31-dev`.
+
+| Phase | Status and evidence | Files / dependencies | Key commit |
+| --- | --- | --- | --- |
+| E03.01 Repository audit | Verified existing README scope, workflow groups, source contracts and legacy integrations | Existing README, workflows, Developer Universe JSON and productive-time SVG | [b8f8c8f](https://github.com/brajesh31-dev/brajesh31-dev/commit/b8f8c8f) |
+| E03.02 Introduction | Verified native heading and four requested lines | Root README, header layout | [b8f8c8f](https://github.com/brajesh31-dev/brajesh31-dev/commit/b8f8c8f) |
+| E03.03 Buttons | Verified nine links and both SVG variants at 390 px and 840 px | Professional links, platform icons, professional-buttons assets | [c1d5f09](https://github.com/brajesh31-dev/brajesh31-dev/commit/c1d5f09) |
+| E03.04 GitHub statistics | REST and public PR search verified. Contribution GraphQL is gated on a usable token | GitHub config, header collector and snapshot | [648c967](https://github.com/brajesh31-dev/brajesh31-dev/commit/648c967) |
+| E03.05 Profile views | Retained live current counter. No verifiable historical migration | Profile views config, root README | [c8da59d](https://github.com/brajesh31-dev/brajesh31-dev/commit/c8da59d) |
+| E03.06 WakaTime | Verified official badge. Authenticated native value waits for the matching account key | WakaTime config and collectors | [d18105d](https://github.com/brajesh31-dev/brajesh31-dev/commit/d18105d) |
+| E03.07 GitHub Since | Current account date verified through REST | Header snapshot, README | [18e21f3](https://github.com/brajesh31-dev/brajesh31-dev/commit/18e21f3) |
+| E03.08 GitHub Time | Aggregate collector implemented. Tracking is unconfigured | GitHub Time config, optional aggregate endpoint and credential | [140205e](https://github.com/brajesh31-dev/brajesh31-dev/commit/140205e) |
+| E03.09 Achievements | Eight developer-supplied events and six awards tested | Hackathon records and engineering chart generation | [6542fbd](https://github.com/brajesh31-dev/brajesh31-dev/commit/6542fbd) |
+| E03.10 npm analytics | Verified one package against registry metadata and complete daily download coverage | npm config, package registry, source snapshot | [124ee06](https://github.com/brajesh31-dev/brajesh31-dev/commit/124ee06) |
+| E03.11 Engineering Impact | Four native panels and data-driven chart SVGs verified | Dashboard configuration, achievements and npm sources | [415a831](https://github.com/brajesh31-dev/brajesh31-dev/commit/415a831) |
+| E03.12 Production impact | Four panels implemented. Personal measurements and production evidence unavailable | Production records and neutral charts | [d75e071](https://github.com/brajesh31-dev/brajesh31-dev/commit/d75e071) |
+| E03.13 Project performance | Four panels implemented. Dataset taxonomy verified. Project-specific results need evidence | Engineering performance records and UNSW dataset | [1a3445d](https://github.com/brajesh31-dev/brajesh31-dev/commit/1a3445d) |
+| E03.14 Recent projects | Verified three eligible repositories by push time | GitHub REST and recent layout | [63f9d68](https://github.com/brajesh31-dev/brajesh31-dev/commit/63f9d68) |
+| E03.15 Dividers | Four themed decorative animations verified in generated graphics | Divider timings and SVGs | [18e853e](https://github.com/brajesh31-dev/brajesh31-dev/commit/18e853e) |
+| E03.16 Typing | Both 20-phrase reveal/pause/delete cycles and wrap tested in Chrome | Typing JSON and SVGs | [0238490](https://github.com/brajesh31-dev/brajesh31-dev/commit/0238490) |
+| E03.17 Freshness | Verified timestamp preservation and partial source states | Status snapshot and README renderer | [a23607a](https://github.com/brajesh31-dev/brajesh31-dev/commit/a23607a) |
+| E03.18 Native README rendering | Marker scope, deterministic output and text inventory tested | Root README, generation and scope validation | [462d084](https://github.com/brajesh31-dev/brajesh31-dev/commit/462d084) |
+| E03.19 Actions | Central refresh uses scheduled, push and manual triggers | Update profile header workflow and publish script | [b96988a](https://github.com/brajesh31-dev/brajesh31-dev/commit/b96988a) |
+| E03.20 Themes | Verified native local harness and 39 themed SVGs per theme | Dark and light config, browser checks | [32131d5](https://github.com/brajesh31-dev/brajesh31-dev/commit/32131d5) |
+| E03.21 Security and tests | 22 automated tests passed before publication. Source bounds, escaping and no-secret logs checked | Header tests and schema | [603e937](https://github.com/brajesh31-dev/brajesh31-dev/commit/603e937) |
+| E03.22 Documentation and manifest | Registered 78 E03 graphics and documented maintenance and source limits | Manifest, changelog and header docs | [44d239c](https://github.com/brajesh31-dev/brajesh31-dev/commit/44d239c) |
+| E03.23 Publication | See the published commit range and workflow evidence below | `main` only, one file per commit | [0a5d0ff](https://github.com/brajesh31-dev/brajesh31-dev/commit/0a5d0ff) |
+
+
+Use the [header guide](documentation/sections/header/professional-header.md) and [data and credentials](documentation/integrations/header-sources.md) to continue. Enhancement 04 awaits a scope brief.
 
 ## Existing profile sections
 
