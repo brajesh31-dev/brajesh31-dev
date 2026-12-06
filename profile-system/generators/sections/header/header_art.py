@@ -85,11 +85,12 @@ def chart(panel, layout, palette, values):
                       for i, v in enumerate(values)]
             node(root, "polyline", points=" ".join(points), fill="none", stroke=color, stroke_width=1.7)
     elif kind == "segments":
-        if key == "availability-bars":
+        if key == "availability-bars" and not values:
             segments = [(palette["border"], False)] * 9 + [(palette["amber"], False)]
         else:
             keys = {"award-distribution": ("cyan", "blue", "purple"), "event-distribution": ("amber", "muted"),
-                    "traffic-classes": ("blue", "green")}.get(key, (accent,))
+                    "traffic-classes": ("blue", "green"),
+                    "availability-bars": ("green", "amber")}.get(key, (accent,))
             counts = values or [0]
             total = sum(counts)
             if total > 32:
