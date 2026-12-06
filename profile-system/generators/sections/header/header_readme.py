@@ -2,8 +2,9 @@
 
 from datetime import date, datetime, timedelta
 from html import escape
+import re
 from header_cards import dashboard_description, metric_description, repository_description
-from urllib.parse import urlsplit
+from urllib.parse import urlencode, urlsplit
 
 START = b"<!-- PROFILE-SYSTEM:HEADER-E03:START -->"
 END = b"<!-- PROFILE-SYSTEM:HEADER-E03:END -->"
@@ -22,7 +23,8 @@ def replace_header(original, text):
 
 def link(url, inner):
     parts = urlsplit(url)
-    if parts.scheme != "https" or not parts.hostname or parts.username or parts.password:
+    local = re.fullmatch(r"\./profile-system/documentation/[a-z0-9_/-]+\.md(?:#[a-z0-9_-]+)?", url)
+    if not local and (parts.scheme != "https" or not parts.hostname or parts.username or parts.password):
         raise ValueError("Expected a public HTTPS link")
     return f'<a href="{escape(url, quote=True)}">{inner}</a>'
 
@@ -61,6 +63,27 @@ def source_state(record, at, fresh):
     return status
 
 
+def component_destination(config, metric, record):
+    target = config["componentLinks"]["metrics"][metric]
+    username = config["identity"]["username"]
+    if target.startswith("?"):
+        return config["identity"]["github_url"] + target
+    if target == "wakatime":
+        return "https://wakatime.com/@" + config["waka"]["account"]
+    if target == "pull-requests":
+        query = f"author:{username} is:pr is:public"
+        period = record["measurementPeriod"]
+        if period:
+            query += f' created:{period["from"]}..{period["through"]}'
+        return "https://github.com/search?" + urlencode({"q": query, "type": "pullrequests"})
+    if target == "npm-packages":
+        package = record.get("evidenceUrl", "").rsplit("/", 2)[-2] if record.get("evidenceUrl") else ""
+        if record["value"] == 1 and re.fullmatch(r"[a-z0-9-]+", package):
+            return "https://www.npmjs.com/package/" + package
+        target = "engineering-impact.md#published-packages"
+    return "./profile-system/documentation/seo/" + target
+
+
 def render_header(config, presentation, metrics, dashboards):
     identity, settings, links = (config[key] for key in ("identity", "header", "links"))
     sections = [f'# Hey, I\'m {identity["name"]} 👋',
@@ -82,7 +105,8 @@ def render_header(config, presentation, metrics, dashboards):
         sections.append(f"## {title}")
         columns = 4 if group == "achievements" else 3
         width = "24%" if columns == 4 else "32%"
-        cards = [picture(f"statistics-badges/{group}/{key}", "card.svg", metric_description(metrics[key]), width)
+        cards = [link(component_destination(config, key, metrics[key]),
+                      picture(f"statistics-badges/{group}/{key}", "card.svg", metric_description(metrics[key]), width))
                  for key, *_ in specs]
         sections.extend(center(cards[i:i+columns]) for i in range(0, len(cards), columns))
         if group == "github":
@@ -94,8 +118,9 @@ def render_header(config, presentation, metrics, dashboards):
             sections.append(center([link(waka_url, external_badge(badge, "Official WakaTime accumulated coding duration"))]))
     sections.append(divider("circuit"))
     for key, _, _, _ in config["dashboards"]["dashboards"]:
-        sections.append(center([picture(f"dashboards/{key}", "dashboard.svg",
-                                        dashboard_description(identity, dashboards[key]), compact=True)]))
+        dest = "./profile-system/documentation/seo/" + config["componentLinks"]["dashboards"][key]
+        sections.append(center([link(dest, picture(f"dashboards/{key}", "dashboard.svg",
+                                        dashboard_description(identity, dashboards[key]), compact=True))]))
 
     sections.extend((divider("pulse"), "## Recently Updated Projects"))
     recent = presentation["recent"][:config["recent"]["limit"]]
