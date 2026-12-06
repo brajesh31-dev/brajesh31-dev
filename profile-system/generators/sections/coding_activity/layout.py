@@ -58,7 +58,7 @@ class Instrument:
     def render(self):
         defs = f'<defs>{"".join(self.definitions)}</defs>' if self.definitions else ""
         css = "".join(self.styles) + "@media(prefers-reduced-motion:reduce){.motion{animation:none!important}}"
-        return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {self.width} {self.height}" role="img" aria-labelledby="title desc">'
+        return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.width}" height="{self.height}" viewBox="0 0 {self.width} {self.height}" role="img" aria-labelledby="title desc">'
                 f'<title id="title">{escape(self.title)}</title><desc id="desc">{escape(self.description)}</desc>'
                 + defs + f'<style>{css}</style><g font-family="Arial, Helvetica, sans-serif">'
                 + "".join(self.parts) + "</g></svg>\n").encode()
