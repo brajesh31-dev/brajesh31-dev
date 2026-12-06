@@ -82,7 +82,7 @@ def render_readme(config,projects,checks):
             "### Engineering Exhibition"]
     for row in rows(projects):
         width=str(156 if len(row)<6 else 132)
-        result.append(center([f'<a href="#flagship-{p["id"]}">'+image(
+        result.append(center([f'<a href="#user-content-flagship-{p["id"]}">'+image(
             f'projects/{p["id"]}/exhibition',f'{p["name"]} exhibit. Open its project entry.',width)+"</a>" for p in row]))
     result.extend((center([image("decorations/transition","")]),"### Engineering Project Atlas",
                    center([image("project-atlas",f"Curated collection, projects 01 through {len(projects):02}.")])))
@@ -116,7 +116,7 @@ def public_data(identity,config,projects,checks):
         safe={k:p[k] for k in ("id","order","name","category","description","technologies","highlights",
                                "contribution","seoTitle","seoDescription","documentation")}
         safe.update(destination=url,destinationType=kind,
-                    atlas=f'{identity["github_url"]}#flagship-{p["id"]}',
+                    atlas=f'{identity["github_url"]}#user-content-flagship-{p["id"]}',
                     artwork=f'{REPO}/raw/main/profile-system/generated/flagship-projects/projects/{p["id"]}/technical-view/dark/visual.svg')
         public.append(safe)
     return {"version":1,"owner":identity["name"],"github":identity["github_url"],
