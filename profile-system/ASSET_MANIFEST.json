@@ -62,6 +62,68 @@
       ],
       "external_runtime_dependencies": [],
       "status": "implemented"
+    },
+    {
+      "id": "header.professional-status.dark",
+      "section": "header",
+      "subsection": "professional-status",
+      "name": "status",
+      "theme": "dark",
+      "path": "generated/header/professional-status/dark/status.svg",
+      "generator": "generators/sections/header/professional-status/generate.py",
+      "configuration": [
+        "config/identity/developer.json",
+        "config/identity/availability.json",
+        "config/themes/dark.json",
+        "config/animations/professional-status.json",
+        "config/layout/header/professional-status.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 150
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "header.professional-status.light",
+      "section": "header",
+      "subsection": "professional-status",
+      "name": "status",
+      "theme": "light",
+      "path": "generated/header/professional-status/light/status.svg",
+      "generator": "generators/sections/header/professional-status/generate.py",
+      "configuration": [
+        "config/identity/developer.json",
+        "config/identity/availability.json",
+        "config/themes/light.json",
+        "config/animations/professional-status.json",
+        "config/layout/header/professional-status.json"
+      ],
+      "format": "svg",
+      "dimensions": {
+        "width": 840,
+        "height": 150
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
     }
   ]
 }
