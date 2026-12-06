@@ -1,0 +1,86 @@
+{
+  "github": [
+    [
+      "followers",
+      "Followers",
+      "Current account",
+      "cyan"
+    ],
+    [
+      "repositories",
+      "Public repositories",
+      "Owned public repositories",
+      "blue"
+    ],
+    [
+      "profile-views",
+      "Profile views",
+      "Live badge requests",
+      "purple"
+    ],
+    [
+      "total-stars",
+      "Total stars",
+      "Owned public non-forks",
+      "amber"
+    ],
+    [
+      "contributions",
+      "Contributions",
+      "Public contribution calendar · 365 days",
+      "green"
+    ],
+    [
+      "pull-requests",
+      "Pull requests",
+      "Public PRs authored · 365 days",
+      "orange"
+    ]
+  ],
+  "developer-activity": [
+    [
+      "wakatime",
+      "WakaTime",
+      "Tracking since Sep 9, 2025",
+      "cyan"
+    ],
+    [
+      "github-since",
+      "GitHub Since",
+      "Current account",
+      "blue"
+    ],
+    [
+      "github-time",
+      "GitHub Time",
+      "Active browser time · github.com",
+      "purple"
+    ]
+  ],
+  "achievements": [
+    [
+      "hackathon-awards",
+      "Hackathon awards",
+      "Developer-supplied records",
+      "amber"
+    ],
+    [
+      "hackathons",
+      "Hackathons",
+      "Awards and participation",
+      "cyan"
+    ],
+    [
+      "npm-packages",
+      "Published npm packages",
+      "Registry-verified packages",
+      "green"
+    ],
+    [
+      "npm-downloads",
+      "npm downloads",
+      "Latest 30 complete UTC days",
+      "purple"
+    ]
+  ]
+}
