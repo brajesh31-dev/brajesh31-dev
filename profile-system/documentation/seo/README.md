@@ -16,3 +16,5 @@ These documents expose the text and measurement scope behind the [graphical GitH
 - [Developer Passport](developer-passport.md)
 - [Engineering philosophy](engineering-philosophy.md)
 - [Profile views](profile-views.md)
+
+- [Engineering profile and GitOps reference](../engineering/README.md)
