@@ -1,0 +1,10 @@
+{
+  "architecture": [1200, 520],
+  "gitopsDelivery": [1260, 700],
+  "security": [1200, 475],
+  "innovation": [1200, 425],
+  "decisions": [1200, 550],
+  "evidenceCard": [285, 235],
+  "divider": [840, 30],
+  "closingDivider": [840, 52]
+}
