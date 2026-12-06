@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="145" viewBox="0 0 380 145" role="img" aria-labelledby="title description">
+  <title id="title">Portfolio-Genesis</title>
+  <desc id="description">Portfolio-Genesis. BrajeshFolio developer portfolio and selected projects by Brajesh Kumar. HTML, 0 stars, pushed 2026-12-05.</desc>
+  <metadata>{"description":"BrajeshFolio developer portfolio and selected projects by Brajesh Kumar","language":"HTML","name":"Portfolio-Genesis","pushedAt":"2026-12-05T22:26:03+00:00","stars":0,"url":"https://github.com/brajesh31-dev/Portfolio-Genesis"}</metadata>
+  <rect x="0.5" y="0.5" width="379" height="144" rx="8" fill="#161B22" stroke="#30363D" />
+  <g transform="translate(17 16) scale(1)">
+    <path d="M3 4h7l2 3h9v13H3Z" fill="none" stroke="#F0883E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text x="49" y="34" font-size="19" fill="#F0F6FC" font-weight="770" font-family="system-ui, Helvetica, Arial, sans-serif">Portfolio-Genesis</text>
+  <path d="M344 31l14-14m-8 0h8v8" fill="none" stroke="#F0883E" stroke-width="2" />
+  <text x="18" y="61" font-size="14" fill="#8B949E" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">BrajeshFolio developer portfolio and</text>
+  <text x="18" y="78" font-size="14" fill="#8B949E" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">selected projects by Brajesh Kumar</text>
+  <circle cx="21" cy="124" r="4" fill="#F0883E" />
+  <text x="32" y="128" font-size="12" fill="#F0F6FC" font-weight="500" font-family="ui-monospace, Consolas, monospace">HTML · ★ 0 · 2026-12-05</text>
+  <path d="M9 143H371" fill="none" stroke="#F0883E" stroke-width="2" />
+</svg>
