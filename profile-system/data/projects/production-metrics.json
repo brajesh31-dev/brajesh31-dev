@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "metrics": {
+    "detection-trend": null,
+    "cost-trend": null,
+    "availability-bars": null,
+    "audit-indicators": null
+  }
+}
