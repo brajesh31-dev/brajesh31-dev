@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "links": [
+    [
+      "portfolio",
+      "PORTFOLIO",
+      "brajesh31.com",
+      "https://brajesh31.com",
+      "cyan",
+      "globe"
+    ],
+    [
+      "github",
+      "GITHUB",
+      null,
+      null,
+      "primary",
+      "github"
+    ],
+    [
+      "linkedin",
+      "LINKEDIN",
+      null,
+      "https://www.linkedin.com/in/brajesh31/",
+      "blue",
+      "linkedin"
+    ],
+    [
+      "youtube",
+      "YOUTUBE",
+      "Life Between Commits",
+      "https://www.youtube.com/@lifebetweencommit",
+      "red",
+      "youtube"
+    ],
+    [
+      "x",
+      "X",
+      "@lord_Brajesh",
+      "https://x.com/lord_Brajesh",
+      "primary",
+      "x"
+    ],
+    [
+      "medium",
+      "MEDIUM",
+      "@brajesh31",
+      "https://medium.com/@brajesh31",
+      "primary",
+      "medium"
+    ],
+    [
+      "ai-atlas",
+      "AI ATLAS",
+      null,
+      "https://getaiatlas.com/u/brajesh31-dev",
+      "purple",
+      "compass"
+    ],
+    [
+      "instagram",
+      "INSTAGRAM",
+      "@_brajesh31",
+      "https://www.instagram.com/_brajesh31/",
+      "pink",
+      "instagram"
+    ],
+    [
+      "wakatime",
+      "WAKATIME",
+      "Brajesh31",
+      null,
+      "cyan",
+      "clock"
+    ]
+  ]
+}
