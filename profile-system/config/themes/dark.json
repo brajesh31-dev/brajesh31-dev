@@ -1,4 +1,18 @@
 {
+  "coding_activity": {
+    "readmeBackground": "#0d1117",
+    "clockBackground": "#0a131d",
+    "weatherBackground": "#101c24",
+    "instrumentSurface": "#10202e",
+    "border": "#293e50",
+    "primaryText": "#e8f1fa",
+    "secondaryText": "#8ca2b7",
+    "cyan": "#50e1d8",
+    "blue": "#6eabf4",
+    "gold": "#f2c573",
+    "green": "#71d7a5",
+    "instrumentGrid": "#2b4356"
+  },
   "background": [
     "#1b1248",
     "#0c0820",
