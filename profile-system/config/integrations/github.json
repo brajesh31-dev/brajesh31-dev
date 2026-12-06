@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "periodDays": 365,
+  "excludedRepositories": [
+    "brajesh31-dev"
+  ],
+  "includeForks": false,
+  "readTokenEnv": "PROFILE_GITHUB_READ_TOKEN"
+}
