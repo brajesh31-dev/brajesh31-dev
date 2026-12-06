@@ -158,7 +158,7 @@
     <circle cx="0" cy="-57" r="26" fill="none" stroke="#22D3EE" stroke-dasharray="2 5" opacity="0.64" />
   </g>
   <circle cx="123" cy="218" r="3.6" fill="#22D3EE" stroke="none" class="glow" />
-  <text x="123" y="235" font-size="11.9" fill="#F0F6FC" font-weight="750" font-family="system-ui, Helvetica, sans-serif" text-anchor="middle">Multi-Agent Observability</text>
-  <text x="123" y="247" font-size="11.9" fill="#F0F6FC" font-weight="750" font-family="system-ui, Helvetica, sans-serif" text-anchor="middle">with OpenTelemetry</text>
-  <text x="123" y="272" font-size="7.5" fill="#22D3EE" font-weight="650" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">AGENTIC AI / OBSERVABILITY</text>
+  <text x="123" y="235" font-size="14" fill="#F0F6FC" font-weight="750" font-family="system-ui, Helvetica, sans-serif" text-anchor="middle">Multi-Agent Observability</text>
+  <text x="123" y="248" font-size="14" fill="#F0F6FC" font-weight="750" font-family="system-ui, Helvetica, sans-serif" text-anchor="middle">with OpenTelemetry</text>
+  <text x="123" y="272" font-size="8.7" fill="#22D3EE" font-weight="650" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">AGENTIC AI / OBSERVABILITY</text>
 </svg>
