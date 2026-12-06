@@ -53,10 +53,6 @@ def elapsed(start, end):
     return f"{years} y {months} mo"
 
 
-def time_label(stamp):
-    return datetime.fromisoformat(stamp).strftime("%Y-%m-%d %H:%M UTC") if stamp else "—"
-
-
 def source_state(record, at, fresh):
     status = record["status"]
     last = record["lastSuccessfulAt"]
@@ -65,7 +61,7 @@ def source_state(record, at, fresh):
     return status
 
 
-def render_header(config, snapshot, presentation, metrics, dashboards):
+def render_header(config, presentation, metrics, dashboards):
     identity, settings, links = (config[key] for key in ("identity", "header", "links"))
     sections = [f'# Hey, I\'m {identity["name"]} 👋',
                 "\n>\n".join(f"> {line}" for line in settings["introduction"])]
@@ -112,10 +108,6 @@ def render_header(config, snapshot, presentation, metrics, dashboards):
     sections.extend((divider("signal"),
                      center([picture("typing-animation", "typing.svg",
                                      "Think · Build · Innovate · Ship. " + config["typing"]["statements"][0])])))
-    last = max((record["lastSuccessfulAt"] for record in snapshot["sources"].values()
-                if record["lastSuccessfulAt"]), default=None)
-    sections.append(f'<p align="center"><sub>GitHub · WakaTime · npm · Last successful sync {time_label(last)} · '
-                    '<a href="./profile-system/documentation/seo/README.md">Profile data</a></sub></p>')
     return "\n\n".join(sections)
 def present(config, snapshot, achievements, project, production):
     sources = snapshot["sources"]
