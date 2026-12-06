@@ -62,7 +62,18 @@ if __name__ == "__main__":
         if remove_legacy(reference) != outside_block(current):
             raise SystemExit("E08 migration changed unrelated README bytes")
         print("Verified Coding Activity migration and all unrelated README bytes")
-    elif outside(reference) != outside(current):
-        raise SystemExit("A refresh changed README content outside the controlled boundaries")
     else:
+        sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+        from generators.sections.language_analytics import readme as e09
+        if e09.START in current or e09.END in current:
+            # Strip the new managed block, then compare exactly the authorized initial cleanup.
+            current = e09.outside_block(current)
+            if e09.START in reference or e09.END in reference:
+                reference = e09.outside_block(reference)
+            else:
+                reference = e09.remove_legacy(reference)
+            if e09.remove_legacy(current) != current:
+                raise SystemExit("Legacy language analytics content reappeared")
+        if outside(reference) != outside(current):
+            raise SystemExit("A refresh changed README content outside the controlled boundaries")
         print("Verified README refresh scope")
