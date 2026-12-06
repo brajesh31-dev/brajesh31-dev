@@ -14,6 +14,8 @@ FLAGSHIP_START = b"<!-- PROFILE-SYSTEM:FLAGSHIP-PROJECTS-E06:START -->"
 FLAGSHIP_END = b"<!-- PROFILE-SYSTEM:FLAGSHIP-PROJECTS-E06:END -->"
 UNIVERSE_START = b"<!-- PROFILE-SYSTEM:PROJECT-UNIVERSE-E07:START -->"
 UNIVERSE_END = b"<!-- PROFILE-SYSTEM:PROJECT-UNIVERSE-E07:END -->"
+CODING_START = b"<!-- PROFILE-SYSTEM:CODING-ACTIVITY-E08:START -->"
+CODING_END = b"<!-- PROFILE-SYSTEM:CODING-ACTIVITY-E08:END -->"
 
 
 def exclude(document, start, end):
@@ -36,6 +38,11 @@ def outside(document):
             gap, remainder = exclude(suffix, ENGINEERING_START, ENGINEERING_END)
             if UNIVERSE_START in remainder or UNIVERSE_END in remainder:
                 gap_after_engineering, trailing = exclude(remainder, UNIVERSE_START, UNIVERSE_END)
+                if CODING_START in trailing or CODING_END in trailing:
+                    gap_after_universe, suffix = exclude(trailing, CODING_START, CODING_END)
+                    if gap_after_universe not in (b"\n\n", b"\r\n\r\n"):
+                        raise ValueError("Coding Activity must directly follow the Project Universe")
+                    return prefix, middle, gap, gap_after_engineering, gap_after_universe, suffix
                 return prefix, middle, gap, gap_after_engineering, trailing
             return prefix, middle, gap, remainder
         return prefix, middle, suffix
@@ -49,6 +56,12 @@ if __name__ == "__main__":
         if exclude(reference, UNIVERSE_START, UNIVERSE_END) != exclude(current, UNIVERSE_START, UNIVERSE_END):
             raise SystemExit("E07.1 changed README bytes outside the Project Universe boundaries")
         print("Verified E07.1 README scope")
+    elif sys.argv[2:] == ["--e08-migration"]:
+        sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+        from generators.sections.coding_activity.readme import outside_block, remove_legacy
+        if remove_legacy(reference) != outside_block(current):
+            raise SystemExit("E08 migration changed unrelated README bytes")
+        print("Verified Coding Activity migration and all unrelated README bytes")
     elif outside(reference) != outside(current):
         raise SystemExit("A refresh changed README content outside the controlled boundaries")
     else:
