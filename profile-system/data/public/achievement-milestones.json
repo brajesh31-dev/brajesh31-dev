@@ -1,0 +1,287 @@
+{
+  "version": 1,
+  "username": "brajesh31-dev",
+  "scope": "Self-issued snapshot-qualified profile milestones; rolling counts may decrease. Not third-party certification, skill score or security audit.",
+  "badges": [
+    {
+      "group": "building",
+      "id": "project-builder",
+      "title": "Project Builder",
+      "symbol": "PRJ",
+      "scope": "public repositories",
+      "color": "blue",
+      "thresholds": [
+        1,
+        5,
+        10,
+        25,
+        50
+      ],
+      "level": 10,
+      "next": 25,
+      "value": 13,
+      "status": "current",
+      "asOf": "2026-12-07T00:06:47+00:00"
+    },
+    {
+      "group": "building",
+      "id": "contribution-milestone",
+      "title": "Contribution Milestone",
+      "symbol": "CON",
+      "scope": "rolling-year contributions",
+      "color": "green",
+      "thresholds": [
+        100,
+        500,
+        1000,
+        2500,
+        5000
+      ],
+      "level": 1000,
+      "next": 2500,
+      "value": 2054,
+      "status": "current",
+      "asOf": "2026-12-07T00:06:47+00:00"
+    },
+    {
+      "group": "building",
+      "id": "active-days",
+      "title": "Active Days",
+      "symbol": "DAY",
+      "scope": "rolling-year active days",
+      "color": "cyan",
+      "thresholds": [
+        1,
+        5,
+        10,
+        25,
+        50,
+        100
+      ],
+      "level": 10,
+      "next": 25,
+      "value": 13,
+      "status": "current",
+      "asOf": "2026-12-07T00:06:47+00:00"
+    },
+    {
+      "group": "building",
+      "id": "peak-day",
+      "title": "Peak Day",
+      "symbol": "MAX",
+      "scope": "highest daily contributions",
+      "color": "gold",
+      "thresholds": [
+        10,
+        100,
+        500,
+        1000,
+        2500
+      ],
+      "level": 500,
+      "next": 1000,
+      "value": 996,
+      "status": "current",
+      "asOf": "2026-12-07T00:07:02+00:00"
+    },
+    {
+      "group": "building",
+      "id": "commit-craft",
+      "title": "Commit Craft",
+      "symbol": "GIT",
+      "scope": "scanned default-branch commits",
+      "color": "purple",
+      "thresholds": [
+        50,
+        100,
+        500,
+        1000,
+        2500
+      ],
+      "level": 500,
+      "next": 1000,
+      "value": 527,
+      "status": "current",
+      "asOf": "2026-12-07T00:06:57+00:00"
+    },
+    {
+      "group": "shipping",
+      "id": "release-builder",
+      "title": "Release Builder",
+      "symbol": "REL",
+      "scope": "recorded public releases",
+      "color": "cyan",
+      "thresholds": [
+        1,
+        3,
+        5,
+        10,
+        25
+      ],
+      "level": 5,
+      "next": 10,
+      "value": 6,
+      "status": "current",
+      "asOf": "2026-12-07T00:06:49+00:00"
+    },
+    {
+      "group": "shipping",
+      "id": "stable-shipper",
+      "title": "Stable Shipper",
+      "symbol": "SHIP",
+      "scope": "recorded stable releases",
+      "color": "green",
+      "thresholds": [
+        1,
+        3,
+        5,
+        10,
+        25
+      ],
+      "level": 3,
+      "next": 5,
+      "value": 4,
+      "status": "current",
+      "asOf": "2026-12-07T00:06:49+00:00"
+    },
+    {
+      "group": "shipping",
+      "id": "package-publisher",
+      "title": "Package Publisher",
+      "symbol": "NPM",
+      "scope": "verified registry packages",
+      "color": "purple",
+      "thresholds": [
+        1,
+        2,
+        5,
+        10
+      ],
+      "level": 1,
+      "next": 2,
+      "value": 1,
+      "status": "current",
+      "asOf": "2026-12-07T00:06:47+00:00"
+    },
+    {
+      "group": "shipping",
+      "id": "package-reach",
+      "title": "Package Reach",
+      "symbol": "DL",
+      "scope": "npm downloads · last 30 days",
+      "color": "blue",
+      "thresholds": [
+        10,
+        100,
+        500,
+        1000,
+        5000
+      ],
+      "level": 100,
+      "next": 500,
+      "value": 410,
+      "status": "current",
+      "asOf": "2026-12-07T00:06:47+00:00"
+    },
+    {
+      "group": "shipping",
+      "id": "documentation",
+      "title": "Documentation",
+      "symbol": "DOC",
+      "scope": "repos with README detected",
+      "color": "gold",
+      "thresholds": [
+        1,
+        5,
+        10,
+        25,
+        50
+      ],
+      "level": 10,
+      "next": 25,
+      "value": 13,
+      "status": "current",
+      "asOf": "2026-12-07T00:07:02+00:00"
+    },
+    {
+      "group": "shipping",
+      "id": "automation",
+      "title": "Automation",
+      "symbol": "CI",
+      "scope": "repos with CI workflow files",
+      "color": "cyan",
+      "thresholds": [
+        1,
+        5,
+        10,
+        25,
+        50
+      ],
+      "level": 10,
+      "next": 25,
+      "value": 13,
+      "status": "current",
+      "asOf": "2026-12-07T00:07:02+00:00"
+    },
+    {
+      "group": "shipping",
+      "id": "license-coverage",
+      "title": "License Coverage",
+      "symbol": "LIC",
+      "scope": "repos with license detected",
+      "color": "purple",
+      "thresholds": [
+        1,
+        5,
+        10,
+        25,
+        50
+      ],
+      "level": 10,
+      "next": 25,
+      "value": 12,
+      "status": "current",
+      "asOf": "2026-12-07T00:07:02+00:00"
+    },
+    {
+      "group": "shipping",
+      "id": "test-foundations",
+      "title": "Test Foundations",
+      "symbol": "TEST",
+      "scope": "repos with test indicators",
+      "color": "green",
+      "thresholds": [
+        1,
+        5,
+        10,
+        25,
+        50
+      ],
+      "level": 5,
+      "next": 10,
+      "value": 7,
+      "status": "current",
+      "asOf": "2026-12-07T00:07:02+00:00"
+    },
+    {
+      "group": "shipping",
+      "id": "security-policy",
+      "title": "Security Policy",
+      "symbol": "SEC",
+      "scope": "repos with security policy",
+      "color": "blue",
+      "thresholds": [
+        1,
+        5,
+        10,
+        25,
+        50
+      ],
+      "level": 10,
+      "next": 25,
+      "value": 12,
+      "status": "current",
+      "asOf": "2026-12-07T00:07:02+00:00"
+    }
+  ]
+}
