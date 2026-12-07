@@ -28,25 +28,24 @@ def exclude(document, start, end):
 
 
 def outside(document):
-    prefix, tail = exclude(document, START, END)
-    if FLAGSHIP_START in document or FLAGSHIP_END in document:
-        middle, suffix = exclude(tail, FLAGSHIP_START, FLAGSHIP_END)
-        prefix, tail = (prefix, middle), suffix
-    if ABOUT_START in document or ABOUT_END in document:
-        middle, suffix = exclude(tail, ABOUT_START, ABOUT_END)
-        if ENGINEERING_START in document or ENGINEERING_END in document:
-            gap, remainder = exclude(suffix, ENGINEERING_START, ENGINEERING_END)
-            if UNIVERSE_START in remainder or UNIVERSE_END in remainder:
-                gap_after_engineering, trailing = exclude(remainder, UNIVERSE_START, UNIVERSE_END)
-                if CODING_START in trailing or CODING_END in trailing:
-                    gap_after_universe, suffix = exclude(trailing, CODING_START, CODING_END)
-                    if gap_after_universe not in (b"\n\n", b"\r\n\r\n"):
-                        raise ValueError("Coding Activity must directly follow the Project Universe")
-                    return prefix, middle, gap, gap_after_engineering, gap_after_universe, suffix
-                return prefix, middle, gap, gap_after_engineering, trailing
-            return prefix, middle, gap, remainder
-        return prefix, middle, suffix
-    return prefix, tail
+    # Compare all unmanaged bytes and marker order, independent of generator ownership.
+    ordered = [(START, END), (ABOUT_START, ABOUT_END), (FLAGSHIP_START, FLAGSHIP_END),
+               (ENGINEERING_START, ENGINEERING_END), (UNIVERSE_START, UNIVERSE_END),
+               (CODING_START, CODING_END)]
+    gaps = []
+    remaining = document
+    for start, end in ordered:
+        if start not in document and end not in document:
+            if start == START:
+                raise ValueError("Missing header")
+            continue
+        if document.count(start) != 1 or document.count(end) != 1:
+            raise ValueError("Missing or duplicate controlled README markers")
+        gap, remaining = exclude(remaining, start, end)
+        if start == CODING_START and gap not in (b"\n\n", b"\r\n\r\n"):
+            raise ValueError("Coding Activity must directly follow the Project Universe")
+        gaps.extend((start, gap))
+    return tuple(gaps) + (remaining,)
 
 
 if __name__ == "__main__":
