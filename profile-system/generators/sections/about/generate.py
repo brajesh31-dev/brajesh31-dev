@@ -173,7 +173,9 @@ def generate(update_avatar=False):
             dest="./profile-system/documentation/seo/"+dest
         graphic=picture_at(component,name+".svg",alts[index])
         decorative=picture_at(f"decorations/{divider_id}","divider.svg","")
-        pairs.extend((f'<p align="center">{link(dest,graphic)}</p>',f'<p align="center">{decorative}</p>'))
+        # Mixtape and its divider are generated here but displayed with the E07 repository collection.
+        if component != "developer-mixtape":
+            pairs.extend((f'<p align="center">{link(dest,graphic)}</p>',f'<p align="center">{decorative}</p>'))
     readme = SYSTEM.parent/"README.md"
     replacement="\n\n".join(["## 👨🏻‍💻 About Me", "### 🚀 Executive Summary", *cfg["summary"], *pairs])
     write_asset(readme,replace_about(readme.read_bytes(),replacement))
