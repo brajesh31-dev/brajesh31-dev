@@ -150,6 +150,34 @@
 <p align="center">   <img     src="https://user-images.githubusercontent.com/85225156/171937799-8fc9e255-9889-4642-9c92-6df85fb86e82.gif"     width="100%"     height="2"     alt="Divider"   /> </p>
 
 
+<!-- PROFILE-SYSTEM:ABOUT-E04:START -->
+
+## 👨🏻‍💻 About Me
+
+### 🚀 Executive Summary
+
+I work across **software engineering, artificial intelligence, machine learning, DevOps, platform engineering, and automation**, building and improving systems from development to deployment.
+
+My work ranges from designing and shipping **full-stack applications, intelligent agents, developer tools, and open-source libraries** to working with AI/ML models, model training, LLM applications, retrieval-augmented generation, and intelligent automation.
+
+Beyond individual projects, I'm involved in **developer communities, technical initiatives, research, hackathons, and product development**, where I work across engineering, infrastructure, innovation, and community building.
+
+I enjoy moving between different layers of technology, understanding how systems fit together, experimenting with emerging technologies, and transforming complex ideas into practical solutions that can be built, deployed, and used in the real world.
+
+<p align="center"><a href="./profile-system/documentation/seo/developer-profile.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/about/developer-identity/dark/identity.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/about/developer-identity/light/identity.svg"><img src="./profile-system/generated/about/developer-identity/dark/identity.svg" width="100%" alt="Brajesh Kumar, Developer Identity Studio. Public repositories 13. Contributions 2078. Total stars 0. Followers 2. Active days 13."></picture></a></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/about/decorations/circuit-diamond/dark/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/about/decorations/circuit-diamond/light/divider.svg"><img src="./profile-system/generated/about/decorations/circuit-diamond/dark/divider.svg" width="100%" alt=""></picture></p>
+
+<p align="center"><a href="https://brajesh31.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/about/developer-passport/dark/passport.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/about/developer-passport/light/passport.svg"><img src="./profile-system/generated/about/developer-passport/dark/passport.svg" width="100%" alt="Developer Passport. Beyond the Code. Think, Create, Evolve."></picture></a></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/about/decorations/energy-pulse/dark/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/about/decorations/energy-pulse/light/divider.svg"><img src="./profile-system/generated/about/decorations/energy-pulse/dark/divider.svg" width="100%" alt=""></picture></p>
+
+<p align="center"><a href="./profile-system/documentation/seo/engineering-philosophy.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/about/engineering-mindset/dark/mindset.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/about/engineering-mindset/light/mindset.svg"><img src="./profile-system/generated/about/engineering-mindset/dark/mindset.svg" width="100%" alt="Engineering Mindset. Explore, Engineer, Create, Evolve."></picture></a></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/about/decorations/closing-wave/dark/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/about/decorations/closing-wave/light/divider.svg"><img src="./profile-system/generated/about/decorations/closing-wave/dark/divider.svg" width="100%" alt=""></picture></p>
+
+<!-- PROFILE-SYSTEM:ABOUT-E04:END -->
+
 <!-- PROFILE-SYSTEM:FLAGSHIP-PROJECTS-E06:START -->
 
 <a name="flagship-projects"></a>
@@ -267,38 +295,6 @@ A selection of projects that represent the systems I build across AI, full-stack
 
 <!-- PROFILE-SYSTEM:FLAGSHIP-PROJECTS-E06:END -->
 
-<!-- PROFILE-SYSTEM:ABOUT-E04:START -->
-
-## 👨🏻‍💻 About Me
-
-### 🚀 Executive Summary
-
-I work across **software engineering, artificial intelligence, machine learning, DevOps, platform engineering, and automation**, building and improving systems from development to deployment.
-
-My work ranges from designing and shipping **full-stack applications, intelligent agents, developer tools, and open-source libraries** to working with AI/ML models, model training, LLM applications, retrieval-augmented generation, and intelligent automation.
-
-Beyond individual projects, I'm involved in **developer communities, technical initiatives, research, hackathons, and product development**, where I work across engineering, infrastructure, innovation, and community building.
-
-I enjoy moving between different layers of technology, understanding how systems fit together, experimenting with emerging technologies, and transforming complex ideas into practical solutions that can be built, deployed, and used in the real world.
-
-<p align="center"><a href="./profile-system/documentation/seo/developer-profile.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/about/developer-identity/dark/identity.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/about/developer-identity/light/identity.svg"><img src="./profile-system/generated/about/developer-identity/dark/identity.svg" width="100%" alt="Brajesh Kumar, Developer Identity Studio. Public repositories 13. Contributions 2078. Total stars 0. Followers 2. Active days 13."></picture></a></p>
-
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/about/decorations/circuit-diamond/dark/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/about/decorations/circuit-diamond/light/divider.svg"><img src="./profile-system/generated/about/decorations/circuit-diamond/dark/divider.svg" width="100%" alt=""></picture></p>
-
-<p align="center"><a href="https://brajesh31.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/about/developer-passport/dark/passport.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/about/developer-passport/light/passport.svg"><img src="./profile-system/generated/about/developer-passport/dark/passport.svg" width="100%" alt="Developer Passport. Beyond the Code. Think, Create, Evolve."></picture></a></p>
-
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/about/decorations/energy-pulse/dark/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/about/decorations/energy-pulse/light/divider.svg"><img src="./profile-system/generated/about/decorations/energy-pulse/dark/divider.svg" width="100%" alt=""></picture></p>
-
-<p align="center"><a href="./profile-system/documentation/seo/latest-repositories.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/about/developer-mixtape/dark/mixtape.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/about/developer-mixtape/light/mixtape.svg"><img src="./profile-system/generated/about/developer-mixtape/dark/mixtape.svg" width="100%" alt="Developer Mixtape. 10 latest-created public repositories: AirKey-Vision, ChatterSphere, FailureLens-AI, Portfolio-Evolution, GitScope, VerityCore, Blogora, Flexora, Portfolio-Genesis, SkyCast."></picture></a></p>
-
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/about/decorations/signal-divider/dark/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/about/decorations/signal-divider/light/divider.svg"><img src="./profile-system/generated/about/decorations/signal-divider/dark/divider.svg" width="100%" alt=""></picture></p>
-
-<p align="center"><a href="./profile-system/documentation/seo/engineering-philosophy.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/about/engineering-mindset/dark/mindset.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/about/engineering-mindset/light/mindset.svg"><img src="./profile-system/generated/about/engineering-mindset/dark/mindset.svg" width="100%" alt="Engineering Mindset. Explore, Engineer, Create, Evolve."></picture></a></p>
-
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/about/decorations/closing-wave/dark/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/about/decorations/closing-wave/light/divider.svg"><img src="./profile-system/generated/about/decorations/closing-wave/dark/divider.svg" width="100%" alt=""></picture></p>
-
-<!-- PROFILE-SYSTEM:ABOUT-E04:END -->
-
 <!-- PROFILE-SYSTEM:ENGINEERING-E05:START -->
 
 <table width="100%">
@@ -412,6 +408,10 @@ I enjoy moving between different layers of technology, understanding how systems
 
 ## 🌌 My Project Universe
 
+<p align="center"><a href="./profile-system/documentation/seo/latest-repositories.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/about/developer-mixtape/dark/mixtape.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/about/developer-mixtape/light/mixtape.svg"><img src="./profile-system/generated/about/developer-mixtape/dark/mixtape.svg" width="100%" alt="Developer Mixtape. 10 latest-created public repositories: AirKey-Vision, ChatterSphere, FailureLens-AI, Portfolio-Evolution, GitScope, VerityCore, Blogora, Flexora, Portfolio-Genesis, SkyCast."></picture></a></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/about/decorations/signal-divider/dark/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/about/decorations/signal-divider/light/divider.svg"><img src="./profile-system/generated/about/decorations/signal-divider/dark/divider.svg" width="100%" alt=""></picture></p>
+
 <p align="center"><a href="./profile-system/documentation/seo/project-universe.md#project-constellation"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/project-universe/constellation/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/project-universe/constellation/light/visual.svg"><img src="./profile-system/generated/project-universe/constellation/dark/visual.svg" width="100%" alt="The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: AirKey-Vision, ChatterSphere, FailureLens-AI, Portfolio-Evolution"></picture></a></p>
 
 <p align="center"><a href="./profile-system/documentation/seo/project-universe.md#project-launch-sequence"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/project-universe/launch/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/project-universe/launch/light/visual.svg"><img src="./profile-system/generated/project-universe/launch/dark/visual.svg" width="100%" alt="An animated timeline shows the selected repositories in creation order, oldest first. Repositories: VerityCore, GitScope, Portfolio-Evolution, FailureLens-AI, ChatterSphere, AirKey-Vision"></picture></a></p>
@@ -455,6 +455,8 @@ I enjoy moving between different layers of technology, understanding how systems
     <td width="50%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/coding-activity/commit-weather/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/coding-activity/commit-weather/light/visual.svg"><img src="./profile-system/generated/coding-activity/commit-weather/dark/visual.svg" width="100%" alt="Commit Weather. Thunderstorm metaphor. 1,766 contributions for Nov 30 – Dec 6, 2026, compared with 13 for Nov 23 – 29, 2026. Increased activity."></picture></td>
   </tr>
 </table>
+
+<p align="center"><a href="./profile-system/documentation/seo/github-insights.md#productive-time"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/productive-time/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/productive-time/light/visual.svg"><img src="./profile-system/generated/github-insights/productive-time/dark/visual.svg" width="100%" alt="Productive Time: Commits by hour · IST (UTC+05:30)"></picture></a></p>
 
 <table width="100%">
   <tr>
@@ -505,11 +507,9 @@ I enjoy moving between different layers of technology, understanding how systems
 
 ### Coding Statistics & Productivity
 
-<p align="center"><a href="https://github.com/brajesh31-dev"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=brajesh31-dev&amp;theme=github_dark" alt="Original GitHub Summary Stats" width="50%"></a><a href="https://github.com/brajesh31-dev"><img src="./assets/productive-time.svg" alt="Original Commit Hour Chart" width="50%"></a></p>
+<p align="center"><a href="https://github.com/brajesh31-dev"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=brajesh31-dev&amp;theme=github_dark" alt="Original GitHub Summary Stats" width="50%"></a><a href="./profile-system/documentation/seo/github-insights.md#summary"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/summary/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/summary/light/visual.svg"><img src="./profile-system/generated/github-insights/summary/dark/visual.svg" width="50%" alt="GitHub Summary Stats: Measured activity with explicit reporting scope"></picture></a></p>
 
-<p align="center"><a href="./profile-system/documentation/seo/github-insights.md#summary"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/summary/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/summary/light/visual.svg"><img src="./profile-system/generated/github-insights/summary/dark/visual.svg" width="50%" alt="GitHub Summary Stats: Measured activity with explicit reporting scope"></picture></a><a href="./profile-system/documentation/seo/github-insights.md#productive-time"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/productive-time/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/productive-time/light/visual.svg"><img src="./profile-system/generated/github-insights/productive-time/dark/visual.svg" width="50%" alt="Productive Time: Commits by hour · IST (UTC+05:30)"></picture></a></p>
-
-<p align="center"><a href="https://user-images.githubusercontent.com/74038190/212741999-016fddbd-617a-4448-8042-0ecf907aea25.gif"><img src="https://user-images.githubusercontent.com/74038190/212741999-016fddbd-617a-4448-8042-0ecf907aea25.gif" alt="Original Octocat Activity GIF" width="40%"></a><a href="https://awesome-github-stats.azurewebsites.net/user-stats/brajesh31-dev?cardType=level-alternate&amp;theme=tokyonight&amp;preferLogin=true"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/awesome-fallback/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/awesome-fallback/light/visual.svg"><img src="./profile-system/generated/github-insights/awesome-fallback/dark/visual.svg" width="60%" alt="Developer Statistics — original Awesome GitHub Stats provider unavailable"></picture></a></p>
+<p align="center"><a href="https://user-images.githubusercontent.com/74038190/212741999-016fddbd-617a-4448-8042-0ecf907aea25.gif"><img src="https://user-images.githubusercontent.com/74038190/212741999-016fddbd-617a-4448-8042-0ecf907aea25.gif" alt="Original Octocat Activity GIF" width="40%"></a></p>
 
 <p align="center"><a href="./profile-system/documentation/seo/github-insights.md#breakdown"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/breakdown/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/breakdown/light/visual.svg"><img src="./profile-system/generated/github-insights/breakdown/dark/visual.svg" width="50%" alt="Contribution Breakdown: GitHub GraphQL contribution categories"></picture></a><a href="./profile-system/documentation/seo/github-insights.md#monthly"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/monthly/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/monthly/light/visual.svg"><img src="./profile-system/generated/github-insights/monthly/dark/visual.svg" width="50%" alt="Monthly Activity Comparison: Recorded daily counts grouped by calendar month"></picture></a></p>
 
