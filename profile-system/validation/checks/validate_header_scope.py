@@ -64,6 +64,11 @@ if __name__ == "__main__":
         print("Verified Coding Activity migration and all unrelated README bytes")
     else:
         sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+        from generators.sections.achievement_milestones import generate as e12
+        if e12.START in reference and e12.START not in current:
+            raise SystemExit("E12 milestone block disappeared")
+        current = e12.outside_block(current)
+        reference = e12.outside_block(reference)
         from generators.sections.contribution_universe import readme as e11
         if e11.START in current or e11.END in current:
             current = e11.outside_block(current)
