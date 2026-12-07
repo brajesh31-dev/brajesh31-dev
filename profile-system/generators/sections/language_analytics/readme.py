@@ -68,11 +68,19 @@ def picture(key, alt, width=100):
            f'<img src="{p}/dark/visual.svg" width="{width}%" alt="{escape(alt, quote=True)}"></picture>')
     return art if key == "divider" else f'<a href="./profile-system/{DOC}#{key}">{art}</a>'
 
+ORIGINAL_LANGUAGE_CARDS=(
+    ("https://github-readme-stats.vercel.app/api/top-langs/?username=brajesh31-dev&layout=compact&theme=github_dark&hide_border=true&title_color=00C7FF&text_color=C9D1D9&bg_color=0D1117&cache_seconds=21600","Brajesh Kumar Top Languages"),
+    ("https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=brajesh31-dev&theme=github_dark","Repository Language Distribution for brajesh31-dev"),
+)
+def original(i):
+    url,alt=ORIGINAL_LANGUAGE_CARDS[i]
+    return f'<a href="https://github.com/brajesh31-dev?tab=repositories"><img src="{escape(url,quote=True)}" width="50%" alt="{escape(alt,quote=True)}"></a>'
+
 def render(descriptions):
     # Avoid GitHub's content-sized HTML tables. Adjacent images are inline
     # and the percentage is relative to the full paragraph, not a table cell.
     # No whitespace between pictures, so the pair occupies exactly 100%.
     def pair(a, b):
         return '<p align="center">' + picture(a, descriptions.get(a, ""), 50) + picture(b, descriptions.get(b, ""), 50) + '</p>'
-    return "\n\n".join((HEADING, pair(KEYS[0], KEYS[1]), pair(KEYS[2], KEYS[3]),
+    return "\n\n".join((HEADING, pair(KEYS[0], KEYS[1]), '<p align="center">'+original(0)+original(1)+'</p>', pair(KEYS[2], KEYS[3]),
                          *(f'<p align="center">{picture(k, descriptions.get(k, ""))}</p>' for k in KEYS[4:]))) + "\n"
