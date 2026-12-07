@@ -145,7 +145,9 @@ class CodingActivityTests(unittest.TestCase):
         before, section=document.split(readme.START)
         self.assertTrue(before.endswith(readme.AFTER+b"\n\n"))
         section,_=section.split(readme.END)
-        self.assertEqual(section.count(b"<picture>"),3)
+        self.assertEqual(section.count(b"<picture>"),4)
+        self.assertIn(b"github-insights/productive-time/dark/visual.svg",section)
+        self.assertNotIn(b"./assets/productive-time.svg",document)
         for preserve in (readme.CAPTION,readme.WAKA_CHART,readme.RANKER_BADGE,readme.GIF,"WakaTime Statistics"):
             self.assertEqual(section.count(preserve.encode()),1)
         self.assertNotIn(b"### ",section)
