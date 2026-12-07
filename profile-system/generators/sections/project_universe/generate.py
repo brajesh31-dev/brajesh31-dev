@@ -85,7 +85,12 @@ def descriptions(key, data):
 
 
 def readme(data):
-    lines = ["## 🌌 My Project Universe"]
+    # The existing E04 artwork is refreshed before E07; display it here exactly once.
+    tracks = load_config(SYSTEM / "data/public/latest-repositories.json")["repositories"]
+    alt = f"Developer Mixtape. {len(tracks)} latest-created public repositories: " + ", ".join(x["name"] for x in tracks) + "."
+    mixtape = picture("developer-mixtape", "mixtape.svg", alt).replace("/generated/header/", "/generated/about/")
+    mixtape_divider = picture("decorations/signal-divider", "divider.svg", "").replace("/generated/header/", "/generated/about/")
+    lines = ["## 🌌 My Project Universe", f'<p align="center">{link("./profile-system/documentation/seo/latest-repositories.md", mixtape)}</p>', f'<p align="center">{mixtape_divider}</p>']
     for key in COMPONENTS:
         art = picture(key, "visual.svg", descriptions(key, data)).replace("/generated/header/", f"/{FOLDER}/")
         if key != "divider":
