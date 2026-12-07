@@ -688,131 +688,98 @@ Every contribution leaves a mark. Watch my coding journey take shape through thi
 
 <!-- PROFILE-SYSTEM:TECHNICAL-EXPERTISE-E13:START -->
 
-## 🎯 Technical Expertise & AI Atlas
+## 🎯 Technical Expertise
 
-A technology inventory spanning software engineering, intelligent systems, cloud delivery and developer tooling. The original technology selections below describe my profile stack; repository language usage is reported separately in [Programming Language Analytics](#-programming-language-analytics).
+<table width="100%">
+  <tr>
+    <th colspan="2" align="left">💻 Software Engineering</th>
+  </tr>
+  <tr>
+    <td width="26%" align="left" valign="middle"><strong>Programming Languages &amp; Web</strong></td>
+    <td width="74%" align="center" valign="middle">
+      <img src="https://skillicons.dev/icons?i=c&amp;theme=dark" height="52" alt="C icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=cpp&amp;theme=dark" height="52" alt="C++ icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=java&amp;theme=dark" height="52" alt="Java icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=js&amp;theme=dark" height="52" alt="JavaScript icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=ts&amp;theme=dark" height="52" alt="TypeScript icon" /><br />
+      <img src="https://skillicons.dev/icons?i=py&amp;theme=dark" height="52" alt="Python icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=go&amp;theme=dark" height="52" alt="Go icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=dart&amp;theme=dark" height="52" alt="Dart icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=html&amp;theme=dark" height="52" alt="HTML icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=css&amp;theme=dark" height="52" alt="CSS icon" />
+    </td>
+  </tr>
+  <tr>
+    <td width="26%" align="left" valign="middle"><strong>Frontend Engineering</strong></td>
+    <td width="74%" align="center" valign="middle">
+      <img src="https://skillicons.dev/icons?i=react&amp;theme=dark" height="52" alt="React icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=vite&amp;theme=dark" height="52" alt="Vite icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=tailwind&amp;theme=dark" height="52" alt="Tailwind CSS icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=bootstrap&amp;theme=dark" height="52" alt="Bootstrap icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=materialui&amp;theme=dark" height="52" alt="Material UI icon" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/chartjs/chartjs-original.svg" height="52" alt="Chart.js logo" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/framermotion/framermotion-original.svg" height="52" alt="Framer Motion logo" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/reactrouter/reactrouter-original.svg" height="52" alt="React Router logo" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/headlessui" height="52" alt="Headless UI logo" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/leaflet" height="52" alt="Leaflet logo" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/fontawesome" height="52" alt="Font Awesome logo" />&nbsp;&nbsp;<img src="https://react-leaflet.js.org/img/logo.svg" height="52" alt="React Leaflet logo" />
+    </td>
+  </tr>
+  <tr>
+    <td width="26%" align="left" valign="middle"><strong>Backend &amp; API Engineering</strong></td>
+    <td width="74%" align="center" valign="middle">
+      <img src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark" height="52" alt="Node.js icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=express&amp;theme=dark" height="52" alt="Express.js icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=fastapi&amp;theme=dark" height="52" alt="FastAPI icon" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/nodemailer/nodemailer@0780032250ad5c566b5d8e6fd56ca8c210e423ec/assets/nm_logo_200x136.png" height="52" alt="Nodemailer logo" />
+    </td>
+  </tr>
+  <tr>
+    <td width="26%" align="left" valign="middle"><strong>Databases</strong></td>
+    <td width="74%" align="center" valign="middle">
+      <img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" height="52" alt="MySQL icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=mongodb&amp;theme=dark" height="52" alt="MongoDB icon" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mongoose/mongoose-original.svg" height="52" alt="Mongoose logo" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/phpmyadmin" height="52" alt="phpMyAdmin logo" />
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2" align="left">🤖 AI &amp; Intelligent Systems</th>
+  </tr>
+  <tr>
+    <td width="26%" align="left" valign="middle"><strong>AI / Machine Learning</strong></td>
+    <td width="74%" align="center" valign="middle">
+      <img src="https://skillicons.dev/icons?i=pytorch&amp;theme=dark" height="52" alt="PyTorch icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=tensorflow&amp;theme=dark" height="52" alt="TensorFlow icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=sklearn&amp;theme=dark" height="52" alt="scikit-learn icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=opencv&amp;theme=dark" height="52" alt="OpenCV icon" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/keras/keras-original.svg" height="52" alt="Keras logo" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/numpy/numpy-original.svg" height="52" alt="NumPy logo" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pandas/pandas-original.svg" height="52" alt="Pandas logo" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/matplotlib/matplotlib-original.svg" height="52" alt="Matplotlib logo" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jupyter/jupyter-original.svg" height="52" alt="Jupyter logo" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/mwaskom/seaborn@c1cb287835852406691aed60ea0c62710f2c6b18/doc/_static/logo-mark-darkbg.svg" height="52" alt="Seaborn logo" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/librosa/librosa@08e2c0a20d650fe00f10aaf3a1eaa9698ac19641/docs/img/librosa_logo_dark.svg" height="52" alt="Librosa logo" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/DEAP/deap@8a96fd3a75026f7b30e835f595a5199c75634ddf/doc/_static/deap_icon-39x55.png" height="52" alt="DEAP logo" />
+    </td>
+  </tr>
+  <tr>
+    <td width="26%" align="left" valign="middle"><strong>Generative AI, LLMs &amp; Agents</strong></td>
+    <td width="74%" align="center" valign="middle">
+      <img src="https://cdn.simpleicons.org/googlegemini" height="52" alt="Gemini API logo" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/google" height="52" alt="Google Generative AI logo" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/langchain" height="52" alt="LangChain logo" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/langgraph" height="52" alt="LangGraph logo" />
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2" align="left">☁️ Cloud &amp; Engineering</th>
+  </tr>
+  <tr>
+    <td width="26%" align="left" valign="middle"><strong>Cloud Platforms</strong></td>
+    <td width="74%" align="center" valign="middle">
+      <img src="https://skillicons.dev/icons?i=aws&amp;theme=dark" height="52" alt="AWS icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=azure&amp;theme=dark" height="52" alt="Microsoft Azure icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=vercel&amp;theme=dark" height="52" alt="Vercel icon" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/hostinger" height="52" alt="Hostinger logo" />
+    </td>
+  </tr>
+  <tr>
+    <td width="26%" align="left" valign="middle"><strong>DevOps &amp; Infrastructure</strong></td>
+    <td width="74%" align="center" valign="middle">
+      <img src="https://skillicons.dev/icons?i=docker&amp;theme=dark" height="52" alt="Docker icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=jenkins&amp;theme=dark" height="52" alt="Jenkins icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=linux&amp;theme=dark" height="52" alt="Linux icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=githubactions&amp;theme=dark" height="52" alt="GitHub Actions icon" />
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2" align="left">🧰 Development Tools</th>
+  </tr>
+  <tr>
+    <td width="26%" align="left" valign="middle"><strong>Developer Tools</strong></td>
+    <td width="74%" align="center" valign="middle">
+      <img src="https://skillicons.dev/icons?i=git&amp;theme=dark" height="52" alt="Git icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=github&amp;theme=dark" height="52" alt="GitHub icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=gitlab&amp;theme=dark" height="52" alt="GitLab icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=vscode&amp;theme=dark" height="52" alt="Visual Studio Code icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=webstorm&amp;theme=dark" height="52" alt="WebStorm icon" /><br />
+      <img src="https://skillicons.dev/icons?i=npm&amp;theme=dark" height="52" alt="npm icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=webpack&amp;theme=dark" height="52" alt="Webpack icon" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jira/jira-original.svg" height="52" alt="Jira logo" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postman/postman-original.svg" height="52" alt="Postman logo" />
+    </td>
+  </tr>
+  <tr>
+    <td width="26%" align="left" valign="middle"><strong>Testing &amp; Observability</strong></td>
+    <td width="74%" align="center" valign="middle">
+      <img src="https://skillicons.dev/icons?i=jest&amp;theme=dark" height="52" alt="Jest icon" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pytest/pytest-original.svg" height="52" alt="PyTest logo" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/opentelemetry/F5A800" height="52" alt="OpenTelemetry logo" />
+    </td>
+  </tr>
+  <tr>
+    <td width="26%" align="left" valign="middle"><strong>Authentication &amp; Payments</strong></td>
+    <td width="74%" align="center" valign="middle">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/oauth/oauth-original.svg" height="52" alt="OAuth 2.0 logo" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/jsonwebtokens/00C7FF" height="52" alt="JSON Web Tokens logo" />&nbsp;&nbsp;<img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Stripe_Logo,_revised_2016.svg" height="52" alt="Stripe wordmark" />
+    </td>
+  </tr>
+</table>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/technical-expertise/engineering-stack/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/technical-expertise/engineering-stack/light/visual.svg"><img src="./profile-system/generated/technical-expertise/engineering-stack/dark/visual.svg" width="100%" alt="Brajesh Kumar technical expertise: six technology domains, qualitative inventory rather than proficiency scores."></picture></p>
-
-### 💻 Software Engineering
-
-#### Programming Languages & Web
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c&amp;theme=dark" height="55" alt="C icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=cpp&amp;theme=dark" height="55" alt="C++ icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=java&amp;theme=dark" height="55" alt="Java icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=js&amp;theme=dark" height="55" alt="JavaScript icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=ts&amp;theme=dark" height="55" alt="TypeScript icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=py&amp;theme=dark" height="55" alt="Python icon" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=go&amp;theme=dark" height="55" alt="Go icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=dart&amp;theme=dark" height="55" alt="Dart icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=html&amp;theme=dark" height="55" alt="HTML icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=css&amp;theme=dark" height="55" alt="CSS icon" />
-</p>
-
-C · C++ · Java · JavaScript · TypeScript · Python · Go · Dart · HTML · CSS
-
-#### Frontend Engineering
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react&amp;theme=dark" height="45" alt="React icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=vite&amp;theme=dark" height="45" alt="Vite icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=tailwind&amp;theme=dark" height="45" alt="Tailwind CSS icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=bootstrap&amp;theme=dark" height="45" alt="Bootstrap icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=materialui&amp;theme=dark" height="45" alt="Material UI icon" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/chartjs/chartjs-original.svg" height="45" alt="Chart.js logo" />
-</p>
-
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/framermotion/framermotion-original.svg" height="45" alt="Framer Motion logo" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/reactrouter/reactrouter-original.svg" height="45" alt="React Router logo" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/headlessui" height="45" alt="Headless UI logo" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/leaflet" height="45" alt="Leaflet logo" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/fontawesome" height="45" alt="Font Awesome logo" />&nbsp;&nbsp;<img src="https://react-leaflet.js.org/img/logo.svg" height="45" alt="React Leaflet logo" />
-</p>
-
-React · Vite · Tailwind CSS · Bootstrap · Material UI · Chart.js · Framer Motion · React Router · Headless UI · Leaflet · Font Awesome · React Leaflet
-
-#### Backend & API Engineering
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark" height="55" alt="Node.js icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=express&amp;theme=dark" height="55" alt="Express.js icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=fastapi&amp;theme=dark" height="55" alt="FastAPI icon" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/nodemailer/nodemailer@0780032250ad5c566b5d8e6fd56ca8c210e423ec/assets/nm_logo_200x136.png" height="55" alt="Nodemailer logo" />
-</p>
-
-Node.js · Express.js · FastAPI · Nodemailer
-
-#### Databases
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" height="55" alt="MySQL icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=mongodb&amp;theme=dark" height="55" alt="MongoDB icon" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mongoose/mongoose-original.svg" height="55" alt="Mongoose logo" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/phpmyadmin" height="55" alt="phpMyAdmin logo" />
-</p>
-
-MySQL · MongoDB · Mongoose · phpMyAdmin
-
-### 🤖 AI & Intelligent Systems
-
-#### AI / Machine Learning
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=pytorch&amp;theme=dark" height="45" alt="PyTorch icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=tensorflow&amp;theme=dark" height="45" alt="TensorFlow icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=sklearn&amp;theme=dark" height="45" alt="scikit-learn icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=opencv&amp;theme=dark" height="45" alt="OpenCV icon" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/keras/keras-original.svg" height="45" alt="Keras logo" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/numpy/numpy-original.svg" height="45" alt="NumPy logo" />
-</p>
-
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pandas/pandas-original.svg" height="45" alt="Pandas logo" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/matplotlib/matplotlib-original.svg" height="45" alt="Matplotlib logo" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jupyter/jupyter-original.svg" height="45" alt="Jupyter logo" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/mwaskom/seaborn@c1cb287835852406691aed60ea0c62710f2c6b18/doc/_static/logo-mark-darkbg.svg" height="45" alt="Seaborn logo" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/librosa/librosa@08e2c0a20d650fe00f10aaf3a1eaa9698ac19641/docs/img/librosa_logo_dark.svg" height="45" alt="Librosa logo" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/DEAP/deap@8a96fd3a75026f7b30e835f595a5199c75634ddf/doc/_static/deap_icon-39x55.png" height="45" alt="DEAP logo" />
-</p>
-
-PyTorch · TensorFlow · scikit-learn · OpenCV · Keras · NumPy · Pandas · Matplotlib · Jupyter · Seaborn · Librosa · DEAP
-
-#### Generative AI, LLMs & Agents
-
-<p align="center">
-  <img src="https://cdn.simpleicons.org/googlegemini" height="55" alt="Gemini API logo" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/google" height="55" alt="Google Generative AI logo" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/langchain" height="55" alt="LangChain logo" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/langgraph" height="48" alt="LangGraph logo" />
-</p>
-
-Gemini API · Google Generative AI · LangChain · LangGraph
-
-#### AI Atlas
-
-Explore my AI Atlas developer profile:
+### 🤖 AI Atlas
 
 <p align="center">
   <a href="https://getaiatlas.com/u/brajesh31-dev"><img src="https://getaiatlas.com/api/badge/brajesh31-dev" alt="AI-Atlas" /></a>
 </p>
-
-### ☁️ Cloud & Engineering
-
-#### Cloud Platforms
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=aws&amp;theme=dark" height="55" alt="AWS icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=azure&amp;theme=dark" height="55" alt="Microsoft Azure icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=vercel&amp;theme=dark" height="55" alt="Vercel icon" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/hostinger" height="55" alt="Hostinger logo" />
-</p>
-
-AWS · Microsoft Azure · Vercel · Hostinger
-
-#### DevOps & Infrastructure
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker&amp;theme=dark" height="55" alt="Docker icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=jenkins&amp;theme=dark" height="55" alt="Jenkins icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=linux&amp;theme=dark" height="55" alt="Linux icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=githubactions&amp;theme=dark" height="48" alt="GitHub Actions icon" />
-</p>
-
-Docker · Jenkins · Linux · GitHub Actions
-
-### 🧰 Development Tools
-
-#### Developer Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git&amp;theme=dark" height="48" alt="Git icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=github&amp;theme=dark" height="48" alt="GitHub icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=gitlab&amp;theme=dark" height="48" alt="GitLab icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=vscode&amp;theme=dark" height="48" alt="Visual Studio Code icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=webstorm&amp;theme=dark" height="48" alt="WebStorm icon" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=npm&amp;theme=dark" height="48" alt="npm icon" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=webpack&amp;theme=dark" height="48" alt="Webpack icon" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jira/jira-original.svg" height="48" alt="Jira logo" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postman/postman-original.svg" height="48" alt="Postman logo" />
-</p>
-
-Git · GitHub · GitLab · Visual Studio Code · WebStorm · npm · Webpack · Jira · Postman
-
-#### Testing & Observability
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=jest&amp;theme=dark" height="48" alt="Jest icon" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pytest/pytest-original.svg" height="48" alt="PyTest logo" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/opentelemetry/F5A800" height="48" alt="OpenTelemetry logo" />
-</p>
-
-Jest · PyTest · OpenTelemetry
-
-#### Authentication & Payments
-
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/oauth/oauth-original.svg" height="48" alt="OAuth 2.0 logo" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/jsonwebtokens/00C7FF" height="48" alt="JSON Web Tokens logo" />&nbsp;&nbsp;<img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Stripe_Logo,_revised_2016.svg" height="48" alt="Stripe wordmark" />
-</p>
-
-OAuth 2.0 · JSON Web Tokens · Stripe
 
 <!-- PROFILE-SYSTEM:TECHNICAL-EXPERTISE-E13:END -->
 
