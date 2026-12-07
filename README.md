@@ -920,6 +920,59 @@ Cross-platform applications, visual design, interactive experiences and embedded
 
 <!-- PROFILE-SYSTEM:TECHNICAL-EXPERTISE-E13:END -->
 
+<!-- PROFILE-SYSTEM:ENGINEERING-JOURNAL-E14:START -->
+
+## ✍️ The Engineering Journal
+
+<p align="center"><a href="https://medium.com/@brajesh31"><img src="./assets/engineering-journal/header.svg" width="100%" alt="The Engineering Journal — open Brajesh Kumar's Medium profile" /></a></p>
+
+<!-- BLOG-POST-LIST:START -->
+<p align="center"><a href="https://brajesh31.medium.com/mcp-is-dead-e2fd0f3ee38e?source=rss-a0a2c966e2f7------2"><img src="./assets/engineering-journal/article-1.svg" width="100%" alt="MCP Is Dead." /></a></p>
+<p align="center"><a href="https://brajesh31.medium.com/why-your-api-shouldnt-send-emails-1f9f99de16a9?source=rss-a0a2c966e2f7------2"><img src="./assets/engineering-journal/article-2.svg" width="49%" alt="Why Your API Shouldn’t Send Emails" /></a> <a href="https://brajesh31.medium.com/why-uber-doesnt-use-cron-jobs-8df43b100de4?source=rss-a0a2c966e2f7------2"><img src="./assets/engineering-journal/article-3.svg" width="49%" alt="Why Uber Doesn’t Use Cron Jobs" /></a></p>
+<!-- BLOG-POST-LIST:END -->
+
+<!-- PROFILE-SYSTEM:ENGINEERING-JOURNAL-E14:END -->
+
+<!-- PROFILE-SYSTEM:PUBLICATION-LIBRARY-E14.2:START -->
+
+## 📚 Research Publication Library
+
+<p align="center"><img src="./assets/publication-library/header.svg" width="100%" alt="The Publication Library — IEEE and Elsevier research references" /></p>
+
+<p align="center"><a href="https://ieeexplore.ieee.org/abstract/document/11126113"><img src="./assets/publication-library/volume-1.svg" width="31%" alt="A comprehensive review on scaling machine learning workflows using cloud technologies and DevOps" /></a> <a href="https://ieeexplore.ieee.org/abstract/document/11382867"><img src="./assets/publication-library/volume-2.svg" width="31%" alt="AI-Driven DevOps for intelligent automation in continuous software delivery pipelines" /></a> <a href="https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B9780443328848000106"><img src="./assets/publication-library/volume-3.svg" width="31%" alt="Secure communication protocols for multimedia things in IoMT" /></a></p>
+
+<p align="center"><a href="https://ieeexplore.ieee.org/abstract/document/11382828"><img src="./assets/publication-library/volume-4.svg" width="31%" alt="Scalable machine learning solutions for solar energy output forecasting and PV performance improvement" /></a> <a href="https://ieeexplore.ieee.org/abstract/document/10986863"><img src="./assets/publication-library/volume-5.svg" width="31%" alt="Inorganic chemical reaction predictor using Random Forest and SVM" /></a> <img src="./assets/publication-library/archive.svg" width="31%" alt="Research archive: five supplied publication references" /></p>
+
+<p align="center"><sub>Supplied publication references · Authorship and bibliographic details not independently verified.</sub></p>
+
+<!-- PROFILE-SYSTEM:PUBLICATION-LIBRARY-E14.2:END -->
+
+<!-- PROFILE-SYSTEM:RESEARCH-OBSERVATORY-E14.1:START -->
+
+## 🔬 AI Research & Systems Observatory
+
+<p align="center"><img src="./assets/research-observatory/header.svg" width="100%" alt="AI Research and Systems Observatory: seven supplied entries, five proposed directions" /></p>
+
+<p align="center"><img src="./assets/research-observatory/foundation.svg" width="100%" alt="Transformer: English to Hindi on 1.36M sentence pairs; GPT with BPE: 12M parameters and custom tokenizer" /></p>
+
+<p align="center"><img src="./assets/research-observatory/speech.svg" width="100%" alt="Whisper: audio front-end, English and Hindi WER and CER; Conformer and RNN-T: streaming ASR, transducer loss and beam search" /></p>
+
+<p align="center"><img src="./assets/research-observatory/efficiency.svg" width="100%" alt="LLM.int8, GPTQ, FlashAttention, Qwen2.5-0.5B, Triton; LoRA, DPO, GRPO Hindi alignment; speculative decoding, Leviathan et al. 2023 Algorithm 1" /></p>
+
+<p align="center"><img src="./assets/research-observatory/frontier.svg" width="100%" alt="Proposed extensions: RAG, Mixture of Experts, Vision Transformer, Diffusion Models, PagedAttention and KV cache" /></p>
+
+<p align="center"><sub>Conceptual architecture illustrations · Supplied implementation specifications are not independently verified · Five research extensions are proposed, not completed work.</sub></p>
+
+<!-- PROFILE-SYSTEM:RESEARCH-OBSERVATORY-E14.1:END -->
+
+<!-- PROFILE-SYSTEM:HACKATHON-HALL-E14.3:START -->
+
+## 🏆 Hackathon Hall of Fame
+
+<p align="center"><img src="./assets/hackathon-hall-of-fame/trophy-museum.svg" width="100%" alt="Eight user-reported hackathons: CodeSprint winner; Lines of Code track winner; Technovate AI/ML track winner; ERR_404 National first runner-up; Pixel Paranoia UI/UX first runner-up; Technova third prize; NASA Space Apps global participation in a team of five; SUNHACKS 2025 24-hour generative AI prototype" /></p>
+
+<!-- PROFILE-SYSTEM:HACKATHON-HALL-E14.3:END -->
+
 ## 🌌 My Developer World
 
 <p align="center"><a href="https://brajesh31-dev.github.io/brajesh31-dev/#world"><strong>Open the interactive world map →</strong></a></p>
@@ -953,13 +1006,7 @@ Cross-platform applications, visual design, interactive experiences and embedded
 <p><em>The map uses verified themes from this profile and repositories. It intentionally avoids invented dates, years of experience, or performance scores.</em></p>
 
 
-## ✍️ Latest Blog Posts
 
-<!-- BLOG-POST-LIST:START -->
-- [MCP Is Dead.](https://brajesh31.medium.com/mcp-is-dead-e2fd0f3ee38e?source=rss-a0a2c966e2f7------2)
-- [Why Your API Shouldn’t Send Emails](https://brajesh31.medium.com/why-your-api-shouldnt-send-emails-1f9f99de16a9?source=rss-a0a2c966e2f7------2)
-- [Why Uber Doesn’t Use Cron Jobs](https://brajesh31.medium.com/why-uber-doesnt-use-cron-jobs-8df43b100de4?source=rss-a0a2c966e2f7------2)
-<!-- BLOG-POST-LIST:END -->
 
 <p align="center">
   <img
