@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: "45 1-23/6 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/3d-profile.yml'
 
 permissions:
   contents: write
@@ -25,7 +29,7 @@ jobs:
       - name: Generate 3D contribution graph
         uses: yoshi389111/github-profile-3d-contrib@0.7.1
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PROFILE_GITHUB_READ_TOKEN || secrets.GITHUB_TOKEN }}
           USERNAME: brajesh31-dev
 
       - name: Commit and publish original 3D contribution assets
@@ -34,6 +38,8 @@ jobs:
           set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          test -s profile-3d-contrib/profile-night-rainbow.svg
+          test -s profile-3d-contrib/profile-season-animate.svg
           git add -- profile-3d-contrib/
           while IFS= read -r -d '' file; do
             git commit -m "chore: refresh $file" -- "$file"
