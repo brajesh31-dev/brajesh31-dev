@@ -1,4 +1,4 @@
-name: Latest Blog Posts Workflow
+name: Engineering Journal — Medium Refresh
 
 on:
   schedule:
@@ -8,17 +8,36 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: engineering-journal-refresh
+  cancel-in-progress: false
+
 jobs:
   update-readme:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-
-      - name: Update latest blog posts
-        uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          feed_list: "https://medium.com/feed/@brajesh31"
-          max_post_count: 5
-          sort_order: desc
+          ref: main
+          fetch-depth: 0
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Refresh journal artwork and links
+        run: node profile-system/scripts/refresh-journal.mjs
+      - name: Publish changed journal assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add README.md assets/engineering-journal
+          if git diff --cached --quiet; then
+            echo "Engineering Journal already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh illustrated Medium journal"
+          git pull --rebase origin main
+          git push origin HEAD:main
