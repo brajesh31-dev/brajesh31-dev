@@ -21,7 +21,7 @@
       "next": 25,
       "value": 13,
       "status": "current",
-      "asOf": "2026-12-07T00:12:20+00:00"
+      "asOf": "2026-12-07T00:14:30+00:00"
     },
     {
       "group": "building",
@@ -41,7 +41,7 @@
       "next": 2500,
       "value": 2058,
       "status": "current",
-      "asOf": "2026-12-07T00:12:20+00:00"
+      "asOf": "2026-12-07T00:14:30+00:00"
     },
     {
       "group": "building",
@@ -62,7 +62,7 @@
       "next": 25,
       "value": 13,
       "status": "current",
-      "asOf": "2026-12-07T00:12:20+00:00"
+      "asOf": "2026-12-07T00:14:30+00:00"
     },
     {
       "group": "building",
@@ -82,7 +82,7 @@
       "next": 1000,
       "value": 996,
       "status": "current",
-      "asOf": "2026-12-07T00:12:36+00:00"
+      "asOf": "2026-12-07T00:14:51+00:00"
     },
     {
       "group": "building",
@@ -102,7 +102,7 @@
       "next": 1000,
       "value": 527,
       "status": "current",
-      "asOf": "2026-12-07T00:12:30+00:00"
+      "asOf": "2026-12-07T00:14:43+00:00"
     },
     {
       "group": "shipping",
@@ -122,7 +122,7 @@
       "next": 10,
       "value": 6,
       "status": "current",
-      "asOf": "2026-12-07T00:12:22+00:00"
+      "asOf": "2026-12-07T00:14:32+00:00"
     },
     {
       "group": "shipping",
@@ -142,7 +142,7 @@
       "next": 5,
       "value": 4,
       "status": "current",
-      "asOf": "2026-12-07T00:12:22+00:00"
+      "asOf": "2026-12-07T00:14:32+00:00"
     },
     {
       "group": "shipping",
@@ -161,7 +161,7 @@
       "next": 2,
       "value": 1,
       "status": "current",
-      "asOf": "2026-12-07T00:12:20+00:00"
+      "asOf": "2026-12-07T00:14:30+00:00"
     },
     {
       "group": "shipping",
@@ -181,7 +181,7 @@
       "next": 500,
       "value": 410,
       "status": "current",
-      "asOf": "2026-12-07T00:12:20+00:00"
+      "asOf": "2026-12-07T00:14:30+00:00"
     },
     {
       "group": "shipping",
@@ -201,7 +201,7 @@
       "next": 25,
       "value": 13,
       "status": "current",
-      "asOf": "2026-12-07T00:12:36+00:00"
+      "asOf": "2026-12-07T00:14:51+00:00"
     },
     {
       "group": "shipping",
@@ -221,7 +221,7 @@
       "next": 25,
       "value": 13,
       "status": "current",
-      "asOf": "2026-12-07T00:12:36+00:00"
+      "asOf": "2026-12-07T00:14:51+00:00"
     },
     {
       "group": "shipping",
@@ -241,7 +241,7 @@
       "next": 25,
       "value": 12,
       "status": "current",
-      "asOf": "2026-12-07T00:12:36+00:00"
+      "asOf": "2026-12-07T00:14:51+00:00"
     },
     {
       "group": "shipping",
@@ -261,7 +261,7 @@
       "next": 10,
       "value": 7,
       "status": "current",
-      "asOf": "2026-12-07T00:12:36+00:00"
+      "asOf": "2026-12-07T00:14:51+00:00"
     },
     {
       "group": "shipping",
@@ -281,7 +281,7 @@
       "next": 25,
       "value": 12,
       "status": "current",
-      "asOf": "2026-12-07T00:12:36+00:00"
+      "asOf": "2026-12-07T00:14:51+00:00"
     },
     {
       "group": "technical",
@@ -301,7 +301,7 @@
       "next": 20,
       "value": 11,
       "status": "current",
-      "asOf": "2026-12-07T00:12:29+00:00"
+      "asOf": "2026-12-07T00:14:42+00:00"
     },
     {
       "group": "technical",
@@ -321,7 +321,7 @@
       "next": 20,
       "value": 13,
       "status": "current",
-      "asOf": "2026-12-07T00:12:29+00:00"
+      "asOf": "2026-12-07T00:14:42+00:00"
     },
     {
       "group": "technical",
@@ -341,7 +341,7 @@
       "next": 25,
       "value": 12,
       "status": "current",
-      "asOf": "2026-12-07T00:12:29+00:00"
+      "asOf": "2026-12-07T00:14:42+00:00"
     },
     {
       "group": "technical",
@@ -361,7 +361,7 @@
       "next": 25,
       "value": 12,
       "status": "current",
-      "asOf": "2026-12-07T00:12:29+00:00"
+      "asOf": "2026-12-07T00:14:42+00:00"
     },
     {
       "group": "technical",
@@ -381,7 +381,7 @@
       "next": 10,
       "value": 5,
       "status": "current",
-      "asOf": "2026-12-07T00:12:29+00:00"
+      "asOf": "2026-12-07T00:14:42+00:00"
     },
     {
       "group": "growth",
@@ -401,7 +401,7 @@
       "next": 25,
       "value": 13,
       "status": "current",
-      "asOf": "2026-12-07T00:12:29+00:00"
+      "asOf": "2026-12-07T00:14:42+00:00"
     },
     {
       "group": "shipping",
@@ -421,7 +421,7 @@
       "next": 25,
       "value": 13,
       "status": "current",
-      "asOf": "2026-12-07T00:12:29+00:00"
+      "asOf": "2026-12-07T00:14:42+00:00"
     },
     {
       "group": "growth",
@@ -442,7 +442,7 @@
       "next": 14,
       "value": 13,
       "status": "current",
-      "asOf": "2026-12-07T00:12:36+00:00"
+      "asOf": "2026-12-07T00:14:51+00:00"
     },
     {
       "group": "growth",
@@ -464,7 +464,7 @@
       "next": 4,
       "value": 2,
       "status": "current",
-      "asOf": "2026-12-07T00:12:20+00:00"
+      "asOf": "2026-12-07T00:14:30+00:00"
     },
     {
       "group": "shipping",
@@ -484,7 +484,7 @@
       "next": 50,
       "value": 34,
       "status": "current",
-      "asOf": "2026-12-07T00:12:20+00:00"
+      "asOf": "2026-12-07T00:14:30+00:00"
     },
     {
       "group": "shipping",
@@ -504,7 +504,7 @@
       "next": 5,
       "value": 4,
       "status": "current",
-      "asOf": "2026-12-07T00:12:22+00:00"
+      "asOf": "2026-12-07T00:14:32+00:00"
     },
     {
       "group": "engineering",
@@ -524,7 +524,7 @@
       "next": 10,
       "value": 7,
       "status": "current",
-      "asOf": "2026-12-07T00:12:36+00:00"
+      "asOf": "2026-12-07T00:14:51+00:00"
     },
     {
       "group": "engineering",
@@ -538,11 +538,11 @@
         3,
         5
       ],
-      "level": 3,
-      "next": 5,
-      "value": 4,
+      "level": 5,
+      "next": null,
+      "value": 5,
       "status": "current",
-      "asOf": "2026-12-07T00:12:22+00:00"
+      "asOf": "2026-12-07T00:14:32+00:00"
     },
     {
       "group": "growth",
@@ -563,7 +563,7 @@
       "next": 5,
       "value": 2,
       "status": "current",
-      "asOf": "2026-12-07T00:12:20+00:00"
+      "asOf": "2026-12-07T00:14:30+00:00"
     },
     {
       "group": "community",
@@ -583,7 +583,7 @@
       "next": 1,
       "value": 0,
       "status": "current",
-      "asOf": "2026-12-07T00:12:36+00:00"
+      "asOf": "2026-12-07T00:14:51+00:00"
     },
     {
       "group": "community",
@@ -603,7 +603,7 @@
       "next": 1,
       "value": 0,
       "status": "current",
-      "asOf": "2026-12-07T00:12:36+00:00"
+      "asOf": "2026-12-07T00:14:51+00:00"
     }
   ]
 }
