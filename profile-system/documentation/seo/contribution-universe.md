@@ -6,7 +6,7 @@ Brajesh Kumar · [brajesh31-dev](https://github.com/brajesh31-dev) · previous u
 
 Original city, achievements and fortune, Skyline, Snake, Pacman, Space Shooter, Breakout, Minesweeper and Koi retain their original assets and generators. The 3D map uses the existing animated rainbow (dark) and season (light) variants; the original green SVG remains in the repository. Gitlyy provides an independent external contribution card. The five new visuals are independent, self-contained SVGs in both themes. Refresh: shared six-hour workflow; original Koi uses its daily lifecycle.
 
-Source: Snapshot · 2026-12-07. Window: 2025-12-08 – 2026-12-07. Recorded contributions: 2050. Active dates: 13.
+Source: Snapshot · 2026-12-07. Window: 2025-12-08 – 2026-12-07. Recorded contributions: 2054. Active dates: 13.
 
 Garden and fireflies represent each active date when at most 24 are active; larger inventories use consecutive active-date groups (up to 24 groups). Counts are conserved. River width uses the recent-window square-root count scale; particles and light beams are decorative. Missing calendars are shown as unavailable, not zero.
 
