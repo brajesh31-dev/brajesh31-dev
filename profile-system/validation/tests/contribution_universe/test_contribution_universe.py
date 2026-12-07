@@ -25,7 +25,9 @@ class ContributionUniverse(unittest.TestCase):
         outside=readme.outside_block(doc)
         self.assertEqual(outside,readme.remove_legacy(outside))
         self.assertEqual(readme.replace(doc,block.decode()),doc)
-        self.assertIn(readme.ORIGINAL_LAYOUT.encode(),block)
+        for original in readme.original_sections():self.assertEqual(block.count(original.encode()),1)
+        for left,right in ((b"gitlyy.vercel.app",b"mosaic/dark/visual.svg"),(b"mosaic/dark/visual.svg",b"profile-night-rainbow.svg"),(b"profile-night-rainbow.svg",b"lighthouse/dark/visual.svg"),(b"skyline.svg",b"garden/dark/visual.svg"),(b"garden/dark/visual.svg",b"github-contribution-grid-snake-dark.svg"),(b"pacman-contribution-graph-dark.svg",b"river/dark/visual.svg"),(b"river/dark/visual.svg",b"./game.gif"),(b"minesweeper-contribution-graph-dark.svg",b"fireflies/dark/visual.svg"),(b"fireflies/dark/visual.svg",b"koi/koi.gif")):
+            self.assertLess(block.index(left),block.index(right))
         for ref in readme.ORIGINAL_REFS:self.assertNotIn(ref.encode(),outside)
         self.assertEqual(block.count(b'width="50%"'),2)
         self.assertEqual(block.count(b'width="256"'),1)
@@ -51,6 +53,18 @@ class ContributionUniverse(unittest.TestCase):
                 root=validate_svg(p)
                 self.assertEqual(root.get("viewBox").split()[:3],["0","0","1040"])
                 self.assertIn("prefers-reduced-motion",p.read_text())
+    def test_calendar_year_only(self):
+        rows=[{"date":"2025-12-31","count":99},{"date":"2026-01-01","count":3},{"date":"2026-01-02","count":2}]
+        self.assertEqual(gen.calendar_year_rows(rows),rows[1:])
+        d=dict(gen.derive({}),status="current",daily=rows,total=104,activeDays=3)
+        for theme in ("dark","light"):
+            arts=dict(gen.cards(d,theme))
+            for key in ("garden","fireflies"):
+                svg=arts[key].render()
+                self.assertNotIn("2025-12-31",svg)
+                self.assertIn("2026-01-01",svg)
+                self.assertIn("5 contributions",svg)
+            self.assertIn("2025-12-31",arts["mosaic"].render())
     def test_missing_zero_dense(self):
         missing=gen.derive({})
         self.assertIsNone(missing["total"])
