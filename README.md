@@ -973,6 +973,24 @@ Cross-platform applications, visual design, interactive experiences and embedded
 
 <!-- PROFILE-SYSTEM:HACKATHON-HALL-E14.3:END -->
 
+<!-- PROFILE-SYSTEM:DEVELOPER-ODYSSEY-E15:START -->
+
+## 🗺️ The Developer Odyssey
+
+<p align="center"><img src="./assets/developer-odyssey/engineering-expedition.svg" width="100%" alt="The Engineering Expedition: animated isometric landscape with seven engineering checkpoints" /></p>
+
+<p align="center"><img src="./assets/developer-odyssey/coding-mountain.svg" width="100%" alt="Coding Mountain — The Ascent: animated climber, cable car, waterfall and snowfall" /></p>
+
+<p align="center"><img src="./assets/developer-odyssey/engineering-evolution.svg" width="100%" alt="The Engineering Evolution: animated software delivery factory" /></p>
+
+<p align="center"><img src="./assets/developer-odyssey/seven-worlds.svg" width="100%" alt="Seven Worlds of Engineering: animated foundations, software, AI, infrastructure, research, open source and community exhibits" /></p>
+
+<p align="center"><img src="./assets/developer-odyssey/road-ahead.svg" width="100%" alt="The Road Ahead: cinematic animated horizon and infinite journey" /></p>
+
+<p align="center"><sub>Seven thematic engineering worlds · A continuing journey, not a dated career timeline or skill ranking.</sub></p>
+
+<!-- PROFILE-SYSTEM:DEVELOPER-ODYSSEY-E15:END -->
+
 ## 🌌 My Developer World
 
 <p align="center"><a href="https://brajesh31-dev.github.io/brajesh31-dev/#world"><strong>Open the interactive world map →</strong></a></p>
@@ -990,20 +1008,7 @@ Cross-platform applications, visual design, interactive experiences and embedded
   </tr>
 </table>
 
-## 🗺️ Developer Journey Map & Coding Mountain
 
-<table width="100%">
-  <tr>
-    <td width="58%" align="center" valign="top">
-      <img src="./assets/developer-journey-map.svg" width="100%" alt="Developer journey map from learning through community building" />
-    </td>
-    <td width="42%" align="center" valign="top">
-      <img src="./assets/coding-mountain.svg" width="100%" alt="Coding mountain with thematic developer checkpoints" />
-    </td>
-  </tr>
-</table>
-
-<p><em>The map uses verified themes from this profile and repositories. It intentionally avoids invented dates, years of experience, or performance scores.</em></p>
 
 
 
