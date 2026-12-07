@@ -254,3 +254,10 @@ Project 11 awaits approved information.
 - README publication · [0c15c48](https://github.com/brajesh31-dev/brajesh31-dev/commit/0c15c4875a6aaea9f1a5c259271c7570f397608c).
 - Hosted browser playback, external icon checks and full CI · Not yet independently verified; retain as validation work.
 - Next enhancement · E14 Latest Blog Posts.
+
+## E13.1 · Logo-first expertise refinement
+
+- Replaced the visible overview and repeated technology names with a compact logo gallery; four domain groups, eleven categories, all 69 original icons.
+- Moved the single official AI Atlas badge below the complete technology gallery.
+- Previous overview assets retained off-display; E13 placement and unrelated README content preserved.
+- [README refinement](https://github.com/brajesh31-dev/brajesh31-dev/commit/a812355ac82e774997e7ab579b5af18d07e0d704). Hosted layout and external icon availability still require visual validation.
