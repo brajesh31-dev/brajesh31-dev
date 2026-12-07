@@ -31,11 +31,19 @@ def replace(document,section):
     result=before+AFTER+b"\n\n"+START+b"\n\n"+section.strip().encode()+b"\n\n"+END+after
     if outside_block(result)!=clean:raise ValueError("E11 scope mismatch")
     return result
+def original_sections():
+    # Heading boundaries preserve the exact markup and assets of each original unit.
+    import re
+    chunks=re.split(r"(?m)(?=^### )",ORIGINAL_LAYOUT)
+    result=[chunk.strip() for chunk in chunks if chunk.strip()]
+    if len(result)!=10:raise ValueError("Unexpected original contribution inventory")
+    return result
 def render(desc):
-    parts=["## 🧊 Contribution Universe",ORIGINAL_LAYOUT]
-    for key in KEYS:
+    original=original_sections()
+    def art(key):
         p=f"./profile-system/{FOLDER}/{key}"
         img=f'<picture><source media="(prefers-color-scheme: dark)" srcset="{p}/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="{p}/light/visual.svg"><img src="{p}/dark/visual.svg" width="100%" alt="{escape(desc[key],quote=True)}"></picture>'
         if key!="divider":img=f'<a href="./profile-system/{DOC}#{key}">{img}</a>'
-        parts.append(f'<p align="center">{img}</p>')
+        return f'<p align="center">{img}</p>'
+    parts=["## 🧊 Contribution Universe",original[0],art("mosaic"),original[1],art("lighthouse"),original[2],original[3],art("garden"),original[4],original[5],art("river"),original[6],original[7],original[8],art("fireflies"),original[9],art("divider")]
     return "\n\n".join(parts)+"\n"
