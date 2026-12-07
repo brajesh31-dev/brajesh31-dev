@@ -62,13 +62,11 @@ class TestLanguageAnalytics(unittest.TestCase):
         self.assertEqual(document.count(readme.END),1)
         block=document.split(readme.START,1)[1].split(readme.END,1)[0]
         self.assertEqual(block.count(b"<picture>"),7)
-        self.assertEqual(block.count(b'width="50%"'),6)
+        self.assertEqual(block.count(b'width="50%"'),4)
         self.assertEqual(block.count(b'width="100%"'),3)
         self.assertNotIn(b"<table",block)
-        for url,_ in readme.ORIGINAL_LANGUAGE_CARDS:
-            self.assertEqual(block.count(url.replace("&","&amp;").encode()),1)
-        self.assertLess(block.index(b"language-spectrum/dark/visual.svg"),block.index(b"api/top-langs/"))
-        self.assertLess(block.index(b"api/top-langs/"),block.index(b"language-timeline/dark/visual.svg"))
+        self.assertNotIn(b"api/top-langs/",block)
+        self.assertNotIn(b"cards/repos-per-language",block)
         rows=[line for line in block.splitlines() if line.count(b"<picture>")==2]
         self.assertEqual(len(rows),2)
         self.assertTrue(all(row.count(b'width="50%"')==2 and b"</a><a " in row for row in rows))
