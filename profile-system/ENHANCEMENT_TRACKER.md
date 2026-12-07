@@ -270,3 +270,15 @@ Project 11 awaits approved information.
 - [README publication](https://github.com/brajesh31-dev/brajesh31-dev/commit/5f0f78aa38b415393514203844216f9c0113b464).
 - Other README content remains byte-identical outside E13. Hosted rendering, external logo availability, animation playback and full CI are pending validation.
 - Next enhancement · E14 Latest Blog Posts.
+
+## E14 · Engineering Journal, Research & Hackathon Showcase
+
+- E14 Engineering Journal · Published one featured article and two supporting article covers. Each artwork links to its original Medium article; the header links to the Medium profile. The legacy text list is replaced.
+- E14.2 Publication Library · Published five clickable book covers, arranged in two rows of three with a non-clickable archive exhibit. The supplied titles, URLs, venue labels and years are retained; authorship and bibliographic metadata have not been independently verified.
+- E14.1 AI Research & Systems Observatory · Published seven supplied research implementation specifications and five explicitly proposed directions across four architecture galleries. Diagrams are illustrative, not measured benchmarks. Architecture panels use full-width stacked rows for readability.
+- E14.3 Hackathon Hall of Fame · Published eight user-reported events in a four-column, two-shelf trophy museum, with three wins/track wins, three other prizes and two participation entries. Supporting evidence remains unverified.
+- Placement · All four sections follow E13 Technical Expertise and AI Atlas, in the approved display order (Journal, Library, Observatory, Hall of Fame). E12 Achievement Museum and Holopin and all unrelated README content were preserved. No standalone text links were introduced in the new sections.
+- Assets · 17 repository-hosted SVGs under `assets/engineering-journal/`, `assets/publication-library/`, `assets/research-observatory/` and `assets/hackathon-hall-of-fame/`; all 17 paths were fetched successfully after publication. Artwork is self-contained, with reduced-motion handling on animated SVGs. The archive cover is static.
+- Automation · `profile-system/scripts/refresh-journal.mjs` and `.github/workflows/blog-post-workflow.yml` generate and publish up to three clickable Medium article artworks hourly and on manual dispatch. Live RSS retrieval, workflow execution, browser layout, and animation playback have not yet been independently verified.
+- README publication · [91d807f](https://github.com/brajesh31-dev/brajesh31-dev/commit/91d807f6e632e09b922cf42ba5e73e4a7bba36bf).
+- Next enhancement · E15 Developer Journey.
