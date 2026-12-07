@@ -43,8 +43,8 @@
       "source": "npm Registry",
       "scope": "Registry-verified packages",
       "measurementPeriod": null,
-      "lastSuccessfulAt": "2026-12-07T00:42:33+00:00",
-      "lastAttemptedAt": "2026-12-07T00:42:33+00:00",
+      "lastSuccessfulAt": "2026-12-07T08:24:55+00:00",
+      "lastAttemptedAt": "2026-12-07T08:24:55+00:00",
       "verificationStatus": "verified",
       "status": "current",
       "evidenceUrl": "https://registry.npmjs.org/vfx-ui-anime/latest"
@@ -52,8 +52,8 @@
     {
       "metricId": "npm-downloads",
       "label": "npm downloads",
-      "value": 410,
-      "displayValue": "410",
+      "value": 411,
+      "displayValue": "411",
       "unit": "count",
       "source": "npm Downloads",
       "scope": "30 days through 2026-12-06",
@@ -61,8 +61,8 @@
         "from": "2026-11-07",
         "through": "2026-12-06"
       },
-      "lastSuccessfulAt": "2026-12-07T00:42:33+00:00",
-      "lastAttemptedAt": "2026-12-07T00:42:33+00:00",
+      "lastSuccessfulAt": "2026-12-07T08:24:55+00:00",
+      "lastAttemptedAt": "2026-12-07T08:24:55+00:00",
       "verificationStatus": "verified",
       "status": "current",
       "evidenceUrl": "https://api.npmjs.org/downloads/point/last-month/vfx-ui-anime"
