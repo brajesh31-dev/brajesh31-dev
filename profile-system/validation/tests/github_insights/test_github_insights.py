@@ -34,6 +34,9 @@ class Insights(unittest.TestCase):
         self.assertNotIn(b"health-matrix",block)
         self.assertNotIn(b"Every repository. Every check.",block)
         self.assertNotIn(b"<table",block)
+        self.assertNotIn(b"Classic GitHub Statistics",block)
+        for left,right in ((b"Original GitHub Streak",b"overview/dark/visual.svg"),(b"overview/dark/visual.svg",b"Original GitHub Summary Stats"),(b"Original GitHub Summary Stats",b"summary/dark/visual.svg"),(b"summary/dark/visual.svg",b"Original Octocat Activity GIF"),(b"Original Contribution Activity",b"chronicle/dark/visual.svg"),(b"workflows/dark/visual.svg",b"Original GitHub Trophies"),(b"Original GitHub Trophies",b"milestones/dark/visual.svg")):
+            self.assertLess(block.index(left),block.index(right))
         self.assertEqual(block.count(b'width="50%"'),14)
         self.assertEqual(block.count(b'width="40%"'),1)
         self.assertEqual(block.count(b'width="60%"'),1)
