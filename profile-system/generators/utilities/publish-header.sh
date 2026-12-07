@@ -31,6 +31,9 @@ for attempt in 1 2 3; do
     python3 -B -m unittest discover -s profile-system/validation/tests/contribution_universe -v
     python3 -B -m unittest discover -s profile-system/validation/tests/achievement_milestones -v
     git diff --check
+    if [[ -d assets/achievement-museum ]]; then
+        git add -- assets/achievement-museum
+    fi
     git add -- profile-system/data/analytics/status/header-snapshot.json profile-system/generated/header \
         profile-system/generated/about profile-system/resources/identity/avatar.json \
         profile-system/generated/engineering profile-system/data/analytics/status/engineering-snapshot.json \
@@ -56,7 +59,7 @@ for attempt in 1 2 3; do
     fi
     for file in "${files[@]}"; do
         case "$file" in
-            README.md|profile-system/ASSET_MANIFEST.json|profile-system/data/analytics/status/header-snapshot.json|profile-system/data/analytics/status/engineering-snapshot.json|profile-system/data/analytics/status/flagship-links.json|profile-system/generated/header/*.svg|profile-system/generated/about/*.svg|profile-system/generated/engineering/*.svg|profile-system/generated/flagship-projects/*.svg|profile-system/generated/project-universe/*.svg|profile-system/generated/coding-activity/*.svg|profile-system/generated/language-analytics/*.svg|profile-system/generated/github-insights/*.svg|profile-system/generated/contribution-universe/*.svg|profile-system/generated/achievement-milestones/*.svg|profile-system/resources/identity/avatar.json|profile-system/data/public/*.json|profile-system/documentation/seo/*.md|profile-system/documentation/engineering/*.md) ;;
+            README.md|assets/achievement-museum/*.png|profile-system/ASSET_MANIFEST.json|profile-system/data/analytics/status/header-snapshot.json|profile-system/data/analytics/status/engineering-snapshot.json|profile-system/data/analytics/status/flagship-links.json|profile-system/generated/header/*.svg|profile-system/generated/about/*.svg|profile-system/generated/engineering/*.svg|profile-system/generated/flagship-projects/*.svg|profile-system/generated/project-universe/*.svg|profile-system/generated/coding-activity/*.svg|profile-system/generated/language-analytics/*.svg|profile-system/generated/github-insights/*.svg|profile-system/generated/contribution-universe/*.svg|profile-system/generated/achievement-milestones/*.svg|profile-system/resources/identity/avatar.json|profile-system/data/public/*.json|profile-system/documentation/seo/*.md|profile-system/documentation/engineering/*.md) ;;
             *) printf 'Unexpected generated path: %s\n' "$file" >&2; exit 1 ;;
         esac
         git commit -m "chore(profile): refresh ${file#profile-system/}" -- "$file"
