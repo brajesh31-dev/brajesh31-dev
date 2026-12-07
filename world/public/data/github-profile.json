@@ -1,13 +1,22 @@
 {
-  "generatedAt": "2026-12-06T14:22:57.221Z",
+  "generatedAt": "2026-12-07T16:57:19.172Z",
   "source": "GitHub REST API public profile and repositories",
   "profile": {
     "login": "brajesh31-dev",
     "publicRepos": 13,
-    "followers": 0,
-    "following": 2
+    "followers": 3,
+    "following": 28
   },
   "repositories": [
+    {
+      "name": "brajesh31-dev",
+      "url": "https://github.com/brajesh31-dev/brajesh31-dev",
+      "description": null,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-06T16:44:05Z"
+    },
     {
       "name": "FailureLens-AI",
       "url": "https://github.com/brajesh31-dev/FailureLens-AI",
@@ -115,23 +124,15 @@
       "forks": 0,
       "language": "JavaScript",
       "updatedAt": "2026-12-04T17:50:51Z"
-    },
-    {
-      "name": "brajesh31-dev",
-      "url": "https://github.com/brajesh31-dev/brajesh31-dev",
-      "description": null,
-      "stars": 0,
-      "forks": 0,
-      "language": "TypeScript",
-      "updatedAt": "2026-11-25T13:49:31Z"
     }
   ],
   "languages": {
-    "Python": 208888,
-    "TypeScript": 281946,
-    "CSS": 49762,
-    "HTML": 83439,
+    "Python": 681254,
+    "TypeScript": 286865,
+    "Shell": 6894,
+    "HTML": 86426,
     "JavaScript": 301187,
+    "CSS": 49762,
     "Dockerfile": 1450,
     "PowerShell": 29926,
     "SCSS": 7828,
