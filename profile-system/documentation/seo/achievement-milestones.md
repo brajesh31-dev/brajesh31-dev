@@ -16,11 +16,11 @@ The existing 32 badge images are interleaved with 30 custom badges by subject; H
 | Project Builder | public repositories | 13 | 10 | 25 |
 
 <a id="contribution-milestone"></a>
-## Contribution Milestone: rolling-year contributions; self-issued snapshot milestone; value 2058; source current
+## Contribution Milestone: rolling-year contributions; self-issued snapshot milestone; value 2065; source current
 
 | Milestone | Metric | Value | Current threshold | Next threshold |
 |---|---|---:|---:|---:|
-| Contribution Milestone | rolling-year contributions | 2058 | 1000 | 2500 |
+| Contribution Milestone | rolling-year contributions | 2065 | 1000 | 2500 |
 
 <a id="active-days"></a>
 ## Active Days: rolling-year active days; self-issued snapshot milestone; value 13; source current
