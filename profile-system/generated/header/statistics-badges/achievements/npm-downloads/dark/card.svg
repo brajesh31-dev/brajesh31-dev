@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="280" height="150" viewBox="0 0 280 150" role="img" aria-labelledby="title description">
   <title id="title">npm downloads</title>
-  <desc id="description">npm downloads: 410. 30 days through 2026-12-05.</desc>
-  <metadata>{"displayValue":"410","evidenceUrl":"https://api.npmjs.org/downloads/point/last-month/vfx-ui-anime","label":"npm downloads","lastAttemptedAt":"2026-12-06T23:55:00+00:00","lastSuccessfulAt":"2026-12-06T23:55:00+00:00","measurementPeriod":{"from":"2026-11-06","through":"2026-12-05"},"metricId":"npm-downloads","scope":"30 days through 2026-12-05","source":"npm Downloads","status":"current","unit":"count","value":410,"verificationStatus":"verified"}</metadata>
+  <desc id="description">npm downloads: 410. 30 days through 2026-12-06.</desc>
+  <metadata>{"displayValue":"410","evidenceUrl":"https://api.npmjs.org/downloads/point/last-month/vfx-ui-anime","label":"npm downloads","lastAttemptedAt":"2026-12-07T00:04:17+00:00","lastSuccessfulAt":"2026-12-07T00:04:17+00:00","measurementPeriod":{"from":"2026-11-07","through":"2026-12-06"},"metricId":"npm-downloads","scope":"30 days through 2026-12-06","source":"npm Downloads","status":"current","unit":"count","value":410,"verificationStatus":"verified"}</metadata>
   <rect x="0.5" y="0.5" width="279" height="149" rx="8" fill="#161B22" stroke="#30363D" />
   <path d="M9 148H271" fill="none" stroke="#BC8CFF" stroke-width="3" />
   <g transform="translate(128.0 14) scale(1)">
@@ -10,5 +10,5 @@
   </g>
   <text x="140.0" y="86" font-size="43" fill="#BC8CFF" font-weight="780" font-family="system-ui, Helvetica, Arial, sans-serif" text-anchor="middle">410</text>
   <text x="140.0" y="111" font-size="14" fill="#F0F6FC" font-weight="740" font-family="system-ui, Helvetica, Arial, sans-serif" text-anchor="middle">NPM DOWNLOADS</text>
-  <text x="140.0" y="133" font-size="11" fill="#8B949E" font-weight="500" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">30 days through 2026-12-05</text>
+  <text x="140.0" y="133" font-size="11" fill="#8B949E" font-weight="500" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">30 days through 2026-12-06</text>
 </svg>
