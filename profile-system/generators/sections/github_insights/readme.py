@@ -60,7 +60,7 @@ def render(desc,awesome_available=False):
     def pair(a,b):return row(art(a,50),art(b,50))
     parts=[HEADING,
            "### GitHub Overview & Account Activity",row(orig(0,50),orig(1,50)),pair("overview","rhythm"),
-           "### Coding Statistics & Productivity",row(orig(2,50),orig(3,50)),pair("summary","productive-time"),row(orig(4,40),orig(5,60)),pair("breakdown","monthly"),
+           "### Coding Statistics & Productivity",row(orig(2,50),art("summary",50)),row(orig(4,40)),pair("breakdown","monthly"),
            "### Contribution Activity",row(orig(7,100)),row(art("chronicle")),pair("contribution-dna","fingerprint"),row(art("pulse")),
            "### Repository Intelligence",pair("growth","freshness"),row(art("engineering-health")),row(art("open-source")),
            "### Releases, Milestones & Developer Impact",row(art("release-timeline")),row(art("packages")),row(art("workflows")),row(orig(6,100)),row(art("milestones")),row(art("impact")),row(art("divider"))]
