@@ -3,7 +3,7 @@
   "username": "brajesh31-dev",
   "clock": {
     "status": "current",
-    "lastSuccessfulAt": "2026-12-06T23:55:12+00:00",
+    "lastSuccessfulAt": "2026-12-07T00:04:32+00:00",
     "data": {
       "from": "2025-12-07",
       "to": "2026-12-06",
@@ -39,14 +39,9 @@
   },
   "weather": {
     "status": "current",
-    "lastSuccessfulAt": "2026-12-06T23:55:00+00:00",
+    "lastSuccessfulAt": "2026-12-07T00:04:17+00:00",
     "data": {
       "weeks": [
-        {
-          "from": "2026-10-05",
-          "to": "2026-10-11",
-          "count": 0
-        },
         {
           "from": "2026-10-12",
           "to": "2026-10-18",
@@ -81,11 +76,16 @@
           "from": "2026-11-23",
           "to": "2026-11-29",
           "count": 13
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-12-06",
+          "count": 1766
         }
       ],
-      "state": "Clear",
-      "change": 13,
-      "relativeChange": null
+      "state": "Thunderstorm",
+      "change": 1753,
+      "relativeChange": 134.84615
     }
   },
   "sources": {
