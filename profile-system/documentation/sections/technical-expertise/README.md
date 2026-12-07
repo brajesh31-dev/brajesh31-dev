@@ -25,3 +25,7 @@ The shared validator's default command covers the hero; to validate E13 directly
 ## Status
 
 The authored change checked the complete original icon inventory, a single original badge, the E12 insertion anchor, and unchanged unrelated README content. Browser rendering, full repository CI and external icon availability require separate validation.
+
+## E13.1 — Logo-first refinement
+
+The user preferred the original technology logos to the text-heavy overview. The README now uses a compact native HTML table with four domain headers and eleven categories, consistently sized 52 px logos, and no repeated text inventory. All 69 original icon URLs remain unchanged. The AI Atlas heading and official linked badge follow the entire table. The two previously generated overview SVGs and renderer remain in the repository for reference but are no longer displayed in the README. Browser rendering remains unverified.
