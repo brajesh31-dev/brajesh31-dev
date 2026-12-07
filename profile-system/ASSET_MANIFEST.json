@@ -8464,6 +8464,106 @@
       ],
       "external_runtime_dependencies": [],
       "status": "implemented"
+    },
+    {
+      "id": "achievement-milestones-building-dark",
+      "name": "Developer Milestone Gallery",
+      "path": "generated/achievement-milestones/building/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E12",
+      "subsection": "achievement-milestones-building",
+      "format": "svg",
+      "generator": "generators/sections/achievement_milestones/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 1040,
+        "height": 370
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "achievement-milestones-shipping-dark",
+      "name": "Engineering & Shipping Gallery",
+      "path": "generated/achievement-milestones/shipping/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E12",
+      "subsection": "achievement-milestones-shipping",
+      "format": "svg",
+      "generator": "generators/sections/achievement_milestones/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 1040,
+        "height": 572
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "achievement-milestones-building-light",
+      "name": "Developer Milestone Gallery",
+      "path": "generated/achievement-milestones/building/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E12",
+      "subsection": "achievement-milestones-building",
+      "format": "svg",
+      "generator": "generators/sections/achievement_milestones/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 1040,
+        "height": 370
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "achievement-milestones-shipping-light",
+      "name": "Engineering & Shipping Gallery",
+      "path": "generated/achievement-milestones/shipping/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E12",
+      "subsection": "achievement-milestones-shipping",
+      "format": "svg",
+      "generator": "generators/sections/achievement_milestones/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 1040,
+        "height": 572
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
     }
   ]
 }
