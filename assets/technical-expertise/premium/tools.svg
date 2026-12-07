@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="126" viewBox="0 0 900 126" role="img" aria-labelledby="title desc">
+<title id="title">Software Quality &amp; Developer Productivity</title><desc id="desc">Version control • Tooling • Build • Testing. Decorative animated section banner.</desc>
+<style>
+svg{--bg:#0d1117;--panel:#151e2a;--border:#303d50;--text:#e6edf3;--muted:#9eafc3;--accent:#e3b341}
+@media(prefers-color-scheme:light){svg{--bg:#f8fafc;--panel:#edf2f7;--border:#c8d4e0;--text:#182738;--muted:#465a70;--accent:#946200}}
+.signal{stroke-dasharray:14 100;animation:flow 5s linear infinite}.pulse{animation:pulse 3s ease-in-out infinite}@keyframes flow{to{stroke-dashoffset:-228}}@keyframes pulse{50%{opacity:.3}}@media(prefers-reduced-motion:reduce){.signal,.pulse{animation:none}}
+</style>
+<rect x="1" y="1" width="898" height="124" rx="10" fill="var(--bg)" stroke="var(--border)" stroke-width="2"/>
+<path d="M1 18V1H20M880 125H899V107" stroke="var(--accent)" stroke-width="2" fill="none"/>
+<rect x="22" y="17" width="76" height="76" rx="12" fill="var(--panel)" stroke="var(--border)"/>
+<g transform="translate(60 55)" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-24 -15H-6V15H-24ZM6 -15H24V15H6ZM-18 -5H-12M-18 2H-12M-18 9H-12M11 1L15 5 21 -4"/></g>
+<g font-family="Arial,Helvetica,sans-serif"><text x="118" y="31" fill="var(--accent)" font-family="monospace" font-size="11" font-weight="bold" letter-spacing="2">TECHNOLOGY SHOWCASE / DOMAIN 07</text><text x="118" y="57" fill="var(--text)" font-size="23" font-weight="700">Software Quality &amp; Developer Productivity</text><text x="118" y="80" fill="var(--muted)" font-size="15">Version control • Tooling • Build • Testing</text><text x="865" y="65" text-anchor="end" font-family="monospace" font-size="32" font-weight="700" fill="var(--accent)" opacity=".75">07</text></g>
+<path d="M22 108H312L324 101H576L588 108H878" fill="none" stroke="var(--border)" stroke-width="1.5"/>
+<path class="signal" d="M22 108H312L324 101H576L588 108H878" fill="none" stroke="var(--accent)" stroke-width="1.8"/>
+<g fill="var(--accent)" class="pulse"><circle cx="312" cy="108" r="2.5"/><circle cx="588" cy="108" r="2.5"/></g>
+</svg>
