@@ -94,6 +94,8 @@ def render(clock_alt,weather_alt):
   </tr>
 </table>
 
+<p align="center"><a href="./profile-system/documentation/seo/github-insights.md#productive-time"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/productive-time/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/productive-time/light/visual.svg"><img src="./profile-system/generated/github-insights/productive-time/dark/visual.svg" width="100%" alt="Productive Time: Commits by hour · IST (UTC+05:30)"></picture></a></p>
+
 <table width="100%">
   <tr>
     <th width="50%" align="center">Git Ranker</th>
