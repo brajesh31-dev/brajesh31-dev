@@ -35,6 +35,11 @@ def derive(insights):
     if total!=data["total"] or sum(r["count"]>0 for r in rows)!=data["activeDays"]:raise ValueError("Daily totals do not reconcile")
     result.update(status="current" if record.get("status")=="current" else "cached",**{"from":str(start),"to":str(end),"total":total,"activeDays":data["activeDays"],"daily":rows})
     return result
+def calendar_year_rows(rows):
+    """Only the calendar year of the newest verified observation; no old-year plants or lights."""
+    if not rows:return []
+    year=date.fromisoformat(rows[-1]["date"]).year
+    return [r for r in rows if date.fromisoformat(r["date"]).year==year]
 def group_active(rows):
     """All active days are represented, at most 24 groups, with explicit date ranges."""
     active=[r for r in rows if r["count"]]
@@ -67,7 +72,10 @@ class Card(BaseCard):
         for i,(label,color) in enumerate(zip(("0","1–4","5–99","100–499","500+"),("grid","green","blue","cyan","gold"))):
             self.rect(x+i*92,y-10,11,11,color,2);self.t(x+16+i*92,y,label,10,"muted")
 def cards(d,theme):
-    rows=d["daily"];groups=group_active(rows);total=d["total"];n=d["activeDays"];peak=max(rows,key=lambda r:r["count"]) if rows else None;maximum=peak["count"] if peak else 0
+    rows=d["daily"];total=d["total"];n=d["activeDays"];peak=max(rows,key=lambda r:r["count"]) if rows else None;maximum=peak["count"] if peak else 0
+    year_rows=calendar_year_rows(rows);groups=group_active(year_rows)
+    year=year_rows[-1]["date"][:4] if year_rows else "Current year"
+    year_total=sum(r["count"] for r in year_rows);year_n=sum(r["count"]>0 for r in year_rows)
     peak_group=max((g["count"] for g in groups),default=1)
     def C(key,num,h,eyebrow,subtitle):
         c=Card(h,TITLES[key],subtitle,theme);c.head(f"{eyebrow} / {num:02}",TITLES[key],subtitle,29);return c
@@ -75,8 +83,8 @@ def cards(d,theme):
         c=C(key,num,h,eyebrow,subtitle);c.rect(28,120,984,h-195,"surface",6,opacity=.55);c.t(520,h/2,"Contribution calendar unavailable" if not rows else "No recorded contributions in this window",20,"muted",650,"middle");c.foot(h-37,"GITHUB CONTRIBUTION CALENDAR",source_label(d));return c
     def log(v):return math.log1p(v)/math.log1p(peak_group)
     numrows=max(1,math.ceil(len(groups)/12));extra=(numrows-1)*244
-    c=C("garden",1,445+extra,"CONTRIBUTION BIOME",f"{n} active dates · {len(groups)} living plants" if rows else "Each plant represents recorded active dates")
-    if not groups:yield "garden",unavailable("garden",1,"CONTRIBUTION BIOME",445,"Plants reflect recorded activity")
+    c=C("garden",1,445+extra,"CONTRIBUTION BIOME",f"{year} · {year_n} active dates · {len(groups)} living plants" if year_rows else "Current calendar year · recorded active dates")
+    if not groups:yield "garden",unavailable("garden",1,"CONTRIBUTION BIOME",445,f"{year} · plants reflect recorded activity")
     else:
         c.motion("sway","0%,100%{transform:rotate(-2.6deg)}50%{transform:rotate(2.6deg)}")
         c.motion("pollen","0%{transform:translate(0,0);opacity:0}25%{opacity:.65}50%{transform:translate(460px,-35px)}75%{opacity:.5}100%{transform:translate(920px,0);opacity:0}")
@@ -102,7 +110,7 @@ def cards(d,theme):
                 c.t(x,base+21,fmt(v),12,col,750,"middle");c.t(x,base+41,label(g),9.5,"muted",anchor="middle",maxw=80)
             for i in range(10):c.circ(60,190+off+(i%3)*20,1.7,"gold",extra=f'class="motion" opacity=".35" style="animation:pollen 7s linear {-i*.7}s infinite"')
         c.t(28,393+extra,f"{len(groups)} growing plants",24,"green",750);c.t(1012,392+extra,"Logarithmic plant height and flower size",12,"muted",anchor="end")
-        c.foot(408+extra,"DAILY GARDEN"+(" · GROUPED ACTIVE DATES" if n>24 else ""),f"{fmt(total)} contributions · {source_label(d)}");yield "garden",c
+        c.foot(408+extra,"DAILY GARDEN"+(" · GROUPED ACTIVE DATES" if year_n>24 else ""),f"{year} · {fmt(year_total)} contributions · {source_label(d)}");yield "garden",c
     # Mosaic: actual date positions, discrete scanner with synchronised date/count readout.
     if not rows:yield "mosaic",unavailable("mosaic",2,"HEXAGONAL CALENDAR",370,"One hexagonal tile for every recorded date")
     else:
@@ -167,9 +175,9 @@ def cards(d,theme):
         c.t(45,340,short(recent[0]["date"]),11,"muted");c.t(995,340,short(recent[-1]["date"]),11,"muted",anchor="end")
         c.t(28,382,f"{len(recent)}-day activity flow",22,"cyan",750);c.t(1012,381,"Wider waterway = higher recorded daily activity",12,"muted",anchor="end");c.foot(390,"SQUARE-ROOT WIDTH SCALE",source_label(d));yield "river",c
     # Fireflies: same date grouping as the garden; glow area changes with counts.
-    if not groups:yield "fireflies",unavailable("fireflies",5,"LUMINOUS CONTRIBUTIONS",425,"Every light represents recorded active dates")
+    if not groups:yield "fireflies",unavailable("fireflies",5,"LUMINOUS CONTRIBUTIONS",425,f"{year} · every light represents recorded active dates")
     else:
-        c=C("fireflies",5,425+extra,"LUMINOUS CONTRIBUTIONS",f"{len(groups)} glowing lights representing {n} active dates")
+        c=C("fireflies",5,425+extra,"LUMINOUS CONTRIBUTIONS",f"{year} · {len(groups)} glowing lights representing {year_n} active dates")
         c.defs.append('<radialGradient id="fireglow"><stop stop-color="#e9c46a" stop-opacity=".75"/><stop offset=".25" stop-color="#68d391" stop-opacity=".32"/><stop offset="1" stop-color="#68d391" stop-opacity="0"/></radialGradient>')
         c.motion("fly","0%,100%{transform:translate(-6px,3px);opacity:.65}25%{transform:translate(4px,-8px);opacity:1}50%{transform:translate(9px,4px);opacity:.75}75%{transform:translate(-3px,8px);opacity:.95}")
         c.motion("spark","0%,100%{opacity:.25}50%{opacity:.75}")
@@ -186,15 +194,15 @@ def cards(d,theme):
                 c.circ(x,y,r*.36,tier(v));c.circ(x,y,1.8,"gold");c.t(x,y+r+18,fmt(v),12,weight=700,anchor="middle")
                 c.add(f"<title>{g['from']} to {g['to']}: {v} contributions, {g['days']} active dates</title></g>")
                 c.t(x,348+off,label(g),9.5,"muted",anchor="middle",maxw=80)
-        c.t(28,381+extra,f"{len(groups)} lights · {fmt(total)} contributions",21,"green",750);c.t(1012,380+extra,"Glow radius follows square-root contribution count",12,"muted",anchor="end")
-        c.foot(390+extra,"LIVING CONTRIBUTION FIELD"+(" · GROUPED" if n>24 else ""),source_label(d));yield "fireflies",c
+        c.t(28,381+extra,f"{len(groups)} lights · {fmt(year_total)} contributions",21,"green",750);c.t(1012,380+extra,"Glow radius follows square-root contribution count",12,"muted",anchor="end")
+        c.foot(390+extra,"LIVING CONTRIBUTION FIELD"+(" · GROUPED" if year_n>24 else ""),f"{year} · {source_label(d)}");yield "fireflies",c
     c=Card(34,TITLES["divider"],"Decorative moving cyan signals",theme);c.b=[]
     c.line("M16 17H504M536 17H1024","cyan",1.2,'opacity=".65"');c.line("M520 9L528 17L520 25L512 17Z","cyan")
     c.circ(16,17,3,"cyan",extra='class="motion" style="animation:left 3s linear infinite"');c.circ(1024,17,3,"cyan",extra='class="motion" style="animation:right 3s linear infinite"')
     c.motion("left","to{transform:translateX(488px)}");c.motion("right","to{transform:translateX(-488px)}");yield "divider",c
 
 def docs(d,desc):
-    lines=["# Contribution Universe","","Brajesh Kumar · [brajesh31-dev](https://github.com/brajesh31-dev) · previous username brajesh31","","[Daily calendar and source provenance](../../data/public/contribution-universe.json)","","Original city, achievements and fortune, Skyline, Snake, Pacman, Space Shooter, Breakout, Minesweeper and Koi retain their original assets and generators. The 3D map uses the existing animated rainbow (dark) and season (light) variants; the original green SVG remains in the repository. Gitlyy provides an independent external contribution card. The five new visuals are independent, self-contained SVGs in both themes. Refresh: shared six-hour workflow; original Koi uses its daily lifecycle.","",f"Source: {source_label(d)}. Window: {d['from']} – {d['to']}. Recorded contributions: {d['total']}. Active dates: {d['activeDays']}.","", "Garden and fireflies represent each active date when at most 24 are active; larger inventories use consecutive active-date groups (up to 24 groups). Counts are conserved. River width uses the recent-window square-root count scale; particles and light beams are decorative. Missing calendars are shown as unavailable, not zero.",""]
+    lines=["# Contribution Universe","","Brajesh Kumar · [brajesh31-dev](https://github.com/brajesh31-dev) · previous username brajesh31","","[Daily calendar and source provenance](../../data/public/contribution-universe.json)","","Original city, achievements and fortune, Skyline, Snake, Pacman, Space Shooter, Breakout, Minesweeper and Koi retain their original assets and generators. The 3D map uses the existing animated rainbow (dark) and season (light) variants; the original green SVG remains in the repository. Gitlyy provides an independent external contribution card. The five new visuals are independent, self-contained SVGs in both themes. Refresh: shared six-hour workflow; original Koi uses its daily lifecycle.","",f"Source: {source_label(d)}. Window: {d['from']} – {d['to']}. Recorded contributions: {d['total']}. Active dates: {d['activeDays']}.","", "Garden and fireflies use only the calendar year of the latest verified daily observation (January 1 through the snapshot date), not earlier years. Other cards retain their existing reporting windows. Garden and fireflies represent each active date when at most 24 are active; larger inventories use consecutive active-date groups (up to 24 groups). Counts are conserved. River width uses the recent-window square-root count scale; particles and light beams are decorative. Missing calendars are shown as unavailable, not zero.",""]
     for k in readme.KEYS:
         if k!="divider":lines.extend((f'<a id="{k}"></a>',"## "+TITLES[k],"",desc[k],""))
     return ("\n".join(lines)+"\n").encode()
