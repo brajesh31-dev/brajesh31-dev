@@ -6,14 +6,14 @@ Brajesh Kumar · [brajesh31-dev](https://github.com/brajesh31-dev) · previous u
 
 Original city, achievements and fortune, Skyline, Snake, Pacman, Space Shooter, Breakout, Minesweeper and Koi retain their original assets and generators. The 3D map uses the existing animated rainbow (dark) and season (light) variants; the original green SVG remains in the repository. Gitlyy provides an independent external contribution card. The five new visuals are independent, self-contained SVGs in both themes. Refresh: shared six-hour workflow; original Koi uses its daily lifecycle.
 
-Source: Snapshot · 2026-12-07. Window: 2025-12-08 – 2026-12-07. Recorded contributions: 2058. Active dates: 13.
+Source: Snapshot · 2026-12-07. Window: 2025-12-08 – 2026-12-07. Recorded contributions: 2065. Active dates: 13.
 
-Garden and fireflies represent each active date when at most 24 are active; larger inventories use consecutive active-date groups (up to 24 groups). Counts are conserved. River width uses the recent-window square-root count scale; particles and light beams are decorative. Missing calendars are shown as unavailable, not zero.
+Garden and fireflies use only the calendar year of the latest verified daily observation (January 1 through the snapshot date), not earlier years. Other cards retain their existing reporting windows. Garden and fireflies represent each active date when at most 24 are active; larger inventories use consecutive active-date groups (up to 24 groups). Counts are conserved. River width uses the recent-window square-root count scale; particles and light beams are decorative. Missing calendars are shown as unavailable, not zero.
 
 <a id="garden"></a>
 ## Contribution Garden
 
-Contribution Garden: 13 active dates · 13 living plants
+Contribution Garden: 2026 · 13 active dates · 13 living plants
 
 <a id="mosaic"></a>
 ## Contribution Mosaic
@@ -33,5 +33,5 @@ Contribution River: Thirty daily observations flowing through a digital landscap
 <a id="fireflies"></a>
 ## Contribution Fireflies
 
-Contribution Fireflies: 13 glowing lights representing 13 active dates
+Contribution Fireflies: 2026 · 13 glowing lights representing 13 active dates
 
