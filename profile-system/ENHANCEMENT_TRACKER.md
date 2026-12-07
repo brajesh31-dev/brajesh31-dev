@@ -288,3 +288,13 @@ Project 11 awaits approved information.
 - User requested display-only research work and publications. Removed all five publisher hyperlinks from the Publication Library; the Research Observatory already contained no destination links.
 - All research artwork, alt text, layout and unrelated README content remain unchanged. The Engineering Journal retains its article and profile links.
 - [README correction](https://github.com/brajesh31-dev/brajesh31-dev/commit/ea3d65f9fe4c16171e7a031744d5b2af63b84bdb). GitHub may still open an individual image in its native image viewer; no external research destination is attached.
+
+## E15 · Developer Odyssey — approved animated collection
+
+- Published the five approved visual concepts after E14.3 and before E16 My Developer World: Engineering Expedition, Coding Mountain — The Ascent, Engineering Evolution, Seven Worlds of Engineering, and The Road Ahead.
+- All five full-width, self-contained SVGs are in `assets/developer-odyssey/`. The Seven Worlds exhibit has seven distinct miniature environments, not repeated generic chapter cards.
+- Motion uses embedded CSS and SVG SMIL, without JavaScript or remote assets. Reduced-motion CSS disables CSS animations and substitutes stationary objects for visible SMIL movement. Cinematic fixed-color panels are designed to be readable against either GitHub theme; separate light-theme artwork is not included.
+- Removed only the legacy Developer Journey Map and Coding Mountain display; both original SVG files remain in the repository. All unrelated README content remains byte-identical outside the removed and inserted sections. No outbound redirects, dated career claims, invented skill scores or performance results.
+- Source-level checks passed for five SVGs: balanced markup, escaped entities, local reference targets, embedded animation and reduced-motion rules. Hosted browser animation, responsive rendering and CI have not been independently tested.
+- [README publication](https://github.com/brajesh31-dev/brajesh31-dev/commit/0c235114fae7ab632f5d5921730e1c497fee12e3).
+- Next enhancement · E16 My Developer World.
