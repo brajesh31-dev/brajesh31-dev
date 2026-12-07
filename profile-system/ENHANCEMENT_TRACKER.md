@@ -282,3 +282,9 @@ Project 11 awaits approved information.
 - Automation · `profile-system/scripts/refresh-journal.mjs` and `.github/workflows/blog-post-workflow.yml` generate and publish up to three clickable Medium article artworks hourly and on manual dispatch. Live RSS retrieval, workflow execution, browser layout, and animation playback have not yet been independently verified.
 - README publication · [91d807f](https://github.com/brajesh31-dev/brajesh31-dev/commit/91d807f6e632e09b922cf42ba5e73e4a7bba36bf).
 - Next enhancement · E15 Developer Journey.
+
+## E14.4 · Research exhibits without outbound redirects
+
+- User requested display-only research work and publications. Removed all five publisher hyperlinks from the Publication Library; the Research Observatory already contained no destination links.
+- All research artwork, alt text, layout and unrelated README content remain unchanged. The Engineering Journal retains its article and profile links.
+- [README correction](https://github.com/brajesh31-dev/brajesh31-dev/commit/ea3d65f9fe4c16171e7a031744d5b2af63b84bdb). GitHub may still open an individual image in its native image viewer; no external research destination is attached.
