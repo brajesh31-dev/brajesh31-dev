@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: '15 3-23/6 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/github-achievements.yml'
 
 permissions:
   contents: write
@@ -22,7 +26,9 @@ jobs:
     steps:
       - name: Explain missing Metrics token
         if: ${{ env.METRICS_TOKEN == '' }}
-        run: echo "::warning::Add the METRICS_TOKEN repository secret to enable achievement updates."
+        run: |
+          echo "::error::Add the METRICS_TOKEN repository secret to enable achievement updates."
+          exit 1
 
       # Pin the upstream Projects V2 fix until it is included in a release.
       - name: Checkout fixed Metrics source
