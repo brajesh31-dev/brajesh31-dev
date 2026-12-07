@@ -191,11 +191,11 @@ The existing 32 badge images are interleaved with 30 custom badges by subject; H
 | Engineering Foundations | repos with all 5 file indicators | 7 | 5 | 10 |
 
 <a id="workflow-success"></a>
-## Workflow Success: successful runs in recent sample; self-issued snapshot milestone; value 4; source current
+## Workflow Success: successful runs in recent sample; self-issued snapshot milestone; value 5; source current
 
 | Milestone | Metric | Value | Current threshold | Next threshold |
 |---|---|---:|---:|---:|
-| Workflow Success | successful runs in recent sample | 4 | 3 | 5 |
+| Workflow Success | successful runs in recent sample | 5 | 5 | Top level |
 
 <a id="community-reach"></a>
 ## Community Reach: public followers; self-issued snapshot milestone; value 2; source current
