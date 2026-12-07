@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: profile-generated-writers
+  group: profile-3d-contribution-writer
   cancel-in-progress: false
 
 jobs:
@@ -44,4 +44,13 @@ jobs:
           while IFS= read -r -d '' file; do
             git commit -m "chore: refresh $file" -- "$file"
           done < <(git diff --cached --name-only -z -- profile-3d-contrib/)
-          git push origin HEAD:main
+          for attempt in 1 2 3; do
+            git fetch origin refs/heads/main:refs/remotes/origin/main
+            git rebase refs/remotes/origin/main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "main moved while publishing; retrying without force-push"
+          done
+          echo "::error::Could not publish 3D assets after three safe attempts."
+          exit 1
