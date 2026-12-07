@@ -54,6 +54,8 @@ class AboutTests(unittest.TestCase):
         self.assertIn(b"What I Work On", after)
         self.assertNotIn(b"<table", inside)
         self.assertNotIn(b"<details", inside)
+        self.assertNotIn(b"generated/about/developer-mixtape/",inside)
+        self.assertIn(b"generated/about/developer-mixtape/",after)
         self.assertEqual(len(self.assets), 16)
         for line in self.cfg["summary"]:
             self.assertIn(line.encode(), inside)
