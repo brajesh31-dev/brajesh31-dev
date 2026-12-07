@@ -17,7 +17,7 @@ const escape=s=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt
 const cards=posts.map((post,i)=>'<a href="'+escape(post.url)+'"><img src="./'+base+'/article-'+(i+1)+'.svg" width="'+(i===0?'100%':'49%')+'" alt="'+escape(post.title)+'" /></a>');
 const body='<!-- BLOG-POST-LIST:START -->\n<p align="center">'+cards[0]+'</p>\n'+(cards.length>1?'<p align="center">'+cards.slice(1).join(' ')+'</p>\n':'')+'<!-- BLOG-POST-LIST:END -->';
 const readme=fs.readFileSync('README.md','utf8');
-const pattern=/<!-- BLOG-POST-LIST:START -->[\\s\\S]*?<!-- BLOG-POST-LIST:END -->/g;
+const pattern=/<!-- BLOG-POST-LIST:START -->[\s\S]*?<!-- BLOG-POST-LIST:END -->/g;
 if([...readme.matchAll(pattern)].length!==1)throw Error('Expected exactly one blog block');
 fs.mkdirSync(base,{recursive:true});
 posts.forEach((p,i)=>fs.writeFileSync(base+'/article-'+(i+1)+'.svg',journal(p,i)));
