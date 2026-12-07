@@ -29,8 +29,11 @@ class ContributionUniverse(unittest.TestCase):
         for ref in readme.ORIGINAL_REFS:self.assertNotIn(ref.encode(),outside)
         self.assertEqual(block.count(b'width="50%"'),2)
         self.assertEqual(block.count(b'width="256"'),1)
-        self.assertEqual(block.count(b'width="100%"'),13)
+        self.assertEqual(block.count(b'width="100%"'),14)
         self.assertIn(b'width="50%" /><img src=',block)
+        self.assertIn(b'gitlyy.vercel.app/api/contribution?username=brajesh31-dev',block)
+        self.assertIn(b'profile-night-rainbow.svg',block)
+        self.assertIn(b'profile-season-animate.svg',block)
         self.assertNotIn(b'Neon Contribution Snake',block)
         self.assertNotIn(b'Night Horizon',block)
     def test_assets(self):
