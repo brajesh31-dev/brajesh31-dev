@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: profile-3d-contribution-writer
+  group: profile-generated-writers
   cancel-in-progress: false
 
 jobs:
@@ -22,12 +22,12 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           ref: main
 
       - name: Generate 3D contribution graph
-        uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        uses: yoshi389111/github-profile-3d-contrib@fd54cf20784ed9a86dc7be48bb5eb1f74e92b4f8
         env:
           GITHUB_TOKEN: ${{ secrets.PROFILE_GITHUB_READ_TOKEN || secrets.GITHUB_TOKEN }}
           USERNAME: brajesh31-dev
@@ -36,21 +36,6 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           test -s profile-3d-contrib/profile-night-rainbow.svg
           test -s profile-3d-contrib/profile-season-animate.svg
-          git add -- profile-3d-contrib/
-          while IFS= read -r -d '' file; do
-            git commit -m "chore: refresh $file" -- "$file"
-          done < <(git diff --cached --name-only -z -- profile-3d-contrib/)
-          for attempt in 1 2 3; do
-            git fetch origin refs/heads/main:refs/remotes/origin/main
-            git rebase refs/remotes/origin/main
-            if git push origin HEAD:main; then
-              exit 0
-            fi
-            echo "main moved while publishing; retrying without force-push"
-          done
-          echo "::error::Could not publish 3D assets after three safe attempts."
-          exit 1
+          bash scripts/publish-profile-files.sh profile-3d-contrib/*.svg
