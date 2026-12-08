@@ -11,6 +11,7 @@ const catalog: SearchItem[] = [
   ...worldSections.map(([id,title]) => ({ title, href: "#" + id, keywords: "developer world", group: "World sections" })),
   ...journeySections.map(([id,title]) => ({ title, href: "#"+id, keywords: "developer journey odyssey", group: "Journey sections" })),
   ...journey.map(([title,description,tools],i) => ({ title, href:"#ej-chapter-"+i, keywords:description+" "+tools.join(" "), group:"Journey chapters" })),
+  ...projectSections.map(([id,title]) => ({ title, href: "#" + id, keywords: "flagship projects exhibition", group: "Project exhibition sections" })),
   ...projects.map(p => ({ title:p.title, href:base+"flagship-projects/"+p.id+"/", keywords:p.description+" "+p.technologies.join(" "), group:"Project case studies" })),
   { title:"Full flagship project index", href:base+"flagship-projects/", keywords:"all projects cases", group:"Supporting pages" },
   { title:"Repository Universe", href:base+"project-universe/", keywords:"galaxy solar metro constellation repository map", group:"Supporting pages" },
