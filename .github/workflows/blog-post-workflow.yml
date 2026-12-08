@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: engineering-journal-refresh
+  group: profile-generated-writers
   cancel-in-progress: false
 
 jobs:
@@ -17,12 +17,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           ref: main
           fetch-depth: 0
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: '22'
       - name: Refresh journal artwork and links
@@ -31,13 +31,4 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          git add README.md assets/engineering-journal
-          if git diff --cached --quiet; then
-            echo "Engineering Journal already up to date."
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Refresh illustrated Medium journal"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          bash scripts/publish-profile-files.sh README.md assets/engineering-journal/*.svg
