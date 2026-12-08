@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from "react";
-import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, type View, type Theme } from "./navigation";
+import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, type View, type Theme } from "./navigation";
 import { projects, technologies, journey } from "./data";
 import badgeInventory from "../../profile-system/data/public/achievement-milestones.json";
 import achievementRecords from "../../profile-system/data/public/achievements.json";
+import { journalArticles, researchModules, publications } from "./knowledge-data";
 import "./site-navigation.css";
 
 type SearchItem = { title: string; href: string; keywords: string; group: string };
@@ -26,9 +27,10 @@ const catalog: SearchItem[] = [
   { title:"Full flagship project index", href:base+"flagship-projects/", keywords:"all projects cases", group:"Supporting pages" },
   { title:"Repository Universe", href:base+"project-universe/", keywords:"galaxy solar metro constellation repository map", group:"Supporting pages" },
   { title:"Sitemap", href:base+"sitemap.xml", keywords:"navigation", group:"Supporting pages" },
-  { title:"MCP Is Dead", href:"https://brajesh31.medium.com/mcp-is-dead-e2fd0f3ee38e", keywords:"AI systems developer tooling", group:"Engineering articles" },
-  { title:"Why Uber Doesn't Use Cron Jobs", href:"https://brajesh31.medium.com/why-uber-doesnt-use-cron-jobs-8df43b100de4", keywords:"Distributed systems", group:"Engineering articles" },
-  { title:"Why Your API Shouldn't Send Emails", href:"https://brajesh31.medium.com/why-your-api-shouldnt-send-emails-1f9f99de16a9", keywords:"Backend architecture", group:"Engineering articles" },
+  ...journalArticles.map(a=>({title:a.title,href:a.url,keywords:a.category,group:"Engineering articles"})),
+  ...knowledgeSections.map(([id,title])=>({title,href:"#"+id,keywords:"journal research knowledge library",group:"Knowledge sections"})),
+  ...researchModules.map(([title,description,tags],i)=>({title,href:"#kj-module-"+i,keywords:description+" "+tags.join(" "),group:"Research modules"})),
+  ...publications.map(([title,topic],i)=>({title,href:"#kj-volume-"+i,keywords:topic,group:"Publication references"})),
 ];
 
 export function SiteHeader({ view, theme, paused, toggleTheme, toggleMotion, navigate }: { view: View; theme: Theme; paused: boolean; toggleTheme: () => void; toggleMotion: () => void; navigate: (hash: string) => void }) {
