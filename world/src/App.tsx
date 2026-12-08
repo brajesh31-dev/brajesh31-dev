@@ -16,6 +16,7 @@ import { ElectricOpenSource } from "./ElectricOpenSource";
 import { ElectricResearch } from "./ElectricResearch";
 import { ElectricRepositoryUniverse } from "./ElectricRepositoryUniverse";
 import { ElectricHackathons } from "./ElectricHackathons";
+import { ElectricPublications } from "./ElectricPublications";
 import { SiteHeader } from "./SiteHeader";
 import { resolveHash, type View, type Theme } from "./navigation";
 
@@ -87,6 +88,7 @@ function App() {
       view==="research-observatory" ? <ElectricResearch paused={paused} anchor={anchor}/> :
       view==="repository-universe" ? <ElectricRepositoryUniverse theme={theme} paused={paused} anchor={anchor}/> :
       view==="hackathon-hall-of-fame" ? <ElectricHackathons paused={paused} anchor={anchor}/> :
+      view==="publication-library" ? <ElectricPublications paused={paused} anchor={anchor}/> :
       <ElectricKnowledge paused={paused} anchor={anchor}/> }
   </div>;
 }
