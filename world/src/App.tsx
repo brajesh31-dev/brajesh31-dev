@@ -8,22 +8,11 @@ import { ElectricIntelligence } from "./ElectricIntelligence";
 import { ElectricControl } from "./ElectricControl";
 import { ElectricRpg } from "./ElectricRpg";
 import { ElectricMuseum } from "./ElectricMuseum";
+import { ElectricContributions } from "./ElectricContributions";
 import { SiteHeader } from "./SiteHeader";
 import { mainPages, resolveHash, type View, type Theme } from "./navigation";
 
 const views: [View, string][] = mainPages.map(p => [p.id,p.title]);
-
-const contributionLinks = [
-  ["3D contribution map", "https://github.com/brajesh31-dev/brajesh31-dev/tree/main/profile-system/generated/contribution-universe/3d-map", "Generated visual"],
-  ["Contribution City", "https://github.com/brajesh31-dev/brajesh31-dev/blob/main/profile-system/generated/contribution-universe/city/contribution-city.svg", "Generated visual"],
-  ["Koi pond", "https://github.com/brajesh31-dev/brajesh31-dev/blob/main/profile-system/generated/contribution-universe/koi/koi.gif", "Animated contribution art"],
-  ["Contribution Snake", "https://github.com/brajesh31-dev/brajesh31-dev/tree/main/profile-system/generated/contribution-universe/snake", "Animated contribution art"],
-  ["Skyline", "https://github.com/brajesh31-dev/brajesh31-dev/tree/main/profile-system/generated/contribution-universe/skyline", "Generated visual"],
-  ["Pacman", "https://github.com/brajesh31-dev/brajesh31-dev/tree/main/profile-system/generated/contribution-universe/pacman", "Contribution game"],
-  ["Space Shooter", "https://github.com/brajesh31-dev/brajesh31-dev/blob/main/profile-system/generated/contribution-universe/space-shooter/game.gif", "Animated contribution game"],
-  ["GitHub Breakout", "https://github.com/brajesh31-dev/brajesh31-dev/tree/main/profile-system/generated/contribution-universe/breakout", "Contribution game"],
-  ["Minesweeper", "https://github.com/brajesh31-dev/brajesh31-dev/tree/main/profile-system/generated/contribution-universe/minesweeper", "Contribution game"],
-];
 
 function App() {
   const [hash,setHash]=useState(()=>window.location.hash);
@@ -85,9 +74,9 @@ function App() {
       view==="control" ? <ElectricControl paused={paused} anchor={anchor}/> :
       view==="rpg" ? <ElectricRpg paused={paused}/> :
       view==="museum" ? <ElectricMuseum paused={paused} anchor={anchor}/> :
+      view==="contributions" ? <ElectricContributions theme={theme} paused={paused} anchor={anchor}/> :
       <div className={"legacy-body"+(paused?" e-paused":"")}>
         <main>
-          {view === "contributions" && <Contributions />}
           {view === "knowledge" && <Knowledge />}
         </main>
         <footer><span>© Brajesh Kumar · built for curious builders</span><a href="#home">Home ↗</a><button className="outline-button" onClick={()=>window.scrollTo({top:0,behavior:paused?"auto":"smooth"})}>Back to top ↑</button></footer>
@@ -97,12 +86,6 @@ function App() {
 
 function Shell({ eyebrow, title, intro, children }: { eyebrow: string; title: string; intro: string; children: React.ReactNode }) {
   return <section className="page-shell"><div className="eyebrow">{eyebrow}</div><h1>{title}</h1><p className="lead">{intro}</p>{children}</section>;
-}
-
-function Contributions() {
-  return <Shell eyebrow="08 · CONTRIBUTION UNIVERSE" title="Contribution universe" intro="A single launchpad for the existing generated maps, activity art, koi pond and contribution games. The source workflows remain unchanged.">
-    <div className="contribution-hero"><div className="galaxy">✦　·　◈　·　✧<br />　◌　✦　◌　·<br />✧　·　◈　✦</div><div><div className="eyebrow">GENERATED SIGNALS</div><h2>Every contribution leaves a mark.</h2><p>These are real generated assets and animations. Metaphorical environments are labelled as such; they do not turn visual decoration into fabricated metrics.</p></div></div><div className="contribution-grid">{contributionLinks.map(([name, url, type]) => <a className="contribution-card" href={url} target="_blank" rel="noreferrer" key={name}><span className="contribution-icon">◈</span><div><h3>{name}</h3><p>{type}</p></div><b>↗</b></a>)}</div>
-  </Shell>;
 }
 
 function Knowledge() {
