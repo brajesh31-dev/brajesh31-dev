@@ -53,6 +53,7 @@ for attempt in 1 2 3; do
         profile-system/generated/header/professional-status
     python3 -B profile-system/validation/checks/validate_header_scope.py "$base"
     python3 -B profile-system/validation/checks/validate_readme_integration.py
+    python3 -B profile-system/validation/checks/audit_asset_paths.py
 
     files=()
     while IFS= read -r -d '' file; do files+=("$file"); done < <(git diff --cached --name-only -z)
