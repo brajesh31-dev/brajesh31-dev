@@ -2,10 +2,18 @@
   "releases": {
     "source": "GitHub public releases",
     "status": "current",
-    "lastAttemptedAt": "2026-12-08T17:02:55+00:00",
-    "lastSuccessfulAt": "2026-12-08T17:02:55+00:00",
+    "lastAttemptedAt": "2026-12-08T17:32:47+00:00",
+    "lastSuccessfulAt": "2026-12-08T17:32:47+00:00",
     "errorCategory": null,
     "data": [
+      {
+        "repository": "taskforge-ai",
+        "tag": "v1.0.0rc1",
+        "name": "TaskForge AI v1.0.0rc1",
+        "url": "https://github.com/brajesh31-dev/taskforge-ai/releases/tag/v1.0.0rc1",
+        "publishedAt": "2026-12-08T17:27:35Z",
+        "prerelease": true
+      },
       {
         "repository": "FailureLens-AI",
         "tag": "v0.1.1",
@@ -59,39 +67,39 @@
   "workflows": {
     "source": "GitHub public workflow results",
     "status": "current",
-    "lastAttemptedAt": "2026-12-08T17:02:55+00:00",
-    "lastSuccessfulAt": "2026-12-08T17:02:55+00:00",
+    "lastAttemptedAt": "2026-12-08T17:32:47+00:00",
+    "lastSuccessfulAt": "2026-12-08T17:32:47+00:00",
     "errorCategory": null,
     "data": [
       {
         "name": "Deploy Developer Universe",
-        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48113148546",
-        "conclusion": "success",
-        "updatedAt": "2026-12-08T17:01:57Z"
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48119476881",
+        "conclusion": "skipped",
+        "updatedAt": "2026-12-08T17:32:35Z"
       },
       {
         "name": "Deploy Developer Universe",
-        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48113033442",
-        "conclusion": "success",
-        "updatedAt": "2026-12-08T17:01:19Z"
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48119383631",
+        "conclusion": "cancelled",
+        "updatedAt": "2026-12-08T17:32:25Z"
       },
       {
         "name": "Audit repository structure",
-        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48113033724",
-        "conclusion": "failure",
-        "updatedAt": "2026-12-08T17:01:49Z"
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48119364068",
+        "conclusion": "cancelled",
+        "updatedAt": "2026-12-08T17:31:57Z"
       },
       {
         "name": "Deploy Developer Universe",
-        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48112975728",
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48119364032",
         "conclusion": "cancelled",
-        "updatedAt": "2026-12-08T17:00:53Z"
+        "updatedAt": "2026-12-08T17:31:55Z"
       },
       {
-        "name": "Audit repository structure",
-        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48112975326",
+        "name": "Deploy Developer Universe",
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48119352748",
         "conclusion": "cancelled",
-        "updatedAt": "2026-12-08T17:00:51Z"
+        "updatedAt": "2026-12-08T17:31:49Z"
       }
     ]
   }
