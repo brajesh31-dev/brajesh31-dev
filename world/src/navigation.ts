@@ -72,6 +72,13 @@ export const rpgSections = [
   ["rg-quests","Engineering quest board"], ["rg-artwork","Original RPG workshop"], ["rg-achievements","Achievement collection"],
   ["rg-arcade","Developer arcade"], ["rg-sanctuary","Developer sanctuary"], ["rg-next","Next RPG destinations"],
 ] as const;
+export const museumSections = [
+  ["am-top","Achievement Museum entrance"], ["am-hall","Hackathon Hall of Fame"],
+  ["am-archive","Original badge archive"], ["am-cloud","Cloud and certification gallery"],
+  ["am-community","GSSoC and open-source recognition"], ["am-holopin","Holopin and AI Atlas"],
+  ["am-experiences","Participation experiences"], ["am-impact","Engineering milestones"],
+  ["am-sources","Museum archive and transparency"], ["am-explore","Continue exploring achievements"],
+] as const;
 export function resolveHash(hash: string): { view: View; anchor?: string } {
   const id = hash.replace(/^#/, "");
   if (mainPages.some(page => page.id === id)) return { view: id as View };
@@ -82,5 +89,6 @@ export function resolveHash(hash: string): { view: View; anchor?: string } {
   if (controlSections.some(section => section[0] === id)) return { view: "control", anchor: id };
   if (intelligenceSections.some(section => section[0] === id)) return { view: "analytics", anchor: id };
   if (rpgSections.some(section => section[0] === id)) return { view: "rpg", anchor: id };
+  if (museumSections.some(section => section[0] === id) || /^am-(badge|event)-[0-9]+$/.test(id)) return { view: "museum", anchor: id };
   return { view: "home" };
 }
