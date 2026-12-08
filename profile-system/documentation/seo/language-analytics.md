@@ -2,7 +2,7 @@
 
 Brajesh Kumar · [brajesh31-dev](https://github.com/brajesh31-dev) · previous username brajesh31 · [Portfolio](https://brajesh31.com/)
 
-13 eligible public repositories; 11 detected classifications; 1,517,712 detected bytes. Snapshot: 2026-12-08T17:03:04+00:00. Cached: False.
+14 eligible public repositories; 11 detected classifications; 3,796,340 detected bytes. Snapshot: 2026-12-08T17:32:56+00:00. Cached: False.
 
 Source: shared E07 repository inventory. Archived, disabled and forked repositories excluded. GitHub language bytes are not coding duration or skill. Primary languages count each repository once (unclassified separately).
 
@@ -11,37 +11,38 @@ Source: shared E07 repository inventory. Archived, disabled and forked repositor
 <a id="language-spectrum"></a>
 ## Top Programming Languages
 
-Python: 719,314 bytes, JavaScript: 320,373 bytes, TypeScript: 287,312 bytes, HTML: 86,426 bytes, CSS: 49,762 bytes, PowerShell: 29,926 bytes, Shell: 9,875 bytes, SCSS: 7,828 bytes, C++: 4,058 bytes, Dockerfile: 1,450 bytes, CMake: 1,388 bytes
+Python: 2,877,977 bytes, TypeScript: 374,232 bytes, JavaScript: 338,786 bytes, HTML: 86,426 bytes, CSS: 55,428 bytes, PowerShell: 29,926 bytes, Shell: 14,711 bytes, SCSS: 7,828 bytes, Dockerfile: 5,580 bytes, C++: 4,058 bytes, CMake: 1,388 bytes
 
 <a id="repository-distribution"></a>
 ## Repository Language Distribution
 
-JavaScript: 6 repositories, Python: 4 repositories, HTML: 1 repositories, PowerShell: 1 repositories, TypeScript: 1 repositories
+JavaScript: 6 repositories, Python: 5 repositories, HTML: 1 repositories, PowerShell: 1 repositories, TypeScript: 1 repositories
 
 <a id="language-timeline"></a>
 ## Programming Language Timeline
 
-Current language presence by actual repository creation cohorts; not historical learning dates. [{"period": "2026-11-25", "repositories": 1, "languages": {"HTML": 1, "JavaScript": 1, "Python": 1, "Shell": 1, "TypeScript": 1}}, {"period": "2026-12-04", "repositories": 7, "languages": {"HTML": 7, "CSS": 6, "JavaScript": 6, "PowerShell": 4, "Python": 2, "SCSS": 2, "C++": 1, "CMake": 1, "Dockerfile": 1, "TypeScript": 1}}, {"period": "2026-12-05", "repositories": 5, "languages": {"HTML": 5, "JavaScript": 5, "CSS": 4, "Python": 2, "Dockerfile": 1, "TypeScript": 1}}]
+Current language presence by actual repository creation cohorts; not historical learning dates. [{"period": "2026-11", "repositories": 1, "languages": {"CSS": 1, "HTML": 1, "JavaScript": 1, "Python": 1, "Shell": 1, "TypeScript": 1}}, {"period": "2026-12", "repositories": 13, "languages": {"HTML": 12, "JavaScript": 11, "CSS": 10, "Python": 5, "PowerShell": 4, "Dockerfile": 3, "SCSS": 2, "TypeScript": 2, "C++": 1, "CMake": 1, "Shell": 1}}]
 
 <a id="activity-radar"></a>
 ## Developer Activity Radar
 
-Web: 13/13, JS / TS: 12/13, Python: 5/13, Automation: 5/13, Systems: 1/13, Containers: 2/13; overlapping technology groups, not proficiency.
+Web: 13/14, JS / TS: 12/14, Python: 6/14, Automation: 6/14, Systems: 1/14, Containers: 3/14; overlapping technology groups, not proficiency.
 
 <a id="latest-projects-matrix"></a>
 ## Latest projects. Every language.
 
-Newest eligible repositories by UTC creation date, each cell a share of repository detected bytes. AirKey-Vision, ChatterSphere, FailureLens-AI, Portfolio-Evolution, GitScope, VerityCore, Blogora, Flexora, Portfolio-Genesis, SkyCast
+Newest eligible repositories by UTC creation date, each cell a share of repository detected bytes. taskforge-ai, AirKey-Vision, ChatterSphere, FailureLens-AI, Portfolio-Evolution, GitScope, VerityCore, Blogora, Flexora, Portfolio-Genesis
 
 <a id="language-territory"></a>
 ## The shape of my codebase
 
-Proportional territory areas represent GitHub language bytes, with a complete legend. Python: 719314, JavaScript: 320373, TypeScript: 287312, HTML: 86426, CSS: 49762, PowerShell: 29926, Shell: 9875, SCSS: 7828, C++: 4058, Dockerfile: 1450, CMake: 1388
+Proportional territory areas represent GitHub language bytes, with a complete legend. Python: 2877977, TypeScript: 374232, JavaScript: 338786, HTML: 86426, CSS: 55428, PowerShell: 29926, Shell: 14711, SCSS: 7828, Dockerfile: 5580, C++: 4058, CMake: 1388
 
 ## Latest projects
 
 Ordered by UTC creation timestamp descending, stable repository ID tie-break. Last push does not change selection. All selected language columns are retained; large inventories split into panels.
 
+- [taskforge-ai](https://github.com/brajesh31-dev/taskforge-ai) — created 2026-12-08T17:25:13+00:00, pushed 2026-12-08T17:27:08+00:00; Python: 2,158,663 bytes, Shell: 4,836 bytes, Dockerfile: 4,130 bytes
 - [AirKey-Vision](https://github.com/brajesh31-dev/AirKey-Vision) — created 2026-12-05T20:22:07+00:00, pushed 2026-12-06T12:25:59+00:00; Python: 25,824 bytes, HTML: 8,824 bytes, CSS: 2,172 bytes, JavaScript: 587 bytes
 - [ChatterSphere](https://github.com/brajesh31-dev/ChatterSphere) — created 2026-12-05T14:46:52+00:00, pushed 2026-12-05T22:26:09+00:00; JavaScript: 99,048 bytes, HTML: 5,799 bytes, CSS: 1,561 bytes
 - [FailureLens-AI](https://github.com/brajesh31-dev/FailureLens-AI) — created 2026-12-05T11:41:27+00:00, pushed 2026-12-05T22:26:01+00:00; Python: 167,462 bytes, TypeScript: 76,752 bytes, CSS: 22,335 bytes, HTML: 10,255 bytes, JavaScript: 2,773 bytes, Dockerfile: 857 bytes
@@ -51,7 +52,6 @@ Ordered by UTC creation timestamp descending, stable repository ID tie-break. La
 - [Blogora](https://github.com/brajesh31-dev/Blogora) — created 2026-12-04T20:45:55+00:00, pushed 2026-12-05T12:21:59+00:00; JavaScript: 11,167 bytes, HTML: 6,086 bytes, PowerShell: 6,049 bytes, SCSS: 4,880 bytes, CSS: 3,715 bytes
 - [Flexora](https://github.com/brajesh31-dev/Flexora) — created 2026-12-04T19:47:40+00:00, pushed 2026-12-04T20:16:50+00:00; Python: 10,116 bytes, PowerShell: 6,140 bytes, HTML: 4,868 bytes, JavaScript: 3,272 bytes, SCSS: 2,948 bytes
 - [Portfolio-Genesis](https://github.com/brajesh31-dev/Portfolio-Genesis) — created 2026-12-04T19:06:59+00:00, pushed 2026-12-05T22:26:03+00:00; HTML: 21,269 bytes, PowerShell: 8,987 bytes, CSS: 2,751 bytes
-- [SkyCast](https://github.com/brajesh31-dev/SkyCast) — created 2026-12-04T18:23:07+00:00, pushed 2026-12-05T12:24:09+00:00; JavaScript: 78,603 bytes, CSS: 3,302 bytes, HTML: 3,215 bytes
 
 ## Technology coverage
 
@@ -59,13 +59,14 @@ Groups overlap. Unmapped languages are shown in Other; no skill scores. Cohorts 
 
 - Web: 13 repositories; HTML, CSS, SCSS, Sass, Less, Vue, Svelte
 - JS / TS: 12 repositories; JavaScript, TypeScript
-- Python: 5 repositories; Python
-- Automation: 5 repositories; Shell, PowerShell, Batchfile, Makefile
+- Python: 6 repositories; Python
+- Automation: 6 repositories; Shell, PowerShell, Batchfile, Makefile
 - Systems: 1 repositories; C++, C, CMake, Rust, Go, Assembly, Zig
-- Containers: 2 repositories; Dockerfile, Containerfile
+- Containers: 3 repositories; Dockerfile, Containerfile
 
 ## Complete inventory
 
+- [taskforge-ai](https://github.com/brajesh31-dev/taskforge-ai) — Python; Python: 2,158,663 bytes, Shell: 4,836 bytes, Dockerfile: 4,130 bytes
 - [AirKey-Vision](https://github.com/brajesh31-dev/AirKey-Vision) — Python; Python: 25,824 bytes, HTML: 8,824 bytes, CSS: 2,172 bytes, JavaScript: 587 bytes
 - [ChatterSphere](https://github.com/brajesh31-dev/ChatterSphere) — JavaScript; JavaScript: 99,048 bytes, HTML: 5,799 bytes, CSS: 1,561 bytes
 - [FailureLens-AI](https://github.com/brajesh31-dev/FailureLens-AI) — Python; Python: 167,462 bytes, TypeScript: 76,752 bytes, CSS: 22,335 bytes, HTML: 10,255 bytes, JavaScript: 2,773 bytes, Dockerfile: 857 bytes
@@ -78,6 +79,6 @@ Groups overlap. Unmapped languages are shown in Other; no skill scores. Cohorts 
 - [SkyCast](https://github.com/brajesh31-dev/SkyCast) — JavaScript; JavaScript: 78,603 bytes, CSS: 3,302 bytes, HTML: 3,215 bytes
 - [Taskora](https://github.com/brajesh31-dev/Taskora) — PowerShell; PowerShell: 8,750 bytes, JavaScript: 4,284 bytes, HTML: 3,098 bytes, CSS: 2,604 bytes
 - [EduNexus](https://github.com/brajesh31-dev/EduNexus) — JavaScript; JavaScript: 10,213 bytes, HTML: 6,580 bytes, CSS: 5,050 bytes, C++: 4,058 bytes, Python: 1,926 bytes, CMake: 1,388 bytes, Dockerfile: 593 bytes
-- [brajesh31-dev](https://github.com/brajesh31-dev/brajesh31-dev) — Python; Python: 513,986 bytes, TypeScript: 38,192 bytes, JavaScript: 21,602 bytes, Shell: 9,875 bytes, HTML: 3,449 bytes
+- [brajesh31-dev](https://github.com/brajesh31-dev/brajesh31-dev) — Python; Python: 513,986 bytes, TypeScript: 125,112 bytes, JavaScript: 40,015 bytes, Shell: 9,875 bytes, CSS: 5,666 bytes, HTML: 3,449 bytes
 
 The existing profile workflow refreshes this dataset every six hours. The images animate independently and respect reduced motion. Known reference colors are maintained; other colors use the existing attributed Linguist data or a deterministic fallback.
