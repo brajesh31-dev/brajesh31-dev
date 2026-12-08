@@ -2,9 +2,18 @@
   "schemaVersion": 1,
   "developer": "Brajesh Kumar",
   "github": "brajesh31-dev",
-  "lastSuccessfulAt": "2026-12-08T17:02:52+00:00",
+  "lastSuccessfulAt": "2026-12-08T17:32:45+00:00",
   "selection": "Public owned non-forks, newest created first",
   "repositories": [
+    {
+      "id": 1488800024,
+      "name": "taskforge-ai",
+      "url": "https://github.com/brajesh31-dev/taskforge-ai",
+      "description": "Reproducible AI coding-task generation, Docker and Harbor evaluation, and mutation testing.",
+      "language": "Python",
+      "createdAt": "2026-12-08T17:25:13+00:00",
+      "stars": 0
+    },
     {
       "id": 1485082357,
       "name": "AirKey-Vision",
@@ -84,15 +93,6 @@
       "description": "BrajeshFolio developer portfolio and selected projects by Brajesh Kumar",
       "language": "HTML",
       "createdAt": "2026-12-04T19:06:59+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1483864278,
-      "name": "SkyCast",
-      "url": "https://github.com/brajesh31-dev/SkyCast",
-      "description": "SkyCast is a React app for current city weather using OpenWeather.",
-      "language": "JavaScript",
-      "createdAt": "2026-12-04T18:23:07+00:00",
       "stars": 0
     }
   ]
