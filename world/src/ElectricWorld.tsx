@@ -8,16 +8,10 @@ import stationRaw from "../../assets/developer-world/space-station.svg?raw";
 import transitRaw from "../../assets/developer-world/world-connection.svg?raw";
 import "./electric.css";
 import "./electric-world.css";
+import { type View, type Theme } from "./navigation";
 
-type View = "home" | "world" | "journey" | "projects" | "analytics" | "control" | "rpg" | "museum" | "contributions" | "knowledge";
-type Theme = "nebula" | "aurora";
 const profile = "https://github.com/brajesh31-dev";
 const portfolio = "https://brajesh31.com";
-const routes: [View, string][] = [
-  ["home", "Home"], ["world", "Developer World"], ["journey", "Developer Journey"], ["projects", "Flagship Projects"],
-  ["analytics", "Developer Intelligence"], ["control", "BrajeshOS"], ["rpg", "RPG Zone"], ["museum", "Achievement Museum"],
-  ["contributions", "Contribution Universe"], ["knowledge", "Engineering Journal"],
-];
 const scenes = [
   { name: "Developer Metropolis", label: "Earth", chapter: "Terrestrial engineering", desc: "Six illustrated engineering districts. One connected digital city.", url: metropolis, raw: metropolisRaw, modules: ["AI Lab", "Research Observatory", "Software Studio", "Cloud Deck", "Open Source", "Creative Hub"] },
   { name: "The World Connection", label: "Transit", chapter: "Earth to orbit", desc: "Create locally. Think globally. Explore beyond.", url: transit, raw: transitRaw, modules: ["Developer Metropolis", "Orbital Headquarters"] },
@@ -44,11 +38,11 @@ function SceneImage({ index, paused, lazy = false }: { index: number; paused: bo
   return <img className="ew-original" src={paused ? staticScenes[index] : scenes[index].url} alt={scenes[index].name + " — original README artwork"} loading={lazy ? "lazy" : "eager"} decoding="async" data-static={paused} />;
 }
 
-export function ElectricWorld({ go, theme, setTheme }: { go: (view: View) => void; theme: Theme; setTheme: (theme: Theme) => void }) {
+export function ElectricWorld({ go, paused: sharedPaused }: { go: (view: View) => void; theme?: Theme; setTheme?: (theme: Theme) => void; paused?: boolean }) {
   const [scene, setScene] = useState(0);
   const [selected, setSelected] = useState(0);
-  const [paused, setPaused] = useState(() => matchMedia("(prefers-reduced-motion: reduce)").matches);
-  const [menu, setMenu] = useState(false);
+  const [localPaused, setLocalPaused] = useState(() => matchMedia("(prefers-reduced-motion: reduce)").matches);
+  const paused = sharedPaused ?? localPaused;
   const [progress, setProgress] = useState(0);
   const [query, setQuery] = useState("");
   const dialog = useRef<HTMLDialogElement>(null);
@@ -61,32 +55,21 @@ export function ElectricWorld({ go, theme, setTheme }: { go: (view: View) => voi
   const openSearch = () => { setQuery(""); if (!dialog.current?.open) dialog.current?.showModal(); input.current?.focus(); };
   const choose = (i: number, scroll = false) => { setSelected(i); if (dialog.current?.open) dialog.current.close(); if (scroll) jump("ew-districts"); };
   const chooseScene = (i: number, scroll = false) => { setScene(i); if (scroll) jump("ew-top"); };
-  const switchTheme = () => setTheme(theme === "nebula" ? "aurora" : "nebula");
-  const navigate = (event: MouseEvent<HTMLAnchorElement>, view: View) => { if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return; event.preventDefault(); setMenu(false); if (view === "world") jump("ew-top"); else go(view); };
-  const localNavigate = (event: MouseEvent<HTMLAnchorElement>, id: string) => { event.preventDefault(); setMenu(false); jump(id); };
+  const navigate = (event: MouseEvent<HTMLAnchorElement>, view: View) => { if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return; event.preventDefault(); if (view === "world") jump("ew-top"); else go(view); };
+  const localNavigate = (event: MouseEvent<HTMLAnchorElement>, id: string) => { event.preventDefault(); jump(id); };
   useEffect(() => {
-    window.scrollTo({ top: 0, behavior: "instant" });
     const measure = () => setProgress(Math.min(100, window.scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight) * 100));
-    const key = (event: KeyboardEvent) => {
-      if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") { event.preventDefault(); openSearch(); }
-      if (event.key === "Escape") setMenu(false);
-    };
     const media = matchMedia("(prefers-reduced-motion: reduce)");
-    const motionChanged = (event: MediaQueryListEvent) => { if (event.matches) setPaused(true); };
+    const motionChanged = (event: MediaQueryListEvent) => { if (event.matches) setLocalPaused(true); };
     window.addEventListener("scroll", measure, { passive: true });
     window.addEventListener("resize", measure);
-    window.addEventListener("keydown", key);
     media.addEventListener("change", motionChanged);
     measure();
-    return () => { window.removeEventListener("scroll", measure); window.removeEventListener("resize", measure); window.removeEventListener("keydown", key); media.removeEventListener("change", motionChanged); };
+    return () => { window.removeEventListener("scroll", measure); window.removeEventListener("resize", measure); media.removeEventListener("change", motionChanged); };
   }, []);
   const routeLink = (view: View, name: string, className?: string) => <a href={"#" + view} className={className} onClick={event => navigate(event, view)}>{name}</a>;
   return <div className={"electric-home electric-world" + (paused ? " e-paused" : "")}>
-    <header className="e-header"><div className="e-wrap e-header-inner">
-      <a className="e-brand" href="#home" onClick={event => navigate(event, "home")}><span className="e-mark">31.</span><span className="e-wordmark">brajesh.31<small>DEVELOPER UNIVERSE</small></span></a>
-      <nav className="e-nav" aria-label="Primary navigation">{routeLink("home", "Home")}<a aria-current="page" href="#world" onClick={event => navigate(event,"world")}>World</a>{routeLink("journey","Journey")}{routeLink("projects","Projects")}<button aria-expanded={menu} aria-controls="ew-menu" onClick={() => setMenu(!menu)}>Explore ⌄</button></nav>
-      <div className="e-tools"><button ref={searchButton} className="e-tool" aria-label="Search destinations" title="Search (Ctrl+K)" onClick={openSearch}>⌕</button><button className="e-tool" aria-label="Switch theme" onClick={switchTheme}>{theme === "aurora" ? "☀" : "◐"}</button><button className="e-tool" aria-label={paused ? "Resume motion" : "Pause motion"} aria-pressed={paused} onClick={() => setPaused(!paused)}>{paused ? "▶" : "Ⅱ"}</button><button className="e-tool e-mobile" aria-label="Toggle navigation" aria-expanded={menu} aria-controls="ew-menu" onClick={() => setMenu(!menu)}>☰</button><a className="e-tool e-github" href={profile} target="_blank" rel="noreferrer" aria-label="GitHub">GH</a><a className="e-button" href={portfolio + "/#contact"} target="_blank" rel="noreferrer">Connect ↗</a></div>
-    </div><div className="e-progress" style={{ width: progress + "%" }} />{menu && <nav className="e-menu" id="ew-menu" aria-label="All website pages">{routes.map(([id,name]) => <a key={id} href={"#" + id} onClick={event => navigate(event,id)}>{name} ↗</a>)}<a href={portfolio} target="_blank" rel="noreferrer">Personal portfolio ↗</a></nav>}</header>
+
     <main>
       <section className="ew-hero" id="ew-top"><div className="e-wrap">
         <div className="e-meta e-mono"><span>{routeLink("home","Home")} / Universe / Developer World</span><span className="ew-accent">Environment 01</span></div>
@@ -101,6 +84,7 @@ export function ElectricWorld({ go, theme, setTheme }: { go: (view: View) => voi
       <section id="ew-districts" className="e-section"><div className="e-wrap">
         <div className="e-section-label e-mono"><span><b>01</b>The world directory</span><span>{locations.length} destinations</span></div>
         <div className="e-intro"><h2>Find your<br /><em>destination.</em></h2><p>Select a location on the schematic map or use the directory to discover the engineering themes behind it.</p></div>
+        <div className="e-actions" style={{marginBottom:16}}><button className="e-button e-outline" ref={searchButton} aria-label="Search destinations" onClick={openSearch}>Search destinations ⌕</button></div>
         <div className="ew-maplayout">
           <div className="ew-map" aria-label="Conceptual engineering network map">
             <svg viewBox="0 0 600 440" preserveAspectRatio="none" aria-hidden="true">
