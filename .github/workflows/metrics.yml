@@ -14,7 +14,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: profile-generated-writers
+  group: profile-writer-metrics
   cancel-in-progress: false
 
 jobs:
