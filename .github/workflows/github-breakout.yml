@@ -30,11 +30,11 @@ jobs:
         with:
           github_username: brajesh31-dev
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          output_path: output
+          output_path: profile-system/generated/contribution-universe/breakout
           paddle_color: '#00C7FF'
           ball_color: '#00C7FF'
           bricks_colors: '#0B1020,#123D72,#087FB8,#00A6D6,#00C7FF'
 
       - name: Publish original Breakout SVG
         shell: bash
-        run: bash scripts/publish-contribution-assets.sh github-breakout output/custom.svg images/custom.svg
+        run: bash scripts/publish-profile-files.sh profile-system/generated/contribution-universe/breakout/custom.svg
