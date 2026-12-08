@@ -5,6 +5,7 @@ import sys
 import tempfile
 import unittest
 from datetime import date
+from html import unescape
 from pathlib import Path
 from unittest.mock import patch
 from xml.etree import ElementTree as ET
@@ -107,7 +108,7 @@ class HeaderTests(unittest.TestCase):
                     values = [element.text for element in text_nodes]
                     self.assertGreaterEqual(int(text_nodes[1].get("y")) - int(text_nodes[0].get("y")), 34)
                     self.assertEqual(values[0], metric["displayValue"])
-                    self.assertIn(metric["displayValue"], self.block)
+                    self.assertIn(metric["displayValue"], unescape(self.block))
                 if page == "research-signals":
                     self.assertEqual(len(root.findall(f".//{SVG}polyline")), 0)
         self.assertEqual([m["value"] for m in pages["research-signals"]["metrics"]], [5, 7, 1360000, 12000000])
