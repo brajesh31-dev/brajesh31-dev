@@ -1331,38 +1331,6 @@
       "status": "implemented"
     },
     {
-      "id": "header.dashboards.engineering-impact.dark.compact",
-      "enhancement": "E03",
-      "section": "header",
-      "subsection": "dashboards",
-      "component": "dashboards/engineering-impact",
-      "theme": "dark",
-      "path": "generated/header/dashboards/engineering-impact/dark/dashboard-compact.svg",
-      "generator": "generators/sections/header/generate.py",
-      "configuration": [
-        "config/themes/dark.json",
-        "config/layout/header/dashboards.json",
-        "config/identity/developer.json"
-      ],
-      "format": "svg",
-      "dimensions": {
-        "width": 1200,
-        "height": 250
-      },
-      "animation": [],
-      "accessibility": [
-        "title",
-        "description"
-      ],
-      "dataDependencies": [
-        "data/achievements/hackathons.json",
-        "data/analytics/status/header-snapshot.json"
-      ],
-      "external_runtime_dependencies": [],
-      "verificationStatus": "validated-svg",
-      "status": "implemented"
-    },
-    {
       "id": "header.dashboards.impact-in-production.dark",
       "enhancement": "E03",
       "section": "header",
@@ -1394,37 +1362,6 @@
       "status": "implemented"
     },
     {
-      "id": "header.dashboards.impact-in-production.dark.compact",
-      "enhancement": "E03",
-      "section": "header",
-      "subsection": "dashboards",
-      "component": "dashboards/impact-in-production",
-      "theme": "dark",
-      "path": "generated/header/dashboards/impact-in-production/dark/dashboard-compact.svg",
-      "generator": "generators/sections/header/generate.py",
-      "configuration": [
-        "config/themes/dark.json",
-        "config/layout/header/dashboards.json",
-        "config/identity/developer.json"
-      ],
-      "format": "svg",
-      "dimensions": {
-        "width": 1200,
-        "height": 250
-      },
-      "animation": [],
-      "accessibility": [
-        "title",
-        "description"
-      ],
-      "dataDependencies": [
-        "data/projects/production-metrics.json"
-      ],
-      "external_runtime_dependencies": [],
-      "verificationStatus": "validated-svg",
-      "status": "implemented"
-    },
-    {
       "id": "header.dashboards.project-performance.dark",
       "enhancement": "E03",
       "section": "header",
@@ -1432,37 +1369,6 @@
       "component": "dashboards/project-performance",
       "theme": "dark",
       "path": "generated/header/dashboards/project-performance/dark/dashboard.svg",
-      "generator": "generators/sections/header/generate.py",
-      "configuration": [
-        "config/themes/dark.json",
-        "config/layout/header/dashboards.json",
-        "config/identity/developer.json"
-      ],
-      "format": "svg",
-      "dimensions": {
-        "width": 1200,
-        "height": 250
-      },
-      "animation": [],
-      "accessibility": [
-        "title",
-        "description"
-      ],
-      "dataDependencies": [
-        "data/projects/engineering-performance.json"
-      ],
-      "external_runtime_dependencies": [],
-      "verificationStatus": "validated-svg",
-      "status": "implemented"
-    },
-    {
-      "id": "header.dashboards.project-performance.dark.compact",
-      "enhancement": "E03",
-      "section": "header",
-      "subsection": "dashboards",
-      "component": "dashboards/project-performance",
-      "theme": "dark",
-      "path": "generated/header/dashboards/project-performance/dark/dashboard-compact.svg",
       "generator": "generators/sections/header/generate.py",
       "configuration": [
         "config/themes/dark.json",
@@ -2481,38 +2387,6 @@
       "status": "implemented"
     },
     {
-      "id": "header.dashboards.engineering-impact.light.compact",
-      "enhancement": "E03",
-      "section": "header",
-      "subsection": "dashboards",
-      "component": "dashboards/engineering-impact",
-      "theme": "light",
-      "path": "generated/header/dashboards/engineering-impact/light/dashboard-compact.svg",
-      "generator": "generators/sections/header/generate.py",
-      "configuration": [
-        "config/themes/light.json",
-        "config/layout/header/dashboards.json",
-        "config/identity/developer.json"
-      ],
-      "format": "svg",
-      "dimensions": {
-        "width": 1200,
-        "height": 250
-      },
-      "animation": [],
-      "accessibility": [
-        "title",
-        "description"
-      ],
-      "dataDependencies": [
-        "data/achievements/hackathons.json",
-        "data/analytics/status/header-snapshot.json"
-      ],
-      "external_runtime_dependencies": [],
-      "verificationStatus": "validated-svg",
-      "status": "implemented"
-    },
-    {
       "id": "header.dashboards.impact-in-production.light",
       "enhancement": "E03",
       "section": "header",
@@ -2544,37 +2418,6 @@
       "status": "implemented"
     },
     {
-      "id": "header.dashboards.impact-in-production.light.compact",
-      "enhancement": "E03",
-      "section": "header",
-      "subsection": "dashboards",
-      "component": "dashboards/impact-in-production",
-      "theme": "light",
-      "path": "generated/header/dashboards/impact-in-production/light/dashboard-compact.svg",
-      "generator": "generators/sections/header/generate.py",
-      "configuration": [
-        "config/themes/light.json",
-        "config/layout/header/dashboards.json",
-        "config/identity/developer.json"
-      ],
-      "format": "svg",
-      "dimensions": {
-        "width": 1200,
-        "height": 250
-      },
-      "animation": [],
-      "accessibility": [
-        "title",
-        "description"
-      ],
-      "dataDependencies": [
-        "data/projects/production-metrics.json"
-      ],
-      "external_runtime_dependencies": [],
-      "verificationStatus": "validated-svg",
-      "status": "implemented"
-    },
-    {
       "id": "header.dashboards.project-performance.light",
       "enhancement": "E03",
       "section": "header",
@@ -2582,37 +2425,6 @@
       "component": "dashboards/project-performance",
       "theme": "light",
       "path": "generated/header/dashboards/project-performance/light/dashboard.svg",
-      "generator": "generators/sections/header/generate.py",
-      "configuration": [
-        "config/themes/light.json",
-        "config/layout/header/dashboards.json",
-        "config/identity/developer.json"
-      ],
-      "format": "svg",
-      "dimensions": {
-        "width": 1200,
-        "height": 250
-      },
-      "animation": [],
-      "accessibility": [
-        "title",
-        "description"
-      ],
-      "dataDependencies": [
-        "data/projects/engineering-performance.json"
-      ],
-      "external_runtime_dependencies": [],
-      "verificationStatus": "validated-svg",
-      "status": "implemented"
-    },
-    {
-      "id": "header.dashboards.project-performance.light.compact",
-      "enhancement": "E03",
-      "section": "header",
-      "subsection": "dashboards",
-      "component": "dashboards/project-performance",
-      "theme": "light",
-      "path": "generated/header/dashboards/project-performance/light/dashboard-compact.svg",
       "generator": "generators/sections/header/generate.py",
       "configuration": [
         "config/themes/light.json",
