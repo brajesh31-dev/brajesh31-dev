@@ -29,13 +29,9 @@ def link(url, inner):
     return f'<a href="{escape(url, quote=True)}">{inner}</a>'
 
 
-def picture(component, filename, alt="", width="100%", compact=False):
+def picture(component, filename, alt="", width="100%"):
     base = f"./profile-system/generated/header/{component}"
-    mobile = "".join(
-        f'<source media="(max-width: 560px) and (prefers-color-scheme: {theme})" '
-        f'srcset="{base}/{theme}/dashboard-compact.svg">' for theme in ("dark", "light")
-    ) if compact else ""
-    return (f'<picture>{mobile}<source media="(prefers-color-scheme: dark)" srcset="{base}/dark/{filename}">'
+    return (f'<picture><source media="(prefers-color-scheme: dark)" srcset="{base}/dark/{filename}">'
             f'<source media="(prefers-color-scheme: light)" srcset="{base}/light/{filename}">'
             f'<img src="{base}/dark/{filename}" width="{width}" alt="{escape(alt, quote=True)}"></picture>')
 
@@ -118,7 +114,7 @@ def render_header(config, presentation, metrics, dashboards):
     for key, _, _, _ in config["dashboards"]["dashboards"]:
         dest = "./profile-system/documentation/seo/" + config["componentLinks"]["dashboards"][key]
         art = picture(f"dashboards/{key}", "dashboard.svg",
-                      dashboard_description(identity, dashboards[key]), compact=True)
+                      dashboard_description(identity, dashboards[key]))
         sections.append(center([link(dest, art) if key == "engineering-impact" else art]))
 
     sections.extend((divider("pulse"), "## Recently Updated Projects"))
