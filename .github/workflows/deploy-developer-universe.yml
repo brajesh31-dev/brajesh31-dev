@@ -5,6 +5,9 @@ on:
     branches: [main]
     paths:
       - "world/**"
+      - "assets/**"
+      - "profile-system/generated/**"
+      - "profile-system/data/analytics/status/header-snapshot.json"
       - "profile-system/data/public/flagship-projects.json"
       - "profile-system/data/public/project-universe.json"
       - "profile-system/generated/project-universe/**"
@@ -17,6 +20,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
@@ -38,16 +42,17 @@ jobs:
         with:
           ref: main
           persist-credentials: false
-      - name: Check whether the project dataset changed
+      - name: Fingerprint website and canonical profile inputs
         id: changes
         env:
           EVENT: ${{ github.event_name }}
         run: |
           set -euo pipefail
+          fingerprint="$(git ls-tree -r HEAD -- world assets profile-system/generated profile-system/data/analytics/status/header-snapshot.json profile-system/data/public/flagship-projects.json profile-system/data/public/project-universe.json | sha256sum | cut -d ' ' -f1)"
+          echo "fingerprint=$fingerprint" >> "$GITHUB_OUTPUT"
           if [[ "$EVENT" == workflow_run ]] &&
-             curl -fsS --max-time 12 -H 'Cache-Control: no-cache' 'https://brajesh31-dev.github.io/brajesh31-dev/data/flagship-projects.json' -o "$RUNNER_TEMP/deployed-flagship.json" &&
-             curl -fsS --max-time 12 -H 'Cache-Control: no-cache' 'https://brajesh31-dev.github.io/brajesh31-dev/data/project-universe.json' -o "$RUNNER_TEMP/deployed-universe.json" &&
-             python3 -c 'import json,sys; files=[json.load(open(path, encoding="utf-8")) for path in sys.argv[1:]]; sys.exit(files[0] != files[1] or files[2] != files[3])' "$RUNNER_TEMP/deployed-flagship.json" profile-system/data/public/flagship-projects.json "$RUNNER_TEMP/deployed-universe.json" profile-system/data/public/project-universe.json; then
+             curl -fsS --max-time 12 -H 'Cache-Control: no-cache' 'https://brajesh31-dev.github.io/brajesh31-dev/data/homepage-fingerprint.txt' -o "$RUNNER_TEMP/deployed-fingerprint.txt" &&
+             [[ "$(cat "$RUNNER_TEMP/deployed-fingerprint.txt")" == "$fingerprint" ]]; then
             echo 'publish=false' >> "$GITHUB_OUTPUT"
           else
             echo 'publish=true' >> "$GITHUB_OUTPUT"
@@ -67,11 +72,41 @@ jobs:
         if: steps.changes.outputs.publish == 'true'
         working-directory: world
         run: npm run build
+      - name: Record deployment input fingerprint
+        if: steps.changes.outputs.publish == 'true'
+        env:
+          FINGERPRINT: ${{ steps.changes.outputs.fingerprint }}
+        run: printf '%s\n' "$FINGERPRINT" > world/dist/data/homepage-fingerprint.txt
+      - name: Archive Pages artifact
+        if: steps.changes.outputs.publish == 'true'
+        run: |
+          set -euo pipefail
+          tar --dereference --hard-dereference --directory world/dist -cf "$RUNNER_TEMP/artifact.tar" --exclude=.git --exclude=.github --exclude=".[^/]*" .
       - name: Upload Pages artifact
         if: steps.changes.outputs.publish == 'true'
-        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
+        id: upload
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         with:
-          path: world/dist
+          name: github-pages
+          path: ${{ runner.temp }}/artifact.tar
+          retention-days: 1
+          if-no-files-found: error
+      - name: Confirm Pages artifact is visible
+        if: steps.changes.outputs.publish == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_ID: ${{ steps.upload.outputs.artifact-id }}
+        run: |
+          set -euo pipefail
+          for attempt in 1 2 3 4 5 6 7 8 9 10; do
+            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" --jq ".artifacts[] | select(.id == ($ARTIFACT_ID | tonumber) and .name == \"github-pages\" and .expired == false) | .id" | grep -qx "$ARTIFACT_ID"; then
+              echo "Pages artifact $ARTIFACT_ID is visible"
+              exit 0
+            fi
+            sleep 3
+          done
+          echo "::error::The uploaded Pages artifact is not yet visible to the deployment API"
+          exit 1
       - name: Deploy to GitHub Pages
         if: steps.changes.outputs.publish == 'true'
         id: deployment
