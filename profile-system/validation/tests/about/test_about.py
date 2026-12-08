@@ -117,7 +117,9 @@ class AboutTests(unittest.TestCase):
         parser=Anchors()
         parser.feed(self.readme.decode())
         for src,url in parser.images.items():
-            if "statistics-badges/" in src or "dashboards/" in src or "repository-cards/" in src:
+            if "/dashboards/impact-in-production/" in src or "/dashboards/project-performance/" in src:
+                self.assertIsNone(url, src)
+            elif "statistics-badges/" in src or "dashboards/" in src or "repository-cards/" in src:
                 self.assertTrue(url,src)
             if "/generated/about/" in src:
                 if "/decorations/" in src:
