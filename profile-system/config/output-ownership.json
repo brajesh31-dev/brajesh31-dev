@@ -27,14 +27,8 @@
       "profile-system/generated/contribution-universe/pacman/pacman-contribution-graph*.svg",
       "profile-system/generated/contribution-universe/minesweeper/minesweeper-contribution-graph*.svg"
     ],
-    "metrics.yml": [
-      "profile-system/generated/github-insights/metrics/metrics-core.svg"
-    ],
     "github-achievements.yml": [
       "profile-system/generated/achievement-milestones/metrics/metrics-achievements.svg"
-    ],
-    "update-productive-time.yml": [
-      "profile-system/generated/coding-activity/productive-time/productive-time.svg"
     ],
     "blog-post-workflow.yml": [
       "profile-system/generated/engineering-journal/article-*.svg",
