@@ -11,7 +11,8 @@ export const mainPages = [
   { id: "contributions", label: "Contributions", title: "Contribution Universe" },
   { id: "knowledge", label: "Journal", title: "Knowledge & Engineering Journal" },
 ] as const;
-export type View = typeof mainPages[number]["id"];
+export const supplementaryPages = [{id:"about",label:"About Me",title:"About Me"}] as const;
+export type View = typeof mainPages[number]["id"] | typeof supplementaryPages[number]["id"];
 export type Theme = "nebula" | "aurora";
 export const homeSections: [string, string, string][] = [
   ["home", "Home", "Brajesh Kumar personal portrait"], ["social", "Social presence", "Portfolio GitHub LinkedIn YouTube X Medium AI Atlas Instagram WakaTime"],
@@ -96,8 +97,15 @@ export const knowledgeSections = [
  ["kj-index","Engineering knowledge index"], ["kj-sources","Research transparency"],
  ["kj-collaboration","Engineering collaboration"], ["kj-next","Continue exploring knowledge"],
 ] as const;
+export const aboutSections = [
+  ["ab-top","About Me introduction"],["ab-story","Personal biography"],["ab-focus","Professional focus"],
+  ["ab-mindset","Engineering mindset"],["ab-education","Education and learning"],["ab-beliefs","Engineering philosophy"],
+  ["ab-journey","Beyond the biography"],["ab-presence","Digital presence"],["ab-next","Explore my work"],["ab-connect","Personal collaboration"],
+] as const;
 export function resolveHash(hash: string): { view: View; anchor?: string } {
   const id = hash.replace(/^#/, "");
+  if (supplementaryPages.some(page => page.id === id)) return { view: id as View };
+  if (aboutSections.some(section => section[0] === id) || /^ab-principle-[0-3]$/.test(id)) return { view: "about", anchor: id };
   if (mainPages.some(page => page.id === id)) return { view: id as View };
   if (homeSections.some(section => "e-" + section[0] === id)) return { view: "home", anchor: id };
   if (worldSections.some(section => section[0] === id)) return { view: "world", anchor: id };
