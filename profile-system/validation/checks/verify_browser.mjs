@@ -176,6 +176,60 @@ try {
       await menu.click();assert.equal(await menu.getAttribute("aria-expanded"),"false");
     }
     await page.screenshot({path:resolve(output,name+"-website.png")});
+    // Verify the new world route independently from the homepage.
+    await page.goto(base+"/brajesh31-dev/#world",{waitUntil:"domcontentloaded"});
+    const world=page.locator(".electric-world");
+    await world.waitFor({state:"visible"});
+    assert.equal(await world.locator(".ew-marker").count(),10,"World map destination count");
+    assert.equal(await world.locator(".ew-directory button").count(),10,"World directory destination count");
+    const worldScenes=[];
+    for(const label of ["Earth","Transit","Orbit"]){
+      const tab=world.locator(".ew-selector").getByRole("button",{name:label,exact:true});
+      await tab.click();
+      assert.equal(await tab.getAttribute("aria-pressed"),"true");
+      const image=world.locator(".ew-artboard img");
+      const loaded=await image.evaluate(async img=>{await img.decode();return {width:img.naturalWidth,static:img.dataset.static,src:img.currentSrc};});
+      assert(loaded.width>0,"World scene image must decode");
+      assert.equal(loaded.static,String(!normalMotion));
+      assert(loaded.src.startsWith("data:image/svg+xml")||loaded.src.startsWith(base+"/brajesh31-dev/"),"World art must be locally sourced");
+      worldScenes.push(label);
+    }
+    await world.locator(".ew-map").getByRole("button",{name:"Security Fortress",exact:true}).click();
+    assert.equal(await world.locator(".ew-detail h3").innerText(),"Security Fortress");
+    await world.getByRole("button",{name:"Search destinations",exact:true}).click();
+    const worldSearch=world.getByRole("dialog",{name:"Search world destinations"});
+    await worldSearch.getByRole("textbox",{name:"Find a destination"}).fill("Cloud");
+    await worldSearch.getByRole("button",{name:/Cloud & DevOps City/}).click();
+    assert.equal(await world.locator(".ew-detail h3").innerText(),"Cloud & DevOps City");
+    await worldSearch.waitFor({state:"hidden"});
+    const worldMotion=world.locator(".e-header").getByRole("button",{name:normalMotion?"Pause motion":"Resume motion",exact:true});
+    await worldMotion.click();
+    assert.equal(await world.locator(".ew-artboard img").getAttribute("data-static"),String(normalMotion));
+    await worldMotion.click();
+    assert.equal(await world.locator(".ew-artboard img").getAttribute("data-static"),String(!normalMotion));
+    const worldTheme=world.getByRole("button",{name:"Switch theme",exact:true});
+    await worldTheme.click();
+    assert((await page.locator(".app").getAttribute("class")).includes("aurora"),"World theme switch");
+    await worldTheme.click();
+    if(width<600){
+      const worldMenu=world.getByRole("button",{name:"Toggle navigation"});
+      await worldMenu.click();
+      assert.equal(await world.locator("#ew-menu a").count(),11,"All routes plus portfolio available on mobile");
+      await worldMenu.click();
+    }
+    await world.locator(".ew-selector").getByRole("button",{name:"Earth",exact:true}).click();
+    await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
+    await world.locator(".ew-artboard img").evaluate(img=>img.decode());
+    const worldOverflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2);
+    const worldTitleFit=await world.locator("h1").evaluate(h=>h.scrollWidth<=h.clientWidth+2);
+    assert(!worldOverflow&&worldTitleFit,"World page or headline overflows");
+    await page.screenshot({path:resolve(output,name+"-electric-world.png")});
+    await world.locator(".ew-map").scrollIntoViewIfNeeded();
+    await page.screenshot({path:resolve(output,name+"-electric-world-map.png")});
+    await world.locator(".ew-detail").getByRole("button",{name:"Explore destination"}).click();
+    await page.waitForFunction(()=>location.hash==="#control");
+    await page.locator(".electric-world").waitFor({state:"detached"});
+    report.checks.push({name,electricWorld:{scenes:worldScenes,destinations:10,search:true,locationSelection:true,routeNavigation:true,theme:true,motion:true,reducedMotion:!normalMotion,worldOverflow,worldTitleFit}});
     await context.close();
   }
   // Inspect SVG documents directly, rather than relying only on image decode.
