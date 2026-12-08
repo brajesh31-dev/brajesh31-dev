@@ -33,15 +33,15 @@ See [output ownership](../profile-system/config/output-ownership.json) for machi
 | github-breakout.yml | contribution-universe/breakout/ |
 | pacman.yml | contribution-universe/pacman/ and minesweeper/ |
 | space-shooter.yml | contribution-universe/space-shooter/ |
-| metrics.yml | github-insights/metrics/ |
 | github-achievements.yml | achievement-milestones/metrics/ |
-| update-productive-time.yml | coding-activity/productive-time/ |
 | blog-post-workflow.yml | engineering-journal/ and journal markers in README |
 | update-profile-header.yml | Internal section outputs, data, documentation, manifest and controlled README blocks |
 | update-developer-universe.yml | Public website JSON under world/public/data/ |
 | deploy-developer-universe.yml | Pages build artifact; no committed generated output |
 
 Generation-only actions may create temporary upstream scratch directories in their runners; these are not published. Repository-controlled publishers validate paths and formats, commit only changes, and use Brajesh Kumar / brajesh31.work@gmail.com for Git author and committer metadata. The authenticated workflow actor remains GitHub Actions. Concurrent changes are handled without forced history updates.
+
+The unembedded core Metrics and former daily Productive Time integrations are retired from active publishing. Their [last published artwork](https://github.com/brajesh31-dev/brajesh31-dev/tree/7c8cb67465cbdbe6185932aa00d5046c8b46d054/profile-system/generated) remains in Git history; current analytics and the original achievement Metrics card remain active.
 
 ## External dependencies and licensing
 
