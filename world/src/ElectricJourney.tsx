@@ -92,7 +92,7 @@ export function ElectricJourney({paused,anchor}:{paused:boolean;anchor?:string})
       </Section>
       <Section id="ej-evolution" index={3} label="The engineering evolution" tag="Idea → reality" tone="e-blue">
         <h2>Ideas don't<br/>ship themselves.</h2><p>Explore the software delivery lifecycle, from concept and design through validation, deployment and iteration.</p><Art id="engineering-evolution" paused={paused}/>
-        <div className="ej-process">{lifecycle.map(([title,description],i)=><article key={title}><span className="e-mono">Step / {num(i)}</span><strong>{title}</strong><small>{description}</small></article>)}</div><a className="e-button ej-white" href="#e-engineering">Engineering in practice ↗</a>
+        <div className="ej-process">{lifecycle.map(([title,description],i)=><article key={title}><span className="e-mono">Step / {num(i)}</span><strong>{title}</strong><small>{description}</small></article>)}</div><a className="e-button ej-white" href="#engineering-practice">Engineering in practice ↗</a>
         <div className="e-mono" style={{marginTop:14}}>Illustrative delivery lifecycle · not live test results</div>
       </Section>
       <Section id="ej-evidence" index={4} label="From journey to practice" tag="Explore the work">
