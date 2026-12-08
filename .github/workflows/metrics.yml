@@ -58,5 +58,5 @@ jobs:
 
       - name: Publish validated Metrics output
         run: |
-          install -D /metrics_renders/metrics/metrics-core.svg metrics/metrics-core.svg
-          bash scripts/publish-profile-files.sh metrics/metrics-core.svg
+          install -D /metrics_renders/metrics/metrics-core.svg profile-system/generated/github-insights/metrics/metrics-core.svg
+          bash scripts/publish-profile-files.sh profile-system/generated/github-insights/metrics/metrics-core.svg
