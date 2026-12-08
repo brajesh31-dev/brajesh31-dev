@@ -1,0 +1,30 @@
+name: Audit repository structure
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/audit-repository-structure.yml'
+      - 'profile-system/validation/checks/audit_asset_paths.py'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-structure-audit
+  cancel-in-progress: true
+
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Inventory tracked assets and dependencies
+        run: python3 -B profile-system/validation/checks/audit_asset_paths.py
