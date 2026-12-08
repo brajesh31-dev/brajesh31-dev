@@ -11,15 +11,15 @@ const views: [View, string][] = [
 ];
 
 const contributionLinks = [
-  ["3D contribution map", "https://github.com/brajesh31-dev/brajesh31-dev/tree/main/profile-3d-contrib", "Generated visual"],
-  ["Contribution City", "https://github.com/brajesh31-dev/brajesh31-dev/blob/main/contribution-city.svg", "Generated visual"],
-  ["Koi pond", "https://github.com/brajesh31-dev/brajesh31-dev/blob/main/koi/koi.gif", "Animated contribution art"],
-  ["Contribution Snake", "https://github.com/brajesh31-dev/brajesh31-dev/tree/main/output", "Animated contribution art"],
-  ["Skyline", "https://github.com/brajesh31-dev/brajesh31-dev/tree/skyline", "Generated visual"],
-  ["Pacman", "https://github.com/brajesh31-dev/brajesh31-dev/tree/pacman", "Contribution game"],
-  ["Space Shooter", "https://github.com/brajesh31-dev/brajesh31-dev/blob/main/game.gif", "Animated contribution game"],
-  ["GitHub Breakout", "https://github.com/brajesh31-dev/brajesh31-dev/tree/github-breakout", "Contribution game"],
-  ["Minesweeper", "https://github.com/brajesh31-dev/brajesh31-dev/tree/output", "Contribution game"],
+  ["3D contribution map", "https://github.com/brajesh31-dev/brajesh31-dev/tree/main/profile-system/generated/contribution-universe/3d-map", "Generated visual"],
+  ["Contribution City", "https://github.com/brajesh31-dev/brajesh31-dev/blob/main/profile-system/generated/contribution-universe/city/contribution-city.svg", "Generated visual"],
+  ["Koi pond", "https://github.com/brajesh31-dev/brajesh31-dev/blob/main/profile-system/generated/contribution-universe/koi/koi.gif", "Animated contribution art"],
+  ["Contribution Snake", "https://github.com/brajesh31-dev/brajesh31-dev/tree/main/profile-system/generated/contribution-universe/snake", "Animated contribution art"],
+  ["Skyline", "https://github.com/brajesh31-dev/brajesh31-dev/tree/main/profile-system/generated/contribution-universe/skyline", "Generated visual"],
+  ["Pacman", "https://github.com/brajesh31-dev/brajesh31-dev/tree/main/profile-system/generated/contribution-universe/pacman", "Contribution game"],
+  ["Space Shooter", "https://github.com/brajesh31-dev/brajesh31-dev/blob/main/profile-system/generated/contribution-universe/space-shooter/game.gif", "Animated contribution game"],
+  ["GitHub Breakout", "https://github.com/brajesh31-dev/brajesh31-dev/tree/main/profile-system/generated/contribution-universe/breakout", "Contribution game"],
+  ["Minesweeper", "https://github.com/brajesh31-dev/brajesh31-dev/tree/main/profile-system/generated/contribution-universe/minesweeper", "Contribution game"],
 ];
 
 function useHashNavigation(): [View, (view: View) => void] {
