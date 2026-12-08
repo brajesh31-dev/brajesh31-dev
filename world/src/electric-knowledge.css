@@ -1,0 +1,91 @@
+/* Page 10 — Electric editorial library. Shared shell, scoped layout. */
+.electric-knowledge .kj-accent{color:var(--electric-accent)}
+.electric-knowledge .kj-kicker{margin-top:32px}
+.electric-knowledge .kj-hero h1{font-size:clamp(3rem,9vw,9rem)}
+.electric-knowledge .kj-intro{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end;margin-bottom:28px}
+.electric-knowledge .kj-intro p{margin:0}
+.electric-knowledge .kj-masthead{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 0;border-block:1px solid var(--electric-line);margin-bottom:16px}
+.electric-knowledge .kj-masthead strong{font:italic 700 clamp(20px,3vw,36px)/1.2 Georgia,serif;letter-spacing:-.04em}
+.electric-knowledge .kj-featured{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);border:1px solid var(--electric-line);background:var(--electric-panel)}
+.electric-knowledge .kj-cover{min-height:370px;display:flex;flex-direction:column;justify-content:space-between;gap:20px;padding:clamp(20px,3vw,42px);color:white;background:linear-gradient(90deg,#90a6ff10 1px,transparent 1px),linear-gradient(#90a6ff10 1px,transparent 1px),#101828;background-size:30px 30px;overflow:hidden}
+.electric-knowledge .kj-cover-no{font-size:clamp(100px,17vw,230px);font-weight:900;line-height:.85;letter-spacing:-.12em;color:#4265ff;margin:10px 0 26px}
+.electric-knowledge .kj-cover-title{font:700 clamp(26px,4.4vw,60px)/1.05 Georgia,serif;letter-spacing:-.035em;overflow-wrap:anywhere}
+.electric-knowledge .kj-cover-bottom{display:flex;justify-content:space-between;gap:10px;color:#b8c8f7;border-top:1px solid #667ebd55;padding-top:14px}
+.electric-knowledge .kj-feature-copy{display:flex;flex-direction:column;justify-content:space-between;gap:20px;padding:clamp(20px,4vw,48px)}
+.electric-knowledge .kj-feature-copy h3{font:700 clamp(28px,4.4vw,58px)/1.08 Georgia,serif;letter-spacing:-.045em;overflow-wrap:anywhere;margin:20px 0}
+.electric-knowledge .kj-feature-copy .e-button{align-self:flex-start;white-space:normal}
+.electric-knowledge .kj-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:26px;border-block:1px solid var(--electric-line)}
+.electric-knowledge .kj-metrics>div{min-width:0;padding:22px 14px;border-right:1px solid var(--electric-line)}
+.electric-knowledge .kj-metrics>div:last-child{border-right:0}
+.electric-knowledge .kj-metrics strong{display:block;font-size:clamp(30px,5.5vw,74px);line-height:1;letter-spacing:-.07em}
+.electric-knowledge .kj-metrics small{display:block;margin-top:9px;font-size:13px;line-height:1.5;color:var(--electric-muted)}
+.electric-knowledge .kj-jumps{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.electric-knowledge .kj-jumps a{border:1px solid var(--electric-line);padding:11px 13px;color:var(--electric-muted);font-size:13px}
+.electric-knowledge .kj-jumps a:hover{border-color:var(--electric-accent);color:var(--electric-accent)}
+.electric-knowledge .kj-art{display:grid;place-items:center;background:#101828;overflow:hidden;border:1px solid var(--electric-line);margin:0;min-width:0}
+.electric-knowledge .kj-art img{display:block;width:100%;height:auto;max-height:760px;object-fit:contain}
+.electric-knowledge .kj-art-fallback{padding:24px;text-align:center;color:#e2eaff;line-height:1.6;font-size:13px}
+.electric-knowledge .kj-art-fallback p{color:#b8c8e8;margin:9px 0;font-size:12px}
+.electric-knowledge .kj-art-fallback a{color:#a8baff;text-decoration:underline}
+.electric-knowledge .kj-search{display:flex;gap:10px;margin-top:24px}
+.electric-knowledge .kj-search input{flex:1;min-width:0;font:inherit;font-size:14px;padding:14px;color:var(--electric-fg);background:var(--electric-panel);border:1px solid var(--electric-line);border-radius:0}
+.electric-knowledge .kj-count{font-size:13px;color:var(--electric-muted)}
+.electric-knowledge .kj-articles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.electric-knowledge .kj-articles article{background:var(--electric-panel);border:1px solid var(--electric-line);display:flex;flex-direction:column;min-width:0}
+.electric-knowledge .kj-articles article:first-child{grid-column:1/-1}
+.electric-knowledge .kj-articles .kj-art{border:0;border-bottom:1px solid var(--electric-line)}
+.electric-knowledge .kj-articles article:not(:first-child) .kj-art{aspect-ratio:440/360}
+.electric-knowledge .kj-articles article:not(:first-child) .kj-art img{height:100%}
+.electric-knowledge .kj-article-copy{padding:clamp(18px,3vw,32px);display:flex;flex-direction:column;align-items:flex-start;gap:14px;flex:1}
+.electric-knowledge .kj-article-copy h3{font:700 clamp(23px,3.4vw,42px)/1.15 Georgia,serif;letter-spacing:-.035em;margin:0;overflow-wrap:anywhere}
+.electric-knowledge .kj-article-copy .e-textlink{margin-top:auto}
+.electric-knowledge .kj-after{margin-top:22px}
+.electric-knowledge .kj-research-stage{border:1px solid var(--electric-line);margin-top:20px}
+.electric-knowledge .kj-research-stage .kj-art{border:0}
+.electric-knowledge .kj-caption{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px;background:var(--electric-panel)}
+.electric-knowledge .kj-caption strong{display:block;font-size:21px;letter-spacing:-.035em}
+.electric-knowledge .kj-caption small{display:block;font-size:13px;color:var(--electric-muted);margin-top:7px}
+.electric-knowledge .kj-research-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+.electric-knowledge .kj-note{border-left:3px solid var(--electric-blue);background:var(--electric-panel);color:var(--electric-muted);font-size:13px;line-height:1.75;padding:15px 19px;margin:22px 0}
+.electric-knowledge .kj-modules,.electric-knowledge .kj-reading,.electric-knowledge .kj-sources{border-top:1px solid var(--electric-line);margin-top:26px}
+.electric-knowledge .kj-modules article,.electric-knowledge .kj-books>div{scroll-margin-top:140px;min-width:0}
+.electric-knowledge .kj-modules article{border-bottom:1px solid var(--electric-line)}
+.electric-knowledge .kj-modules button{width:100%;border:0;background:none;display:grid;grid-template-columns:40px minmax(0,1fr) 24px;gap:14px;align-items:center;text-align:left;padding:20px 0;cursor:pointer}
+.electric-knowledge .kj-modules button strong{font-size:clamp(17px,2.3vw,25px);letter-spacing:-.03em}
+.electric-knowledge .kj-modules button[aria-expanded=true] strong{color:var(--electric-accent)}
+.electric-knowledge .kj-module-body{padding:0 0 10px 54px}
+.electric-knowledge .kj-module-body[hidden]{display:none}
+.electric-knowledge .kj-books{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+.electric-knowledge .kj-book{width:100%;height:100%;background:var(--electric-panel);border:1px solid var(--electric-line);display:flex;flex-direction:column;text-align:left;padding:0;min-width:0;cursor:pointer}
+.electric-knowledge .kj-book:hover{border-color:var(--electric-accent)}
+.electric-knowledge .kj-book .kj-art{width:100%;aspect-ratio:3/4;border:0;border-bottom:1px solid var(--electric-line)}
+.electric-knowledge .kj-book .kj-art img{height:100%;width:100%}
+.electric-knowledge .kj-book-copy{padding:clamp(12px,2vw,24px);display:flex;flex-direction:column;gap:12px;flex:1}
+.electric-knowledge .kj-book-copy strong{font:700 clamp(15px,1.7vw,22px)/1.35 Georgia,serif;overflow-wrap:anywhere}
+.electric-knowledge .kj-book-copy small{font-size:12px;color:var(--electric-muted)}
+.electric-knowledge .kj-book-copy>span:last-child{font-size:12px;margin-top:auto}
+.electric-knowledge .kj-frontiers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:24px}
+.electric-knowledge .kj-frontiers article{border:1px solid var(--electric-line);background:var(--electric-panel);padding:clamp(18px,3vw,30px)}
+.electric-knowledge .kj-frontiers article:last-child{grid-column:1/-1}
+.electric-knowledge .kj-frontiers h3{font-size:clamp(21px,3vw,34px);letter-spacing:-.04em;line-height:1.15;margin:14px 0}
+.electric-knowledge .kj-proposed{border:1px solid var(--electric-line);padding:7px 10px;display:inline-block;color:var(--electric-muted)}
+.electric-knowledge .kj-reading a{display:grid;grid-template-columns:40px minmax(0,1fr) 20px;gap:14px;align-items:center;border-bottom:1px solid var(--electric-line);padding:20px 0}
+.electric-knowledge .kj-reading strong{display:block;font-size:clamp(17px,2.2vw,25px);letter-spacing:-.035em}
+.electric-knowledge .kj-reading small{display:block;color:var(--electric-muted);font-size:13px;line-height:1.5;margin-top:7px}
+.electric-knowledge .kj-reading a:hover strong{color:var(--electric-accent)}
+.electric-knowledge .kj-sources{margin-bottom:24px}
+.electric-knowledge .kj-sources>div{display:grid;grid-template-columns:1fr 1.3fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--electric-line)}
+.electric-knowledge .kj-sources span{color:var(--electric-muted);font-size:13px;line-height:1.6}
+.electric-knowledge .kj-destinations{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.electric-knowledge .kj-destinations a{display:flex;flex-direction:column;justify-content:space-between;gap:20px;background:var(--electric-panel);border:1px solid var(--electric-line);padding:clamp(18px,3vw,30px);min-height:160px}
+.electric-knowledge .kj-destinations strong{font-size:clamp(20px,2.6vw,32px);line-height:1.15;letter-spacing:-.045em}
+.electric-knowledge .kj-destinations a:hover{border-color:var(--electric-accent)}
+.electric-knowledge .kj-dialog{position:fixed;margin:auto;width:min(620px,92vw);max-height:88vh;overflow:auto;background:var(--electric-panel);color:var(--electric-fg);border:1px solid var(--electric-line);padding:0;box-shadow:0 25px 60px #0006}
+.electric-knowledge .kj-dialog::backdrop{background:#000b}
+.electric-knowledge .kj-dialog-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 20px;border-bottom:1px solid var(--electric-line)}
+.electric-knowledge .kj-dialog-content{padding:clamp(18px,4vw,32px)}
+.electric-knowledge .kj-dialog-content .kj-art{max-width:340px;margin:0 auto 24px}
+.electric-knowledge .kj-dialog-content h3{font:700 clamp(23px,3.5vw,36px)/1.2 Georgia,serif;margin:16px 0}
+.electric-knowledge .kj-dialog-content .e-button{margin-top:20px;white-space:normal}
+@media(max-width:900px){.electric-knowledge .kj-modules article,.electric-knowledge .kj-books>div{scroll-margin-top:84px}}
+@media(max-width:650px){.electric-knowledge .kj-hero h1{font-size:clamp(2.7rem,11.6vw,5rem)}.electric-knowledge .kj-intro,.electric-knowledge .kj-featured{grid-template-columns:1fr}.electric-knowledge .kj-intro .e-button{justify-self:start}.electric-knowledge .kj-cover{min-height:260px}.electric-knowledge .kj-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.electric-knowledge .kj-metrics>div{padding:16px 10px}.electric-knowledge .kj-metrics>div:nth-child(2){border-right:0}.electric-knowledge .kj-metrics>div:nth-child(-n+2){border-bottom:1px solid var(--electric-line)}.electric-knowledge .kj-research-metrics>div:nth-child(-n+2){border-bottom:0}.electric-knowledge .kj-metrics small{font-size:11px}.electric-knowledge .kj-articles,.electric-knowledge .kj-frontiers,.electric-knowledge .kj-destinations{grid-template-columns:1fr}.electric-knowledge .kj-books{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.electric-knowledge .kj-book-copy strong{font-size:13px}.electric-knowledge .kj-caption{flex-wrap:wrap;padding:15px}.electric-knowledge .kj-destinations a{min-height:120px}.electric-knowledge .kj-sources>div{grid-template-columns:1fr;gap:7px}.electric-knowledge .kj-modules button,.electric-knowledge .kj-reading a{grid-template-columns:28px minmax(0,1fr) 18px;gap:10px}.electric-knowledge .kj-module-body{padding-left:38px}}
