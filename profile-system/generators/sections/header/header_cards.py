@@ -75,8 +75,11 @@ def dashboard(spec, page, identity, palette, layout):
     if key == "project-performance" and width < 1200:
         available = width - 39 - len(status) * 7.8 - 16 - 28
         heading_size = max(12, min(22, int(available / (len(heading) * .64))))
-    text(root, heading, 28, 40, heading_size, palette["primary"], 690, MONO)
-    status_color = palette["green" if status == "Profile metrics" else "muted"]
+    node(root, "rect", x=28, y=16, width=29, height=27, rx=5, fill=palette["inner"], stroke=palette["green"])
+    node(root, "path", d="M34 24l7 5-7 5m9 0h7", fill="none", stroke=palette["green"], stroke_width=1.7)
+    text(root, heading, 67, 38, heading_size, palette["primary"], 690, MONO)
+    status_color = palette["green" if status == "Profile metrics" else "blue" if key == "impact-in-production" else "muted"]
+    node(root, "line", x1=28, y1=63, x2=width-28, y2=63, stroke=palette["border"])
     text(root, status, width-27, 37, 13, palette["muted"], 650, MONO, text_anchor="end")
     node(root, "circle", cx=width-39-len(status)*7.8, cy=32, r=3.5, fill=status_color)
     if key == "project-performance":
@@ -94,6 +97,9 @@ def dashboard(spec, page, identity, palette, layout):
         frame(group, 0, 0, panel_width, layout["panelHeight"], palette, 12, inner=True)
         value = record["displayValue"]
         text(group, value, 18, 49, 42 if len(value) < 9 else 30, palette[accent], 800)
+        # Small accent marker, not a data-dependent progress indicator.
+        node(group, "rect", x=panel_width-46, y=14, width=28, height=28, rx=6, fill=palette[accent], opacity=0.13)
+        node(group, "path", d=f"M{panel_width-38} 28h12m-6-6v12", fill="none", stroke=palette[accent], stroke_width=1.5)
         text(group, title, 18, 83, 15, palette["primary"], 730)
         scope = record["scope"]
         lines = scope.split(": ", 1) if panel_id == "award-distribution" else wrap(scope, width=35)
