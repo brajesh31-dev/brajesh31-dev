@@ -1088,21 +1088,39 @@ Cross-platform applications, visual design, interactive experiences and embedded
 
 
 -->
+<!-- PROFILE-SYSTEM:VISITOR-GATEWAY-E18:START -->
+
 <h2 id="profile-count-views" align="center">Profile Views</h2>
 
-<p align="center">A small counter showing visits to my profile.</p>
+<p align="center"><img src="./assets/profile-views/visitor-gateway.svg" width="100%" alt="Digital Visitor Gateway — animated holographic Earth and satellite network; illustrative" /></p>
+
+<p align="center"><img src="./assets/profile-views/visitor-registry-header.svg" width="100%" alt="Profile Views — Global Visitor Registry" /></p>
+
+<p align="center"><sub>VISITOR COUNTER / ORIGINAL COLLECTION</sub></p>
 
 <p align="center">
   <img
-    src="https://count.getloli.com/@brajesh31-dev?theme=love-and-deepspace&padding=8&offset=1&align=center&scale=1.1&pixelated=1&darkmode=auto"
+    src="https://count.getloli.com/@brajesh31-dev?theme=love-and-deepspace&amp;padding=8&amp;offset=1&amp;align=center&amp;scale=1.1&amp;pixelated=1&amp;darkmode=auto"
     alt="brajesh31-dev profile view counter"
     width="420"
   />
 </p>
 
+<p align="center"><img src="./assets/profile-views/visitor-registry-footer.svg" width="100%" alt="Every visit. Every connection. Every possibility. Explore, Connect, Build." /></p>
+
+<p align="center"><img src="./assets/profile-views/connection-bridge.svg" width="100%" alt="The Connection Bridge — animated open-source network" /></p>
+
+<!-- PROFILE-SYSTEM:VISITOR-GATEWAY-E18:END -->
+
 ## 🤝 Let’s connect
 
 <p align="center"><a href="https://github.com/brajesh31-dev"><img src="./assets/neon-social-card-handle.svg" width="336" height="106" alt="GitHub @brajesh31-dev" /></a><a href="https://github.com/brajesh31-dev"><img src="./assets/neon-social-card-github.svg" width="63" height="106" alt="GitHub" /></a><a href="https://www.linkedin.com/in/brajesh31/"><img src="./assets/neon-social-card-linkedin.svg" width="63" height="106" alt="LinkedIn" /></a><a href="https://www.instagram.com/_brajesh31/"><img src="./assets/neon-social-card-instagram.svg" width="63" height="106" alt="Instagram" /></a><a href="https://x.com/lord_Brajesh"><img src="./assets/neon-social-card-x.svg" width="63" height="106" alt="X" /></a><a href="https://www.youtube.com/@lifebetweencommit"><img src="./assets/neon-social-card-youtube.svg" width="63" height="106" alt="YouTube" /></a><a href="https://medium.com/@brajesh31"><img src="./assets/neon-social-card-medium.svg" width="63" height="106" alt="Medium" /></a><a href="https://brajesh31.com"><img src="./assets/neon-social-card-portfolio.svg" width="63" height="106" alt="Portfolio" /></a><a href="https://wa.me/919548797453"><img src="./assets/neon-social-card-whatsapp.svg" width="63" height="106" alt="WhatsApp" /></a></p>
+
+<!-- PROFILE-SYSTEM:ENGINEERING-TOGETHER-E20:START -->
+
+<p align="center"><img src="./assets/profile-views/engineering-together.svg" width="100%" alt="Engineering Together — animated shared engineering workspace" /></p>
+
+<!-- PROFILE-SYSTEM:ENGINEERING-TOGETHER-E20:END -->
 
 ## Let’s build useful software
 
