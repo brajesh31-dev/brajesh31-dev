@@ -154,7 +154,7 @@ class CodingActivityTests(unittest.TestCase):
         self.assertNotIn(b"./assets/commit-clock.svg",document)
         self.assertNotIn(b"./assets/commit-weather.svg",document)
         self.assertIn(b"Contribution City",document)
-        self.assertIn(b"metrics/metrics-achievements.svg",document)
+        self.assertIn(b"profile-system/generated/achievement-milestones/metrics/metrics-achievements.svg",document)
         self.assertEqual(readme.replace(document,section.decode()),document)
         digests={
             "code-mode.gif":"9a5637cdf03776ca4a92357c73307bc24aeb152b0cc8faf67e4d04d9fd43eed8",
