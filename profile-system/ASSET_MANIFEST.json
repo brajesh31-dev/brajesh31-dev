@@ -228,7 +228,7 @@
       "format": "svg",
       "dimensions": {
         "width": 1040,
-        "height": 628
+        "height": 637
       },
       "animation": [
         "CSS"
@@ -257,7 +257,7 @@
       "format": "svg",
       "dimensions": {
         "width": 1040,
-        "height": 496
+        "height": 445
       },
       "animation": [
         "CSS"
@@ -431,7 +431,7 @@
       "format": "svg",
       "dimensions": {
         "width": 1040,
-        "height": 628
+        "height": 637
       },
       "animation": [
         "CSS"
@@ -460,7 +460,7 @@
       "format": "svg",
       "dimensions": {
         "width": 1040,
-        "height": 496
+        "height": 445
       },
       "animation": [
         "CSS"
@@ -6684,7 +6684,7 @@
       ],
       "dimensions": {
         "width": 520,
-        "height": 590
+        "height": 618
       },
       "animation": [
         "CSS"
@@ -6712,7 +6712,7 @@
       ],
       "dimensions": {
         "width": 520,
-        "height": 590
+        "height": 618
       },
       "animation": [
         "CSS"
@@ -6740,7 +6740,7 @@
       ],
       "dimensions": {
         "width": 520,
-        "height": 510
+        "height": 535
       },
       "animation": [
         "CSS"
@@ -6768,7 +6768,7 @@
       ],
       "dimensions": {
         "width": 520,
-        "height": 510
+        "height": 535
       },
       "animation": [
         "CSS"
@@ -6824,7 +6824,7 @@
       ],
       "dimensions": {
         "width": 1040,
-        "height": 485
+        "height": 510
       },
       "animation": [
         "CSS"
@@ -6880,7 +6880,7 @@
       ],
       "dimensions": {
         "width": 520,
-        "height": 590
+        "height": 618
       },
       "animation": [
         "CSS"
@@ -6908,7 +6908,7 @@
       ],
       "dimensions": {
         "width": 520,
-        "height": 590
+        "height": 618
       },
       "animation": [
         "CSS"
@@ -6936,7 +6936,7 @@
       ],
       "dimensions": {
         "width": 520,
-        "height": 510
+        "height": 535
       },
       "animation": [
         "CSS"
@@ -6964,7 +6964,7 @@
       ],
       "dimensions": {
         "width": 520,
-        "height": 510
+        "height": 535
       },
       "animation": [
         "CSS"
@@ -7020,7 +7020,7 @@
       ],
       "dimensions": {
         "width": 1040,
-        "height": 485
+        "height": 510
       },
       "animation": [
         "CSS"
