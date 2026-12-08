@@ -256,6 +256,53 @@ try {
     await page.locator(".electric-world").waitFor({state:"detached"});
     await page.locator('.site-nav a[href="#control"][aria-current="page"]').waitFor({state:"attached"});
     report.checks.push({name,electricWorld:{scenes:worldScenes,destinations:10,search:true,locationSelection:true,routeNavigation:true,theme:true,motion:true,reducedMotion:!normalMotion,worldOverflow,worldTitleFit}});
+    // Page 03 shares navigation and theme state and preserves the five Odyssey artworks.
+    await page.goto(base+"/brajesh31-dev/#journey",{waitUntil:"domcontentloaded"});
+    const odyssey=page.locator(".electric-journey");
+    await odyssey.waitFor({state:"visible"});
+    assert.equal(await odyssey.locator(".ej-world-menu button").count(),7);
+    assert.equal(await odyssey.locator(".ej-timeline article").count(),10);
+    assert.equal(await odyssey.locator(".ej-checkpoints button").count(),5);
+    assert.equal(await odyssey.locator(".ej-process article").count(),5);
+    await odyssey.locator(".ej-world-menu").getByRole("button",{name:/Intelligent Systems/}).click();
+    assert.equal(await odyssey.locator(".ej-world-detail h3").innerText(),"Intelligent Systems");
+    await odyssey.getByRole("button",{name:/View the original Seven Worlds artwork/}).click();
+    const odysseyAssets=await odyssey.locator(".ej-art img").evaluateAll(async imgs=>Promise.all(imgs.map(async img=>{
+      img.loading="eager";await img.decode();
+      return {name:img.dataset.art,static:img.dataset.static,src:img.currentSrc,width:img.naturalWidth};
+    })));
+    assert.equal(odysseyAssets.length,5);
+    assert(odysseyAssets.every(a=>a.width>0&&a.static===String(!normalMotion)&&(a.src.startsWith(base+"/brajesh31-dev/")||a.src.startsWith("data:image/"))),"All five Odyssey artworks must decode from local sources");
+    await odyssey.locator(".ej-timeline").getByRole("button",{name:/AI & machine learning/}).click();
+    assert.equal(await odyssey.locator("#ej-chapter-3 button").getAttribute("aria-expanded"),"true");
+    await odyssey.locator(".ej-checkpoints").getByRole("button",{name:/Research/}).click();
+    assert.equal(await odyssey.locator(".ej-checkpoint-detail strong").innerText(),"Research Pass");
+    await page.locator(".site-header button[aria-pressed]").click();
+    assert.equal(await odyssey.locator(".ej-art-engineering-expedition img").getAttribute("data-static"),String(normalMotion));
+    await page.locator(".site-header button[aria-pressed]").click();
+    const journeyTheme=page.locator(".site-header").getByRole("button",{name:"Switch theme",exact:true});
+    const themeBefore=await page.locator(".app").getAttribute("class");
+    await journeyTheme.click();
+    assert.notEqual(await page.locator(".app").getAttribute("class"),themeBefore);
+    await journeyTheme.click();
+    await page.getByRole("button",{name:"Search and command palette"}).click();
+    const journeySearch=page.getByRole("dialog",{name:"Search Developer Universe"});
+    await journeySearch.getByRole("textbox",{name:"Search sections, projects and technologies"}).fill("Programming & problem solving");
+    await journeySearch.locator('a[href="#ej-chapter-1"]').click();
+    await page.waitForFunction(()=>location.hash==="#ej-chapter-1");
+    await odyssey.locator('#ej-chapter-1 button[aria-expanded="true"]').waitFor({state:"visible"});
+    await page.locator('.site-nav a[href="#journey"][aria-current="page"]').waitFor({state:"attached"});
+    await page.evaluate(()=>location.hash="#journey");
+    await page.waitForFunction(()=>location.hash==="#journey");
+    await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
+    const journeyOverflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2);
+    const journeyTitleFit=await odyssey.locator("h1").evaluate(h=>h.scrollWidth<=h.clientWidth+2);
+    assert(!journeyOverflow&&journeyTitleFit,"Journey page or headline overflows");
+    await page.screenshot({path:resolve(output,name+"-electric-journey.png")});
+    await odyssey.locator("#ej-next").getByRole("link",{name:/Flagship Projects/}).click();
+    await page.waitForFunction(()=>location.hash==="#projects");
+    await page.locator('.site-nav a[href="#projects"][aria-current="page"]').waitFor({state:"attached"});
+    report.checks.push({name,electricJourney:{worlds:7,chapters:10,checkpoints:5,lifecycleSteps:5,originalArtworks:5,chapterSearch:true,contextualNavigation:true,theme:true,motion:true,journeyOverflow,journeyTitleFit}});
     // Supplementary pages use the same main route catalog, not extra navbar entries.
     for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
       const response=await page.goto(base+"/brajesh31-dev/"+path,{waitUntil:"domcontentloaded"});
