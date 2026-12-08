@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "description": "Canonical committed output ownership. Upstream scratch directories are not published.",
+  "outputs": {
+    "contribution-city.yml": [
+      "profile-system/generated/contribution-universe/city/contribution-city.svg"
+    ],
+    "3d-profile.yml": [
+      "profile-system/generated/contribution-universe/3d-map/*.svg"
+    ],
+    "koi.yml": [
+      "profile-system/generated/contribution-universe/koi/koi.gif"
+    ],
+    "snake.yml": [
+      "profile-system/generated/contribution-universe/snake/github-contribution-grid-snake*.svg"
+    ],
+    "space-shooter.yml": [
+      "profile-system/generated/contribution-universe/space-shooter/game.gif"
+    ],
+    "skyline.yml": [
+      "profile-system/generated/contribution-universe/skyline/skyline.svg"
+    ],
+    "github-breakout.yml": [
+      "profile-system/generated/contribution-universe/breakout/custom.svg"
+    ],
+    "pacman.yml": [
+      "profile-system/generated/contribution-universe/pacman/pacman-contribution-graph*.svg",
+      "profile-system/generated/contribution-universe/minesweeper/minesweeper-contribution-graph*.svg"
+    ],
+    "metrics.yml": [
+      "profile-system/generated/github-insights/metrics/metrics-core.svg"
+    ],
+    "github-achievements.yml": [
+      "profile-system/generated/achievement-milestones/metrics/metrics-achievements.svg"
+    ],
+    "update-productive-time.yml": [
+      "profile-system/generated/coding-activity/productive-time/productive-time.svg"
+    ],
+    "blog-post-workflow.yml": [
+      "profile-system/generated/engineering-journal/article-*.svg",
+      "README.md (journal markers only)"
+    ],
+    "update-developer-universe.yml": [
+      "world/public/data/github-profile.json"
+    ],
+    "update-profile-header.yml": [
+      "profile-system/generated/ (internal section generators, excluding independently owned paths)",
+      "profile-system/data/",
+      "profile-system/ASSET_MANIFEST.json",
+      "profile-system/documentation/",
+      "README.md (controlled markers)"
+    ],
+    "deploy-developer-universe.yml": [
+      "GitHub Pages artifact; no committed generated output"
+    ]
+  }
+}
