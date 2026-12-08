@@ -7108,6 +7108,29 @@
       "status": "implemented"
     },
     {
+      "id": "github-insights-activity-field-guide-dark",
+      "name": "Reading Activity Signals",
+      "path": "generated/github-insights/activity-field-guide/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E10",
+      "subsection": "github-insights-activity-field-guide",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 520,
+        "height": 520
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
       "id": "github-insights-breakdown-dark",
       "name": "Contribution Breakdown",
       "path": "generated/github-insights/breakdown/dark/visual.svg",
@@ -7608,6 +7631,29 @@
       "animation": [
         "CSS"
       ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "github-insights-activity-field-guide-light",
+      "name": "Reading Activity Signals",
+      "path": "generated/github-insights/activity-field-guide/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E10",
+      "subsection": "github-insights-activity-field-guide",
+      "format": "svg",
+      "generator": "generators/sections/github_insights/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 520,
+        "height": 520
+      },
+      "animation": [],
       "accessibility": [
         "title",
         "description",
