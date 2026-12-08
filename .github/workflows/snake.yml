@@ -17,12 +17,12 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           ref: main
 
       - name: Generate snake animation
-        uses: Platane/snk@v3
+        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
@@ -33,13 +33,4 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          for file in output/github-contribution-grid-snake.svg output/github-contribution-grid-snake-dark.svg; do
-            test -s "$file"
-            git add -- "$file"
-            if ! git diff --cached --quiet; then
-              git commit -m "chore: refresh $file" -- "$file"
-            fi
-          done
-          git push origin HEAD:main
+          bash scripts/publish-profile-files.sh output/github-contribution-grid-snake.svg output/github-contribution-grid-snake-dark.svg
