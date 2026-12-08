@@ -324,3 +324,9 @@ Project 11 awaits approved information.
 - Only the old terminal/playground display was replaced; all other README content preserved. E17 follows E16 and precedes Profile Views. Fixed cinematic palettes are retained across themes.
 - [README publication](https://github.com/brajesh31-dev/brajesh31-dev/commit/92eb7edaca486c01c1f8a1cc8d463aaef088246f).
 - Next enhancement · E18 Profile Views.
+
+## E17.1 · Developer Quote Lounge restoration
+
+- Restored the exact original developer GIF alongside the original dynamic quote widget, using a 65% / 35% HTML table with centered labels and captions below the existing Midnight Coding Studio. Added local animated header and footer SVGs in `assets/developer-playground/`.
+- No standalone links or duplicate quote widget. The rest of E17 and README content was preserved. Original remote GIF and quote service remain externally dependent; GitHub may adjust the table proportions on narrow screens. Browser rendering and external image availability have not been independently verified.
+- [README publication](https://github.com/brajesh31-dev/brajesh31-dev/commit/0cf8c1605317c2ef55f37bb6e15d991b3e11b98a).
