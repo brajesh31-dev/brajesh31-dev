@@ -231,9 +231,11 @@ try {
     await worldMotion.click();
     assert.equal(await world.locator(".ew-artboard img").getAttribute("data-static"),String(!normalMotion));
     const worldTheme=page.locator(".site-header").getByRole("button",{name:"Switch theme",exact:true});
+    assert((await page.locator(".app").getAttribute("class")).includes("aurora"),"Homepage theme must persist into World on hash navigation");
     await worldTheme.click();
-    assert((await page.locator(".app").getAttribute("class")).includes("aurora"),"World theme switch");
+    assert((await page.locator(".app").getAttribute("class")).includes("nebula"),"World theme switch to dark");
     await worldTheme.click();
+    assert((await page.locator(".app").getAttribute("class")).includes("aurora"),"World theme switch back to light");
     if(width<600){
       const worldMenu=page.locator(".site-header").getByRole("button",{name:"Toggle navigation"});
       await worldMenu.click();
