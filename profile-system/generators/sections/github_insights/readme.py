@@ -7,7 +7,7 @@ END=b"<!-- PROFILE-SYSTEM:GITHUB-INSIGHTS-E10:END -->"
 HEADING="## 📊 GitHub Statistics & Insights"
 FOLDER="generated/github-insights"
 DOC="documentation/seo/github-insights.md"
-KEYS=("overview","rhythm","summary","productive-time","breakdown","monthly","chronicle","contribution-dna","fingerprint","pulse","growth","freshness","engineering-health","open-source","release-timeline","packages","workflows","milestones","impact","divider")
+KEYS=("overview","rhythm","summary","productive-time","activity-field-guide","breakdown","monthly","chronicle","contribution-dna","fingerprint","pulse","growth","freshness","engineering-health","open-source","release-timeline","packages","workflows","milestones","impact","divider")
 ORIGINALS=(
 ("https://github-readme-stats-fast.vercel.app/api?username=brajesh31-dev&include_all_commits=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&rank_icon=default&theme=github_dark&hide_border=true&show_icons=true&number_format=long&disable_animations=true","Original GitHub Overview"),
 ("https://streak-stats.demolab.com/?user=brajesh31-dev&theme=neon&hide_border=true&date_format=j%20M%5B%20Y%5D&border_radius=10&background=0D1117&ring=00C7FF&fire=00C7FF&currStreakNum=00C7FF&sideNums=00C7FF&sideLabels=C9D1D9&dates=8B949E&stroke=30363D&cache=latest","Original GitHub Streak"),
@@ -60,7 +60,7 @@ def render(desc,awesome_available=False):
     def pair(a,b):return row(art(a,50),art(b,50))
     parts=[HEADING,
            "### GitHub Overview & Account Activity",row(orig(0,50),orig(1,50)),pair("overview","rhythm"),
-           "### Coding Statistics & Productivity",row(orig(2,50),art("summary",50)),row(orig(4,40)),pair("breakdown","monthly"),
+           "### Coding Statistics & Productivity",row(orig(2,50),art("summary",50)),row(orig(4,48),art("activity-field-guide",48)),pair("breakdown","monthly"),
            "### Contribution Activity",row(orig(7,100)),row(art("chronicle")),pair("contribution-dna","fingerprint"),row(art("pulse")),
            "### Repository Intelligence",pair("growth","freshness"),row(art("engineering-health")),row(art("open-source")),
            "### Releases, Milestones & Developer Impact",row(art("release-timeline")),row(art("packages")),row(art("workflows")),row(orig(6,100)),row(art("milestones")),row(art("impact")),row(art("divider"))]
