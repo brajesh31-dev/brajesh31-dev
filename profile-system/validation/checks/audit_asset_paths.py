@@ -16,10 +16,12 @@ RETIRED = (
     "assets/developer-journey-map.svg", "assets/developer-space-station.svg",
     "assets/pixel-world.svg", "assets/developer-terminal.svg",
     "assets/rpg-developer-character.svg", "assets/neon-social-card.svg",
+    BASE + "coding-activity/productive-time/", BASE + "github-insights/metrics/",
 )
 def retired(path):
     return any(path == p or (p.endswith(("/", "-")) and path.startswith(p))
-               for p in RETIRED) or path.endswith("/dashboard-compact.svg")
+               for p in RETIRED) or path.endswith("/dashboard-compact.svg") or bool(re.fullmatch(
+                   BASE + r"achievement-milestones/[^/]+/(dark|light)/visual[.]svg", path))
 
 def main():
     parser = argparse.ArgumentParser()
@@ -44,13 +46,14 @@ def main():
                 assert not owned.intersection(matched), pattern
                 assert matched <= tracked, pattern
                 owned.update(matched)
-    assert len(owned) == 28, f"Expected 27 migrated artwork paths and website data, got {len(owned)}"
+    assert len(owned) == 26, f"Expected 25 independently owned artwork paths and website data, got {len(owned)}"
     registered = set()
     for asset in json.loads((ROOT / "profile-system/ASSET_MANIFEST.json").read_text())["assets"]:
         p = "profile-system/" + asset["path"]
         assert p in tracked and not retired(p), p
         assert p not in registered, f"Duplicate manifest path: {p}"
         registered.add(p)
+    assert not registered.intersection(owned), "Manifest and independent output ownership overlap"
     generated = {p for p in tracked if p.startswith(BASE)}
     unclassified = sorted(generated - registered - owned)
     # Historical generated artwork is not necessarily disposable. Report exact
@@ -80,6 +83,7 @@ def main():
         assert old not in world, old
     obsolete = sorted(p for p in tracked if retired(p))
     if not args.allow_retired:
+        assert not unclassified, f"Unclassified generated artwork: {unclassified}"
         assert not obsolete, f"Retired paths returned: {obsolete}"
     print(json.dumps({"tracked_files": len(tracked), "owned_outputs": len(owned),
                       "retired_paths_present": obsolete,
