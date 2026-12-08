@@ -29,8 +29,8 @@ def exclude(document, start, end):
 
 def outside(document):
     # Compare all unmanaged bytes and marker order, independent of generator ownership.
-    ordered = [(START, END), (ABOUT_START, ABOUT_END), (FLAGSHIP_START, FLAGSHIP_END),
-               (ENGINEERING_START, ENGINEERING_END), (UNIVERSE_START, UNIVERSE_END),
+    ordered = [(START, END), (ABOUT_START, ABOUT_END), (ENGINEERING_START, ENGINEERING_END),
+               (FLAGSHIP_START, FLAGSHIP_END), (UNIVERSE_START, UNIVERSE_END),
                (CODING_START, CODING_END)]
     gaps = []
     remaining = document
