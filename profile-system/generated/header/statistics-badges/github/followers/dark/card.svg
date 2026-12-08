@@ -1,14 +1,14 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="145" viewBox="0 0 380 145" role="img" aria-labelledby="title description">
   <title id="title">Followers</title>
-  <desc id="description">Followers: 2. Current account.</desc>
-  <metadata>{"displayValue":"2","evidenceUrl":"https://api.github.com/users/brajesh31-dev","label":"Followers","lastAttemptedAt":"2026-12-07T08:24:55+00:00","lastSuccessfulAt":"2026-12-07T08:24:55+00:00","measurementPeriod":null,"metricId":"followers","scope":"Current account","source":"GitHub REST","status":"current","unit":"count","value":2,"verificationStatus":"verified"}</metadata>
+  <desc id="description">Followers: 4. Current account.</desc>
+  <metadata>{"displayValue":"4","evidenceUrl":"https://api.github.com/users/brajesh31-dev","label":"Followers","lastAttemptedAt":"2026-12-08T09:43:11+00:00","lastSuccessfulAt":"2026-12-08T09:43:11+00:00","measurementPeriod":null,"metricId":"followers","scope":"Current account","source":"GitHub REST","status":"current","unit":"count","value":4,"verificationStatus":"verified"}</metadata>
   <rect x="0.5" y="0.5" width="379" height="144" rx="8" fill="#161B22" stroke="#30363D" />
   <path d="M9 143H371" fill="none" stroke="#56D364" stroke-width="3" />
   <g transform="translate(20 20) scale(1)">
     <path d="M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM4 22v-3a8 8 0 0 1 16 0v3" fill="none" stroke="#56D364" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
   </g>
   <text x="55" y="38" font-size="17" fill="#F0F6FC" font-weight="760" font-family="system-ui, Helvetica, Arial, sans-serif" letter-spacing="0.8">FOLLOWERS</text>
-  <text x="20" y="94" font-size="44" fill="#F0F6FC" font-weight="790" font-family="system-ui, Helvetica, Arial, sans-serif">2</text>
+  <text x="20" y="94" font-size="44" fill="#F0F6FC" font-weight="790" font-family="system-ui, Helvetica, Arial, sans-serif">4</text>
   <text x="21" y="117" font-size="12" fill="#8B949E" font-weight="500" font-family="ui-monospace, Consolas, monospace">Current account</text>
 </svg>
