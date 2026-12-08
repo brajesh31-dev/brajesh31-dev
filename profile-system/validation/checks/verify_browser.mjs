@@ -449,6 +449,43 @@ try {
     assert(!intelOverflow&&intelTitleFit,"Intelligence page or heading overflows");
     await page.screenshot({path:resolve(output,name+"-electric-intelligence.png")});
     report.checks.push({name,electricIntelligence:{languages:Object.keys(publicData.languages).length,repositories:publicData.repositories.length,originalGallerySelections:testedArt.length,filters:true,downloadWindows:true,search:true,motion:true,intelOverflow,intelTitleFit}});
+    // Page 07: RPG character workshop, domain relationships, inventory and quest filters.
+    {
+      await page.goto(base+"/brajesh31-dev/#rpg",{waitUntil:"domcontentloaded"});
+      const rpg=page.locator(".electric-rpg");
+      await rpg.waitFor({state:"visible"});
+      assert.equal(await rpg.locator(".rg-node").count(),8);
+      await rpg.getByRole("button",{name:"AI / ML",exact:true}).click();
+      assert.equal(await rpg.locator(".rg-detail h3").innerText(),"AI / ML");
+      assert((await rpg.locator(".rg-detail .e-tags").innerText()).includes("PyTorch"));
+      assert.equal(await rpg.locator(".rg-detail .rg-project-link").count(),2);
+      await rpg.getByRole("button",{name:"Automation",exact:true}).click();
+      assert((await rpg.locator(".rg-detail .rg-project-link").getAttribute("href")).endsWith("/flagship-projects/self-healing-ids/"));
+      assert.equal(await rpg.locator(".rg-item").count(),6);
+      await rpg.locator(".rg-item").filter({hasText:"Coffee"}).click();
+      assert.equal(await rpg.locator(".rg-item-detail h3").innerText(),"Coffee");
+      assert.equal(await rpg.locator(".rg-item-detail a").getAttribute("href"),"#e-lounge");
+      const quests=rpg.locator("#rg-quests");
+      assert.equal(await quests.locator(".rg-quest").count(),8);
+      for(const [status,count] of [["Documented",5],["Ongoing",1],["Future lab",2],["All quests",8]]){
+        await quests.getByRole("button",{name:status,exact:true}).click();
+        assert.equal(await quests.locator(".rg-quest").count(),count);
+      }
+      assert.equal(await rpg.locator(".rg-art img").count(),3);
+      for(const img of await rpg.locator(".rg-art img").all()){
+        await img.scrollIntoViewIfNeeded();
+        await img.evaluate(el=>el.decode());
+      }
+      await page.goto(base+"/brajesh31-dev/#rg-skills",{waitUntil:"domcontentloaded"});
+      await page.locator('.site-nav a[href="#rpg"][aria-current="page"]').waitFor({state:"attached"});
+      await page.goto(base+"/brajesh31-dev/#rpg",{waitUntil:"domcontentloaded"});
+      await rpg.waitFor({state:"visible"});
+      await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
+      assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"RPG Zone horizontal overflow");
+      assert(await rpg.locator("h1").evaluate(h=>h.scrollWidth<=h.clientWidth+2),"RPG heading overflow");
+      await page.screenshot({path:resolve(output,name+"-electric-rpg.png")});
+      report.checks.push({name,electricRpg:{domains:8,inventory:6,quests:8,originalArtwork:3,domainSelection:true,questFilters:true,sectionDeepLink:true}});
+    }
     // Supplementary pages use the same main route catalog, not extra navbar entries.
     for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
       const response=await page.goto(base+"/brajesh31-dev/"+path,{waitUntil:"domcontentloaded"});
