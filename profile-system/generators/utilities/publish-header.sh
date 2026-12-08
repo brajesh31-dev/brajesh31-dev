@@ -3,8 +3,10 @@
 set -euo pipefail
 
 main_ref=refs/remotes/origin/main
-git config user.name 'github-actions[bot]'
-git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+export GIT_AUTHOR_NAME='Brajesh Kumar' GIT_COMMITTER_NAME='Brajesh Kumar'
+export GIT_AUTHOR_EMAIL='brajesh31.work@gmail.com' GIT_COMMITTER_EMAIL='brajesh31.work@gmail.com'
+git config user.name 'Brajesh Kumar'
+git config user.email 'brajesh31.work@gmail.com'
 
 for attempt in 1 2 3; do
     git fetch origin refs/heads/main:"$main_ref"
@@ -65,6 +67,9 @@ for attempt in 1 2 3; do
         esac
         git commit -m "chore(profile): refresh ${file#profile-system/}" -- "$file"
     done
+    while IFS= read -r identity; do
+        [[ "$identity" == 'Brajesh Kumar|brajesh31.work@gmail.com|Brajesh Kumar|brajesh31.work@gmail.com' ]] || exit 1
+    done < <(git log --format='%an|%ae|%cn|%ce' "$base"..HEAD)
     if git push origin HEAD:main; then
         printf 'Validated and published %s changed files from one header snapshot.\n' "${#files[@]}" >> "$GITHUB_STEP_SUMMARY"
         exit 0
