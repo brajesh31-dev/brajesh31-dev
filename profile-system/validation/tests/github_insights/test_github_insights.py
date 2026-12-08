@@ -38,7 +38,13 @@ class Insights(unittest.TestCase):
         for left,right in ((b"Original GitHub Streak",b"overview/dark/visual.svg"),(b"overview/dark/visual.svg",b"Original GitHub Summary Stats"),(b"Original GitHub Summary Stats",b"summary/dark/visual.svg"),(b"summary/dark/visual.svg",b"Original Octocat Activity GIF"),(b"Original Contribution Activity",b"chronicle/dark/visual.svg"),(b"workflows/dark/visual.svg",b"Original GitHub Trophies"),(b"Original GitHub Trophies",b"milestones/dark/visual.svg")):
             self.assertLess(block.index(left),block.index(right))
         self.assertEqual(block.count(b'width="50%"'),12)
-        self.assertEqual(block.count(b'width="40%"'),1)
+        self.assertEqual(block.count(b'width="40%"'),0)
+        self.assertEqual(block.count(b'width="48%"'),2)
+        paired=[row for row in block.splitlines() if b"Original Octocat Activity GIF" in row]
+        self.assertEqual(len(paired),1)
+        self.assertEqual(paired[0].count(b"<img "),2)
+        self.assertLess(paired[0].index(b"Original Octocat Activity GIF"),paired[0].index(b"activity-field-guide/dark/visual.svg"))
+        self.assertIn(b"activity-field-guide/light/visual.svg",paired[0])
         self.assertEqual(block.count(b'width="60%"'),0)
         self.assertNotIn(b"assets/productive-time.svg",block)
         self.assertNotIn(b"awesome-fallback/dark/visual.svg",block)
@@ -51,7 +57,7 @@ class Insights(unittest.TestCase):
             else:self.assertIn(url.replace("&","&amp;").encode(),block)
         data=json.loads((SYSTEM/gen.PUBLIC).read_text())
         manifest=json.loads((SYSTEM/"ASSET_MANIFEST.json").read_text())
-        self.assertEqual(sum(a.get("enhancement")=="E10" for a in manifest["assets"]),42)
+        self.assertEqual(sum(a.get("enhancement")=="E10" for a in manifest["assets"]),44)
         for theme in ("dark","light"):
             arts=dict(gen.cards(data,theme))
             self.assertEqual(tuple(arts),readme.KEYS+("awesome-fallback",))
