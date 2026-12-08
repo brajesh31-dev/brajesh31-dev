@@ -89,6 +89,13 @@ export const contributionExhibits = [
   ["garden","Contribution Garden"],["fireflies","Contribution Fireflies"],["river","Contribution River"],["lighthouse","Contribution Lighthouse"],["koi","Contribution Koi Pond"],
   ["snake","Contribution Snake"],["pacman","Contribution Pacman"],["space-shooter","Contribution Space Shooter"],["breakout","GitHub Breakout"],["minesweeper","Contribution Minesweeper"],
 ] as const;
+export const knowledgeSections = [
+ ["kj-top","Knowledge Library entrance"], ["kj-journal","Engineering Journal"],
+ ["kj-research","AI Research Observatory"], ["kj-modules","Research module directory"],
+ ["kj-publications","Research publication library"], ["kj-frontier","Proposed research directions"],
+ ["kj-index","Engineering knowledge index"], ["kj-sources","Research transparency"],
+ ["kj-collaboration","Engineering collaboration"], ["kj-next","Continue exploring knowledge"],
+] as const;
 export function resolveHash(hash: string): { view: View; anchor?: string } {
   const id = hash.replace(/^#/, "");
   if (mainPages.some(page => page.id === id)) return { view: id as View };
@@ -101,5 +108,6 @@ export function resolveHash(hash: string): { view: View; anchor?: string } {
   if (rpgSections.some(section => section[0] === id)) return { view: "rpg", anchor: id };
   if (museumSections.some(section => section[0] === id) || /^am-(badge|event)-[0-9]+$/.test(id)) return { view: "museum", anchor: id };
   if (contributionSections.some(section => section[0] === id) || contributionExhibits.some(exhibit => "cu-exhibit-"+exhibit[0] === id)) return { view: "contributions", anchor: id };
+  if (knowledgeSections.some(section => section[0] === id) || /^kj-module-[0-6]$/.test(id) || /^kj-volume-[0-4]$/.test(id)) return { view: "knowledge", anchor: id };
   return { view: "home" };
 }
