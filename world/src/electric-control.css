@@ -1,0 +1,76 @@
+/* Electric BrajeshOS workspace. The application header and theme are shared. */
+.electric-control .bos-hero{padding-block:38px 34px;background:radial-gradient(ellipse at 90% 0,#4265ff1b,transparent 60%)}
+.electric-control .bos-hero h1{font-size:clamp(3.2rem,9vw,9rem);margin:32px 0 22px}
+.electric-control .bos-intro{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px}
+.electric-control .bos-intro p{color:var(--electric-muted);font-size:clamp(15px,1.4vw,19px);line-height:1.75;max-width:650px;margin:0}
+.electric-control .bos-window{background:#0b101b;color:#dfe7f8;border:1px solid #35425c;overflow:hidden;min-width:0}
+.electric-control .bos-window a{color:#b2c5ff}
+.electric-control .bos-window button:focus-visible,.electric-control .bos-window input:focus-visible{outline:2px solid #90a6ff;outline-offset:-2px}
+.electric-control .bos-windowbar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 16px;background:#172033;border-bottom:1px solid #35425c;font:12px Consolas,monospace}
+.electric-control .bos-dots{color:#90a6ff;letter-spacing:4px}
+.electric-control .bos-profile{font-size:10px;color:#a8bcf7}
+.electric-control .bos-desktop{display:grid;grid-template-columns:52px 225px minmax(0,1fr);min-height:430px}
+.electric-control .bos-dock{display:flex;flex-direction:column;background:#141c2d;border-right:1px solid #35425c;padding-top:8px}
+.electric-control .bos-dock button{height:48px;border:0;border-left:3px solid transparent;background:transparent;color:#a8b9dc;font:20px Consolas,monospace;cursor:pointer}
+.electric-control .bos-dock button[aria-pressed=true]{background:#263858;border-left-color:#90a6ff;color:white}
+.electric-control .bos-sidebar{padding:17px 10px;background:#101827;border-right:1px solid #35425c;min-width:0;font:12px/1.7 Consolas,monospace}
+.electric-control .bos-sidebar-title{font-size:10px;letter-spacing:.1em;color:#9bafd6;margin:0 6px 12px}
+.electric-control .bos-folder{width:100%;text-align:left;border:0;background:transparent;color:#b7c6e1;padding:10px 7px;font:inherit;overflow-wrap:anywhere;cursor:pointer}
+.electric-control .bos-folder[aria-pressed=true],.electric-control .bos-folder:hover{background:#25385e;color:#f1f5ff}
+.electric-control .bos-folder span{color:#90a6ff;margin-right:8px}
+.electric-control .bos-main{display:flex;flex-direction:column;min-width:0}
+.electric-control .bos-tabs{display:flex;overflow-x:auto;background:#131b2c;border-bottom:1px solid #35425c}
+.electric-control .bos-tabs button{flex-shrink:0;background:none;color:#b4c4e5;border:0;border-right:1px solid #35425c;border-top:2px solid transparent;font:12px Consolas,monospace;padding:13px;cursor:pointer}
+.electric-control .bos-tabs button[aria-pressed=true]{background:#0b101b;color:white;border-top-color:#90a6ff}
+.electric-control .bos-pane{padding:22px;min-width:0;min-height:360px;flex:1}
+.electric-control .bos-pane h3{font-size:clamp(22px,3vw,36px);color:#f2f5ff;letter-spacing:-.04em;margin:10px 0 16px}
+.electric-control .bos-pane p{color:#b4c5e4;font-size:14px;line-height:1.7}
+.electric-control .bos-pane-label{font:11px Consolas,monospace;color:#a3baff;letter-spacing:.07em}
+.electric-control .bos-terminal-pane{padding:0;display:flex;flex-direction:column}
+.electric-control .bos-output{padding:20px;flex:1;height:320px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;color:#c5d4f0;font:13px/1.8 Consolas,monospace}
+.electric-control .bos-command{color:#a3baff;margin-top:12px}
+.electric-control .bos-output a{display:inline-block;text-decoration:underline}
+.electric-control .bos-form{display:flex;align-items:center;gap:10px;padding:12px 15px;border-top:1px solid #35425c;font:13px Consolas,monospace}
+.electric-control .bos-form span{color:#a3baff;white-space:nowrap}
+.electric-control .bos-form input{min-width:0;flex:1;background:transparent;border:0;color:#fff;font:inherit;padding:5px}
+.electric-control .bos-form button{background:#3659ed;color:#fff;border:0;padding:9px 13px;font-size:12px;cursor:pointer}
+.electric-control .bos-status{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;background:#3153ce;color:#fff;padding:10px 13px;font:11px Consolas,monospace}
+.electric-control .bos-quick{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:15px}
+.electric-control .bos-quick button{font:12px Consolas,monospace;background:var(--electric-panel);border:1px solid var(--electric-line);padding:8px 12px;cursor:pointer}
+.electric-control .bos-quick button:hover{border-color:var(--electric-accent)}
+.electric-control .bos-safety{font-size:12px;color:var(--electric-muted);line-height:1.7;margin-top:14px}
+.electric-control .bos-work-card{background:#151f32;border:1px solid #35425c;padding:15px;margin-top:12px}
+.electric-control .bos-work-card strong{display:block;font-size:14px;margin-bottom:10px}
+.electric-control .bos-work-card a{text-decoration:underline;font-size:13px}
+.electric-control .bos-code{font:13px/1.8 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:#d0ddf7;margin:0}
+.electric-control .bos-code-key{color:#90a6ff}
+.electric-control .bos-inline-folders{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.electric-control .bos-art{background:#101827;border:1px solid var(--electric-line);min-height:150px;display:grid;place-items:center;overflow:hidden}
+.electric-control .bos-art img{display:block;width:100%;height:auto;max-height:650px;object-fit:contain}
+.electric-control .bos-art-missing{color:#c1d2f8;text-align:center;padding:24px}
+.electric-control .bos-art-missing a{display:block;margin-top:12px;text-decoration:underline}
+.electric-control .bos-signals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--electric-line);background:var(--electric-panel);margin:24px 0}
+.electric-control .bos-signals>div{padding:20px;border-right:1px solid var(--electric-line)}
+.electric-control .bos-signals>div:last-child{border:0}
+.electric-control .bos-signals strong{display:block;font-size:clamp(28px,5vw,65px);letter-spacing:-.06em}
+.electric-control .bos-signals small{color:var(--electric-muted);font-size:13px}
+.electric-control .bos-reference{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 25px;border-top:1px solid var(--electric-line);margin-top:20px}
+.electric-control .bos-reference button{display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;background:transparent;border:0;border-bottom:1px solid var(--electric-line);padding:17px 0;cursor:pointer}
+.electric-control .bos-reference code{font:14px Consolas,monospace;color:var(--electric-accent)}
+.electric-control .bos-reference small{font-size:12px;color:var(--electric-muted)}
+.electric-control .bos-system{margin:20px 0 0;border-top:1px solid var(--electric-line)}
+.electric-control .bos-system div{display:flex;justify-content:space-between;gap:15px;padding:15px 0;border-bottom:1px solid var(--electric-line)}
+.electric-control .bos-system dt,.electric-control .bos-system dd{font-size:14px;margin:0}
+.electric-control .bos-system dd{color:var(--electric-accent);text-align:right}
+.electric-control .bos-applications{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.electric-control .bos-applications a{display:flex;flex-direction:column;gap:18px;justify-content:space-between;min-height:130px;padding:20px;border:1px solid var(--electric-line);background:var(--electric-panel)}
+.electric-control .bos-applications a:hover{border-color:var(--electric-accent)}
+.electric-control .bos-applications strong{font-size:clamp(16px,2vw,23px);letter-spacing:-.03em}
+.electric-control .bos-playgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:24px}
+.electric-control .bos-playgrid article{min-width:0}
+.electric-control .bos-playgrid h3{font-size:20px;letter-spacing:-.03em}
+.electric-control .bos-playgrid .bos-art{aspect-ratio:1.6}
+.electric-control .bos-playgrid img{width:100%;height:100%}
+.electric-control [id^=bos-]{scroll-margin-top:140px}
+@media(max-width:900px){.electric-control .bos-desktop{grid-template-columns:43px 165px minmax(0,1fr)}.electric-control .bos-sidebar{font-size:11px}.electric-control .bos-pane{padding:16px}.electric-control .bos-terminal-pane{padding:0}}
+@media(max-width:650px){.electric-control .bos-hero{padding-block:25px}.electric-control .bos-hero h1{font-size:clamp(3.2rem,12vw,5rem)}.electric-control .bos-intro{flex-direction:column;align-items:start;gap:15px}.electric-control .bos-desktop{grid-template-columns:36px minmax(0,1fr)}.electric-control .bos-sidebar{display:none}.electric-control .bos-dock button{height:42px;font-size:15px}.electric-control .bos-windowbar{font-size:10px;padding:10px 7px;flex-wrap:wrap}.electric-control .bos-profile{font-size:8px}.electric-control .bos-tabs button{font-size:10px;padding:10px}.electric-control .bos-output{font-size:11px;padding:12px;height:300px}.electric-control .bos-form{font-size:10px;gap:4px;padding:10px 5px;flex-wrap:wrap}.electric-control .bos-form input{min-width:45px}.electric-control .bos-form button{font-size:10px;padding:7px}.electric-control .bos-status{font-size:9px;padding:8px}.electric-control .bos-code{font-size:11px}.electric-control .bos-pane h3{font-size:23px}.electric-control .bos-pane p{font-size:12px}.electric-control .bos-signals>div{padding:11px 8px}.electric-control .bos-signals small{font-size:11px}.electric-control .bos-reference{grid-template-columns:1fr}.electric-control .bos-system dt,.electric-control .bos-system dd{font-size:12px}.electric-control .bos-applications,.electric-control .bos-playgrid{grid-template-columns:1fr}.electric-control .bos-applications a{min-height:95px;padding:15px}.electric-control .bos-inline-folders{grid-template-columns:1fr}}
