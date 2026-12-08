@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
-import { achievements, journey, locations, projects, technologies, type Project } from "./data";
+import { achievements, journey, projects, technologies, type Project } from "./data";
 import { ElectricHome } from "./ElectricHome";
+import { ElectricWorld } from "./ElectricWorld";
 
 type View = "home" | "world" | "journey" | "projects" | "analytics" | "control" | "rpg" | "museum" | "contributions" | "knowledge";
 type PublicRepository = { name: string; url: string; description: string | null; language: string | null; stars: number; forks: number; updatedAt: string };
@@ -50,6 +51,7 @@ function App() {
     return () => window.removeEventListener("keydown", onKey);
   }, [go]);
   if (view === "home") return <div className={`app ${theme} electric-shell`}><ElectricHome go={go} theme={theme} setTheme={setTheme} /></div>;
+  if (view === "world") return <div className={`app ${theme} electric-shell`}><ElectricWorld go={go} theme={theme} setTheme={setTheme} /></div>;
   return <div className={`app ${theme}`}>
     <header className="topbar">
       <a className="brand" href="#home" onClick={() => setMobileOpen(false)}><span className="brand-mark">◈</span> BRAJESH<span className="muted">.31</span></a>
@@ -60,7 +62,6 @@ function App() {
       <div className="top-actions"><button className="icon-button" onClick={() => setTheme(theme === "nebula" ? "aurora" : "nebula")} aria-label="Switch theme">◐</button><a className="outline-button" href="https://github.com/brajesh31-dev" target="_blank" rel="noreferrer">GitHub ↗</a></div>
     </header>
     <main>
-      {view === "world" && <World go={go} />}
       {view === "journey" && <Journey />}
       {view === "projects" && <Projects />}
       {view === "analytics" && <Analytics />}
@@ -76,16 +77,6 @@ function App() {
 
 function Shell({ eyebrow, title, intro, children }: { eyebrow: string; title: string; intro: string; children: React.ReactNode }) {
   return <section className="page-shell"><div className="eyebrow">{eyebrow}</div><h1>{title}</h1><p className="lead">{intro}</p>{children}</section>;
-}
-
-function World({ go }: { go: (view: View) => void }) {
-  const [selected, setSelected] = useState<number | null>(null);
-  const selectedLocation = selected === null ? null : locations[selected];
-  return <Shell eyebrow="01 · THE WORLD" title="My developer world" intro="A connected map of the places where I learn, build, observe, share, and explore. Every marker opens a real environment or a clearly labelled thematic view.">
-    <div className="world-map" aria-label="Interactive developer world map"><div className="map-grid" /><div className="world-sun" /><div className="world-path path-a" /><div className="world-path path-b" />{locations.map(([name, _desc, tag], index) => <button aria-pressed={selected === index} className={`map-node node-${index} ${selected === index ? "selected" : ""}`} onClick={() => setSelected(index)} key={name}><span>{["⌬", "▣", "◌", "♣", "⚓", "⌂", "◉", "⚒", "♜", "✦"][index]}</span><strong>{name}</strong><small>{tag}</small></button>)}</div>
-    {selectedLocation && <aside className="detail-panel location-panel" aria-live="polite"><button className="close" onClick={() => setSelected(null)} aria-label="Close location details">×</button><div><div className="eyebrow">LOCATION SIGNAL · {selectedLocation[2]}</div><h2>{selectedLocation[0]}</h2><p>{selectedLocation[1]}</p><div className="chips"><span>{selectedLocation[2]}</span><span>Connected environment</span></div><button className="primary-button inline" onClick={() => go(selectedLocation[3] as View)}>Explore destination →</button></div></aside>}
-    <div className="card-grid three">{[["AI Research Lab", "Vision, deep learning, LLM applications, RAG, agents and model observability.", "projects"], ["Full-Stack HQ", "Interfaces, services, databases, authentication, deployment and automation.", "projects"], ["Open Source Forest", "Contribution paths, community platforms, writing, badges and shared learning.", "contributions"]].map(([title, text, target]) => <button className="feature-card" key={title} onClick={() => go(target as View)}><div className="card-icon">✦</div><h3>{title}</h3><p>{text}</p><span>Open environment ↗</span></button>)}</div>
-  </Shell>;
 }
 
 function Journey() {
