@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { achievements, journey, locations, projects, technologies, type Project } from "./data";
+import { ElectricHome } from "./ElectricHome";
 
 type View = "home" | "world" | "journey" | "projects" | "analytics" | "control" | "rpg" | "museum" | "contributions" | "knowledge";
 type PublicRepository = { name: string; url: string; description: string | null; language: string | null; stars: number; forks: number; updatedAt: string };
@@ -48,6 +49,7 @@ function App() {
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [go]);
+  if (view === "home") return <div className={`app ${theme} electric-shell`}><ElectricHome go={go} theme={theme} setTheme={setTheme} /></div>;
   return <div className={`app ${theme}`}>
     <header className="topbar">
       <a className="brand" href="#home" onClick={() => setMobileOpen(false)}><span className="brand-mark">◈</span> BRAJESH<span className="muted">.31</span></a>
@@ -58,7 +60,6 @@ function App() {
       <div className="top-actions"><button className="icon-button" onClick={() => setTheme(theme === "nebula" ? "aurora" : "nebula")} aria-label="Switch theme">◐</button><a className="outline-button" href="https://github.com/brajesh31-dev" target="_blank" rel="noreferrer">GitHub ↗</a></div>
     </header>
     <main>
-      {view === "home" && <Home go={go} />}
       {view === "world" && <World go={go} />}
       {view === "journey" && <Journey />}
       {view === "projects" && <Projects />}
@@ -75,17 +76,6 @@ function App() {
 
 function Shell({ eyebrow, title, intro, children }: { eyebrow: string; title: string; intro: string; children: React.ReactNode }) {
   return <section className="page-shell"><div className="eyebrow">{eyebrow}</div><h1>{title}</h1><p className="lead">{intro}</p>{children}</section>;
-}
-
-function Home({ go }: { go: (view: View) => void }) {
-  return <div className="home">
-    <section className="hero">
-      <div className="hero-copy"><div className="eyebrow">PERSONAL OPERATING SYSTEM · ONLINE</div><h1>Build useful software.<br /><span>Explore the universe.</span></h1><p className="lead">I’m Brajesh Kumar — a software engineer building practical AI systems, full-stack products, developer tools, and community platforms.</p><div className="hero-actions"><button className="primary-button" onClick={() => go("world")}>Enter my developer world ↗</button><button className="ghost-button" onClick={() => go("projects")}>Explore projects</button></div><div className="status-row"><span><i className="pulse" /> system ready</span><span>India · UTC+05:30</span><span>github.com/brajesh31-dev</span></div></div>
-      <div className="orbital-hero" aria-label="Animated developer universe illustration"><div className="orbit orbit-one" /><div className="orbit orbit-two" /><div className="planet">B<span>31</span></div><div className="star-field">✦　·　✧<br />　·　✦　·<br />✧　　·　✦</div></div>
-    </section>
-    <section className="section"><div className="section-heading"><div><div className="eyebrow">NAVIGATION GRID</div><h2>Choose an environment</h2></div><span className="muted">10 connected destinations</span></div><div className="destination-grid">{views.slice(1).map(([id, label], index) => <button className="destination" key={id} onClick={() => go(id)}><span className="destination-icon">{["✦", "⌁", "◌", "⌘", "◎", "▣", "♜", "✹", "◈"][index]}</span><span><strong>{label}</strong><small>{["Map the systems behind my work", "Milestones without invented dates", "Filter ten real flagship projects", "Languages, nodes and focus areas", "Terminal, signals and control panels", "Inventory, quests and game links", "Credential and community galleries", "Contribution art and generated worlds", "Articles and collaboration"][index]}</small></span><b>↗</b></button>)}</div></section>
-    <section className="stats-strip"><div><strong>10</strong><span>flagship projects</span></div><div><strong>6</strong><span>focus domains</span></div><div><strong>13</strong><span>automation workflows</span></div><div><strong>∞</strong><span>ideas to explore</span></div></section>
-  </div>;
 }
 
 function World({ go }: { go: (view: View) => void }) {
