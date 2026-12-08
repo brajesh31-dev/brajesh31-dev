@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="145" viewBox="0 0 380 145" role="img" aria-labelledby="title description">
   <title id="title">Pull requests</title>
   <desc id="description">Pull requests: 0. Public PRs authored · 365 days.</desc>
-  <metadata>{"displayValue":"0","evidenceUrl":"https://github.com/search?q=author%3Abrajesh31-dev+is%3Apr+is%3Apublic&amp;type=pullrequests","label":"Pull requests","lastAttemptedAt":"2026-12-08T12:00:35+00:00","lastSuccessfulAt":"2026-12-08T12:00:35+00:00","measurementPeriod":{"from":"2025-12-09","through":"2026-12-08"},"metricId":"pull-requests","scope":"Public PRs authored · 365 days","source":"GitHub public PR search","status":"current","unit":"count","value":0,"verificationStatus":"verified"}</metadata>
+  <metadata>{"displayValue":"0","evidenceUrl":"https://github.com/search?q=author%3Abrajesh31-dev+is%3Apr+is%3Apublic&amp;type=pullrequests","label":"Pull requests","lastAttemptedAt":"2026-12-08T12:02:35+00:00","lastSuccessfulAt":"2026-12-08T12:02:35+00:00","measurementPeriod":{"from":"2025-12-09","through":"2026-12-08"},"metricId":"pull-requests","scope":"Public PRs authored · 365 days","source":"GitHub public PR search","status":"current","unit":"count","value":0,"verificationStatus":"verified"}</metadata>
   <rect x="0.5" y="0.5" width="379" height="144" rx="8" fill="#F6F8FA" stroke="#C5CDD8" />
   <path d="M9 143H371" fill="none" stroke="#8D4009" stroke-width="3" />
   <g transform="translate(20 20) scale(1)">
