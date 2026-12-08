@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T11:12:19.239Z",
+  "generatedAt": "2026-12-08T16:39:38.415Z",
   "source": "GitHub REST API public profile and repositories",
   "profile": {
     "login": "brajesh31-dev",
     "publicRepos": 13,
     "followers": 4,
-    "following": 28
+    "following": 41
   },
   "repositories": [
     {
@@ -127,10 +127,10 @@
     }
   ],
   "languages": {
-    "Python": 693189,
-    "TypeScript": 286865,
-    "JavaScript": 306885,
-    "Shell": 6894,
+    "Python": 719314,
+    "TypeScript": 287312,
+    "JavaScript": 320373,
+    "Shell": 9875,
     "HTML": 86426,
     "CSS": 49762,
     "Dockerfile": 1450,
