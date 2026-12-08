@@ -1,7 +1,8 @@
 import { useCallback, useEffect, useState } from "react";
-import { achievements, journey, technologies } from "./data";
+import { achievements, technologies } from "./data";
 import { ElectricHome } from "./ElectricHome";
 import { ElectricWorld } from "./ElectricWorld";
+import { ElectricJourney } from "./ElectricJourney";
 import { ElectricProjects } from "./ElectricProjects";
 import { SiteHeader } from "./SiteHeader";
 import { mainPages, resolveHash, type View, type Theme } from "./navigation";
@@ -76,10 +77,10 @@ function App() {
     <SiteHeader view={view} theme={theme} paused={paused} toggleTheme={()=>manualTheme(theme==="nebula"?"aurora":"nebula")} toggleMotion={()=>setPaused(value=>!value)} navigate={navigate}/>
     {view==="home" ? <ElectricHome go={go} theme={theme} setTheme={manualTheme} paused={paused} setPaused={setPaused} appearance={appearance} setAppearance={setAppearance}/> :
       view==="world" ? <ElectricWorld go={go} paused={paused}/> :
+      view==="journey" ? <ElectricJourney paused={paused} anchor={anchor}/> :
       view==="projects" ? <ElectricProjects go={go} paused={paused}/> :
       <div className={"legacy-body"+(paused?" e-paused":"")}>
         <main>
-          {view === "journey" && <Journey />}
           {view === "analytics" && <Analytics />}
           {view === "control" && <Control go={go} />}
           {view === "rpg" && <Rpg go={go} />}
@@ -94,14 +95,6 @@ function App() {
 
 function Shell({ eyebrow, title, intro, children }: { eyebrow: string; title: string; intro: string; children: React.ReactNode }) {
   return <section className="page-shell"><div className="eyebrow">{eyebrow}</div><h1>{title}</h1><p className="lead">{intro}</p>{children}</section>;
-}
-
-function Journey() {
-  const [open, setOpen] = useState(0);
-  return <Shell eyebrow="02 · THE JOURNEY" title="My developer journey" intro="A thematic route through verified areas of work. Dates and proficiency scores are intentionally omitted where the profile does not document them.">
-    <div className="journey-line">{journey.map(([title, text, tools], index) => <button className={`journey-step ${open === index ? "open" : ""}`} onClick={() => setOpen(index)} key={title}><span className="step-number">{String(index + 1).padStart(2, "0")}</span><div><h3>{title}</h3>{open === index && <><p>{text}</p><div className="chips">{tools.map((tool) => <span key={tool}>{tool}</span>)}</div></>}</div><b>{open === index ? "−" : "+"}</b></button>)}</div>
-    <div className="mountain"><div className="mountain-title">CODING MOUNTAIN <small>checkpoints, not completion percentages</small></div><div className="mountain-shape"><i>FOUNDATIONS</i><i>BUILD</i><i>AI / ML</i><i>SYSTEMS</i><i>SHARE</i></div></div>
-  </Shell>;
 }
 
 function Analytics() {
