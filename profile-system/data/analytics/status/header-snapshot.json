@@ -4,11 +4,11 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-07T08:24:55+00:00",
-      "lastSuccessfulAt": "2026-12-07T08:24:55+00:00",
+      "lastAttemptedAt": "2026-12-08T09:43:11+00:00",
+      "lastSuccessfulAt": "2026-12-08T09:43:11+00:00",
       "errorCategory": null,
       "data": {
-        "followers": 2,
+        "followers": 4,
         "repositories": 13,
         "stars": 0,
         "createdAt": "2025-01-27",
@@ -173,32 +173,27 @@
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-07T08:24:55+00:00",
-      "lastSuccessfulAt": "2026-12-07T08:24:55+00:00",
+      "lastAttemptedAt": "2026-12-08T09:43:11+00:00",
+      "lastSuccessfulAt": "2026-12-08T09:43:11+00:00",
       "errorCategory": null,
       "data": {
         "total": 0,
-        "from": "2025-12-08",
-        "to": "2026-12-07"
+        "from": "2025-12-09",
+        "to": "2026-12-08"
       }
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "current",
-      "lastAttemptedAt": "2026-12-07T08:24:55+00:00",
-      "lastSuccessfulAt": "2026-12-07T08:24:55+00:00",
+      "lastAttemptedAt": "2026-12-08T09:43:11+00:00",
+      "lastSuccessfulAt": "2026-12-08T09:43:11+00:00",
       "errorCategory": null,
       "data": {
-        "total": 2090,
-        "from": "2025-12-08",
-        "to": "2026-12-07",
-        "activeDays": 13,
+        "total": 2155,
+        "from": "2025-12-09",
+        "to": "2026-12-08",
+        "activeDays": 14,
         "calendarWeeks": [
-          {
-            "from": "2025-12-08",
-            "to": "2025-12-14",
-            "count": 0
-          },
           {
             "from": "2025-12-15",
             "to": "2025-12-21",
@@ -455,8 +450,8 @@
             "count": 1766
           }
         ],
-        "weeklyFrom": "2025-12-09",
-        "weeklyTo": "2026-12-07",
+        "weeklyFrom": "2025-12-10",
+        "weeklyTo": "2026-12-08",
         "weekly": [
           0,
           0,
@@ -508,8 +503,8 @@
           0,
           0,
           0,
-          15,
-          2075
+          17,
+          2138
         ]
       }
     },
@@ -540,8 +535,8 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-07T08:24:55+00:00",
-      "lastSuccessfulAt": "2026-12-07T08:24:55+00:00",
+      "lastAttemptedAt": "2026-12-08T09:43:11+00:00",
+      "lastSuccessfulAt": "2026-12-08T09:43:11+00:00",
       "errorCategory": null,
       "data": {
         "packages": [
@@ -555,17 +550,16 @@
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-07T08:24:55+00:00",
-      "lastSuccessfulAt": "2026-12-07T08:24:55+00:00",
+      "lastAttemptedAt": "2026-12-08T09:43:11+00:00",
+      "lastSuccessfulAt": "2026-12-08T09:43:11+00:00",
       "errorCategory": null,
       "data": {
-        "from": "2026-09-08",
-        "to": "2026-12-06",
+        "from": "2026-09-09",
+        "to": "2026-12-07",
         "packages": [
           "vfx-ui-anime"
         ],
         "daily": [
-          0,
           0,
           0,
           0,
@@ -654,10 +648,11 @@
           2,
           5,
           7,
-          1
+          1,
+          0
         ],
         "totals": {
-          "7": 35,
+          "7": 34,
           "30": 411,
           "90": 411
         }
