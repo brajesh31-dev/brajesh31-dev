@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: '17 4-23/6 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/skyline.yml'
 
 permissions:
   contents: write
