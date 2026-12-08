@@ -16,6 +16,7 @@ for file in "$@"; do
     esac
     [[ "$file" != *..* && -f "$file" && ! -L "$file" && -s "$file" ]] || exit 1
     case "$file" in
+        README.md) python3 -B profile-system/validation/checks/validate_readme_integration.py ;;
         *.svg) python3 -c 'import sys, xml.etree.ElementTree as E; r=E.parse(sys.argv[1]).getroot(); assert r.tag=="{http://www.w3.org/2000/svg}svg"' "$file" ;;
         *.gif) python3 -c 'import sys; assert open(sys.argv[1],"rb").read(6) in (b"GIF87a", b"GIF89a")' "$file" ;;
         *.json) python3 -m json.tool "$file" >/dev/null ;;
