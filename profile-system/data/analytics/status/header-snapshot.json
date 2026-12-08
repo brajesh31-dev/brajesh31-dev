@@ -4,12 +4,12 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-08T17:34:35+00:00",
-      "lastSuccessfulAt": "2026-12-08T17:34:35+00:00",
+      "lastAttemptedAt": "2026-12-08T17:52:27+00:00",
+      "lastSuccessfulAt": "2026-12-08T17:52:27+00:00",
       "errorCategory": null,
       "data": {
         "followers": 4,
-        "repositories": 14,
+        "repositories": 15,
         "stars": 0,
         "createdAt": "2025-01-27",
         "recent": [
@@ -39,6 +39,15 @@
           }
         ],
         "latestCreated": [
+          {
+            "id": 1488818486,
+            "name": "oralvision-ai",
+            "url": "https://github.com/brajesh31-dev/oralvision-ai",
+            "description": "",
+            "language": "Python",
+            "createdAt": "2026-12-08T17:41:23+00:00",
+            "stars": 0
+          },
           {
             "id": 1488800024,
             "name": "taskforge-ai",
@@ -119,15 +128,6 @@
             "language": "Python",
             "createdAt": "2026-12-04T19:47:40+00:00",
             "stars": 0
-          },
-          {
-            "id": 1483906437,
-            "name": "Portfolio-Genesis",
-            "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
-            "description": "BrajeshFolio developer portfolio and selected projects by Brajesh Kumar",
-            "language": "HTML",
-            "createdAt": "2026-12-04T19:06:59+00:00",
-            "stars": 0
           }
         ],
         "releaseRepositories": [
@@ -144,6 +144,7 @@
           "Taskora",
           "VerityCore",
           "brajesh31-dev",
+          "oralvision-ai",
           "taskforge-ai"
         ],
         "languages": [
@@ -153,7 +154,7 @@
           },
           {
             "name": "Python",
-            "repositories": 5
+            "repositories": 6
           },
           {
             "name": "HTML",
@@ -174,8 +175,8 @@
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-08T17:34:35+00:00",
-      "lastSuccessfulAt": "2026-12-08T17:34:35+00:00",
+      "lastAttemptedAt": "2026-12-08T17:52:27+00:00",
+      "lastSuccessfulAt": "2026-12-08T17:52:27+00:00",
       "errorCategory": null,
       "data": {
         "total": 0,
@@ -186,11 +187,11 @@
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "current",
-      "lastAttemptedAt": "2026-12-08T17:34:35+00:00",
-      "lastSuccessfulAt": "2026-12-08T17:34:35+00:00",
+      "lastAttemptedAt": "2026-12-08T17:52:27+00:00",
+      "lastSuccessfulAt": "2026-12-08T17:52:27+00:00",
       "errorCategory": null,
       "data": {
-        "total": 4874,
+        "total": 4974,
         "from": "2025-12-09",
         "to": "2026-12-08",
         "activeDays": 14,
@@ -505,7 +506,7 @@
           0,
           0,
           17,
-          4857
+          4957
         ]
       }
     },
@@ -536,8 +537,8 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-08T17:34:35+00:00",
-      "lastSuccessfulAt": "2026-12-08T17:34:35+00:00",
+      "lastAttemptedAt": "2026-12-08T17:52:27+00:00",
+      "lastSuccessfulAt": "2026-12-08T17:52:27+00:00",
       "errorCategory": null,
       "data": {
         "packages": [
@@ -551,8 +552,8 @@
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-08T17:34:35+00:00",
-      "lastSuccessfulAt": "2026-12-08T17:34:35+00:00",
+      "lastAttemptedAt": "2026-12-08T17:52:27+00:00",
+      "lastSuccessfulAt": "2026-12-08T17:52:27+00:00",
       "errorCategory": null,
       "data": {
         "from": "2026-09-09",
