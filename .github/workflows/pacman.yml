@@ -40,16 +40,14 @@ jobs:
           dist/minesweeper-contribution-graph.svg
           dist/minesweeper-contribution-graph-dark.svg
 
-      - name: Publish original Pacman SVGs
+      - name: Publish canonical Pacman and Minesweeper SVGs
         shell: bash
         run: |
-          bash scripts/publish-contribution-assets.sh pacman \
-            dist/pacman-contribution-graph.svg pacman-contribution-graph.svg \
-            dist/pacman-contribution-graph-dark.svg pacman-contribution-graph-dark.svg
-
-      - name: Publish original Minesweeper SVGs
-        shell: bash
-        run: |
-          bash scripts/publish-contribution-assets.sh output \
-            dist/minesweeper-contribution-graph.svg minesweeper-contribution-graph.svg \
-            dist/minesweeper-contribution-graph-dark.svg minesweeper-contribution-graph-dark.svg
+          set -euo pipefail
+          for game in pacman minesweeper; do
+            for suffix in '' -dark; do
+              name="$game-contribution-graph$suffix.svg"
+              install -D "dist/$name" "profile-system/generated/contribution-universe/$game/$name"
+            done
+          done
+          bash scripts/publish-profile-files.sh profile-system/generated/contribution-universe/pacman/*.svg profile-system/generated/contribution-universe/minesweeper/*.svg
