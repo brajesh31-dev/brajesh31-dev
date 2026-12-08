@@ -4,12 +4,11 @@ import { ElectricHome } from "./ElectricHome";
 import { ElectricWorld } from "./ElectricWorld";
 import { ElectricJourney } from "./ElectricJourney";
 import { ElectricProjects } from "./ElectricProjects";
+import { ElectricIntelligence } from "./ElectricIntelligence";
 import { ElectricControl } from "./ElectricControl";
 import { SiteHeader } from "./SiteHeader";
 import { mainPages, resolveHash, type View, type Theme } from "./navigation";
 
-type PublicRepository = { name: string; url: string; description: string | null; language: string | null; stars: number; forks: number; updatedAt: string };
-type PublicData = { generatedAt: string; profile: { publicRepos: number; followers: number; following: number }; repositories: PublicRepository[]; languages: Record<string, number> };
 const views: [View, string][] = mainPages.map(p => [p.id,p.title]);
 
 const contributionLinks = [
@@ -80,10 +79,10 @@ function App() {
       view==="world" ? <ElectricWorld go={go} paused={paused}/> :
       view==="journey" ? <ElectricJourney paused={paused} anchor={anchor}/> :
       view==="projects" ? <ElectricProjects go={go} paused={paused}/> :
+      view==="analytics" ? <ElectricIntelligence paused={paused} anchor={anchor}/> :
       view==="control" ? <ElectricControl paused={paused} anchor={anchor}/> :
       <div className={"legacy-body"+(paused?" e-paused":"")}>
         <main>
-          {view === "analytics" && <Analytics />}
           {view === "rpg" && <Rpg go={go} />}
           {view === "museum" && <Museum />}
           {view === "contributions" && <Contributions />}
@@ -96,23 +95,6 @@ function App() {
 
 function Shell({ eyebrow, title, intro, children }: { eyebrow: string; title: string; intro: string; children: React.ReactNode }) {
   return <section className="page-shell"><div className="eyebrow">{eyebrow}</div><h1>{title}</h1><p className="lead">{intro}</p>{children}</section>;
-}
-
-function Analytics() {
-  const [technology, setTechnology] = useState<string | null>(null);
-  const [data, setData] = useState<PublicData | null>(null);
-  const [error, setError] = useState(false);
-  useEffect(() => { fetch(`${import.meta.env.BASE_URL}data/github-profile.json`).then((response) => response.ok ? response.json() : Promise.reject()).then(setData).catch(() => setError(true)); }, []);
-  const languageRows = data ? Object.entries(data.languages).sort((a, b) => b[1] - a[1]) : [];
-  const totalBytes = languageRows.reduce((total, [, bytes]) => total + bytes, 0);
-  const visible = data?.repositories.filter((repository) => !technology || repository.language === technology) ?? [];
-  return <Shell eyebrow="04 · DATA OBSERVATORY" title="Programming language analytics" intro="Repository language distribution comes from the generated public GitHub dataset. It measures repository bytes, not personal proficiency or private activity.">
-    {error && <div className="callout">Public data could not be loaded. The next scheduled refresh will retain the last valid dataset rather than replacing it with an empty file.</div>}
-    {!data && !error && <div className="callout">Loading verified GitHub repository data…</div>}
-    {data && <><div className="language-distribution">{languageRows.slice(0, 12).map(([name, bytes]) => <button key={name} className={technology === name ? "selected-chip" : ""} onClick={() => setTechnology(technology === name ? null : name)}><strong>{name}</strong><span>{((bytes / totalBytes) * 100).toFixed(1)}% of tracked bytes</span><i style={{ width: `${(bytes / totalBytes) * 100}%` }} /></button>)}</div>
-    <div className="analytics-layout"><div className="constellation"><div className="constellation-core">BRAJESH<br /><small>technology constellation</small></div>{technologies.map(([name, category], index) => <button className={`tech-node tech-${index}`} onClick={() => setTechnology(technology === name ? null : name)} key={name} title={`${name} · ${category}`}>{name}</button>)}</div><div className="analytics-side"><div className="radar"><div className="radar-shape" /><span>FRONTEND</span><span>BACKEND</span><span>AI / ML</span><span>CLOUD</span><span>DEVOPS</span></div><h3>Activity radar</h3><p className="muted">A qualitative map of documented focus areas, not a score or proficiency rating.</p></div></div>
-    <div className="mini-list"><div className="section-heading"><h2>{technology ? `${technology} repositories` : "Repository language explorer"}</h2><span className="muted">{visible.length} public repositories</span></div>{visible.slice(0, 30).map((repository) => <a className="mini-row" href={repository.url} target="_blank" rel="noreferrer" key={repository.name}><span>{repository.name}</span><span className="muted">{repository.language ?? "No primary language"}{repository.description ? ` · ${repository.description}` : ""}</span><b>↗</b></a>)}</div></>}
-  </Shell>;
 }
 
 function Rpg({ go }: { go: (view: View) => void }) {
