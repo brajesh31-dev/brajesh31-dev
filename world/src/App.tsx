@@ -1,5 +1,4 @@
 import { useCallback, useEffect, useState } from "react";
-import { technologies } from "./data";
 import { ElectricHome } from "./ElectricHome";
 import { ElectricWorld } from "./ElectricWorld";
 import { ElectricJourney } from "./ElectricJourney";
@@ -9,10 +8,9 @@ import { ElectricControl } from "./ElectricControl";
 import { ElectricRpg } from "./ElectricRpg";
 import { ElectricMuseum } from "./ElectricMuseum";
 import { ElectricContributions } from "./ElectricContributions";
+import { ElectricKnowledge } from "./ElectricKnowledge";
 import { SiteHeader } from "./SiteHeader";
-import { mainPages, resolveHash, type View, type Theme } from "./navigation";
-
-const views: [View, string][] = mainPages.map(p => [p.id,p.title]);
+import { resolveHash, type View, type Theme } from "./navigation";
 
 function App() {
   const [hash,setHash]=useState(()=>window.location.hash);
@@ -75,24 +73,9 @@ function App() {
       view==="rpg" ? <ElectricRpg paused={paused}/> :
       view==="museum" ? <ElectricMuseum paused={paused} anchor={anchor}/> :
       view==="contributions" ? <ElectricContributions theme={theme} paused={paused} anchor={anchor}/> :
-      <div className={"legacy-body"+(paused?" e-paused":"")}>
-        <main>
-          {view === "knowledge" && <Knowledge />}
-        </main>
-        <footer><span>© Brajesh Kumar · built for curious builders</span><a href="#home">Home ↗</a><button className="outline-button" onClick={()=>window.scrollTo({top:0,behavior:paused?"auto":"smooth"})}>Back to top ↑</button></footer>
-      </div>}
+      <ElectricKnowledge paused={paused} anchor={anchor}/> }
   </div>;
 }
 
-function Shell({ eyebrow, title, intro, children }: { eyebrow: string; title: string; intro: string; children: React.ReactNode }) {
-  return <section className="page-shell"><div className="eyebrow">{eyebrow}</div><h1>{title}</h1><p className="lead">{intro}</p>{children}</section>;
-}
-
-function Knowledge() {
-  const posts = [["MCP Is Dead.", "https://brajesh31.medium.com/mcp-is-dead-e2fd0f3ee38e"], ["Why Your API Shouldn’t Send Emails", "https://brajesh31.medium.com/why-your-api-shouldnt-send-emails-1f9f99de16a9"], ["Why Uber Doesn’t Use Cron Jobs", "https://brajesh31.medium.com/why-uber-doesnt-use-cron-jobs-8df43b100de4"]];
-  return <Shell eyebrow="09 · KNOWLEDGE & COMMUNITY" title="Knowledge library" intro="Recent writing, collaboration paths, and the places where ideas become shared systems. The README Medium automation remains the source of latest posts.">
-    <div className="knowledge-grid"><div><div className="eyebrow">LATEST ARTICLES</div><a className="article-row" href={`${import.meta.env.BASE_URL}flagship-projects/`}><span>↗</span><strong>Flagship project index</strong><b>↗</b></a>{posts.map(([title, url]) => <a className="article-row" href={url} target="_blank" rel="noreferrer" key={title}><span>01</span><strong>{title}</strong><b>↗</b></a>)}</div><div className="collab-card"><div className="eyebrow">COLLABORATION HUB</div><h2>Let’s build useful software.</h2><p>Open to thoughtful collaboration across AI products, full-stack applications, developer tools, infrastructure, automation, and open source.</p><div className="chips"><a href="https://brajesh31.com" target="_blank" rel="noreferrer">Portfolio ↗</a><a href="https://www.linkedin.com/in/brajesh-kumar-9b58651a8" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://www.youtube.com/@lifebetweencommit" target="_blank" rel="noreferrer">YouTube ↗</a><a href="https://x.com/lord_Brajesh" target="_blank" rel="noreferrer">X ↗</a></div></div></div>
-  </Shell>;
-}
 
 export { App };
