@@ -33,8 +33,8 @@ jobs:
       - name: Generate Skyline
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: go run github.com/pinkpixel-dev/skyline@3542b1abda4e0ba444cc896114c2ef9aabe2f17b -theme ice -svg skyline.svg brajesh31-dev
+        run: go run github.com/pinkpixel-dev/skyline@3542b1abda4e0ba444cc896114c2ef9aabe2f17b -theme ice -svg profile-system/generated/contribution-universe/skyline/skyline.svg brajesh31-dev
 
       - name: Publish original Skyline SVG
         shell: bash
-        run: bash scripts/publish-contribution-assets.sh skyline skyline.svg skyline.svg
+        run: bash scripts/publish-profile-files.sh profile-system/generated/contribution-universe/skyline/skyline.svg
