@@ -106,14 +106,14 @@ class CodingActivityTests(unittest.TestCase):
         data=json.loads((SYSTEM/"data/public/coding-activity.json").read_bytes())
         manifest=json.loads((SYSTEM/"ASSET_MANIFEST.json").read_bytes())
         assets=[a for a in manifest["assets"] if a.get("enhancement")=="E08"]
-        self.assertEqual(len(assets),6)
+        self.assertEqual(len(assets),8)
         measured={}
         for asset in assets:
             path=SYSTEM/asset["path"]
             root=validate_svg(path)
             self.assertLess(path.stat().st_size,CONFIG["assetSizeLimit"])
             self.assertIn(b"prefers-reduced-motion",path.read_bytes())
-            self.assertEqual(root.attrib["viewBox"],"0 0 1040 28" if "divider" in asset["path"] else "0 0 520 610")
+            self.assertEqual(root.attrib["viewBox"],"0 0 1040 28" if "divider" in asset["path"] else "0 0 520 220" if "wakatime-profile" in asset["path"] else "0 0 520 610")
             self.assertEqual((int(root.get("width")), int(root.get("height"))),
                              (asset["dimensions"]["width"], asset["dimensions"]["height"]))
             if "commit-clock" in asset["path"]:
@@ -145,7 +145,10 @@ class CodingActivityTests(unittest.TestCase):
         before, section=document.split(readme.START)
         self.assertTrue(before.endswith(readme.AFTER+b"\n\n"))
         section,_=section.split(readme.END)
-        self.assertEqual(section.count(b"<picture>"),4)
+        self.assertEqual(section.count(b"<picture>"),5)
+        self.assertIn(b"wakatime-profile/dark/visual.svg",section)
+        self.assertIn(b"wakatime-profile/light/visual.svg",section)
+        self.assertNotIn(b"github-readme-stats.vercel.app/api/wakatime",section)
         self.assertIn(b"github-insights/productive-time/dark/visual.svg",section)
         self.assertNotIn(b"./assets/productive-time.svg",document)
         for preserve in (readme.CAPTION,readme.WAKA_CHART,readme.RANKER_BADGE,readme.GIF,"WakaTime Statistics"):
