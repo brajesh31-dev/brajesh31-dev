@@ -47,7 +47,8 @@ jobs:
           for game in pacman minesweeper; do
             for suffix in '' -dark; do
               name="$game-contribution-graph$suffix.svg"
-              install -D "dist/$name" "profile-system/generated/contribution-universe/$game/$name"
+              install -D -m 0644 "dist/$name" "profile-system/generated/contribution-universe/$game/$name"
+              sed -i 's/[[:blank:]]\+$//' "profile-system/generated/contribution-universe/$game/$name"
             done
           done
           bash scripts/publish-profile-files.sh profile-system/generated/contribution-universe/pacman/*.svg profile-system/generated/contribution-universe/minesweeper/*.svg
