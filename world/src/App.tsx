@@ -6,6 +6,7 @@ import { ElectricJourney } from "./ElectricJourney";
 import { ElectricProjects } from "./ElectricProjects";
 import { ElectricIntelligence } from "./ElectricIntelligence";
 import { ElectricControl } from "./ElectricControl";
+import { ElectricRpg } from "./ElectricRpg";
 import { SiteHeader } from "./SiteHeader";
 import { mainPages, resolveHash, type View, type Theme } from "./navigation";
 
@@ -81,9 +82,9 @@ function App() {
       view==="projects" ? <ElectricProjects go={go} paused={paused}/> :
       view==="analytics" ? <ElectricIntelligence paused={paused} anchor={anchor}/> :
       view==="control" ? <ElectricControl paused={paused} anchor={anchor}/> :
+      view==="rpg" ? <ElectricRpg paused={paused}/> :
       <div className={"legacy-body"+(paused?" e-paused":"")}>
         <main>
-          {view === "rpg" && <Rpg go={go} />}
           {view === "museum" && <Museum />}
           {view === "contributions" && <Contributions />}
           {view === "knowledge" && <Knowledge />}
@@ -95,14 +96,6 @@ function App() {
 
 function Shell({ eyebrow, title, intro, children }: { eyebrow: string; title: string; intro: string; children: React.ReactNode }) {
   return <section className="page-shell"><div className="eyebrow">{eyebrow}</div><h1>{title}</h1><p className="lead">{intro}</p>{children}</section>;
-}
-
-function Rpg({ go }: { go: (view: View) => void }) {
-  const [selected, setSelected] = useState("Software Engineering");
-  const nodes = ["Software Engineering", "Frontend", "Backend", "AI / ML", "Cloud", "DevOps", "Automation", "Open Source"];
-  return <Shell eyebrow="06 · GAME SYSTEMS" title="RPG developer zone" intro="A playful interface for organizing real technologies and projects. It deliberately avoids fake levels, scores, rankings, or years of experience.">
-    <div className="rpg-layout"><div className="character-stage"><div className="pixel-character">◉<br /><span>▣</span></div><div className="equipment">⌨ terminal　 ◇ APIs　 ◈ containers</div></div><div><div className="skill-tree">{nodes.map((node, index) => <button className={selected === node ? "skill selected" : "skill"} style={{ "--i": index } as React.CSSProperties} onClick={() => setSelected(node)} key={node}><span>{["⌘", "◫", "⇄", "✦", "☁", "⚙", "⚡", "♧"][index]}</span>{node}</button>)}</div><div className="detail-panel compact"><div><div className="eyebrow">SELECTED NODE</div><h3>{selected}</h3><p>{selected === "Open Source" ? "Public collaboration, community programs and shared learning." : `Tools and projects connected to ${selected.toLowerCase()} in the profile.`}</p></div></div></div></div><div className="quest-board"><div className="section-heading"><h2>Quest board</h2><span className="muted">verified activities and clearly marked future exploration</span></div><div className="quest-grid"><div><span className="tag done">COMPLETED / DOCUMENTED</span><p>Build full-stack products · explore AI/ML · contribute to communities · publish technical writing</p></div><div><span className="tag planned">FUTURE LAB</span><p>New experiments and emerging technologies remain plans until they are actually built.</p></div></div></div><button className="primary-button" onClick={() => go("contributions")}>Enter gaming collection ↗</button>
-  </Shell>;
 }
 
 function Museum() {
