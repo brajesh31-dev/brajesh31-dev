@@ -637,6 +637,37 @@ try {
       await page.screenshot({path:resolve(output,name+"-electric-knowledge.png")});
       report.checks.push({name,electricKnowledge:{articles:journalLinks.length,researchModules:7,publicationVolumes:5,proposedDirections:5,originalArtwork:originalArt.size,articleSearch:true,publicationSearch:true,volumeViewer:true,globalSearch:true,motion:true}});
     }
+    // Page 11: contextual entry, original portrait, four mindset principles and persistent navigation.
+    {
+      await page.goto(base+"/brajesh31-dev/#home",{waitUntil:"domcontentloaded"});
+      const header=page.locator("[data-site-header=shared]");
+      await header.evaluate(el=>el.dataset.aboutPersistence="verified");
+      await page.getByRole("link",{name:"More about me",exact:false}).click();
+      const about=page.locator(".electric-about");
+      await about.waitFor({state:"visible"});
+      assert.equal(await header.getAttribute("data-about-persistence"),"verified");
+      assert.deepEqual(await header.locator(".site-nav a").evaluateAll(links=>links.map(a=>a.hash)),views.map(v=>"#"+v));
+      assert.equal(await about.locator(".ab-social a").count(),9);
+      assert.equal(await about.locator(".ab-focus").count(),4);
+      const portrait=about.locator(".ab-portrait img");
+      await portrait.evaluate(img=>img.decode());
+      assert.equal(await portrait.evaluate(img=>img.naturalWidth),759);
+      assert.equal(await portrait.evaluate(img=>img.naturalHeight),1347);
+      for(const [i,title] of ["Curiosity before assumptions.","Purpose before complexity.","Imagination beyond boundaries.","Progress over perfection."].entries()){
+        await about.locator("#ab-principle-"+i).click();
+        assert.equal(await about.locator(".ab-mind-panel h3").innerText(),title);
+      }
+      assert((await about.locator("#ab-education").innerText()).includes("GL Bajaj Group of Institutions, Mathura"));
+      for(const img of await about.locator(".ab-art img").all()){await img.scrollIntoViewIfNeeded();await img.evaluate(el=>el.decode());}
+      await page.goto(base+"/brajesh31-dev/#ab-principle-2",{waitUntil:"domcontentloaded"});
+      await about.locator("#ab-principle-2[aria-pressed=true]").waitFor();
+      await page.goto(base+"/brajesh31-dev/#about",{waitUntil:"domcontentloaded"});
+      await about.waitFor({state:"visible"});
+      await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
+      assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"About Me horizontal overflow");
+      await page.screenshot({path:resolve(output,name+"-electric-about.png")});
+      report.checks.push({name,electricAbout:{originalPortrait:true,principles:4,socialPlatforms:9,sharedHeader:true,contextualEntry:true,sectionDeepLink:true}});
+    }
     // Supplementary pages use the same main route catalog, not extra navbar entries.
     for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
       const response=await page.goto(base+"/brajesh31-dev/"+path,{waitUntil:"domcontentloaded"});
