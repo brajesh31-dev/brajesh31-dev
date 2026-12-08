@@ -1,0 +1,58 @@
+/* Project exhibition, scoped to the Electric page. Shared header and theme remain canonical. */
+.electric-projects .ep-hero{padding-block:38px 30px;background:radial-gradient(ellipse at 90% 0,#4265ff19,transparent 60%)}
+.electric-projects .ep-hero h1{margin:35px 0 24px;font-size:clamp(3.2rem,9vw,9rem)}
+.electric-projects .ep-hero-copy{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:30px}
+.electric-projects .ep-hero-copy p{max-width:650px;line-height:1.7;color:var(--electric-muted);margin:0;font-size:clamp(15px,1.4vw,19px)}
+.electric-projects .ep-feature{border:1px solid var(--electric-line);background:var(--electric-panel)}
+.electric-projects .ep-art{position:relative;display:grid;place-items:center;background:#101827;overflow:hidden;border:1px solid var(--electric-line);aspect-ratio:1.65;min-width:0}
+.electric-projects .ep-art img{width:100%;height:100%;object-fit:contain;position:absolute;inset:0;transition:transform .5s}
+.electric-projects .ep-art:hover img{transform:scale(1.015)}
+.electric-projects .ep-art-label{position:absolute;top:12px;left:12px;padding:7px 10px;background:#0c0d10e8;color:#fff;font:10px Consolas,monospace;pointer-events:none}
+.electric-projects .ep-art-fail{color:#c1d2f8;padding:20px;text-align:center;font-size:13px}
+.electric-projects .ep-feature .ep-art{border:0;aspect-ratio:2;max-height:720px}
+.electric-projects .ep-feature-caption{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:22px;border-top:1px solid var(--electric-line)}
+.electric-projects .ep-feature-caption h3{font-size:clamp(22px,3vw,40px);letter-spacing:-.05em;margin:8px 0}
+.electric-projects .ep-arrows{display:flex;gap:8px;flex-shrink:0}
+.electric-projects .ep-metrics{background:var(--electric-panel);border-block:1px solid var(--electric-line);padding-block:20px}
+.electric-projects .ep-metric-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.electric-projects .ep-metric-grid>div{padding:12px 20px;border-right:1px solid var(--electric-line)}
+.electric-projects .ep-metric-grid>div:first-child{padding-left:0}
+.electric-projects .ep-metric-grid>div:last-child{border:0}
+.electric-projects .ep-metric-grid strong{display:block;font-size:clamp(30px,5vw,70px);letter-spacing:-.07em;line-height:1.1;margin-bottom:8px}
+.electric-projects .ep-metric-grid small{color:var(--electric-muted);font-size:13px}
+.electric-projects .ep-toolbar,.electric-projects .ep-results{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0 20px;flex-wrap:wrap}
+.electric-projects .ep-search{display:flex;align-items:center;gap:10px;border:1px solid var(--electric-line);background:var(--electric-panel);padding:12px;flex:1;min-width:180px}
+.electric-projects .ep-search input{border:0;background:transparent;color:var(--electric-fg);font:inherit;font-size:14px;min-width:0;flex:1}
+.electric-projects .ep-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 24px}
+.electric-projects .ep-card{min-width:0;display:flex;flex-direction:column}
+.electric-projects .ep-art-button{display:block;width:100%;padding:0;border:0;background:transparent;cursor:pointer}
+.electric-projects .ep-card-copy{padding:18px 0;border-bottom:1px solid var(--electric-line);flex:1;display:flex;flex-direction:column}
+.electric-projects .ep-category{font:500 11px/1.5 Consolas,monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--electric-accent)}
+.electric-projects .ep-card h3{font-size:clamp(20px,2.6vw,30px);line-height:1.13;letter-spacing:-.045em;margin:10px 0}
+.electric-projects .ep-card p{font-size:14px;margin-bottom:10px}
+.electric-projects .ep-card .e-tags{margin:10px 0 18px}
+.electric-projects .ep-card-actions{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-top:auto}
+.electric-projects .ep-grid.is-list{grid-template-columns:1fr}
+.electric-projects .ep-grid.is-list .ep-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:start;gap:25px}
+.electric-projects .ep-grid.is-list .ep-card-copy{padding-top:0}
+.electric-projects button.e-textlink{background:none;border:0;border-bottom:1px solid currentColor;padding:0 0 5px;cursor:pointer}
+.electric-projects .ep-toggle[aria-pressed=true]{border-color:var(--electric-accent);color:var(--electric-accent)}
+.electric-projects .ep-pipeline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:24px}
+.electric-projects .ep-pipeline div{border:1px solid var(--electric-line);background:var(--electric-panel);padding:18px}
+.electric-projects .ep-pipeline b{display:block;color:var(--electric-accent);margin-bottom:9px}
+.electric-projects .ep-directory{border-top:1px solid var(--electric-line)}
+.electric-projects .ep-directory-row{display:grid;grid-template-columns:42px minmax(0,1.3fr) minmax(0,1fr) 24px;gap:14px;align-items:center;padding:18px 0;border-bottom:1px solid var(--electric-line)}
+.electric-projects .ep-directory-row small{color:var(--electric-muted);font-size:12px}
+.electric-projects .ep-directory-row:hover strong{color:var(--electric-accent)}
+.electric-projects .ep-related{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.electric-projects .ep-related a{background:var(--electric-panel);border:1px solid var(--electric-line);padding:24px;display:flex;flex-direction:column;gap:20px;min-height:145px}
+.electric-projects .ep-related a:hover{border-color:var(--electric-accent)}
+.electric-projects .ep-related strong{font-size:clamp(16px,2vw,24px);letter-spacing:-.03em}
+.electric-projects .ep-case{width:min(850px,94vw);max-height:85vh;inset:0;margin:auto;top:0}
+.electric-projects .ep-case-head{display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:2;padding:14px 22px;background:var(--electric-panel);border-bottom:1px solid var(--electric-line)}
+.electric-projects .ep-case-body{padding:24px}
+.electric-projects .ep-case-body h2{font-size:clamp(28px,4vw,50px)}
+.electric-projects .ep-case-body p{line-height:1.7;color:var(--electric-muted)}
+.electric-projects .ep-highlights{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0 24px}
+.electric-projects .ep-highlights div{padding:14px;border:1px solid var(--electric-line);font-size:14px}
+@media(max-width:650px){.electric-projects .ep-hero{padding-block:25px}.electric-projects .ep-hero h1{font-size:clamp(3rem,12vw,5rem)}.electric-projects .ep-hero-copy{flex-direction:column;align-items:start;gap:16px}.electric-projects .ep-feature .ep-art{aspect-ratio:1.45}.electric-projects .ep-feature-caption{padding:14px}.electric-projects .ep-metric-grid>div{padding:8px}.electric-projects .ep-metric-grid small{font-size:11px}.electric-projects .ep-grid,.electric-projects .ep-grid.is-list .ep-card{grid-template-columns:1fr;gap:22px}.electric-projects .ep-pipeline{gap:6px}.electric-projects .ep-pipeline div{padding:9px;font-size:12px}.electric-projects .ep-directory-row{grid-template-columns:24px minmax(0,1fr) 16px;gap:8px}.electric-projects .ep-directory-row small{grid-column:2;grid-row:2}.electric-projects .ep-directory-row .e-arrow{grid-column:3;grid-row:1}.electric-projects .ep-related{grid-template-columns:1fr}.electric-projects .ep-related a{min-height:90px;padding:16px;gap:10px}.electric-projects .ep-case-body{padding:16px}.electric-projects .ep-highlights{grid-template-columns:1fr}}
