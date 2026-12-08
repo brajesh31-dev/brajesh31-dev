@@ -47,11 +47,17 @@ export const journeySections = [
   ["ej-future","The Road Ahead"],
   ["ej-next","Continue Exploring"],
 ] as const;
+export const projectSections = [
+  ["ep-top", "Project exhibition"], ["ep-catalog", "Project catalog"],
+  ["ep-spotlight", "Architecture spotlight"], ["ep-directory", "Project directory"],
+  ["ep-open-source", "Open-source engineering"], ["ep-next", "Continue exploring projects"],
+] as const;
 export function resolveHash(hash: string): { view: View; anchor?: string } {
   const id = hash.replace(/^#/, "");
   if (mainPages.some(page => page.id === id)) return { view: id as View };
   if (homeSections.some(section => "e-" + section[0] === id)) return { view: "home", anchor: id };
   if (worldSections.some(section => section[0] === id)) return { view: "world", anchor: id };
   if (journeySections.some(section => section[0] === id) || /^ej-chapter-[0-9]$/.test(id)) return { view: "journey", anchor: id };
+  if (projectSections.some(section => section[0] === id)) return { view: "projects", anchor: id };
   return { view: "home" };
 }
