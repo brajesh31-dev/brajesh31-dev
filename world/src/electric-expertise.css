@@ -1,0 +1,66 @@
+/* Page 13: technology atlas and logo-first inventory. */
+.electric-expertise .te-hero{padding-block:38px 32px;background:radial-gradient(ellipse at 90% 10%,#4265ff22,transparent 65%)}
+.electric-expertise .te-hero h1{font-size:clamp(3rem,8.5vw,9rem);margin:30px 0 22px}
+.electric-expertise .te-intro{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:26px}
+.electric-expertise .te-intro p{max-width:650px;font-size:clamp(15px,1.5vw,20px);color:var(--electric-muted);line-height:1.75;margin:0}
+.electric-expertise .te-atlas{background:#101827;border:1px solid #35425c;color:#e6edff}
+.electric-expertise .te-atlas-bar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px 18px;background:#182237;color:#b4c5e4}
+.electric-expertise .te-map{position:relative;aspect-ratio:1.85;min-height:365px;overflow:hidden}
+.electric-expertise .te-map svg{position:absolute;width:100%;height:100%;inset:0}
+.electric-expertise .te-node{position:absolute;transform:translate(-50%,-50%);min-width:86px;max-width:22%;padding:10px 7px;display:grid;gap:5px;justify-items:center;background:#172641;border:1px solid #5d78b9;color:#dce7ff;cursor:pointer}
+.electric-expertise .te-node strong{font:22px Consolas,monospace;color:#a6bcff}
+.electric-expertise .te-node small{font-size:11px}
+.electric-expertise .te-node[aria-pressed=true],.electric-expertise .te-node:hover{background:#3659ed;color:white;border-color:#c5d4ff}
+.electric-expertise .te-flow{animation:te-flow 15s linear infinite}
+@keyframes te-flow{to{stroke-dashoffset:-100}}
+.electric-expertise .te-metrics{border-block:1px solid var(--electric-line);background:var(--electric-panel)}
+.electric-expertise .te-metric-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.electric-expertise .te-metric-grid>div{padding:24px 18px;border-right:1px solid var(--electric-line)}
+.electric-expertise .te-metric-grid>div:last-child{border:0}
+.electric-expertise .te-metric-grid strong{display:block;font-size:clamp(30px,5vw,68px);letter-spacing:-.065em;line-height:1.1;margin-bottom:8px}
+.electric-expertise .te-metric-grid small{font-size:13px;color:var(--electric-muted)}
+.electric-expertise .te-toolbar{display:flex;gap:10px;align-items:center;margin-top:25px}
+.electric-expertise .te-search{display:flex;gap:12px;align-items:center;flex:1;min-width:0;padding:13px;background:var(--electric-panel);border:1px solid var(--electric-line)}
+.electric-expertise .te-search input{font:inherit;color:inherit;background:none;border:0;min-width:0;flex:1}
+.electric-expertise .te-resultbar{display:flex;justify-content:space-between;gap:10px;margin:20px 0;color:var(--electric-muted);font-size:12px;flex-wrap:wrap}
+.electric-expertise .te-domain{margin-bottom:32px}
+.electric-expertise .te-banner,.electric-expertise .te-art{background:#101827;color:#e6edff;border:1px solid #35425c;display:grid;place-items:center;overflow:hidden;min-height:90px}
+.electric-expertise .te-banner img,.electric-expertise .te-art img{width:100%;display:block;height:auto;object-fit:contain;max-height:650px}
+.electric-expertise .te-fallback{padding:22px;color:#c1d2f8;text-align:center}
+.electric-expertise .te-fallback a{display:block;text-decoration:underline;margin-top:10px}
+.electric-expertise .te-subcat{font-size:clamp(15px,1.6vw,20px);font-weight:650;letter-spacing:-.02em;margin:24px 0 12px}
+.electric-expertise .te-logo-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.electric-expertise .te-technology{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-width:0;min-height:114px;padding:14px 8px;background:var(--electric-panel);border:1px solid var(--electric-line);cursor:pointer}
+.electric-expertise .te-technology:hover{border-color:var(--electric-accent)}
+.electric-expertise .te-technology small{font-size:12px;text-align:center;overflow-wrap:anywhere}
+.electric-expertise .te-logo{position:relative;display:grid;place-items:center;width:45px;height:45px;font:600 14px Consolas,monospace;color:#a6bcff;background:#101827;padding:5px;flex-shrink:0}
+.electric-expertise .te-logo img{position:absolute;inset:5px;width:calc(100% - 10px);height:calc(100% - 10px);object-fit:contain}
+.electric-expertise .te-proof-dot{position:absolute;top:8px;right:8px;width:7px;height:7px;border-radius:50%;background:var(--electric-accent)}
+.electric-expertise .te-list .te-logo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.electric-expertise .te-list .te-technology{flex-direction:row;justify-content:start;min-height:60px;padding:10px}
+.electric-expertise .te-list .te-logo{width:33px;height:33px}
+.electric-expertise .te-list .te-technology small{text-align:left}
+.electric-expertise .te-proof-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:15px;margin-top:24px;align-items:start}
+.electric-expertise .te-proof-tabs{display:flex;flex-direction:column;gap:7px}
+.electric-expertise .te-proof-tabs button{display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left;padding:15px;background:var(--electric-panel);border:1px solid var(--electric-line);cursor:pointer}
+.electric-expertise .te-proof-tabs button[aria-pressed=true]{background:#3659ed;color:#fff;border-color:#3659ed}
+.electric-expertise .te-proof-panel{background:var(--electric-panel);border:1px solid var(--electric-line);padding:26px;min-width:0}
+.electric-expertise .te-proof-panel h3{font-size:clamp(24px,3vw,40px);line-height:1.1;letter-spacing:-.04em;margin:15px 0}
+.electric-expertise .te-art{margin-top:24px}
+.electric-expertise .te-badge{display:block;background:#101827;border:1px solid #8498eb;color:#e6edff;padding:20px;margin-top:15px}
+.electric-expertise .te-badge img{display:block;width:100%;max-width:840px;margin:auto}
+.electric-expertise .te-badge span{display:block;margin-top:12px;font-size:13px}
+.electric-expertise .te-index{border-top:1px solid var(--electric-line);margin-top:24px}
+.electric-expertise .te-index button{display:grid;grid-template-columns:36px minmax(0,1fr) 85px 22px;align-items:center;gap:12px;padding:18px 0;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--electric-line);cursor:pointer}
+.electric-expertise .te-index small{text-align:right;color:var(--electric-muted)}
+.electric-expertise .te-related{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.electric-expertise .te-related a{display:flex;flex-direction:column;justify-content:space-between;gap:15px;min-height:135px;padding:20px;border:1px solid var(--electric-line);background:var(--electric-panel)}
+.electric-expertise .te-related strong{font-size:clamp(17px,2vw,24px);letter-spacing:-.04em}
+.electric-expertise .te-dialog{width:min(520px,calc(100% - 28px));max-height:85vh;overflow:auto;padding:0;background:var(--electric-panel);color:var(--electric-fg);border:1px solid var(--electric-line)}
+.electric-expertise .te-dialog::backdrop{background:#000a}
+.electric-expertise .te-dialog-head{display:flex;justify-content:space-between;align-items:center;padding:15px;border-bottom:1px solid var(--electric-line)}
+.electric-expertise .te-dialog-body{padding:24px}
+.electric-expertise .te-dialog-body h3{font-size:36px;letter-spacing:-.05em;margin:16px 0}
+.electric-expertise .te-evidence-link{display:block;border-bottom:1px solid var(--electric-line);padding:13px 0;color:var(--electric-accent)}
+.electric-expertise [id^=te-]{scroll-margin-top:145px}
+@media(max-width:760px){.electric-expertise .te-intro{flex-direction:column;align-items:start;gap:16px}.electric-expertise .te-map{aspect-ratio:1.4;min-height:345px}.electric-expertise .te-node{min-width:61px;padding:7px 4px}.electric-expertise .te-node strong{font-size:18px}.electric-expertise .te-node small{font-size:10px}.electric-expertise .te-logo-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.electric-expertise .te-technology{min-height:95px;padding:10px 5px}.electric-expertise .te-logo{width:35px;height:35px}.electric-expertise .te-technology small{font-size:10px}.electric-expertise .te-proof-layout{grid-template-columns:1fr}.electric-expertise .te-proof-tabs{display:grid;grid-template-columns:1fr 1fr}.electric-expertise .te-proof-tabs button{font-size:12px;padding:11px}.electric-expertise .te-related{grid-template-columns:1fr}.electric-expertise .te-related a{min-height:100px}.electric-expertise .te-metric-grid>div{padding:17px 8px}.electric-expertise .te-metric-grid small{font-size:11px}.electric-expertise .te-index button{grid-template-columns:24px minmax(0,1fr) 58px 15px;font-size:12px;gap:7px}.electric-expertise .te-index small{font-size:10px}.electric-expertise .te-hero{padding-block:25px}.electric-expertise .te-hero h1{font-size:clamp(2.8rem,11vw,5.5rem)}}
