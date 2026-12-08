@@ -1,0 +1,72 @@
+/* Page 03: Electric Odyssey. All rules are scoped to this page. */
+.electric-journey .ej-accent{color:var(--electric-accent)}
+.electric-journey .ej-kicker{margin-top:36px}
+.electric-journey .ej-hero h1{font-size:clamp(3.4rem,8.8vw,9rem);margin-block:20px 28px}
+.electric-journey .ej-hero-intro{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:25px;margin-bottom:30px}
+.electric-journey .ej-hero-intro p{margin:0;max-width:70ch}
+.electric-journey .ej-expedition{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,.65fr);border:1px solid var(--electric-line);background:var(--electric-panel)}
+.electric-journey .ej-art{display:grid;place-items:center;overflow:hidden;background:#101827;margin:0;border:1px solid var(--electric-line)}
+.electric-journey .ej-art img{display:block;width:100%;height:auto;object-fit:contain}
+.electric-journey .ej-art-engineering-expedition{aspect-ratio:960/820;border:0}
+.electric-journey .ej-art-seven-worlds{max-width:900px;margin:0 auto;aspect-ratio:900/1160}
+.electric-journey .ej-art-coding-mountain{aspect-ratio:900/580;border:0}
+.electric-journey .ej-art-engineering-evolution{aspect-ratio:900/400}
+.electric-journey .ej-art-road-ahead{aspect-ratio:900/310}
+.electric-journey .ej-expedition-panel{display:flex;flex-direction:column;justify-content:center;gap:14px;padding:clamp(16px,3vw,40px);border-left:1px solid var(--electric-line);min-width:0}
+.electric-journey .ej-expedition-panel h3{font-size:clamp(22px,3vw,42px);line-height:1.05;letter-spacing:-.055em;margin:8px 0}
+.electric-journey .ej-expedition-panel p{font-size:13px;margin:0}
+.electric-journey .ej-route-list{display:grid;margin-block:8px}
+.electric-journey .ej-route-list a{display:grid;grid-template-columns:25px minmax(0,1fr) 15px;gap:8px;align-items:center;padding:13px 0;border-top:1px solid var(--electric-line);font-size:13px}
+.electric-journey .ej-route-list a:hover{color:var(--electric-accent)}
+.electric-journey .ej-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid var(--electric-line);margin-top:26px}
+.electric-journey .ej-facts div{padding:20px;border-right:1px solid var(--electric-line)}
+.electric-journey .ej-facts div:last-child{border-right:0}
+.electric-journey .ej-facts strong{display:block;font-size:clamp(30px,5vw,60px);line-height:1.1;letter-spacing:-.07em}
+.electric-journey .ej-facts span{display:block;font-size:13px;color:var(--electric-muted);margin-top:8px}
+.electric-journey .ej-world-select{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);border:1px solid var(--electric-line);background:var(--electric-panel)}
+.electric-journey .ej-world-menu{border-right:1px solid var(--electric-line)}
+.electric-journey .ej-world-menu button{width:100%;display:grid;grid-template-columns:30px minmax(0,1fr) 18px;gap:12px;align-items:center;text-align:left;border:0;border-bottom:1px solid var(--electric-line);background:transparent;padding:17px 18px}
+.electric-journey .ej-world-menu button:last-child{border-bottom:0}
+.electric-journey .ej-world-menu button[aria-pressed=true]{box-shadow:inset 3px 0 var(--electric-blue);background:var(--electric-bg)}
+.electric-journey .ej-world-menu strong{display:block;font-size:clamp(13px,1.5vw,18px)}
+.electric-journey .ej-world-menu small{display:block;color:var(--electric-muted);font-size:12px;margin-top:5px}
+.electric-journey .ej-world-detail{display:flex;flex-direction:column;justify-content:space-between;gap:22px;padding:clamp(20px,4vw,50px)}
+.electric-journey .ej-world-no{font-size:clamp(65px,10vw,138px);font-weight:850;letter-spacing:-.09em;line-height:.9;color:var(--electric-accent);opacity:.28;margin-bottom:22px}
+.electric-journey .ej-world-detail h3{font-size:clamp(26px,4vw,49px);line-height:1.05;letter-spacing:-.055em;margin:15px 0}
+.electric-journey .ej-world-detail .e-textlink{align-self:flex-start}
+.electric-journey .ej-reveal{display:flex;justify-content:space-between;gap:12px;align-items:center;border:1px solid var(--electric-line);background:none;padding:16px;width:100%;text-align:left;font-size:14px;margin-top:16px}
+.electric-journey #ej-seven-art{margin-top:16px}
+.electric-journey .ej-timeline{border-top:1px solid var(--electric-line);margin-top:28px}
+.electric-journey .ej-timeline article{border-bottom:1px solid var(--electric-line);scroll-margin-top:140px}
+.electric-journey .ej-timeline button{display:grid;grid-template-columns:65px minmax(0,1fr) 24px;gap:15px;align-items:center;text-align:left;width:100%;background:none;border:0;padding:21px 0}
+.electric-journey .ej-timeline button strong{font-size:clamp(16px,2vw,24px);letter-spacing:-.03em}
+.electric-journey .ej-timeline button[aria-expanded=true] strong{color:var(--electric-accent)}
+.electric-journey .ej-timeline button span:last-child{font-size:24px}
+.electric-journey .ej-chapter-detail{padding:0 0 14px 80px}
+.electric-journey .ej-chapter-detail[hidden]{display:none}
+.electric-journey .ej-mountain{border:1px solid var(--electric-line);margin-top:25px}
+.electric-journey .ej-checkpoints,.electric-journey .ej-process{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.electric-journey .ej-checkpoints button{background:var(--electric-panel);border:0;border-right:1px solid var(--electric-line);text-align:left;padding:18px 14px;min-width:0}
+.electric-journey .ej-checkpoints button:last-child{border-right:0}
+.electric-journey .ej-checkpoints button[aria-pressed=true]{box-shadow:inset 0 3px var(--electric-blue)}
+.electric-journey .ej-checkpoints strong,.electric-journey .ej-process strong{display:block;font-size:clamp(12px,1.4vw,18px);margin-top:8px;overflow-wrap:anywhere}
+.electric-journey .ej-checkpoint-detail{padding:22px;background:var(--electric-panel);border-top:1px solid var(--electric-line)}
+.electric-journey .ej-checkpoint-detail strong{font-size:20px;display:block;margin-bottom:8px}
+.electric-journey .ej-checkpoint-detail p{margin:0}
+.electric-journey .ej-caption{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:16px;font-size:13px}
+.electric-journey .ej-process{margin-block:20px 25px}
+.electric-journey .ej-process article{padding:19px 13px;border:1px solid var(--electric-line);border-right:0}
+.electric-journey .ej-process article:last-child{border-right:1px solid var(--electric-line)}
+.electric-journey .ej-process small{display:block;font-size:12px;line-height:1.5;margin-top:8px;color:var(--electric-muted)}
+.electric-journey .ej-white{background:white;border-color:white;color:#14244d}
+.electric-journey .ej-destinations,.electric-journey .ej-future{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:25px}
+.electric-journey .ej-destinations a,.electric-journey .ej-future article{min-width:0;background:var(--electric-panel);border:1px solid var(--electric-line);padding:clamp(17px,3vw,32px)}
+.electric-journey .ej-destinations a{display:flex;flex-direction:column;justify-content:space-between;gap:16px;min-height:180px}
+.electric-journey .ej-destinations a:hover{border-color:var(--electric-accent)}
+.electric-journey .ej-destinations strong,.electric-journey .ej-future strong{display:block;font-size:clamp(18px,2.6vw,30px);line-height:1.15;letter-spacing:-.045em}
+.electric-journey .ej-destinations small{font-size:13px;line-height:1.6;color:var(--electric-muted)}
+.electric-journey .ej-future{margin-bottom:24px}
+.electric-journey .ej-future strong{margin:12px 0}
+.electric-journey .ej-future p{font-size:13px;margin:0}
+@media(max-width:900px){.electric-journey .ej-expedition{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr)}.electric-journey .ej-timeline article{scroll-margin-top:84px}}
+@media(max-width:650px){.electric-journey .ej-hero h1{font-size:clamp(3rem,12vw,5.4rem)}.electric-journey .ej-kicker{margin-top:24px}.electric-journey .ej-hero-intro,.electric-journey .ej-expedition,.electric-journey .ej-world-select{grid-template-columns:1fr;gap:16px}.electric-journey .ej-expedition,.electric-journey .ej-world-select{gap:0}.electric-journey .ej-hero-intro .e-button{justify-self:start}.electric-journey .ej-expedition-panel{border-left:0;border-top:1px solid var(--electric-line)}.electric-journey .ej-facts div{padding:12px 8px}.electric-journey .ej-facts span{font-size:10px}.electric-journey .ej-world-menu{border:0;border-bottom:1px solid var(--electric-line)}.electric-journey .ej-world-menu button{padding:13px 10px}.electric-journey .ej-world-detail{padding:19px}.electric-journey .ej-timeline button{grid-template-columns:45px minmax(0,1fr) 20px;gap:8px;padding:17px 0}.electric-journey .ej-chapter-detail{padding-left:53px}.electric-journey .ej-checkpoints button{padding:10px 4px}.electric-journey .ej-checkpoints strong{font-size:10px}.electric-journey .ej-process{grid-template-columns:repeat(2,minmax(0,1fr))}.electric-journey .ej-process article{border:1px solid var(--electric-line);padding:12px}.electric-journey .ej-caption{align-items:start;flex-direction:column}.electric-journey .ej-destinations,.electric-journey .ej-future{grid-template-columns:1fr;gap:10px}.electric-journey .ej-destinations a{min-height:120px}}
