@@ -98,7 +98,10 @@ def render_header(config, presentation, metrics, dashboards):
                 "Achievements & Developer Ecosystem")
     for (group, specs), title in zip(config["statistics"].items(), headings, strict=True):
         sections.append(f"## {title}")
-        columns = 4 if group == "achievements" else 3
+        # The engineering-impact dashboard presents the same four achievement metrics.
+        if group == "achievements":
+            continue
+        columns = 3
         width = "24%" if columns == 4 else "32%"
         cards = [link(component_destination(config, key, metrics[key]),
                       picture(f"statistics-badges/{group}/{key}", "card.svg", metric_description(metrics[key]), width))
