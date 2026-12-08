@@ -40,4 +40,8 @@ jobs:
           test -s profile-3d-contrib/profile-season-animate.svg
           mkdir -p profile-system/generated/contribution-universe/3d-map
           cp profile-3d-contrib/*.svg profile-system/generated/contribution-universe/3d-map/
+          # The upstream action writes a fixed scratch directory; restore tracked legacy copies during migration.
+          if git ls-files -- profile-3d-contrib | grep -q .; then
+            git restore --worktree -- profile-3d-contrib
+          fi
           bash scripts/publish-profile-files.sh profile-system/generated/contribution-universe/3d-map/*.svg
