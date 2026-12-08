@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, supplementaryPages, aboutSections, expertiseSections, engineeringSections, openSourceSections, researchSections, type View, type Theme } from "./navigation";
+import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, supplementaryPages, aboutSections, expertiseSections, engineeringSections, openSourceSections, researchSections, repositorySections, type View, type Theme } from "./navigation";
 import { projects, technologies, journey } from "./data";
 import {repositories as openRepositories,packages as openPackages,releases as openReleases,documentation as openDocumentation,repoAnchor,packageAnchor,releaseAnchor} from "./open-source-data";
 import {scenes as universeScenes,repositories as universeRepositories,repoAnchor as universeRepoAnchor} from "./repository-universe-data";
