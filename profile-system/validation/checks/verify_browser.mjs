@@ -19,6 +19,14 @@ const readme = await readFile(resolve(root, "README.md"), "utf8");
 const pictures = [...readme.matchAll(/<picture\b[\s\S]*?<\/picture>|<img\b[^>]*>/gi)]
   .map(x => x[0]).filter(x => /<img\b[^>]*\bsrc=["']\.\//i.test(x));
 assert(pictures.length > 0, "No local README images discovered");
+const companion = readme.split("\n").find(line => line.includes('alt="Original Octocat Activity GIF"'));
+assert(companion && companion.includes("activity-field-guide/dark/visual.svg") &&
+       companion.includes("activity-field-guide/light/visual.svg"), "Missing paired Octocat row");
+// Offline layout fixture preserves exact row markup and substitutes only the remote GIF.
+// The hosted check below separately attempts the actual original image.
+const squareFixture = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520"><rect width="520" height="520" fill="#f6f8fa"/><text x="260" y="260" text-anchor="middle" font-size="24">Original GIF fixture</text></svg>';
+const localPair = companion.replace(/(<img\b[^>]*\bsrc=")https:[^"]+(" alt="Original Octocat Activity GIF")/, "$1/__octocat_fixture.svg$2");
+const pairPreview = '<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{margin:0;padding:12px;background:Canvas;color:CanvasText;color-scheme:light dark}main{max-width:896px;margin:auto}img{max-width:100%;height:auto;vertical-align:middle}</style></head><body><main>'+localPair+'</main></body></html>';
 const preview = '<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1">' +
   '<style>body{margin:0;padding:12px;background:Canvas;color:CanvasText;color-scheme:light dark}main{max-width:896px;margin:auto}img{max-width:100%;height:auto}picture{display:block;margin:8px auto}section{max-width:100%}</style></head><body><main>' +
   pictures.map(x => '<section>' + x + '</section>').join("") + '</main></body></html>';
@@ -28,6 +36,8 @@ const types = { ".html":"text/html; charset=utf-8", ".svg":"image/svg+xml", ".gi
 const server = createServer(async (req,res) => {
   try {
     const pathname = decodeURIComponent(new URL(req.url,"http://127.0.0.1").pathname);
+    if(pathname === "/__octocat_fixture.svg"){res.writeHead(200,{"content-type":"image/svg+xml"});res.end(squareFixture);return;}
+    if(pathname === "/__octocat_pair"){res.writeHead(200,{"content-type":"text/html; charset=utf-8"});res.end(pairPreview);return;}
     if(pathname === "/__readme_preview") {
       res.writeHead(200,{"content-type":"text/html; charset=utf-8"});res.end(preview);return;
     }
@@ -71,6 +81,19 @@ try {
     report.checks.push({name,localReadmeImages:images});
     if(images.broken.length||images.overflow.length||images.wrongTheme.length)report.errors.push(name+": local README image rendering findings");
     await page.screenshot({path:resolve(output,name+"-readme.png")});
+    await page.goto(base+"/__octocat_pair",{waitUntil:"load"});
+    const paired = await page.evaluate(async()=>{
+      const images=[...document.images];
+      await Promise.all(images.map(img=>img.decode()));
+      const [a,b]=images.map(img=>img.getBoundingClientRect());
+      return {count:images.length,sideBySide:b.left>=a.right-1 && Math.abs(a.top-b.top)<3,
+              widthDifference:Math.abs(a.width-b.width),heightDifference:Math.abs(a.height-b.height),
+              overflow:document.documentElement.scrollWidth>innerWidth+1};
+    });
+    report.checks.push({name,octocatCompanion:paired});
+    assert(paired.count===2&&paired.sideBySide&&!paired.overflow&&paired.widthDifference<3&&paired.heightDifference<3,
+           "Unbalanced Octocat row: "+JSON.stringify(paired));
+    await page.screenshot({path:resolve(output,name+"-octocat-pair.png")});
     await page.goto(base+"/brajesh31-dev/#home",{waitUntil:"domcontentloaded"});
     for(const view of views) {
       await page.evaluate(view=>location.hash=view,view);
@@ -96,6 +119,29 @@ try {
     await page.screenshot({path:resolve(output,name+"-website.png")});
     await context.close();
   }
+  // Public GitHub rendering is a distinct availability check, with no authentication.
+  const hosted=await browser.newContext({viewport:{width:1440,height:900},colorScheme:"dark"});
+  const publicPage=await hosted.newPage();
+  try {
+    const response=await publicPage.goto("https://github.com/brajesh31-dev",{waitUntil:"domcontentloaded",timeout:30000});
+    const original=publicPage.locator('img[alt="Original Octocat Activity GIF"]').first();
+    const guide=publicPage.locator('img[alt^="Reading Activity Signals"]').first();
+    await original.waitFor({state:"visible",timeout:15000});
+    await guide.waitFor({state:"visible",timeout:15000});
+    await original.scrollIntoViewIfNeeded();
+    const layout=await publicPage.evaluate(async()=>{
+      const a=document.querySelector('img[alt="Original Octocat Activity GIF"]');
+      const b=document.querySelector('img[alt^="Reading Activity Signals"]');
+      await Promise.all([a,b].map(x=>Promise.race([x.decode().catch(()=>{}),new Promise(r=>setTimeout(r,12000))])));
+      const x=a.getBoundingClientRect(),y=b.getBoundingClientRect();
+      return {loaded:!!(a.naturalWidth&&b.naturalWidth),sideBySide:y.left>=x.right-2&&Math.abs(x.top-y.top)<12,
+              widthDifference:Math.abs(x.width-y.width)};
+    });
+    report.hostedReadme={http:response?.status(),...layout};
+    if(!layout.loaded||!layout.sideBySide)report.observations.push("Hosted Octocat row requires review");
+    await publicPage.screenshot({path:resolve(output,"hosted-readme-octocat.png")});
+  } catch(error){report.hostedReadme={status:"unverified",detail:String(error).slice(0,240)};}
+  await hosted.close();
 } catch(error){report.errors.push(error.stack||String(error));}
 finally{
   if(browser)await browser.close();
