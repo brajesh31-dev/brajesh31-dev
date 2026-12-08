@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="145" viewBox="0 0 380 145" role="img" aria-labelledby="title description">
   <title id="title">Total stars</title>
   <desc id="description">Total stars: 0. Owned public non-forks.</desc>
-  <metadata>{"displayValue":"0","evidenceUrl":"https://api.github.com/users/brajesh31-dev","label":"Total stars","lastAttemptedAt":"2026-12-08T12:18:59+00:00","lastSuccessfulAt":"2026-12-08T12:18:59+00:00","measurementPeriod":null,"metricId":"total-stars","scope":"Owned public non-forks","source":"GitHub REST","status":"current","unit":"count","value":0,"verificationStatus":"verified"}</metadata>
+  <metadata>{"displayValue":"0","evidenceUrl":"https://api.github.com/users/brajesh31-dev","label":"Total stars","lastAttemptedAt":"2026-12-08T12:21:24+00:00","lastSuccessfulAt":"2026-12-08T12:21:24+00:00","measurementPeriod":null,"metricId":"total-stars","scope":"Owned public non-forks","source":"GitHub REST","status":"current","unit":"count","value":0,"verificationStatus":"verified"}</metadata>
   <rect x="0.5" y="0.5" width="379" height="144" rx="8" fill="#161B22" stroke="#30363D" />
   <path d="M9 143H371" fill="none" stroke="#E3B341" stroke-width="3" />
   <g transform="translate(20 20) scale(1)">
