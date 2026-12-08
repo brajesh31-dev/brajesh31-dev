@@ -228,7 +228,7 @@
       "format": "svg",
       "dimensions": {
         "width": 1040,
-        "height": 649
+        "height": 628
       },
       "animation": [
         "CSS"
@@ -431,7 +431,7 @@
       "format": "svg",
       "dimensions": {
         "width": 1040,
-        "height": 649
+        "height": 628
       },
       "animation": [
         "CSS"
@@ -6796,7 +6796,7 @@
       ],
       "dimensions": {
         "width": 1040,
-        "height": 545
+        "height": 924
       },
       "animation": [
         "CSS"
@@ -6992,7 +6992,7 @@
       ],
       "dimensions": {
         "width": 1040,
-        "height": 545
+        "height": 924
       },
       "animation": [
         "CSS"
