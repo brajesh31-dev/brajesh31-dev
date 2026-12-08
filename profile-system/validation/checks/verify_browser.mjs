@@ -838,6 +838,64 @@ try {
       await page.screenshot({path:resolve(output,name+"-electric-open-source.png")});
       report.checks.push({name,electricOpenSource:{repositories:repos.length,releases:releaseData.length,packages:packages.length,canonicalData:true,downloadWindows:true,filters:true,sharedHeader:true,originalArtwork:6}});
     }
+    // Page 16: locally bundled research illustrations, shared domain state and module inspector.
+    {
+      await page.goto(base+"/brajesh31-dev/#research-observatory",{waitUntil:"domcontentloaded"});
+      const observatory=page.locator(".electric-research");
+      await observatory.waitFor({state:"visible"});
+      assert.deepEqual(await page.locator(".site-nav a").evaluateAll(links=>links.map(a=>a.hash)),views.map(v=>"#"+v));
+      assert.equal(await observatory.locator(".ar-module").count(),7);
+      assert.equal(await observatory.locator(".ar-frontiers article").count(),5);
+      assert.equal(await observatory.locator(".ar-specs article").count(),2);
+      const artSet=new Set();
+      for(const label of ["Foundation models","Speech intelligence","Efficient AI","Research frontier"]){
+        await observatory.getByRole("group",{name:"Research domains",exact:true}).getByRole("button",{name:label,exact:true}).click();
+        assert.equal(await observatory.locator(".ar-labside h3").innerText(),label);
+        const figure=observatory.locator(".ar-architecture-stage .ar-art");
+        artSet.add(await figure.getAttribute("data-art"));
+        assert.equal(await observatory.getByRole("group",{name:"Research architecture gallery",exact:true}).getByRole("button",{name:label,exact:true}).getAttribute("aria-pressed"),"true");
+        assert(await figure.locator("img").evaluate(async img=>{img.loading="eager";await img.decode();return img.naturalWidth>0}));
+      }
+      for(const figure of await observatory.locator(".ar-art").all()){
+        artSet.add(await figure.getAttribute("data-art"));
+        assert(await figure.locator("img").evaluate(async img=>{img.loading="eager";await img.decode();return img.naturalWidth>0}));
+      }
+      assert.equal(artSet.size,5);
+      await observatory.getByRole("group",{name:"Filter research modules"}).getByRole("button",{name:"Speech intelligence",exact:true}).click();
+      assert.equal(await observatory.locator(".ar-module").count(),2);
+      await observatory.getByRole("button",{name:"Reset",exact:true}).click();
+      await observatory.getByRole("textbox",{name:"Search research modules"}).fill("Whisper");
+      assert.equal(await observatory.locator(".ar-module").count(),1);
+      await observatory.getByRole("button",{name:"Inspect Whisper",exact:true}).click();
+      const moduleDialog=observatory.locator(".ar-dialog");
+      await moduleDialog.waitFor({state:"visible"});
+      assert.equal(await moduleDialog.locator("h3").innerText(),"Whisper");
+      await moduleDialog.getByRole("button",{name:"Close research module"}).click();
+      await moduleDialog.waitFor({state:"hidden"});
+      await observatory.getByRole("button",{name:"Reset",exact:true}).click();
+      await observatory.getByRole("group",{name:"Research methods",exact:true}).getByRole("button",{name:"Speech recognition",exact:true}).click();
+      assert.equal(await observatory.locator(".ar-process strong").last().innerText(),"Transcript");
+      const img=observatory.locator(".ar-architecture-stage img");
+      const before=await img.getAttribute("src");
+      await page.locator(".site-header button[aria-pressed]").click();
+      assert.notEqual(await img.getAttribute("src"),before);
+      await img.evaluate(el=>el.decode());
+      await page.locator(".site-header button[aria-pressed]").click();
+      await page.getByRole("button",{name:"Search and command palette"}).click();
+      const researchSearch=page.getByRole("dialog",{name:"Search Developer Universe"});
+      await researchSearch.getByRole("textbox",{name:"Search sections, projects and technologies"}).fill("Speculative decoding");
+      await researchSearch.locator('a[href="#ar-module-6"]').click();
+      await moduleDialog.waitFor({state:"visible"});
+      assert.equal(await moduleDialog.locator("h3").innerText(),"Speculative decoding");
+      await moduleDialog.getByRole("button",{name:"Close research module"}).click();
+      await page.goto(base+"/brajesh31-dev/#research-observatory",{waitUntil:"domcontentloaded"});
+      await observatory.waitFor({state:"visible"});
+      await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
+      assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"Research observatory horizontal overflow");
+      assert(await observatory.locator("h1").evaluate(el=>el.scrollWidth<=el.clientWidth+2),"Research heading overflow");
+      await page.screenshot({path:resolve(output,name+"-electric-research.png")});
+      report.checks.push({name,electricResearch:{researchModules:7,frontiers:5,originalArtwork:5,domainExplorer:true,filters:true,moduleInspector:true,methods:true,globalSearch:true,motion:true,sharedHeader:true}});
+    }
     // Supplementary pages use the same main route catalog, not extra navbar entries.
     for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
       const response=await page.goto(base+"/brajesh31-dev/"+path,{waitUntil:"domcontentloaded"});
