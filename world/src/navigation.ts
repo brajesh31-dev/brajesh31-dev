@@ -79,6 +79,16 @@ export const museumSections = [
   ["am-experiences","Participation experiences"], ["am-impact","Engineering milestones"],
   ["am-sources","Museum archive and transparency"], ["am-explore","Continue exploring achievements"],
 ] as const;
+export const contributionSections = [
+  ["cu-top","Contribution observatory"],["cu-calendar","Activity calendar"],["cu-pulse","Contribution pulse"],
+  ["cu-landscapes","Contribution landscapes"],["cu-nature","Living contribution worlds"],["cu-arcade","Contribution arcade"],
+  ["cu-directory","Visual exhibition index"],["cu-data","Contribution data and transparency"],["cu-next","Continue exploring contributions"],
+] as const;
+export const contributionExhibits = [
+  ["map","3D Contribution Map"],["city","Contribution City"],["skyline","Contribution Skyline"],["mosaic","Contribution Mosaic"],
+  ["garden","Contribution Garden"],["fireflies","Contribution Fireflies"],["river","Contribution River"],["lighthouse","Contribution Lighthouse"],["koi","Contribution Koi Pond"],
+  ["snake","Contribution Snake"],["pacman","Contribution Pacman"],["space-shooter","Contribution Space Shooter"],["breakout","GitHub Breakout"],["minesweeper","Contribution Minesweeper"],
+] as const;
 export function resolveHash(hash: string): { view: View; anchor?: string } {
   const id = hash.replace(/^#/, "");
   if (mainPages.some(page => page.id === id)) return { view: id as View };
@@ -90,5 +100,6 @@ export function resolveHash(hash: string): { view: View; anchor?: string } {
   if (intelligenceSections.some(section => section[0] === id)) return { view: "analytics", anchor: id };
   if (rpgSections.some(section => section[0] === id)) return { view: "rpg", anchor: id };
   if (museumSections.some(section => section[0] === id) || /^am-(badge|event)-[0-9]+$/.test(id)) return { view: "museum", anchor: id };
+  if (contributionSections.some(section => section[0] === id) || contributionExhibits.some(exhibit => "cu-exhibit-"+exhibit[0] === id)) return { view: "contributions", anchor: id };
   return { view: "home" };
 }
