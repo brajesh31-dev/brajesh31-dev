@@ -67,6 +67,13 @@ export const intelligenceSections = [
   ["ei-health","Engineering health and operations"], ["ei-packages","Package and release intelligence"],
   ["ei-impact","Developer impact"], ["ei-sources","Data and transparency"], ["ei-next","Continue exploring intelligence"],
 ] as const;
+export const intelligenceSections = [
+  ["ei-top","Developer Intelligence overview"], ["ei-languages","Programming language analytics"],
+  ["ei-repos","Repository intelligence"], ["ei-visuals","Language visual laboratory"],
+  ["ei-activity","GitHub activity observatory"], ["ei-coding","Coding activity and productivity"],
+  ["ei-health","Engineering health and operations"], ["ei-packages","Package and release intelligence"],
+  ["ei-impact","Developer impact"], ["ei-sources","Data and transparency"], ["ei-next","Continue exploring intelligence"],
+] as const;
 export function resolveHash(hash: string): { view: View; anchor?: string } {
   const id = hash.replace(/^#/, "");
   if (mainPages.some(page => page.id === id)) return { view: id as View };
@@ -75,5 +82,6 @@ export function resolveHash(hash: string): { view: View; anchor?: string } {
   if (journeySections.some(section => section[0] === id) || /^ej-chapter-[0-9]$/.test(id)) return { view: "journey", anchor: id };
   if (projectSections.some(section => section[0] === id)) return { view: "projects", anchor: id };
   if (controlSections.some(section => section[0] === id)) return { view: "control", anchor: id };
+  if (intelligenceSections.some(section => section[0] === id)) return { view: "analytics", anchor: id };
   return { view: "home" };
 }
