@@ -1,17 +1,21 @@
 import { useEffect, useRef, useState } from "react";
-import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, supplementaryPages, aboutSections, expertiseSections, type View, type Theme } from "./navigation";
+import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, supplementaryPages, aboutSections, expertiseSections, engineeringSections, type View, type Theme } from "./navigation";
 import { projects, technologies, journey } from "./data";
 import technologyInventory from "./technical-expertise.json";
 import badgeInventory from "../../profile-system/data/public/achievement-milestones.json";
 import achievementRecords from "../../profile-system/data/public/achievements.json";
 import { journalArticles, researchModules, publications } from "./knowledge-data";
+import { evidence, engineeringDocuments, engineeringDocs } from "./engineering-data";
 import "./site-navigation.css";
 
 type SearchItem = { title: string; href: string; keywords: string; group: string };
 const base = import.meta.env.BASE_URL;
 const catalog: SearchItem[] = [
   ...mainPages.map(p => ({ title: p.title, href: "#" + p.id, keywords: p.label, group: "Main pages" })),
-  ...supplementaryPages.map(p=>({title:p.title,href:"#"+p.id,keywords:"Brajesh Kumar biography profile personal identity",group:"Supplementary pages"})),
+  ...supplementaryPages.map(p=>({title:p.title,href:"#"+p.id,keywords:p.id==="engineering-practice"?"engineering studio design ship secure innovate decision architecture proof of work":p.title,group:"Supplementary pages"})),
+  ...engineeringSections.map(([id,title])=>({title,href:"#"+id,keywords:"engineering studio practice architecture delivery security innovation decisions",group:"Engineering Studio sections"})),
+  ...evidence.map(([title,,group,description,href])=>({title:"Engineering evidence: "+title,href,keywords:group+" "+description,group:"Engineering evidence"})),
+  ...engineeringDocuments.map(([title,description,file])=>({title,href:engineeringDocs+file,keywords:description,group:"Engineering documents"})),
   ...aboutSections.map(([id,title])=>({title,href:"#"+id,keywords:"About Me personal profile",group:"About Me sections"})),
   ...["Explore","Engineer","Create","Evolve"].map((title,i)=>({title:"Mindset: "+title,href:"#ab-principle-"+i,keywords:"engineering philosophy",group:"Engineering mindset"})),
   ...expertiseSections.map(([id,title])=>({title,href:"#"+id,keywords:"technology skills expertise engineering stack",group:"Technical Expertise sections"})),
