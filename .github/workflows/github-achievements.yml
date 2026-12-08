@@ -24,6 +24,11 @@ jobs:
       METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
 
     steps:
+      - name: Check out profile repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: main
+
       - name: Explain missing Metrics token
         if: ${{ env.METRICS_TOKEN == '' }}
         run: |
@@ -33,7 +38,7 @@ jobs:
       # Pin the upstream Projects V2 fix until it is included in a release.
       - name: Checkout fixed Metrics source
         if: ${{ env.METRICS_TOKEN != '' }}
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           repository: lowlighter/metrics
           ref: 1e49d0b8b932624dd7762147e35ccc137eda09f1
@@ -58,8 +63,7 @@ jobs:
           filename: metrics/metrics-achievements.svg
           token: ${{ secrets.METRICS_TOKEN }}
           committer_token: ${{ secrets.GITHUB_TOKEN }}
-          committer_branch: main
-          committer_message: 'chore: update GitHub achievements card [Skip GitHub Action]'
+          output_action: none
           user: brajesh31-dev
           template: classic
           base: ""
@@ -71,3 +75,8 @@ jobs:
           config_octicon: yes
           config_twemoji: yes
           plugins_errors_fatal: yes
+
+      - name: Publish validated achievement output
+        run: |
+          install -D /metrics_renders/metrics/metrics-achievements.svg metrics/metrics-achievements.svg
+          bash scripts/publish-profile-files.sh metrics/metrics-achievements.svg
