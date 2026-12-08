@@ -2,8 +2,8 @@
   "releases": {
     "source": "GitHub public releases",
     "status": "current",
-    "lastAttemptedAt": "2026-12-08T11:21:43+00:00",
-    "lastSuccessfulAt": "2026-12-08T11:21:43+00:00",
+    "lastAttemptedAt": "2026-12-08T11:22:50+00:00",
+    "lastSuccessfulAt": "2026-12-08T11:22:50+00:00",
     "errorCategory": null,
     "data": [
       {
@@ -59,10 +59,28 @@
   "workflows": {
     "source": "GitHub public workflow results",
     "status": "current",
-    "lastAttemptedAt": "2026-12-08T11:21:43+00:00",
-    "lastSuccessfulAt": "2026-12-08T11:21:43+00:00",
+    "lastAttemptedAt": "2026-12-08T11:22:50+00:00",
+    "lastSuccessfulAt": "2026-12-08T11:22:50+00:00",
     "errorCategory": null,
     "data": [
+      {
+        "name": "Deploy Developer Universe",
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48049112658",
+        "conclusion": "skipped",
+        "updatedAt": "2026-12-08T11:22:28Z"
+      },
+      {
+        "name": "Update profile header",
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48049091928",
+        "conclusion": "cancelled",
+        "updatedAt": "2026-12-08T11:22:22Z"
+      },
+      {
+        "name": "Deploy Developer Universe",
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48049079739",
+        "conclusion": "cancelled",
+        "updatedAt": "2026-12-08T11:22:27Z"
+      },
       {
         "name": "Deploy Developer Universe",
         "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48048952322",
@@ -74,24 +92,6 @@
         "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48048873765",
         "conclusion": "success",
         "updatedAt": "2026-12-08T11:21:23Z"
-      },
-      {
-        "name": "GitHub-Profile-3D-Contrib",
-        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48048866545",
-        "conclusion": "success",
-        "updatedAt": "2026-12-08T11:21:11Z"
-      },
-      {
-        "name": "Engineering Journal — Medium Refresh",
-        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48048802571",
-        "conclusion": "success",
-        "updatedAt": "2026-12-08T11:20:58Z"
-      },
-      {
-        "name": "Deploy Developer Universe",
-        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48048776003",
-        "conclusion": "success",
-        "updatedAt": "2026-12-08T11:20:51Z"
       }
     ]
   }
