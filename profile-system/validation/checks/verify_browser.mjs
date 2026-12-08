@@ -781,6 +781,63 @@ try {
       await page.screenshot({path:resolve(output,name+"-electric-engineering.png")});
       report.checks.push({name,electricEngineering:{originalArtwork:13,disciplines:5,evidenceCategories:8,securityPrinciples:8,decisionCriteria:8,interactiveStages:true,filters:true,globalSearch:true,sharedHeader:true,motion:true}});
     }
+    // Page 14: canonical data, package reporting windows, repository and release filters.
+    {
+      const headerData=JSON.parse(await readFile(resolve(root,"profile-system/data/analytics/status/header-snapshot.json"),"utf8")).sources;
+      const inventory=JSON.parse(await readFile(resolve(root,"profile-system/data/public/project-universe.json"),"utf8"));
+      const repos=inventory.repositories.filter(r=>r.visibility==="public"&&!r.archived&&!r.disabled&&!r.fork);
+      const releaseData=JSON.parse(await readFile(resolve(root,"profile-system/data/analytics/status/engineering-snapshot.json"),"utf8")).releases.data??[];
+      await page.goto(base+"/brajesh31-dev/#home",{waitUntil:"domcontentloaded"});
+      const header=page.locator("[data-site-header=shared]");
+      await header.evaluate(el=>el.dataset.openSourcePersistence="verified");
+      await page.getByRole("link",{name:/Explore open-source ecosystem/}).click();
+      const os=page.locator(".electric-open-source");
+      await os.waitFor({state:"visible"});
+      assert.equal(await header.getAttribute("data-open-source-persistence"),"verified");
+      assert.deepEqual(await header.locator(".site-nav a").evaluateAll(links=>links.map(a=>a.hash)),views.map(v=>"#"+v));
+      assert.equal(await os.locator(".os-repo").count(),repos.length);
+      assert.equal(await os.locator(".os-release").count(),releaseData.length);
+      const packages=headerData.registry.data?.packages??[];
+      if(packages.length)assert.equal(await os.locator(".os-code code").innerText(),"npm install "+packages[0].name);
+      if(headerData.downloads.data){
+        for(const days of [7,90,30]){
+          await os.getByRole("button",{name:days+" days",exact:true}).click();
+          assert.equal(await os.locator(".os-download-number").innerText(),headerData.downloads.data.totals[String(days)].toLocaleString("en-US"));
+          assert.equal(await os.locator(".os-chart button").count(),headerData.downloads.data.daily.slice(-days).length);
+        }
+        await os.locator(".os-chart button").last().click();
+        assert.equal(await os.locator(".os-chart button").last().getAttribute("aria-pressed"),"true");
+      }
+      if(repos.length){
+        const repo=repos[0];
+        await os.getByRole("textbox",{name:"Search public repositories"}).fill(repo.name);
+        assert(await os.locator(".os-repo").filter({has:page.getByRole("heading",{name:repo.name,exact:true})}).count());
+        await os.getByRole("button",{name:"Clear filters",exact:true}).click();
+        const lang=repo.language||"Unclassified";
+        await os.locator("#os-repos").getByRole("button",{name:lang,exact:true}).click();
+        assert.equal(await os.locator(".os-repo").count(),repos.filter(r=>(r.language||"Unclassified")===lang).length);
+        await os.getByRole("button",{name:"Clear filters",exact:true}).click();
+        await os.getByRole("button",{name:"Toggle repository list layout"}).click();
+        assert.equal(await os.locator(".os-repo-grid.os-list").count(),1);
+      }
+      for(const [label,predicate] of [["Prerelease",r=>r.prerelease],["Stable",r=>!r.prerelease],["All releases",()=>true]]){
+        await os.getByRole("button",{name:label,exact:true}).click();
+        assert.equal(await os.locator(".os-release").count(),releaseData.filter(predicate).length);
+      }
+      assert.equal(await os.locator(".os-art img").count(),6);
+      for(const img of await os.locator(".os-art img").all()){await img.scrollIntoViewIfNeeded();await img.evaluate(el=>el.decode());}
+      if(repos.length){
+        const id="os-repo-"+repos[0].name.toLowerCase();
+        await page.goto(base+"/brajesh31-dev/#"+id,{waitUntil:"domcontentloaded"});
+        await os.locator("#"+id).waitFor({state:"visible"});
+      }
+      await page.goto(base+"/brajesh31-dev/#open-source",{waitUntil:"domcontentloaded"});
+      await os.waitFor({state:"visible"});
+      await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
+      assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"Open-source ecosystem horizontal overflow");
+      await page.screenshot({path:resolve(output,name+"-electric-open-source.png")});
+      report.checks.push({name,electricOpenSource:{repositories:repos.length,releases:releaseData.length,packages:packages.length,canonicalData:true,downloadWindows:true,filters:true,sharedHeader:true,originalArtwork:6}});
+    }
     // Supplementary pages use the same main route catalog, not extra navbar entries.
     for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
       const response=await page.goto(base+"/brajesh31-dev/"+path,{waitUntil:"domcontentloaded"});
