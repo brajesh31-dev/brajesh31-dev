@@ -30,11 +30,11 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            output/github-contribution-grid-snake.svg
-            output/github-contribution-grid-snake-dark.svg?palette=github-dark
+            profile-system/generated/contribution-universe/snake/github-contribution-grid-snake.svg
+            profile-system/generated/contribution-universe/snake/github-contribution-grid-snake-dark.svg?palette=github-dark
 
       - name: Publish original snake SVGs
         shell: bash
         run: |
           set -euo pipefail
-          bash scripts/publish-profile-files.sh output/github-contribution-grid-snake.svg output/github-contribution-grid-snake-dark.svg
+          bash scripts/publish-profile-files.sh profile-system/generated/contribution-universe/snake/github-contribution-grid-snake.svg profile-system/generated/contribution-universe/snake/github-contribution-grid-snake-dark.svg
