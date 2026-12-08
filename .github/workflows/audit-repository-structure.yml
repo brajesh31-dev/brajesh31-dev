@@ -9,6 +9,10 @@ on:
       - 'profile-system/validation/checks/audit_asset_paths.py'
       - 'profile-system/config/output-ownership.json'
       - 'scripts/publish-profile-files.sh'
+      - 'profile-system/validation/checks/verify_final_profile.py'
+      - 'profile-system/validation/tests/publishing/**'
+      - '.github/workflows/*.yml'
+      - 'world/package-lock.json'
 
 permissions:
   contents: read
@@ -25,8 +29,12 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
-          ref: main
+          ref: ${{ github.sha }}
           fetch-depth: 0
           persist-credentials: false
       - name: Verify canonical outputs and absence of retired files
         run: python3 -B profile-system/validation/checks/audit_asset_paths.py
+      - name: Verify shared publisher in local Git fixtures
+        run: python3 -B -m unittest discover -s profile-system/validation/tests/publishing -v
+      - name: Audit manifest sources, SVGs and direct action pins
+        run: python3 -B profile-system/validation/checks/verify_final_profile.py
