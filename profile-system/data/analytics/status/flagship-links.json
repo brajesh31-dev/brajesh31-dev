@@ -3,7 +3,7 @@
     "website": {
       "url": "https://bharatxr.co/",
       "valid": true,
-      "status": "verified"
+      "status": "cached"
     }
   },
   "agrotech-ai": {
@@ -38,7 +38,7 @@
     "website": {
       "url": "https://arexa.co/",
       "valid": true,
-      "status": "verified"
+      "status": "cached"
     }
   },
   "bharatxr-ambassador-portal": {
