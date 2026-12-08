@@ -724,6 +724,63 @@ try {
       await page.screenshot({path:resolve(output,name+"-electric-expertise.png")});
       report.checks.push({name,electricExpertise:{technologies:247,domains:8,subcategories:26,originalInventory:true,projectEvidence:true,filters:true,inspector:true,sharedHeader:true}});
     }
+    // Page 12: engineering studio with locally bundled originals and contextual navigation.
+    {
+      await page.goto(base+"/brajesh31-dev/#home",{waitUntil:"domcontentloaded"});
+      const persistentHeader=page.locator("[data-site-header=shared]");
+      await persistentHeader.evaluate(el=>el.dataset.engineeringPersistence="verified");
+      await page.getByRole("link",{name:"Explore Engineering in Practice",exact:false}).click();
+      const studio=page.locator(".electric-engineering");
+      await studio.waitFor({state:"visible"});
+      assert.equal(await persistentHeader.getAttribute("data-engineering-persistence"),"verified");
+      assert.deepEqual(await persistentHeader.locator(".site-nav a").evaluateAll(links=>links.map(a=>a.hash)),views.map(v=>"#"+v));
+      assert.equal(await studio.locator(".epr-stage-buttons button").count(),5);
+      assert.equal(await studio.locator(".epr-security-grid button").count(),8);
+      assert.equal(await studio.locator(".epr-decision-list button").count(),8);
+      assert.equal(await studio.locator(".epr-pipeline button").count(),3);
+      assert.equal(await studio.locator(".epr-innovation-steps>div").count(),8);
+      assert.equal(await studio.locator(".epr-evidence-card").count(),8);
+      const originals=await studio.locator(".epr-art").evaluateAll(async figures=>Promise.all(figures.map(async figure=>{
+        const img=figure.querySelector("img");if(!img)throw Error("Missing original: "+figure.dataset.art);img.loading="eager";await img.decode();
+        return {path:figure.dataset.art,width:img.naturalWidth,src:img.currentSrc};
+      })));
+      assert.equal(new Set(originals.map(x=>x.path)).size,13);
+      assert(originals.every(x=>x.width>0&&(x.src.startsWith(base+"/brajesh31-dev/")||x.src.startsWith("data:image/"))));
+      await studio.locator(".epr-stage-buttons").getByRole("button",{name:/How I secure/}).click();
+      assert.equal(await studio.locator(".epr-studio-side h3").innerText(),"How I secure");
+      await studio.getByRole("link",{name:/Open blueprint/}).click();
+      await page.waitForFunction(()=>location.hash==="#epr-security");
+      await studio.locator(".epr-security-grid").getByRole("button",{name:/Incident response/}).click();
+      assert.equal(await studio.locator(".epr-security-detail h3").innerText(),"Incident response");
+      await studio.locator(".epr-pipeline").getByRole("button",{name:/Release & GitOps/}).click();
+      assert.equal(await studio.locator(".epr-pipeline-detail h3").innerText(),"Release & GitOps");
+      await studio.locator(".epr-decision-list").getByRole("button",{name:/Maintainability/}).click();
+      assert.equal(await studio.locator(".epr-decision-detail h3").innerText(),"Maintainability");
+      await studio.locator(".epr-filters").getByRole("button",{name:"Quality",exact:true}).click();
+      assert.equal(await studio.locator(".epr-evidence-card").count(),2);
+      await studio.getByRole("button",{name:"Reset",exact:true}).click();
+      await studio.getByRole("textbox",{name:"Search engineering evidence"}).fill("registry-verified");
+      assert.equal(await studio.locator(".epr-evidence-card").count(),1);
+      await studio.getByRole("button",{name:"Reset",exact:true}).click();
+      const image=studio.locator("#epr-design .epr-art img");
+      const originalSrc=await image.getAttribute("src");
+      await page.locator(".site-header button[aria-pressed]").click();
+      assert.notEqual(await image.getAttribute("src"),originalSrc);
+      await image.evaluate(img=>img.decode());
+      await page.locator(".site-header button[aria-pressed]").click();
+      await page.getByRole("button",{name:"Search and command palette"}).click();
+      const engineeringSearch=page.getByRole("dialog",{name:"Search Developer Universe"});
+      await engineeringSearch.getByRole("textbox",{name:"Search sections, projects and technologies"}).fill("How I Make Decisions");
+      await engineeringSearch.locator('a[href="#epr-decisions"]').click();
+      await page.waitForFunction(()=>location.hash==="#epr-decisions");
+      await page.goto(base+"/brajesh31-dev/#engineering-practice",{waitUntil:"domcontentloaded"});
+      await studio.waitFor({state:"visible"});
+      await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
+      assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"Engineering Studio horizontal overflow");
+      assert(await studio.locator("h1").evaluate(el=>el.scrollWidth<=el.clientWidth+2),"Engineering heading overflow");
+      await page.screenshot({path:resolve(output,name+"-electric-engineering.png")});
+      report.checks.push({name,electricEngineering:{originalArtwork:13,disciplines:5,evidenceCategories:8,securityPrinciples:8,decisionCriteria:8,interactiveStages:true,filters:true,globalSearch:true,sharedHeader:true,motion:true}});
+    }
     // Supplementary pages use the same main route catalog, not extra navbar entries.
     for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
       const response=await page.goto(base+"/brajesh31-dev/"+path,{waitUntil:"domcontentloaded"});
