@@ -30,6 +30,11 @@ GitHub Summary Stats: Measured activity with explicit reporting scope
 
 Productive Time: Commits by hour · IST (UTC+05:30)
 
+<a id="activity-field-guide"></a>
+## Activity Field Guide
+
+Reading Activity Signals: How to interpret the charts below
+
 <a id="breakdown"></a>
 ## Breakdown
 
