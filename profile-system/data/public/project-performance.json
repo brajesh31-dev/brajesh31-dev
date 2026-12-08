@@ -1,38 +1,40 @@
 {
   "schemaVersion": 1,
-  "title": "Project metrics",
+  "title": "Project performance",
   "developer": "Brajesh Kumar",
   "github": "brajesh31-dev",
   "metrics": [
     {
       "metricId": "detection-accuracy",
       "label": "Detection accuracy",
-      "value": null,
-      "displayValue": "No data",
-      "unit": "count",
-      "source": "Project benchmarks",
-      "scope": "XGBoost · UNSW-NB15 (proposed benchmark)",
+      "value": 98.47,
+      "displayValue": "98.47%",
+      "unit": "percent",
+      "source": "Developer-reported academic evaluation",
+      "scope": "Reported XGBoost · UNSW-NB15",
       "measurementPeriod": null,
       "lastSuccessfulAt": null,
       "lastAttemptedAt": null,
-      "verificationStatus": "pending",
-      "status": "unavailable",
+      "verificationStatus": "developer-supplied",
+      "status": "developer_supplied",
       "evidenceUrl": null,
-      "samples": []
+      "samples": [
+        98.47
+      ]
     },
     {
       "metricId": "response-performance",
       "label": "Response target",
-      "value": null,
-      "displayValue": "No data",
-      "unit": "count",
-      "source": "Project benchmarks",
-      "scope": "Automated security simulation",
+      "value": 15,
+      "displayValue": "<15 ms",
+      "unit": "ms threshold",
+      "source": "Developer-stated simulation target",
+      "scope": "Simulation target · not measured",
       "measurementPeriod": null,
       "lastSuccessfulAt": null,
       "lastAttemptedAt": null,
-      "verificationStatus": "pending",
-      "status": "unavailable",
+      "verificationStatus": "developer-stated-target",
+      "status": "target_not_measured",
       "evidenceUrl": null,
       "samples": []
     },
@@ -58,20 +60,22 @@
     {
       "metricId": "security-tiers",
       "label": "Security tiers",
-      "value": null,
-      "displayValue": "No data",
-      "unit": "count",
-      "source": "Project benchmarks",
-      "scope": "Autonomous response framework",
+      "value": 3,
+      "displayValue": "3",
+      "unit": "tiers",
+      "source": "Developer-supplied framework design",
+      "scope": "Detect · Triage · Respond",
       "measurementPeriod": null,
       "lastSuccessfulAt": null,
       "lastAttemptedAt": null,
-      "verificationStatus": "pending",
-      "status": "unavailable",
+      "verificationStatus": "developer-supplied",
+      "status": "developer_supplied",
       "evidenceUrl": null,
-      "samples": []
+      "samples": [
+        3
+      ]
     }
   ],
-  "visualStatus": "Dataset reference",
+  "visualStatus": "Reported / dataset / target",
   "project": "Autonomous Self-Healing Network Security Framework"
 }
