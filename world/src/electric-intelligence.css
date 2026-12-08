@@ -1,0 +1,103 @@
+/* Page 05: Electric Data Observatory. Reuse shared Electric tokens and navigation. */
+.electric-intelligence .ei-accent{color:var(--electric-accent)}
+.electric-intelligence .ei-kicker{margin-top:32px}
+.electric-intelligence .ei-hero h1{font-size:clamp(2.8rem,8.4vw,8.8rem);line-height:.93;margin-block:24px 30px}
+.electric-intelligence .ei-hero-intro{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:24px;margin-bottom:27px}
+.electric-intelligence .ei-hero-intro p{margin:0;max-width:70ch}
+.electric-intelligence .ei-snapshot{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid var(--electric-line);background:var(--electric-panel);padding:14px 18px;color:var(--electric-muted)}
+.electric-intelligence .ei-hero-data{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);border:1px solid var(--electric-line);border-top:0;background:var(--electric-panel)}
+.electric-intelligence .ei-bigmetric{padding:clamp(18px,3.5vw,44px);border-right:1px solid var(--electric-line);min-width:0}
+.electric-intelligence .ei-bigmetric>strong{display:block;font-size:clamp(58px,10vw,140px);font-weight:750;line-height:1;letter-spacing:-.075em;margin:18px 0 10px}
+.electric-intelligence .ei-bigmetric>small{font-size:13px;color:var(--electric-muted)}
+.electric-intelligence .ei-coverage{margin-top:30px}
+.electric-intelligence .ei-coverage-bar{height:8px;background:#7482aa33;overflow:hidden;margin:12px 0}
+.electric-intelligence .ei-coverage-bar i{display:block;height:100%;background:var(--electric-accent)}
+.electric-intelligence .ei-coverage>div:last-child{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:var(--electric-muted)}
+.electric-intelligence .ei-smallmetrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.electric-intelligence .ei-smallmetrics>div{padding:clamp(15px,2.5vw,30px);border-bottom:1px solid var(--electric-line);border-right:1px solid var(--electric-line);min-width:0}
+.electric-intelligence .ei-smallmetrics>div:nth-child(2n){border-right:0}
+.electric-intelligence .ei-smallmetrics>div:nth-last-child(-n+2){border-bottom:0}
+.electric-intelligence .ei-smallmetrics strong{display:block;font-size:clamp(30px,4.6vw,62px);letter-spacing:-.065em;line-height:1.1;margin:14px 0 8px}
+.electric-intelligence .ei-smallmetrics small{font-size:13px;color:var(--electric-muted)}
+.electric-intelligence .ei-jumps{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.electric-intelligence .ei-jumps a{border:1px solid var(--electric-line);padding:9px 12px;font-size:12px;color:var(--electric-muted)}
+.electric-intelligence .ei-jumps a:hover{color:var(--electric-accent);border-color:var(--electric-accent)}
+.electric-intelligence .ei-panel{background:var(--electric-panel);border:1px solid var(--electric-line);min-width:0}
+.electric-intelligence .ei-panel-title{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:18px;border-bottom:1px solid var(--electric-line)}
+.electric-intelligence .ei-panel-title strong{font-size:16px;letter-spacing:-.03em}
+.electric-intelligence .ei-lang-layout{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:16px}
+.electric-intelligence .ei-donut-panel{display:grid;justify-items:center;align-content:start;padding:clamp(18px,3vw,38px)}
+.electric-intelligence .ei-donut{width:min(100%,290px);aspect-ratio:1;border-radius:50%;position:relative;margin:28px auto}
+.electric-intelligence .ei-donut>div{position:absolute;inset:23%;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;background:var(--electric-panel);border-radius:50%}
+.electric-intelligence .ei-donut strong{font-size:clamp(20px,3.2vw,40px);letter-spacing:-.055em}
+.electric-intelligence .ei-donut small{font-size:11px;color:var(--electric-muted)}
+.electric-intelligence .ei-selection{border-top:1px solid var(--electric-line);padding-top:20px;width:100%}
+.electric-intelligence .ei-selection>strong{display:block;font-size:26px;letter-spacing:-.045em;margin:10px 0}
+.electric-intelligence .ei-selection p{font-size:13px}
+.electric-intelligence .ei-lang-rows{padding:8px 18px 16px}
+.electric-intelligence .ei-lang-rows button{display:block;width:100%;padding:11px 0;text-align:left;border:0;background:transparent;border-bottom:1px solid var(--electric-line)}
+.electric-intelligence .ei-lang-rows button:last-child{border-bottom:0}
+.electric-intelligence .ei-lang-rows button>div{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px;margin-bottom:7px}
+.electric-intelligence .ei-lang-rows button[aria-pressed=true] strong{color:var(--electric-accent)}
+.electric-intelligence .ei-color{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px;vertical-align:middle}
+.electric-intelligence .ei-bar{height:4px;background:#7482aa22;display:block;overflow:hidden}
+.electric-intelligence .ei-bar i{display:block;height:100%}
+.electric-intelligence .ei-note{border-left:3px solid var(--electric-blue);padding:14px 18px;background:var(--electric-panel);color:var(--electric-muted);font-size:13px;line-height:1.7;margin-top:20px}
+.electric-intelligence .ei-filters{display:flex;gap:10px;align-items:stretch;flex-wrap:wrap;margin-top:24px}
+.electric-intelligence .ei-filters input,.electric-intelligence .ei-filters select{background:var(--electric-panel);border:1px solid var(--electric-line);color:var(--electric-fg);padding:13px;font:inherit;font-size:14px;min-width:0;border-radius:0}
+.electric-intelligence .ei-filters input{flex:1 1 200px}
+.electric-intelligence .ei-filters select{flex:0 1 230px;max-width:100%}
+.electric-intelligence .ei-filters select:focus-visible{outline:2px solid var(--electric-accent);outline-offset:3px}
+.electric-intelligence .ei-repo-list{border-top:1px solid var(--electric-line);margin-top:18px}
+.electric-intelligence .ei-repo{display:grid;grid-template-columns:minmax(0,1fr) minmax(80px,135px) 64px 18px;gap:14px;align-items:center;border-bottom:1px solid var(--electric-line);padding:18px 0}
+.electric-intelligence .ei-repo strong{font-size:clamp(15px,1.8vw,22px);letter-spacing:-.03em;overflow-wrap:anywhere}
+.electric-intelligence .ei-repo small{display:block;font-size:12px;color:var(--electric-muted);margin-top:6px;line-height:1.5}
+.electric-intelligence .ei-repo>span{font-size:13px;color:var(--electric-muted);overflow-wrap:anywhere}
+.electric-intelligence .ei-repo:hover strong{color:var(--electric-accent)}
+.electric-intelligence .ei-small{font-size:12px;color:var(--electric-muted);line-height:1.6}
+.electric-intelligence .ei-empty{padding:25px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.electric-intelligence .ei-art{display:grid;place-items:center;min-height:180px;background:#0d1421;border:1px solid var(--electric-line);margin:0;overflow:hidden}
+.electric-intelligence .ei-art img{display:block;width:100%;height:auto;max-height:760px;object-fit:contain}
+.electric-intelligence .ei-art-fallback{text-align:center;padding:25px;max-width:400px;color:#e1eaff}
+.electric-intelligence .ei-art-fallback p{color:#aebddb;font-size:12px;margin:8px 0}
+.electric-intelligence .ei-art-fallback a{color:#a9baff;font-size:12px;text-decoration:underline}
+.electric-intelligence .ei-gallery-caption{display:flex;justify-content:space-between;align-items:center;gap:15px;margin:16px 0 25px;flex-wrap:wrap}
+.electric-intelligence .ei-gallery-caption strong{display:block;font-size:19px;letter-spacing:-.03em}
+.electric-intelligence .ei-gallery-caption small{display:block;margin-top:6px;font-size:12px;color:var(--electric-muted)}
+.electric-intelligence .ei-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:25px 0}
+.electric-intelligence .ei-pair>div{min-width:0}
+.electric-intelligence .ei-pair .ei-art{aspect-ratio:1.6;min-height:0}
+.electric-intelligence .ei-pair img{height:100%;width:100%;object-fit:contain}
+.electric-intelligence .ei-pair h3{font-size:18px;letter-spacing:-.03em;margin:12px 0 6px}
+.electric-intelligence .ei-pair p.ei-small{font-size:12px;margin:0}
+.electric-intelligence .ei-source-card{padding:clamp(18px,3vw,30px)}
+.electric-intelligence .ei-source-card h3{text-transform:none;font-size:24px}
+.electric-intelligence .ei-source-card p{font-size:14px}
+.electric-intelligence .ei-download{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);border:1px solid var(--electric-line);margin:25px 0;background:#ffffff08}
+.electric-intelligence .ei-download-main{border-right:1px solid var(--electric-line);padding:clamp(18px,3vw,40px)}
+.electric-intelligence .ei-download-main h3{font-size:clamp(22px,3vw,38px);letter-spacing:-.045em;overflow-wrap:anywhere;margin:16px 0}
+.electric-intelligence .ei-range{display:flex;gap:8px}
+.electric-intelligence .ei-range button{border:1px solid var(--electric-line);background:transparent;padding:9px 14px;font-size:13px}
+.electric-intelligence .ei-range button[aria-pressed=true]{background:#fff;color:#1848e8;border-color:#fff}
+.electric-intelligence .ei-download-total{display:block;font-size:clamp(48px,7vw,98px);line-height:1.1;letter-spacing:-.07em;margin:18px 0 5px}
+.electric-intelligence .ei-package-links{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
+.electric-intelligence .ei-package-links a{text-decoration:underline;font-size:13px;overflow-wrap:anywhere}
+.electric-intelligence .ei-download-chart{display:flex;flex-direction:column;justify-content:center;padding:clamp(15px,2.5vw,30px);min-width:0}
+.electric-intelligence .ei-bars{height:170px;display:flex;align-items:stretch;gap:2px;border-bottom:1px solid #ffffff88;margin-top:16px}
+.electric-intelligence .ei-bars button{flex:1;min-width:0;display:flex;align-items:flex-end;padding:0;border:0;background:none;position:relative}
+.electric-intelligence .ei-bars button span{background:#c6d4ff;width:100%;display:block}
+.electric-intelligence .ei-bars button[aria-pressed=true],.electric-intelligence .ei-bars button:hover{background:#ffffff19}
+.electric-intelligence .ei-bars button[aria-pressed=true] span{background:white}
+.electric-intelligence .ei-axis{display:flex;justify-content:space-between;gap:6px;font-size:11px;color:var(--electric-muted);margin:9px 0 14px}
+.electric-intelligence .ei-download-chart p{font-size:12px;margin:0 0 8px}
+.electric-intelligence .ei-white{background:#fff;border-color:white;color:#14244d;margin-top:18px}
+.electric-intelligence .ei-source-table{border-top:1px solid var(--electric-line);margin-top:25px}
+.electric-intelligence .ei-source-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(90px,.65fr) minmax(0,1.4fr);gap:16px;align-items:center;padding:18px 0;border-bottom:1px solid var(--electric-line)}
+.electric-intelligence .ei-source-row>span:last-child{font-size:13px;line-height:1.6;color:var(--electric-muted)}
+.electric-intelligence .ei-source-row small{display:block;margin-top:5px;font-size:11px}
+.electric-intelligence .ei-destinations{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.electric-intelligence .ei-destinations a{background:var(--electric-panel);border:1px solid var(--electric-line);display:flex;flex-direction:column;justify-content:space-between;gap:20px;min-height:160px;padding:clamp(16px,3vw,30px)}
+.electric-intelligence .ei-destinations strong{font-size:clamp(18px,2.6vw,30px);letter-spacing:-.045em;line-height:1.2}
+.electric-intelligence .ei-destinations a:hover{border-color:var(--electric-accent)}
+@media(max-width:760px){.electric-intelligence .ei-hero h1{font-size:clamp(2.5rem,10.4vw,5.5rem)}.electric-intelligence .ei-hero-intro,.electric-intelligence .ei-hero-data,.electric-intelligence .ei-lang-layout,.electric-intelligence .ei-download{grid-template-columns:1fr}.electric-intelligence .ei-hero-intro .e-button{justify-self:start}.electric-intelligence .ei-bigmetric,.electric-intelligence .ei-download-main{border-right:0;border-bottom:1px solid var(--electric-line)}.electric-intelligence .ei-donut{max-width:240px}.electric-intelligence .ei-pair{grid-template-columns:1fr}.electric-intelligence .ei-destinations{grid-template-columns:1fr}.electric-intelligence .ei-destinations a{min-height:120px}}
+@media(max-width:480px){.electric-intelligence .ei-snapshot{padding:11px 9px;font-size:9px;letter-spacing:.02em}.electric-intelligence .ei-smallmetrics>div{padding:14px 12px}.electric-intelligence .ei-smallmetrics small{font-size:11px}.electric-intelligence .ei-repo{grid-template-columns:minmax(0,1fr) minmax(60px,82px) 30px 12px;gap:5px;padding:13px 0}.electric-intelligence .ei-repo strong{font-size:14px}.electric-intelligence .ei-repo small{font-size:10px}.electric-intelligence .ei-repo>span{font-size:10px}.electric-intelligence .ei-color{margin-right:4px}.electric-intelligence .ei-source-row{grid-template-columns:minmax(0,1fr) auto;gap:8px}.electric-intelligence .ei-source-row>span:last-child{grid-column:1/-1}.electric-intelligence .ei-bars{height:120px;gap:1px}.electric-intelligence .ei-filters select{flex:1 1 150px}.electric-intelligence .ei-panel-title{padding:14px}.electric-intelligence .ei-lang-rows{padding-inline:12px}}
