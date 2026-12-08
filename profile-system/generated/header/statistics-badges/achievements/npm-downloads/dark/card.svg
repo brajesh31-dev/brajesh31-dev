@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="280" height="150" viewBox="0 0 280 150" role="img" aria-labelledby="title description">
   <title id="title">npm downloads</title>
   <desc id="description">npm downloads: 414. 30 days through 2026-12-07.</desc>
-  <metadata>{"displayValue":"414","evidenceUrl":"https://api.npmjs.org/downloads/point/last-month/vfx-ui-anime","label":"npm downloads","lastAttemptedAt":"2026-12-08T19:15:24+00:00","lastSuccessfulAt":"2026-12-08T19:15:24+00:00","measurementPeriod":{"from":"2026-11-08","through":"2026-12-07"},"metricId":"npm-downloads","scope":"30 days through 2026-12-07","source":"npm Downloads","status":"current","unit":"count","value":414,"verificationStatus":"verified"}</metadata>
+  <metadata>{"displayValue":"414","evidenceUrl":"https://api.npmjs.org/downloads/point/last-month/vfx-ui-anime","label":"npm downloads","lastAttemptedAt":"2026-12-08T19:41:15+00:00","lastSuccessfulAt":"2026-12-08T19:41:15+00:00","measurementPeriod":{"from":"2026-11-08","through":"2026-12-07"},"metricId":"npm-downloads","scope":"30 days through 2026-12-07","source":"npm Downloads","status":"current","unit":"count","value":414,"verificationStatus":"verified"}</metadata>
   <rect x="0.5" y="0.5" width="279" height="149" rx="8" fill="#161B22" stroke="#30363D" />
   <path d="M9 148H271" fill="none" stroke="#BC8CFF" stroke-width="3" />
   <g transform="translate(128.0 14) scale(1)">
