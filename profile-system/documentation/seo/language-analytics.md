@@ -2,7 +2,7 @@
 
 Brajesh Kumar · [brajesh31-dev](https://github.com/brajesh31-dev) · previous username brajesh31 · [Portfolio](https://brajesh31.com/)
 
-15 eligible public repositories; 12 detected classifications; 5,572,252 detected bytes. Snapshot: 2026-12-08T17:52:38+00:00. Cached: False.
+15 eligible public repositories; 12 detected classifications; 5,572,252 detected bytes. Snapshot: 2026-12-08T17:58:45+00:00. Cached: False.
 
 Source: shared E07 repository inventory. Archived, disabled and forked repositories excluded. GitHub language bytes are not coding duration or skill. Primary languages count each repository once (unclassified separately).
 
@@ -42,7 +42,7 @@ Proportional territory areas represent GitHub language bytes, with a complete le
 
 Ordered by UTC creation timestamp descending, stable repository ID tie-break. Last push does not change selection. All selected language columns are retained; large inventories split into panels.
 
-- [oralvision-ai](https://github.com/brajesh31-dev/oralvision-ai) — created 2026-12-08T17:41:23+00:00, pushed 2026-12-08T17:52:26+00:00; Python: 896,739 bytes, TypeScript: 512,717 bytes, HTML: 330,388 bytes, CSS: 11,993 bytes, HCL: 10,983 bytes, Dockerfile: 5,117 bytes, JavaScript: 4,531 bytes, Shell: 3,444 bytes
+- [oralvision-ai](https://github.com/brajesh31-dev/oralvision-ai) — created 2026-12-08T17:41:23+00:00, pushed 2026-12-08T17:58:02+00:00; Python: 896,739 bytes, TypeScript: 512,717 bytes, HTML: 330,388 bytes, CSS: 11,993 bytes, HCL: 10,983 bytes, Dockerfile: 5,117 bytes, JavaScript: 4,531 bytes, Shell: 3,444 bytes
 - [taskforge-ai](https://github.com/brajesh31-dev/taskforge-ai) — created 2026-12-08T17:25:13+00:00, pushed 2026-12-08T17:33:19+00:00; Python: 2,158,663 bytes, Shell: 4,836 bytes, Dockerfile: 4,130 bytes
 - [AirKey-Vision](https://github.com/brajesh31-dev/AirKey-Vision) — created 2026-12-05T20:22:07+00:00, pushed 2026-12-06T12:25:59+00:00; Python: 25,824 bytes, HTML: 8,824 bytes, CSS: 2,172 bytes, JavaScript: 587 bytes
 - [ChatterSphere](https://github.com/brajesh31-dev/ChatterSphere) — created 2026-12-05T14:46:52+00:00, pushed 2026-12-05T22:26:09+00:00; JavaScript: 99,048 bytes, HTML: 5,799 bytes, CSS: 1,561 bytes
