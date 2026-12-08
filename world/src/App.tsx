@@ -4,6 +4,7 @@ import { ElectricHome } from "./ElectricHome";
 import { ElectricWorld } from "./ElectricWorld";
 import { ElectricJourney } from "./ElectricJourney";
 import { ElectricProjects } from "./ElectricProjects";
+import { ElectricControl } from "./ElectricControl";
 import { SiteHeader } from "./SiteHeader";
 import { mainPages, resolveHash, type View, type Theme } from "./navigation";
 
@@ -79,10 +80,10 @@ function App() {
       view==="world" ? <ElectricWorld go={go} paused={paused}/> :
       view==="journey" ? <ElectricJourney paused={paused} anchor={anchor}/> :
       view==="projects" ? <ElectricProjects go={go} paused={paused}/> :
+      view==="control" ? <ElectricControl paused={paused} anchor={anchor}/> :
       <div className={"legacy-body"+(paused?" e-paused":"")}>
         <main>
           {view === "analytics" && <Analytics />}
-          {view === "control" && <Control go={go} />}
           {view === "rpg" && <Rpg go={go} />}
           {view === "museum" && <Museum />}
           {view === "contributions" && <Contributions />}
@@ -111,18 +112,6 @@ function Analytics() {
     {data && <><div className="language-distribution">{languageRows.slice(0, 12).map(([name, bytes]) => <button key={name} className={technology === name ? "selected-chip" : ""} onClick={() => setTechnology(technology === name ? null : name)}><strong>{name}</strong><span>{((bytes / totalBytes) * 100).toFixed(1)}% of tracked bytes</span><i style={{ width: `${(bytes / totalBytes) * 100}%` }} /></button>)}</div>
     <div className="analytics-layout"><div className="constellation"><div className="constellation-core">BRAJESH<br /><small>technology constellation</small></div>{technologies.map(([name, category], index) => <button className={`tech-node tech-${index}`} onClick={() => setTechnology(technology === name ? null : name)} key={name} title={`${name} · ${category}`}>{name}</button>)}</div><div className="analytics-side"><div className="radar"><div className="radar-shape" /><span>FRONTEND</span><span>BACKEND</span><span>AI / ML</span><span>CLOUD</span><span>DEVOPS</span></div><h3>Activity radar</h3><p className="muted">A qualitative map of documented focus areas, not a score or proficiency rating.</p></div></div>
     <div className="mini-list"><div className="section-heading"><h2>{technology ? `${technology} repositories` : "Repository language explorer"}</h2><span className="muted">{visible.length} public repositories</span></div>{visible.slice(0, 30).map((repository) => <a className="mini-row" href={repository.url} target="_blank" rel="noreferrer" key={repository.name}><span>{repository.name}</span><span className="muted">{repository.language ?? "No primary language"}{repository.description ? ` · ${repository.description}` : ""}</span><b>↗</b></a>)}</div></>}
-  </Shell>;
-}
-
-function Control({ go }: { go: (view: View) => void }) {
-  const [input, setInput] = useState(""); const [history, setHistory] = useState(["Welcome, brajesh31-dev. Type help to see available commands."]);
-  const [publicData, setPublicData] = useState<{ generatedAt: string; profile: { publicRepos: number; followers: number } } | null>(null);
-  useEffect(() => {
-    fetch(`${import.meta.env.BASE_URL}data/github-profile.json`).then((response) => response.ok ? response.json() : null).then((data) => setPublicData(data)).catch(() => setPublicData(null));
-  }, []);
-  const run = (command: string) => { const clean = command.trim().toLowerCase(); const answers: Record<string, string> = { help: "commands: about · projects · skills · languages · journey · achievements · github · contact · clear", about: "Brajesh Kumar — software engineer, AI/ML builder and open-source contributor.", projects: "10 flagship systems live in the Project Harbor.", skills: "full-stack · AI/ML · automation · cloud · DevOps · open source", languages: "Python · TypeScript · JavaScript · PHP · SQL", journey: "Learning → building → AI/ML → open source → community → innovation.", achievements: "AWS · GitHub Copilot · GSSoC · Holopin · custom technical badges.", github: "https://github.com/brajesh31-dev", contact: "Portfolio: https://brajesh31.com · Medium: https://medium.com/@brajesh31", clear: "" }; setHistory(clean === "clear" ? [] : [...history, `> ${command}`, answers[clean] ?? "Unknown command. Type help for a safe command list."]); setInput(""); };
-  return <Shell eyebrow="05 · OPERATIONS" title="Developer control center" intro="A local, safe command surface for navigating the public profile. It never executes shell commands and does not expose private tokens.">
-    <div className="control-grid"><div className="terminal"><div className="terminal-bar"><i /><i /><i /><span>brajesh@universe:~</span></div><div className="terminal-output">{history.map((line, index) => <div key={`${line}-${index}`}>{line}</div>)}</div><form onSubmit={(event) => { event.preventDefault(); run(input); }} className="terminal-form"><span>›</span><input value={input} onChange={(event) => setInput(event.target.value)} placeholder="type a command…" aria-label="Developer terminal command" /></form></div><div className="control-cards"><div className="live-signal"><div className="eyebrow">PUBLIC SIGNAL</div><h3>{publicData ? `${publicData.profile.publicRepos} repositories · ${publicData.profile.followers} followers` : "Public data unavailable"}</h3><p>{publicData ? `Generated ${new Date(publicData.generatedAt).toLocaleString()}. Private activity is not represented.` : "The app remains useful through its static profile data and README integrations."}</p></div><button className="feature-card" onClick={() => go("projects")}><div className="eyebrow">PROJECTS</div><h3>Project orbit</h3><p>Ten verified project destinations and technology relationships.</p></button><button className="feature-card" onClick={() => go("contributions")}><div className="eyebrow">ACTIVITY</div><h3>Contribution universe</h3><p>Generated maps, koi and contribution games in one coherent gallery.</p></button></div></div>
   </Shell>;
 }
 
