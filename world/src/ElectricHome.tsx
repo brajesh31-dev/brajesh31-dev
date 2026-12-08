@@ -1,10 +1,9 @@
-import { useEffect, useRef, useState, type ReactNode, type MouseEvent } from "react";
+import { useEffect, useState, type ReactNode, type MouseEvent } from "react";
 import { projects, technologies } from "./data";
 import headerSnapshot from "../../profile-system/data/analytics/status/header-snapshot.json";
 import "./electric.css";
+import { homeSections as directory, type View, type Theme } from "./navigation";
 
-type View = "home" | "world" | "journey" | "projects" | "analytics" | "control" | "rpg" | "museum" | "contributions" | "knowledge";
-type Theme = "nebula" | "aurora";
 type Scene = { title: string; path: string; description?: string; motion?: boolean };
 type Row = { title: string; description: string; href: string };
 const PROFILE = "https://github.com/brajesh31-dev";
@@ -52,25 +51,6 @@ const social: [string, string, string][] = [
   ["X", "𝕏", "https://x.com/lord_Brajesh"], ["Medium", "M", "https://medium.com/@brajesh31"],
   ["AI Atlas", "A", "https://getaiatlas.com/u/brajesh31-dev"],
   ["Instagram", "◎", "https://www.instagram.com/_brajesh31/"], ["WakaTime", "W", WAKATIME],
-];
-const directory: [string, string, string][] = [
-  ["home", "Home", "Brajesh Kumar personal portrait"], ["social", "Social presence", "Portfolio GitHub LinkedIn YouTube X Medium AI Atlas Instagram WakaTime"],
-  ["impact", "Engineering impact", "Repositories contributions packages awards metrics"], ["about", "About me", "Engineering philosophy"],
-  ["engineering", "Engineering in practice", "Design ship secure innovate decisions architecture workflow"],
-  ["projects", "Flagship projects", "Engineering exhibition project atlas"], ["open-source", "Open-source ecosystem", "npm UI libraries packages releases documentation"],
-  ["universe", "My project universe", "Repository galaxy solar system mixtape constellation metro map launch"],
-  ["skills", "Technical expertise", technologies.map(t => t[0]).join(" ")],
-  ["research", "AI research and systems observatory", "Transformers GPT BPE Whisper Conformer agents"],
-  ["publications", "Research publication library", "Papers references archive"], ["intelligence", "Developer intelligence", "Analytics commit clock commit weather languages WakaTime"],
-  ["contributions", "Contribution universe", "3D map city skyline Pacman Snake Space Shooter Breakout Minesweeper Koi"],
-  ["achievements", "Achievement museum", "Badges cloud GSSoC Holopin AI Atlas"],
-  ["hackathons", "Hackathon hall of fame", "CodeSprint Technovate LOC ERR_404 Pixel Paranoia Technova NASA"],
-  ["odyssey", "Developer odyssey", "Journey expedition coding mountain seven worlds"],
-  ["world", "My developer world", "Metropolis space station world connection"],
-  ["playground", "BrajeshOS and playground", "Terminal RPG inventory skill tree arcade Git Animals"],
-  ["journal", "Engineering journal", "Articles Medium writing knowledge"],
-  ["now", "Currently exploring", "Recent repositories interests experiments"], ["lounge", "Developer lounge", "Midnight coding studio quotes"],
-  ["gateway", "Visitor gateway", "Site index navigation"], ["connect", "Engineering together", "Contact collaboration"],
 ];
 const practice: Scene[] = [
   { title: "How I design", path: G + "engineering/how-i-design/dark/architecture.svg", description: "Architecture and system design." },
@@ -206,25 +186,20 @@ function Terminal({ jump }: { jump: (id: string) => void }) {
   </div>;
 }
 
-export function ElectricHome({ go, theme, setTheme }: { go: (view: View) => void; theme: Theme; setTheme: (theme: Theme) => void }) {
-  const [menu, setMenu] = useState(false);
-  const [paused, setPaused] = useState(() => window.matchMedia("(prefers-reduced-motion: reduce)").matches);
-  const [appearance, setAppearance] = useState<"manual" | "system">("manual");
+export function ElectricHome({ go, theme, setTheme, paused: sharedPaused, setPaused: updatePaused, appearance: sharedAppearance, setAppearance: updateAppearance }: { go: (view: View) => void; theme: Theme; setTheme: (theme: Theme) => void; paused?: boolean; setPaused?: (value: boolean) => void; appearance?: "manual" | "system"; setAppearance?: (value: "manual" | "system") => void }) {
+  const [localPaused, setLocalPaused] = useState(() => window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  const paused = sharedPaused ?? localPaused;
+  const setPaused = updatePaused ?? setLocalPaused;
+  const [localAppearance, setLocalAppearance] = useState<"manual" | "system">("manual");
+  const appearance = sharedAppearance ?? localAppearance;
+  const setAppearance = updateAppearance ?? setLocalAppearance;
   const [progress, setProgress] = useState(0);
-  const [query, setQuery] = useState("");
   const [portraitError, setPortraitError] = useState(false);
   const [copied, setCopied] = useState(false);
   const [note, setNote] = useState(0);
-  const dialog = useRef<HTMLDialogElement>(null);
-  const searchInput = useRef<HTMLInputElement>(null);
-  const menuButton = useRef<HTMLButtonElement>(null);
-  const searchButton = useRef<HTMLButtonElement>(null);
   const notes = ["Make it work. Make it useful. Make it better.", "Curiosity is an engineering tool.", "Understand the problem before building the solution.", "Good software is built one decision at a time."];
-  const openSearch = () => { setQuery(""); dialog.current?.showModal(); searchInput.current?.focus(); };
-  const closeSearch = () => { dialog.current?.close(); };
   const toggleTheme = () => { setAppearance("manual"); setTheme(theme === "nebula" ? "aurora" : "nebula"); };
   const jump = (id: string) => {
-    closeSearch(); setMenu(false);
     const target = document.getElementById("e-" + id);
     if (target) target.scrollIntoView({ behavior: paused ? "auto" : "smooth", block: "start" });
   };
@@ -235,29 +210,19 @@ export function ElectricHome({ go, theme, setTheme }: { go: (view: View) => void
   useEffect(() => {
     const scroll = () => setProgress(Math.min(100, window.scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight) * 100));
     const resize = () => scroll();
-    const key = (e: KeyboardEvent) => {
-      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") { e.preventDefault(); if (!dialog.current?.open) openSearch(); }
-      if (e.key === "Escape") setMenu(false);
-    };
     window.addEventListener("scroll", scroll, { passive: true });
     window.addEventListener("resize", resize);
-    window.addEventListener("keydown", key);
     scroll();
-    return () => { window.removeEventListener("scroll", scroll); window.removeEventListener("resize", resize); window.removeEventListener("keydown", key); };
+    return () => { window.removeEventListener("scroll", scroll); window.removeEventListener("resize", resize); };
   }, []);
   useEffect(() => {
-    if (appearance !== "system") return;
+    if (sharedAppearance !== undefined || appearance !== "system") return;
     const media = matchMedia("(prefers-color-scheme: light)");
     const update = () => setTheme(media.matches ? "aurora" : "nebula");
     update(); media.addEventListener("change", update);
     return () => media.removeEventListener("change", update);
-  }, [appearance, setTheme]);
+  }, [appearance, setTheme, sharedAppearance]);
 
-  const searchItems = [
-    ...directory.map(([id, name, keywords]) => ({ name, keywords, href: sectionHref(id) })),
-    ...projects.map(p => ({ name: p.title, keywords: p.description + " " + p.technologies.join(" "), href: BASE + "flagship-projects/" + p.id + "/" })),
-    ...articles.map(a => ({ name: a.title, keywords: a.description, href: a.href })),
-  ].filter(item => (item.name + " " + item.keywords).toLowerCase().includes(query.toLowerCase().trim()));
   const gh = snapshot.github?.data;
   const packages = snapshot.registry?.data?.packages;
   const metrics = [
@@ -274,25 +239,9 @@ export function ElectricHome({ go, theme, setTheme }: { go: (view: View) => void
   const packageName = packages?.[0]?.name;
   const install = packageName ? "npm install " + packageName : "";
   const recent: Row[] = (gh?.recent ?? []).map(p => ({ title: p.name, description: p.language || "Public repository", href: p.url }));
-  const menuLinks = directory.filter(([id]) => !["social", "impact", "now", "lounge"].includes(id));
 
   return <div className={"electric-home" + (paused ? " e-paused" : "")} onClick={onNavigate}>
-    <header className="e-header">
-      <div className="e-wrap e-header-inner">
-        <a className="e-brand" href="#e-home"><span className="e-mark">31.</span><span className="e-wordmark">brajesh.31<small>DEVELOPER UNIVERSE</small></span></a>
-        <nav className="e-nav" aria-label="Primary navigation"><a href="#e-home">Home</a><a href="#e-about">About</a><a href="#e-projects">Projects</a><a href="#e-research">Research</a><a href="#e-journal">Journal</a><button ref={menuButton} aria-expanded={menu} aria-controls="electric-explore-menu" onClick={() => setMenu(!menu)}>Explore ⌄</button></nav>
-        <div className="e-tools">
-          <button className="e-tool" ref={searchButton} aria-label="Search and command palette" title="Search (Ctrl+K)" onClick={openSearch}>⌕</button>
-          <button className="e-tool" aria-label="Switch theme" title="Switch theme" onClick={toggleTheme}>{theme === "aurora" ? "☀" : "◐"}</button>
-          <button className="e-tool" aria-label={paused ? "Resume motion" : "Pause motion"} aria-pressed={paused} onClick={() => setPaused(!paused)}>{paused ? "▶" : "Ⅱ"}</button>
-          <button className="e-tool e-mobile" aria-label="Toggle navigation" aria-expanded={menu} aria-controls="electric-explore-menu" onClick={() => setMenu(!menu)}>☰</button>
-          <a className="e-tool e-github" aria-label="GitHub" href={PROFILE} target="_blank" rel="noreferrer">GH</a>
-          <a className="e-button" href="#e-connect">Connect ↗</a>
-        </div>
-      </div>
-      <div className="e-progress" style={{ width: progress + "%" }} />
-      {menu && <nav className="e-menu" id="electric-explore-menu" aria-label="Explore all homepage sections">{menuLinks.map(([id, label]) => <a href={sectionHref(id)} key={id}>{label} ↗</a>)}<a href={PORTFOLIO} target="_blank" rel="noreferrer">Personal portfolio ↗</a></nav>}
-    </header>
+
     <main>
       <section className="e-hero" id="e-home" aria-labelledby="e-hero-heading"><div className="e-wrap">
         <div className="e-meta e-mono"><span><i className="e-dot" />OPEN TO CONNECT</span><span>SOFTWARE / AI / OPEN SOURCE</span></div>
@@ -313,7 +262,7 @@ export function ElectricHome({ go, theme, setTheme }: { go: (view: View) => void
       <div className="e-band" aria-hidden="true"><div className="e-ticker">{Array.from({ length: 2 }, (_, i) => <span key={i}>DESIGN WITH INTENT &nbsp; ✳ &nbsp; ENGINEER WITH CURIOSITY &nbsp; ✳ &nbsp; BUILD WITHOUT LIMITS &nbsp; ✳ &nbsp;</span>)}</div></div>
       <Section id="about" tone="e-paper"><div className="e-split"><div><Heading id="about">Curiosity<br />meets <em>craft.</em></Heading><p>I turn ideas into reliable products and build tools that simplify complex engineering workflows. I explore emerging technologies through practical implementation, research and open-source work.</p><Tags items={["AI & Agents", "Full-stack systems", "Developer tools", "Research"]} /><Link href={PORTFOLIO}>Discover my portfolio</Link></div><Art scene={{ title: "Engineering mindset", path: G + "about/engineering-mindset/dark/mindset.svg" }} paused={paused} /></div></Section>
       <Section id="engineering"><div className="e-intro"><Heading id="engineering">How I build<br />what I build.</Heading><p>Architecture, implementation, reliability and the decisions behind the system.</p></div><Gallery items={practice} paused={paused} /><div style={{ marginTop: 20 }}><Link href={README + "#engineering-in-practice"}>Engineering in practice</Link></div></Section>
-      <Section id="projects"><div className="e-intro"><Heading id="projects">Ideas made <em>real.</em></Heading><p>Selected projects from the original engineering atlas, across intelligent systems, software and immersive experiences.</p></div><div className="e-projects">{selected.map(p => <a className="e-project" key={p.id} href={BASE + "flagship-projects/" + p.id + "/"}><Art scene={{ title: p.title, path: G + "flagship-projects/projects/" + p.id + "/technical-view/dark/visual.svg", motion: false }} /><div className="e-project-caption"><div><strong>{p.title}</strong><small>{p.category} · {p.description}</small></div><span className="e-arrow">↗</span></div></a>)}</div><div style={{ marginTop: 24 }}><button className="e-button e-outline" onClick={() => go("projects")}>Explore all {projects.length} flagship projects ↗</button></div></Section>
+      <Section id="projects"><div className="e-intro"><Heading id="projects">Ideas made <em>real.</em></Heading><p>Selected projects from the original engineering atlas, across intelligent systems, software and immersive experiences.</p></div><div className="e-projects">{selected.map(p => <a className="e-project" key={p.id} href={BASE + "flagship-projects/" + p.id + "/"}><Art scene={{ title: p.title, path: G + "flagship-projects/projects/" + p.id + "/technical-view/dark/visual.svg", motion: false }} /><div className="e-project-caption"><div><strong>{p.title}</strong><small>{p.category} · {p.description}</small></div><span className="e-arrow">↗</span></div></a>)}</div><div style={{ marginTop: 24 }}><button className="e-button e-outline" onClick={() => go("projects")}>Explore all {projects.length} flagship projects ↗</button> <a className="e-button e-outline" href={BASE + "flagship-projects/"}>Full case-study index ↗</a></div></Section>
       <Section id="open-source" tone="e-paper"><div className="e-split"><div><Heading id="open-source">Useful by <em>design.</em></Heading><p>Open-source libraries, developer tools, documented releases and practical experiments.</p><Link href={PROFILE + "?tab=repositories"}>Browse repositories</Link></div><div className="e-package"><span className="e-mono e-muted">Package ecosystem / npm</span><h3>{packageName || "Published libraries"}</h3><p>Installation, documentation and public release information.</p>{install && <><div className="e-code"><code>{install}</code><button onClick={async () => { try { await navigator.clipboard.writeText(install); setCopied(true); } catch { setCopied(false); } }}>{copied ? "Copied" : "Copy"}</button></div><div style={{ marginTop: 18 }}><Link href={"https://www.npmjs.com/package/" + packageName}>View package</Link></div></>}</div></div></Section>
       <Section id="universe"><Heading id="universe">Every repository.<br />Its own <em>world.</em></Heading><p>Explore the original animated repository visualizations from the README, together in one environment.</p><Gallery items={universe} paused={paused} /><div style={{ marginTop: 20 }}><Link href={BASE + "project-universe/"}>Open repository universe</Link></div></Section>
       <Section id="skills"><Heading id="skills">Tools for <em>possibilities.</em></Heading><div className="e-matrix">{skills.map(([title, desc], i) => <article key={title}><small className="e-mono">{String(i + 1).padStart(2, "0")} / domain</small><h3>{title}</h3><p>{desc}</p></article>)}</div><div style={{ marginTop: 20 }}><Link href={README + "#-technical-expertise"}>Full technical expertise</Link></div></Section>
@@ -326,7 +275,7 @@ export function ElectricHome({ go, theme, setTheme }: { go: (view: View) => void
       <Section id="odyssey"><div className="e-intro"><Heading id="odyssey">Always <em>ascending.</em></Heading><p>A journey through the disciplines, challenges and experiments that shape my approach to engineering.</p></div><Gallery items={odyssey} paused={paused} /><div style={{ marginTop: 20 }}><button className="e-button e-outline" onClick={() => go("journey")}>Explore the journey ↗</button></div></Section>
       <Section id="world"><Heading id="world">More than code.<br /><em>Entire worlds.</em></Heading><Gallery items={worlds} paused={paused} /><div style={{ marginTop: 20 }}><button className="e-button e-outline" onClick={() => go("world")}>Enter developer world ↗</button></div></Section>
       <Section id="playground"><Heading id="playground">Enter the <em>system.</em></Heading><div className="e-split"><Art scene={{ title: "Engineering Command Center", path: "assets/developer-playground/command-center.svg" }} paused={paused} /><Terminal jump={jump} /></div><Tags items={["Command center", "File explorer", "RPG character", "Skill tree", "Inventory", "Developer arcade", "Git Animals"]} /><div className="e-actions"><button className="e-button e-outline" onClick={() => go("control")}>Control center ↗</button><button className="e-button e-outline" onClick={() => go("rpg")}>RPG workshop ↗</button></div></Section>
-      <Section id="journal" tone="e-paper"><Heading id="journal">Ideas worth <em>sharing.</em></Heading><Rows items={articles} /><div style={{ marginTop: 20 }}><Link href="https://medium.com/@brajesh31">Read the journal</Link></div></Section>
+      <Section id="journal" tone="e-paper"><Heading id="journal">Ideas worth <em>sharing.</em></Heading><Rows items={articles} /><div style={{ marginTop: 20 }}><Link href="https://medium.com/@brajesh31">Read the journal</Link> <button className="e-button e-outline" onClick={() => go("knowledge")}>Open Engineering Journal ↗</button></div></Section>
       <Section id="now"><div className="e-split"><div><Heading id="now">What's <em>next?</em></Heading><p>Exploring intelligent agents, efficient AI systems, software engineering and creative developer experiences.</p><Link href={PROFILE + "?tab=repositories"}>Recently updated repositories</Link></div>{recent.length ? <Rows items={recent} /> : <p>Recent repository data unavailable.</p>}</div></Section>
       <Section id="lounge"><Heading id="lounge">Between the <em>commits.</em></Heading><Art scene={{ title: "Midnight Coding Studio", path: "assets/developer-playground/midnight-studio.svg" }} paused={paused} /><div className="e-scene-caption"><div className="e-quote">{notes[note]}</div><button className="e-tool" aria-label="Another developer note" onClick={() => setNote((note + 1) % notes.length)}>↻</button></div></Section>
       <Section id="gateway" tone="e-paper"><Heading id="gateway">Where would you<br />like to <em>go?</em></Heading><Rows items={directory.filter(([id]) => !["home", "social", "gateway", "connect"].includes(id)).map(([id, title, description]) => ({ title, description, href: sectionHref(id) }))} /></Section>
@@ -337,8 +286,8 @@ export function ElectricHome({ go, theme, setTheme }: { go: (view: View) => void
       <h2>Build things<br />that <span>matter.</span></h2><p className="e-muted">Brajesh Kumar — software engineer exploring intelligence, technology and the art of building useful software.</p>
       <div className="e-footer-grid">
         <div><strong>Connect</strong>{social.filter(([name]) => ["Portfolio", "GitHub", "LinkedIn", "WakaTime"].includes(name)).map(([name, , href]) => <a key={name} href={href} target="_blank" rel="noreferrer">{name} ↗</a>)}<a href={PORTFOLIO + "/#contact"} target="_blank" rel="noreferrer">Professional contact ↗</a></div>
-        <div><strong>Explore</strong>{["about", "projects", "skills", "research", "journal", "open-source"].map(id => <a key={id} href={sectionHref(id)}>{directory.find(d => d[0] === id)?.[1]}</a>)}</div>
-        <div><strong>Universe</strong>{["universe", "world", "contributions", "playground", "achievements", "odyssey"].map(id => <a key={id} href={sectionHref(id)}>{directory.find(d => d[0] === id)?.[1]}</a>)}</div>
+        <div><strong>Explore</strong>{["about", "projects", "skills", "research", "journal", "open-source"].map(id => <a key={id} href={sectionHref(id)}>{directory.find(d => d[0] === id)?.[1]}</a>)}<a href={BASE + "flagship-projects/"}>Project case-study index ↗</a></div>
+        <div><strong>Universe</strong>{["universe", "world", "contributions", "playground", "achievements", "odyssey"].map(id => <a key={id} href={sectionHref(id)}>{directory.find(d => d[0] === id)?.[1]}</a>)}<a href={BASE + "project-universe/"}>Full Repository Universe ↗</a></div>
         <div><strong>Elsewhere</strong>{social.filter(([name]) => ["YouTube", "X", "Medium", "Instagram", "AI Atlas"].includes(name)).map(([name, , href]) => <a key={name} href={href} target="_blank" rel="noreferrer">{name} ↗</a>)}</div>
       </div>
       <div style={{ marginTop: 30 }}><Art scene={{ title: "The Road Ahead", path: "assets/developer-odyssey/road-ahead.svg" }} paused={paused} /></div>
@@ -347,9 +296,6 @@ export function ElectricHome({ go, theme, setTheme }: { go: (view: View) => void
       <div className="e-footer-bottom"><span>Data snapshot: {snapshot.github?.lastSuccessfulAt?.slice(0, 10) || "unavailable"}</span><button onClick={toggleTheme}>Switch appearance</button><button onClick={() => setAppearance("system")}>Use system appearance{appearance === "system" ? " ✓" : ""}</button><button onClick={() => setPaused(!paused)}>{paused ? "Resume" : "Pause"} motion</button></div>
     </div></footer>
     {progress > 3 && <button className="e-backtop" aria-label="Back to top" onClick={() => jump("home")}>↑</button>}
-    <dialog className="e-dialog" ref={dialog} aria-label="Search Developer Universe" onClose={() => searchButton.current?.focus()} onClick={e => { if (e.target === dialog.current) closeSearch(); }}>
-      <div className="e-dialog-head"><span aria-hidden="true">⌕</span><input ref={searchInput} aria-label="Search sections, projects and technologies" placeholder="Search sections, projects, technologies…" value={query} onChange={e => setQuery(e.target.value)} onKeyDown={e => { if (e.key === "Enter" && searchItems.length) { const href = searchItems[0].href; if (href.startsWith("#e-")) jump(href.slice(3)); else if (href.startsWith("https://")) window.open(href, "_blank", "noopener,noreferrer"); else window.location.assign(href); } }} /><button className="e-tool" onClick={closeSearch} aria-label="Close search">×</button></div>
-      <div className="e-search-results">{searchItems.length ? searchItems.map(item => <a key={item.href + item.name} href={item.href} {...hrefProps(item.href)}>{item.name} ↗</a>) : <p className="e-muted">No matching content.</p>}</div>
-    </dialog>
+
   </div>;
 }
