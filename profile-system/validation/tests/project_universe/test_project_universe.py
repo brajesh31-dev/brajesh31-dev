@@ -132,11 +132,13 @@ class ProjectUniverseTests(unittest.TestCase):
         section, suffix = section.split(END)
         lines = section.decode().strip().split("\n\n")
         self.assertEqual(lines[0], "## 🌌 My Project Universe")
-        self.assertEqual(len(lines), 10)
-        self.assertIn("generated/about/developer-mixtape/dark/mixtape.svg", lines[1])
-        self.assertIn("generated/about/decorations/signal-divider/dark/divider.svg", lines[2])
+        self.assertEqual(len(lines), 11)
+        self.assertIn("assets/developer-world/universe-button.svg", lines[1])
+        self.assertEqual(current.count(b"assets/developer-world/universe-button.svg"), 1)
+        self.assertIn("generated/about/developer-mixtape/dark/mixtape.svg", lines[2])
+        self.assertIn("generated/about/decorations/signal-divider/dark/divider.svg", lines[3])
         self.assertEqual(current.count(b"generated/about/developer-mixtape/dark/mixtape.svg"), 2)  # srcset and fallback src
-        for key, line in zip(COMPONENTS, lines[3:], strict=True):
+        for key, line in zip(COMPONENTS, lines[4:], strict=True):
             self.assertIsNotNone(re.fullmatch(r'<p align="center">(?:<a href="[^"]+">)?<picture>.+</picture>(?:</a>)?</p>', line))
             for theme in ("dark", "light"):
                 self.assertIn(f'project-universe/{key}/{theme}/visual.svg', line)
