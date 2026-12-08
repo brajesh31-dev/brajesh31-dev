@@ -92,11 +92,28 @@ def draw_chart(root, panel, layout, palette, values):
         node(root, "rect", x=1, y=9, width=width-2, height=9, rx=4, fill=palette["border"])
         if values:
             node(root, "rect", x=1, y=9, width=(width-2)*values[0]/100, height=9, rx=4, fill=color)
+    elif kind == "symbol":
+        # Illustrative, non-quantitative marks; never fabricate samples.
+        if key == "sentence-pairs":
+            for index in range(3):
+                x = width/4*(index+1)
+                node(root, "rect", x=x-13, y=5, width=26, height=17, rx=3, fill="none", stroke=color)
+                node(root, "path", d=f"M{x-8} 10h16m-16 5h12", fill="none", stroke=color)
+        elif key == "gpt-parameters":
+            for index in range(5):
+                x = width/6*(index+1)
+                node(root, "rect", x=x-10, y=5, width=20, height=17, rx=3, fill="none", stroke=color)
+                node(root, "path", d=f"M{x-6} 10h12m-12 5h12", fill="none", stroke=color)
+        else:
+            node(root, "path", d=f"M1 13H{width-1}", fill="none", stroke=color, stroke_dasharray="5 4")
+            node(root, "circle", cx=width-8, cy=13, r=5, fill="none", stroke=color)
     else:
         for index in range(3):
             x = width/4*(index+1)
             node(root, "circle", cx=x, cy=13, r=8, fill="none", stroke=color, opacity=0.7)
-            if values and index < len(values) and values[index]:
+            if key == "security-tiers" and values:
+                node(root, "circle", cx=x, cy=13, r=3, fill=color)
+            elif values and index < len(values) and values[index]:
                 node(root, "path", d=f"M{x-4} 13l3 3 5-6", fill="none", stroke=color)
             else:
                 node(root, "line", x1=x-3, x2=x+3, y1=13, y2=13, stroke=color)
