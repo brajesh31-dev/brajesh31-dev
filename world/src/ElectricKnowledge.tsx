@@ -37,7 +37,7 @@ const metric=(id:string)=>researchMetrics.find(m=>m.metricId===id)?.displayValue
 const volumePath=(i:number)=>"assets/publication-library/volume-"+(i+1)+".svg";
 const reading=[
  ["Flagship project case studies","Explore architectures and practical implementations.",base+"flagship-projects/"],
- ["Engineering in Practice","Design, security, delivery and engineering decisions.","#e-engineering"],
+ ["Engineering in Practice","Design, security, delivery and engineering decisions.","#engineering-practice"],
  ["Technical Expertise","Languages, frameworks and tools.","#e-skills"],
  ["Open-source Ecosystem","Libraries, releases and public documentation.","#e-open-source"],
  ["Developer Intelligence","Repository analytics and transparent engineering signals.","#analytics"],
