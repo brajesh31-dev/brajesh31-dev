@@ -1,19 +1,21 @@
 import { useEffect, useRef, useState } from "react";
 import { mainPages, homeSections, worldSections, type View, type Theme } from "./navigation";
-import { projects, locations } from "./data";
+import { projects, technologies } from "./data";
 import "./site-navigation.css";
 
 type SearchItem = { title: string; href: string; keywords: string; group: string };
 const base = import.meta.env.BASE_URL;
 const catalog: SearchItem[] = [
   ...mainPages.map(p => ({ title: p.title, href: "#" + p.id, keywords: p.label, group: "Main pages" })),
-  ...homeSections.filter(s => s[0] !== "home").map(([id,title,keywords]) => ({ title, href: "#e-" + id, keywords, group: "Homepage sections" })),
+  ...homeSections.filter(s => s[0] !== "home").map(([id,title,keywords]) => ({ title, href: "#e-" + id, keywords: id === "skills" ? keywords + " " + technologies.map(t=>t[0]).join(" ") : keywords, group: "Homepage sections" })),
   ...worldSections.map(([id,title]) => ({ title, href: "#" + id, keywords: "developer world", group: "World sections" })),
   ...projects.map(p => ({ title:p.title, href:base+"flagship-projects/"+p.id+"/", keywords:p.description+" "+p.technologies.join(" "), group:"Project case studies" })),
   { title:"Full flagship project index", href:base+"flagship-projects/", keywords:"all projects cases", group:"Supporting pages" },
   { title:"Repository Universe", href:base+"project-universe/", keywords:"galaxy solar metro constellation repository map", group:"Supporting pages" },
   { title:"Sitemap", href:base+"sitemap.xml", keywords:"navigation", group:"Supporting pages" },
-  ...locations.map(([title,description,tag]) => ({ title, href:"#ew-districts", keywords:description+" "+tag, group:"World destinations (directory)" })),
+  { title:"MCP Is Dead", href:"https://brajesh31.medium.com/mcp-is-dead-e2fd0f3ee38e", keywords:"AI systems developer tooling", group:"Engineering articles" },
+  { title:"Why Uber Doesn't Use Cron Jobs", href:"https://brajesh31.medium.com/why-uber-doesnt-use-cron-jobs-8df43b100de4", keywords:"Distributed systems", group:"Engineering articles" },
+  { title:"Why Your API Shouldn't Send Emails", href:"https://brajesh31.medium.com/why-your-api-shouldnt-send-emails-1f9f99de16a9", keywords:"Backend architecture", group:"Engineering articles" },
 ];
 
 export function SiteHeader({ view, theme, paused, toggleTheme, toggleMotion, navigate }: { view: View; theme: Theme; paused: boolean; toggleTheme: () => void; toggleMotion: () => void; navigate: (hash: string) => void }) {
@@ -22,7 +24,6 @@ export function SiteHeader({ view, theme, paused, toggleTheme, toggleMotion, nav
   const [progress,setProgress]=useState(0);
   const dialog=useRef<HTMLDialogElement>(null);
   const searchButton=useRef<HTMLButtonElement>(null);
-  const menuButton=useRef<HTMLButtonElement>(null);
   const input=useRef<HTMLInputElement>(null);
   const header=useRef<HTMLElement>(null);
   const openSearch=()=>{setMenu(false);setQuery("");if(!dialog.current?.open)dialog.current?.showModal();input.current?.focus();};
@@ -52,7 +53,7 @@ export function SiteHeader({ view, theme, paused, toggleTheme, toggleMotion, nav
         <button className="site-tool" aria-label={paused?"Resume motion":"Pause motion"} aria-pressed={paused} onClick={toggleMotion}>{paused?"▶":"Ⅱ"}</button>
         <a className="site-tool site-github" href="https://github.com/brajesh31-dev" aria-label="GitHub" target="_blank" rel="noreferrer">GH</a>
         <a className="site-connect" href="#e-connect" onClick={event=>link("#e-connect",event)}>Connect ↗</a>
-        <button className="site-tool site-mobile" ref={menuButton} aria-label="Toggle navigation" aria-expanded={menu} aria-controls="site-main-navigation" onClick={()=>setMenu(!menu)}>☰</button>
+        <button className="site-tool site-mobile" aria-label="Toggle navigation" aria-expanded={menu} aria-controls="site-main-navigation" onClick={()=>setMenu(!menu)}>☰</button>
       </div>
     </div>
     <div className={"site-nav-wrap"+(menu?" is-open":"")} id="site-main-navigation">
@@ -61,8 +62,8 @@ export function SiteHeader({ view, theme, paused, toggleTheme, toggleMotion, nav
     </div>
     <div className="site-progress" style={{width:progress+"%"}} aria-hidden="true"/>
     <dialog className="site-dialog" ref={dialog} aria-label="Search Developer Universe" onClose={()=>searchButton.current?.focus()} onClick={event=>{if(event.target===dialog.current)dialog.current.close();}}>
-      <div className="site-searchbar"><span aria-hidden="true">⌕</span><input ref={input} aria-label="Search sections, projects and technologies" placeholder="Search pages, sections, projects…" value={query} onChange={event=>setQuery(event.target.value)} onKeyDown={event=>{if(event.key==="Enter"&&results.length){const href=results[0].href;if(href.startsWith("#"))follow(href);else window.location.assign(href);}}}/><button className="site-tool" aria-label="Close search" onClick={()=>dialog.current?.close()}>×</button></div>
-      <div className="site-results">{groups.length?groups.map(group=><div key={group}><h3>{group}</h3>{results.filter(item=>item.group===group).map(item=><a key={item.title+item.href} href={item.href} onClick={event=>link(item.href,event)}><span>{item.title}</span><span aria-hidden="true">↗</span></a>)}</div>):<p>No matching content.</p>}</div>
+      <div className="site-searchbar"><span aria-hidden="true">⌕</span><input ref={input} aria-label="Search sections, projects and technologies" placeholder="Search pages, sections, projects…" value={query} onChange={event=>setQuery(event.target.value)} onKeyDown={event=>{if(event.key==="Enter"&&results.length){const href=results[0].href;if(href.startsWith("#"))follow(href);else if(href.startsWith("https://")){dialog.current?.close();window.open(href,"_blank","noopener,noreferrer");}else window.location.assign(href);}}}/><button className="site-tool" aria-label="Close search" onClick={()=>dialog.current?.close()}>×</button></div>
+      <div className="site-results">{groups.length?groups.map(group=><div key={group}><h3>{group}</h3>{results.filter(item=>item.group===group).map(item=><a key={item.title+item.href} href={item.href} {...(item.href.startsWith("https://")?{target:"_blank",rel:"noreferrer"}:{})} onClick={event=>link(item.href,event)}><span>{item.title}</span><span aria-hidden="true">↗</span></a>)}</div>):<p>No matching content.</p>}</div>
     </dialog>
   </header>;
 }
