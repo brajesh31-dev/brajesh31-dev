@@ -95,17 +95,40 @@ try {
            "Unbalanced Octocat row: "+JSON.stringify(paired));
     await page.screenshot({path:resolve(output,name+"-octocat-pair.png")});
     await page.goto(base+"/brajesh31-dev/#home",{waitUntil:"domcontentloaded"});
+    const shared=page.locator('[data-site-header="shared"]');
+    await shared.waitFor();
+    const nav=shared.getByRole("navigation",{name:"Primary navigation",includeHidden:true});
+    const expected=views.map(view=>"#"+view);
+    assert.deepEqual(await nav.locator("a").evaluateAll(links=>links.map(a=>a.getAttribute("href"))),expected,"All ten canonical routes in fixed order");
+    await shared.evaluate(el=>el.setAttribute("data-persistence-test","original"));
     for(const view of views) {
-      await page.evaluate(view=>location.hash=view,view);
+      if(width<=900){
+        const toggle=shared.getByRole("button",{name:"Toggle navigation"});
+        await toggle.click();
+        assert.equal(await toggle.getAttribute("aria-expanded"),"true");
+      }
+      await nav.locator('a[href="#'+view+'"]').click();
       await page.waitForFunction(view=>location.hash==="#"+view,view);
+      await nav.locator('a[href="#'+view+'"][aria-current="page"]').waitFor({state:"attached"});
+      assert.equal(await shared.getAttribute("data-persistence-test"),"original","Header must remain mounted across routes");
+      assert.equal(await page.locator('[data-site-header="shared"]').count(),1,"Only one site header");
+      assert.deepEqual(await nav.locator("a").evaluateAll(links=>links.map(a=>a.getAttribute("href"))),expected);
       await page.locator("main h1").first().waitFor({state:"visible"});
-      // Allow the hashchange event and React state update to settle.
-      await page.waitForTimeout(120);
       const heading=await page.locator("main h1").first().innerText();
       const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2);
-      report.checks.push({name,view,heading,horizontalOverflow:overflow});
+      const headerOverflow=await shared.evaluate(el=>el.scrollWidth>el.clientWidth+2);
+      assert(!headerOverflow,"Shared header horizontal overflow");
+      if(width<=900)assert.equal(await shared.getByRole("button",{name:"Toggle navigation"}).getAttribute("aria-expanded"),"false");
+      report.checks.push({name,view,heading,horizontalOverflow:overflow,sharedHeader:true,activeRoute:view,headerOverflow});
       if(overflow)report.observations.push(name+"/"+view+": horizontal overflow");
     }
+    // Cross-route section deep links must land on the right page, not on a blank route.
+    await page.evaluate(()=>location.hash="#e-research");
+    await page.locator("#e-research").waitFor({state:"visible"});
+    await nav.locator('a[href="#home"][aria-current="page"]').waitFor({state:"attached"});
+    await page.evaluate(()=>location.hash="#ew-districts");
+    await page.locator("#ew-districts").waitFor({state:"visible"});
+    await nav.locator('a[href="#world"][aria-current="page"]').waitFor({state:"attached"});
     await page.goto(base+"/brajesh31-dev/#home",{waitUntil:"domcontentloaded"});
     const home=page.locator(".electric-home");
     await home.waitFor();
@@ -137,7 +160,7 @@ try {
     await page.keyboard.press("Escape");
     await search.waitFor({state:"hidden"});
     const normalMotion=motion==="no-preference";
-    const motionButton=home.locator(".e-header").getByRole("button",{name:normalMotion?"Pause motion":"Resume motion",exact:true});
+    const motionButton=page.locator(".site-header").getByRole("button",{name:normalMotion?"Pause motion":"Resume motion",exact:true});
     assert.equal(await motionButton.getAttribute("aria-pressed"),String(!normalMotion));
     let artChecks=0;
     if(normalMotion){
@@ -202,19 +225,19 @@ try {
     await worldSearch.getByRole("button",{name:/Cloud & DevOps City/}).click();
     assert.equal(await world.locator(".ew-detail h3").innerText(),"Cloud & DevOps City");
     await worldSearch.waitFor({state:"hidden"});
-    const worldMotion=world.locator(".e-header").getByRole("button",{name:normalMotion?"Pause motion":"Resume motion",exact:true});
+    const worldMotion=page.locator(".site-header button[aria-pressed]");
     await worldMotion.click();
     assert.equal(await world.locator(".ew-artboard img").getAttribute("data-static"),String(normalMotion));
     await worldMotion.click();
     assert.equal(await world.locator(".ew-artboard img").getAttribute("data-static"),String(!normalMotion));
-    const worldTheme=world.getByRole("button",{name:"Switch theme",exact:true});
+    const worldTheme=page.locator(".site-header").getByRole("button",{name:"Switch theme",exact:true});
     await worldTheme.click();
     assert((await page.locator(".app").getAttribute("class")).includes("aurora"),"World theme switch");
     await worldTheme.click();
     if(width<600){
-      const worldMenu=world.getByRole("button",{name:"Toggle navigation"});
+      const worldMenu=page.locator(".site-header").getByRole("button",{name:"Toggle navigation"});
       await worldMenu.click();
-      assert.equal(await world.locator("#ew-menu a").count(),11,"All routes plus portfolio available on mobile");
+      assert.equal(await page.locator("#site-main-navigation nav a").count(),10,"All ten main routes available on mobile");
       await worldMenu.click();
     }
     await world.locator(".ew-selector").getByRole("button",{name:"Earth",exact:true}).click();
@@ -229,7 +252,21 @@ try {
     await world.locator(".ew-detail").getByRole("button",{name:"Explore destination"}).click();
     await page.waitForFunction(()=>location.hash==="#control");
     await page.locator(".electric-world").waitFor({state:"detached"});
+    await page.locator('.site-nav a[href="#control"][aria-current="page"]').waitFor({state:"attached"});
     report.checks.push({name,electricWorld:{scenes:worldScenes,destinations:10,search:true,locationSelection:true,routeNavigation:true,theme:true,motion:true,reducedMotion:!normalMotion,worldOverflow,worldTitleFit}});
+    // Supplementary pages use the same main route catalog, not extra navbar entries.
+    for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
+      const response=await page.goto(base+"/brajesh31-dev/"+path,{waitUntil:"domcontentloaded"});
+      assert.equal(response?.status(),200,"Supporting page resolves");
+      const staticNav=page.locator(".static-site-header nav");
+      assert.deepEqual(await staticNav.locator("a").evaluateAll(links=>links.map(a=>new URL(a.href).hash)),views.map(v=>"#"+v));
+      if(width<=900){const toggle=page.locator(".static-menu");await toggle.click();}
+      await staticNav.locator('a[href$="#world"]').waitFor({state:"visible"});
+      await staticNav.locator('a[href$="#world"]').click();
+      await page.locator(".electric-world").waitFor({state:"visible"});
+      await page.locator('.site-nav a[href="#world"][aria-current="page"]').waitFor({state:"attached"});
+    }
+    report.checks.push({name,navigation:{mainRoutes:10,sharedHeaderPersistent:true,sectionDeepLinks:true,supplementaryPages:3}});
     await context.close();
   }
   // Inspect SVG documents directly, rather than relying only on image decode.
