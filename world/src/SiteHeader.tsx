@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, type View, type Theme } from "./navigation";
+import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, type View, type Theme } from "./navigation";
 import { projects, technologies, journey } from "./data";
 import badgeInventory from "../../profile-system/data/public/achievement-milestones.json";
 import achievementRecords from "../../profile-system/data/public/achievements.json";
@@ -20,6 +20,8 @@ const catalog: SearchItem[] = [
   ...museumSections.map(([id,title]) => ({ title, href:"#"+id, keywords:"achievement museum awards badges recognition", group:"Museum sections" })),
   ...badgeInventory.badges.map((b,i) => ({ title:b.alt, href:"#am-badge-"+i, keywords:"original badge artwork", group:"Museum exhibits" })),
   ...achievementRecords.events.filter(e=>e.publicationStatus==="publish").map((e,i)=>({ title:e.event, href:"#am-event-"+i, keywords:e.result, group:"Hackathon records" })),
+  ...contributionSections.map(([id,title])=>({title,href:"#"+id,keywords:"contribution calendar activity landscapes arcade",group:"Contribution sections"})),
+  ...contributionExhibits.map(([id,title])=>({title,href:"#cu-exhibit-"+id,keywords:"original contribution artwork",group:"Contribution exhibits"})),
   ...projects.map(p => ({ title:p.title, href:base+"flagship-projects/"+p.id+"/", keywords:p.description+" "+p.technologies.join(" "), group:"Project case studies" })),
   { title:"Full flagship project index", href:base+"flagship-projects/", keywords:"all projects cases", group:"Supporting pages" },
   { title:"Repository Universe", href:base+"project-universe/", keywords:"galaxy solar metro constellation repository map", group:"Supporting pages" },
