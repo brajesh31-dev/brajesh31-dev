@@ -896,6 +896,59 @@ try {
       await page.screenshot({path:resolve(output,name+"-electric-research.png")});
       report.checks.push({name,electricResearch:{researchModules:7,frontiers:5,originalArtwork:5,domainExplorer:true,filters:true,moduleInspector:true,methods:true,globalSearch:true,motion:true,sharedHeader:true}});
     }
+    // Page 15: original animated environments, recent-only tracks and canonical language bytes.
+    {
+      const inventory=JSON.parse(await readFile(resolve(root,"profile-system/data/public/project-universe.json"),"utf8"));
+      const repos=inventory.repositories.filter(r=>r.visibility==="public"&&!r.archived&&!r.disabled&&!r.fork).sort((a,b)=>b.createdAt.localeCompare(a.createdAt)||b.name.localeCompare(a.name));
+      const languageTotals=new Map();
+      for(const r of repos)for(const [l,n] of Object.entries(r.languages??{}))if(typeof n==="number"&&n>0)languageTotals.set(l,(languageTotals.get(l)??0)+n);
+      await page.goto(base+"/brajesh31-dev/#home",{waitUntil:"domcontentloaded"});
+      const header=page.locator("[data-site-header=shared]");
+      await header.evaluate(el=>el.dataset.repositoryPersistence="verified");
+      await page.getByRole("link",{name:"Open repository universe ↗",exact:true}).click();
+      const ru=page.locator(".electric-repository");
+      await ru.waitFor({state:"visible"});
+      assert.equal(await header.getAttribute("data-repository-persistence"),"verified");
+      assert.deepEqual(await header.locator(".site-nav a").evaluateAll(links=>links.map(a=>a.hash)),views.map(v=>"#"+v));
+      assert.deepEqual(await ru.locator(".ru-metric-grid strong").allTextContents(),[String(repos.length),String(languageTotals.size),"7"]);
+      assert.equal(await ru.locator(".ru-directory button").count(),7);
+      for(const label of ["Galaxy","Solar System","Mixtape","Constellation","Launch Timeline","Metro Map","Project Map"]){
+        await ru.getByRole("group",{name:"Repository universe environments"}).getByRole("button",{name:label,exact:true}).click();
+        const img=ru.locator(".ru-cockpit img");
+        await img.waitFor();
+        await img.evaluate(el=>el.decode());
+      }
+      assert.equal(await ru.locator(".ru-language").count(),languageTotals.size);
+      assert.equal(await ru.locator(".ru-launch button").count(),Math.min(6,repos.length));
+      assert.deepEqual(await ru.locator(".ru-tracks strong").allTextContents(),repos.slice(0,10).map(r=>r.name));
+      if(repos.length>1){
+        await ru.getByRole("button",{name:"Next repository track",exact:true}).click();
+        assert.equal(await ru.locator(".ru-mixtape h3").innerText(),repos[1].name);
+        await ru.getByRole("button",{name:"Previous repository track",exact:true}).click();
+        assert.equal(await ru.locator(".ru-mixtape h3").innerText(),repos[0].name);
+      }
+      assert.equal(await ru.locator(".ru-row").count(),repos.length);
+      if(repos.length){
+        await ru.getByRole("textbox",{name:"Search repositories",exact:true}).fill(repos[0].name);
+        await ru.locator("#ru-repo-"+repos[0].id).click();
+        const inspector=ru.getByRole("dialog",{name:"Repository details"});
+        await inspector.waitFor();
+        assert.equal(await inspector.locator("h3").innerText(),repos[0].name);
+        await page.keyboard.press("Escape");
+        await inspector.waitFor({state:"hidden"});
+        await ru.getByRole("button",{name:"Clear filters",exact:true}).click();
+        assert.equal(await ru.locator(".ru-row").count(),repos.length);
+      }
+      await page.goto(base+"/brajesh31-dev/#ru-scene-metro",{waitUntil:"domcontentloaded"});
+      await ru.getByRole("group",{name:"Repository universe environments"}).getByRole("button",{name:"Metro Map",exact:true}).waitFor();
+      assert.equal(await ru.getByRole("group",{name:"Repository universe environments"}).getByRole("button",{name:"Metro Map",exact:true}).getAttribute("aria-pressed"),"true");
+      await page.goto(base+"/brajesh31-dev/#repository-universe",{waitUntil:"domcontentloaded"});
+      await ru.waitFor({state:"visible"});
+      await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
+      assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"Repository Universe horizontal overflow");
+      await page.screenshot({path:resolve(output,name+"-electric-repository-universe.png")});
+      report.checks.push({name,electricRepositoryUniverse:{environments:7,repositories:repos.length,languages:languageTotals.size,canonicalData:true,recentTracks:true,inspector:true,sharedHeader:true}});
+    }
     // Supplementary pages use the same main route catalog, not extra navbar entries.
     for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
       const response=await page.goto(base+"/brajesh31-dev/"+path,{waitUntil:"domcontentloaded"});
