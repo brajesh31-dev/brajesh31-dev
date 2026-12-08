@@ -11,10 +11,10 @@
 
 ## Recent completed public workflow runs
 
-- [Deploy Developer Universe](<https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48053342049>) · skipped · 2026-12-08
-- [Deploy Developer Universe](<https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48053332601>) · skipped · 2026-12-08
-- [Audit repository structure](<https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48053329889>) · success · 2026-12-08
-- [Deploy Developer Universe](<https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48053322843>) · skipped · 2026-12-08
-- [Update profile header](<https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48053320611>) · cancelled · 2026-12-08
+- [Contribution City](<https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48055097802>) · success · 2026-12-08
+- [Space Shooter Contribution Game](<https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48055090835>) · success · 2026-12-08
+- [Deploy Developer Universe](<https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48055066288>) · success · 2026-12-08
+- [Deploy Developer Universe](<https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48053561851>) · success · 2026-12-08
+- [Deploy Developer Universe](<https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48053455391>) · success · 2026-12-08
 
 [Public releases](public-releases.md) · [Published packages](published-packages.md) · [Research evidence](research-evidence.md)
