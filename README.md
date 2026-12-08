@@ -799,7 +799,7 @@ Model development, computer vision, generative AI and AI-assisted applications.
 #### Generative AI, LLMs & agents
 
 <p align="center">
-  <img src="https://cdn.simpleicons.org/googlegemini" height="56" alt="Gemini API logo" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/google" height="56" alt="Google Generative AI logo" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/langchain" height="56" alt="LangChain logo" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/langgraph" height="56" alt="LangGraph logo" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/openai/74AA9C" height="56" alt="OpenAI" title="OpenAI" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="56" alt="Hugging Face" title="Hugging Face" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/ollama/FFFFFF" height="56" alt="Ollama" title="Ollama" />
+  <img src="https://cdn.simpleicons.org/googlegemini" height="56" alt="Gemini API logo" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/google" height="56" alt="Google Generative AI logo" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/langchain" height="56" alt="LangChain logo" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/langgraph" height="56" alt="LangGraph logo" />&nbsp;&nbsp;<img src="./assets/technical-expertise/logos/openai.svg" height="56" alt="OpenAI" title="OpenAI" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="56" alt="Hugging Face" title="Hugging Face" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/ollama/FFFFFF" height="56" alt="Ollama" title="Ollama" />
 </p>
 
 ### <img src="./assets/technical-expertise/premium/cloud.svg" width="100%" alt="06 · Cloud, DevOps &amp; Infrastructure" />
