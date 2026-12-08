@@ -43,6 +43,8 @@ jobs:
         run: python3 -B -m unittest discover -s profile-system/validation/tests/publishing -v
       - name: Audit manifest sources, SVGs and direct action pins
         run: python3 -B profile-system/validation/checks/verify_final_profile.py
+      - name: Verify repeat generation from the same committed snapshot
+        run: python3 -B profile-system/validation/checks/verify_repeat_generation.py
 
   browser:
     runs-on: ubuntu-latest
