@@ -31,8 +31,12 @@ class AchievementMuseum(unittest.TestCase):
         self.assertNotIn(b"generated/achievement-milestones",block)
         self.assertEqual(gen.replace(doc),doc)
         self.assertEqual(doc.count(b"https://getaiatlas.com/api/badge/brajesh31-dev"),1)
-        self.assertLess(doc.index("#### Generative AI &amp; LLM".encode()),doc.index(b"https://getaiatlas.com/api/badge/brajesh31-dev"))
-        self.assertLess(doc.index(b"https://getaiatlas.com/api/badge/brajesh31-dev"),doc.index("### ☁️ Cloud &amp; Engineering".encode()))
+        expertise=doc.split(b"<!-- PROFILE-SYSTEM:TECHNICAL-EXPERTISE-E13:START -->",1)[1].split(b"<!-- PROFILE-SYSTEM:TECHNICAL-EXPERTISE-E13:END -->",1)[0]
+        atlas=expertise.index(b"https://getaiatlas.com/api/badge/brajesh31-dev")
+        self.assertLess(expertise.index(b"#### Generative AI, LLMs & agents"),atlas)
+        self.assertLess(expertise.index(b"premium/cloud.svg"),atlas)
+        self.assertLess(expertise.index(b"premium/emerging.svg"),atlas)
+        self.assertLess(expertise.index(b"premium/ai-atlas.svg"),atlas)
     def test_migration_and_scope(self):
         prefix=b"unchanged\n"+gen.AFTER
         suffix=b"\n\nOther content\n\n"
