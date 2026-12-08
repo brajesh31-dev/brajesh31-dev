@@ -618,10 +618,8 @@ try {
       assert.match(await volumeDialog.locator("h3").innerText(),/solar energy/i);
       await volumeDialog.getByRole("button",{name:"Close volume"}).click();
       await library.getByRole("textbox",{name:"Search publication references"}).fill("");
-      await page.getByRole("button",{name:"Search and command palette"}).click();
-      const journalSearch=page.getByRole("dialog",{name:"Search Developer Universe"});
-      await journalSearch.getByRole("textbox",{name:"Search sections, projects and technologies"}).fill("inorganic chemical reaction");
-      await journalSearch.locator('a[href="#kj-volume-4"]').click();
+      // Original journal volume deep links remain valid; global search now opens the standalone library.
+      await page.goto(base+"/brajesh31-dev/#kj-volume-4",{waitUntil:"domcontentloaded"});
       await volumeDialog.waitFor({state:"visible"});
       assert.match(await volumeDialog.locator("h3").innerText(),/inorganic chemical reaction/i);
       await volumeDialog.getByRole("button",{name:"Close volume"}).click();
@@ -1014,6 +1012,66 @@ try {
       assert(await arena.locator("h1").evaluate(el=>el.scrollWidth<=el.clientWidth+2),"Hall of Fame heading overflow");
       await page.screenshot({path:resolve(output,name+"-electric-hackathons.png")});
       report.checks.push({name,electricHackathons:{events:events.length,awards:awards.length,winners:winners.length,participations:participations.length,originalArtwork:true,carousel:true,filters:true,inspector:true,workbench:true,globalSearch:true,sharedHeader:true,motion:true}});
+    }
+    // Page 17: original publication covers, reading desk, filters and contextual navigation.
+    {
+      await page.goto(base+"/brajesh31-dev/#home",{waitUntil:"domcontentloaded"});
+      const header=page.locator("[data-site-header=shared]");
+      await header.evaluate(el=>el.dataset.publicationPersistence="verified");
+      await page.getByRole("link",{name:"Open Publication Library ↗",exact:true}).click();
+      const pl=page.locator(".electric-publications");
+      await pl.waitFor({state:"visible"});
+      assert.equal(await header.getAttribute("data-publication-persistence"),"verified");
+      assert.deepEqual(await header.locator(".site-nav a").evaluateAll(links=>links.map(a=>a.hash)),views.map(v=>"#"+v));
+      assert.equal(await pl.locator(".pl-book").count(),5);
+      assert.equal(await pl.locator(".pl-volume").count(),5);
+      assert.equal(await pl.locator(".pl-topics button").count(),5);
+      assert.equal(await pl.locator(".pl-year-row").count(),5);
+      const artworks=await pl.locator(".pl-books img,#pl-archive img").evaluateAll(async imgs=>Promise.all(imgs.map(async img=>{img.loading="eager";await img.decode();return img.naturalWidth;})));
+      assert.equal(artworks.length,7);
+      assert(artworks.every(w=>w>0));
+      await pl.getByRole("button",{name:"Elsevier",exact:true}).click();
+      assert.equal(await pl.locator(".pl-volume").count(),1);
+      await pl.getByRole("button",{name:"Clear filters",exact:true}).click();
+      await pl.getByRole("button",{name:"2025",exact:true}).click();
+      assert.equal(await pl.locator(".pl-volume").count(),2);
+      await pl.getByRole("button",{name:"Clear filters",exact:true}).click();
+      await pl.getByRole("textbox",{name:"Search research references"}).fill("solar energy");
+      assert.equal(await pl.locator(".pl-volume").count(),1);
+      await pl.locator(".pl-volume").getByRole("button",{name:"Inspect volume ↗"}).click();
+      const reader=pl.getByRole("dialog",{name:"Research reference viewer"});
+      await reader.waitFor();
+      assert.match(await reader.locator("h3").innerText(),/solar energy/i);
+      await reader.getByRole("button",{name:"Next volume",exact:true}).click();
+      assert.match(await reader.locator("h3").innerText(),/inorganic chemical reaction/i);
+      await page.keyboard.press("Escape");
+      await reader.waitFor({state:"hidden"});
+      await pl.getByRole("button",{name:"Clear filters",exact:true}).click();
+      const bookmark=pl.locator("#pl-volume-0 .pl-save");
+      if(await bookmark.getAttribute("aria-pressed")!=="true")await bookmark.click();
+      assert.equal(await pl.locator(".pl-reading-row").count(),1);
+      await pl.getByRole("button",{name:"Toggle list layout"}).click();
+      assert.equal(await pl.locator(".pl-catalog.pl-list").count(),1);
+      await page.goto(base+"/brajesh31-dev/#knowledge",{waitUntil:"domcontentloaded"});
+      await page.goto(base+"/brajesh31-dev/#publication-library",{waitUntil:"domcontentloaded"});
+      await pl.waitFor();
+      assert.equal(await pl.locator(".pl-reading-row").count(),1);
+      await pl.getByRole("button",{name:"Remove saved reference 01"}).click();
+      assert.equal(await pl.locator(".pl-reading-row").count(),0);
+      await page.getByRole("button",{name:"Search and command palette"}).click();
+      const search=page.getByRole("dialog",{name:"Search Developer Universe"});
+      await search.getByRole("textbox",{name:"Search sections, projects and technologies"}).fill("inorganic chemical reaction");
+      await search.locator('a[href="#pl-volume-4"]').click();
+      await reader.waitFor();
+      assert.match(await reader.locator("h3").innerText(),/inorganic chemical reaction/i);
+      await page.keyboard.press("Escape");
+      await reader.waitFor({state:"hidden"});
+      await page.goto(base+"/brajesh31-dev/#publication-library",{waitUntil:"domcontentloaded"});
+      await pl.waitFor();
+      await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
+      assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"Publication Library horizontal overflow");
+      await page.screenshot({path:resolve(output,name+"-electric-publications.png")});
+      report.checks.push({name,electricPublications:{references:5,originalArtwork:7,filters:true,readingDesk:true,sessionPersistence:true,volumeViewer:true,globalSearch:true,sharedHeader:true}});
     }
     // Supplementary pages use the same main route catalog, not extra navbar entries.
     for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
