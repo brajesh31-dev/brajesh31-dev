@@ -71,7 +71,9 @@ class TestLanguageAnalytics(unittest.TestCase):
         self.assertEqual(len(rows),2)
         self.assertTrue(all(row.count(b'width="50%"')==2 and b"</a><a " in row for row in rows))
         self.assertEqual(readme.remove_legacy(readme.outside_block(document)),readme.outside_block(document))
-        self.assertEqual(document.count(b"assets/pixel-world.svg"),1)
+        self.assertNotIn(b"assets/pixel-world.svg", document)
+        for asset in (b"metropolis.svg", b"space-station.svg", b"world-connection.svg"):
+            self.assertEqual(document.count(b"assets/developer-world/" + asset), 1)
         for key in readme.KEYS:
             for theme in ("dark","light"):
                 validate_svg(SYSTEM/readme.FOLDER/key/theme/"visual.svg")
