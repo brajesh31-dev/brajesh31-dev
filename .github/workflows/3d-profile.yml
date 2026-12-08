@@ -38,4 +38,6 @@ jobs:
           set -euo pipefail
           test -s profile-3d-contrib/profile-night-rainbow.svg
           test -s profile-3d-contrib/profile-season-animate.svg
-          bash scripts/publish-profile-files.sh profile-3d-contrib/*.svg
+          mkdir -p profile-system/generated/contribution-universe/3d-map
+          cp profile-3d-contrib/*.svg profile-system/generated/contribution-universe/3d-map/
+          bash scripts/publish-profile-files.sh profile-system/generated/contribution-universe/3d-map/*.svg
