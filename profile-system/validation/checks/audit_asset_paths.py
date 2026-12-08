@@ -29,7 +29,7 @@ def main():
     paths = subprocess.check_output(["git", "-C", str(ROOT), "ls-files", "-z"]).decode().split("\0")
     tracked = set(filter(None, paths))
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    result = validate(readme, ROOT)
+    readme_result = validate(readme, ROOT)
     manifest = json.loads((ROOT / "profile-system/config/output-ownership.json").read_text())
     owned = set()
     for workflow, patterns in manifest["outputs"].items():
@@ -45,9 +45,29 @@ def main():
                 assert matched <= tracked, pattern
                 owned.update(matched)
     assert len(owned) == 28, f"Expected 27 migrated artwork paths and website data, got {len(owned)}"
+    registered = set()
     for asset in json.loads((ROOT / "profile-system/ASSET_MANIFEST.json").read_text())["assets"]:
         p = "profile-system/" + asset["path"]
         assert p in tracked and not retired(p), p
+        assert p not in registered, f"Duplicate manifest path: {p}"
+        registered.add(p)
+    generated = {p for p in tracked if p.startswith(BASE)}
+    unclassified = sorted(generated - registered - owned)
+    # Historical generated artwork is not necessarily disposable. Report exact
+    # literal consumers before any separate, explicitly reviewed cleanup.
+    # Dynamic references and external consumers still require manual review.
+    consumers = {}
+    for p in unclassified:
+        result = subprocess.run(
+            ["git", "-C", str(ROOT), "grep", "-I", "-l", "-F",
+             "-e", p, "-e", p.removeprefix("profile-system/"), "--",
+             ".", ":(exclude)profile-system/generated/**",
+             ":(exclude)assets/**"],
+            capture_output=True, text=True, check=False)
+        if result.returncode not in (0, 1):
+            raise RuntimeError(result.stderr)
+        if result.stdout:
+            consumers[p] = result.stdout.splitlines()
     for ref in re.findall(r'(?:src|href|srcset)="\./([^"#?]+)', readme):
         assert not retired(ref), ref
     assert "dashboard-compact.svg" not in readme
@@ -62,7 +82,11 @@ def main():
     if not args.allow_retired:
         assert not obsolete, f"Retired paths returned: {obsolete}"
     print(json.dumps({"tracked_files": len(tracked), "owned_outputs": len(owned),
-                      "retired_paths_present": obsolete, "readme": result}, indent=2))
+                      "retired_paths_present": obsolete,
+                      "registered_assets": len(registered),
+                      "unclassified_generated_assets": unclassified,
+                      "unclassified_literal_consumers": consumers,
+                      "readme": readme_result}, indent=2))
 
 if __name__ == "__main__":
     main()
