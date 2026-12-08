@@ -1,0 +1,73 @@
+/* Page 16 — Intelligence Laboratory. Shared navigation and theme remain global. */
+.electric-research .ar-accent{color:var(--electric-accent)}
+.electric-research .ar-kicker{margin-top:32px}
+.electric-research .ar-hero h1{font-size:clamp(3rem,9vw,9rem);line-height:.91}
+.electric-research .ar-intro{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end;margin-bottom:28px}
+.electric-research .ar-intro p{margin:0}
+.electric-research .ar-lab{background:var(--electric-panel);border:1px solid var(--electric-line)}
+.electric-research .ar-labtop{display:flex;justify-content:space-between;gap:12px;padding:16px 20px;border-bottom:1px solid var(--electric-line);color:var(--electric-muted)}
+.electric-research .ar-labbody{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr)}
+.electric-research .ar-neural{background:#101828;min-height:340px;padding:clamp(16px,3vw,42px);display:grid;place-items:center}
+.electric-research .ar-neural svg{display:block;width:100%;max-width:680px;height:auto}
+.electric-research .ar-pulse{stroke-dasharray:5 8;animation:ar-flow 1.8s linear infinite}
+@keyframes ar-flow{to{stroke-dashoffset:-26}}
+.electric-research.e-paused .ar-pulse{animation:none}
+.electric-research .ar-labside{display:flex;flex-direction:column;justify-content:space-between;gap:20px;border-left:1px solid var(--electric-line);padding:clamp(18px,3vw,38px);min-width:0}
+.electric-research .ar-labside h3{font-size:clamp(25px,3.5vw,44px);letter-spacing:-.045em;line-height:1.1;margin:16px 0}
+.electric-research .ar-labside p{font-size:14px}
+.electric-research .ar-lab-buttons{display:grid;gap:8px;margin-top:20px}
+.electric-research .ar-lab-buttons button,.electric-research .ar-tabs button{background:none;border:1px solid var(--electric-line);padding:12px 14px;font-size:13px;cursor:pointer;text-align:left}
+.electric-research .ar-lab-buttons button[aria-pressed=true]{color:var(--electric-accent);border-color:var(--electric-blue);box-shadow:inset 3px 0 var(--electric-blue)}
+.electric-research .ar-labside>.e-button{align-self:start;white-space:normal}
+.electric-research .ar-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--electric-line);margin-top:26px}
+.electric-research .ar-metrics>div{padding:22px 14px;border-right:1px solid var(--electric-line);min-width:0}
+.electric-research .ar-metrics>div:last-child{border-right:0}
+.electric-research .ar-metrics strong{display:block;font-size:clamp(30px,5.3vw,74px);letter-spacing:-.07em;line-height:1}
+.electric-research .ar-metrics small{display:block;color:var(--electric-muted);font-size:13px;line-height:1.5;margin-top:10px}
+.electric-research .ar-jumps{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.electric-research .ar-jumps a{border:1px solid var(--electric-line);color:var(--electric-muted);padding:11px 14px;font-size:13px}
+.electric-research .ar-jumps a:hover{border-color:var(--electric-accent);color:var(--electric-accent)}
+.electric-research .ar-art{display:grid;place-items:center;overflow:hidden;background:#101828;border:1px solid var(--electric-line);margin:24px 0 0;min-width:0}
+.electric-research .ar-art img{display:block;width:100%;height:auto;max-height:850px;object-fit:contain}
+.electric-research .ar-fallback{text-align:center;padding:26px;color:#e2eaff;font-size:13px}
+.electric-research .ar-fallback p{color:#b8c8e8;margin:10px 0;font-size:12px}
+.electric-research .ar-fallback a{color:#b8c8e8;text-decoration:underline}
+.electric-research .ar-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 14px}
+.electric-research .ar-tabs button[aria-pressed=true]{background:var(--electric-action);color:white;border-color:var(--electric-action)}
+.electric-research .ar-architecture-stage .ar-art{margin:0}
+.electric-research .ar-caption{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 22px;border:1px solid var(--electric-line);border-top:0;background:var(--electric-panel)}
+.electric-research .ar-caption strong{font-size:20px;display:block;letter-spacing:-.035em}
+.electric-research .ar-caption small{font-size:13px;color:var(--electric-muted);display:block;margin-top:8px}
+.electric-research .ar-search{display:flex;gap:10px;margin-top:24px}
+.electric-research .ar-search input{flex:1;min-width:0;font:inherit;font-size:14px;padding:14px;background:var(--electric-panel);color:var(--electric-fg);border:1px solid var(--electric-line);border-radius:0}
+.electric-research .ar-modules,.electric-research .ar-specs,.electric-research .ar-frontiers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:24px}
+.electric-research .ar-module,.electric-research .ar-specs article,.electric-research .ar-frontiers article{min-width:0;border:1px solid var(--electric-line);background:var(--electric-panel);padding:clamp(18px,3vw,32px)}
+.electric-research .ar-module{display:flex;flex-direction:column;align-items:flex-start;gap:14px;scroll-margin-top:140px}
+.electric-research .ar-module h3,.electric-research .ar-frontiers h3{font-size:clamp(22px,3vw,35px);letter-spacing:-.045em;line-height:1.15;margin:0;overflow-wrap:anywhere}
+.electric-research .ar-module p{margin:0;font-size:14px}
+.electric-research .ar-module .e-button{margin-top:auto;white-space:normal}
+.electric-research .ar-specs strong{display:block;font-size:clamp(46px,8vw,112px);letter-spacing:-.08em;line-height:1;margin:24px 0}
+.electric-research .ar-specs h3{font-size:clamp(21px,2.9vw,34px);letter-spacing:-.04em;margin:12px 0}
+.electric-research .ar-note{border-left:3px solid var(--electric-blue);background:var(--electric-panel);color:var(--electric-muted);padding:16px 20px;font-size:13px;line-height:1.75;margin:22px 0}
+.electric-research .e-blue .ar-note{border-color:white}
+.electric-research .ar-process{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:20px}
+.electric-research .ar-process>div{background:var(--electric-panel);border:1px solid var(--electric-line);padding:18px 14px;min-width:0}
+.electric-research .ar-process strong{display:block;margin-top:12px;font-size:15px;overflow-wrap:anywhere}
+.electric-research .ar-frontiers article:last-child{grid-column:1/-1}
+.electric-research .ar-frontiers h3{margin:14px 0}
+.electric-research .ar-proposed{display:inline-block;border:1px solid var(--electric-line);padding:7px 10px;color:var(--electric-muted)}
+.electric-research .ar-destinations{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.electric-research .ar-destinations a{min-width:0;display:flex;flex-direction:column;justify-content:space-between;gap:20px;padding:clamp(18px,3vw,30px);min-height:160px;background:var(--electric-panel);border:1px solid var(--electric-line)}
+.electric-research .ar-destinations strong{font-size:clamp(20px,2.6vw,32px);line-height:1.15;letter-spacing:-.045em}
+.electric-research .ar-destinations a:hover{border-color:var(--electric-accent)}
+.electric-research .ar-sources{margin:24px 0;border-top:1px solid var(--electric-line)}
+.electric-research .ar-sources>div{display:grid;grid-template-columns:1fr 1.4fr;gap:16px;border-bottom:1px solid var(--electric-line);padding:18px 0}
+.electric-research .ar-sources span{color:var(--electric-muted);font-size:13px;line-height:1.6}
+.electric-research .ar-dialog{position:fixed;margin:auto;width:min(620px,92vw);max-height:88vh;overflow:auto;background:var(--electric-panel);color:var(--electric-fg);border:1px solid var(--electric-line);padding:0;box-shadow:0 25px 60px #0006}
+.electric-research .ar-dialog::backdrop{background:#000b}
+.electric-research .ar-dialoghead{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 20px;border-bottom:1px solid var(--electric-line)}
+.electric-research .ar-dialogbody{padding:clamp(18px,4vw,32px)}
+.electric-research .ar-dialogbody h3{font-size:clamp(26px,4vw,42px);letter-spacing:-.045em;line-height:1.12;margin:18px 0}
+@media(max-width:900px){.electric-research .ar-labbody{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}.electric-research .ar-module{scroll-margin-top:84px}}
+@media(max-width:650px){.electric-research .ar-hero h1{font-size:clamp(2.8rem,11vw,5rem)}.electric-research .ar-intro,.electric-research .ar-labbody{grid-template-columns:1fr}.electric-research .ar-intro .e-button{justify-self:start}.electric-research .ar-labside{border-left:0;border-top:1px solid var(--electric-line)}.electric-research .ar-neural{min-height:240px;padding:12px}.electric-research .ar-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.electric-research .ar-metrics>div{padding:16px 10px}.electric-research .ar-metrics>div:nth-child(2){border-right:0}.electric-research .ar-metrics>div:nth-child(-n+2){border-bottom:1px solid var(--electric-line)}.electric-research .ar-metrics small{font-size:11px}.electric-research .ar-modules,.electric-research .ar-specs,.electric-research .ar-frontiers,.electric-research .ar-destinations{grid-template-columns:1fr}.electric-research .ar-process{grid-template-columns:repeat(2,minmax(0,1fr))}.electric-research .ar-caption{flex-wrap:wrap;padding:16px}.electric-research .ar-sources>div{grid-template-columns:1fr;gap:8px}.electric-research .ar-destinations a{min-height:120px}}
+@media(prefers-reduced-motion:reduce){.electric-research .ar-pulse{animation:none}}
