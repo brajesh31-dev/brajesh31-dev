@@ -55,7 +55,7 @@ class HeaderTests(unittest.TestCase):
             self.assertIn(handle, self.block)
         for _, _, _, url, _, _ in self.config["links"]:
             self.assertIn(f'href="{url}"', self.block)
-        for text in ("-40%", "−40%", "98.47%", "15 ms", "SOC 2", "ISO 27001"):
+        for text in ("-40%", "−40%", "SOC 2", "ISO 27001"):
             self.assertNotIn(text, self.block)
 
     def test_manifest_svg_accessibility_and_theming(self):
@@ -76,7 +76,7 @@ class HeaderTests(unittest.TestCase):
     def test_public_snapshots_and_cards_are_synchronized(self):
         pages = {path.stem: json.loads(path.read_bytes()) for path in (SYSTEM / "data/public").glob("*.json")}
         expected = {"developer-profile", "github-statistics", "developer-activity", "engineering-impact",
-                    "production-metrics", "project-performance", "achievements"}
+                    "research-signals", "project-performance", "achievements"}
         self.assertTrue(expected <= pages.keys())
         pages = {name: pages[name] for name in expected}
         original = self.snapshot["sources"]["downloads"]["data"]
@@ -89,7 +89,7 @@ class HeaderTests(unittest.TestCase):
             self.assertEqual(page["schemaVersion"], 1)
         for name, page in pages.items():
             self.assertTrue((SYSTEM / f"documentation/seo/{name}.md").read_text(encoding="utf8").startswith("# "))
-        for key, page in (("engineering-impact", "engineering-impact"), ("impact-in-production", "production-metrics"),
+        for key, page in (("engineering-impact", "engineering-impact"), ("impact-in-production", "research-signals"),
                           ("project-performance", "project-performance")):
             for theme in ("dark", "light"):
                 path = SYSTEM / f"generated/header/dashboards/{key}/{theme}/dashboard.svg"
@@ -98,14 +98,23 @@ class HeaderTests(unittest.TestCase):
                 self.assertEqual(json.loads(root.find(SVG + "metadata").text), pages[page])
                 groups = [child for child in root if child.get("id", "").startswith("panel-")]
                 self.assertEqual(len(groups), 4)
+                self.assertEqual({group.get("transform").split()[-1] for group in groups}, {"66)"})
+                compact = validate_svg(path.with_name("dashboard-compact.svg"))
+                self.assertEqual(compact.get("viewBox"), root.get("viewBox"))
+                self.assertEqual([g.get("transform") for g in compact if g.get("id", "").startswith("panel-")], [g.get("transform") for g in groups])
                 for group, metric in zip(groups, pages[page]["metrics"], strict=True):
                     text_nodes = group.findall(SVG + "text")
                     values = [element.text for element in text_nodes]
                     self.assertGreaterEqual(int(text_nodes[1].get("y")) - int(text_nodes[0].get("y")), 34)
                     self.assertEqual(values[0], metric["displayValue"])
                     self.assertIn(metric["displayValue"], self.block)
-                if page == "production-metrics":
+                if page == "research-signals":
                     self.assertEqual(len(root.findall(f".//{SVG}polyline")), 0)
+        self.assertEqual([m["value"] for m in pages["research-signals"]["metrics"]], [5, 7, 1360000, 12000000])
+        self.assertTrue(all(m["verificationStatus"] == "developer-supplied" for m in pages["research-signals"]["metrics"]))
+        project = pages["project-performance"]["metrics"]
+        self.assertEqual(project[1]["verificationStatus"], "developer-stated-target")
+        self.assertEqual(project[1]["status"], "target_not_measured")
         for asset in self.assets:
             if asset["subsection"] == "statistics-badges":
                 root = validate_svg(SYSTEM / asset["path"])
