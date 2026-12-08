@@ -388,6 +388,67 @@ try {
     assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"BrajeshOS horizontal overflow");
     await page.screenshot({path:resolve(output,name+"-electric-control.png")});
     report.checks.push({name,electricControl:{modules:6,commands:13,history:true,unknownCommand:true,clear:true,explorer:true,originalGallery:3,publicSnapshot:true,sectionDeepLink:true}});
+    // Page 05 uses generated data, not a hard-coded language or repository list.
+    await page.goto(base+"/brajesh31-dev/#analytics",{waitUntil:"domcontentloaded"});
+    const intelligence=page.locator(".electric-intelligence");
+    await intelligence.waitFor({state:"visible"});
+    const publicData=JSON.parse(await readFile(resolve(root,"world/public/data/github-profile.json"),"utf8"));
+    const headerData=JSON.parse(await readFile(resolve(root,"profile-system/data/analytics/status/header-snapshot.json"),"utf8")).sources;
+    await intelligence.locator(".ei-lang-rows").waitFor({state:"visible"});
+    assert.equal(await intelligence.locator(".ei-lang-rows button").count(),Object.keys(publicData.languages).length);
+    assert.equal(await intelligence.locator(".ei-repo").count(),publicData.repositories.length);
+    const firstLanguage=Object.entries(publicData.languages).sort((a,b)=>b[1]-a[1])[0]?.[0];
+    if(firstLanguage){
+      await intelligence.locator(".ei-lang-rows button").filter({has:page.locator("strong",{hasText:firstLanguage})}).first().click();
+      assert.equal(await intelligence.getByRole("combobox",{name:"Filter by primary language"}).inputValue(),firstLanguage);
+      assert.equal(await intelligence.locator(".ei-repo").count(),publicData.repositories.filter(r=>r.language===firstLanguage).length);
+    }
+    await intelligence.getByRole("button",{name:"Reset",exact:true}).click();
+    if(publicData.repositories.length){
+      const repoName=publicData.repositories[0].name;
+      await intelligence.getByRole("textbox",{name:"Search repositories"}).fill(repoName);
+      assert((await intelligence.locator(".ei-repo strong").allTextContents()).includes(repoName));
+    }
+    await intelligence.getByRole("button",{name:"Reset",exact:true}).click();
+    const testedArt=[];
+    for(const id of ["visuals","activity","health","impact"]){
+      const section=intelligence.locator("#ei-"+id);
+      const tabs=section.locator(".ei-gallery .e-tabs button");
+      for(let i=0;i<await tabs.count();i++){
+        await tabs.nth(i).click();
+        const img=section.locator(".ei-gallery .ei-art img");
+        await img.waitFor({state:"attached"});
+        const loaded=await img.evaluate(async el=>{el.loading="eager";await el.decode();return {width:el.naturalWidth,src:el.currentSrc};});
+        assert(loaded.width>0&&(loaded.src.startsWith(base+"/brajesh31-dev/")||loaded.src.startsWith("data:image/")),"Analytics original artwork must decode locally");
+        testedArt.push(await tabs.nth(i).innerText());
+      }
+    }
+    const galleryImg=intelligence.locator("#ei-visuals .ei-gallery .ei-art img");
+    await page.locator(".site-header button[aria-pressed]").click();
+    await intelligence.locator('#ei-visuals .ei-gallery .ei-art img[data-static="'+String(normalMotion)+'"]').waitFor({state:"attached"});
+    await galleryImg.evaluate(async el=>{el.loading="eager";await el.decode()});
+    await page.locator(".site-header button[aria-pressed]").click();
+    await intelligence.locator('#ei-visuals .ei-gallery .ei-art img[data-static="'+String(!normalMotion)+'"]').waitFor({state:"attached"});
+    for(const days of [7,30,90]){
+      await intelligence.getByRole("button",{name:days+"D",exact:true}).click();
+      const total=headerData.downloads?.data?.totals?.[String(days)];
+      assert.equal(await intelligence.locator(".ei-download-total").innerText(),typeof total==="number"?total.toLocaleString("en-US"):"—");
+      assert.equal(await intelligence.locator(".ei-bars button").count(),headerData.downloads?.data?.daily?.slice(-days).length??0);
+    }
+    await intelligence.getByRole("button",{name:"30D",exact:true}).click();
+    await page.getByRole("button",{name:"Search and command palette"}).click();
+    const intelSearch=page.getByRole("dialog",{name:"Search Developer Universe"});
+    await intelSearch.getByRole("textbox",{name:"Search sections, projects and technologies"}).fill("Package and release intelligence");
+    await intelSearch.locator('a[href="#ei-packages"]').click();
+    await page.waitForFunction(()=>location.hash==="#ei-packages");
+    await page.locator('.site-nav a[href="#analytics"][aria-current="page"]').waitFor({state:"attached"});
+    await page.goto(base+"/brajesh31-dev/#analytics",{waitUntil:"domcontentloaded"});
+    await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
+    const intelOverflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2);
+    const intelTitleFit=await intelligence.locator("h1").evaluate(h=>h.scrollWidth<=h.clientWidth+2);
+    assert(!intelOverflow&&intelTitleFit,"Intelligence page or heading overflows");
+    await page.screenshot({path:resolve(output,name+"-electric-intelligence.png")});
+    report.checks.push({name,electricIntelligence:{languages:Object.keys(publicData.languages).length,repositories:publicData.repositories.length,originalGallerySelections:testedArt.length,filters:true,downloadWindows:true,search:true,motion:true,intelOverflow,intelTitleFit}});
     // Supplementary pages use the same main route catalog, not extra navbar entries.
     for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
       const response=await page.goto(base+"/brajesh31-dev/"+path,{waitUntil:"domcontentloaded"});
