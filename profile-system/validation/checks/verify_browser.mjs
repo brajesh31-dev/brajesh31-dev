@@ -577,6 +577,66 @@ try {
       await page.screenshot({path:resolve(output,name+"-electric-contributions.png")});
       report.checks.push({name,electricContributions:{exhibits:14,canonicalCounts:true,calendar:true,landscapes:true,livingWorlds:true,arcade:true,deepLink:true}});
     }
+    // Page 10: canonical article links, research illustrations and publication volumes.
+    {
+      await page.goto(base+"/brajesh31-dev/#knowledge",{waitUntil:"domcontentloaded"});
+      const library=page.locator(".electric-knowledge");
+      await library.waitFor({state:"visible"});
+      const journalBlock=readme.match(/<!-- BLOG-POST-LIST:START -->([\s\S]*?)<!-- BLOG-POST-LIST:END -->/)?.[1]??"";
+      const journalLinks=[...journalBlock.matchAll(/<a\s+href="([^"]+)"[^>]*>\s*<img\s+src="\.\/profile-system\/generated\/engineering-journal\/article-\d+\.svg"/g)].map(m=>m[1].replace(/&amp;/g,"&").replace(/&quot;/g,'"'));
+      assert(journalLinks.length>0,"Canonical journal links exist");
+      assert.deepEqual(await library.locator(".kj-articles article>a").evaluateAll(links=>links.map(a=>a.getAttribute("href"))),journalLinks);
+      assert.equal(await library.locator(".kj-modules article").count(),7);
+      assert.equal(await library.locator(".kj-books button").count(),5);
+      assert.equal(await library.locator(".kj-frontiers article").count(),5);
+      const title=await library.locator(".kj-articles h3").first().innerText();
+      await library.getByRole("textbox",{name:"Search technical articles"}).fill(title);
+      assert.equal(await library.locator(".kj-articles article").count(),1);
+      await library.getByRole("button",{name:"Reset",exact:true}).click();
+      assert.equal(await library.locator(".kj-articles article").count(),journalLinks.length);
+      const originalArt=new Set();
+      for(const name of ["Foundation Models","Speech Intelligence","Efficient AI","Proposed Frontiers"]){
+        await library.getByRole("button",{name,exact:true}).click();
+        const art=library.locator(".kj-research-stage .kj-art");
+        originalArt.add(await art.getAttribute("data-art"));
+        const img=art.locator("img");
+        assert(await img.evaluate(async el=>{el.loading="eager";await el.decode();return el.naturalWidth>0}));
+      }
+      const illustrations=await library.locator("main .kj-art").evaluateAll(async figures=>Promise.all(figures.map(async f=>{
+        const img=f.querySelector("img");if(!img)throw Error("Missing artwork: "+f.dataset.art);img.loading="eager";await img.decode();
+        return {path:f.dataset.art,src:img.currentSrc,width:img.naturalWidth};
+      })));
+      for(const image of illustrations){assert(image.width>0&&(image.src.startsWith(base+"/brajesh31-dev/")||image.src.startsWith("data:image/")));originalArt.add(image.path);}
+      assert.equal(originalArt.size,13+journalLinks.length,"All original research and journal illustrations are represented");
+      await library.locator("#kj-module-2 button").click();
+      assert.equal(await library.locator("#kj-module-2 button").getAttribute("aria-expanded"),"true");
+      await library.getByRole("textbox",{name:"Search publication references"}).fill("solar energy");
+      assert.equal(await library.locator(".kj-books button").count(),1);
+      await library.locator(".kj-books button").click();
+      const volumeDialog=library.locator(".kj-dialog");
+      await volumeDialog.waitFor({state:"visible"});
+      assert.match(await volumeDialog.locator("h3").innerText(),/solar energy/i);
+      await volumeDialog.getByRole("button",{name:"Close volume"}).click();
+      await library.getByRole("textbox",{name:"Search publication references"}).fill("");
+      await page.getByRole("button",{name:"Search and command palette"}).click();
+      const journalSearch=page.getByRole("dialog",{name:"Search Developer Universe"});
+      await journalSearch.getByRole("textbox",{name:"Search sections, projects and technologies"}).fill("inorganic chemical reaction");
+      await journalSearch.locator('a[href="#kj-volume-4"]').click();
+      await volumeDialog.waitFor({state:"visible"});
+      assert.match(await volumeDialog.locator("h3").innerText(),/inorganic chemical reaction/i);
+      await volumeDialog.getByRole("button",{name:"Close volume"}).click();
+      const image=library.locator(".kj-research-stage img");
+      const oldSrc=await image.getAttribute("src");
+      await page.locator(".site-header button[aria-pressed]").click();
+      assert.notEqual(await image.getAttribute("src"),oldSrc);
+      await page.locator(".site-header button[aria-pressed]").click();
+      await page.goto(base+"/brajesh31-dev/#knowledge",{waitUntil:"domcontentloaded"});
+      await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
+      assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"Knowledge page horizontal overflow");
+      assert(await library.locator("h1").evaluate(h=>h.scrollWidth<=h.clientWidth+2),"Knowledge heading overflow");
+      await page.screenshot({path:resolve(output,name+"-electric-knowledge.png")});
+      report.checks.push({name,electricKnowledge:{articles:journalLinks.length,researchModules:7,publicationVolumes:5,proposedDirections:5,originalArtwork:originalArt.size,articleSearch:true,publicationSearch:true,volumeViewer:true,globalSearch:true,motion:true}});
+    }
     // Supplementary pages use the same main route catalog, not extra navbar entries.
     for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
       const response=await page.goto(base+"/brajesh31-dev/"+path,{waitUntil:"domcontentloaded"});
