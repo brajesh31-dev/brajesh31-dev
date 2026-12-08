@@ -11,7 +11,7 @@ export const mainPages = [
   { id: "contributions", label: "Contributions", title: "Contribution Universe" },
   { id: "knowledge", label: "Journal", title: "Knowledge & Engineering Journal" },
 ] as const;
-export const supplementaryPages = [{id:"about",label:"About Me",title:"About Me"},{id:"expertise",label:"Technical Expertise",title:"Technical Expertise"},{id:"engineering-practice",label:"Engineering in Practice",title:"Engineering in Practice"},{id:"open-source",label:"Open-Source Ecosystem",title:"Open-Source Ecosystem"}] as const;
+export const supplementaryPages = [{id:"about",label:"About Me",title:"About Me"},{id:"expertise",label:"Technical Expertise",title:"Technical Expertise"},{id:"engineering-practice",label:"Engineering in Practice",title:"Engineering in Practice"},{id:"open-source",label:"Open-Source Ecosystem",title:"Open-Source Ecosystem"},{id:"research-observatory",label:"AI Research Observatory",title:"AI Research Observatory"}] as const;
 export const openSourceSections = [["os-top","Open-source exhibition"],["os-packages","Package registry and downloads"],["os-repos","Public repository exhibition"],["os-releases","Software release timeline"],["os-contributions","External open-source contributions"],["os-docs","Open engineering standards"],["os-collaborate","Contributor gateway"],["os-transparency","Open-source data and transparency"],["os-next","Continue exploring open source"]] as const;
 export const expertiseSections = [["te-top","Technology atlas"],["te-catalog","Technology exhibition"],["te-evidence","Technology in practice"],["te-stack","Connected engineering stack"],["te-atlas","AI Atlas"],["te-directory","Technology domain index"],["te-transparency","Technology transparency"],["te-next","Continue exploring expertise"]] as const;
 export type View = typeof mainPages[number]["id"] | typeof supplementaryPages[number]["id"];
@@ -110,6 +110,11 @@ export const engineeringSections = [
   ["epr-evidence","Public engineering evidence"],["epr-documentation","Engineering documentation"],
   ["epr-projects","Applied engineering"],["epr-next","Continue exploring engineering"],
 ] as const;
+export const researchSections = [
+ ["ar-top","Intelligence Laboratory"],["ar-architectures","Architecture observatory"],["ar-modules","Research module directory"],
+ ["ar-specifications","Model specification laboratory"],["ar-methods","Research methods"],["ar-frontier","Research frontier"],
+ ["ar-projects","Applied AI engineering"],["ar-sources","Research transparency"],["ar-next","Connected knowledge"],
+] as const;
 export function resolveHash(hash: string): { view: View; anchor?: string } {
   const id = hash.replace(/^#/, "");
   if (supplementaryPages.some(page => page.id === id)) return { view: id as View };
@@ -128,5 +133,6 @@ export function resolveHash(hash: string): { view: View; anchor?: string } {
   if (contributionSections.some(section => section[0] === id) || contributionExhibits.some(exhibit => "cu-exhibit-"+exhibit[0] === id)) return { view: "contributions", anchor: id };
   if (knowledgeSections.some(section => section[0] === id) || /^kj-module-[0-6]$/.test(id) || /^kj-volume-[0-4]$/.test(id)) return { view: "knowledge", anchor: id };
   if (engineeringSections.some(section => section[0] === id)) return { view: "engineering-practice", anchor: id };
+  if (researchSections.some(section => section[0] === id) || /^ar-module-[0-6]$/.test(id)) return { view: "research-observatory", anchor: id };
   return { view: "home" };
 }
