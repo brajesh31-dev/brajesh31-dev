@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { mainPages, homeSections, worldSections, journeySections, type View, type Theme } from "./navigation";
+import { mainPages, homeSections, worldSections, journeySections, projectSections, type View, type Theme } from "./navigation";
 import { projects, technologies, journey } from "./data";
 import "./site-navigation.css";
 
