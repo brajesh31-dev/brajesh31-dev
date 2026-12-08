@@ -50,6 +50,7 @@ for attempt in 1 2 3; do
     git diff --cached --exit-code -- profile-system/generated/header/hero-banner \
         profile-system/generated/header/professional-status
     python3 -B profile-system/validation/checks/validate_header_scope.py "$base"
+    python3 -B profile-system/validation/checks/validate_readme_integration.py
 
     files=()
     while IFS= read -r -d '' file; do files+=("$file"); done < <(git diff --cached --name-only -z)
