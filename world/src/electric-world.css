@@ -1,0 +1,64 @@
+/* Page 02: the shared Electric palette, with a dedicated world layout. */
+.electric-world .ew-accent,.electric-world .e-nav [aria-current=page]{color:var(--electric-accent)}
+.electric-world .ew-hero{padding-block:36px 44px;background:radial-gradient(ellipse at 90% 20%,#4265ff12,transparent 48%);scroll-margin-top:90px}
+.electric-world .ew-hero-copy{display:grid;grid-template-columns:1.35fr .65fr;gap:clamp(24px,5vw,80px);align-items:end;margin:32px 0}
+.electric-world .ew-hero-copy h1{margin:0;font-size:clamp(3.1rem,7.4vw,8rem);line-height:.94}
+.electric-world .ew-hero-copy h1 em{color:var(--electric-accent);font-style:normal}
+.electric-world .ew-hero-copy p{font-size:clamp(14px,1.4vw,19px);line-height:1.75;color:var(--electric-muted);max-width:36ch;margin:0 0 6px}
+.electric-world .ew-stage{border:1px solid var(--electric-line);background:var(--electric-panel)}
+.electric-world .ew-stagebar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 18px;border-bottom:1px solid var(--electric-line)}
+.electric-world .ew-selector{display:flex;gap:6px}
+.electric-world .ew-selector button{padding:9px 16px;font-size:12px;background:none;border:1px solid var(--electric-line)}
+.electric-world .ew-selector button[aria-pressed=true]{color:#fff;background:var(--electric-action);border-color:var(--electric-action)}
+.electric-world .ew-artboard{background:#0b1424;aspect-ratio:960/650;max-height:750px;display:grid;place-items:center;overflow:hidden}
+.electric-world .ew-original{display:block;width:100%;height:100%;object-fit:contain}
+.electric-world .ew-caption{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px}
+.electric-world .ew-caption strong{font-size:clamp(17px,2vw,25px);letter-spacing:-.04em}
+.electric-world .ew-caption small{display:block;color:var(--electric-muted);font-size:13px;line-height:1.6;margin-top:5px}
+.electric-world .ew-chapters{display:grid;grid-template-columns:repeat(3,1fr);margin-top:20px;border-block:1px solid var(--electric-line)}
+.electric-world .ew-chapters button{text-align:left;border:0;border-right:1px solid var(--electric-line);background:none;padding:22px 18px;min-width:0}
+.electric-world .ew-chapters button:last-child{border-right:0}
+.electric-world .ew-chapters button[aria-pressed=true]{box-shadow:inset 0 3px 0 var(--electric-blue);background:var(--electric-panel)}
+.electric-world .ew-chapters small{display:block;color:var(--electric-accent);margin-bottom:10px}
+.electric-world .ew-chapters strong{display:block;font-size:clamp(13px,1.6vw,20px);letter-spacing:-.035em;line-height:1.3}
+.electric-world .ew-chapters span{display:block;font-size:12px;color:var(--electric-muted);margin-top:7px}
+.electric-world .ew-maplayout{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr);gap:14px}
+.electric-world .ew-map{position:relative;min-height:460px;aspect-ratio:600/440;background:#0e1420;overflow:hidden;border:1px solid #354762}
+.electric-world .ew-map>svg{position:absolute;inset:0;width:100%;height:100%}
+.electric-world .ew-marker{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:5px;padding:0;border:0;background:none;max-width:30%;color:#e1eaff}
+.electric-world .ew-pin{width:34px;height:34px;display:grid;place-items:center;background:#18243c;border:1px solid #728ad7;color:#bdccff;font:12px Consolas,monospace;transition:transform .2s}
+.electric-world .ew-marker[aria-pressed=true] .ew-pin,.electric-world .ew-marker:hover .ew-pin{background:#4265ff;color:#fff;border-color:#c2d1ff;transform:scale(1.12)}
+.electric-world .ew-pin-label{font-size:11px;line-height:1.25;white-space:normal;text-align:center;background:#0c1323ed;padding:4px 7px;color:#e1eaff}
+.electric-world .ew-marker[aria-pressed=true] .ew-pin-label{background:#3659ed;color:#fff}
+.electric-world .ew-map-note{position:absolute;bottom:6px;left:8px;right:8px;font-size:9px;color:#9aaccb;pointer-events:none;letter-spacing:.03em}
+.electric-world .ew-flow{stroke-dasharray:4 9;animation:ew-flow 15s linear infinite}
+@keyframes ew-flow{to{stroke-dashoffset:-130}}
+.electric-world .ew-detail{display:flex;flex-direction:column;justify-content:space-between;gap:25px;border:1px solid var(--electric-line);background:var(--electric-panel);padding:clamp(18px,3vw,38px);min-width:0}
+.electric-world .ew-symbol{font-size:55px;line-height:1;color:var(--electric-accent);margin-top:28px}
+.electric-world .ew-detail h3{font-size:clamp(22px,3vw,43px);letter-spacing:-.06em;line-height:1.05;margin:20px 0 14px}
+.electric-world .ew-detail p{font-size:14px}
+.electric-world .ew-detail .e-tags{margin:14px 0}
+.electric-world .ew-detail .ew-tech{font-size:12px}
+.electric-world .ew-detail .e-button{white-space:normal;justify-content:space-between}
+.electric-world .ew-directory{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;border-top:1px solid var(--electric-line);margin-top:30px}
+.electric-world .ew-directory button{display:grid;grid-template-columns:32px minmax(0,1fr) 24px;gap:12px;align-items:center;text-align:left;background:none;border:0;border-bottom:1px solid var(--electric-line);padding:18px 0;min-width:0}
+.electric-world .ew-directory strong{font-size:clamp(14px,1.5vw,19px);letter-spacing:-.025em}
+.electric-world .ew-directory small{display:block;color:var(--electric-muted);margin-top:6px;font-size:12px}
+.electric-world .ew-directory button[aria-pressed=true] strong,.electric-world .ew-directory button:hover strong{color:var(--electric-accent)}
+.electric-world .ew-world-pair{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:28px}
+.electric-world .ew-world-pair article{border:1px solid var(--electric-line);background:var(--electric-panel);min-width:0}
+.electric-world .ew-story-art{aspect-ratio:960/650;background:#0e1425;overflow:hidden}
+.electric-world .ew-story-content{padding:24px}
+.electric-world .ew-story-content h3{font-size:clamp(20px,2.8vw,33px);letter-spacing:-.05em;margin:13px 0}
+.electric-world .ew-flight{aspect-ratio:960/330;background:#111b31;border:1px solid #829aff;overflow:hidden;margin:25px 0 7px}
+.electric-world .ew-white{background:white;color:#14244d;border-color:white}
+.electric-world .ew-related{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:25px}
+.electric-world .ew-related a{border:1px solid var(--electric-line);background:var(--electric-panel);padding:clamp(16px,3vw,30px);display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:175px}
+.electric-world .ew-related a:hover{border-color:var(--electric-accent)}
+.electric-world .ew-related strong{font-size:clamp(17px,2.5vw,29px);letter-spacing:-.05em;line-height:1.2}
+.electric-world .ew-related a>span:last-child{font-size:13px}
+.electric-world .ew-footer-grid{grid-template-columns:repeat(3,1fr)}
+.electric-world .ew-search-results button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--electric-line);padding:14px 8px;font-size:14px}
+.electric-world .ew-search-results button:hover{background:var(--electric-action);color:white}
+@media(max-width:900px){.electric-world .ew-maplayout{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}.electric-world .ew-map{min-height:400px}.electric-world .ew-pin-label{font-size:10px}}
+@media(max-width:650px){.electric-world .ew-hero{padding-block:24px 28px}.electric-world .ew-hero-copy{grid-template-columns:1fr;gap:18px;margin:24px 0}.electric-world .ew-hero-copy h1{font-size:clamp(3rem,11.6vw,5rem)}.electric-world .ew-hero-copy p{max-width:100%}.electric-world .ew-stagebar{flex-wrap:wrap;padding:10px}.electric-world .ew-selector button{padding:7px 11px;font-size:11px}.electric-world .ew-artboard{min-height:200px}.electric-world .ew-caption{padding:12px;gap:10px}.electric-world .ew-caption small{font-size:11px}.electric-world .ew-chapters button{padding:14px 8px}.electric-world .ew-chapters small{font-size:9px}.electric-world .ew-chapters strong{font-size:12px}.electric-world .ew-chapters span{font-size:10px}.electric-world .ew-maplayout{grid-template-columns:1fr}.electric-world .ew-map{min-height:345px;aspect-ratio:auto}.electric-world .ew-pin{width:28px;height:28px;font-size:10px}.electric-world .ew-pin-label{font-size:9px;padding:3px 4px}.electric-world .ew-map-note{font-size:7px}.electric-world .ew-detail{gap:15px}.electric-world .ew-symbol{display:none}.electric-world .ew-detail h3{margin-top:15px}.electric-world .ew-directory{gap:0 12px}.electric-world .ew-directory button{grid-template-columns:20px minmax(0,1fr) 14px;gap:6px;padding:13px 0}.electric-world .ew-directory strong{font-size:12px}.electric-world .ew-directory small{font-size:10px}.electric-world .ew-world-pair{grid-template-columns:1fr;gap:18px}.electric-world .ew-story-content{padding:17px}.electric-world .ew-related{gap:7px}.electric-world .ew-related a{padding:12px;gap:16px;min-height:125px}.electric-world .ew-related strong{font-size:15px}.electric-world .ew-related a>span:last-child{font-size:11px}.electric-world .ew-footer-grid{grid-template-columns:repeat(2,1fr)}.electric-world .ew-flight{min-height:100px}}
