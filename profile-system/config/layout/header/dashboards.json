@@ -37,57 +37,57 @@
     ],
     [
       "impact-in-production",
-      "grafana / impact-in-production",
-      "Production metrics",
+      "brajesh31-dev / research-signals",
+      "Research signals",
       [
         [
-          "detection-trend",
-          "Time to detect",
-          "Measured detection delta",
+          "publication-references",
+          "Research papers",
+          "Supplied references · IEEE / Elsevier",
           "cyan",
-          "line"
-        ],
-        [
-          "cost-trend",
-          "Infrastructure cost",
-          "Measured cost delta",
-          "amber",
-          "line"
-        ],
-        [
-          "availability-bars",
-          "GPU cluster availability",
-          "Measured GPU uptime",
-          "green",
           "segments"
         ],
         [
-          "audit-indicators",
-          "Audit findings",
-          "IAM · logs · crypto",
+          "research-modules",
+          "Research modules",
+          "7 original implementation entries",
+          "amber",
+          "segments"
+        ],
+        [
+          "sentence-pairs",
+          "Sentence pairs",
+          "English → Hindi · Transformer corpus",
+          "green",
+          "symbol"
+        ],
+        [
+          "gpt-parameters",
+          "GPT parameters",
+          "Custom GPT + BPE tokenizer",
           "purple",
-          "circles"
+          "symbol"
         ]
       ]
     ],
     [
       "project-performance",
       "brajesh31-dev / project-performance",
-      "Project metrics",
+      "Project performance",
       [
         [
           "detection-accuracy",
           "Detection accuracy",
-          "XGBoost · UNSW-NB15 (proposed benchmark)",
+          "Reported XGBoost · UNSW-NB15",
           "cyan",
           "progress"
         ],
         [
           "response-performance",
           "Response target",
-          "Automated security simulation",
+          "Simulation target · not measured",
           "amber",
-          "line"
+          "symbol"
         ],
         [
           "traffic-classes",
@@ -99,7 +99,7 @@
         [
           "security-tiers",
           "Security tiers",
-          "Autonomous response framework",
+          "Detect · Triage · Respond",
           "purple",
           "circles"
         ]
@@ -116,13 +116,89 @@
   "panelHeight": 169,
   "compact": {
     "canvas": [
-      640,
-      440
+      1200,
+      250
     ],
-    "padding": 24,
+    "padding": 28,
     "gap": 16,
-    "panelTop": 65,
+    "panelTop": 66,
     "panelHeight": 169,
-    "columns": 2
+    "columns": 4
+  },
+  "columns": 4,
+  "researchMetrics": {
+    "publication-references": {
+      "value": 5,
+      "displayValue": "5",
+      "unit": "references",
+      "description": "Supplied references · IEEE / Elsevier",
+      "samples": [
+        5
+      ],
+      "source": "Developer-supplied publication references",
+      "verificationStatus": "developer-supplied"
+    },
+    "research-modules": {
+      "value": 7,
+      "displayValue": "7",
+      "unit": "modules",
+      "description": "Original implementation entries",
+      "samples": [
+        7
+      ],
+      "source": "Developer-supplied research showcase",
+      "verificationStatus": "developer-supplied"
+    },
+    "sentence-pairs": {
+      "value": 1360000,
+      "displayValue": "1.36M",
+      "unit": "sentence pairs",
+      "description": "English → Hindi · Transformer corpus",
+      "samples": [],
+      "source": "Developer-supplied research specification",
+      "verificationStatus": "developer-supplied"
+    },
+    "gpt-parameters": {
+      "value": 12000000,
+      "displayValue": "12M",
+      "unit": "parameters",
+      "description": "Custom GPT + BPE tokenizer",
+      "samples": [],
+      "source": "Developer-supplied research specification",
+      "verificationStatus": "developer-supplied"
+    }
+  },
+  "reportedProjectMetrics": {
+    "detection-accuracy": {
+      "value": 98.47,
+      "displayValue": "98.47%",
+      "unit": "percent",
+      "description": "Reported XGBoost · UNSW-NB15",
+      "samples": [
+        98.47
+      ],
+      "source": "Developer-reported academic evaluation",
+      "verificationStatus": "developer-supplied"
+    },
+    "response-performance": {
+      "value": 15,
+      "displayValue": "<15 ms",
+      "unit": "ms threshold",
+      "description": "Simulation target · not measured",
+      "samples": [],
+      "source": "Developer-stated simulation target",
+      "verificationStatus": "developer-stated-target"
+    },
+    "security-tiers": {
+      "value": 3,
+      "displayValue": "3",
+      "unit": "tiers",
+      "description": "Detect · Triage · Respond",
+      "samples": [
+        3
+      ],
+      "source": "Developer-supplied framework design",
+      "verificationStatus": "developer-supplied"
+    }
   }
 }
