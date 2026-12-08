@@ -119,6 +119,49 @@ try {
     await page.screenshot({path:resolve(output,name+"-website.png")});
     await context.close();
   }
+  // Inspect SVG documents directly, rather than relying only on image decode.
+  // This checks CSS animation state in both preferences; SMIL is checked separately
+  // for visible static output on the two hero variants.
+  const manifest=JSON.parse(await readFile(resolve(root,"profile-system/ASSET_MANIFEST.json"),"utf8"));
+  const animated=manifest.assets.filter(x=>x.animation?.length);
+  const motionReport=[];
+  for(const preference of ["no-preference","reduce"]){
+    const ctx=await browser.newContext({viewport:{width:1200,height:800},reducedMotion:preference});
+    const entries=animated.slice();
+    const workers=Array.from({length:8},async()=>{
+      const p=await ctx.newPage();
+      await p.route("**/*",r=>r.request().url().startsWith(base+"/")?r.continue():r.abort());
+      while(entries.length){
+        const asset=entries.shift();
+        await p.goto(base+"/profile-system/"+asset.path,{waitUntil:"load",timeout:15000});
+        const measured=await p.evaluate(()=>{
+          const all=document.getAnimations();
+          return {activeCss:all.filter(a=>a.constructor.name==="CSSAnimation"&&(a.playState==="running"||a.pending)).length,
+                  smil:document.querySelectorAll("animate,animateTransform,animateMotion,set").length,
+                  reduced:matchMedia("(prefers-reduced-motion: reduce)").matches};
+        });
+        const entry={path:asset.path,preference,...measured};
+        motionReport.push(entry);
+        if(preference==="reduce"&&measured.smil){
+          const first=await p.screenshot({animations:"allow"});
+          await p.waitForTimeout(350);
+          const second=await p.screenshot({animations:"allow"});
+          entry.smilStaticFrame=first.equals(second);
+        }
+      }
+      await p.close();
+    });
+    await Promise.all(workers);
+    await ctx.close();
+  }
+  const reducedCss=motionReport.filter(r=>r.preference==="reduce"&&r.activeCss>0);
+  const reducedSmil=motionReport.filter(r=>r.preference==="reduce"&&r.smilStaticFrame===false);
+  const normalWithoutCss=motionReport.filter(r=>r.preference==="no-preference"&&!r.activeCss&&!r.smil);
+  report.motion={declaredAnimatedAssets:animated.length,checks:motionReport.length,
+                 reducedCss,reducedSmil,normalWithoutCss};
+  await writeFile(resolve(output,"motion-audit.json"),JSON.stringify(motionReport,null,2)+"\n");
+  if(reducedCss.length||reducedSmil.length)report.observations.push("Reduced-motion findings require review");
+  if(normalWithoutCss.length)report.observations.push("Declared animation without observed running animation requires review");
   // Public GitHub rendering is a distinct availability check, with no authentication.
   const hosted=await browser.newContext({viewport:{width:1440,height:900},colorScheme:"dark"});
   const publicPage=await hosted.newPage();
