@@ -12,7 +12,7 @@ Commit Clock. 847 authored commits across 9 active hourly buckets. Peak hour: 22
 - The REST author filter and the returned GitHub author account must match the profile. The clock buckets the commit’s committer timestamp in Asia/Kolkata and deduplicates commit SHAs across the selected repositories.
 - The reporting window contains the preceding 365 complete local days. Last successful collection: 2026-12-08T11:40:18+00:00. State: current.
 - Active hours count occupied hourly buckets. Equal peak counts highlight the earliest local hour.
-- The daily Productive Time card retains its own provider, time-bucketing rules and repository scope.
+- The former daily Productive Time integration is retained in Git history; current hourly graphics use the shared E08 activity data.
 
 ## Commit Weather
 
