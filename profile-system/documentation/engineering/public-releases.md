@@ -2,6 +2,7 @@
 
 Public releases verified.
 
+- [oralvision-ai v1.0.0-rc.1](<https://github.com/brajesh31-dev/oralvision-ai/releases/tag/v1.0.0-rc.1>) · 2026-12-08
 - [taskforge-ai v1.0.0rc1](<https://github.com/brajesh31-dev/taskforge-ai/releases/tag/v1.0.0rc1>) · 2026-12-08
 - [FailureLens-AI v0.1.1](<https://github.com/brajesh31-dev/FailureLens-AI/releases/tag/v0.1.1>) · 2026-12-05
 - [FailureLens-AI v0.1.0](<https://github.com/brajesh31-dev/FailureLens-AI/releases/tag/v0.1.0>) · 2026-12-05
