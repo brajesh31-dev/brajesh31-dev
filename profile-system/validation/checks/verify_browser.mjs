@@ -107,6 +107,65 @@ try {
       if(overflow)report.observations.push(name+"/"+view+": horizontal overflow");
     }
     await page.goto(base+"/brajesh31-dev/#home",{waitUntil:"domcontentloaded"});
+    const home=page.locator(".electric-home");
+    await home.waitFor();
+    const sections=await home.locator('main section[id^="e-"]').count();
+    assert.equal(sections,23,"Electric homepage section inventory");
+    assert.equal(await home.locator(".e-social-grid a").count(),9,"Nine social destinations");
+    const portrait=home.locator(".e-portrait img");
+    await portrait.waitFor({state:"visible"});
+    const photo=await portrait.evaluate(async img=>{
+      await img.decode();
+      const bytes=await (await fetch(img.currentSrc)).arrayBuffer();
+      const digest=await crypto.subtle.digest("SHA-256",bytes);
+      return {width:img.naturalWidth,height:img.naturalHeight,bytes:bytes.byteLength,sha256:Array.from(new Uint8Array(digest),b=>b.toString(16).padStart(2,"0")).join("")};
+    });
+    assert.equal(photo.width,759);
+    assert.equal(photo.height,1347);
+    assert.equal(photo.bytes,220077);
+    assert.equal(photo.sha256,"8ab47ff21997379ec6750d567d6c6219ad2540f76ff24f925b085a88b4a56937","Uploaded and served JPEG must be byte-identical");
+    // Check that the displayed headline fits its actual grid cell, not just
+    // the document viewport (overflow clipping must not hide its words).
+    const heroFit=await home.locator("h1").evaluate(h=>h.scrollWidth<=h.clientWidth+2);
+    assert(heroFit,"Hero headline clipped or overflows its column");
+    await page.screenshot({path:resolve(output,name+"-electric-hero.png")});
+    await page.getByRole("button",{name:"Search and command palette"}).click();
+    const search=page.getByRole("dialog",{name:"Search Developer Universe"});
+    await search.waitFor({state:"visible"});
+    await search.getByRole("textbox",{name:"Search sections, projects and technologies"}).fill("Self-Healing");
+    assert(await search.getByRole("link",{name:/Self-Healing/i}).count()>0,"Project search result not found");
+    await page.keyboard.press("Escape");
+    await search.waitFor({state:"hidden"});
+    const normalMotion=motion==="no-preference";
+    const motionButton=home.getByRole("button",{name:normalMotion?"Pause motion":"Resume motion",exact:true});
+    assert.equal(await motionButton.getAttribute("aria-pressed"),String(!normalMotion));
+    let artChecks=0;
+    if(normalMotion){
+      const assets=await home.locator(".e-art img").evaluateAll(async imgs=>{
+        return await Promise.all(imgs.map(async img=>{
+          img.loading="eager";
+          try{await img.decode();return {src:img.currentSrc,ok:img.naturalWidth>0};}
+          catch{return {src:img.currentSrc,ok:false};}
+        }));
+      });
+      assert(assets.length>=12,"Original homepage art did not load");
+      assert(assets.every(x=>x.ok&&x.src.startsWith(location.origin+"/brajesh31-dev/")),"Expected locally bundled original artwork");
+      artChecks=assets.length;
+    }
+    const gallery=home.locator("#e-universe");
+    await gallery.getByRole("button",{name:"Solar System",exact:true}).click();
+    assert.equal(await gallery.getByRole("button",{name:"Solar System",exact:true}).getAttribute("aria-pressed"),"true");
+    if(normalMotion){
+      const image=gallery.locator(".e-art img");
+      await image.waitFor({state:"visible"});
+      assert(await image.evaluate(async img=>{await img.decode();return img.naturalWidth>0;}),"Selected Solar System artwork not decoded");
+    }
+    const terminal=home.locator("#e-playground");
+    await terminal.getByRole("textbox",{name:"Developer terminal command"}).fill("help");
+    await terminal.getByRole("button",{name:"Run",exact:true}).click();
+    assert((await terminal.locator(".e-terminal-output").innerText()).includes("projects"),"Safe terminal help command failed");
+    await page.evaluate(()=>window.scrollTo(0,0));
+    report.checks.push({name,electricHomepage:{sections,socialLinks:9,portrait:photo,heroFit,search:true,artChecks,gallery:true,terminal:true,reducedMotion:!normalMotion}});
     const app=page.locator(".app");
     await app.waitFor();
     await page.getByRole("button",{name:"Switch theme"}).click();
