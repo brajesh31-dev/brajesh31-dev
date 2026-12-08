@@ -532,6 +532,56 @@
       "status": "implemented"
     },
     {
+      "id": "technical-expertise-engineering-stack-dark",
+      "name": "Engineering stack overview",
+      "path": "generated/technical-expertise/engineering-stack/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E13",
+      "subsection": "technical-expertise-engineering-stack",
+      "format": "svg",
+      "generator": "generators/sections/technical_expertise/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 840,
+        "height": 452
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "technical-expertise-engineering-stack-light",
+      "name": "Engineering stack overview",
+      "path": "generated/technical-expertise/engineering-stack/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E13",
+      "subsection": "technical-expertise-engineering-stack",
+      "format": "svg",
+      "generator": "generators/sections/technical_expertise/generate.py",
+      "configuration": [],
+      "dimensions": {
+        "width": 840,
+        "height": 452
+      },
+      "animation": [
+        "CSS"
+      ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
       "id": "header.professional-buttons.portfolio.dark",
       "enhancement": "E03",
       "section": "header",
@@ -1296,8 +1346,8 @@
       ],
       "format": "svg",
       "dimensions": {
-        "width": 640,
-        "height": 440
+        "width": 1200,
+        "height": 250
       },
       "animation": [],
       "accessibility": [
@@ -1359,8 +1409,8 @@
       ],
       "format": "svg",
       "dimensions": {
-        "width": 640,
-        "height": 440
+        "width": 1200,
+        "height": 250
       },
       "animation": [],
       "accessibility": [
@@ -1421,8 +1471,8 @@
       ],
       "format": "svg",
       "dimensions": {
-        "width": 640,
-        "height": 440
+        "width": 1200,
+        "height": 250
       },
       "animation": [],
       "accessibility": [
@@ -2446,8 +2496,8 @@
       ],
       "format": "svg",
       "dimensions": {
-        "width": 640,
-        "height": 440
+        "width": 1200,
+        "height": 250
       },
       "animation": [],
       "accessibility": [
@@ -2509,8 +2559,8 @@
       ],
       "format": "svg",
       "dimensions": {
-        "width": 640,
-        "height": 440
+        "width": 1200,
+        "height": 250
       },
       "animation": [],
       "accessibility": [
@@ -2571,8 +2621,8 @@
       ],
       "format": "svg",
       "dimensions": {
-        "width": 640,
-        "height": 440
+        "width": 1200,
+        "height": 250
       },
       "animation": [],
       "accessibility": [
@@ -8453,56 +8503,6 @@
       "dimensions": {
         "width": 1040,
         "height": 34
-      },
-      "animation": [
-        "CSS"
-      ],
-      "accessibility": [
-        "title",
-        "description",
-        "reduced-motion"
-      ],
-      "external_runtime_dependencies": [],
-      "status": "implemented"
-    },
-    {
-      "id": "technical-expertise-engineering-stack-dark",
-      "name": "Engineering stack overview",
-      "path": "generated/technical-expertise/engineering-stack/dark/visual.svg",
-      "theme": "dark",
-      "enhancement": "E13",
-      "subsection": "technical-expertise-engineering-stack",
-      "format": "svg",
-      "generator": "generators/sections/technical_expertise/generate.py",
-      "configuration": [],
-      "dimensions": {
-        "width": 840,
-        "height": 452
-      },
-      "animation": [
-        "CSS"
-      ],
-      "accessibility": [
-        "title",
-        "description",
-        "reduced-motion"
-      ],
-      "external_runtime_dependencies": [],
-      "status": "implemented"
-    },
-    {
-      "id": "technical-expertise-engineering-stack-light",
-      "name": "Engineering stack overview",
-      "path": "generated/technical-expertise/engineering-stack/light/visual.svg",
-      "theme": "light",
-      "enhancement": "E13",
-      "subsection": "technical-expertise-engineering-stack",
-      "format": "svg",
-      "generator": "generators/sections/technical_expertise/generate.py",
-      "configuration": [],
-      "dimensions": {
-        "width": 840,
-        "height": 452
       },
       "animation": [
         "CSS"
