@@ -7,7 +7,7 @@ The profile README and its companion GitHub Pages application are maintained by 
 - E21 — README integration: corrected sequence, redundant content removal, one website entry button; automated checks passed, browser and external checks remain.
 - E22 — Automation: controlled publishing, explicit commit metadata, successful active workflow runs; final security and same-revision verification remain.
 - E23 — Repository structure: completed and verified; canonical ownership, 109 cumulative retired tracked files, zero unclassified generated outputs, successful post-cleanup audit and refresh. Unique preview history intentionally retained.
-- E24 — Next (not started): end-to-end verification, repeatable generation, workflow execution, asset references, identity, security, responsiveness, motion, external dependencies and Pages build.
+- E24 — In progress: end-to-end verification, repeatable generation, workflow execution, asset references, identity, security, responsiveness, motion, external dependencies and Pages build.
 
 Do not start the website enhancement programme until these gates are closed. Preserve approved visual artwork, original footer, research display-only behavior, third-party provenance and existing website functionality.
 
