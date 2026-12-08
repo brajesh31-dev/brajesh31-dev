@@ -19,10 +19,10 @@ jobs:
 
     steps:
       - name: Check out profile repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
 
       - name: Generate Breakout SVGs
-        uses: cyprieng/github-breakout@v1
+        uses: cyprieng/github-breakout@60c43dca3a1361fbc9fb9bb533b5193296345c4f
         with:
           github_username: brajesh31-dev
           github_token: ${{ secrets.GITHUB_TOKEN }}
