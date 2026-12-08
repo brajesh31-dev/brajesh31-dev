@@ -1,0 +1,95 @@
+/* Page 08: Electric museum. Scoped exhibition styles, original artwork unmodified. */
+.electric-museum .am-accent{color:var(--electric-accent)}
+.electric-museum .am-kicker{margin-top:32px}
+.electric-museum .am-hero h1{font-size:clamp(3rem,9.1vw,9rem);line-height:.91}
+.electric-museum .am-intro{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:24px;margin-bottom:27px}
+.electric-museum .am-intro p{margin:0}
+.electric-museum .am-exhibit{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);border:1px solid var(--electric-line);background:var(--electric-panel)}
+.electric-museum .am-stage{position:relative;min-height:420px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;background:radial-gradient(ellipse at 50% 5%,#334b9477,transparent 60%),linear-gradient(150deg,#172338,#080b12 75%);color:#f5f6f8;padding:24px;overflow:hidden}
+.electric-museum .am-stage:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0,transparent 39px,#8195c90d 40px);pointer-events:none}
+.electric-museum .am-stage-meta{position:relative;display:flex;justify-content:space-between;align-items:center;gap:10px;color:#c1d0fc}
+.electric-museum .am-pedestal{position:relative;min-height:290px;display:grid;place-items:center;isolation:isolate}
+.electric-museum .am-pedestal:before{content:"";position:absolute;width:70%;height:28px;bottom:12%;border-radius:50%;background:#6689ff55;filter:blur(17px);z-index:-1}
+.electric-museum .am-pedestal:after{content:"";position:absolute;bottom:7%;width:76%;height:38px;border:1px solid #738ac244;border-radius:50%;background:linear-gradient(#293345,#10151f);box-shadow:0 16px 0 -2px #111724,0 25px 35px #0008;z-index:-1}
+.electric-museum .am-pedestal img{width:58%;max-width:260px;aspect-ratio:1;object-fit:contain;filter:drop-shadow(0 16px 15px #0008);animation:am-float 5s ease-in-out infinite;position:relative;z-index:1}
+@keyframes am-float{50%{transform:translateY(-8px)}}
+.electric-museum .am-arrows{display:flex;gap:6px}
+.electric-museum .am-arrows button{width:38px;height:38px;background:#172339;border:1px solid #6176aa;color:white;cursor:pointer}
+.electric-museum .am-feature-detail{display:flex;flex-direction:column;justify-content:space-between;gap:22px;min-width:0;padding:clamp(20px,4vw,48px)}
+.electric-museum .am-feature-detail h3{font-size:clamp(27px,4vw,54px);line-height:1.05;letter-spacing:-.055em;margin:18px 0}
+.electric-museum .am-feature-detail p{font-size:15px;line-height:1.7}
+.electric-museum .am-feature-detail .e-button{align-self:flex-start}
+.electric-museum .am-dots{display:flex;gap:8px;margin:22px 0}
+.electric-museum .am-dots button{width:30px;height:24px;padding:0;display:grid;align-items:center;background:none;border:0;cursor:pointer}
+.electric-museum .am-dots button:before{content:"";height:5px;background:var(--electric-line)}
+.electric-museum .am-dots button[aria-pressed=true]:before{background:var(--electric-blue)}
+.electric-museum .am-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:25px;border-block:1px solid var(--electric-line)}
+.electric-museum .am-metrics>div{padding:23px 15px;border-right:1px solid var(--electric-line);min-width:0}
+.electric-museum .am-metrics>div:last-child{border-right:0}
+.electric-museum .am-metrics strong{display:block;font-size:clamp(32px,5.3vw,75px);letter-spacing:-.07em;line-height:1}
+.electric-museum .am-metrics small{display:block;font-size:13px;color:var(--electric-muted);line-height:1.6;margin-top:10px}
+.electric-museum .am-rooms{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:18px}
+.electric-museum .am-rooms a{border:1px solid var(--electric-line);padding:14px 12px;font-size:13px;color:var(--electric-muted)}
+.electric-museum .am-rooms a:hover{color:var(--electric-accent);border-color:var(--electric-accent)}
+.electric-museum .am-trophy{margin:24px 0 0;background:#101827;border:1px solid var(--electric-line);display:grid;place-items:center;min-height:200px}
+.electric-museum .am-trophy img{width:100%;max-width:900px;height:auto;display:block}
+.electric-museum .am-caption{display:flex;justify-content:space-between;gap:12px;align-items:center;margin:14px 0 23px;font-size:13px}
+.electric-museum .am-caption a{color:var(--electric-accent)}
+.electric-museum .am-filters{display:flex;gap:7px;flex-wrap:wrap;margin:20px 0}
+.electric-museum .am-filters button{border:1px solid var(--electric-line);background:transparent;padding:11px 14px;font-size:13px;cursor:pointer}
+.electric-museum .am-filters button[aria-pressed=true]{background:var(--electric-action);border-color:var(--electric-action);color:white}
+.electric-museum .am-awards{border-top:1px solid var(--electric-line)}
+.electric-museum .am-awards>button{display:grid;grid-template-columns:58px minmax(0,1fr) 22px;gap:20px;align-items:center;text-align:left;width:100%;border:0;border-bottom:1px solid var(--electric-line);background:none;padding:19px 0;cursor:pointer}
+.electric-museum .am-symbol{display:grid;place-items:center;width:52px;height:52px;background:var(--electric-panel);border:1px solid var(--electric-line);color:var(--electric-accent);font-size:24px}
+.electric-museum .am-awards strong{display:block;font-size:clamp(17px,2vw,24px);letter-spacing:-.035em;margin-top:6px}
+.electric-museum .am-awards small{display:block;font-size:13px;color:var(--electric-muted);line-height:1.6;margin-top:5px}
+.electric-museum .am-awards>button:hover strong{color:var(--electric-accent)}
+.electric-museum .am-search{display:flex;gap:10px;margin-top:24px}
+.electric-museum .am-search input{flex:1;min-width:0;font:inherit;font-size:15px;padding:14px;color:var(--electric-fg);background:var(--electric-panel);border:1px solid var(--electric-line);border-radius:0}
+.electric-museum .am-count{font-size:13px;color:var(--electric-muted)}
+.electric-museum .am-badge-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.electric-museum .am-badge-grid>div{min-width:0;scroll-margin-top:140px}
+.electric-museum .am-badge{background:var(--electric-panel);border:1px solid var(--electric-line);min-width:0;width:100%;height:100%;padding:15px;text-align:left;display:flex;flex-direction:column;gap:8px;cursor:pointer}
+.electric-museum .am-badge:hover{border-color:var(--electric-accent)}
+.electric-museum .am-badge-image{display:grid;place-items:center;width:100%;aspect-ratio:1;overflow:hidden;background:radial-gradient(ellipse at center,#4265ff13,transparent 72%)}
+.electric-museum .am-badge-image img{width:90%;height:90%;object-fit:contain;transition:transform .25s}
+.electric-museum .am-badge:hover img{transform:scale(1.05)}
+.electric-museum .am-badge strong{font-size:14px;line-height:1.5;overflow-wrap:anywhere}
+.electric-museum .am-badge small{font-size:11px;color:var(--electric-muted);line-height:1.5}
+.electric-museum .am-badge>span:last-child{margin-top:auto;font-size:12px}
+.electric-museum .am-cloud-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:25px}
+.electric-museum .am-cloud-badge{background:#142041;color:#fff;border-color:#8199ff}
+.electric-museum .am-cloud-badge .am-badge-image{max-width:220px;align-self:center}
+.electric-museum .am-gssoc-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:25px 0}
+.electric-museum .am-gssoc-badge{padding:11px}
+.electric-museum .am-gssoc-badge strong{font-size:12px}
+.electric-museum .am-holopin{display:block;padding:16px;background:#171a22;border:1px solid var(--electric-line);margin-top:25px}
+.electric-museum .am-holopin img{display:block;width:100%;height:auto}
+.electric-museum .am-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+.electric-museum .am-pair article{padding:clamp(20px,3vw,34px);background:var(--electric-panel);border:1px solid var(--electric-line);min-width:0}
+.electric-museum .am-pair article h3{font-size:clamp(21px,3vw,35px);letter-spacing:-.04em;margin:15px 0}
+.electric-museum .am-pair img{max-width:100%;max-height:90px;object-fit:contain;display:block;margin-bottom:14px}
+.electric-museum .am-experience-word{font-size:clamp(42px,7vw,90px);letter-spacing:-.08em;color:var(--electric-accent);font-weight:800;line-height:1;margin-top:22px}
+.electric-museum .am-note{border-left:3px solid var(--electric-blue);padding:14px 18px;background:var(--electric-panel);color:var(--electric-muted);font-size:13px;line-height:1.7;margin:22px 0}
+.electric-museum .am-registry{border-top:1px solid var(--electric-line);margin:24px 0}
+.electric-museum .am-registry>div{display:grid;grid-template-columns:1fr .75fr 1.2fr;gap:15px;align-items:center;border-bottom:1px solid var(--electric-line);padding:18px 0}
+.electric-museum .am-registry strong{font-size:15px}
+.electric-museum .am-registry span{font-size:13px;line-height:1.6;color:var(--electric-muted)}
+.electric-museum .am-destinations{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:25px}
+.electric-museum .am-destinations a{display:flex;flex-direction:column;justify-content:space-between;gap:20px;min-height:160px;padding:clamp(18px,3vw,30px);background:var(--electric-panel);border:1px solid var(--electric-line)}
+.electric-museum .am-destinations strong{font-size:clamp(20px,2.5vw,31px);letter-spacing:-.045em;line-height:1.15}
+.electric-museum .am-destinations a:hover{border-color:var(--electric-accent)}
+.electric-museum .am-fallback{display:block;padding:18px;font-size:13px;line-height:1.5;text-align:center;color:inherit}
+.electric-museum .am-fallback small{display:block;color:inherit;margin-top:8px}
+.electric-museum .am-dialog{position:fixed;margin:auto;width:min(620px,92vw);max-height:88vh;overflow:auto;background:var(--electric-panel);color:var(--electric-fg);border:1px solid var(--electric-line);padding:0;box-shadow:0 25px 60px #0006}
+.electric-museum .am-dialog::backdrop{background:#000b}
+.electric-museum .am-dialog-head{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;border-bottom:1px solid var(--electric-line)}
+.electric-museum .am-dialog-content{padding:clamp(20px,4vw,34px)}
+.electric-museum .am-dialog-content img{display:block;width:100%;max-height:340px;object-fit:contain;margin-bottom:24px}
+.electric-museum .am-dialog-content h3{font-size:clamp(24px,4vw,38px);line-height:1.1;letter-spacing:-.04em;margin:15px 0}
+.electric-museum .am-dialog-content .e-button{margin-top:18px;white-space:normal}
+.electric-museum .am-dialog-content .am-symbol{margin-bottom:20px}
+.electric-museum.e-paused .am-pedestal img{animation:none}
+@media(max-width:900px){.electric-museum .am-badge-grid>div{scroll-margin-top:84px}.electric-museum .am-gssoc-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:650px){.electric-museum .am-hero h1{font-size:clamp(2.8rem,11vw,5rem)}.electric-museum .am-intro,.electric-museum .am-exhibit{grid-template-columns:1fr}.electric-museum .am-intro .e-button{justify-self:start}.electric-museum .am-exhibit{gap:0}.electric-museum .am-stage{min-height:300px;padding:15px}.electric-museum .am-pedestal{min-height:200px}.electric-museum .am-pedestal img{max-width:180px}.electric-museum .am-metrics,.electric-museum .am-rooms{grid-template-columns:repeat(2,minmax(0,1fr))}.electric-museum .am-metrics>div{padding:17px 10px}.electric-museum .am-metrics>div:nth-child(2){border-right:0}.electric-museum .am-metrics>div:nth-child(-n+2){border-bottom:1px solid var(--electric-line)}.electric-museum .am-metrics small{font-size:11px}.electric-museum .am-badge-grid,.electric-museum .am-cloud-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.electric-museum .am-badge{padding:10px}.electric-museum .am-badge strong{font-size:12px}.electric-museum .am-gssoc-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.electric-museum .am-gssoc-badge{padding:7px}.electric-museum .am-gssoc-badge .e-mono{font-size:8px}.electric-museum .am-pair,.electric-museum .am-destinations{grid-template-columns:1fr}.electric-museum .am-awards>button{grid-template-columns:42px minmax(0,1fr) 14px;gap:10px}.electric-museum .am-symbol{width:40px;height:40px;font-size:19px}.electric-museum .am-registry>div{grid-template-columns:1fr 1fr;gap:8px}.electric-museum .am-registry>div span:last-child{grid-column:1/-1}.electric-museum .am-destinations a{min-height:120px}.electric-museum .am-caption{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){.electric-museum .am-pedestal img{animation:none}}
