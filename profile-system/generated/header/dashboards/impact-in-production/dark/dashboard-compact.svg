@@ -1,67 +1,83 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" role="img" aria-labelledby="title description">
-  <title id="title">grafana / impact-in-production</title>
-  <desc id="description">Brajesh Kumar, Production metrics. Time to detect: No data. Measured detection delta. Infrastructure cost: No data. Measured cost delta. GPU cluster availability: No data. Measured GPU uptime. Audit findings: No data. IAM · logs · crypto.</desc>
-  <metadata>{"developer":"Brajesh Kumar","github":"brajesh31-dev","metrics":[{"displayValue":"No data","evidenceUrl":null,"label":"Time to detect","lastAttemptedAt":null,"lastSuccessfulAt":null,"measurementPeriod":null,"metricId":"detection-trend","samples":[],"scope":"Measured detection delta","source":"Production metrics","status":"unavailable","unit":"count","value":null,"verificationStatus":"pending"},{"displayValue":"No data","evidenceUrl":null,"label":"Infrastructure cost","lastAttemptedAt":null,"lastSuccessfulAt":null,"measurementPeriod":null,"metricId":"cost-trend","samples":[],"scope":"Measured cost delta","source":"Production metrics","status":"unavailable","unit":"count","value":null,"verificationStatus":"pending"},{"displayValue":"No data","evidenceUrl":null,"label":"GPU cluster availability","lastAttemptedAt":null,"lastSuccessfulAt":null,"measurementPeriod":null,"metricId":"availability-bars","samples":[],"scope":"Measured GPU uptime","source":"Production metrics","status":"unavailable","unit":"count","value":null,"verificationStatus":"pending"},{"displayValue":"No data","evidenceUrl":null,"label":"Audit findings","lastAttemptedAt":null,"lastSuccessfulAt":null,"measurementPeriod":null,"metricId":"audit-indicators","samples":[],"scope":"IAM · logs · crypto","source":"Production metrics","status":"unavailable","unit":"count","value":null,"verificationStatus":"pending"}],"schemaVersion":1,"title":"Production metrics","visualStatus":"Measurements unavailable"}</metadata>
-  <rect x="0.5" y="0.5" width="639" height="439" rx="16" fill="#161B22" stroke="#30363D" />
-  <text x="28" y="40" font-size="22" fill="#F0F6FC" font-weight="690" font-family="ui-monospace, Consolas, monospace">grafana / impact-in-production</text>
-  <text x="613" y="37" font-size="13" fill="#8B949E" font-weight="650" font-family="ui-monospace, Consolas, monospace" text-anchor="end">Measurements unavailable</text>
-  <circle cx="413.8" cy="32" r="3.5" fill="#8B949E" />
-  <g id="panel-detection-trend" transform="translate(24 65)">
-    <rect x="0.5" y="0.5" width="287.0" height="168" rx="12" fill="#0F141B" stroke="#30363D" />
-    <text x="18" y="49" font-size="42" fill="#22D3EE" font-weight="800" font-family="system-ui, Helvetica, Arial, sans-serif">No data</text>
-    <text x="18" y="83" font-size="15" fill="#F0F6FC" font-weight="730" font-family="system-ui, Helvetica, Arial, sans-serif">Time to detect</text>
-    <text x="18" y="105" font-size="11" fill="#8B949E" font-weight="500" font-family="ui-monospace, Consolas, monospace">Measured detection delta</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title description">
+  <title id="title">brajesh31-dev / research-signals</title>
+  <desc id="description">Brajesh Kumar, Research signals. Research papers: 5. Supplied references · IEEE / Elsevier. Research modules: 7. Original implementation entries. Sentence pairs: 1.36M. English → Hindi · Transformer corpus. GPT parameters: 12M. Custom GPT + BPE tokenizer.</desc>
+  <metadata>{"developer":"Brajesh Kumar","github":"brajesh31-dev","metrics":[{"displayValue":"5","evidenceUrl":null,"label":"Research papers","lastAttemptedAt":null,"lastSuccessfulAt":null,"measurementPeriod":null,"metricId":"publication-references","samples":[5],"scope":"Supplied references · IEEE / Elsevier","source":"Developer-supplied publication references","status":"developer_supplied","unit":"references","value":5,"verificationStatus":"developer-supplied"},{"displayValue":"7","evidenceUrl":null,"label":"Research modules","lastAttemptedAt":null,"lastSuccessfulAt":null,"measurementPeriod":null,"metricId":"research-modules","samples":[7],"scope":"Original implementation entries","source":"Developer-supplied research showcase","status":"developer_supplied","unit":"modules","value":7,"verificationStatus":"developer-supplied"},{"displayValue":"1.36M","evidenceUrl":null,"label":"Sentence pairs","lastAttemptedAt":null,"lastSuccessfulAt":null,"measurementPeriod":null,"metricId":"sentence-pairs","samples":[],"scope":"English → Hindi · Transformer corpus","source":"Developer-supplied research specification","status":"developer_supplied","unit":"sentence pairs","value":1360000,"verificationStatus":"developer-supplied"},{"displayValue":"12M","evidenceUrl":null,"label":"GPT parameters","lastAttemptedAt":null,"lastSuccessfulAt":null,"measurementPeriod":null,"metricId":"gpt-parameters","samples":[],"scope":"Custom GPT + BPE tokenizer","source":"Developer-supplied research specification","status":"developer_supplied","unit":"parameters","value":12000000,"verificationStatus":"developer-supplied"}],"schemaVersion":1,"title":"Research signals","visualStatus":"Supplied research data"}</metadata>
+  <rect x="0.5" y="0.5" width="1199" height="249" rx="16" fill="#161B22" stroke="#30363D" />
+  <rect x="28" y="16" width="29" height="27" rx="5" fill="#0F141B" stroke="#56D364" />
+  <path d="M34 24l7 5-7 5m9 0h7" fill="none" stroke="#56D364" stroke-width="1.7" />
+  <text x="67" y="38" font-size="22" fill="#F0F6FC" font-weight="690" font-family="ui-monospace, Consolas, monospace">brajesh31-dev / research-signals</text>
+  <line x1="28" y1="63" x2="1172" y2="63" stroke="#30363D" />
+  <text x="1173" y="37" font-size="13" fill="#8B949E" font-weight="650" font-family="ui-monospace, Consolas, monospace" text-anchor="end">Supplied research data</text>
+  <circle cx="989.4" cy="32" r="3.5" fill="#58A6FF" />
+  <g id="panel-publication-references" transform="translate(28 66)">
+    <rect x="0.5" y="0.5" width="273.0" height="168" rx="12" fill="#0F141B" stroke="#30363D" />
+    <text x="18" y="49" font-size="42" fill="#22D3EE" font-weight="800" font-family="system-ui, Helvetica, Arial, sans-serif">5</text>
+    <rect x="228.0" y="14" width="28" height="28" rx="6" fill="#22D3EE" opacity="0.13" />
+    <path d="M236.0 28h12m-6-6v12" fill="none" stroke="#22D3EE" stroke-width="1.5" />
+    <text x="18" y="83" font-size="15" fill="#F0F6FC" font-weight="730" font-family="system-ui, Helvetica, Arial, sans-serif">Research papers</text>
+    <text x="18" y="105" font-size="11" fill="#8B949E" font-weight="500" font-family="ui-monospace, Consolas, monospace">Supplied references · IEEE /</text>
+    <text x="18" y="118" font-size="11" fill="#8B949E" font-weight="500" font-family="ui-monospace, Consolas, monospace">Elsevier</text>
     <g transform="translate(18 130)">
-      <line x1="1" x2="251.0" y1="5" y2="5" stroke="#30363D" stroke-dasharray="3 4" />
-      <line x1="1" x2="251.0" y1="13" y2="13" stroke="#30363D" stroke-dasharray="3 4" />
-      <line x1="1" x2="251.0" y1="21" y2="21" stroke="#30363D" stroke-dasharray="3 4" />
+      <rect x="1.00" y="7" width="44.60" height="13" rx="2" fill="#22D3EE" stroke="#22D3EE" />
+      <rect x="48.60" y="7" width="44.60" height="13" rx="2" fill="#22D3EE" stroke="#22D3EE" />
+      <rect x="96.20" y="7" width="44.60" height="13" rx="2" fill="#22D3EE" stroke="#22D3EE" />
+      <rect x="143.80" y="7" width="44.60" height="13" rx="2" fill="#22D3EE" stroke="#22D3EE" />
+      <rect x="191.40" y="7" width="44.60" height="13" rx="2" fill="#22D3EE" stroke="#22D3EE" />
     </g>
   </g>
-  <g id="panel-cost-trend" transform="translate(328 65)">
-    <rect x="0.5" y="0.5" width="287.0" height="168" rx="12" fill="#0F141B" stroke="#30363D" />
-    <text x="18" y="49" font-size="42" fill="#E3B341" font-weight="800" font-family="system-ui, Helvetica, Arial, sans-serif">No data</text>
-    <text x="18" y="83" font-size="15" fill="#F0F6FC" font-weight="730" font-family="system-ui, Helvetica, Arial, sans-serif">Infrastructure cost</text>
-    <text x="18" y="105" font-size="11" fill="#8B949E" font-weight="500" font-family="ui-monospace, Consolas, monospace">Measured cost delta</text>
+  <g id="panel-research-modules" transform="translate(318 66)">
+    <rect x="0.5" y="0.5" width="273.0" height="168" rx="12" fill="#0F141B" stroke="#30363D" />
+    <text x="18" y="49" font-size="42" fill="#E3B341" font-weight="800" font-family="system-ui, Helvetica, Arial, sans-serif">7</text>
+    <rect x="228.0" y="14" width="28" height="28" rx="6" fill="#E3B341" opacity="0.13" />
+    <path d="M236.0 28h12m-6-6v12" fill="none" stroke="#E3B341" stroke-width="1.5" />
+    <text x="18" y="83" font-size="15" fill="#F0F6FC" font-weight="730" font-family="system-ui, Helvetica, Arial, sans-serif">Research modules</text>
+    <text x="18" y="105" font-size="11" fill="#8B949E" font-weight="500" font-family="ui-monospace, Consolas, monospace">Original implementation entries</text>
     <g transform="translate(18 130)">
-      <line x1="1" x2="251.0" y1="5" y2="5" stroke="#30363D" stroke-dasharray="3 4" />
-      <line x1="1" x2="251.0" y1="13" y2="13" stroke="#30363D" stroke-dasharray="3 4" />
-      <line x1="1" x2="251.0" y1="21" y2="21" stroke="#30363D" stroke-dasharray="3 4" />
+      <rect x="1.00" y="7" width="31.00" height="13" rx="2" fill="#E3B341" stroke="#E3B341" />
+      <rect x="35.00" y="7" width="31.00" height="13" rx="2" fill="#E3B341" stroke="#E3B341" />
+      <rect x="69.00" y="7" width="31.00" height="13" rx="2" fill="#E3B341" stroke="#E3B341" />
+      <rect x="103.00" y="7" width="31.00" height="13" rx="2" fill="#E3B341" stroke="#E3B341" />
+      <rect x="137.00" y="7" width="31.00" height="13" rx="2" fill="#E3B341" stroke="#E3B341" />
+      <rect x="171.00" y="7" width="31.00" height="13" rx="2" fill="#E3B341" stroke="#E3B341" />
+      <rect x="205.00" y="7" width="31.00" height="13" rx="2" fill="#E3B341" stroke="#E3B341" />
     </g>
   </g>
-  <g id="panel-availability-bars" transform="translate(24 250)">
-    <rect x="0.5" y="0.5" width="287.0" height="168" rx="12" fill="#0F141B" stroke="#30363D" />
-    <text x="18" y="49" font-size="42" fill="#56D364" font-weight="800" font-family="system-ui, Helvetica, Arial, sans-serif">No data</text>
-    <text x="18" y="83" font-size="15" fill="#F0F6FC" font-weight="730" font-family="system-ui, Helvetica, Arial, sans-serif">GPU cluster availability</text>
-    <text x="18" y="105" font-size="11" fill="#8B949E" font-weight="500" font-family="ui-monospace, Consolas, monospace">Measured GPU uptime</text>
+  <g id="panel-sentence-pairs" transform="translate(608 66)">
+    <rect x="0.5" y="0.5" width="273.0" height="168" rx="12" fill="#0F141B" stroke="#30363D" />
+    <text x="18" y="49" font-size="42" fill="#56D364" font-weight="800" font-family="system-ui, Helvetica, Arial, sans-serif">1.36M</text>
+    <rect x="228.0" y="14" width="28" height="28" rx="6" fill="#56D364" opacity="0.13" />
+    <path d="M236.0 28h12m-6-6v12" fill="none" stroke="#56D364" stroke-width="1.5" />
+    <text x="18" y="83" font-size="15" fill="#F0F6FC" font-weight="730" font-family="system-ui, Helvetica, Arial, sans-serif">Sentence pairs</text>
+    <text x="18" y="105" font-size="11" fill="#8B949E" font-weight="500" font-family="ui-monospace, Consolas, monospace">English → Hindi · Transformer</text>
+    <text x="18" y="118" font-size="11" fill="#8B949E" font-weight="500" font-family="ui-monospace, Consolas, monospace">corpus</text>
     <g transform="translate(18 130)">
-      <rect x="1.00" y="7" width="22.20" height="13" rx="2" fill="none" stroke="#8B949E" />
-      <rect x="26.20" y="7" width="22.20" height="13" rx="2" fill="none" stroke="#8B949E" />
-      <rect x="51.40" y="7" width="22.20" height="13" rx="2" fill="none" stroke="#8B949E" />
-      <rect x="76.60" y="7" width="22.20" height="13" rx="2" fill="none" stroke="#8B949E" />
-      <rect x="101.80" y="7" width="22.20" height="13" rx="2" fill="none" stroke="#8B949E" />
-      <rect x="127.00" y="7" width="22.20" height="13" rx="2" fill="none" stroke="#8B949E" />
-      <rect x="152.20" y="7" width="22.20" height="13" rx="2" fill="none" stroke="#8B949E" />
-      <rect x="177.40" y="7" width="22.20" height="13" rx="2" fill="none" stroke="#8B949E" />
-      <rect x="202.60" y="7" width="22.20" height="13" rx="2" fill="none" stroke="#8B949E" />
-      <rect x="227.80" y="7" width="22.20" height="13" rx="2" fill="none" stroke="#8B949E" />
+      <rect x="46.5" y="5" width="26" height="17" rx="3" fill="none" stroke="#56D364" />
+      <path d="M51.5 10h16m-16 5h12" fill="none" stroke="#56D364" />
+      <rect x="106.0" y="5" width="26" height="17" rx="3" fill="none" stroke="#56D364" />
+      <path d="M111.0 10h16m-16 5h12" fill="none" stroke="#56D364" />
+      <rect x="165.5" y="5" width="26" height="17" rx="3" fill="none" stroke="#56D364" />
+      <path d="M170.5 10h16m-16 5h12" fill="none" stroke="#56D364" />
     </g>
   </g>
-  <g id="panel-audit-indicators" transform="translate(328 250)">
-    <rect x="0.5" y="0.5" width="287.0" height="168" rx="12" fill="#0F141B" stroke="#30363D" />
-    <text x="18" y="49" font-size="42" fill="#BC8CFF" font-weight="800" font-family="system-ui, Helvetica, Arial, sans-serif">No data</text>
-    <text x="18" y="83" font-size="15" fill="#F0F6FC" font-weight="730" font-family="system-ui, Helvetica, Arial, sans-serif">Audit findings</text>
-    <text x="18" y="105" font-size="11" fill="#8B949E" font-weight="500" font-family="ui-monospace, Consolas, monospace">IAM · logs · crypto</text>
+  <g id="panel-gpt-parameters" transform="translate(898 66)">
+    <rect x="0.5" y="0.5" width="273.0" height="168" rx="12" fill="#0F141B" stroke="#30363D" />
+    <text x="18" y="49" font-size="42" fill="#BC8CFF" font-weight="800" font-family="system-ui, Helvetica, Arial, sans-serif">12M</text>
+    <rect x="228.0" y="14" width="28" height="28" rx="6" fill="#BC8CFF" opacity="0.13" />
+    <path d="M236.0 28h12m-6-6v12" fill="none" stroke="#BC8CFF" stroke-width="1.5" />
+    <text x="18" y="83" font-size="15" fill="#F0F6FC" font-weight="730" font-family="system-ui, Helvetica, Arial, sans-serif">GPT parameters</text>
+    <text x="18" y="105" font-size="11" fill="#8B949E" font-weight="500" font-family="ui-monospace, Consolas, monospace">Custom GPT + BPE tokenizer</text>
     <g transform="translate(18 130)">
-      <circle cx="63.0" cy="13" r="8" fill="none" stroke="#BC8CFF" opacity="0.7" />
-      <line x1="60.0" x2="66.0" y1="13" y2="13" stroke="#BC8CFF" />
-      <circle cx="126.0" cy="13" r="8" fill="none" stroke="#BC8CFF" opacity="0.7" />
-      <line x1="123.0" x2="129.0" y1="13" y2="13" stroke="#BC8CFF" />
-      <circle cx="189.0" cy="13" r="8" fill="none" stroke="#BC8CFF" opacity="0.7" />
-      <line x1="186.0" x2="192.0" y1="13" y2="13" stroke="#BC8CFF" />
-      <text x="63.0" y="35" font-size="10" fill="#8B949E" font-weight="500" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">IAM</text>
-      <text x="126.0" y="35" font-size="10" fill="#8B949E" font-weight="500" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">Logs</text>
-      <text x="189.0" y="35" font-size="10" fill="#8B949E" font-weight="500" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">Crypto</text>
+      <rect x="29.666666666666664" y="5" width="20" height="17" rx="3" fill="none" stroke="#BC8CFF" />
+      <path d="M33.666666666666664 10h12m-12 5h12" fill="none" stroke="#BC8CFF" />
+      <rect x="69.33333333333333" y="5" width="20" height="17" rx="3" fill="none" stroke="#BC8CFF" />
+      <path d="M73.33333333333333 10h12m-12 5h12" fill="none" stroke="#BC8CFF" />
+      <rect x="109.0" y="5" width="20" height="17" rx="3" fill="none" stroke="#BC8CFF" />
+      <path d="M113.0 10h12m-12 5h12" fill="none" stroke="#BC8CFF" />
+      <rect x="148.66666666666666" y="5" width="20" height="17" rx="3" fill="none" stroke="#BC8CFF" />
+      <path d="M152.66666666666666 10h12m-12 5h12" fill="none" stroke="#BC8CFF" />
+      <rect x="188.33333333333331" y="5" width="20" height="17" rx="3" fill="none" stroke="#BC8CFF" />
+      <path d="M192.33333333333331 10h12m-12 5h12" fill="none" stroke="#BC8CFF" />
     </g>
   </g>
 </svg>
