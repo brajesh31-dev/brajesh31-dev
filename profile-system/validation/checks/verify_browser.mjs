@@ -372,11 +372,11 @@ try {
     assert.equal(await workspace.locator(".bos-work-card").count(),5);
     await dock.getByRole("button",{name:"Open System",exact:true}).click();
     assert((await workspace.locator(".bos-code").innerText()).includes("REMOTE EXEC  Disabled"));
-    const gallery=control.locator("#bos-architecture");
+    const controlGallery=control.locator("#bos-architecture");
     for(const label of ["Command center","Boot sequence","File explorer"]){
-      await gallery.getByRole("button",{name:label,exact:true}).click();
-      await gallery.locator("img").scrollIntoViewIfNeeded();
-      await gallery.locator("img").evaluate(img=>img.decode());
+      await controlGallery.getByRole("button",{name:label,exact:true}).click();
+      await controlGallery.locator("img").scrollIntoViewIfNeeded();
+      await controlGallery.locator("img").evaluate(img=>img.decode());
     }
     await page.waitForFunction(()=>document.querySelector(".bos-signals strong")?.textContent!=="—");
     assert.equal(await control.locator(".bos-reference button").count(),13);
