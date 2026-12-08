@@ -58,8 +58,8 @@ def replace(data,rendered):
         raise ValueError("Unique E06 markers required")
     prefix,rest=data.split(START,1)
     body,end,suffix=rest.partition(END)
-    if not end or not body.startswith((b"\n",b"\r\n")) or not body.endswith(b"\n") or not prefix.rstrip().endswith(b"<!-- PROFILE-SYSTEM:ABOUT-E04:END -->") or not suffix.lstrip().startswith(b"<!-- PROFILE-SYSTEM:ENGINEERING-E05:START -->"):
-        raise ValueError("E06 must follow About Me and precede Engineering")
+    if not end or not body.startswith((b"\n",b"\r\n")) or not body.endswith(b"\n") or not prefix.rstrip().endswith(b"<!-- PROFILE-SYSTEM:ENGINEERING-E05:END -->") or not suffix.lstrip().startswith(b"<!-- PROFILE-SYSTEM:PROJECT-UNIVERSE-E07:START -->"):
+        raise ValueError("E06 must follow Engineering and precede the Project Universe")
     eol=b"\r\n" if body.startswith(b"\r\n") else b"\n"
     return prefix+START+eol*2+rendered.strip().encode().replace(b"\n",eol)+eol*2+END+suffix
 
