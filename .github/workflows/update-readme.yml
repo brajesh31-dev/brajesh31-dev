@@ -7,7 +7,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: profile-generated-writers
+  group: profile-writer-update-readme
   cancel-in-progress: false
 
 jobs:
