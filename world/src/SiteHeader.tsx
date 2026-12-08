@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, supplementaryPages, aboutSections, expertiseSections, engineeringSections, openSourceSections, researchSections, type View, type Theme } from "./navigation";
 import { projects, technologies, journey } from "./data";
 import {repositories as openRepositories,packages as openPackages,releases as openReleases,documentation as openDocumentation,repoAnchor,packageAnchor,releaseAnchor} from "./open-source-data";
+import {scenes as universeScenes,repositories as universeRepositories,repoAnchor as universeRepoAnchor} from "./repository-universe-data";
 import technologyInventory from "./technical-expertise.json";
 import badgeInventory from "../../profile-system/data/public/achievement-milestones.json";
 import achievementRecords from "../../profile-system/data/public/achievements.json";
@@ -14,6 +15,9 @@ const base = import.meta.env.BASE_URL;
 const catalog: SearchItem[] = [
   ...mainPages.map(p => ({ title: p.title, href: "#" + p.id, keywords: p.label, group: "Main pages" })),
   ...supplementaryPages.map(p=>({title:p.title,href:"#"+p.id,keywords:p.id==="engineering-practice"?"engineering studio design ship secure innovate decision architecture proof of work":p.title,group:"Supplementary pages"})),
+  ...repositorySections.map(([id,title])=>({title,href:"#"+id,keywords:"repository cosmos universe galaxy solar metro constellation mixtape",group:"Repository Universe sections"})),
+  ...universeScenes.map(([id,,title,keywords])=>({title,href:"#ru-scene-"+id,keywords,group:"Repository environments"})),
+  ...universeRepositories.map(r=>({title:"Inspect "+r.name,href:"#"+universeRepoAnchor(r.id),keywords:(r.description||"")+" "+(r.language||""),group:"Repository inspector"})),
   ...openSourceSections.map(([id,title])=>({title,href:"#"+id,keywords:"open source npm packages repositories release documentation",group:"Open-source sections"})),
   ...openRepositories.map(r=>({title:r.name,href:"#"+repoAnchor(r.name),keywords:(r.description||"")+" "+(r.language||""),group:"Public repositories"})),
   ...openPackages.map((p,i)=>({title:p.name,href:"#"+packageAnchor(i),keywords:"npm package install",group:"Published packages"})),
@@ -42,7 +46,7 @@ const catalog: SearchItem[] = [
   ...contributionExhibits.map(([id,title])=>({title,href:"#cu-exhibit-"+id,keywords:"original contribution artwork",group:"Contribution exhibits"})),
   ...projects.map(p => ({ title:p.title, href:base+"flagship-projects/"+p.id+"/", keywords:p.description+" "+p.technologies.join(" "), group:"Project case studies" })),
   { title:"Full flagship project index", href:base+"flagship-projects/", keywords:"all projects cases", group:"Supporting pages" },
-  { title:"Repository Universe", href:base+"project-universe/", keywords:"galaxy solar metro constellation repository map", group:"Supporting pages" },
+  { title:"Original Repository Universe archive", href:base+"project-universe/", keywords:"galaxy solar metro constellation repository map", group:"Supporting pages" },
   { title:"Sitemap", href:base+"sitemap.xml", keywords:"navigation", group:"Supporting pages" },
   ...journalArticles.map(a=>({title:a.title,href:a.url,keywords:a.category,group:"Engineering articles"})),
   ...researchSections.map(([id,title])=>({title,href:"#"+id,keywords:"AI research observatory models architectures speech optimization",group:"Research observatory sections"})),
