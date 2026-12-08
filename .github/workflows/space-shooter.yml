@@ -39,10 +39,10 @@ jobs:
       - name: Generate GIF without upstream publishing
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh-space-shooter brajesh31-dev --output game.gif --strategy random --fps 40
+        run: gh-space-shooter brajesh31-dev --output profile-system/generated/contribution-universe/space-shooter/game.gif --strategy random --fps 40
 
       - name: Recolor and validate GIF
-        run: python scripts/recolor_blue.py --kind gif game.gif
+        run: python scripts/recolor_blue.py --kind gif profile-system/generated/contribution-universe/space-shooter/game.gif
 
       - name: Publish final GIF only
-        run: bash scripts/publish-profile-files.sh game.gif
+        run: bash scripts/publish-profile-files.sh profile-system/generated/contribution-universe/space-shooter/game.gif
