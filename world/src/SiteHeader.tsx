@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
-import { mainPages, homeSections, worldSections, type View, type Theme } from "./navigation";
-import { projects, technologies } from "./data";
+import { mainPages, homeSections, worldSections, journeySections, type View, type Theme } from "./navigation";
+import { projects, technologies, journey } from "./data";
 import "./site-navigation.css";
 
 type SearchItem = { title: string; href: string; keywords: string; group: string };
@@ -9,6 +9,8 @@ const catalog: SearchItem[] = [
   ...mainPages.map(p => ({ title: p.title, href: "#" + p.id, keywords: p.label, group: "Main pages" })),
   ...homeSections.filter(s => s[0] !== "home").map(([id,title,keywords]) => ({ title, href: "#e-" + id, keywords: id === "skills" ? keywords + " " + technologies.map(t=>t[0]).join(" ") : keywords, group: "Homepage sections" })),
   ...worldSections.map(([id,title]) => ({ title, href: "#" + id, keywords: "developer world", group: "World sections" })),
+  ...journeySections.map(([id,title]) => ({ title, href: "#"+id, keywords: "developer journey odyssey", group: "Journey sections" })),
+  ...journey.map(([title,description,tools],i) => ({ title, href:"#ej-chapter-"+i, keywords:description+" "+tools.join(" "), group:"Journey chapters" })),
   ...projects.map(p => ({ title:p.title, href:base+"flagship-projects/"+p.id+"/", keywords:p.description+" "+p.technologies.join(" "), group:"Project case studies" })),
   { title:"Full flagship project index", href:base+"flagship-projects/", keywords:"all projects cases", group:"Supporting pages" },
   { title:"Repository Universe", href:base+"project-universe/", keywords:"galaxy solar metro constellation repository map", group:"Supporting pages" },
