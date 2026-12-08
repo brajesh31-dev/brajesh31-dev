@@ -991,22 +991,17 @@ Cross-platform applications, visual design, interactive experiences and embedded
 
 <!-- PROFILE-SYSTEM:DEVELOPER-ODYSSEY-E15:END -->
 
+<!-- PROFILE-SYSTEM:DEVELOPER-WORLD-E16:START -->
+
 ## 🌌 My Developer World
 
-<p align="center"><a href="https://brajesh31-dev.github.io/brajesh31-dev/#world"><strong>Open the interactive world map →</strong></a></p>
+<p align="center"><img src="./assets/developer-world/metropolis.svg" width="100%" alt="Developer Metropolis — six animated pixel-art engineering districts, moving metro, vehicles, pedestrians, drones and fiber signals" /></p>
 
-### Pixel World & Developer Space Station
+<p align="center"><img src="./assets/developer-world/space-station.svg" width="100%" alt="Developer Space Station — animated orbital engineering headquarters, rotating rings, spacecraft, satellites and astronaut" /></p>
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="./assets/pixel-world.svg" width="100%" alt="Pixel-art developer world with AI lab, development headquarters and cloud deck" />
-    </td>
-    <td width="50%" align="center" valign="top">
-      <img src="./assets/developer-space-station.svg" width="100%" alt="Developer space station dashboard for projects, AI systems and community" />
-    </td>
-  </tr>
-</table>
+<p align="center"><img src="./assets/developer-world/world-connection.svg" width="100%" alt="The World Connection — animated rocket launch from the developer metropolis toward orbital headquarters" /></p>
+
+<!-- PROFILE-SYSTEM:DEVELOPER-WORLD-E16:END -->
 
 
 
