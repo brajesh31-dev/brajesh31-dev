@@ -4,7 +4,7 @@
   "displayName": "Brajesh Kumar",
   "profileUrl": "https://github.com/brajesh31-dev",
   "avatarUrl": "https://avatars.githubusercontent.com/u/196661072?v=4",
-  "publicRepositoryCount": 14,
+  "publicRepositoryCount": 15,
   "repositories": [
     {
       "id": 1471106616,
@@ -15,7 +15,7 @@
       "homepage": null,
       "createdAt": "2026-11-25T02:17:28+00:00",
       "updatedAt": "2026-12-06T16:44:05+00:00",
-      "pushedAt": "2026-12-08T17:34:22+00:00",
+      "pushedAt": "2026-12-08T17:51:53+00:00",
       "language": "Python",
       "languages": {
         "CSS": 5666,
@@ -25,7 +25,7 @@
         "Shell": 9875,
         "TypeScript": 125112
       },
-      "languageCheckedAt": "2026-12-08T17:35:08+00:00",
+      "languageCheckedAt": "2026-12-08T17:52:38+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [],
@@ -557,12 +557,64 @@
       "disabled": false,
       "visibility": "public",
       "defaultBranch": "main"
+    },
+    {
+      "id": 1488818486,
+      "name": "oralvision-ai",
+      "fullName": "brajesh31-dev/oralvision-ai",
+      "url": "https://github.com/brajesh31-dev/oralvision-ai",
+      "description": "",
+      "homepage": "https://brajesh31-dev.github.io/oralvision-ai/",
+      "createdAt": "2026-12-08T17:41:23+00:00",
+      "updatedAt": "2026-12-08T17:47:38+00:00",
+      "pushedAt": "2026-12-08T17:52:26+00:00",
+      "language": "Python",
+      "languages": {
+        "CSS": 11993,
+        "Dockerfile": 5117,
+        "HCL": 10983,
+        "HTML": 330388,
+        "JavaScript": 4531,
+        "Python": 896739,
+        "Shell": 3444,
+        "TypeScript": 512717
+      },
+      "languageCheckedAt": "2026-12-08T17:52:38+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "artificial-intelligence",
+        "computer-vision",
+        "deep-learning",
+        "docker",
+        "efficientnet",
+        "explainable-ai",
+        "fastapi",
+        "grad-cam",
+        "healthcare-ai",
+        "machine-learning",
+        "medical-image-analysis",
+        "medical-imaging",
+        "opencv",
+        "oral-cancer",
+        "postgresql",
+        "python",
+        "pytorch",
+        "react",
+        "research",
+        "typescript"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
     }
   ],
-  "generatedAt": "2026-12-08T17:35:08+00:00",
-  "lastSuccessfulRefresh": "2026-12-08T17:35:08+00:00",
+  "generatedAt": "2026-12-08T17:52:38+00:00",
+  "lastSuccessfulRefresh": "2026-12-08T17:52:38+00:00",
   "cached": false,
-  "eligibleRepositoryCount": 14,
+  "eligibleRepositoryCount": 15,
   "eligibleRepositoryStars": 0,
-  "artworkSha256": "981a50a80d794c2080ab1e805f5871fc1ced4bd9bbfcdb55b8104b36704008d7"
+  "artworkSha256": "a778fa02b5b622f48634f7f9e26d00e41736c034e4148258528b7c2c9a23986b"
 }
