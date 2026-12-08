@@ -11,10 +11,10 @@
 
 ## Recent completed public workflow runs
 
-- [Audit repository structure](<https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48051814382>) · success · 2026-12-08
-- [Deploy Developer Universe](<https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48051134781>) · success · 2026-12-08
-- [Update profile header](<https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48051024412>) · success · 2026-12-08
-- [Audit repository structure](<https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48050772146>) · success · 2026-12-08
-- [Retire verified migrated output branches](<https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48050746110>) · success · 2026-12-08
+- [Deploy Developer Universe](<https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48053342049>) · skipped · 2026-12-08
+- [Deploy Developer Universe](<https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48053332601>) · skipped · 2026-12-08
+- [Audit repository structure](<https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48053329889>) · failure · 2026-12-08
+- [Deploy Developer Universe](<https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48053322843>) · skipped · 2026-12-08
+- [Update profile header](<https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48053320611>) · cancelled · 2026-12-08
 
 [Public releases](public-releases.md) · [Published packages](published-packages.md) · [Research evidence](research-evidence.md)
