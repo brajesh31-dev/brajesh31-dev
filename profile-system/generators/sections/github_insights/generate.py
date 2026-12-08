@@ -113,6 +113,20 @@ def cards(d,theme):
     c.t(28,342,f"{peak:02}:00 · {hours[peak]} commits" if peak is not None else "No recorded peak",14,"cyan",700)
     c.t(492,342,f"{sum(v>0 for v in hours)} active hourly buckets" if hours else "Unavailable",11,"muted",anchor="end")
     c.foot(357,"SHARED E08 COMMIT DATA",status(clockrec));yield "productive-time",c
+    c=C("ACTIVITY FIELD GUIDE",21,"Reading Activity Signals","How to interpret the charts below",520,520)
+    for i,(tag,title,first,second,col) in enumerate((
+        ("01","Contribution events","Commits, pull requests, issues and reviews.","A contribution is not a measure of time.","cyan"),
+        ("02","Reporting windows","Daily, monthly and rolling-year views differ.","Compare counts over the same period.","purple"),
+        ("03","Source confidence","Unavailable data is not zero activity.","Cached values retain their last valid scope.","green"))):
+        y=112+i*108
+        c.rect(28,y,464,94,"surface",6,"edge")
+        c.circ(56,y+27,15,"none",col)
+        c.t(56,y+31,tag,10,col,750,anchor="middle",mono=True)
+        c.t(82,y+30,title,17,weight=750)
+        c.t(82,y+53,first,11.5,"muted",maxw=390)
+        c.t(82,y+72,second,11.5,"muted",maxw=390)
+    c.line("M56 206V220 M56 314V328","grid",1.5)
+    c.foot(476,"INTERPRETATION GUIDE","No additional metrics");yield "activity-field-guide",c
     c=C("CONTRIBUTION CATEGORIES",5,"Contribution Breakdown","GitHub GraphQL contribution categories",520,390)
     cat_colors=["cyan","blue","gold","purple","green"];cat_names=["Commits","Pull requests","Issues","Reviews","Repositories"]
     c.circ(137,218,74,stroke="surface",width=20);c.circ(137,218,88,stroke="grid",extra='stroke-dasharray="3 5"')
