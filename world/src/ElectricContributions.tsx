@@ -56,6 +56,18 @@ function still(url:string){
   }).catch(e=>{staticCache.delete(url);throw e});
   staticCache.set(url,task);return task;
 }
+function IsometricFallback(){
+  const values=daily.slice(-64);
+  const padded=[...Array.from({length:Math.max(0,64-values.length)},()=>0),...values.map(v=>v.count)];
+  return <svg viewBox="0 0 600 390" width="100%" role="img" aria-label="Data-driven isometric fallback showing the latest recorded dates on a square-root height scale">
+    <rect width="600" height="390" fill="#101827"/>
+    {padded.map((v,i)=>{const x=i%8,y=Math.floor(i/8),cx=300+(x-y)*30,cy=126+(x+y)*15.6,h=v?8+Math.sqrt(v/Math.max(1,max))*105:0;return <g key={i}>
+      {h>0&&<><polygon points={cx-30+","+(cy+15.6-h)+" "+cx+","+(cy+31.2-h)+" "+cx+","+(cy+31.2)+" "+(cx-30)+","+(cy+15.6)} fill="#263f8a" stroke="#6882c5"/><polygon points={cx+","+(cy+31.2-h)+" "+(cx+30)+","+(cy+15.6-h)+" "+(cx+30)+","+(cy+15.6)+" "+cx+","+(cy+31.2)} fill="#1e3266" stroke="#6882c5"/></>}
+      <polygon points={cx+","+(cy-h)+" "+(cx+30)+","+(cy+15.6-h)+" "+cx+","+(cy+31.2-h)+" "+(cx-30)+","+(cy+15.6-h)} fill={v?"#6487ed":"#18243c"} stroke={v?"#a2b9ff":"#354968"} strokeWidth=".8"/>
+    </g>})}
+    <text x="18" y="378" fill="#9db2e0" fontSize="10" fontFamily="monospace">LATEST {values.length} DATES / SQUARE-ROOT HEIGHT SCALE</text>
+  </svg>;
+}
 function Art({exhibit,theme,paused,hero=false}:{exhibit:Exhibit;theme:Theme;paused:boolean;hero?:boolean}){
   const path=theme==="aurora"&&exhibit.light?exhibit.light:exhibit.dark;
   const url=urls[prefix+path];
@@ -63,7 +75,7 @@ function Art({exhibit,theme,paused,hero=false}:{exhibit:Exhibit;theme:Theme;paus
   const [failed,setFailed]=useState<string>();
   useEffect(()=>{let current=true;if(paused&&url&&path.endsWith(".svg"))still(url).then(src=>{if(current)setStaticSrc({url,src})}).catch(()=>{});return()=>{current=false}},[paused,url,path]);
   const src=paused?(staticSrc&&staticSrc.url===url?staticSrc.src:undefined):url;
-  return <div className="cu-art">{src&&failed!==src?<img src={src} alt={exhibit.title+" — original contribution artwork"} data-static={paused} loading={hero?"eager":"lazy"} decoding="async" onError={()=>setFailed(src)}/>:<div className="cu-fallback"><strong>{exhibit.title}</strong><div>{paused?"Motion paused.": "Original artwork unavailable."}</div><a href={repo+"/blob/main/profile-system/generated/contribution-universe/"+path} target="_blank" rel="noreferrer">View original ↗</a></div>}</div>;
+  return <div className="cu-art">{src&&failed!==src?<img src={src} alt={exhibit.title+" — original contribution artwork"} data-static={paused} loading={hero?"eager":"lazy"} decoding="async" onError={()=>setFailed(src)}/>:hero&&exhibit.id==="map"&&available?<IsometricFallback/>:<div className="cu-fallback"><strong>{exhibit.title}</strong><div>{paused?"Motion paused.": "Original artwork unavailable."}</div><a href={repo+"/blob/main/profile-system/generated/contribution-universe/"+path} target="_blank" rel="noreferrer">View original ↗</a></div>}</div>;
 }
 function Section({id,index,title,tone="",children}:{id:string;index:string;title:string;tone?:string;children:ReactNode}){
   return <section id={id} className={"e-section "+tone}><div className="e-wrap"><div className="e-section-label e-mono"><span><b>{index}</b>{title}</span><span>Contribution Universe</span></div>{children}</div></section>;
