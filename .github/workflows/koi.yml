@@ -28,9 +28,9 @@ jobs:
         with:
           login: brajesh31-dev
           body: asagi
-          output-dir: koi
+          output-dir: profile-system/generated/contribution-universe/koi
           token: ${{ github.token }}
       - name: Commit the koi if it changed
         shell: bash
         run: |
-          bash scripts/publish-profile-files.sh koi/koi.gif
+          bash scripts/publish-profile-files.sh profile-system/generated/contribution-universe/koi/koi.gif
