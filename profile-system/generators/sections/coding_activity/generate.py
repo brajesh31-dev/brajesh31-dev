@@ -41,6 +41,23 @@ def divider(theme,palette,config):
     return card.render()
 
 
+def wakatime_profile(theme,palette):
+    card=Instrument(theme,palette,{"width":520,"height":220},"WakaTime profile",
+                    "Open the original WakaTime profile; no unverified coding statistics are shown.")
+    card.rect(.75,.75,518.5,218.5,"instrumentSurface",10,f'stroke="{card.color("border")}"')
+    card.circle(47,48,21,"none","cyan",'stroke-width="2"')
+    card.path("M36 48L43 55L58 39","cyan",2.2,'stroke-linecap="round" stroke-linejoin="round"')
+    card.text(81,43,"WAKATIME / SOURCE PROFILE",11,"cyan",mono=True)
+    card.text(81,66,"Coding activity",24,"primaryText",weight=700)
+    card.path("M28 84H492","border",1.2)
+    card.text(29,112,"Brajesh Kumar · @Brajesh31",17,"primaryText",weight=700)
+    card.text(29,138,"Visit WakaTime for the available public statistics.",12,"secondaryText")
+    card.text(29,158,"No estimated language or time totals are displayed.",11,"secondaryText")
+    card.rect(28,175,464,28,"instrumentSurface",5,f'stroke="{card.color("cyan")}"')
+    card.text(260,193,"OPEN ORIGINAL WAKATIME PROFILE",10,"cyan","middle",mono=True)
+    return card.render()
+
+
 def docs(data,config):
     clock,weather=data["clock"],data["weather"]
     lines=[
@@ -63,7 +80,8 @@ def docs(data,config):
         "", "## Refresh and accessibility","",
         "- The profile refresh runs every six hours. A failed or invalid source preserves the last valid observation where available.",
         "- Each graphic provides theme-specific artwork, a static frame, a reduced-motion mode and text descriptions. The public JSON provides the full hourly counts and weekly dates.",
-        f'- Original integrations: [WakaTime]({readme.WAKA_PROFILE}) and [Git Ranker]({readme.RANKER_PROFILE}).', "",
+        f'- Original integrations: [WakaTime]({readme.WAKA_PROFILE}) and [Git Ranker]({readme.RANKER_PROFILE}).',
+        "- The unavailable third-party WakaTime summary widget is replaced by a theme-aware link to the original profile. The existing official WakaTime activity chart is retained; no unverified totals are inferred.", "",
     ]
     return "\n".join(lines).encode()
 
@@ -94,6 +112,7 @@ def generate(live=False):
                 "commit-clock":commit_clock.render(theme,palette,config,clock),
                 "commit-weather":commit_weather.render(theme,palette,config,weather),
                 "divider":divider(theme,palette,config),
+                "wakatime-profile":wakatime_profile(theme,palette),
             }
             for name,content in assets.items():
                 candidate.write_bytes(content)
@@ -102,11 +121,11 @@ def generate(live=False):
                     raise ValueError(f"Coding Activity asset exceeds size budget: {name}")
                 path=f"{FOLDER}/{name}/{theme}/visual.svg"
                 output[SYSTEM/path]=content
-                width,height=(1040,28) if name=="divider" else (config["width"],config["height"])
+                width,height=(1040,28) if name=="divider" else (520,220) if name=="wakatime-profile" else (config["width"],config["height"])
                 entries.append({"id":f"coding-activity-{name}-{theme}","name":name.replace("-"," ").title(),"path":path,
                                 "theme":theme,"enhancement":"E08","subsection":f"coding-activity-{name}","format":"svg",
                                 "generator":"generators/sections/coding_activity/generate.py","configuration":[CONFIG,theme_file],
-                                "dimensions":{"width":width,"height":height},"animation":["CSS"],
+                                "dimensions":{"width":width,"height":height},"animation":[] if name=="wakatime-profile" else ["CSS"],
                                 "accessibility":["title","description","reduced-motion"],
                                 "external_runtime_dependencies":[],"status":"implemented"})
     manifest["assets"]=entries
