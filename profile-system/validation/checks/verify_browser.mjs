@@ -303,6 +303,43 @@ try {
     await page.waitForFunction(()=>location.hash==="#projects");
     await page.locator('.site-nav a[href="#projects"][aria-current="page"]').waitFor({state:"attached"});
     report.checks.push({name,electricJourney:{worlds:7,chapters:10,checkpoints:5,lifecycleSteps:5,originalArtworks:5,chapterSearch:true,contextualNavigation:true,theme:true,motion:true,journeyOverflow,journeyTitleFit}});
+    // Electric flagship exhibition: exercise the original artwork and real case study links.
+    await page.goto(base+"/brajesh31-dev/#projects",{waitUntil:"domcontentloaded"});
+    const exhibition=page.locator(".electric-projects");
+    await exhibition.waitFor({state:"visible"});
+    assert.equal(await exhibition.locator(".ep-card").count(),10);
+    assert.equal(await exhibition.locator(".ep-directory-row").count(),10);
+    assert.equal((await exhibition.locator(".ep-metric-grid strong").allTextContents()).join(","),"10,20,10");
+    await exhibition.locator(".ep-feature img").evaluate(img=>img.decode());
+    await exhibition.getByRole("button",{name:"Next project",exact:true}).click();
+    assert.equal(await exhibition.locator(".ep-feature-caption h3").innerText(),"AgroTech AI");
+    await exhibition.getByRole("button",{name:"Previous project",exact:true}).click();
+    await exhibition.getByRole("button",{name:"Security",exact:true}).click();
+    assert.equal(await exhibition.locator(".ep-card").count(),1);
+    await exhibition.getByRole("button",{name:"All projects",exact:true}).click();
+    await exhibition.getByRole("textbox",{name:"Search projects",exact:true}).fill("XGBoost");
+    assert.equal(await exhibition.locator(".ep-card").count(),1);
+    await exhibition.getByRole("button",{name:"Switch to technical view",exact:false}).click();
+    await exhibition.locator(".ep-card img").evaluate(img=>img.decode());
+    assert((await exhibition.locator(".ep-card img").getAttribute("alt")).includes("technical view"));
+    await exhibition.getByRole("button",{name:"List layout",exact:true}).click();
+    assert.equal(await exhibition.locator(".ep-grid.is-list").count(),1);
+    await exhibition.locator(".ep-card-actions button").click();
+    const caseDialog=exhibition.getByRole("dialog",{name:"Project case study"});
+    await caseDialog.waitFor({state:"visible"});
+    await caseDialog.getByRole("button",{name:"Technical architecture",exact:true}).click();
+    await caseDialog.locator("img").evaluate(img=>img.decode());
+    assert((await caseDialog.getByRole("link",{name:"Read full case study",exact:false}).getAttribute("href")).endsWith("/flagship-projects/self-healing-ids/"));
+    await page.keyboard.press("Escape");
+    await caseDialog.waitFor({state:"hidden"});
+    await exhibition.getByRole("button",{name:"Clear",exact:true}).click();
+    assert.equal(await exhibition.locator(".ep-card").count(),10);
+    await exhibition.getByRole("button",{name:"Gallery layout",exact:true}).click();
+    await page.goto(base+"/brajesh31-dev/#ep-catalog",{waitUntil:"domcontentloaded"});
+    await page.locator('.site-nav a[href="#projects"][aria-current="page"]').waitFor({state:"attached"});
+    assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"Project exhibition horizontal overflow");
+    await page.screenshot({path:resolve(output,name+"-electric-projects.png")});
+    report.checks.push({name,electricProjects:{projects:10,artwork:20,filters:true,search:true,caseStudy:true,deepLink:true}});
     // Supplementary pages use the same main route catalog, not extra navbar entries.
     for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
       const response=await page.goto(base+"/brajesh31-dev/"+path,{waitUntil:"domcontentloaded"});
