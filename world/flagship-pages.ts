@@ -91,7 +91,7 @@ export function flagshipPages(): Plugin {
             about: person, mainEntity: { "@type": "ItemList", itemListElement: inventory.map((repo, index) =>
               ({ "@type": "ListItem", position: index + 1, name: repo.name, url: repo.url })) } },
           `<h1>My Project Universe</h1><p>${description}</p>
-<p>${universe.eligibleRepositoryCount} eligible repositories · ${universe.eligibleRepositoryStars} stars in scope. GitHub account total: ${universe.publicRepositoryCount} public repositories.</p>
+<p><a href="${escape(new URL(base).pathname+"#repository-universe")}">Explore the interactive Electric Repository Universe ↗</a></p>\n<p>${universe.eligibleRepositoryCount} eligible repositories · ${universe.eligibleRepositoryStars} stars in scope. GitHub account total: ${universe.publicRepositoryCount} public repositories.</p>
 ${universeViews}<section><h2>Repository inventory</h2><ul>${inventory.map(repo => `<li>${htmlLink(repo.url, repo.name)} · ${escape(repo.language ?? "Unclassified")} · ${escape(repo.createdAt.slice(0, 10))} · ${repo.stars} stars</li>`).join("")}</ul></section>`) });
       this.emitFile({ type: "asset", fileName: "data/project-universe.json", source: JSON.stringify(universe) + "\n" });
       const urls = [base, gallery, universeUrl, ...records.map(record => record.url)];
