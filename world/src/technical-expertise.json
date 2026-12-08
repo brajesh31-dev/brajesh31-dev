@@ -1,0 +1,1179 @@
+{
+  "source": "README.md / TECHNICAL-EXPERTISE-E13",
+  "domains": [
+    {
+      "id": "programming",
+      "title": "Programming Languages & Foundations",
+      "banner": "assets/technical-expertise/premium/programming.svg",
+      "groups": [
+        {
+          "title": "Systems & compiled languages",
+          "technologies": [
+            {
+              "name": "C",
+              "logo": "https://skillicons.dev/icons?i=c&theme=dark"
+            },
+            {
+              "name": "C++",
+              "logo": "https://skillicons.dev/icons?i=cpp&theme=dark"
+            },
+            {
+              "name": "C#",
+              "logo": "https://skillicons.dev/icons?i=cs&theme=dark"
+            },
+            {
+              "name": "Go",
+              "logo": "https://skillicons.dev/icons?i=go&theme=dark"
+            },
+            {
+              "name": "Rust",
+              "logo": "https://skillicons.dev/icons?i=rust&theme=dark"
+            },
+            {
+              "name": "Java",
+              "logo": "https://skillicons.dev/icons?i=java&theme=dark"
+            },
+            {
+              "name": "Kotlin",
+              "logo": "https://skillicons.dev/icons?i=kotlin&theme=dark"
+            },
+            {
+              "name": "Swift",
+              "logo": "https://skillicons.dev/icons?i=swift&theme=dark"
+            },
+            {
+              "name": "Zig",
+              "logo": "https://skillicons.dev/icons?i=zig&theme=dark"
+            },
+            {
+              "name": "Objective-C",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/objectivec/objectivec-plain.svg"
+            },
+            {
+              "name": "Fortran",
+              "logo": "https://skillicons.dev/icons?i=fortran&theme=dark"
+            }
+          ]
+        },
+        {
+          "title": "Dynamic & functional languages",
+          "technologies": [
+            {
+              "name": "JavaScript",
+              "logo": "https://skillicons.dev/icons?i=js&theme=dark"
+            },
+            {
+              "name": "TypeScript",
+              "logo": "https://skillicons.dev/icons?i=ts&theme=dark"
+            },
+            {
+              "name": "Python",
+              "logo": "https://skillicons.dev/icons?i=py&theme=dark"
+            },
+            {
+              "name": "Ruby",
+              "logo": "https://skillicons.dev/icons?i=ruby&theme=dark"
+            },
+            {
+              "name": "PHP",
+              "logo": "https://skillicons.dev/icons?i=php&theme=dark"
+            },
+            {
+              "name": "Dart",
+              "logo": "https://skillicons.dev/icons?i=dart&theme=dark"
+            },
+            {
+              "name": "Scala",
+              "logo": "https://skillicons.dev/icons?i=scala&theme=dark"
+            },
+            {
+              "name": "Lua",
+              "logo": "https://skillicons.dev/icons?i=lua&theme=dark"
+            },
+            {
+              "name": "Perl",
+              "logo": "https://skillicons.dev/icons?i=perl&theme=dark"
+            },
+            {
+              "name": "Elixir",
+              "logo": "https://skillicons.dev/icons?i=elixir&theme=dark"
+            },
+            {
+              "name": "Haskell",
+              "logo": "https://skillicons.dev/icons?i=haskell&theme=dark"
+            },
+            {
+              "name": "Clojure",
+              "logo": "https://skillicons.dev/icons?i=clojure&theme=dark"
+            },
+            {
+              "name": "OCaml",
+              "logo": "https://skillicons.dev/icons?i=ocaml&theme=dark"
+            },
+            {
+              "name": "Nim",
+              "logo": "https://skillicons.dev/icons?i=nim&theme=dark"
+            },
+            {
+              "name": "Julia",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/julia/julia-original.svg"
+            }
+          ]
+        },
+        {
+          "title": "Scientific languages & web standards",
+          "technologies": [
+            {
+              "name": "R",
+              "logo": "https://skillicons.dev/icons?i=r&theme=dark"
+            },
+            {
+              "name": "HTML",
+              "logo": "https://skillicons.dev/icons?i=html&theme=dark"
+            },
+            {
+              "name": "CSS",
+              "logo": "https://skillicons.dev/icons?i=css&theme=dark"
+            },
+            {
+              "name": "Bash",
+              "logo": "https://skillicons.dev/icons?i=bash&theme=dark"
+            },
+            {
+              "name": "PowerShell",
+              "logo": "https://skillicons.dev/icons?i=powershell&theme=dark"
+            },
+            {
+              "name": "Markdown",
+              "logo": "https://skillicons.dev/icons?i=md&theme=dark"
+            },
+            {
+              "name": "LaTeX",
+              "logo": "https://skillicons.dev/icons?i=latex&theme=dark"
+            },
+            {
+              "name": "MATLAB",
+              "logo": "https://skillicons.dev/icons?i=matlab&theme=dark"
+            },
+            {
+              "name": "WebAssembly",
+              "logo": "https://skillicons.dev/icons?i=wasm&theme=dark"
+            },
+            {
+              "name": "YAML",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/yaml/yaml-original.svg"
+            },
+            {
+              "name": "JSON",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/json/json-original.svg"
+            },
+            {
+              "name": "XML",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/xml/xml-original.svg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "title": "Frontend, UI Engineering & Creative Development",
+      "banner": "assets/technical-expertise/premium/frontend.svg",
+      "groups": [
+        {
+          "title": "Frameworks & application runtimes",
+          "technologies": [
+            {
+              "name": "React",
+              "logo": "https://skillicons.dev/icons?i=react&theme=dark"
+            },
+            {
+              "name": "Next.js",
+              "logo": "https://skillicons.dev/icons?i=nextjs&theme=dark"
+            },
+            {
+              "name": "Vue",
+              "logo": "https://skillicons.dev/icons?i=vue&theme=dark"
+            },
+            {
+              "name": "Nuxt",
+              "logo": "https://skillicons.dev/icons?i=nuxtjs&theme=dark"
+            },
+            {
+              "name": "Angular",
+              "logo": "https://skillicons.dev/icons?i=angular&theme=dark"
+            },
+            {
+              "name": "Svelte",
+              "logo": "https://skillicons.dev/icons?i=svelte&theme=dark"
+            },
+            {
+              "name": "SolidJS",
+              "logo": "https://skillicons.dev/icons?i=solidjs&theme=dark"
+            },
+            {
+              "name": "Astro",
+              "logo": "https://skillicons.dev/icons?i=astro&theme=dark"
+            },
+            {
+              "name": "Remix",
+              "logo": "https://skillicons.dev/icons?i=remix&theme=dark"
+            },
+            {
+              "name": "Gatsby",
+              "logo": "https://skillicons.dev/icons?i=gatsby&theme=dark"
+            },
+            {
+              "name": "htmx",
+              "logo": "https://skillicons.dev/icons?i=htmx&theme=dark"
+            },
+            {
+              "name": "Lit",
+              "logo": "https://skillicons.dev/icons?i=lit&theme=dark"
+            }
+          ]
+        },
+        {
+          "title": "UI systems, styling & state",
+          "technologies": [
+            {
+              "name": "Tailwind CSS",
+              "logo": "https://skillicons.dev/icons?i=tailwind&theme=dark"
+            },
+            {
+              "name": "Bootstrap",
+              "logo": "https://skillicons.dev/icons?i=bootstrap&theme=dark"
+            },
+            {
+              "name": "Material UI",
+              "logo": "https://skillicons.dev/icons?i=materialui&theme=dark"
+            },
+            {
+              "name": "Sass",
+              "logo": "https://skillicons.dev/icons?i=sass&theme=dark"
+            },
+            {
+              "name": "Redux",
+              "logo": "https://skillicons.dev/icons?i=redux&theme=dark"
+            },
+            {
+              "name": "Headless UI",
+              "logo": "https://cdn.simpleicons.org/headlessui"
+            },
+            {
+              "name": "React Router",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/reactrouter/reactrouter-original.svg"
+            },
+            {
+              "name": "Styled Components",
+              "logo": "https://skillicons.dev/icons?i=styledcomponents&theme=dark"
+            },
+            {
+              "name": "Emotion",
+              "logo": "https://skillicons.dev/icons?i=emotion&theme=dark"
+            },
+            {
+              "name": "Pinia",
+              "logo": "https://skillicons.dev/icons?i=pinia&theme=dark"
+            },
+            {
+              "name": "Vuetify",
+              "logo": "https://skillicons.dev/icons?i=vuetify&theme=dark"
+            }
+          ]
+        },
+        {
+          "title": "Motion, graphics & visualization",
+          "technologies": [
+            {
+              "name": "Framer Motion",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/framermotion/framermotion-original.svg"
+            },
+            {
+              "name": "Three.js",
+              "logo": "https://skillicons.dev/icons?i=threejs&theme=dark"
+            },
+            {
+              "name": "Chart.js",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/chartjs/chartjs-original.svg"
+            },
+            {
+              "name": "Leaflet",
+              "logo": "https://cdn.simpleicons.org/leaflet"
+            },
+            {
+              "name": "React Leaflet",
+              "logo": "https://react-leaflet.js.org/img/logo.svg"
+            },
+            {
+              "name": "Font Awesome",
+              "logo": "https://cdn.simpleicons.org/fontawesome"
+            },
+            {
+              "name": "D3.js",
+              "logo": "https://skillicons.dev/icons?i=d3&theme=dark"
+            },
+            {
+              "name": "p5.js",
+              "logo": "https://skillicons.dev/icons?i=p5js&theme=dark"
+            },
+            {
+              "name": "SVG",
+              "logo": "https://skillicons.dev/icons?i=svg&theme=dark"
+            },
+            {
+              "name": "Storybook",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/storybook/storybook-original.svg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "title": "Backend, APIs & Distributed Systems",
+      "banner": "assets/technical-expertise/premium/backend.svg",
+      "groups": [
+        {
+          "title": "Backend frameworks & runtimes",
+          "technologies": [
+            {
+              "name": "Node.js",
+              "logo": "https://skillicons.dev/icons?i=nodejs&theme=dark"
+            },
+            {
+              "name": "Express.js",
+              "logo": "https://skillicons.dev/icons?i=express&theme=dark"
+            },
+            {
+              "name": "FastAPI",
+              "logo": "https://skillicons.dev/icons?i=fastapi&theme=dark"
+            },
+            {
+              "name": "Nodemailer",
+              "logo": "https://cdn.jsdelivr.net/gh/nodemailer/nodemailer@0780032250ad5c566b5d8e6fd56ca8c210e423ec/assets/nm_logo_200x136.png"
+            },
+            {
+              "name": "Django",
+              "logo": "https://skillicons.dev/icons?i=django&theme=dark"
+            },
+            {
+              "name": "Flask",
+              "logo": "https://skillicons.dev/icons?i=flask&theme=dark"
+            },
+            {
+              "name": "Spring",
+              "logo": "https://skillicons.dev/icons?i=spring&theme=dark"
+            },
+            {
+              "name": "NestJS",
+              "logo": "https://skillicons.dev/icons?i=nestjs&theme=dark"
+            },
+            {
+              "name": ".NET",
+              "logo": "https://skillicons.dev/icons?i=dotnet&theme=dark"
+            },
+            {
+              "name": "Laravel",
+              "logo": "https://skillicons.dev/icons?i=laravel&theme=dark"
+            },
+            {
+              "name": "Rails",
+              "logo": "https://skillicons.dev/icons?i=rails&theme=dark"
+            },
+            {
+              "name": "Deno",
+              "logo": "https://skillicons.dev/icons?i=deno&theme=dark"
+            },
+            {
+              "name": "Elysia",
+              "logo": "https://skillicons.dev/icons?i=elysia&theme=dark"
+            },
+            {
+              "name": "Actix",
+              "logo": "https://skillicons.dev/icons?i=actix&theme=dark"
+            },
+            {
+              "name": "Ktor",
+              "logo": "https://skillicons.dev/icons?i=ktor&theme=dark"
+            },
+            {
+              "name": "Symfony",
+              "logo": "https://skillicons.dev/icons?i=symfony&theme=dark"
+            }
+          ]
+        },
+        {
+          "title": "API design & messaging",
+          "technologies": [
+            {
+              "name": "GraphQL",
+              "logo": "https://skillicons.dev/icons?i=graphql&theme=dark"
+            },
+            {
+              "name": "Apollo GraphQL",
+              "logo": "https://skillicons.dev/icons?i=apollo&theme=dark"
+            },
+            {
+              "name": "OpenAPI",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/openapi/openapi-original.svg"
+            },
+            {
+              "name": "Swagger",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/swagger/swagger-original.svg"
+            },
+            {
+              "name": "gRPC",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/grpc/grpc-original.svg"
+            },
+            {
+              "name": "Apache Kafka",
+              "logo": "https://skillicons.dev/icons?i=kafka&theme=dark"
+            },
+            {
+              "name": "RabbitMQ",
+              "logo": "https://skillicons.dev/icons?i=rabbitmq&theme=dark"
+            },
+            {
+              "name": "Axios",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/axios/axios-plain.svg"
+            }
+          ]
+        },
+        {
+          "title": "Authentication, security & payments",
+          "technologies": [
+            {
+              "name": "OAuth 2.0",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/oauth/oauth-original.svg"
+            },
+            {
+              "name": "JSON Web Tokens",
+              "logo": "https://cdn.simpleicons.org/jsonwebtokens/00C7FF"
+            },
+            {
+              "name": "Stripe wordmark",
+              "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Stripe_Logo,_revised_2016.svg"
+            },
+            {
+              "name": "Kali Linux",
+              "logo": "https://skillicons.dev/icons?i=kali&theme=dark"
+            },
+            {
+              "name": "HashiCorp Vault",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vault/vault-original.svg"
+            },
+            {
+              "name": "pfSense",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pfsense/pfsense-original.svg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "title": "Data Platforms & Analytics",
+      "banner": "assets/technical-expertise/premium/data.svg",
+      "groups": [
+        {
+          "title": "Relational & document databases",
+          "technologies": [
+            {
+              "name": "MySQL",
+              "logo": "https://skillicons.dev/icons?i=mysql&theme=dark"
+            },
+            {
+              "name": "MongoDB",
+              "logo": "https://skillicons.dev/icons?i=mongodb&theme=dark"
+            },
+            {
+              "name": "PostgreSQL",
+              "logo": "https://skillicons.dev/icons?i=postgres&theme=dark"
+            },
+            {
+              "name": "SQLite",
+              "logo": "https://skillicons.dev/icons?i=sqlite&theme=dark"
+            },
+            {
+              "name": "DynamoDB",
+              "logo": "https://skillicons.dev/icons?i=dynamodb&theme=dark"
+            },
+            {
+              "name": "Cassandra",
+              "logo": "https://skillicons.dev/icons?i=cassandra&theme=dark"
+            },
+            {
+              "name": "Oracle Database",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/oracle/oracle-original.svg"
+            },
+            {
+              "name": "PlanetScale",
+              "logo": "https://skillicons.dev/icons?i=planetscale&theme=dark"
+            }
+          ]
+        },
+        {
+          "title": "Data services, caching & access",
+          "technologies": [
+            {
+              "name": "Redis",
+              "logo": "https://skillicons.dev/icons?i=redis&theme=dark"
+            },
+            {
+              "name": "Firebase",
+              "logo": "https://skillicons.dev/icons?i=firebase&theme=dark"
+            },
+            {
+              "name": "Supabase",
+              "logo": "https://skillicons.dev/icons?i=supabase&theme=dark"
+            },
+            {
+              "name": "Prisma",
+              "logo": "https://skillicons.dev/icons?i=prisma&theme=dark"
+            },
+            {
+              "name": "Mongoose",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mongoose/mongoose-original.svg"
+            },
+            {
+              "name": "phpMyAdmin",
+              "logo": "https://cdn.simpleicons.org/phpmyadmin"
+            },
+            {
+              "name": "Sequelize",
+              "logo": "https://skillicons.dev/icons?i=sequelize&theme=dark"
+            },
+            {
+              "name": "Elasticsearch",
+              "logo": "https://skillicons.dev/icons?i=elasticsearch&theme=dark"
+            },
+            {
+              "name": "Appwrite",
+              "logo": "https://skillicons.dev/icons?i=appwrite&theme=dark"
+            }
+          ]
+        },
+        {
+          "title": "Scientific computing & data engineering",
+          "technologies": [
+            {
+              "name": "NumPy",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/numpy/numpy-original.svg"
+            },
+            {
+              "name": "Pandas",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pandas/pandas-original.svg"
+            },
+            {
+              "name": "Matplotlib",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/matplotlib/matplotlib-original.svg"
+            },
+            {
+              "name": "Jupyter",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jupyter/jupyter-original.svg"
+            },
+            {
+              "name": "Seaborn",
+              "logo": "https://cdn.jsdelivr.net/gh/mwaskom/seaborn@c1cb287835852406691aed60ea0c62710f2c6b18/doc/_static/logo-mark-darkbg.svg"
+            },
+            {
+              "name": "Anaconda",
+              "logo": "https://skillicons.dev/icons?i=anaconda&theme=dark"
+            },
+            {
+              "name": "Plotly",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/plotly/plotly-original.svg"
+            },
+            {
+              "name": "Apache Airflow",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/apacheairflow/apacheairflow-original.svg"
+            },
+            {
+              "name": "Apache Spark",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/apachespark/apachespark-original.svg"
+            },
+            {
+              "name": "Hadoop",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/hadoop/hadoop-original.svg"
+            },
+            {
+              "name": "RStudio",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/rstudio/rstudio-original.svg"
+            },
+            {
+              "name": "Kaggle",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/kaggle/kaggle-original.svg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI, Machine Learning & Intelligent Systems",
+      "banner": "assets/technical-expertise/premium/ai.svg",
+      "groups": [
+        {
+          "title": "Machine learning & deep learning",
+          "technologies": [
+            {
+              "name": "PyTorch",
+              "logo": "https://skillicons.dev/icons?i=pytorch&theme=dark"
+            },
+            {
+              "name": "TensorFlow",
+              "logo": "https://skillicons.dev/icons?i=tensorflow&theme=dark"
+            },
+            {
+              "name": "scikit-learn",
+              "logo": "https://skillicons.dev/icons?i=sklearn&theme=dark"
+            },
+            {
+              "name": "Keras",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/keras/keras-original.svg"
+            },
+            {
+              "name": "DEAP",
+              "logo": "https://cdn.jsdelivr.net/gh/DEAP/deap@8a96fd3a75026f7b30e835f595a5199c75634ddf/doc/_static/deap_icon-39x55.png"
+            }
+          ]
+        },
+        {
+          "title": "Computer vision, audio & AI applications",
+          "technologies": [
+            {
+              "name": "OpenCV",
+              "logo": "https://skillicons.dev/icons?i=opencv&theme=dark"
+            },
+            {
+              "name": "Librosa",
+              "logo": "https://cdn.jsdelivr.net/gh/librosa/librosa@08e2c0a20d650fe00f10aaf3a1eaa9698ac19641/docs/img/librosa_logo_dark.svg"
+            },
+            {
+              "name": "Streamlit",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/streamlit/streamlit-original.svg"
+            }
+          ]
+        },
+        {
+          "title": "Generative AI, LLMs & agents",
+          "technologies": [
+            {
+              "name": "Gemini API",
+              "logo": "https://cdn.simpleicons.org/googlegemini"
+            },
+            {
+              "name": "Google Generative AI",
+              "logo": "https://cdn.simpleicons.org/google"
+            },
+            {
+              "name": "LangChain",
+              "logo": "https://cdn.simpleicons.org/langchain"
+            },
+            {
+              "name": "LangGraph",
+              "logo": "https://cdn.simpleicons.org/langgraph"
+            },
+            {
+              "name": "OpenAI",
+              "logo": "./assets/technical-expertise/logos/openai.svg"
+            },
+            {
+              "name": "Hugging Face",
+              "logo": "https://cdn.simpleicons.org/huggingface/FFD21E"
+            },
+            {
+              "name": "Ollama",
+              "logo": "https://cdn.simpleicons.org/ollama/FFFFFF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cloud",
+      "title": "Cloud, DevOps & Infrastructure",
+      "banner": "assets/technical-expertise/premium/cloud.svg",
+      "groups": [
+        {
+          "title": "Cloud & hosting platforms",
+          "technologies": [
+            {
+              "name": "AWS",
+              "logo": "https://skillicons.dev/icons?i=aws&theme=dark"
+            },
+            {
+              "name": "Microsoft Azure",
+              "logo": "https://skillicons.dev/icons?i=azure&theme=dark"
+            },
+            {
+              "name": "Google Cloud",
+              "logo": "https://skillicons.dev/icons?i=gcp&theme=dark"
+            },
+            {
+              "name": "Vercel",
+              "logo": "https://skillicons.dev/icons?i=vercel&theme=dark"
+            },
+            {
+              "name": "Netlify",
+              "logo": "https://skillicons.dev/icons?i=netlify&theme=dark"
+            },
+            {
+              "name": "Cloudflare",
+              "logo": "https://skillicons.dev/icons?i=cloudflare&theme=dark"
+            },
+            {
+              "name": "Hostinger",
+              "logo": "https://cdn.simpleicons.org/hostinger"
+            },
+            {
+              "name": "Heroku",
+              "logo": "https://skillicons.dev/icons?i=heroku&theme=dark"
+            },
+            {
+              "name": "DigitalOcean",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/digitalocean/digitalocean-original.svg"
+            },
+            {
+              "name": "OpenStack",
+              "logo": "https://skillicons.dev/icons?i=openstack&theme=dark"
+            },
+            {
+              "name": "Cloudflare Workers",
+              "logo": "https://skillicons.dev/icons?i=workers&theme=dark"
+            }
+          ]
+        },
+        {
+          "title": "Containerization, CI/CD & infrastructure as code",
+          "technologies": [
+            {
+              "name": "Docker",
+              "logo": "https://skillicons.dev/icons?i=docker&theme=dark"
+            },
+            {
+              "name": "Kubernetes",
+              "logo": "https://skillicons.dev/icons?i=kubernetes&theme=dark"
+            },
+            {
+              "name": "Jenkins",
+              "logo": "https://skillicons.dev/icons?i=jenkins&theme=dark"
+            },
+            {
+              "name": "GitHub Actions",
+              "logo": "https://skillicons.dev/icons?i=githubactions&theme=dark"
+            },
+            {
+              "name": "Terraform",
+              "logo": "https://skillicons.dev/icons?i=terraform&theme=dark"
+            },
+            {
+              "name": "Ansible",
+              "logo": "https://skillicons.dev/icons?i=ansible&theme=dark"
+            },
+            {
+              "name": "NGINX",
+              "logo": "https://skillicons.dev/icons?i=nginx&theme=dark"
+            },
+            {
+              "name": "Helm",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/helm/helm-original.svg"
+            },
+            {
+              "name": "Argo CD",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/argocd/argocd-original.svg"
+            },
+            {
+              "name": "Azure DevOps",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/azuredevops/azuredevops-original.svg"
+            },
+            {
+              "name": "Packer",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/packer/packer-original.svg"
+            },
+            {
+              "name": "Pulumi",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pulumi/pulumi-original.svg"
+            },
+            {
+              "name": "OpenShift",
+              "logo": "https://skillicons.dev/icons?i=openshift&theme=dark"
+            },
+            {
+              "name": "Apache HTTP Server",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/apache/apache-original.svg"
+            }
+          ]
+        },
+        {
+          "title": "Monitoring & observability",
+          "technologies": [
+            {
+              "name": "Prometheus",
+              "logo": "https://skillicons.dev/icons?i=prometheus&theme=dark"
+            },
+            {
+              "name": "Grafana",
+              "logo": "https://skillicons.dev/icons?i=grafana&theme=dark"
+            },
+            {
+              "name": "Sentry",
+              "logo": "https://skillicons.dev/icons?i=sentry&theme=dark"
+            },
+            {
+              "name": "OpenTelemetry",
+              "logo": "https://cdn.simpleicons.org/opentelemetry/F5A800"
+            },
+            {
+              "name": "Kibana",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/kibana/kibana-original.svg"
+            },
+            {
+              "name": "Logstash",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/logstash/logstash-original.svg"
+            }
+          ]
+        },
+        {
+          "title": "Operating systems & environments",
+          "technologies": [
+            {
+              "name": "Linux",
+              "logo": "https://skillicons.dev/icons?i=linux&theme=dark"
+            },
+            {
+              "name": "Ubuntu",
+              "logo": "https://skillicons.dev/icons?i=ubuntu&theme=dark"
+            },
+            {
+              "name": "Debian",
+              "logo": "https://skillicons.dev/icons?i=debian&theme=dark"
+            },
+            {
+              "name": "Arch Linux",
+              "logo": "https://skillicons.dev/icons?i=arch&theme=dark"
+            },
+            {
+              "name": "Red Hat",
+              "logo": "https://skillicons.dev/icons?i=redhat&theme=dark"
+            },
+            {
+              "name": "Windows",
+              "logo": "https://skillicons.dev/icons?i=windows&theme=dark"
+            },
+            {
+              "name": "macOS",
+              "logo": "https://skillicons.dev/icons?i=apple&theme=dark"
+            },
+            {
+              "name": "Nix",
+              "logo": "https://skillicons.dev/icons?i=nix&theme=dark"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "Software Quality & Developer Productivity",
+      "banner": "assets/technical-expertise/premium/tools.svg",
+      "groups": [
+        {
+          "title": "Version control & team collaboration",
+          "technologies": [
+            {
+              "name": "Git",
+              "logo": "https://skillicons.dev/icons?i=git&theme=dark"
+            },
+            {
+              "name": "GitHub",
+              "logo": "https://skillicons.dev/icons?i=github&theme=dark"
+            },
+            {
+              "name": "GitLab",
+              "logo": "https://skillicons.dev/icons?i=gitlab&theme=dark"
+            },
+            {
+              "name": "Bitbucket",
+              "logo": "https://skillicons.dev/icons?i=bitbucket&theme=dark"
+            },
+            {
+              "name": "Jira",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jira/jira-original.svg"
+            },
+            {
+              "name": "Notion",
+              "logo": "https://skillicons.dev/icons?i=notion&theme=dark"
+            },
+            {
+              "name": "GitHub Codespaces",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/githubcodespaces/githubcodespaces-original.svg"
+            }
+          ]
+        },
+        {
+          "title": "Editors & IDEs",
+          "technologies": [
+            {
+              "name": "Visual Studio Code",
+              "logo": "https://skillicons.dev/icons?i=vscode&theme=dark"
+            },
+            {
+              "name": "WebStorm",
+              "logo": "https://skillicons.dev/icons?i=webstorm&theme=dark"
+            },
+            {
+              "name": "PyCharm",
+              "logo": "https://skillicons.dev/icons?i=pycharm&theme=dark"
+            },
+            {
+              "name": "IntelliJ IDEA",
+              "logo": "https://skillicons.dev/icons?i=idea&theme=dark"
+            },
+            {
+              "name": "Visual Studio",
+              "logo": "https://skillicons.dev/icons?i=visualstudio&theme=dark"
+            },
+            {
+              "name": "Vim",
+              "logo": "https://skillicons.dev/icons?i=vim&theme=dark"
+            },
+            {
+              "name": "Neovim",
+              "logo": "https://skillicons.dev/icons?i=neovim&theme=dark"
+            },
+            {
+              "name": "CLion",
+              "logo": "https://skillicons.dev/icons?i=clion&theme=dark"
+            },
+            {
+              "name": "Eclipse",
+              "logo": "https://skillicons.dev/icons?i=eclipse&theme=dark"
+            },
+            {
+              "name": "Rider",
+              "logo": "https://skillicons.dev/icons?i=rider&theme=dark"
+            },
+            {
+              "name": "PhpStorm",
+              "logo": "https://skillicons.dev/icons?i=phpstorm&theme=dark"
+            },
+            {
+              "name": "Sublime Text",
+              "logo": "https://skillicons.dev/icons?i=sublime&theme=dark"
+            }
+          ]
+        },
+        {
+          "title": "Build systems & package management",
+          "technologies": [
+            {
+              "name": "npm",
+              "logo": "https://skillicons.dev/icons?i=npm&theme=dark"
+            },
+            {
+              "name": "Yarn",
+              "logo": "https://skillicons.dev/icons?i=yarn&theme=dark"
+            },
+            {
+              "name": "pnpm",
+              "logo": "https://skillicons.dev/icons?i=pnpm&theme=dark"
+            },
+            {
+              "name": "Bun",
+              "logo": "https://skillicons.dev/icons?i=bun&theme=dark"
+            },
+            {
+              "name": "Webpack",
+              "logo": "https://skillicons.dev/icons?i=webpack&theme=dark"
+            },
+            {
+              "name": "Vite",
+              "logo": "https://skillicons.dev/icons?i=vite&theme=dark"
+            },
+            {
+              "name": "Gradle",
+              "logo": "https://skillicons.dev/icons?i=gradle&theme=dark"
+            },
+            {
+              "name": "Maven",
+              "logo": "https://skillicons.dev/icons?i=maven&theme=dark"
+            },
+            {
+              "name": "CMake",
+              "logo": "https://skillicons.dev/icons?i=cmake&theme=dark"
+            },
+            {
+              "name": "Rollup",
+              "logo": "https://skillicons.dev/icons?i=rollupjs&theme=dark"
+            },
+            {
+              "name": "Babel",
+              "logo": "https://skillicons.dev/icons?i=babel&theme=dark"
+            },
+            {
+              "name": "Gulp",
+              "logo": "https://skillicons.dev/icons?i=gulp&theme=dark"
+            },
+            {
+              "name": "Poetry",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/poetry/poetry-original.svg"
+            },
+            {
+              "name": "PyPI",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pypi/pypi-original.svg"
+            }
+          ]
+        },
+        {
+          "title": "Testing, API tooling & code quality",
+          "technologies": [
+            {
+              "name": "Jest",
+              "logo": "https://skillicons.dev/icons?i=jest&theme=dark"
+            },
+            {
+              "name": "PyTest",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pytest/pytest-original.svg"
+            },
+            {
+              "name": "Vitest",
+              "logo": "https://skillicons.dev/icons?i=vitest&theme=dark"
+            },
+            {
+              "name": "Selenium",
+              "logo": "https://skillicons.dev/icons?i=selenium&theme=dark"
+            },
+            {
+              "name": "Cypress",
+              "logo": "https://skillicons.dev/icons?i=cypress&theme=dark"
+            },
+            {
+              "name": "Postman",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postman/postman-original.svg"
+            },
+            {
+              "name": "Playwright",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/playwright/playwright-original.svg"
+            },
+            {
+              "name": "k6",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/k6/k6-original.svg"
+            },
+            {
+              "name": "SonarQube",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/sonarqube/sonarqube-original.svg"
+            },
+            {
+              "name": "Gherkin",
+              "logo": "https://skillicons.dev/icons?i=gherkin&theme=dark"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emerging",
+      "title": "Mobile, Desktop, Design & Emerging Technology",
+      "banner": "assets/technical-expertise/premium/emerging.svg",
+      "groups": [
+        {
+          "title": "Mobile & desktop development",
+          "technologies": [
+            {
+              "name": "Flutter",
+              "logo": "https://skillicons.dev/icons?i=flutter&theme=dark"
+            },
+            {
+              "name": "Android Studio",
+              "logo": "https://skillicons.dev/icons?i=androidstudio&theme=dark"
+            },
+            {
+              "name": "Electron",
+              "logo": "https://skillicons.dev/icons?i=electron&theme=dark"
+            },
+            {
+              "name": "Tauri",
+              "logo": "https://skillicons.dev/icons?i=tauri&theme=dark"
+            },
+            {
+              "name": "Qt",
+              "logo": "https://skillicons.dev/icons?i=qt&theme=dark"
+            },
+            {
+              "name": "GTK",
+              "logo": "https://skillicons.dev/icons?i=gtk&theme=dark"
+            }
+          ]
+        },
+        {
+          "title": "UI/UX & creative tooling",
+          "technologies": [
+            {
+              "name": "Figma",
+              "logo": "https://skillicons.dev/icons?i=figma&theme=dark"
+            },
+            {
+              "name": "Blender",
+              "logo": "https://skillicons.dev/icons?i=blender&theme=dark"
+            },
+            {
+              "name": "Photoshop",
+              "logo": "https://skillicons.dev/icons?i=ps&theme=dark"
+            },
+            {
+              "name": "Illustrator",
+              "logo": "https://skillicons.dev/icons?i=ai&theme=dark"
+            },
+            {
+              "name": "Adobe XD",
+              "logo": "https://skillicons.dev/icons?i=xd&theme=dark"
+            },
+            {
+              "name": "Inkscape",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/inkscape/inkscape-original.svg"
+            },
+            {
+              "name": "GIMP",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/gimp/gimp-original.svg"
+            },
+            {
+              "name": "Sketch",
+              "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/sketch/sketch-original.svg"
+            }
+          ]
+        },
+        {
+          "title": "Game development, robotics & embedded systems",
+          "technologies": [
+            {
+              "name": "Unity",
+              "logo": "https://skillicons.dev/icons?i=unity&theme=dark"
+            },
+            {
+              "name": "Unreal Engine",
+              "logo": "https://skillicons.dev/icons?i=unreal&theme=dark"
+            },
+            {
+              "name": "Godot",
+              "logo": "https://skillicons.dev/icons?i=godot&theme=dark"
+            },
+            {
+              "name": "Arduino",
+              "logo": "https://skillicons.dev/icons?i=arduino&theme=dark"
+            },
+            {
+              "name": "Raspberry Pi",
+              "logo": "https://skillicons.dev/icons?i=raspberrypi&theme=dark"
+            },
+            {
+              "name": "ROS",
+              "logo": "https://skillicons.dev/icons?i=ros&theme=dark"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
