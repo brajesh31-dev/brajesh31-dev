@@ -314,3 +314,13 @@ Project 11 awaits approved information.
 - Source-level checks passed for balanced tags, escaped entities, local references, unique IDs, animation markup and reduced-motion rules. Hosted browser playback, responsive rendering and full CI remain unverified.
 - [README publication](https://github.com/brajesh31-dev/brajesh31-dev/commit/fefccc9c702518e423fe46b29a745813358fcaae).
 - Next enhancement · E17 Developer Playground & Terminal.
+
+## E17 · Developer Playground & Terminal — BrajeshOS and animated arcade
+
+- Published seven approved full-width local SVG exhibits in `assets/developer-playground/`: boot sequence, command center, file explorer, RPG workshop, developer sanctuary, Tetris arcade, and midnight studio. Original terminal and RPG artwork remain in the repository.
+- BrajeshOS includes ten illustrative command sequences with stepped character reveal, synchronized output and cursor, rotating architecture, example Python editor, five-stage pipeline and changing logs. Terminal history uses successive precomposed snapshots rather than a live executing shell or JavaScript-based scrolling. File explorer and RPG inventory each have six entries.
+- The arcade uses 112 precomputed simulated game states over a 21.28-second loop, including two cleared rows. Its artwork links to the original playable Tetris destination; gameplay in the README is decorative only. The original Git Animals farm and rotating quote widget are retained; both remain external-service dependent. No fake personal gaming statistics, skill scores, or live infrastructure telemetry.
+- All seven SVG sources passed balanced-markup, unique-ID, escaped-entity, local-reference, animation and reduced-motion checks. They contain no JavaScript or external asset dependencies. Hosted animation playback, actual browser rendering and full CI were not independently verified.
+- Only the old terminal/playground display was replaced; all other README content preserved. E17 follows E16 and precedes Profile Views. Fixed cinematic palettes are retained across themes.
+- [README publication](https://github.com/brajesh31-dev/brajesh31-dev/commit/92eb7edaca486c01c1f8a1cc8d463aaef088246f).
+- Next enhancement · E18 Profile Views.
