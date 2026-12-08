@@ -14,6 +14,8 @@ on:
       - '.github/workflows/*.yml'
       - 'world/package-lock.json'
       - 'profile-system/validation/checks/verify_browser.mjs'
+      - 'profile-system/validation/checks/verify_readme_external.py'
+      - 'profile-system/validation/checks/verify_repeat_generation.py'
       - 'world/src/**'
       - 'world/flagship-pages.ts'
 
@@ -70,6 +72,9 @@ jobs:
           node "$RUNNER_TEMP/profile-browser/node_modules/playwright/cli.js" install --with-deps chromium
       - name: Verify local README images and existing website
         run: PROFILE_BROWSER_MODULES="$RUNNER_TEMP/profile-browser/node_modules" node profile-system/validation/checks/verify_browser.mjs
+      - name: Probe public README links and image services
+        if: always()
+        run: python3 -B profile-system/validation/checks/verify_readme_external.py
       - name: Upload browser evidence
         if: always()
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
