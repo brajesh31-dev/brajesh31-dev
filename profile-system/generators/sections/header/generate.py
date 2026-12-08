@@ -123,7 +123,7 @@ def render_assets(config, view, metrics, dashboards, output, only):
             write_asset(output / path, blob)
             validate_svg(output / path)
             records.append({
-                "id": f'header.{component.replace("/", ".")}.{theme}' + (".compact" if filename == "dashboard-compact" else ""), "enhancement": "E03",
+                "id": f'header.{component.replace("/", ".")}.{theme}', "enhancement": "E03",
                 "section": "header", "subsection": component.split("/")[0], "component": component,
                 "theme": theme, "path": path, "generator": SOURCE,
                 "configuration": [theme_file, *(CONFIG_PATHS[key] for key in inputs)],
@@ -160,10 +160,6 @@ def render_assets(config, view, metrics, dashboards, output, only):
                 save(f"dashboards/{key}", "dashboard", cards.dashboard(
                     spec, dashboards[key], config["identity"], palette, layout),
                     layout["canvas"], ("dashboards", "identity"), dependencies=dependencies)
-                compact = layout["compact"]
-                save(f"dashboards/{key}", "dashboard-compact", cards.dashboard(
-                    spec, dashboards[key], config["identity"], palette, compact),
-                    compact["canvas"], ("dashboards", "identity"), dependencies=dependencies)
         if only in (None, "recent"):
             layout = config["recent"]
             for index, repo in enumerate(view["recent"][:layout["limit"]], 1):
