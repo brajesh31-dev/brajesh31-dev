@@ -6534,6 +6534,32 @@
       "status": "implemented"
     },
     {
+      "id": "coding-activity-wakatime-profile-dark",
+      "name": "Wakatime Profile",
+      "path": "generated/coding-activity/wakatime-profile/dark/visual.svg",
+      "theme": "dark",
+      "enhancement": "E08",
+      "subsection": "coding-activity-wakatime-profile",
+      "format": "svg",
+      "generator": "generators/sections/coding_activity/generate.py",
+      "configuration": [
+        "config/layout/coding-activity/observatory.json",
+        "config/themes/dark.json"
+      ],
+      "dimensions": {
+        "width": 520,
+        "height": 220
+      },
+      "animation": [],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
       "id": "coding-activity-commit-clock-light",
       "name": "Commit Clock",
       "path": "generated/coding-activity/commit-clock/light/visual.svg",
@@ -6609,6 +6635,32 @@
       "animation": [
         "CSS"
       ],
+      "accessibility": [
+        "title",
+        "description",
+        "reduced-motion"
+      ],
+      "external_runtime_dependencies": [],
+      "status": "implemented"
+    },
+    {
+      "id": "coding-activity-wakatime-profile-light",
+      "name": "Wakatime Profile",
+      "path": "generated/coding-activity/wakatime-profile/light/visual.svg",
+      "theme": "light",
+      "enhancement": "E08",
+      "subsection": "coding-activity-wakatime-profile",
+      "format": "svg",
+      "generator": "generators/sections/coding_activity/generate.py",
+      "configuration": [
+        "config/layout/coding-activity/observatory.json",
+        "config/themes/light.json"
+      ],
+      "dimensions": {
+        "width": 520,
+        "height": 220
+      },
+      "animation": [],
       "accessibility": [
         "title",
         "description",
