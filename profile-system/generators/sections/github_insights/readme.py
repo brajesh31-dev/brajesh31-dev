@@ -12,7 +12,7 @@ ORIGINALS=(
 ("https://github-readme-stats-fast.vercel.app/api?username=brajesh31-dev&include_all_commits=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&rank_icon=default&theme=github_dark&hide_border=true&show_icons=true&number_format=long&disable_animations=true","Original GitHub Overview"),
 ("https://streak-stats.demolab.com/?user=brajesh31-dev&theme=neon&hide_border=true&date_format=j%20M%5B%20Y%5D&border_radius=10&background=0D1117&ring=00C7FF&fire=00C7FF&currStreakNum=00C7FF&sideNums=00C7FF&sideLabels=C9D1D9&dates=8B949E&stroke=30363D&cache=latest","Original GitHub Streak"),
 ("https://github-profile-summary-cards.vercel.app/api/cards/stats?username=brajesh31-dev&theme=github_dark","Original GitHub Summary Stats"),
-("./profile-system/generated/coding-activity/productive-time/productive-time.svg","Original Commit Hour Chart"),
+("https://github.com/brajesh31-dev/brajesh31-dev/blob/7c8cb67465cbdbe6185932aa00d5046c8b46d054/profile-system/generated/coding-activity/productive-time/productive-time.svg","Original Commit Hour Chart"),
 ("https://user-images.githubusercontent.com/74038190/212741999-016fddbd-617a-4448-8042-0ecf907aea25.gif","Original Octocat Activity GIF"),
 ("https://awesome-github-stats.azurewebsites.net/user-stats/brajesh31-dev?cardType=level-alternate&theme=tokyonight&preferLogin=true","Original Awesome GitHub Stats"),
 ("https://github-trophies.vercel.app/?username=brajesh31-dev&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=2&column=6&cache=latest1","Original GitHub Trophies"),
