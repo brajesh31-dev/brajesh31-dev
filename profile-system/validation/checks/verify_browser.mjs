@@ -149,7 +149,7 @@ try {
         }));
       });
       assert(assets.length>=12,"Original homepage art did not load");
-      assert(assets.every(x=>x.ok&&(x.src.startsWith(location.origin+"/brajesh31-dev/")||x.src.startsWith("data:image/"))),"Expected locally bundled original artwork");
+      assert(assets.every(x=>x.ok&&(x.src.startsWith(base+"/brajesh31-dev/")||x.src.startsWith("data:image/"))),"Expected locally bundled original artwork");
       artChecks=assets.length;
     }
     const gallery=home.locator("#e-universe");
