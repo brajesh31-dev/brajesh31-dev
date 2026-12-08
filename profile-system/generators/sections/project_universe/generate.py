@@ -22,7 +22,7 @@ from validation.checks.validate_svg import validate_svg
 
 START = b"<!-- PROFILE-SYSTEM:PROJECT-UNIVERSE-E07:START -->"
 END = b"<!-- PROFILE-SYSTEM:PROJECT-UNIVERSE-E07:END -->"
-AFTER = b"<!-- PROFILE-SYSTEM:ENGINEERING-E05:END -->"
+AFTER = b"<!-- PROFILE-SYSTEM:FLAGSHIP-PROJECTS-E06:END -->"
 FOLDER = "generated/project-universe"
 PUBLIC = "data/public/project-universe.json"
 DOC = "documentation/seo/project-universe.md"
@@ -46,7 +46,7 @@ def encode(value):
 def replace(document, section):
     before, marker, after = document.partition(AFTER)
     if not marker or document.count(AFTER) != 1:
-        raise ValueError("Missing unique E05 end marker")
+        raise ValueError("Missing unique E06 end marker")
     eol = b"\r\n" if after.startswith(b"\r\n") else b"\n"
     if START in document or END in document:
         if (document.count(START) != 1 or document.count(END) != 1
@@ -90,7 +90,7 @@ def readme(data):
     alt = f"Developer Mixtape. {len(tracks)} latest-created public repositories: " + ", ".join(x["name"] for x in tracks) + "."
     mixtape = picture("developer-mixtape", "mixtape.svg", alt).replace("/generated/header/", "/generated/about/")
     mixtape_divider = picture("decorations/signal-divider", "divider.svg", "").replace("/generated/header/", "/generated/about/")
-    lines = ["## 🌌 My Project Universe", f'<p align="center">{link("./profile-system/documentation/seo/latest-repositories.md", mixtape)}</p>', f'<p align="center">{mixtape_divider}</p>']
+    lines = ["## 🌌 My Project Universe", '<p align="center"><a href="https://brajesh31-dev.github.io/brajesh31-dev/"><img src="./assets/developer-world/universe-button.svg" width="100%" alt="Explore Brajesh Kumar\'s interactive Developer Universe" /></a></p>', f'<p align="center">{link("./profile-system/documentation/seo/latest-repositories.md", mixtape)}</p>', f'<p align="center">{mixtape_divider}</p>']
     for key in COMPONENTS:
         art = picture(key, "visual.svg", descriptions(key, data)).replace("/generated/header/", f"/{FOLDER}/")
         if key != "divider":
