@@ -114,8 +114,9 @@ def render_header(config, presentation, metrics, dashboards):
     sections.append(divider("circuit"))
     for key, _, _, _ in config["dashboards"]["dashboards"]:
         dest = "./profile-system/documentation/seo/" + config["componentLinks"]["dashboards"][key]
-        sections.append(center([link(dest, picture(f"dashboards/{key}", "dashboard.svg",
-                                        dashboard_description(identity, dashboards[key]), compact=True))]))
+        art = picture(f"dashboards/{key}", "dashboard.svg",
+                      dashboard_description(identity, dashboards[key]), compact=True)
+        sections.append(center([link(dest, art) if key == "engineering-impact" else art]))
 
     sections.extend((divider("pulse"), "## Recently Updated Projects"))
     recent = presentation["recent"][:config["recent"]["limit"]]
