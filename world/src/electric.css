@@ -1,0 +1,153 @@
+/* Electric homepage only. Legacy environments retain their existing styles. */
+.electric-shell{--electric-bg:#0c0d10;--electric-panel:#15171d;--electric-line:#30333b;--electric-fg:#f5f6f8;--electric-muted:#a1a5ae;--electric-accent:#90a6ff;--electric-blue:#4265ff;--electric-action:#3659ed;min-height:100vh;background:var(--electric-bg);color:var(--electric-fg);font-family:Inter,"Helvetica Neue",Arial,sans-serif}
+.electric-shell.aurora{--electric-bg:#f5f6f8;--electric-panel:#fff;--electric-line:#d6dce4;--electric-fg:#10131a;--electric-muted:#626976;--electric-accent:#1848e8;--electric-blue:#1848e8;--electric-action:#1848e8}
+.electric-home{position:relative;background:var(--electric-bg);overflow:clip}
+.electric-home *{box-sizing:border-box}
+.electric-home a{color:inherit;text-decoration:none}
+.electric-home button{color:inherit;font:inherit}
+.electric-home a:focus-visible,.electric-home button:focus-visible,.electric-home input:focus-visible{outline:2px solid var(--electric-accent);outline-offset:4px}
+.electric-home .e-wrap{max-width:1440px;margin-inline:auto;padding-inline:clamp(20px,5vw,80px)}
+.electric-home .e-mono{font:500 .69rem/1.5 "DM Mono",Consolas,monospace;letter-spacing:.1em;text-transform:uppercase}
+.electric-home .e-muted{color:var(--electric-muted)}
+.electric-home .e-header{position:sticky;top:0;z-index:40;background:var(--electric-bg);border-bottom:1px solid var(--electric-line)}
+.electric-home .e-header-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:76px}
+.electric-home .e-brand{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.electric-home .e-mark{display:grid;place-items:center;width:40px;height:40px;background:var(--electric-blue);color:white;font-size:24px;font-weight:900;letter-spacing:-2px}
+.electric-home .e-wordmark{font-size:19px;letter-spacing:-1px;font-weight:800;line-height:1.1}
+.electric-home .e-wordmark small{display:block;font-size:8px;letter-spacing:1.7px;font-weight:500;color:var(--electric-muted);margin-top:5px}
+.electric-home .e-nav{display:flex;align-items:center;gap:clamp(9px,1.5vw,25px)}
+.electric-home .e-nav a,.electric-home .e-nav button{font-size:13px;font-weight:550;color:var(--electric-muted);background:none;border:0;padding:10px 0;white-space:nowrap}
+.electric-home .e-nav a:hover,.electric-home .e-nav button:hover{color:var(--electric-accent)}
+.electric-home .e-tools{display:flex;align-items:center;gap:7px}
+.electric-home .e-tool{display:grid;place-items:center;width:38px;height:38px;background:transparent;border:1px solid var(--electric-line);font-size:15px;cursor:pointer}
+.electric-home .e-tool:hover{border-color:var(--electric-accent)}
+.electric-home .e-mobile{display:none}
+.electric-home .e-button{display:inline-flex;align-items:center;justify-content:center;gap:20px;background:var(--electric-action);border:1px solid var(--electric-action);color:white;padding:15px 20px;font-size:14px;font-weight:650;line-height:1.15;cursor:pointer;white-space:nowrap}
+.electric-home .e-button:hover{filter:brightness(1.12)}
+.electric-home .e-button.e-outline{background:transparent;color:var(--electric-fg);border-color:var(--electric-line)}
+.electric-home .e-header .e-button{padding:11px 14px;font-size:12px}
+.electric-home .e-progress{height:2px;position:absolute;bottom:0;left:0;background:var(--electric-blue);pointer-events:none}
+.electric-home .e-menu{position:absolute;top:100%;right:5%;width:min(560px,90vw);padding:18px;background:var(--electric-panel);border:1px solid var(--electric-line);display:grid;grid-template-columns:1fr 1fr;gap:0 18px;box-shadow:0 18px 40px #0003;max-height:70vh;overflow:auto}
+.electric-home .e-menu a{font-size:13px;padding:13px 0;border-bottom:1px solid var(--electric-line)}
+.electric-home .e-menu a:hover{color:var(--electric-accent)}
+.electric-home .e-section,.electric-home .e-hero,.electric-home .e-footer{scroll-margin-top:96px}
+.electric-home .e-hero{padding-top:42px;padding-bottom:38px;background:radial-gradient(ellipse at 92% 30%,#4265ff16,transparent 50%)}
+.electric-home .e-meta,.electric-home .e-section-label{display:flex;align-items:center;justify-content:space-between;gap:16px;color:var(--electric-muted)}
+.electric-home .e-dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:7px;background:var(--electric-accent);animation:e-pulse 2.4s ease-in-out infinite}
+.electric-home .e-hero-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,5vw,80px);align-items:center;margin-top:38px}
+.electric-home h1{font-size:clamp(3.3rem,7.3vw,8.2rem);font-weight:790;letter-spacing:-.082em;line-height:.9;margin:18px 0 25px}
+.electric-home h1 span{display:block;color:var(--electric-accent)}
+.electric-home .e-hero p{font-size:clamp(15px,1.35vw,19px);line-height:1.7;color:var(--electric-muted);max-width:620px;margin-bottom:28px}
+.electric-home .e-hero p strong{color:var(--electric-fg)}
+.electric-home .e-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.electric-home .e-portrait{position:relative;aspect-ratio:4/5;max-height:620px;min-height:340px;background:var(--electric-panel);border:1px solid var(--electric-line);overflow:hidden;isolation:isolate}
+.electric-home .e-portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 51%}
+.electric-home .e-portrait-fallback{display:grid;place-content:center;position:absolute;inset:0;text-align:center;background:radial-gradient(circle at 60% 36%,#4265ff44,#101827);color:#d6e0ff}
+.electric-home .e-portrait-fallback strong{font-size:clamp(70px,12vw,160px);letter-spacing:-.1em}
+.electric-home .e-portrait-label{position:absolute;left:16px;top:16px;background:#0c0d10db;color:white;padding:8px 12px}
+.electric-home .e-nameplate{position:absolute;bottom:16px;left:16px;right:16px;background:#0c0d10ed;border-left:4px solid #4265ff;color:white;padding:16px}
+.electric-home .e-nameplate strong{display:block;font-size:20px;letter-spacing:-.5px}
+.electric-home .e-nameplate small{display:block;font-size:12px;color:#aebbd8;margin-top:4px}
+.electric-home .e-hero-strip{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:34px;padding-top:18px;border-top:1px solid var(--electric-line)}
+.electric-home .e-hero-strip a{color:var(--electric-accent)}
+.electric-home .e-social{background:var(--electric-panel);border-block:1px solid var(--electric-line);padding-block:20px}
+.electric-home .e-social-grid{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:8px;margin-top:14px}
+.electric-home .e-social-grid a{display:grid;gap:9px;justify-items:center;border:1px solid var(--electric-line);padding:15px 3px;font-size:11px}
+.electric-home .e-social-grid b{font-size:22px;color:var(--electric-accent)}
+.electric-home .e-social-grid a:hover{background:var(--electric-action);color:#fff;border-color:var(--electric-action)}
+.electric-home .e-social-grid a:hover b{color:#fff}
+.electric-home .e-section{padding-block:clamp(46px,6vw,100px);border-bottom:1px solid var(--electric-line)}
+.electric-home .e-section-label b{color:var(--electric-accent);margin-right:10px}
+.electric-home h2{font-size:clamp(2.2rem,5.2vw,5.1rem);line-height:.99;letter-spacing:-.067em;font-weight:740;margin:24px 0 20px}
+.electric-home h2 em{font-style:normal;color:var(--electric-accent)}
+.electric-home .e-section p{font-size:clamp(14px,1.2vw,17px);line-height:1.75;color:var(--electric-muted);margin:0 0 22px;max-width:70ch}
+.electric-home .e-intro{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:end;margin-bottom:30px}
+.electric-home .e-intro p{margin-bottom:7px}
+.electric-home .e-split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);align-items:center}
+.electric-home .e-textlink{color:var(--electric-accent);font-size:13px;font-weight:650;display:inline-flex;gap:12px;align-items:center;border-bottom:1px solid currentColor;padding-bottom:5px}
+.electric-home .e-textlink:hover{color:var(--electric-fg)}
+.electric-home .e-metrics{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--electric-line);border-left:1px solid var(--electric-line)}
+.electric-home .e-metric{padding:clamp(17px,2.4vw,34px);background:var(--electric-panel);border-right:1px solid var(--electric-line);border-bottom:1px solid var(--electric-line)}
+.electric-home .e-metric span{font-size:13px;color:var(--electric-muted)}
+.electric-home .e-metric strong{font-size:clamp(30px,4.8vw,62px);font-weight:720;letter-spacing:-.065em;display:block;margin:10px 0}
+.electric-home .e-metric small{display:block;color:var(--electric-accent);font-size:10px}
+.electric-home .e-source{font-size:11px;color:var(--electric-muted);margin-top:13px;line-height:1.5}
+.electric-home .e-band{background:var(--electric-blue);color:#fff;overflow:hidden;padding:17px 0}
+.electric-home .e-ticker{display:flex;gap:45px;align-items:center;width:max-content;white-space:nowrap;font-size:13px;font-weight:700;letter-spacing:.12em;animation:e-travel 30s linear infinite}
+.electric-home .e-paper{--electric-muted:#626976;--electric-line:#d6dce4;--electric-fg:#15171d;--electric-accent:#1848e8;--electric-panel:#fff;background:#f5f6f8;color:#15171d}
+.electric-home .e-blue{--electric-muted:#f0f2ff;--electric-accent:#dce4ff;--electric-line:#ffffff66;--electric-panel:#3659ed;--electric-fg:#fff;background:var(--electric-blue);color:#fff}
+.electric-home .e-art{position:relative;overflow:hidden;background:#101827;border:1px solid var(--electric-line);display:grid;place-items:center;min-height:160px}
+.electric-home .e-art img{display:block;width:100%;height:auto;max-height:640px;object-fit:contain;transition:transform .7s}
+.electric-home .e-art:hover img{transform:scale(1.012)}
+.electric-home .e-art-unavailable{padding:40px 20px;min-height:190px;display:grid;place-content:center;text-align:center;color:#aab9d8}
+.electric-home .e-art-unavailable strong{font-size:14px;color:#e6edff;margin-bottom:8px}
+.electric-home .e-art-unavailable small{font-size:12px;line-height:1.5}
+.electric-home .e-projects{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.electric-home .e-project{display:block;min-width:0}
+.electric-home .e-project .e-art{aspect-ratio:1.65}
+.electric-home .e-project .e-art img{width:100%;height:100%}
+.electric-home .e-project-caption{display:flex;justify-content:space-between;gap:14px;padding:17px 0;border-bottom:1px solid var(--electric-line)}
+.electric-home .e-project-caption strong{font-size:clamp(16px,2vw,26px);letter-spacing:-.035em;display:block}
+.electric-home .e-project-caption small{font-size:12px;color:var(--electric-muted);line-height:1.6;display:block;margin-top:6px}
+.electric-home .e-arrow{color:var(--electric-accent);font-size:23px}
+.electric-home .e-project:hover .e-arrow{transform:translate(2px,-2px)}
+.electric-home .e-tags{display:flex;gap:8px;flex-wrap:wrap;margin:17px 0 25px}
+.electric-home .e-tags span{font-size:12px;border:1px solid var(--electric-line);padding:8px 12px;color:var(--electric-muted)}
+.electric-home .e-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 15px}
+.electric-home .e-tabs button{font-size:12px;font-weight:550;background:transparent;border:1px solid var(--electric-line);padding:10px 13px;cursor:pointer}
+.electric-home .e-tabs button[aria-pressed=true]{background:var(--electric-action);border-color:var(--electric-action);color:#fff}
+.electric-home .e-scene-caption{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:16px}
+.electric-home .e-scene-caption strong{display:block;font-size:18px;letter-spacing:-.4px}
+.electric-home .e-scene-caption small{display:block;font-size:12px;color:var(--electric-muted);margin-top:5px}
+.electric-home .e-scene-caption div:last-child{display:flex;gap:8px}
+.electric-home .e-matrix{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.electric-home .e-matrix article{padding:20px;background:var(--electric-panel);border:1px solid var(--electric-line)}
+.electric-home .e-matrix h3{font-size:17px;letter-spacing:-.4px;margin:14px 0 8px}
+.electric-home .e-matrix p{font-size:13px;margin:0}
+.electric-home .e-matrix small{color:var(--electric-accent)}
+.electric-home .e-package{border:1px solid var(--electric-line);background:var(--electric-panel);padding:clamp(20px,3vw,40px)}
+.electric-home .e-package h3{font-size:clamp(23px,3vw,38px);letter-spacing:-.055em;margin:16px 0}
+.electric-home .e-code{background:#10131a;color:#e3e9ff;font:13px/1.5 Consolas,monospace;padding:13px;display:flex;gap:10px;align-items:center;justify-content:space-between;overflow-wrap:anywhere}
+.electric-home .e-code button{border:0;background:transparent;color:#90a6ff;font-size:11px}
+.electric-home .e-art-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+.electric-home .e-art-pair .e-art{aspect-ratio:1.25}
+.electric-home .e-art-pair img{height:100%;width:100%}
+.electric-home .e-lines{border-top:1px solid var(--electric-line)}
+.electric-home .e-row{display:grid;grid-template-columns:42px minmax(0,1fr) 30px;align-items:center;gap:12px;border-bottom:1px solid var(--electric-line);padding:18px 0}
+.electric-home .e-row strong{font-size:clamp(15px,1.7vw,22px);font-weight:640;letter-spacing:-.025em}
+.electric-home .e-row small{display:block;font-size:12px;line-height:1.5;color:var(--electric-muted);margin-top:5px}
+.electric-home .e-row:hover strong{color:var(--electric-accent)}
+.electric-home .e-terminal{background:#090d14;border:1px solid #334b76;color:#c9d9ff;font:13px/1.65 Consolas,monospace}
+.electric-home .e-terminal-head{display:flex;justify-content:space-between;gap:10px;padding:12px 15px;background:#182336;border-bottom:1px solid #334b76;font-size:11px}
+.electric-home .e-terminal-output{padding:17px;min-height:150px;white-space:pre-wrap;overflow-wrap:anywhere}
+.electric-home .e-terminal form{padding:13px;display:flex;gap:8px;align-items:center;border-top:1px solid #334b76}
+.electric-home .e-terminal input{min-width:0;flex:1;background:transparent;border:0;color:#e9f1ff;font:inherit}
+.electric-home .e-terminal button{background:#3659ed;color:white;padding:7px 12px;border:0;font-size:12px}
+.electric-home .e-quote{font-size:clamp(18px,3vw,34px);font-weight:600;letter-spacing:-.04em;margin-top:20px}
+.electric-home .e-footer{display:block;max-width:none;margin:0;background:var(--electric-panel);color:var(--electric-fg);padding:0;border:0;font-size:14px}
+.electric-home .e-footer-inner{padding-block:70px 24px}
+.electric-home .e-footer h2{font-size:clamp(3rem,7.4vw,8rem)}
+.electric-home .e-footer h2 span{color:var(--electric-accent)}
+.electric-home .e-footer-grid{display:grid;grid-template-columns:1.15fr 1fr 1fr 1fr;gap:25px;border-top:1px solid var(--electric-line);padding-top:32px;margin-top:35px}
+.electric-home .e-footer-grid strong{font-size:14px;margin-bottom:15px;display:block}
+.electric-home .e-footer-grid a{display:block;margin:11px 0;font-size:13px;color:var(--electric-muted)}
+.electric-home .e-footer-grid a:hover{color:var(--electric-accent)}
+.electric-home .e-signature{font-size:clamp(3.2rem,13vw,12.2rem);font-weight:850;line-height:1;letter-spacing:-.095em;text-align:center;margin:38px 0 15px;white-space:nowrap}
+.electric-home .e-signature b{color:var(--electric-blue)}
+.electric-home .e-footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--electric-line);padding-top:18px;margin-top:16px;color:var(--electric-muted);font-size:11px}
+.electric-home .e-footer-bottom button{background:none;border:0;color:inherit;font-size:11px;padding:0;text-decoration:underline}
+.electric-home .e-dialog{position:fixed;top:12vh;width:min(620px,92vw);max-height:75vh;background:var(--electric-panel);color:var(--electric-fg);border:1px solid var(--electric-line);padding:0;overflow:auto;z-index:80}
+.electric-home .e-dialog::backdrop{background:#000a}
+.electric-home .e-dialog-head{display:flex;align-items:center;gap:10px;padding:16px;border-bottom:1px solid var(--electric-line)}
+.electric-home .e-dialog-head input{flex:1;min-width:0;border:0;background:transparent;color:var(--electric-fg);font:inherit}
+.electric-home .e-search-results{padding:8px 16px 16px}
+.electric-home .e-search-results a{display:block;font-size:14px;padding:13px 8px;border-bottom:1px solid var(--electric-line)}
+.electric-home .e-search-results a:hover{background:var(--electric-action);color:white}
+.electric-home .e-backtop{position:fixed;right:20px;bottom:20px;z-index:35;background:var(--electric-panel);color:var(--electric-fg);border:1px solid var(--electric-line);width:42px;height:42px;cursor:pointer}
+.electric-home.e-paused *{animation-play-state:paused!important;transition:none!important}
+@keyframes e-pulse{50%{opacity:.35}}
+@keyframes e-travel{to{transform:translateX(-50%)}}
+@media(max-width:1050px){.electric-home .e-nav{gap:10px}.electric-home .e-nav a,.electric-home .e-nav button{font-size:12px}.electric-home .e-header .e-github{display:none}.electric-home .e-matrix{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:800px){.electric-home .e-nav{display:none}.electric-home .e-mobile{display:grid}.electric-home .e-header .e-button{display:none}.electric-home .e-hero-grid{grid-template-columns:1fr 1fr;gap:24px}.electric-home h1{font-size:clamp(2.8rem,7vw,5rem)}.electric-home .e-social-grid{grid-template-columns:repeat(5,1fr)}.electric-home .e-portrait{min-height:280px}.electric-home .e-metrics{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.electric-home .e-header-inner{min-height:64px;gap:8px}.electric-home .e-mark{width:32px;height:32px;font-size:19px}.electric-home .e-wordmark{font-size:15px}.electric-home .e-wordmark small{letter-spacing:.6px;font-size:7px}.electric-home .e-tools{gap:4px}.electric-home .e-tool{width:31px;height:31px;font-size:12px}.electric-home .e-hero{padding-block:28px}.electric-home .e-hero-grid,.electric-home .e-intro,.electric-home .e-split{grid-template-columns:1fr}.electric-home h1{font-size:clamp(3.1rem,12vw,5rem);margin:14px 0 19px}.electric-home .e-hero-grid{margin-top:27px}.electric-home .e-meta,.electric-home .e-section-label{font-size:9px;letter-spacing:.055em}.electric-home .e-portrait{aspect-ratio:4/4.4;min-height:270px;max-height:450px}.electric-home .e-actions{gap:8px}.electric-home .e-button{padding:12px 13px;font-size:12px;gap:10px}.electric-home .e-social-grid{grid-template-columns:repeat(3,1fr)}.electric-home .e-projects,.electric-home .e-art-pair{grid-template-columns:1fr;gap:20px}.electric-home .e-matrix{gap:7px}.electric-home .e-matrix article{padding:13px}.electric-home .e-matrix h3{font-size:14px}.electric-home .e-matrix p{font-size:12px}.electric-home .e-scene-caption{align-items:flex-start}.electric-home .e-scene-caption strong{font-size:15px}.electric-home .e-tabs button{font-size:11px;padding:8px 10px}.electric-home .e-footer-grid{grid-template-columns:1fr 1fr;gap:20px}.electric-home .e-footer-inner{padding-block:45px 25px}.electric-home .e-row{grid-template-columns:28px minmax(0,1fr) 20px}.electric-home .e-backtop{right:12px;bottom:12px}.electric-home .e-menu{right:5%;grid-template-columns:1fr 1fr}.electric-home .e-intro{gap:4px}.electric-home .e-art{min-height:100px}}
+@media(prefers-reduced-motion:reduce){.electric-home *,.electric-home *::before,.electric-home *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
