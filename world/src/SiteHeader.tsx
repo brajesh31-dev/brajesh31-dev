@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from "react";
-import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, type View, type Theme } from "./navigation";
+import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, type View, type Theme } from "./navigation";
 import { projects, technologies, journey } from "./data";
+import badgeInventory from "../../profile-system/data/public/achievement-milestones.json";
+import achievementRecords from "../../profile-system/data/public/achievements.json";
 import "./site-navigation.css";
 
 type SearchItem = { title: string; href: string; keywords: string; group: string };
@@ -15,6 +17,9 @@ const catalog: SearchItem[] = [
   ...controlSections.map(([id,title]) => ({ title, href: "#"+id, keywords: "BrajeshOS terminal workspace explorer code editor commands help ls pwd whoami architecture delivery", group: "BrajeshOS sections" })),
   ...intelligenceSections.map(([id,title]) => ({ title, href: "#"+id, keywords: "analytics developer intelligence data observatory "+(id==="ei-coding"?"WakaTime commit clock weather":id==="ei-packages"?"npm downloads releases":id==="ei-languages"?"programming languages bytes":""), group: "Intelligence sections" })),
   ...rpgSections.map(([id,title]) => ({ title, href: "#"+id, keywords: "RPG character workshop "+(id==="rg-skills"?"frontend backend AI ML cloud DevOps automation open source":id==="rg-inventory"?"terminal AI systems APIs containers coffee map":id==="rg-quests"?"documented ongoing future lab":""), group: "RPG Zone sections" })),
+  ...museumSections.map(([id,title]) => ({ title, href:"#"+id, keywords:"achievement museum awards badges recognition", group:"Museum sections" })),
+  ...badgeInventory.badges.map((b,i) => ({ title:b.alt, href:"#am-badge-"+i, keywords:"original badge artwork", group:"Museum exhibits" })),
+  ...achievementRecords.events.filter(e=>e.publicationStatus==="publish").map((e,i)=>({ title:e.event, href:"#am-event-"+i, keywords:e.result, group:"Hackathon records" })),
   ...projects.map(p => ({ title:p.title, href:base+"flagship-projects/"+p.id+"/", keywords:p.description+" "+p.technologies.join(" "), group:"Project case studies" })),
   { title:"Full flagship project index", href:base+"flagship-projects/", keywords:"all projects cases", group:"Supporting pages" },
   { title:"Repository Universe", href:base+"project-universe/", keywords:"galaxy solar metro constellation repository map", group:"Supporting pages" },
