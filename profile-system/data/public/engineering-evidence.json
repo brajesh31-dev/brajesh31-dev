@@ -78,6 +78,14 @@
   ],
   "releases": [
     {
+      "repository": "oralvision-ai",
+      "tag": "v1.0.0-rc.1",
+      "name": "OralVision AI v1.0.0-rc.1 | Research Preview",
+      "url": "https://github.com/brajesh31-dev/oralvision-ai/releases/tag/v1.0.0-rc.1",
+      "publishedAt": "2026-12-08T17:51:23Z",
+      "prerelease": true
+    },
+    {
       "repository": "taskforge-ai",
       "tag": "v1.0.0rc1",
       "name": "TaskForge AI v1.0.0rc1",
@@ -136,34 +144,34 @@
   ],
   "workflows": [
     {
-      "name": "Deploy Developer Universe",
-      "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48119682540",
-      "conclusion": "success",
-      "updatedAt": "2026-12-08T17:34:03Z"
-    },
-    {
-      "name": "Update profile header",
-      "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48119527694",
-      "conclusion": "success",
-      "updatedAt": "2026-12-08T17:33:18Z"
-    },
-    {
       "name": "Audit repository structure",
-      "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48119527879",
-      "conclusion": "failure",
-      "updatedAt": "2026-12-08T17:33:53Z"
-    },
-    {
-      "name": "Deploy Developer Universe",
-      "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48119476881",
-      "conclusion": "skipped",
-      "updatedAt": "2026-12-08T17:32:35Z"
-    },
-    {
-      "name": "Audit repository structure",
-      "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48119383621",
+      "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48123140298",
       "conclusion": "cancelled",
-      "updatedAt": "2026-12-08T17:33:00Z"
+      "updatedAt": "2026-12-08T17:51:15Z"
+    },
+    {
+      "name": "Deploy Developer Universe",
+      "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48123140394",
+      "conclusion": "success",
+      "updatedAt": "2026-12-08T17:51:28Z"
+    },
+    {
+      "name": "Audit repository structure",
+      "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48123086406",
+      "conclusion": "cancelled",
+      "updatedAt": "2026-12-08T17:51:05Z"
+    },
+    {
+      "name": "Deploy Developer Universe",
+      "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48123086641",
+      "conclusion": "cancelled",
+      "updatedAt": "2026-12-08T17:50:50Z"
+    },
+    {
+      "name": "Deploy Developer Universe",
+      "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48123074095",
+      "conclusion": "cancelled",
+      "updatedAt": "2026-12-08T17:50:41Z"
     }
   ],
   "packages": [
@@ -194,15 +202,15 @@
   "releasesFreshness": {
     "source": "GitHub public releases",
     "status": "current",
-    "lastAttemptedAt": "2026-12-08T17:34:37+00:00",
-    "lastSuccessfulAt": "2026-12-08T17:34:37+00:00",
+    "lastAttemptedAt": "2026-12-08T17:52:29+00:00",
+    "lastSuccessfulAt": "2026-12-08T17:52:29+00:00",
     "errorCategory": null
   },
   "workflowsFreshness": {
     "source": "GitHub public workflow results",
     "status": "current",
-    "lastAttemptedAt": "2026-12-08T17:34:37+00:00",
-    "lastSuccessfulAt": "2026-12-08T17:34:37+00:00",
+    "lastAttemptedAt": "2026-12-08T17:52:29+00:00",
+    "lastSuccessfulAt": "2026-12-08T17:52:29+00:00",
     "errorCategory": null
   }
 }
