@@ -539,6 +539,44 @@ try {
       await page.screenshot({path:resolve(output,name+"-electric-museum.png")});
       report.checks.push({name,electricMuseum:{badges:inventory.badges.length,events:records.length,localArtworkDecoded:images.length,featuredCarousel:true,awardFilters:true,badgeFilters:true,exhibitViewer:true,globalSearch:true,motion:true}});
     }
+    // Page 09: canonical daily counts, calendar controls, exhibit gallery and route.
+    {
+      const contributionData=JSON.parse(await readFile(resolve(root,"profile-system/data/public/contribution-universe.json"),"utf8"));
+      await page.goto(base+"/brajesh31-dev/#contributions",{waitUntil:"domcontentloaded"});
+      const cu=page.locator(".electric-contributions");
+      await cu.waitFor({state:"visible"});
+      assert.equal(await cu.locator(".cu-directory-row").count(),14);
+      if(contributionData.daily.length&&contributionData.status!=="unavailable"){
+        const daily=contributionData.daily;
+        assert.equal(await cu.locator(".cu-cell").count(),daily.length);
+        const actual=await cu.locator(".cu-metric-grid strong").allTextContents();
+        const expected=[daily.reduce((s,d)=>s+d.count,0),daily.filter(d=>d.count>0).length,Math.max(...daily.map(d=>d.count))].map(n=>n.toLocaleString("en-US"));
+        assert.deepEqual(actual,expected);
+        await cu.getByRole("button",{name:"Previous date",exact:true}).click();
+        assert((await cu.locator(".cu-day-detail strong").innerText()).startsWith(daily[daily.length-2].count.toLocaleString("en-US")));
+        await cu.getByRole("button",{name:"Next date",exact:true}).click();
+        await cu.locator(".cu-bar").first().click();
+        assert.equal(await cu.locator(".cu-bar").first().getAttribute("aria-pressed"),"true");
+      }
+      await cu.locator(".cu-observatory img").evaluate(img=>img.decode());
+      await cu.locator("#cu-landscapes").getByRole("button",{name:"Skyline",exact:true}).click();
+      await cu.locator("#cu-landscapes img").scrollIntoViewIfNeeded();
+      await cu.locator("#cu-landscapes img").evaluate(img=>img.decode());
+      await cu.locator("#cu-nature").getByRole("button",{name:"Fireflies",exact:true}).click();
+      await cu.locator("#cu-nature img").scrollIntoViewIfNeeded();
+      await cu.locator("#cu-nature img").evaluate(img=>img.decode());
+      await cu.locator("#cu-arcade").getByRole("button",{name:"Pacman",exact:true}).click();
+      await cu.locator("#cu-arcade img").scrollIntoViewIfNeeded();
+      await cu.locator("#cu-arcade img").evaluate(img=>img.decode());
+      await page.goto(base+"/brajesh31-dev/#cu-exhibit-lighthouse",{waitUntil:"domcontentloaded"});
+      await page.locator('.site-nav a[href="#contributions"][aria-current="page"]').waitFor({state:"attached"});
+      await cu.locator("#cu-nature button[aria-pressed=true]").filter({hasText:"Lighthouse"}).waitFor();
+      await page.goto(base+"/brajesh31-dev/#contributions",{waitUntil:"domcontentloaded"});
+      await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
+      assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"Contribution Universe horizontal overflow");
+      await page.screenshot({path:resolve(output,name+"-electric-contributions.png")});
+      report.checks.push({name,electricContributions:{exhibits:14,canonicalCounts:true,calendar:true,landscapes:true,livingWorlds:true,arcade:true,deepLink:true}});
+    }
     // Supplementary pages use the same main route catalog, not extra navbar entries.
     for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
       const response=await page.goto(base+"/brajesh31-dev/"+path,{waitUntil:"domcontentloaded"});
