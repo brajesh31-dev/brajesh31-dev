@@ -67,6 +67,11 @@ export const intelligenceSections = [
   ["ei-health","Engineering health and operations"], ["ei-packages","Package and release intelligence"],
   ["ei-impact","Developer impact"], ["ei-sources","Data and transparency"], ["ei-next","Continue exploring intelligence"],
 ] as const;
+export const rpgSections = [
+  ["rg-top","RPG character workshop"], ["rg-skills","Engineering skill tree"], ["rg-inventory","Equipped inventory"],
+  ["rg-quests","Engineering quest board"], ["rg-artwork","Original RPG workshop"], ["rg-achievements","Achievement collection"],
+  ["rg-arcade","Developer arcade"], ["rg-sanctuary","Developer sanctuary"], ["rg-next","Next RPG destinations"],
+] as const;
 export function resolveHash(hash: string): { view: View; anchor?: string } {
   const id = hash.replace(/^#/, "");
   if (mainPages.some(page => page.id === id)) return { view: id as View };
@@ -76,5 +81,6 @@ export function resolveHash(hash: string): { view: View; anchor?: string } {
   if (projectSections.some(section => section[0] === id)) return { view: "projects", anchor: id };
   if (controlSections.some(section => section[0] === id)) return { view: "control", anchor: id };
   if (intelligenceSections.some(section => section[0] === id)) return { view: "analytics", anchor: id };
+  if (rpgSections.some(section => section[0] === id)) return { view: "rpg", anchor: id };
   return { view: "home" };
 }
