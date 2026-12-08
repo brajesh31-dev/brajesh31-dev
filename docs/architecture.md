@@ -1,43 +1,50 @@
 # Architecture
 
-## Purpose
+The public profile README is the primary presentation of Brajesh Kumar (@brajesh31-dev). The React/Vite companion under `world/` is deployed through GitHub Pages; its design is outside the current repository cleanup.
 
-This repository is the public profile project for the GitHub account brajesh31-dev. GitHub displays the root README of a public repository whose name matches the account name as a profile README. That root file is the main profile presentation and is maintained separately from this handbook.
+## Source and generated content
 
-## Components
-
-| Component | Responsibility |
+| Path | Ownership |
 |---|---|
-| Root README | Profile text, project highlights, links, badges, and generated-content markers. |
-| assets/ | Local image, badge, icon, and card files referenced by the profile. Individual sources and terms are not fully inventoried. |
-| profile-3d-contrib/ | Generated contribution visualization variants. |
-| output/ | Light and dark contribution-snake SVG files. |
-| world/ | Responsive React/Vite companion application for the interactive developer universe. |
-| world/public/data/ | Public, generated GitHub profile data used as an optional analytics source. |
-| scripts/developer-universe/ | Safe data-refresh scripts that never write secrets into generated files. |
-| .github/workflows/ | Scheduled and manually dispatched automations that refresh selected profile files. |
-| Documentation and policy files | Explain scope, contribution, security, support, and repository conventions. |
+| README.md | Human-maintained narrative and controlled generated sections |
+| assets/ | Original and manually maintained artwork; preserve provenance and licensing |
+| profile-system/config/ | Configuration, including canonical output ownership |
+| profile-system/data/ | Public observations, curated inputs and cached analytics |
+| profile-system/generators/ | Profile section generation and publisher source |
+| profile-system/generated/ | Canonical generated artwork organized by section |
+| profile-system/ASSET_MANIFEST.json | Internal section asset metadata |
+| profile-system/validation/ | Tests and repository validation |
+| world/ | Existing companion application |
+| world/public/data/github-profile.json | Generated public website data |
+| scripts/ | Shared publishing and supporting generators |
+| .github/workflows/ | Schedules, manual triggers and deployment |
 
-## Automation flows
+## Workflow outputs
 
-| Workflow | Trigger and output |
+See [output ownership](../profile-system/config/output-ownership.json) for machine-readable destinations. The following paths are relative to `profile-system/generated/`.
+
+| Workflow | Destination |
 |---|---|
-| 3d-profile.yml | Daily schedule and manual dispatch; generates files under profile-3d-contrib/ and pushes changes. |
-| blog-post-workflow.yml | Hourly schedule and manual dispatch; updates the marked latest-blog-posts region in the root README. |
-| snake.yml | Every six hours and manual dispatch; generates the two SVGs under output/ and commits changed output. |
-| update-productive-time.yml | Daily schedule and manual dispatch; refreshes assets/productive-time.svg only when SUMMARY_GITHUB_TOKEN is configured and output changes. |
-| update-readme.yml | Every fifteen minutes, on manual dispatch, and on push; updates a timestamp in the root README and pushes a commit when the file changes. |
-| deploy-developer-universe.yml | Pushes under world/ and manual dispatch; builds world/ with npm and deploys world/dist through GitHub Pages. |
-| update-developer-universe.yml | Daily schedule and manual dispatch; paginates public profile, repository, and language data and updates world/public/data/github-profile.json only when changed. |
+| 3d-profile.yml | contribution-universe/3d-map/ |
+| contribution-city.yml | contribution-universe/city/ |
+| snake.yml | contribution-universe/snake/ |
+| koi.yml | contribution-universe/koi/ |
+| skyline.yml | contribution-universe/skyline/ |
+| github-breakout.yml | contribution-universe/breakout/ |
+| pacman.yml | contribution-universe/pacman/ and minesweeper/ |
+| space-shooter.yml | contribution-universe/space-shooter/ |
+| metrics.yml | github-insights/metrics/ |
+| github-achievements.yml | achievement-milestones/metrics/ |
+| update-productive-time.yml | coding-activity/productive-time/ |
+| blog-post-workflow.yml | engineering-journal/ and journal markers in README |
+| update-profile-header.yml | Internal section outputs, data, documentation, manifest and controlled README blocks |
+| update-developer-universe.yml | Public website JSON under world/public/data/ |
+| deploy-developer-universe.yml | Pages build artifact; no committed generated output |
 
-GitHub suppresses new workflow runs for most events caused by a workflow's GITHUB_TOKEN push, which helps prevent a recursive push-trigger loop. See [GitHub's GITHUB_TOKEN documentation](https://docs.github.com/en/actions/concepts/security/github_token).
+Generation-only actions may create temporary upstream scratch directories in their runners; these are not published. Repository-controlled publishers validate paths and formats, commit only changes, and use Brajesh Kumar / brajesh31.work@gmail.com for Git author and committer metadata. The authenticated workflow actor remains GitHub Actions. Concurrent changes are handled without forced history updates.
 
-## Data and external services
+## External dependencies and licensing
 
-The profile embeds remote images, statistics cards, and links to external platforms. Those services provide their own data and rendering. This repository does not operate those services or control their availability, data processing, or terms.
+Remote services provide their own data and rendering; availability is not guaranteed. The companion uses public data with a generated fallback and no client-side token. The MIT license applies to original repository material as described in [LICENSE](../LICENSE); third-party artwork and generated assets may have separate terms.
 
-The profile files are static content. The companion app has no server-side component or database; it can use the generated public JSON fallback. No client-side token is used.
-
-## Ownership and licensing boundaries
-
-Brajesh Kumar (GitHub account brajesh31-dev) maintains the repository. The MIT license applies to original repository material only as described in [LICENSE](../LICENSE). Local badges, third-party art, and generated graphics may have separate terms; verify their provenance before reuse.
+See the [enhancement tracker](../profile-system/ENHANCEMENT_TRACKER.md) for evidence and outstanding verification requirements.
