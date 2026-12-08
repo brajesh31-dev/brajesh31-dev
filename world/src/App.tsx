@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
-import { achievements, technologies } from "./data";
+import { technologies } from "./data";
 import { ElectricHome } from "./ElectricHome";
 import { ElectricWorld } from "./ElectricWorld";
 import { ElectricJourney } from "./ElectricJourney";
@@ -7,6 +7,7 @@ import { ElectricProjects } from "./ElectricProjects";
 import { ElectricIntelligence } from "./ElectricIntelligence";
 import { ElectricControl } from "./ElectricControl";
 import { ElectricRpg } from "./ElectricRpg";
+import { ElectricMuseum } from "./ElectricMuseum";
 import { SiteHeader } from "./SiteHeader";
 import { mainPages, resolveHash, type View, type Theme } from "./navigation";
 
@@ -83,9 +84,9 @@ function App() {
       view==="analytics" ? <ElectricIntelligence paused={paused} anchor={anchor}/> :
       view==="control" ? <ElectricControl paused={paused} anchor={anchor}/> :
       view==="rpg" ? <ElectricRpg paused={paused}/> :
+      view==="museum" ? <ElectricMuseum paused={paused} anchor={anchor}/> :
       <div className={"legacy-body"+(paused?" e-paused":"")}>
         <main>
-          {view === "museum" && <Museum />}
           {view === "contributions" && <Contributions />}
           {view === "knowledge" && <Knowledge />}
         </main>
@@ -96,13 +97,6 @@ function App() {
 
 function Shell({ eyebrow, title, intro, children }: { eyebrow: string; title: string; intro: string; children: React.ReactNode }) {
   return <section className="page-shell"><div className="eyebrow">{eyebrow}</div><h1>{title}</h1><p className="lead">{intro}</p>{children}</section>;
-}
-
-function Museum() {
-  const [filter, setFilter] = useState("All"); const categories = ["All", ...achievements.map(([category]) => category)];
-  return <Shell eyebrow="07 · CREDENTIALS" title="Achievement museum" intro="A categorized gallery that reuses the existing badges, certifications, GSSoC, Holopin and community visuals without inventing credential details.">
-    <div className="toolbar"><select value={filter} onChange={(event) => setFilter(event.target.value)} aria-label="Filter achievement categories">{categories.map((category) => <option key={category}>{category}</option>)}</select><span className="muted">Open source images remain in the README gallery.</span></div><div className="museum-grid">{achievements.filter(([category]) => filter === "All" || category === filter).map(([category, description, url]) => <a className="museum-card" href={url} target="_blank" rel="noreferrer" key={category}><div className="museum-seal">✦</div><span className="tag">{category}</span><h3>{description}</h3><span>Open source destination ↗</span></a>)}</div><div className="callout">The full-size original badge wall, AWS credential images, Copilot badge, GSSoC images and Holopin wall remain preserved in the GitHub README.</div>
-  </Shell>;
 }
 
 function Contributions() {
