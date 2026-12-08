@@ -37,10 +37,21 @@ export const worldSections = [
   ["ew-architecture", "Earth and orbit"], ["ew-transit", "World connection"],
   ["ew-next", "Continue exploring"],
 ] as const;
+export const journeySections = [
+  ["ej-top","The Engineering Expedition"],
+  ["ej-worlds","Seven Worlds of Engineering"],
+  ["ej-timeline","Engineering Journey Chapters"],
+  ["ej-mountain","Coding Mountain"],
+  ["ej-evolution","Engineering Evolution"],
+  ["ej-evidence","From Journey to Practice"],
+  ["ej-future","The Road Ahead"],
+  ["ej-next","Continue Exploring"],
+] as const;
 export function resolveHash(hash: string): { view: View; anchor?: string } {
   const id = hash.replace(/^#/, "");
   if (mainPages.some(page => page.id === id)) return { view: id as View };
   if (homeSections.some(section => "e-" + section[0] === id)) return { view: "home", anchor: id };
   if (worldSections.some(section => section[0] === id)) return { view: "world", anchor: id };
+  if (journeySections.some(section => section[0] === id) || /^ej-chapter-[0-9]$/.test(id)) return { view: "journey", anchor: id };
   return { view: "home" };
 }
