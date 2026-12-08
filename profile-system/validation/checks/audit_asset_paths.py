@@ -1,102 +1,68 @@
-"""Read-only dependency audit for E23. Run from the repository checkout.
-
-Reports literal path/basename references, tracked duplicate blobs, branch output
-inventories and candidate moves. A zero literal count is not proof of non-use:
-constructed paths and external consumers must be reviewed before deletion.
-"""
-import collections
+"""Read-only canonical output and retired-path verification."""
+import argparse
 import json
 from pathlib import Path
+import re
 import subprocess
+from validate_readme_integration import validate
 
 ROOT = Path(__file__).resolve().parents[3]
 BASE = "profile-system/generated/"
-def git(*args):
-    return subprocess.check_output(["git", "-C", str(ROOT), *args])
-
-def inventory(ref):
-    result = {}
-    for record in git("ls-tree", "-r", "-z", ref).split(b"\0"):
-        if not record:
-            continue
-        meta, path = record.split(b"\t", 1)
-        mode, kind, sha = meta.decode().split()
-        if kind == "blob":
-            result[path.decode()] = sha
-    return result
+CONTRIB = BASE + "contribution-universe/"
+RETIRED = (
+    "profile-3d-contrib/", "output/", "metrics/", "koi/", ".idea/",
+    "game.gif", "contribution-city.svg", "assets/productive-time.svg",
+    "assets/engineering-journal/article-", "assets/coding-mountain.svg",
+    "assets/developer-journey-map.svg", "assets/developer-space-station.svg",
+    "assets/pixel-world.svg", "assets/developer-terminal.svg",
+    "assets/rpg-developer-character.svg", "assets/neon-social-card.svg",
+)
+def retired(path):
+    return any(path == p or (p.endswith(("/", "-")) and path.startswith(p))
+               for p in RETIRED) or path.endswith("/dashboard-compact.svg")
 
 def main():
-    files = inventory("HEAD")
-    paths = {}
-    branches = {
-        "skyline": {"skyline.svg": "contribution-universe/skyline/skyline.svg"},
-        "pacman": {n: "contribution-universe/pacman/" + n for n in (
-            "pacman-contribution-graph.svg", "pacman-contribution-graph-dark.svg")},
-        "output": {n: "contribution-universe/minesweeper/" + n for n in (
-            "minesweeper-contribution-graph.svg", "minesweeper-contribution-graph-dark.svg")},
-        "github-breakout": {"images/custom.svg": "contribution-universe/breakout/custom.svg"},
-    }
-    for p in files:
-        for old, new in (
-            ("profile-3d-contrib/", "contribution-universe/3d-map/"),
-            ("koi/", "contribution-universe/koi/"),
-            ("output/", "contribution-universe/snake/"),
-            ("assets/engineering-journal/article-", "engineering-journal/article-"),
-        ):
-            if p.startswith(old):
-                paths[p] = new + p[len(old):]
-        for old, new in {
-            "contribution-city.svg": "contribution-universe/city/contribution-city.svg",
-            "game.gif": "contribution-universe/space-shooter/game.gif",
-            "metrics/metrics-core.svg": "github-insights/metrics/metrics-core.svg",
-            "metrics/metrics-achievements.svg": "achievement-milestones/metrics/metrics-achievements.svg",
-            "assets/productive-time.svg": "coding-activity/productive-time/productive-time.svg",
-        }.items():
-            if p == old:
-                paths[p] = new
-    legacy = [
-        "assets/coding-mountain.svg", "assets/developer-journey-map.svg",
-        "assets/developer-space-station.svg", "assets/pixel-world.svg",
-        "assets/developer-terminal.svg", "assets/rpg-developer-character.svg",
-        "assets/neon-social-card.svg", "thoughtworks-gif_dribbble.gif",
-    ]
-    needles = sorted(set(paths) | set(legacy) |
-                     {p for b in branches.values() for p in b})
-    references = {n: [] for n in needles}
-    for p in files:
-        if p.startswith("profile-system/generated/") or p.endswith("package-lock.json"):
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--allow-retired", action="store_true",
+                        help="Check consumers before the migration cleanup")
+    args = parser.parse_args()
+    paths = subprocess.check_output(["git", "-C", str(ROOT), "ls-files", "-z"]).decode().split("\0")
+    tracked = set(filter(None, paths))
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    result = validate(readme, ROOT)
+    manifest = json.loads((ROOT / "profile-system/config/output-ownership.json").read_text())
+    owned = set()
+    for workflow, patterns in manifest["outputs"].items():
+        assert (ROOT / ".github/workflows" / workflow).is_file(), workflow
+        if workflow == "update-profile-header.yml":
             continue
-        if Path(p).suffix not in {".py", ".mjs", ".js", ".ts", ".tsx", ".sh", ".md",
-                                  ".json", ".yml", ".yaml", ".html", ".xml", ".css"}:
-            continue
-        if p.endswith("audit_asset_paths.py"):
-            continue
-        content = (ROOT / p).read_text(encoding="utf-8", errors="replace")
-        for n in needles:
-            hits = [i for i, line in enumerate(content.splitlines(), 1)
-                    if n in line or Path(n).name in line]
-            if hits:
-                references[n].append({"file": p, "lines": hits[:30]})
-    by_sha = collections.defaultdict(list)
-    for p, sha in files.items():
-        by_sha[sha].append(p)
-    result = {
-        "tracked_files": len(files),
-        "main_moves": {old: BASE + new for old, new in paths.items()},
-        "branch_moves": {},
-        "literal_references": references,
-        "duplicate_blobs": [v for v in by_sha.values() if len(v) > 1],
-        "legacy_candidates": {p: p in files for p in legacy},
-    }
-    for branch, items in branches.items():
-        snapshot = inventory("refs/remotes/origin/" + branch)
-        for old, dest in items.items():
-            if old not in snapshot:
-                raise ValueError(f"Missing {branch}:{old}")
-            result["branch_moves"][branch + ":" + old] = {
-                "destination": BASE + dest, "blob": snapshot[old],
-            }
-    print(json.dumps(result, indent=2, ensure_ascii=False))
+        for pattern in patterns:
+            if pattern.startswith(BASE) or pattern == "world/public/data/github-profile.json":
+                matched = {str(p.relative_to(ROOT)) for p in ROOT.glob(pattern)
+                           if p.is_file() and p.stat().st_size}
+                assert matched, pattern
+                assert not owned.intersection(matched), pattern
+                assert matched <= tracked, pattern
+                owned.update(matched)
+    assert len(owned) == 28, f"Expected 27 migrated artwork paths and website data, got {len(owned)}"
+    for asset in json.loads((ROOT / "profile-system/ASSET_MANIFEST.json").read_text())["assets"]:
+        p = "profile-system/" + asset["path"]
+        assert p in tracked and not retired(p), p
+    for ref in re.findall(r'(?:src|href|srcset)="\./([^"#?]+)', readme):
+        assert not retired(ref), ref
+    assert "dashboard-compact.svg" not in readme
+    for ref in re.findall(r'https://raw\.githubusercontent\.com/brajesh31-dev/brajesh31-dev/([^/"?]+)/([^"?]+)', readme):
+        assert ref[0] == "main" and not retired(ref[1]), ref
+    world = (ROOT / "world/src/App.tsx").read_text(encoding="utf-8")
+    for old in ("tree/main/profile-3d-contrib", "tree/main/output",
+                "tree/skyline", "tree/pacman", "tree/github-breakout", "tree/output",
+                "blob/main/contribution-city.svg", "blob/main/game.gif", "blob/main/koi/koi.gif"):
+        assert old not in world, old
+    obsolete = sorted(p for p in tracked if retired(p))
+    if not args.allow_retired:
+        assert not obsolete, f"Retired paths returned: {obsolete}"
+    print(json.dumps({"tracked_files": len(tracked), "owned_outputs": len(owned),
+                      "retired_paths_present": obsolete, "readme": result}, indent=2))
 
 if __name__ == "__main__":
     main()
