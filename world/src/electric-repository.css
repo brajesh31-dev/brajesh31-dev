@@ -1,0 +1,74 @@
+/* Page 15 — Electric repository cosmos */
+.electric-repository .ru-hero{padding:38px 0 32px;background:radial-gradient(ellipse at 80% 0,#4265ff25,transparent 70%)}
+.electric-repository .ru-hero h1{font-size:clamp(3rem,8vw,8.8rem);line-height:.9;margin:30px 0 22px}
+.electric-repository .ru-intro{display:flex;justify-content:space-between;align-items:end;gap:22px;margin-bottom:26px}
+.electric-repository .ru-intro p{max-width:650px;color:var(--electric-muted);font-size:clamp(15px,1.5vw,20px);line-height:1.75;margin:0}
+.electric-repository .ru-cockpit{background:#101827;color:#e6edff;border:1px solid #35425c;overflow:hidden}
+.electric-repository .ru-bar,.electric-repository .ru-caption{display:flex;justify-content:space-between;gap:12px;align-items:center;background:#182237;color:#b5c9ef;padding:15px 18px}
+.electric-repository .ru-caption strong{display:block;font-size:clamp(19px,2vw,28px);letter-spacing:-.04em;color:#e6edff}
+.electric-repository .ru-caption small{display:block;margin-top:7px;font-size:13px}
+.electric-repository .ru-art{display:grid;place-items:center;background:#101827;color:#c1d2f8;border:1px solid #35425c;min-height:150px;overflow:hidden;margin-top:22px}
+.electric-repository .ru-art img{display:block;width:100%;height:auto;max-height:650px;object-fit:contain}
+.electric-repository .ru-cockpit .ru-art{position:relative;aspect-ratio:1.55;min-height:230px;margin:0;border:0;background:radial-gradient(ellipse,#263e77,#101827 60%)}
+.electric-repository .ru-cockpit .ru-art img,.electric-repository .ru-cockpit .ru-art>svg{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.electric-repository .ru-fallback{padding:24px;text-align:center}
+.electric-repository .ru-fallback a{display:block;text-decoration:underline;margin-top:12px}
+.electric-repository .ru-metrics{background:var(--electric-panel);border-block:1px solid var(--electric-line)}
+.electric-repository .ru-metric-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.electric-repository .ru-metric-grid>div{padding:24px 18px;border-right:1px solid var(--electric-line)}
+.electric-repository .ru-metric-grid>div:last-child{border:0}
+.electric-repository .ru-metric-grid strong{display:block;font-size:clamp(28px,5vw,68px);letter-spacing:-.065em;line-height:1.1;margin-bottom:8px}
+.electric-repository .ru-metric-grid small{font-size:13px;color:var(--electric-muted)}
+.electric-repository .ru-directory,.electric-repository .ru-inventory,.electric-repository .ru-tracks,.electric-repository .ru-data{border-top:1px solid var(--electric-line);margin-top:24px}
+.electric-repository .ru-directory button,.electric-repository .ru-row,.electric-repository .ru-tracks button,.electric-repository .ru-launch button{display:grid;grid-template-columns:32px 36px minmax(0,1fr) 22px;gap:12px;align-items:center;text-align:left;width:100%;background:none;border:0;border-bottom:1px solid var(--electric-line);padding:18px 0;cursor:pointer}
+.electric-repository .ru-directory strong,.electric-repository .ru-row strong{font-size:clamp(15px,1.8vw,22px);overflow-wrap:anywhere;letter-spacing:-.03em}
+.electric-repository .ru-directory small,.electric-repository .ru-launch small{display:block;color:var(--electric-muted);margin-top:6px;line-height:1.6}
+.electric-repository .ru-symbol{font-size:25px;color:var(--electric-accent)}
+.electric-repository .ru-language-panel{background:var(--electric-panel);border:1px solid var(--electric-line);padding:24px;margin-top:24px}
+.electric-repository .ru-planets{background:#101827;overflow:hidden}
+.electric-repository .ru-planets svg{display:block;width:100%;height:auto}
+.electric-repository .ru-language{display:grid;grid-template-columns:100px minmax(0,1fr) 85px;align-items:center;gap:12px;width:100%;background:none;border:0;border-bottom:1px solid var(--electric-line);text-align:left;padding:14px 0;cursor:pointer}
+.electric-repository .ru-language[aria-pressed=true],.electric-repository .ru-tracks button[aria-pressed=true]{color:var(--electric-accent);font-weight:700}
+.electric-repository .ru-language small{text-align:right;color:var(--electric-muted)}
+.electric-repository .ru-trackbar{height:9px;background:#8c9bbc22}
+.electric-repository .ru-trackbar i{display:block;height:100%}
+.electric-repository .ru-language-detail{padding-top:19px}
+.electric-repository .ru-language-detail strong{display:block;font-size:20px;margin-bottom:8px}
+.electric-repository .ru-launch{margin-top:24px;border-left:1px solid var(--electric-line);padding-left:20px}
+.electric-repository .ru-launch button{grid-template-columns:105px minmax(0,1fr) 22px;position:relative}
+.electric-repository .ru-launch button:before{content:"";position:absolute;left:-25px;top:25px;width:9px;height:9px;border-radius:50%;background:var(--electric-accent)}
+.electric-repository .ru-mixtape{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;margin-top:24px;padding:24px;background:#101827;color:#e6edff;border:1px solid #35425c}
+.electric-repository .ru-record{aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle,#1d2940 0px,#1d2940 3px,#314260 4px,#1b263d 6px);display:grid;place-items:center;border:1px solid #496396;animation:ru-spin 22s linear infinite;max-width:340px;width:100%;margin:auto}
+.electric-repository .ru-record-center{height:38%;width:38%;border-radius:50%;background:#4265ff;display:grid;place-items:center;color:white;font-size:clamp(24px,5vw,60px);font-weight:800;letter-spacing:-.07em;border:8px solid #101827}
+.electric-repository .ru-mixtape h3{font-size:clamp(22px,3vw,40px);overflow-wrap:anywhere;letter-spacing:-.05em;margin:15px 0}
+.electric-repository .ru-mixtape p{color:#b5c9ef}
+.electric-repository .ru-mixtape a{color:#a6bcff}
+.electric-repository .ru-controls{display:flex;gap:8px;margin-top:18px}
+.electric-repository .ru-controls button{background:#23365d;color:white;border:1px solid #496396;padding:10px;cursor:pointer}
+.electric-repository .ru-tracks button{grid-template-columns:30px minmax(0,1fr) 90px}
+.electric-repository .ru-tracks small{text-align:right;color:var(--electric-muted)}
+.electric-repository .ru-key{display:flex;gap:18px;flex-wrap:wrap;margin:19px 0;font-size:12px}
+.electric-repository .ru-key span{display:flex;align-items:center;gap:7px}
+.electric-repository .ru-key i{width:25px;border-top:2px solid currentColor}
+.electric-repository .ru-searchrow{display:flex;gap:10px;margin-top:24px;align-items:center}
+.electric-repository .ru-search{flex:1;display:flex;align-items:center;gap:10px;min-width:0;padding:13px;background:var(--electric-panel);border:1px solid var(--electric-line)}
+.electric-repository .ru-search input{background:none;color:inherit;border:0;flex:1;min-width:0;font:inherit}
+.electric-repository .ru-searchrow select{background:var(--electric-panel);color:inherit;border:1px solid var(--electric-line);padding:12px;max-width:150px}
+.electric-repository .ru-row{grid-template-columns:12px minmax(0,1fr) 90px 20px}
+.electric-repository .ru-row i{width:9px;height:9px;border-radius:50%}
+.electric-repository .ru-row small{text-align:right;color:var(--electric-muted)}
+.electric-repository .ru-data div{display:flex;justify-content:space-between;gap:15px;padding:17px 0;border-bottom:1px solid var(--electric-line)}
+.electric-repository .ru-data dt,.electric-repository .ru-data dd{margin:0;font-size:14px}
+.electric-repository .ru-data dd{text-align:right;color:var(--electric-accent);overflow-wrap:anywhere}
+.electric-repository .ru-related{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.electric-repository .ru-related a{display:flex;flex-direction:column;justify-content:space-between;gap:15px;min-height:135px;padding:20px;background:var(--electric-panel);border:1px solid var(--electric-line)}
+.electric-repository .ru-related strong{font-size:clamp(17px,2vw,24px);letter-spacing:-.04em}
+.electric-repository .ru-dialog{width:min(530px,calc(100% - 28px));max-height:85vh;overflow:auto;padding:0;background:var(--electric-panel);color:var(--electric-fg);border:1px solid var(--electric-line)}
+.electric-repository .ru-dialog::backdrop{background:#000a}
+.electric-repository .ru-dialog-head{display:flex;justify-content:space-between;align-items:center;padding:15px;border-bottom:1px solid var(--electric-line)}
+.electric-repository .ru-dialog-body{padding:24px}
+.electric-repository .ru-dialog-body h3{font-size:34px;line-height:1.15;letter-spacing:-.05em;overflow-wrap:anywhere}
+.electric-repository .ru-rotate{transform-origin:300px 180px;animation:ru-spin 45s linear infinite}
+@keyframes ru-spin{to{transform:rotate(360deg)}}
+.electric-repository [id^=ru-]{scroll-margin-top:145px}
+@media(max-width:750px){.electric-repository .ru-hero{padding-block:25px}.electric-repository .ru-hero h1{font-size:clamp(2.8rem,11vw,5.5rem)}.electric-repository .ru-intro{flex-direction:column;align-items:start;gap:15px}.electric-repository .ru-bar,.electric-repository .ru-caption{padding:12px}.electric-repository .ru-metric-grid>div{padding:17px 8px}.electric-repository .ru-metric-grid small{font-size:11px}.electric-repository .ru-language-panel{padding:12px}.electric-repository .ru-language{grid-template-columns:75px minmax(0,1fr) 60px;gap:7px;font-size:12px}.electric-repository .ru-mixtape{padding:13px;gap:12px}.electric-repository .ru-record-center{border-width:4px}.electric-repository .ru-launch button{grid-template-columns:75px minmax(0,1fr) 18px;gap:8px}.electric-repository .ru-searchrow select{max-width:115px;padding:10px}.electric-repository .ru-related{grid-template-columns:1fr}.electric-repository .ru-related a{min-height:90px}.electric-repository .ru-data dt,.electric-repository .ru-data dd{font-size:12px}}
