@@ -59,14 +59,7 @@ export const controlSections = [
   ["bos-system","System information"], ["bos-play","Developer playground"],
   ["bos-nextpage","Workspace applications"],
 ] as const;
-// Shared section metadata for the concurrent Developer Intelligence implementation.
-export const intelligenceSections = [
-  ["ei-top","Developer Intelligence"], ["ei-languages","Programming language analytics"],
-  ["ei-repos","Repository intelligence"], ["ei-visuals","Language visual laboratory"],
-  ["ei-activity","GitHub activity observatory"], ["ei-coding","Coding activity and productivity"],
-  ["ei-health","Engineering health and operations"], ["ei-packages","Package and release intelligence"],
-  ["ei-impact","Developer impact"], ["ei-sources","Data and transparency"], ["ei-next","Continue exploring intelligence"],
-] as const;
+
 export const intelligenceSections = [
   ["ei-top","Developer Intelligence overview"], ["ei-languages","Programming language analytics"],
   ["ei-repos","Repository intelligence"], ["ei-visuals","Language visual laboratory"],
