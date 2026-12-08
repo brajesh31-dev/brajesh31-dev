@@ -16,7 +16,7 @@
   },
   "dashboards": {
     "engineering-impact": "engineering-impact.md",
-    "impact-in-production": "production-metrics.md",
+    "impact-in-production": "research-signals.md",
     "project-performance": "project-performance.md"
   },
   "about": {
