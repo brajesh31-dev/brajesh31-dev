@@ -2,26 +2,27 @@
   "version": 1,
   "username": "brajesh31-dev",
   "source": "project-universe.json",
-  "generatedAt": "2026-12-08T17:35:08+00:00",
+  "generatedAt": "2026-12-08T17:52:38+00:00",
   "cached": false,
-  "repositoryCount": 14,
-  "totalBytes": 3796340,
+  "repositoryCount": 15,
+  "totalBytes": 5572252,
   "languages": {
-    "Python": 2877977,
-    "TypeScript": 374232,
-    "JavaScript": 338786,
-    "HTML": 86426,
-    "CSS": 55428,
+    "Python": 3774716,
+    "TypeScript": 886949,
+    "HTML": 416814,
+    "JavaScript": 343317,
+    "CSS": 67421,
     "PowerShell": 29926,
-    "Shell": 14711,
+    "Shell": 18155,
+    "HCL": 10983,
+    "Dockerfile": 10697,
     "SCSS": 7828,
-    "Dockerfile": 5580,
     "C++": 4058,
     "CMake": 1388
   },
   "primaryLanguages": {
     "JavaScript": 6,
-    "Python": 5,
+    "Python": 6,
     "HTML": 1,
     "PowerShell": 1,
     "TypeScript": 1
@@ -42,19 +43,20 @@
     },
     {
       "period": "2026-12",
-      "repositories": 13,
+      "repositories": 14,
       "languages": {
-        "HTML": 12,
-        "JavaScript": 11,
-        "CSS": 10,
-        "Python": 5,
+        "HTML": 13,
+        "JavaScript": 12,
+        "CSS": 11,
+        "Python": 6,
+        "Dockerfile": 4,
         "PowerShell": 4,
-        "Dockerfile": 3,
+        "TypeScript": 3,
         "SCSS": 2,
-        "TypeScript": 2,
+        "Shell": 2,
         "C++": 1,
         "CMake": 1,
-        "Shell": 1
+        "HCL": 1
       }
     }
   ],
@@ -70,7 +72,7 @@
         "Vue",
         "Svelte"
       ],
-      "repositories": 13
+      "repositories": 14
     },
     {
       "group": "JS / TS",
@@ -78,14 +80,14 @@
         "JavaScript",
         "TypeScript"
       ],
-      "repositories": 12
+      "repositories": 13
     },
     {
       "group": "Python",
       "languages": [
         "Python"
       ],
-      "repositories": 6
+      "repositories": 7
     },
     {
       "group": "Automation",
@@ -95,7 +97,7 @@
         "Batchfile",
         "Makefile"
       ],
-      "repositories": 6
+      "repositories": 7
     },
     {
       "group": "Systems",
@@ -116,11 +118,19 @@
         "Dockerfile",
         "Containerfile"
       ],
-      "repositories": 3
+      "repositories": 4
+    },
+    {
+      "group": "Other",
+      "languages": [
+        "HCL"
+      ],
+      "repositories": 1
     }
   ],
   "matrixLimit": 10,
   "latestRepositoryIds": [
+    1488818486,
     1488800024,
     1485082357,
     1484781631,
@@ -129,10 +139,27 @@
     1484552471,
     1484011856,
     1483995155,
-    1483944082,
-    1483906437
+    1483944082
   ],
   "repositories": [
+    {
+      "id": 1488818486,
+      "name": "oralvision-ai",
+      "url": "https://github.com/brajesh31-dev/oralvision-ai",
+      "lang": "Python",
+      "created": "2026-12-08T17:41:23+00:00",
+      "pushed": "2026-12-08T17:52:26+00:00",
+      "bytes": {
+        "CSS": 11993,
+        "Dockerfile": 5117,
+        "HCL": 10983,
+        "HTML": 330388,
+        "JavaScript": 4531,
+        "Python": 896739,
+        "Shell": 3444,
+        "TypeScript": 512717
+      }
+    },
     {
       "id": 1488800024,
       "name": "taskforge-ai",
@@ -321,7 +348,7 @@
       "url": "https://github.com/brajesh31-dev/brajesh31-dev",
       "lang": "Python",
       "created": "2026-11-25T02:17:28+00:00",
-      "pushed": "2026-12-08T17:34:22+00:00",
+      "pushed": "2026-12-08T17:51:53+00:00",
       "bytes": {
         "CSS": 5666,
         "HTML": 3449,
