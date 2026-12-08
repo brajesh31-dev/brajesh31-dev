@@ -949,6 +949,72 @@ try {
       await page.screenshot({path:resolve(output,name+"-electric-repository-universe.png")});
       report.checks.push({name,electricRepositoryUniverse:{environments:7,repositories:repos.length,languages:languageTotals.size,canonicalData:true,recentTracks:true,inspector:true,sharedHeader:true}});
     }
+    // Page 18: original event records, trophy gallery, event inspector and workbench.
+    {
+      const dataset=JSON.parse(await readFile(resolve(root,"profile-system/data/public/achievements.json"),"utf8"));
+      const events=dataset.events.filter(e=>e.publicationStatus==="publish");
+      const awards=events.filter(e=>e.achievementType==="award");
+      const participations=events.filter(e=>e.achievementType==="participation");
+      const winners=awards.filter(e=>["win","track-win"].includes(e.awardCategory));
+      await page.goto(base+"/brajesh31-dev/#museum",{waitUntil:"domcontentloaded"});
+      const shared=page.locator("[data-site-header=shared]");
+      await shared.evaluate(el=>el.dataset.hackathonPersistence="verified");
+      await page.getByRole("link",{name:/Explore Hackathon Hall of Fame/}).click();
+      const arena=page.locator(".electric-hackathons");
+      await arena.waitFor({state:"visible"});
+      assert.equal(await shared.getAttribute("data-hackathon-persistence"),"verified");
+      assert.deepEqual(await shared.locator(".site-nav a").evaluateAll(links=>links.map(a=>a.hash)),views.map(v=>"#"+v));
+      assert.deepEqual(await arena.locator(".hf-metrics strong").allTextContents(),[events.length,awards.length,winners.length,participations.length].map(n=>String(n).padStart(2,"0")));
+      assert.equal(await arena.locator(".hf-award-card").count(),awards.length);
+      assert.equal(await arena.locator(".hf-event-row").count(),events.length);
+      assert.equal(await arena.locator(".hf-experience-grid article").count(),participations.length);
+      assert.equal(await arena.locator(".hf-barrow").count(),4);
+      if(awards.length>1){
+        const title=await arena.locator(".hf-arena-copy h3").innerText();
+        await arena.getByRole("button",{name:"Next award",exact:true}).click();
+        assert.notEqual(await arena.locator(".hf-arena-copy h3").innerText(),title);
+        await arena.getByRole("button",{name:"Previous award",exact:true}).click();
+        assert.equal(await arena.locator(".hf-arena-copy h3").innerText(),title);
+      }
+      await arena.getByRole("group",{name:"Filter hackathon events"}).getByRole("button",{name:"Wins",exact:true}).click();
+      assert.equal(await arena.locator(".hf-event-row").count(),winners.length);
+      await arena.getByRole("group",{name:"Filter hackathon events"}).getByRole("button",{name:"Participation",exact:true}).click();
+      assert.equal(await arena.locator(".hf-event-row").count(),participations.length);
+      await arena.getByRole("button",{name:"Reset",exact:true}).click();
+      const event=events.find(e=>e.event.includes("NASA"))??events[0];
+      await arena.getByRole("textbox",{name:"Search hackathon events"}).fill(event.event);
+      assert.equal(await arena.locator(".hf-event-row").count(),1);
+      await arena.locator(".hf-event-row").click();
+      const inspector=arena.locator(".hf-dialog");
+      await inspector.waitFor({state:"visible"});
+      assert.equal(await inspector.locator("h3").innerText(),event.event);
+      await inspector.getByRole("button",{name:"Close event",exact:true}).click();
+      await inspector.waitFor({state:"hidden"});
+      await arena.getByRole("button",{name:"Reset",exact:true}).click();
+      const original=arena.locator(".hf-art img");
+      await original.evaluate(async img=>{img.loading="eager";await img.decode()});
+      const originalSrc=await original.getAttribute("src");
+      await page.locator(".site-header button[aria-pressed]").click();
+      assert.notEqual(await original.getAttribute("src"),originalSrc);
+      await original.evaluate(img=>img.decode());
+      await page.locator(".site-header button[aria-pressed]").click();
+      await arena.getByRole("group",{name:"Hackathon workbench stages"}).getByRole("button",{name:/Present/}).click();
+      assert.equal(await arena.locator(".hf-process-detail h3").innerText(),"Present");
+      await page.getByRole("button",{name:"Search and command palette"}).click();
+      const search=page.getByRole("dialog",{name:"Search Developer Universe"});
+      await search.getByRole("textbox",{name:"Search sections, projects and technologies"}).fill(event.event);
+      await search.locator('a[href="#hf-event-'+events.indexOf(event)+'"]').click();
+      await inspector.waitFor({state:"visible"});
+      assert.equal(await inspector.locator("h3").innerText(),event.event);
+      await inspector.getByRole("button",{name:"Close event",exact:true}).click();
+      await page.goto(base+"/brajesh31-dev/#hackathon-hall-of-fame",{waitUntil:"domcontentloaded"});
+      await arena.waitFor({state:"visible"});
+      await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
+      assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"Hall of Fame horizontal overflow");
+      assert(await arena.locator("h1").evaluate(el=>el.scrollWidth<=el.clientWidth+2),"Hall of Fame heading overflow");
+      await page.screenshot({path:resolve(output,name+"-electric-hackathons.png")});
+      report.checks.push({name,electricHackathons:{events:events.length,awards:awards.length,winners:winners.length,participations:participations.length,originalArtwork:true,carousel:true,filters:true,inspector:true,workbench:true,globalSearch:true,sharedHeader:true,motion:true}});
+    }
     // Supplementary pages use the same main route catalog, not extra navbar entries.
     for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
       const response=await page.goto(base+"/brajesh31-dev/"+path,{waitUntil:"domcontentloaded"});
