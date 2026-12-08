@@ -1,11 +1,11 @@
 import { useEffect, useRef, useState } from "react";
-import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, supplementaryPages, aboutSections, expertiseSections, engineeringSections, openSourceSections, type View, type Theme } from "./navigation";
+import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, supplementaryPages, aboutSections, expertiseSections, engineeringSections, openSourceSections, researchSections, type View, type Theme } from "./navigation";
 import { projects, technologies, journey } from "./data";
 import {repositories as openRepositories,packages as openPackages,releases as openReleases,documentation as openDocumentation,repoAnchor,packageAnchor,releaseAnchor} from "./open-source-data";
 import technologyInventory from "./technical-expertise.json";
 import badgeInventory from "../../profile-system/data/public/achievement-milestones.json";
 import achievementRecords from "../../profile-system/data/public/achievements.json";
-import { journalArticles, researchModules, publications } from "./knowledge-data";
+import { journalArticles, researchModules, researchFrontiers, publications } from "./knowledge-data";
 import { evidence, engineeringDocuments, engineeringDocs } from "./engineering-data";
 import "./site-navigation.css";
 
@@ -45,8 +45,10 @@ const catalog: SearchItem[] = [
   { title:"Repository Universe", href:base+"project-universe/", keywords:"galaxy solar metro constellation repository map", group:"Supporting pages" },
   { title:"Sitemap", href:base+"sitemap.xml", keywords:"navigation", group:"Supporting pages" },
   ...journalArticles.map(a=>({title:a.title,href:a.url,keywords:a.category,group:"Engineering articles"})),
+  ...researchSections.map(([id,title])=>({title,href:"#"+id,keywords:"AI research observatory models architectures speech optimization",group:"Research observatory sections"})),
+  ...researchFrontiers.map(([title,description])=>({title,href:"#ar-frontier",keywords:description,group:"Proposed research directions"})),
   ...knowledgeSections.map(([id,title])=>({title,href:"#"+id,keywords:"journal research knowledge library",group:"Knowledge sections"})),
-  ...researchModules.map(([title,description,tags],i)=>({title,href:"#kj-module-"+i,keywords:description+" "+tags.join(" "),group:"Research modules"})),
+  ...researchModules.map(([title,description,tags],i)=>({title,href:"#ar-module-"+i,keywords:description+" "+tags.join(" "),group:"Research modules"})),
   ...publications.map(([title,topic],i)=>({title,href:"#kj-volume-"+i,keywords:topic,group:"Publication references"})),
 ];
 
