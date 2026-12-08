@@ -26,7 +26,7 @@ class ContributionUniverse(unittest.TestCase):
         self.assertEqual(outside,readme.remove_legacy(outside))
         self.assertEqual(readme.replace(doc,block.decode()),doc)
         for original in readme.original_sections():self.assertEqual(block.count(original.encode()),1)
-        for left,right in ((b"gitlyy.vercel.app",b"mosaic/dark/visual.svg"),(b"mosaic/dark/visual.svg",b"profile-night-rainbow.svg"),(b"profile-night-rainbow.svg",b"lighthouse/dark/visual.svg"),(b"skyline.svg",b"garden/dark/visual.svg"),(b"garden/dark/visual.svg",b"github-contribution-grid-snake-dark.svg"),(b"pacman-contribution-graph-dark.svg",b"river/dark/visual.svg"),(b"river/dark/visual.svg",b"./game.gif"),(b"minesweeper-contribution-graph-dark.svg",b"fireflies/dark/visual.svg"),(b"fireflies/dark/visual.svg",b"koi/koi.gif")):
+        for left,right in ((b"gitlyy.vercel.app",b"mosaic/dark/visual.svg"),(b"mosaic/dark/visual.svg",b"profile-night-rainbow.svg"),(b"profile-night-rainbow.svg",b"lighthouse/dark/visual.svg"),(b"skyline.svg",b"garden/dark/visual.svg"),(b"garden/dark/visual.svg",b"github-contribution-grid-snake-dark.svg"),(b"pacman-contribution-graph-dark.svg",b"river/dark/visual.svg"),(b"river/dark/visual.svg",b"./profile-system/generated/contribution-universe/space-shooter/game.gif"),(b"minesweeper-contribution-graph-dark.svg",b"fireflies/dark/visual.svg"),(b"fireflies/dark/visual.svg",b"koi/koi.gif")):
             self.assertLess(block.index(left),block.index(right))
         for ref in readme.ORIGINAL_REFS:self.assertNotIn(ref.encode(),outside)
         self.assertEqual(block.count(b'width="50%"'),2)
