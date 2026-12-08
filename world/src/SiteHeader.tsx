@@ -1,0 +1,68 @@
+import { useEffect, useRef, useState } from "react";
+import { mainPages, homeSections, worldSections, type View, type Theme } from "./navigation";
+import { projects, locations } from "./data";
+import "./site-navigation.css";
+
+type SearchItem = { title: string; href: string; keywords: string; group: string };
+const base = import.meta.env.BASE_URL;
+const catalog: SearchItem[] = [
+  ...mainPages.map(p => ({ title: p.title, href: "#" + p.id, keywords: p.label, group: "Main pages" })),
+  ...homeSections.filter(s => s[0] !== "home").map(([id,title,keywords]) => ({ title, href: "#e-" + id, keywords, group: "Homepage sections" })),
+  ...worldSections.map(([id,title]) => ({ title, href: "#" + id, keywords: "developer world", group: "World sections" })),
+  ...projects.map(p => ({ title:p.title, href:base+"flagship-projects/"+p.id+"/", keywords:p.description+" "+p.technologies.join(" "), group:"Project case studies" })),
+  { title:"Full flagship project index", href:base+"flagship-projects/", keywords:"all projects cases", group:"Supporting pages" },
+  { title:"Repository Universe", href:base+"project-universe/", keywords:"galaxy solar metro constellation repository map", group:"Supporting pages" },
+  { title:"Sitemap", href:base+"sitemap.xml", keywords:"navigation", group:"Supporting pages" },
+  ...locations.map(([title,description,tag]) => ({ title, href:"#ew-districts", keywords:description+" "+tag, group:"World destinations (directory)" })),
+];
+
+export function SiteHeader({ view, theme, paused, toggleTheme, toggleMotion, navigate }: { view: View; theme: Theme; paused: boolean; toggleTheme: () => void; toggleMotion: () => void; navigate: (hash: string) => void }) {
+  const [menu,setMenu]=useState(false);
+  const [query,setQuery]=useState("");
+  const [progress,setProgress]=useState(0);
+  const dialog=useRef<HTMLDialogElement>(null);
+  const searchButton=useRef<HTMLButtonElement>(null);
+  const menuButton=useRef<HTMLButtonElement>(null);
+  const input=useRef<HTMLInputElement>(null);
+  const header=useRef<HTMLElement>(null);
+  const openSearch=()=>{setMenu(false);setQuery("");if(!dialog.current?.open)dialog.current?.showModal();input.current?.focus();};
+  const follow=(href:string)=>{setMenu(false);if(dialog.current?.open)dialog.current.close();navigate(href);};
+  const results=catalog.filter(item=>(item.title+" "+item.keywords).toLowerCase().includes(query.trim().toLowerCase()));
+  const groups=[...new Set(results.map(item=>item.group))];
+  useEffect(()=>{
+    const measure=()=>setProgress(Math.min(100,Math.max(0,window.scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)*100)));
+    const key=(event:KeyboardEvent)=>{
+      if((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==="k"){event.preventDefault();openSearch();}
+      if(event.key==="Escape"){setMenu(false);}
+    };
+    const outside=(event:PointerEvent)=>{if(!header.current?.contains(event.target as Node))setMenu(false);};
+    window.addEventListener("scroll",measure,{passive:true});window.addEventListener("resize",measure);window.addEventListener("keydown",key);
+    document.addEventListener("pointerdown",outside);measure();
+    return()=>{window.removeEventListener("scroll",measure);window.removeEventListener("resize",measure);window.removeEventListener("keydown",key);document.removeEventListener("pointerdown",outside);};
+  },[]);
+  useEffect(()=>{setMenu(false);setProgress(0);},[view]);
+  const link=(href:string,event:React.MouseEvent<HTMLAnchorElement>)=>{if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;if(href.startsWith("#")){event.preventDefault();follow(href);}else if(dialog.current?.open)dialog.current.close();};
+  return <header className="site-header e-header" ref={header} data-site-header="shared">
+    <a className="site-skip" href="#main-content" onClick={event=>{event.preventDefault();const main=document.querySelector<HTMLElement>(".app main");main?.setAttribute("tabindex","-1");main?.focus({preventScroll:true});main?.scrollIntoView({block:"start"});}}>Skip to content</a>
+    <div className="site-wrap site-top">
+      <a className="site-brand" href="#home" onClick={event=>link("#home",event)}><span className="site-mark">31.</span><span className="site-name">brajesh.31<small>DEVELOPER UNIVERSE</small></span></a>
+      <div className="site-tools">
+        <button className="site-tool" ref={searchButton} aria-label="Search and command palette" title="Search (Ctrl+K)" onClick={openSearch}>⌕</button>
+        <button className="site-tool" aria-label="Switch theme" title="Switch theme" onClick={toggleTheme}>{theme==="aurora"?"☀":"◐"}</button>
+        <button className="site-tool" aria-label={paused?"Resume motion":"Pause motion"} aria-pressed={paused} onClick={toggleMotion}>{paused?"▶":"Ⅱ"}</button>
+        <a className="site-tool site-github" href="https://github.com/brajesh31-dev" aria-label="GitHub" target="_blank" rel="noreferrer">GH</a>
+        <a className="site-connect" href="#e-connect" onClick={event=>link("#e-connect",event)}>Connect ↗</a>
+        <button className="site-tool site-mobile" ref={menuButton} aria-label="Toggle navigation" aria-expanded={menu} aria-controls="site-main-navigation" onClick={()=>setMenu(!menu)}>☰</button>
+      </div>
+    </div>
+    <div className={"site-nav-wrap"+(menu?" is-open":"")} id="site-main-navigation">
+      <nav className="site-wrap site-nav" aria-label="Primary navigation">{mainPages.map(p=><a key={p.id} href={"#"+p.id} title={p.title} aria-current={view===p.id?"page":undefined} onClick={event=>link("#"+p.id,event)}>{p.label}</a>)}</nav>
+      {menu&&<div className="site-wrap site-mobile-contact"><a href="#e-connect" onClick={event=>link("#e-connect",event)}>Connect ↗</a></div>}
+    </div>
+    <div className="site-progress" style={{width:progress+"%"}} aria-hidden="true"/>
+    <dialog className="site-dialog" ref={dialog} aria-label="Search Developer Universe" onClose={()=>searchButton.current?.focus()} onClick={event=>{if(event.target===dialog.current)dialog.current.close();}}>
+      <div className="site-searchbar"><span aria-hidden="true">⌕</span><input ref={input} aria-label="Search sections, projects and technologies" placeholder="Search pages, sections, projects…" value={query} onChange={event=>setQuery(event.target.value)} onKeyDown={event=>{if(event.key==="Enter"&&results.length){const href=results[0].href;if(href.startsWith("#"))follow(href);else window.location.assign(href);}}}/><button className="site-tool" aria-label="Close search" onClick={()=>dialog.current?.close()}>×</button></div>
+      <div className="site-results">{groups.length?groups.map(group=><div key={group}><h3>{group}</h3>{results.filter(item=>item.group===group).map(item=><a key={item.title+item.href} href={item.href} onClick={event=>link(item.href,event)}><span>{item.title}</span><span aria-hidden="true">↗</span></a>)}</div>):<p>No matching content.</p>}</div>
+    </dialog>
+  </header>;
+}
