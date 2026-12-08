@@ -1,0 +1,58 @@
+/* Contribution Universe: scoped Electric exhibition and responsive calendar. */
+.electric-contributions .cu-hero{padding-block:38px 32px;background:radial-gradient(ellipse at 90% 0,#4265ff22,transparent 65%)}
+.electric-contributions .cu-hero h1{font-size:clamp(3rem,8.7vw,9rem);margin:32px 0 22px}
+.electric-contributions .cu-intro{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px}
+.electric-contributions .cu-intro p{max-width:650px;font-size:clamp(15px,1.4vw,19px);line-height:1.75;color:var(--electric-muted);margin:0}
+.electric-contributions .cu-observatory{background:#101827;border:1px solid #35425c;color:#e7eeff}
+.electric-contributions .cu-obs-head,.electric-contributions .cu-obs-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px;background:#182237;color:#dce7ff}
+.electric-contributions .cu-obs-bottom strong{display:block;font-size:clamp(18px,2vw,28px);letter-spacing:-.04em}
+.electric-contributions .cu-obs-bottom small{display:block;margin-top:6px;color:#b4c5e4;font-size:13px}
+.electric-contributions .cu-art{position:relative;display:grid;place-items:center;background:#101827;border:1px solid var(--electric-line);min-height:180px;overflow:hidden;color:#dce7ff}
+.electric-contributions .cu-art img{display:block;width:100%;height:auto;max-height:650px;object-fit:contain}
+.electric-contributions .cu-observatory .cu-art{aspect-ratio:1.7;min-height:220px;border:0}
+.electric-contributions .cu-observatory .cu-art img{position:absolute;inset:0;height:100%}
+.electric-contributions .cu-fallback{padding:30px;max-width:100%;text-align:center;color:#c1d2f8;line-height:1.6}
+.electric-contributions .cu-fallback a{display:block;text-decoration:underline;margin-top:10px}
+.electric-contributions .cu-metrics{border-block:1px solid var(--electric-line);background:var(--electric-panel)}
+.electric-contributions .cu-metric-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.electric-contributions .cu-metric-grid>div{padding:24px 18px;border-right:1px solid var(--electric-line)}
+.electric-contributions .cu-metric-grid>div:last-child{border:0}
+.electric-contributions .cu-metric-grid strong{display:block;font-size:clamp(28px,5vw,68px);letter-spacing:-.065em;line-height:1.1;margin-bottom:7px}
+.electric-contributions .cu-metric-grid small{color:var(--electric-muted);font-size:13px}
+.electric-contributions .cu-calendar-panel,.electric-contributions .cu-chartbox{background:var(--electric-panel);border:1px solid var(--electric-line);padding:22px;margin-top:24px}
+.electric-contributions .cu-calendar-top,.electric-contributions .cu-day-detail{display:flex;justify-content:space-between;gap:14px;align-items:center}
+.electric-contributions .cu-calendar-scroll{overflow-x:auto;padding:14px 3px 8px}
+.electric-contributions .cu-calendar-grid{display:grid;grid-auto-flow:column;grid-template-rows:repeat(7,12px);gap:4px;min-width:680px}
+.electric-contributions .cu-cell{padding:0;border:0;background:#303744;min-width:0;cursor:pointer}
+.aurora .electric-contributions .cu-cell{background:#dce2ed}
+.electric-contributions .cu-cell.c1{background:#304c99}
+.electric-contributions .cu-cell.c2{background:#4265ff}
+.electric-contributions .cu-cell.c3{background:#7794ff}
+.electric-contributions .cu-cell.c4{background:#b5c8ff}
+.electric-contributions .cu-cell[aria-pressed=true]{outline:2px solid var(--electric-accent);outline-offset:1px}
+.electric-contributions .cu-months{display:grid;min-width:680px;gap:4px;margin-bottom:8px;color:var(--electric-muted);font:10px Consolas,monospace}
+.electric-contributions .cu-legend{display:flex;justify-content:flex-end;gap:5px;align-items:center;color:var(--electric-muted);font-size:11px;margin-top:7px}
+.electric-contributions .cu-legend i{width:12px;height:12px}
+.electric-contributions .cu-day-detail{border-top:1px solid var(--electric-line);margin-top:18px;padding-top:18px}
+.electric-contributions .cu-day-detail strong{display:block;font-size:clamp(20px,3vw,38px);letter-spacing:-.05em;margin:7px 0}
+.electric-contributions .cu-arrows{display:flex;gap:6px}
+.electric-contributions .cu-chart{height:240px;display:flex;align-items:flex-end;gap:8px;padding-top:20px;border-bottom:1px solid var(--electric-line);overflow-x:auto}
+.electric-contributions .cu-bar-col{flex:1;min-width:10px;height:100%;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;text-align:center}
+.electric-contributions .cu-bar{width:100%;min-height:2px;background:#4265ff;border:0;padding:0;cursor:pointer}
+.electric-contributions .cu-bar[aria-pressed=true]{background:#90a6ff;outline:1px solid #4265ff}
+.electric-contributions .cu-bar-col small{font:10px Consolas,monospace;color:var(--electric-muted)}
+.electric-contributions .cu-year-note{display:flex;justify-content:space-between;align-items:center;gap:14px;background:var(--electric-panel);border:1px solid var(--electric-line);padding:16px;margin-top:22px}
+.electric-contributions .cu-year-note small{display:block;color:var(--electric-muted);margin-top:5px}
+.electric-contributions .cu-directory{border-top:1px solid var(--electric-line);margin-top:24px}
+.electric-contributions .cu-directory-row{display:grid;grid-template-columns:36px minmax(0,1fr) 110px 24px;align-items:center;gap:12px;padding:17px 0;border-bottom:1px solid var(--electric-line)}
+.electric-contributions .cu-directory-row button{background:none;border:0;color:inherit;text-align:left;font-weight:650;cursor:pointer;padding:0}
+.electric-contributions .cu-directory-row small{color:var(--electric-muted)}
+.electric-contributions .cu-data{border-top:1px solid var(--electric-line);margin:24px 0}
+.electric-contributions .cu-data div{display:flex;justify-content:space-between;gap:15px;padding:16px 0;border-bottom:1px solid var(--electric-line)}
+.electric-contributions .cu-data dt,.electric-contributions .cu-data dd{margin:0;font-size:14px}
+.electric-contributions .cu-data dd{text-align:right;color:var(--electric-accent)}
+.electric-contributions .cu-related{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.electric-contributions .cu-related a{display:flex;flex-direction:column;justify-content:space-between;gap:16px;padding:22px;min-height:130px;border:1px solid var(--electric-line);background:var(--electric-panel)}
+.electric-contributions .cu-related strong{font-size:clamp(16px,2vw,24px);letter-spacing:-.04em}
+.electric-contributions [id^=cu-]{scroll-margin-top:145px}
+@media(max-width:650px){.electric-contributions .cu-hero{padding-block:25px}.electric-contributions .cu-hero h1{font-size:clamp(2.7rem,11vw,5rem)}.electric-contributions .cu-intro{flex-direction:column;align-items:start;gap:15px}.electric-contributions .cu-obs-head,.electric-contributions .cu-obs-bottom{padding:12px}.electric-contributions .cu-metric-grid>div{padding:15px 8px}.electric-contributions .cu-metric-grid small{font-size:11px}.electric-contributions .cu-calendar-panel,.electric-contributions .cu-chartbox{padding:12px}.electric-contributions .cu-chart{height:190px;gap:4px}.electric-contributions .cu-bar-col small{font-size:8px}.electric-contributions .cu-year-note{align-items:start;flex-direction:column}.electric-contributions .cu-directory-row{grid-template-columns:24px minmax(0,1fr) 70px 18px;gap:7px;font-size:12px}.electric-contributions .cu-directory-row small{font-size:10px}.electric-contributions .cu-related{grid-template-columns:1fr}.electric-contributions .cu-related a{min-height:95px;padding:17px}.electric-contributions .cu-data dt,.electric-contributions .cu-data dd{font-size:12px}}
