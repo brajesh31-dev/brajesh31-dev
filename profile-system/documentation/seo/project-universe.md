@@ -2,30 +2,28 @@
 
 Animated repository visualizations for [Brajesh Kumar](https://github.com/brajesh31-dev) (brajesh31-dev, previously brajesh31).
 
-14 public repositories on GitHub. The visualization inventory covers 14 eligible repositories with 0 stars.
+15 public repositories on GitHub. The visualization inventory covers 15 eligible repositories with 0 stars.
 
 The inventory includes the profile repository when eligible. Recent views exclude forks, archived and disabled repositories. Newness follows repository creation time. Language totals sum GitHub language bytes across eligible repositories.
 
-Published snapshot verified 2026-12-08T17:35:08+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
+Published snapshot verified 2026-12-08T17:52:38+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
 The graphics respect reduced-motion preferences. The links and repository details below are available independently of the animations.
 
 [Interactive profile on GitHub](https://github.com/brajesh31-dev) · [Portfolio](https://brajesh31.com/) · [Developer Universe archive](https://brajesh31-dev.github.io/brajesh31-dev/project-universe/)
 
 ## Project Constellation
 
-The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: taskforge-ai, AirKey-Vision, ChatterSphere, FailureLens-AI
+The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: oralvision-ai, taskforge-ai, AirKey-Vision, ChatterSphere
 
+- [oralvision-ai](https://github.com/brajesh31-dev/oralvision-ai) · 2026-12-08 · Python · 0 stars
 - [taskforge-ai](https://github.com/brajesh31-dev/taskforge-ai) · 2026-12-08 · Python · 0 stars
 - [AirKey-Vision](https://github.com/brajesh31-dev/AirKey-Vision) · 2026-12-05 · Python · 0 stars
 - [ChatterSphere](https://github.com/brajesh31-dev/ChatterSphere) · 2026-12-05 · JavaScript · 0 stars
-- [FailureLens-AI](https://github.com/brajesh31-dev/FailureLens-AI) · 2026-12-05 · Python · 0 stars
 
 ## Project Launch Sequence
 
-An animated timeline shows the selected repositories in creation order, oldest first. Repositories: GitScope, Portfolio-Evolution, FailureLens-AI, ChatterSphere, AirKey-Vision, taskforge-ai
+An animated timeline shows the selected repositories in creation order, oldest first. Repositories: Portfolio-Evolution, FailureLens-AI, ChatterSphere, AirKey-Vision, taskforge-ai, oralvision-ai
 
-- [GitScope](https://github.com/brajesh31-dev/GitScope) · 2026-12-05 · JavaScript · 0 stars
-  Browser-based GitHub user finder and public profile explorer built with HTML, Tailwind CSS and vanilla JavaScript.
 - [Portfolio-Evolution](https://github.com/brajesh31-dev/Portfolio-Evolution) · 2026-12-05 · JavaScript · 0 stars
   Portfolio Evolution is the second-generation personal developer portfolio of Brajesh Kumar (brajesh31, brajesh31-dev), showcasing technical expertise, projects and professional growth.
 - [FailureLens-AI](https://github.com/brajesh31-dev/FailureLens-AI) · 2026-12-05 · Python · 0 stars
@@ -36,11 +34,13 @@ An animated timeline shows the selected repositories in creation order, oldest f
   AirKey Vision is a Python-based gesture-controlled virtual keyboard using OpenCV, MediaPipe and real-time hand tracking for touchless human-computer interaction, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).
 - [taskforge-ai](https://github.com/brajesh31-dev/taskforge-ai) · 2026-12-08 · Python · 0 stars
   Reproducible AI coding-task generation, Docker and Harbor evaluation, and mutation testing.
+- [oralvision-ai](https://github.com/brajesh31-dev/oralvision-ai) · 2026-12-08 · Python · 0 stars
 
 ## Developer Repo Galaxy
 
-Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: taskforge-ai, AirKey-Vision, ChatterSphere, FailureLens-AI, Portfolio-Evolution, GitScope, VerityCore, Blogora, Flexora, Portfolio-Genesis
+Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: oralvision-ai, taskforge-ai, AirKey-Vision, ChatterSphere, FailureLens-AI, Portfolio-Evolution, GitScope, VerityCore, Blogora, Flexora
 
+- [oralvision-ai](https://github.com/brajesh31-dev/oralvision-ai) · 2026-12-08 · Python · 0 stars
 - [taskforge-ai](https://github.com/brajesh31-dev/taskforge-ai) · 2026-12-08 · Python · 0 stars
 - [AirKey-Vision](https://github.com/brajesh31-dev/AirKey-Vision) · 2026-12-05 · Python · 0 stars
 - [ChatterSphere](https://github.com/brajesh31-dev/ChatterSphere) · 2026-12-05 · JavaScript · 0 stars
@@ -50,12 +50,12 @@ Repository stars rotate with colored language arms, and star size reflects GitHu
 - [VerityCore](https://github.com/brajesh31-dev/VerityCore) · 2026-12-04 · TypeScript · 0 stars
 - [Blogora](https://github.com/brajesh31-dev/Blogora) · 2026-12-04 · JavaScript · 0 stars
 - [Flexora](https://github.com/brajesh31-dev/Flexora) · 2026-12-04 · Python · 0 stars
-- [Portfolio-Genesis](https://github.com/brajesh31-dev/Portfolio-Genesis) · 2026-12-04 · HTML · 0 stars
 
 ## Developer Solar System
 
-Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: Python (2,877,977 bytes), TypeScript (374,232 bytes), JavaScript (338,786 bytes), HTML (86,426 bytes), CSS (55,428 bytes), PowerShell (29,926 bytes), Shell (14,711 bytes), SCSS (7,828 bytes), Dockerfile (5,580 bytes), C++ (4,058 bytes), CMake (1,388 bytes)
+Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: Python (3,774,716 bytes), TypeScript (886,949 bytes), HTML (416,814 bytes), JavaScript (343,317 bytes), CSS (67,421 bytes), PowerShell (29,926 bytes), Shell (18,155 bytes), HCL (10,983 bytes), Dockerfile (10,697 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes)
 
+- [oralvision-ai](https://github.com/brajesh31-dev/oralvision-ai) · 2026-12-08 · Python · 0 stars
 - [taskforge-ai](https://github.com/brajesh31-dev/taskforge-ai) · 2026-12-08 · Python · 0 stars
 - [AirKey-Vision](https://github.com/brajesh31-dev/AirKey-Vision) · 2026-12-05 · Python · 0 stars
 - [ChatterSphere](https://github.com/brajesh31-dev/ChatterSphere) · 2026-12-05 · JavaScript · 0 stars
@@ -65,13 +65,13 @@ Language planets orbit the avatar, recent repositories appear as moons, and come
 - [VerityCore](https://github.com/brajesh31-dev/VerityCore) · 2026-12-04 · TypeScript · 0 stars
 - [Blogora](https://github.com/brajesh31-dev/Blogora) · 2026-12-04 · JavaScript · 0 stars
 - [Flexora](https://github.com/brajesh31-dev/Flexora) · 2026-12-04 · Python · 0 stars
-- [Portfolio-Genesis](https://github.com/brajesh31-dev/Portfolio-Genesis) · 2026-12-04 · HTML · 0 stars
 - [brajesh31-dev](https://github.com/brajesh31-dev/brajesh31-dev) · 2026-11-25 · Python · 0 stars
 
 ## Commit Metro
 
-Trains travel along primary-language routes with repository stations and a shared profile interchange. Repositories: taskforge-ai, AirKey-Vision, ChatterSphere, FailureLens-AI, Portfolio-Evolution, GitScope, VerityCore, Blogora, Flexora, Portfolio-Genesis
+Trains travel along primary-language routes with repository stations and a shared profile interchange. Repositories: oralvision-ai, taskforge-ai, AirKey-Vision, ChatterSphere, FailureLens-AI, Portfolio-Evolution, GitScope, VerityCore, Blogora, Flexora
 
+- [oralvision-ai](https://github.com/brajesh31-dev/oralvision-ai) · 2026-12-08 · Python · 0 stars
 - [taskforge-ai](https://github.com/brajesh31-dev/taskforge-ai) · 2026-12-08 · Python · 0 stars
 - [AirKey-Vision](https://github.com/brajesh31-dev/AirKey-Vision) · 2026-12-05 · Python · 0 stars
 - [ChatterSphere](https://github.com/brajesh31-dev/ChatterSphere) · 2026-12-05 · JavaScript · 0 stars
@@ -81,12 +81,12 @@ Trains travel along primary-language routes with repository stations and a share
 - [VerityCore](https://github.com/brajesh31-dev/VerityCore) · 2026-12-04 · TypeScript · 0 stars
 - [Blogora](https://github.com/brajesh31-dev/Blogora) · 2026-12-04 · JavaScript · 0 stars
 - [Flexora](https://github.com/brajesh31-dev/Flexora) · 2026-12-04 · Python · 0 stars
-- [Portfolio-Genesis](https://github.com/brajesh31-dev/Portfolio-Genesis) · 2026-12-04 · HTML · 0 stars
 
 ## Project Map
 
-Repository nodes drift while connections follow them. Faint edges indicate common ownership, solid edges indicate shared technical topics, and dashed edges indicate a shared primary language. These edges describe relationships between public metadata. Repositories: taskforge-ai, AirKey-Vision, ChatterSphere, FailureLens-AI, Portfolio-Evolution, GitScope, VerityCore, Blogora, Flexora, Portfolio-Genesis
+Repository nodes drift while connections follow them. Faint edges indicate common ownership, solid edges indicate shared technical topics, and dashed edges indicate a shared primary language. These edges describe relationships between public metadata. Repositories: oralvision-ai, taskforge-ai, AirKey-Vision, ChatterSphere, FailureLens-AI, Portfolio-Evolution, GitScope, VerityCore, Blogora, Flexora
 
+- [oralvision-ai](https://github.com/brajesh31-dev/oralvision-ai) · 2026-12-08 · Python · 0 stars
 - [taskforge-ai](https://github.com/brajesh31-dev/taskforge-ai) · 2026-12-08 · Python · 0 stars
 - [AirKey-Vision](https://github.com/brajesh31-dev/AirKey-Vision) · 2026-12-05 · Python · 0 stars
 - [ChatterSphere](https://github.com/brajesh31-dev/ChatterSphere) · 2026-12-05 · JavaScript · 0 stars
@@ -96,12 +96,12 @@ Repository nodes drift while connections follow them. Faint edges indicate commo
 - [VerityCore](https://github.com/brajesh31-dev/VerityCore) · 2026-12-04 · TypeScript · 0 stars
 - [Blogora](https://github.com/brajesh31-dev/Blogora) · 2026-12-04 · JavaScript · 0 stars
 - [Flexora](https://github.com/brajesh31-dev/Flexora) · 2026-12-04 · Python · 0 stars
-- [Portfolio-Genesis](https://github.com/brajesh31-dev/Portfolio-Genesis) · 2026-12-04 · HTML · 0 stars
 
 ## Public inventory
 
 [Machine-readable repository snapshot](../../data/public/project-universe.json)
 
+- [oralvision-ai](https://github.com/brajesh31-dev/oralvision-ai) · 2026-12-08 · CSS, Dockerfile, HCL, HTML, JavaScript, Python, Shell, TypeScript
 - [taskforge-ai](https://github.com/brajesh31-dev/taskforge-ai) · 2026-12-08 · Dockerfile, Python, Shell — Reproducible AI coding-task generation, Docker and Harbor evaluation, and mutation testing.
 - [AirKey-Vision](https://github.com/brajesh31-dev/AirKey-Vision) · 2026-12-05 · CSS, HTML, JavaScript, Python — AirKey Vision is a Python-based gesture-controlled virtual keyboard using OpenCV, MediaPipe and real-time hand tracking for touchless human-computer interaction, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).
 - [ChatterSphere](https://github.com/brajesh31-dev/ChatterSphere) · 2026-12-05 · CSS, HTML, JavaScript — ChatterSphere is a full-stack real-time communication application built with React, JavaScript, Express, Socket.IO and PeerJS, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).
