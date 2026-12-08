@@ -486,6 +486,59 @@ try {
       await page.screenshot({path:resolve(output,name+"-electric-rpg.png")});
       report.checks.push({name,electricRpg:{domains:8,inventory:6,quests:8,originalArtwork:3,domainSelection:true,questFilters:true,sectionDeepLink:true}});
     }
+    // Page 08 preserves the canonical badge collection and event records.
+    {
+      await page.goto(base+"/brajesh31-dev/#museum",{waitUntil:"domcontentloaded"});
+      const museum=page.locator(".electric-museum");
+      await museum.waitFor({state:"visible"});
+      const inventory=JSON.parse(await readFile(resolve(root,"profile-system/data/public/achievement-milestones.json"),"utf8"));
+      const records=JSON.parse(await readFile(resolve(root,"profile-system/data/public/achievements.json"),"utf8")).events.filter(e=>e.publicationStatus==="publish");
+      assert.equal(await museum.locator(".am-badge-grid .am-badge").count(),inventory.badges.length);
+      assert.equal(await museum.locator(".am-awards>button").count(),records.length);
+      assert.equal(await museum.locator(".am-cloud-grid .am-badge").count(),inventory.badges.filter(b=>/aws-|github-copilot/i.test(b.local)).length);
+      assert.equal(await museum.locator(".am-gssoc-grid .am-badge").count(),inventory.badges.filter(b=>/gssoc-/i.test(b.local)).length);
+      const images=await museum.locator(".am-badge-grid img").evaluateAll(async imgs=>Promise.all(imgs.map(async img=>{img.loading="eager";await img.decode();return {width:img.naturalWidth,src:img.currentSrc};})));
+      assert.equal(images.length,inventory.badges.length);
+      assert(images.every(i=>i.width>0&&(i.src.startsWith(base+"/brajesh31-dev/")||i.src.startsWith("data:image/"))),"All original badge assets decode locally");
+      const originalFeature=await museum.locator(".am-feature-detail h3").innerText();
+      await museum.getByRole("button",{name:"Next exhibit",exact:true}).click();
+      assert.notEqual(await museum.locator(".am-feature-detail h3").innerText(),originalFeature);
+      await museum.getByRole("button",{name:"Previous exhibit",exact:true}).click();
+      assert.equal(await museum.locator(".am-feature-detail h3").innerText(),originalFeature);
+      await museum.locator("#am-hall").getByRole("button",{name:"Participation",exact:true}).click();
+      assert.equal(await museum.locator(".am-awards>button").count(),records.filter(e=>e.achievementType==="participation").length);
+      await museum.locator("#am-hall").getByRole("button",{name:"All",exact:true}).click();
+      await museum.locator("#am-archive").getByRole("button",{name:"GSSoC / Open Source",exact:true}).click();
+      assert.equal(await museum.locator(".am-badge-grid .am-badge").count(),inventory.badges.filter(b=>/gssoc-/i.test(b.local)).length);
+      await museum.getByRole("button",{name:"Reset",exact:true}).click();
+      await museum.getByRole("textbox",{name:"Search badge archive"}).fill(inventory.badges[0].alt);
+      await museum.locator(".am-badge-grid .am-badge").first().click();
+      const exhibitDialog=museum.locator(".am-dialog");
+      await exhibitDialog.waitFor({state:"visible"});
+      assert.equal(await exhibitDialog.locator("h3").innerText(),inventory.badges[0].alt);
+      await exhibitDialog.getByRole("button",{name:"Close exhibit"}).click();
+      await exhibitDialog.waitFor({state:"hidden"});
+      await museum.getByRole("button",{name:"Reset",exact:true}).click();
+      await page.getByRole("button",{name:"Search and command palette"}).click();
+      const museumSearch=page.getByRole("dialog",{name:"Search Developer Universe"});
+      await museumSearch.getByRole("textbox",{name:"Search sections, projects and technologies"}).fill(inventory.badges[0].alt);
+      await museumSearch.locator('a[href="#am-badge-0"]').click();
+      await exhibitDialog.waitFor({state:"visible"});
+      assert.equal(await exhibitDialog.locator("h3").innerText(),inventory.badges[0].alt);
+      await exhibitDialog.getByRole("button",{name:"Close exhibit"}).click();
+      await museum.locator(".am-trophy img").evaluate(async img=>{img.loading="eager";await img.decode()});
+      const trophySource=await museum.locator(".am-trophy img").getAttribute("src");
+      await page.locator(".site-header button[aria-pressed]").click();
+      assert.notEqual(await museum.locator(".am-trophy img").getAttribute("src"),trophySource);
+      await page.locator(".site-header button[aria-pressed]").click();
+      await page.goto(base+"/brajesh31-dev/#museum",{waitUntil:"domcontentloaded"});
+      await museum.waitFor({state:"visible"});
+      await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
+      assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"Museum horizontal overflow");
+      assert(await museum.locator("h1").evaluate(h=>h.scrollWidth<=h.clientWidth+2),"Museum heading overflow");
+      await page.screenshot({path:resolve(output,name+"-electric-museum.png")});
+      report.checks.push({name,electricMuseum:{badges:inventory.badges.length,events:records.length,localArtworkDecoded:images.length,featuredCarousel:true,awardFilters:true,badgeFilters:true,exhibitViewer:true,globalSearch:true,motion:true}});
+    }
     // Supplementary pages use the same main route catalog, not extra navbar entries.
     for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
       const response=await page.goto(base+"/brajesh31-dev/"+path,{waitUntil:"domcontentloaded"});
