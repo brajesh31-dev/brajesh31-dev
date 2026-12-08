@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, supplementaryPages, aboutSections, expertiseSections, engineeringSections, openSourceSections, researchSections, repositorySections, type View, type Theme } from "./navigation";
+import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, supplementaryPages, aboutSections, expertiseSections, engineeringSections, openSourceSections, researchSections, repositorySections, hackathonSections, type View, type Theme } from "./navigation";
 import { projects, technologies, journey } from "./data";
 import {repositories as openRepositories,packages as openPackages,releases as openReleases,documentation as openDocumentation,repoAnchor,packageAnchor,releaseAnchor} from "./open-source-data";
 import {scenes as universeScenes,repositories as universeRepositories,repoAnchor as universeRepoAnchor} from "./repository-universe-data";
@@ -39,9 +39,10 @@ const catalog: SearchItem[] = [
   ...controlSections.map(([id,title]) => ({ title, href: "#"+id, keywords: "BrajeshOS terminal workspace explorer code editor commands help ls pwd whoami architecture delivery", group: "BrajeshOS sections" })),
   ...intelligenceSections.map(([id,title]) => ({ title, href: "#"+id, keywords: "analytics developer intelligence data observatory "+(id==="ei-coding"?"WakaTime commit clock weather":id==="ei-packages"?"npm downloads releases":id==="ei-languages"?"programming languages bytes":""), group: "Intelligence sections" })),
   ...rpgSections.map(([id,title]) => ({ title, href: "#"+id, keywords: "RPG character workshop "+(id==="rg-skills"?"frontend backend AI ML cloud DevOps automation open source":id==="rg-inventory"?"terminal AI systems APIs containers coffee map":id==="rg-quests"?"documented ongoing future lab":""), group: "RPG Zone sections" })),
+  ...hackathonSections.map(([id,title])=>({title,href:"#"+id,keywords:"hackathon hall of fame competition awards innovation arena",group:"Hall of Fame sections"})),
   ...museumSections.map(([id,title]) => ({ title, href:"#"+id, keywords:"achievement museum awards badges recognition", group:"Museum sections" })),
   ...badgeInventory.badges.map((b,i) => ({ title:b.alt, href:"#am-badge-"+i, keywords:"original badge artwork", group:"Museum exhibits" })),
-  ...achievementRecords.events.filter(e=>e.publicationStatus==="publish").map((e,i)=>({ title:e.event, href:"#am-event-"+i, keywords:e.result, group:"Hackathon records" })),
+  ...achievementRecords.events.filter(e=>e.publicationStatus==="publish").map((e,i)=>({ title:e.event, href:"#hf-event-"+i, keywords:e.result, group:"Hackathon records" })),
   ...contributionSections.map(([id,title])=>({title,href:"#"+id,keywords:"contribution calendar activity landscapes arcade",group:"Contribution sections"})),
   ...contributionExhibits.map(([id,title])=>({title,href:"#cu-exhibit-"+id,keywords:"original contribution artwork",group:"Contribution exhibits"})),
   ...projects.map(p => ({ title:p.title, href:base+"flagship-projects/"+p.id+"/", keywords:p.description+" "+p.technologies.join(" "), group:"Project case studies" })),
