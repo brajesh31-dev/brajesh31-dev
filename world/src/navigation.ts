@@ -1,0 +1,46 @@
+// Canonical route and section catalog. Main navigation contains only real pages.
+export const mainPages = [
+  { id: "home", label: "Home", title: "Homepage" },
+  { id: "world", label: "Developer World", title: "Developer World" },
+  { id: "journey", label: "Journey", title: "Developer Journey" },
+  { id: "projects", label: "Projects", title: "Flagship Projects" },
+  { id: "analytics", label: "Intelligence", title: "Developer Intelligence" },
+  { id: "control", label: "BrajeshOS", title: "BrajeshOS Control Center" },
+  { id: "rpg", label: "RPG Zone", title: "Developer RPG Zone" },
+  { id: "museum", label: "Achievements", title: "Achievement Museum" },
+  { id: "contributions", label: "Contributions", title: "Contribution Universe" },
+  { id: "knowledge", label: "Journal", title: "Knowledge & Engineering Journal" },
+] as const;
+export type View = typeof mainPages[number]["id"];
+export type Theme = "nebula" | "aurora";
+export const homeSections: [string, string, string][] = [
+  ["home", "Home", "Brajesh Kumar personal portrait"], ["social", "Social presence", "Portfolio GitHub LinkedIn YouTube X Medium AI Atlas Instagram WakaTime"],
+  ["impact", "Engineering impact", "Repositories contributions packages awards metrics"], ["about", "About me", "Engineering philosophy"],
+  ["engineering", "Engineering in practice", "Design ship secure innovate decisions architecture workflow"],
+  ["projects", "Flagship projects", "Engineering exhibition project atlas"], ["open-source", "Open-source ecosystem", "npm UI libraries packages releases documentation"],
+  ["universe", "My project universe", "Repository galaxy solar system mixtape constellation metro map launch"],
+  ["skills", "Technical expertise", "Programming languages frameworks frontend backend AI cloud security DevOps"],
+  ["research", "AI research and systems observatory", "Transformers GPT BPE Whisper Conformer agents"],
+  ["publications", "Research publication library", "Papers references archive"], ["intelligence", "Developer intelligence", "Analytics commit clock commit weather languages WakaTime"],
+  ["contributions", "Contribution universe", "3D map city skyline Pacman Snake Space Shooter Breakout Minesweeper Koi"],
+  ["achievements", "Achievement museum", "Badges cloud GSSoC Holopin AI Atlas"],
+  ["hackathons", "Hackathon hall of fame", "CodeSprint Technovate LOC ERR_404 Pixel Paranoia Technova NASA"],
+  ["odyssey", "Developer odyssey", "Journey expedition coding mountain seven worlds"],
+  ["world", "My developer world", "Metropolis space station world connection"],
+  ["playground", "BrajeshOS and playground", "Terminal RPG inventory skill tree arcade Git Animals"],
+  ["journal", "Engineering journal", "Articles Medium writing knowledge"],
+  ["now", "Currently exploring", "Recent repositories interests experiments"], ["lounge", "Developer lounge", "Midnight coding studio quotes"],
+  ["gateway", "Visitor gateway", "Site index navigation"], ["connect", "Engineering together", "Contact collaboration"],
+];
+export const worldSections = [
+  ["ew-top", "World explorer"], ["ew-districts", "World directory"],
+  ["ew-architecture", "Earth and orbit"], ["ew-transit", "World connection"],
+  ["ew-next", "Continue exploring"],
+] as const;
+export function resolveHash(hash: string): { view: View; anchor?: string } {
+  const id = hash.replace(/^#/, "");
+  if (mainPages.some(page => page.id === id)) return { view: id as View };
+  if (homeSections.some(section => "e-" + section[0] === id)) return { view: "home", anchor: id };
+  if (worldSections.some(section => section[0] === id)) return { view: "world", anchor: id };
+  return { view: "home" };
+}
