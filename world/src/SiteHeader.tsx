@@ -1,12 +1,13 @@
 import { useEffect, useRef, useState } from "react";
-import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, supplementaryPages, aboutSections, expertiseSections, engineeringSections, openSourceSections, researchSections, repositorySections, hackathonSections, type View, type Theme } from "./navigation";
+import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, supplementaryPages, aboutSections, expertiseSections, engineeringSections, openSourceSections, researchSections, repositorySections, hackathonSections, publicationSections, type View, type Theme } from "./navigation";
 import { projects, technologies, journey } from "./data";
 import {repositories as openRepositories,packages as openPackages,releases as openReleases,documentation as openDocumentation,repoAnchor,packageAnchor,releaseAnchor} from "./open-source-data";
 import {scenes as universeScenes,repositories as universeRepositories,repoAnchor as universeRepoAnchor} from "./repository-universe-data";
 import technologyInventory from "./technical-expertise.json";
 import badgeInventory from "../../profile-system/data/public/achievement-milestones.json";
 import achievementRecords from "../../profile-system/data/public/achievements.json";
-import { journalArticles, researchModules, researchFrontiers, publications } from "./knowledge-data";
+import { journalArticles, researchModules, researchFrontiers } from "./knowledge-data";
+import {publicationVolumes,publicationAnchor} from "./publication-data";
 import { evidence, engineeringDocuments, engineeringDocs } from "./engineering-data";
 import "./site-navigation.css";
 
@@ -54,7 +55,8 @@ const catalog: SearchItem[] = [
   ...researchFrontiers.map(([title,description])=>({title,href:"#ar-frontier",keywords:description,group:"Proposed research directions"})),
   ...knowledgeSections.map(([id,title])=>({title,href:"#"+id,keywords:"journal research knowledge library",group:"Knowledge sections"})),
   ...researchModules.map(([title,description,tags],i)=>({title,href:"#ar-module-"+i,keywords:description+" "+tags.join(" "),group:"Research modules"})),
-  ...publications.map(([title,topic],i)=>({title,href:"#kj-volume-"+i,keywords:topic,group:"Publication references"})),
+  ...publicationSections.map(([id,title])=>({title,href:"#"+id,keywords:"research publications IEEE Elsevier bibliography reference library",group:"Publication library sections"})),
+  ...publicationVolumes.map(v=>({title:v.title,href:"#"+publicationAnchor(v.index),keywords:[v.topic,v.venue,v.year,v.subject].join(" "),group:"Publication references"})),
 ];
 
 export function SiteHeader({ view, theme, paused, toggleTheme, toggleMotion, navigate }: { view: View; theme: Theme; paused: boolean; toggleTheme: () => void; toggleMotion: () => void; navigate: (hash: string) => void }) {
