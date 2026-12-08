@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "title": "Research signals",
+  "developer": "Brajesh Kumar",
+  "github": "brajesh31-dev",
+  "metrics": [
+    {
+      "metricId": "publication-references",
+      "label": "Research papers",
+      "value": 5,
+      "displayValue": "5",
+      "unit": "references",
+      "source": "Developer-supplied publication references",
+      "scope": "Supplied references · IEEE / Elsevier",
+      "measurementPeriod": null,
+      "lastSuccessfulAt": null,
+      "lastAttemptedAt": null,
+      "verificationStatus": "developer-supplied",
+      "status": "developer_supplied",
+      "evidenceUrl": null,
+      "samples": [
+        5
+      ]
+    },
+    {
+      "metricId": "research-modules",
+      "label": "Research modules",
+      "value": 7,
+      "displayValue": "7",
+      "unit": "modules",
+      "source": "Developer-supplied research showcase",
+      "scope": "Original implementation entries",
+      "measurementPeriod": null,
+      "lastSuccessfulAt": null,
+      "lastAttemptedAt": null,
+      "verificationStatus": "developer-supplied",
+      "status": "developer_supplied",
+      "evidenceUrl": null,
+      "samples": [
+        7
+      ]
+    },
+    {
+      "metricId": "sentence-pairs",
+      "label": "Sentence pairs",
+      "value": 1360000,
+      "displayValue": "1.36M",
+      "unit": "sentence pairs",
+      "source": "Developer-supplied research specification",
+      "scope": "English → Hindi · Transformer corpus",
+      "measurementPeriod": null,
+      "lastSuccessfulAt": null,
+      "lastAttemptedAt": null,
+      "verificationStatus": "developer-supplied",
+      "status": "developer_supplied",
+      "evidenceUrl": null,
+      "samples": []
+    },
+    {
+      "metricId": "gpt-parameters",
+      "label": "GPT parameters",
+      "value": 12000000,
+      "displayValue": "12M",
+      "unit": "parameters",
+      "source": "Developer-supplied research specification",
+      "scope": "Custom GPT + BPE tokenizer",
+      "measurementPeriod": null,
+      "lastSuccessfulAt": null,
+      "lastAttemptedAt": null,
+      "verificationStatus": "developer-supplied",
+      "status": "developer_supplied",
+      "evidenceUrl": null,
+      "samples": []
+    }
+  ],
+  "visualStatus": "Supplied research data"
+}
