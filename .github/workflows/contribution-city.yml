@@ -19,12 +19,12 @@ jobs:
 
     steps:
       - name: Check out profile repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           ref: main
 
       - name: Check out Contribution City generator
-        uses: actions/checkout@v7
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           repository: mna11/contribution-city
           ref: 247d6078f79defe8f880346cce6079b61034aa44
@@ -32,7 +32,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Node.js
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: '20'
 
@@ -59,13 +59,4 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- contribution-city.svg
-          if git diff --cached --quiet; then
-            echo 'Contribution City is already current.'
-            exit 0
-          fi
-
-          git commit -m 'chore: update Contribution City'
-          git push origin HEAD:main
+          bash scripts/publish-profile-files.sh contribution-city.svg
