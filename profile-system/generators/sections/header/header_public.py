@@ -111,7 +111,10 @@ def build(config, snapshot, view):
     for key, _, title, panels in config["dashboards"]["dashboards"]:
         items = []
         for panel_id, label, scope, _, _ in panels:
-            entry = view["panels"][panel_id]
+            reported = config["dashboards"].get("researchMetrics", {}) if key == "impact-in-production" else config["dashboards"].get("reportedProjectMetrics", {}) if key == "project-performance" else {}
+            entry = view["panels"].get(panel_id, {"value": None, "samples": []})
+            if entry["value"] is None and panel_id in reported:
+                entry = reported[panel_id]
             source = panel_sources.get(panel_id, "production" if key == "impact-in-production" else "project")
             if panel_id == "traffic-classes":
                 scope = "Dataset only · Normal + 9 attack families"
@@ -119,13 +122,13 @@ def build(config, snapshot, view):
             if panel_id == "traffic-classes" and item["value"] is not None:
                 item["scope"] = scope
                 item["status"] = "dataset_reference"
+            if entry.get("verificationStatus") in {"developer-supplied", "developer-stated-target"}:
+                item["status"] = "developer_supplied" if entry["verificationStatus"] == "developer-supplied" else "target_not_measured"
             item["samples"] = entry["samples"]
             items.append(item)
         status = {"engineering-impact": "Profile metrics" if all(
             item["status"] in {"developer_supplied", "current"} for item in items
-        ) else "Partial data", "impact-in-production": "Measurements unavailable" if all(
-            item["value"] is None for item in items
-        ) else "Production metrics", "project-performance": "Dataset reference" if not any(
+        ) else "Partial data", "impact-in-production": "Supplied research data", "project-performance": "Reported / dataset / target" if not any(
             item["verificationStatus"] == "verified" for item in items
         ) else "Project metrics"}[key]
         result = page(title if key != "engineering-impact" else "Engineering Impact",
@@ -135,7 +138,7 @@ def build(config, snapshot, view):
         if key == "engineering-impact":
             result["packages"] = (snapshot["sources"]["registry"]["data"] or {}).get("packages", [])
             result["events"] = pages["achievements"]["events"]
-        filename = "production-metrics" if key == "impact-in-production" else key
+        filename = "research-signals" if key == "impact-in-production" else key
         pages[filename] = dashboards[key] = result
     return pages, metrics, dashboards
 
