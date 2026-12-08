@@ -78,5 +78,5 @@ jobs:
 
       - name: Publish validated achievement output
         run: |
-          install -D /metrics_renders/metrics/metrics-achievements.svg metrics/metrics-achievements.svg
-          bash scripts/publish-profile-files.sh metrics/metrics-achievements.svg
+          install -D /metrics_renders/metrics/metrics-achievements.svg profile-system/generated/achievement-milestones/metrics/metrics-achievements.svg
+          bash scripts/publish-profile-files.sh profile-system/generated/achievement-milestones/metrics/metrics-achievements.svg
