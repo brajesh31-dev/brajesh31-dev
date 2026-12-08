@@ -10,6 +10,7 @@ import { ElectricMuseum } from "./ElectricMuseum";
 import { ElectricContributions } from "./ElectricContributions";
 import { ElectricKnowledge } from "./ElectricKnowledge";
 import { ElectricAbout } from "./ElectricAbout";
+import { ElectricEngineering } from "./ElectricEngineering";
 import { ElectricExpertise } from "./ElectricExpertise";
 import { SiteHeader } from "./SiteHeader";
 import { resolveHash, type View, type Theme } from "./navigation";
@@ -77,6 +78,7 @@ function App() {
       view==="contributions" ? <ElectricContributions theme={theme} paused={paused} anchor={anchor}/> :
       view==="about" ? <ElectricAbout theme={theme} paused={paused} anchor={anchor}/> :
       view==="expertise" ? <ElectricExpertise theme={theme} paused={paused} anchor={anchor}/> :
+      view==="engineering-practice" ? <ElectricEngineering paused={paused} theme={theme}/> :
       <ElectricKnowledge paused={paused} anchor={anchor}/> }
   </div>;
 }
