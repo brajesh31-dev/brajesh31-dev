@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
-import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, supplementaryPages, aboutSections, type View, type Theme } from "./navigation";
+import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, supplementaryPages, aboutSections, expertiseSections, type View, type Theme } from "./navigation";
 import { projects, technologies, journey } from "./data";
+import technologyInventory from "./technical-expertise.json";
 import badgeInventory from "../../profile-system/data/public/achievement-milestones.json";
 import achievementRecords from "../../profile-system/data/public/achievements.json";
 import { journalArticles, researchModules, publications } from "./knowledge-data";
@@ -13,6 +14,9 @@ const catalog: SearchItem[] = [
   ...supplementaryPages.map(p=>({title:p.title,href:"#"+p.id,keywords:"Brajesh Kumar biography profile personal identity",group:"Supplementary pages"})),
   ...aboutSections.map(([id,title])=>({title,href:"#"+id,keywords:"About Me personal profile",group:"About Me sections"})),
   ...["Explore","Engineer","Create","Evolve"].map((title,i)=>({title:"Mindset: "+title,href:"#ab-principle-"+i,keywords:"engineering philosophy",group:"Engineering mindset"})),
+  ...expertiseSections.map(([id,title])=>({title,href:"#"+id,keywords:"technology skills expertise engineering stack",group:"Technical Expertise sections"})),
+  ...technologyInventory.domains.map(d=>({title:d.title,href:"#te-domain-"+d.id,keywords:"technology domain",group:"Technology domains"})),
+  ...technologyInventory.domains.flatMap(d=>d.groups.flatMap(g=>g.technologies.map(t=>({title:t.name,keywords:d.title+" "+g.title})))).map((t,i)=>({...t,href:"#te-tech-"+i,group:"Technology inventory"})),
   ...homeSections.filter(s => s[0] !== "home").map(([id,title,keywords]) => ({ title, href: "#e-" + id, keywords: id === "skills" ? keywords + " " + technologies.map(t=>t[0]).join(" ") : keywords, group: "Homepage sections" })),
   ...worldSections.map(([id,title]) => ({ title, href: "#" + id, keywords: "developer world", group: "World sections" })),
   ...journeySections.map(([id,title]) => ({ title, href: "#"+id, keywords: "developer journey odyssey", group: "Journey sections" })),
