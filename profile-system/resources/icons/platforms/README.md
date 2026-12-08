@@ -5,3 +5,5 @@
 `about-languages.json` contains the Python, JavaScript, TypeScript, HTML, CSS, Go, and Rust paths from the same pinned package. They retain their original license notice.
 
 The E05 pipeline imports selected monochrome paths from pinned Simple Icons releases. Each version is recorded beside its path in `engineering-logos.json`. The same CC0 distribution notice applies while rights in trademarks remain with their owners. The secret, signing and admission symbols without verified paths are original pictograms.
+
+The local `assets/technical-expertise/logos/openai.svg` is the OpenAI glyph from [Simple Icons 11.15.0](https://github.com/simple-icons/simple-icons/blob/11.15.0/icons/openai.svg), with the original profile's green fill. The accompanying Simple Icons license notice applies; trademark rights remain with their owners.
