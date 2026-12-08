@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, type View, type Theme } from "./navigation";
+import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, supplementaryPages, aboutSections, type View, type Theme } from "./navigation";
 import { projects, technologies, journey } from "./data";
 import badgeInventory from "../../profile-system/data/public/achievement-milestones.json";
 import achievementRecords from "../../profile-system/data/public/achievements.json";
@@ -10,6 +10,9 @@ type SearchItem = { title: string; href: string; keywords: string; group: string
 const base = import.meta.env.BASE_URL;
 const catalog: SearchItem[] = [
   ...mainPages.map(p => ({ title: p.title, href: "#" + p.id, keywords: p.label, group: "Main pages" })),
+  ...supplementaryPages.map(p=>({title:p.title,href:"#"+p.id,keywords:"Brajesh Kumar biography profile personal identity",group:"Supplementary pages"})),
+  ...aboutSections.map(([id,title])=>({title,href:"#"+id,keywords:"About Me personal profile",group:"About Me sections"})),
+  ...["Explore","Engineer","Create","Evolve"].map((title,i)=>({title:"Mindset: "+title,href:"#ab-principle-"+i,keywords:"engineering philosophy",group:"Engineering mindset"})),
   ...homeSections.filter(s => s[0] !== "home").map(([id,title,keywords]) => ({ title, href: "#e-" + id, keywords: id === "skills" ? keywords + " " + technologies.map(t=>t[0]).join(" ") : keywords, group: "Homepage sections" })),
   ...worldSections.map(([id,title]) => ({ title, href: "#" + id, keywords: "developer world", group: "World sections" })),
   ...journeySections.map(([id,title]) => ({ title, href: "#"+id, keywords: "developer journey odyssey", group: "Journey sections" })),
