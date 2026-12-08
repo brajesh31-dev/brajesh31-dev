@@ -11,7 +11,8 @@ export const mainPages = [
   { id: "contributions", label: "Contributions", title: "Contribution Universe" },
   { id: "knowledge", label: "Journal", title: "Knowledge & Engineering Journal" },
 ] as const;
-export const supplementaryPages = [{id:"about",label:"About Me",title:"About Me"},{id:"expertise",label:"Technical Expertise",title:"Technical Expertise"},{id:"engineering-practice",label:"Engineering in Practice",title:"Engineering in Practice"}] as const;
+export const supplementaryPages = [{id:"about",label:"About Me",title:"About Me"},{id:"expertise",label:"Technical Expertise",title:"Technical Expertise"},{id:"engineering-practice",label:"Engineering in Practice",title:"Engineering in Practice"},{id:"open-source",label:"Open-Source Ecosystem",title:"Open-Source Ecosystem"}] as const;
+export const openSourceSections = [["os-top","Open-source exhibition"],["os-packages","Package registry and downloads"],["os-repos","Public repository exhibition"],["os-releases","Software release timeline"],["os-contributions","External open-source contributions"],["os-docs","Open engineering standards"],["os-collaborate","Contributor gateway"],["os-transparency","Open-source data and transparency"],["os-next","Continue exploring open source"]] as const;
 export const expertiseSections = [["te-top","Technology atlas"],["te-catalog","Technology exhibition"],["te-evidence","Technology in practice"],["te-stack","Connected engineering stack"],["te-atlas","AI Atlas"],["te-directory","Technology domain index"],["te-transparency","Technology transparency"],["te-next","Continue exploring expertise"]] as const;
 export type View = typeof mainPages[number]["id"] | typeof supplementaryPages[number]["id"];
 export type Theme = "nebula" | "aurora";
@@ -114,6 +115,7 @@ export function resolveHash(hash: string): { view: View; anchor?: string } {
   if (supplementaryPages.some(page => page.id === id)) return { view: id as View };
   if (aboutSections.some(section => section[0] === id) || /^ab-principle-[0-3]$/.test(id)) return { view: "about", anchor: id };
   if (expertiseSections.some(section => section[0] === id) || /^te-domain-(programming|frontend|backend|data|ai|cloud|tools|emerging)$/.test(id) || /^te-tech-\d{1,3}$/.test(id)) return { view: "expertise", anchor: id };
+  if (openSourceSections.some(section => section[0] === id) || /^os-repo-[a-z0-9_.-]+$/.test(id) || /^os-(package|release)-\d+$/.test(id)) return { view: "open-source", anchor: id };
   if (mainPages.some(page => page.id === id)) return { view: id as View };
   if (homeSections.some(section => "e-" + section[0] === id)) return { view: "home", anchor: id };
   if (worldSections.some(section => section[0] === id)) return { view: "world", anchor: id };
