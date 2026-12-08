@@ -6,14 +6,19 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-generated-writers
+  cancel-in-progress: false
+
 jobs:
   remove-timestamp:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
+          ref: main
           fetch-depth: 0
 
       - name: Remove timestamp line
@@ -22,15 +27,4 @@ jobs:
             sed -i '/^Last updated:/d' README.md
           fi
 
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add README.md
-
-          if git diff --cached --quiet; then
-            echo "No timestamp line found."
-            exit 0
-          fi
-
-          git commit -m "chore: remove README timestamp"
-          git push origin HEAD
+          bash scripts/publish-profile-files.sh README.md
