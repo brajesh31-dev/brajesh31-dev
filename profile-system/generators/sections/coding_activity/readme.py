@@ -108,7 +108,7 @@ def render(clock_alt,weather_alt):
       </a>
     </td>
     <td width="50%" align="center" valign="middle">
-      <img src="{escape(WAKA_STATS)}" alt="Brajesh Kumar WakaTime coding statistics" width="100%" />
+      <a href="{WAKA_PROFILE}">{picture("wakatime-profile","WakaTime coding statistics — public profile and source availability")}</a>
     </td>
   </tr>
 </table>
