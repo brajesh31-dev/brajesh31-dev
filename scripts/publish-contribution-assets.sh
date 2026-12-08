@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 # Update only the requested original assets on existing output branches.
 set -euo pipefail
+export GIT_AUTHOR_NAME='Brajesh Kumar' GIT_COMMITTER_NAME='Brajesh Kumar'
+export GIT_AUTHOR_EMAIL='brajesh31.work@gmail.com' GIT_COMMITTER_EMAIL='brajesh31.work@gmail.com'
 branch=$1
 shift
 case "$branch" in skyline|pacman|output|github-breakout) ;; *) exit 1;; esac
@@ -15,8 +17,8 @@ cleanup() {
 trap cleanup EXIT
 git -C "$root" fetch origin "refs/heads/$branch:refs/remotes/origin/$branch"
 git -C "$root" worktree add --detach "$work" "refs/remotes/origin/$branch"
-git -C "$work" config user.name 'github-actions[bot]'
-git -C "$work" config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+git -C "$work" config user.name 'Brajesh Kumar'
+git -C "$work" config user.email 'brajesh31.work@gmail.com'
 while (( $# )); do
     source=$1
     dest=$2
@@ -34,5 +36,8 @@ while (( $# )); do
     fi
 done
 if [[ $(git -C "$work" rev-parse HEAD) != $(git -C "$work" rev-parse "refs/remotes/origin/$branch") ]]; then
+    while IFS= read -r identity; do
+        [[ "$identity" == 'Brajesh Kumar|brajesh31.work@gmail.com|Brajesh Kumar|brajesh31.work@gmail.com' ]] || exit 1
+    done < <(git -C "$work" log --format='%an|%ae|%cn|%ce' "refs/remotes/origin/$branch"..HEAD)
     git -C "$work" push origin "HEAD:refs/heads/$branch"
 fi
