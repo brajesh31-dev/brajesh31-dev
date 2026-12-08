@@ -22,8 +22,8 @@ class FlagshipTests(unittest.TestCase):
     def test_scope_and_inventory(self):
         self.assertEqual(self.readme.count(G["START"]),1)
         self.assertEqual(self.readme.count(G["END"]),1)
-        self.assertTrue(self.readme.split(G["START"])[0].rstrip().endswith(b"<!-- PROFILE-SYSTEM:ABOUT-E04:END -->"))
-        self.assertTrue(self.readme.split(G["END"])[1].lstrip().startswith(b"<!-- PROFILE-SYSTEM:ENGINEERING-E05:START -->"))
+        self.assertTrue(self.readme.split(G["START"])[0].rstrip().endswith(b"<!-- PROFILE-SYSTEM:ENGINEERING-E05:END -->"))
+        self.assertTrue(self.readme.split(G["END"])[1].lstrip().startswith(b"<!-- PROFILE-SYSTEM:PROJECT-UNIVERSE-E07:START -->"))
         self.assertNotIn("## 🏗️ Flagship Projects",self.readme.decode())
         self.assertEqual(len(self.projects),10)
         self.assertEqual([len(r) for r in G["rows"](self.projects)],[5,5])
