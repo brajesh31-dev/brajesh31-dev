@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
-import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, supplementaryPages, aboutSections, expertiseSections, engineeringSections, type View, type Theme } from "./navigation";
+import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, supplementaryPages, aboutSections, expertiseSections, engineeringSections, openSourceSections, type View, type Theme } from "./navigation";
 import { projects, technologies, journey } from "./data";
+import {repositories as openRepositories,packages as openPackages,releases as openReleases,documentation as openDocumentation,repoAnchor,packageAnchor,releaseAnchor} from "./open-source-data";
 import technologyInventory from "./technical-expertise.json";
 import badgeInventory from "../../profile-system/data/public/achievement-milestones.json";
 import achievementRecords from "../../profile-system/data/public/achievements.json";
@@ -13,6 +14,11 @@ const base = import.meta.env.BASE_URL;
 const catalog: SearchItem[] = [
   ...mainPages.map(p => ({ title: p.title, href: "#" + p.id, keywords: p.label, group: "Main pages" })),
   ...supplementaryPages.map(p=>({title:p.title,href:"#"+p.id,keywords:p.id==="engineering-practice"?"engineering studio design ship secure innovate decision architecture proof of work":p.title,group:"Supplementary pages"})),
+  ...openSourceSections.map(([id,title])=>({title,href:"#"+id,keywords:"open source npm packages repositories release documentation",group:"Open-source sections"})),
+  ...openRepositories.map(r=>({title:r.name,href:"#"+repoAnchor(r.name),keywords:(r.description||"")+" "+(r.language||""),group:"Public repositories"})),
+  ...openPackages.map((p,i)=>({title:p.name,href:"#"+packageAnchor(i),keywords:"npm package install",group:"Published packages"})),
+  ...openReleases.map((r,i)=>({title:r.repository+" "+r.tag,href:"#"+releaseAnchor(i),keywords:r.prerelease?"prerelease":"stable release",group:"Public releases"})),
+  ...openDocumentation.map(([title,keywords,href])=>({title,keywords,href,group:"Open-source documentation"})),
   ...engineeringSections.map(([id,title])=>({title,href:"#"+id,keywords:"engineering studio practice architecture delivery security innovation decisions",group:"Engineering Studio sections"})),
   ...evidence.map(([title,,group,description,href])=>({title:"Engineering evidence: "+title,href,keywords:group+" "+description,group:"Engineering evidence"})),
   ...engineeringDocuments.map(([title,description,file])=>({title,href:engineeringDocs+file,keywords:description,group:"Engineering documents"})),
