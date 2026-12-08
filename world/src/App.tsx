@@ -1,16 +1,13 @@
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { achievements, journey, projects, technologies, type Project } from "./data";
 import { ElectricHome } from "./ElectricHome";
 import { ElectricWorld } from "./ElectricWorld";
+import { SiteHeader } from "./SiteHeader";
+import { mainPages, resolveHash, type View, type Theme } from "./navigation";
 
-type View = "home" | "world" | "journey" | "projects" | "analytics" | "control" | "rpg" | "museum" | "contributions" | "knowledge";
 type PublicRepository = { name: string; url: string; description: string | null; language: string | null; stars: number; forks: number; updatedAt: string };
 type PublicData = { generatedAt: string; profile: { publicRepos: number; followers: number; following: number }; repositories: PublicRepository[]; languages: Record<string, number> };
-const views: [View, string][] = [
-  ["home", "Command deck"], ["world", "Developer world"], ["journey", "Journey"], ["projects", "Projects"],
-  ["analytics", "Analytics"], ["control", "Control center"], ["rpg", "RPG zone"], ["museum", "Museum"],
-  ["contributions", "Contributions"], ["knowledge", "Knowledge"],
-];
+const views: [View, string][] = mainPages.map(p => [p.id,p.title]);
 
 const contributionLinks = [
   ["3D contribution map", "https://github.com/brajesh31-dev/brajesh31-dev/tree/main/profile-system/generated/contribution-universe/3d-map", "Generated visual"],
@@ -24,54 +21,73 @@ const contributionLinks = [
   ["Minesweeper", "https://github.com/brajesh31-dev/brajesh31-dev/tree/main/profile-system/generated/contribution-universe/minesweeper", "Contribution game"],
 ];
 
-function useHashNavigation(): [View, (view: View) => void] {
-  const read = (): View => {
-    const value = window.location.hash.slice(1) as View;
-    return views.some(([id]) => id === value) ? value : "home";
-  };
-  const [view, setView] = useState<View>(read);
-  useEffect(() => {
-    const onHash = () => setView(read());
-    window.addEventListener("hashchange", onHash);
-    return () => window.removeEventListener("hashchange", onHash);
-  }, []);
-  return [view, (next) => { window.location.hash = next; window.scrollTo({ top: 0, behavior: "smooth" }); }];
-}
-
 function App() {
-  const [view, go] = useHashNavigation();
-  const [theme, setTheme] = useState<"nebula" | "aurora">("nebula");
-  const [mobileOpen, setMobileOpen] = useState(false);
-  useEffect(() => {
-    const onKey = (event: KeyboardEvent) => {
-      if (event.key === "?" && event.shiftKey) go("control");
-      if (event.key.toLowerCase() === "h" && !["INPUT", "TEXTAREA"].includes((event.target as HTMLElement).tagName)) go("home");
+  const [hash,setHash]=useState(()=>window.location.hash);
+  const {view,anchor}=resolveHash(hash);
+  const [theme,setTheme]=useState<Theme>("nebula");
+  const [appearance,setAppearance]=useState<"manual"|"system">("manual");
+  const [paused,setPaused]=useState(()=>matchMedia("(prefers-reduced-motion: reduce)").matches);
+  const navigate=useCallback((next:string)=>{
+    const h=next.startsWith("#")?next:"#"+next;
+    if(window.location.hash===h){
+      const target=resolveHash(h).anchor;
+      if(target)document.getElementById(target)?.scrollIntoView({block:"start",behavior:"auto"});
+      else window.scrollTo({top:0,behavior:"auto"});
+    }else window.location.hash=h;
+  },[]);
+  const go=useCallback((next:View)=>navigate("#"+next),[navigate]);
+  const manualTheme=useCallback((next:Theme)=>{setAppearance("manual");setTheme(next);},[]);
+  useEffect(()=>{
+    const changed=()=>setHash(window.location.hash);
+    window.addEventListener("hashchange",changed);
+    return()=>window.removeEventListener("hashchange",changed);
+  },[]);
+  useEffect(()=>{
+    const frame=requestAnimationFrame(()=>{
+      if(anchor)document.getElementById(anchor)?.scrollIntoView({block:"start",behavior:"auto"});
+      else window.scrollTo({top:0,behavior:"auto"});
+    });
+    return()=>cancelAnimationFrame(frame);
+  },[hash,anchor]);
+  useEffect(()=>{
+    if(appearance!=="system")return;
+    const media=matchMedia("(prefers-color-scheme: light)");
+    const update=()=>setTheme(media.matches?"aurora":"nebula");
+    update();media.addEventListener("change",update);
+    return()=>media.removeEventListener("change",update);
+  },[appearance]);
+  useEffect(()=>{
+    const media=matchMedia("(prefers-reduced-motion: reduce)");
+    const update=(event:MediaQueryListEvent)=>{if(event.matches)setPaused(true);};
+    media.addEventListener("change",update);
+    return()=>media.removeEventListener("change",update);
+  },[]);
+  useEffect(()=>{
+    const onKey=(event:KeyboardEvent)=>{
+      if(event.ctrlKey||event.metaKey||event.altKey||event.defaultPrevented||document.querySelector("dialog[open]")||["INPUT","TEXTAREA","SELECT"].includes((event.target as HTMLElement).tagName)||(event.target as HTMLElement).isContentEditable)return;
+      if(event.key==="?"&&event.shiftKey)go("control");
+      if(event.key.toLowerCase()==="h")go("home");
     };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [go]);
-  if (view === "home") return <div className={`app ${theme} electric-shell`}><ElectricHome go={go} theme={theme} setTheme={setTheme} /></div>;
-  if (view === "world") return <div className={`app ${theme} electric-shell`}><ElectricWorld go={go} theme={theme} setTheme={setTheme} /></div>;
-  return <div className={`app ${theme}`}>
-    <header className="topbar">
-      <a className="brand" href="#home" onClick={() => setMobileOpen(false)}><span className="brand-mark">◈</span> BRAJESH<span className="muted">.31</span></a>
-      <button className="menu-button" aria-label="Toggle navigation" aria-expanded={mobileOpen} onClick={() => setMobileOpen(!mobileOpen)}>☰</button>
-      <nav className={mobileOpen ? "nav open" : "nav"} aria-label="Primary navigation">
-        {views.slice(0, 7).map(([id, label]) => <a className={view === id ? "active" : ""} href={`#${id}`} key={id} onClick={() => setMobileOpen(false)}>{label}</a>)}
-      </nav>
-      <div className="top-actions"><button className="icon-button" onClick={() => setTheme(theme === "nebula" ? "aurora" : "nebula")} aria-label="Switch theme">◐</button><a className="outline-button" href="https://github.com/brajesh31-dev" target="_blank" rel="noreferrer">GitHub ↗</a></div>
-    </header>
-    <main>
-      {view === "journey" && <Journey />}
-      {view === "projects" && <Projects />}
-      {view === "analytics" && <Analytics />}
-      {view === "control" && <Control go={go} />}
-      {view === "rpg" && <Rpg go={go} />}
-      {view === "museum" && <Museum />}
-      {view === "contributions" && <Contributions />}
-      {view === "knowledge" && <Knowledge />}
-    </main>
-    <footer><span>© Brajesh Kumar · built for curious builders</span><a href="#home">Back to top ↑</a></footer>
+    window.addEventListener("keydown",onKey);
+    return()=>window.removeEventListener("keydown",onKey);
+  },[go]);
+  return <div className={`app ${theme} electric-shell`}>
+    <SiteHeader view={view} theme={theme} paused={paused} toggleTheme={()=>manualTheme(theme==="nebula"?"aurora":"nebula")} toggleMotion={()=>setPaused(value=>!value)} navigate={navigate}/>
+    {view==="home" ? <ElectricHome go={go} theme={theme} setTheme={manualTheme} paused={paused} setPaused={setPaused} appearance={appearance} setAppearance={setAppearance}/> :
+      view==="world" ? <ElectricWorld go={go} paused={paused}/> :
+      <div className={"legacy-body"+(paused?" e-paused":"")}>
+        <main>
+          {view === "journey" && <Journey />}
+          {view === "projects" && <Projects />}
+          {view === "analytics" && <Analytics />}
+          {view === "control" && <Control go={go} />}
+          {view === "rpg" && <Rpg go={go} />}
+          {view === "museum" && <Museum />}
+          {view === "contributions" && <Contributions />}
+          {view === "knowledge" && <Knowledge />}
+        </main>
+        <footer><span>© Brajesh Kumar · built for curious builders</span><a href="#home">Home ↗</a><button className="outline-button" onClick={()=>window.scrollTo({top:0,behavior:paused?"auto":"smooth"})}>Back to top ↑</button></footer>
+      </div>}
   </div>;
 }
 
