@@ -340,6 +340,54 @@ try {
     assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"Project exhibition horizontal overflow");
     await page.screenshot({path:resolve(output,name+"-electric-projects.png")});
     report.checks.push({name,electricProjects:{projects:10,artwork:20,filters:true,search:true,caseStudy:true,deepLink:true}});
+    // Page 06: the local interpreter, six workspace modules, artwork and canonical navigation.
+    await page.goto(base+"/brajesh31-dev/#control",{waitUntil:"domcontentloaded"});
+    const control=page.locator(".electric-control");
+    await control.waitFor({state:"visible"});
+    const workspace=control.locator(".bos-window");
+    const cli=workspace.getByRole("textbox",{name:"Developer terminal command"});
+    await cli.fill("help"); await cli.press("Enter");
+    assert((await workspace.locator(".bos-output").innerText()).includes("whoami"));
+    await cli.fill("whoami"); await cli.press("Enter");
+    assert((await workspace.locator(".bos-output").innerText()).includes("brajesh31-dev"));
+    await cli.press("ArrowUp"); assert.equal(await cli.inputValue(),"whoami");
+    await cli.press("ArrowDown"); assert.equal(await cli.inputValue(),"");
+    await cli.fill("ls"); await cli.press("Enter");
+    assert((await workspace.locator(".bos-output").innerText()).includes("creative-lab/"));
+    await cli.fill("unsupported command"); await cli.press("Enter");
+    assert((await workspace.locator(".bos-output").innerText()).includes("Unknown command"));
+    await cli.fill("clear"); await cli.press("Enter");
+    assert.equal((await workspace.locator(".bos-output").innerText()).trim(),"");
+    const dock=workspace.locator(".bos-dock");
+    assert.equal(await dock.locator("button").count(),6);
+    await dock.getByRole("button",{name:"Open Explorer",exact:true}).click();
+    await workspace.locator(".bos-inline-folders").getByRole("button",{name:"ai-systems/",exact:true}).click();
+    assert.equal(await workspace.locator(".bos-pane h3").innerText(),"Models & agents");
+    assert.equal(await workspace.getByRole("link",{name:"Explore AI research",exact:false}).getAttribute("href"),"#e-research");
+    await dock.getByRole("button",{name:"Open workspace.py",exact:true}).click();
+    assert((await workspace.locator(".bos-code").innerText()).includes("class Developer:"));
+    await dock.getByRole("button",{name:"Open Architecture",exact:true}).click();
+    await workspace.getByRole("img",{name:"Conceptual engineering domains connected to developer"}).waitFor();
+    await dock.getByRole("button",{name:"Open Delivery",exact:true}).click();
+    assert.equal(await workspace.locator(".bos-work-card").count(),5);
+    await dock.getByRole("button",{name:"Open System",exact:true}).click();
+    assert((await workspace.locator(".bos-code").innerText()).includes("REMOTE EXEC  Disabled"));
+    const gallery=control.locator("#bos-architecture");
+    for(const label of ["Command center","Boot sequence","File explorer"]){
+      await gallery.getByRole("button",{name:label,exact:true}).click();
+      await gallery.locator("img").scrollIntoViewIfNeeded();
+      await gallery.locator("img").evaluate(img=>img.decode());
+    }
+    await page.waitForFunction(()=>document.querySelector(".bos-signals strong")?.textContent!=="—");
+    assert.equal(await control.locator(".bos-reference button").count(),13);
+    await control.locator(".bos-reference").getByRole("button",{name:/\$ projects/}).click();
+    await workspace.getByRole("link",{name:/View all flagship projects/}).waitFor();
+    await page.goto(base+"/brajesh31-dev/#bos-files",{waitUntil:"domcontentloaded"});
+    await page.locator('.site-nav a[href="#control"][aria-current="page"]').waitFor({state:"attached"});
+    await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
+    assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"BrajeshOS horizontal overflow");
+    await page.screenshot({path:resolve(output,name+"-electric-control.png")});
+    report.checks.push({name,electricControl:{modules:6,commands:13,history:true,unknownCommand:true,clear:true,explorer:true,originalGallery:3,publicSnapshot:true,sectionDeepLink:true}});
     // Supplementary pages use the same main route catalog, not extra navbar entries.
     for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
       const response=await page.goto(base+"/brajesh31-dev/"+path,{waitUntil:"domcontentloaded"});
