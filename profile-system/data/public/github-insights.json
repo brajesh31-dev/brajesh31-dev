@@ -1,7 +1,7 @@
 {
   "version": 1,
   "username": "brajesh31-dev",
-  "inventoryAt": "2026-12-08T17:35:08+00:00",
+  "inventoryAt": "2026-12-08T17:52:38+00:00",
   "inventoryCached": false,
   "repositories": [
     {
@@ -13,7 +13,7 @@
       "homepage": null,
       "createdAt": "2026-11-25T02:17:28+00:00",
       "updatedAt": "2026-12-06T16:44:05+00:00",
-      "pushedAt": "2026-12-08T17:34:22+00:00",
+      "pushedAt": "2026-12-08T17:51:53+00:00",
       "language": "Python",
       "languages": {
         "CSS": 5666,
@@ -23,7 +23,7 @@
         "Shell": 9875,
         "TypeScript": 125112
       },
-      "languageCheckedAt": "2026-12-08T17:35:08+00:00",
+      "languageCheckedAt": "2026-12-08T17:52:38+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [],
@@ -555,18 +555,70 @@
       "disabled": false,
       "visibility": "public",
       "defaultBranch": "main"
+    },
+    {
+      "id": 1488818486,
+      "name": "oralvision-ai",
+      "fullName": "brajesh31-dev/oralvision-ai",
+      "url": "https://github.com/brajesh31-dev/oralvision-ai",
+      "description": "",
+      "homepage": "https://brajesh31-dev.github.io/oralvision-ai/",
+      "createdAt": "2026-12-08T17:41:23+00:00",
+      "updatedAt": "2026-12-08T17:47:38+00:00",
+      "pushedAt": "2026-12-08T17:52:26+00:00",
+      "language": "Python",
+      "languages": {
+        "CSS": 11993,
+        "Dockerfile": 5117,
+        "HCL": 10983,
+        "HTML": 330388,
+        "JavaScript": 4531,
+        "Python": 896739,
+        "Shell": 3444,
+        "TypeScript": 512717
+      },
+      "languageCheckedAt": "2026-12-08T17:52:38+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "artificial-intelligence",
+        "computer-vision",
+        "deep-learning",
+        "docker",
+        "efficientnet",
+        "explainable-ai",
+        "fastapi",
+        "grad-cam",
+        "healthcare-ai",
+        "machine-learning",
+        "medical-image-analysis",
+        "medical-imaging",
+        "opencv",
+        "oral-cancer",
+        "postgresql",
+        "python",
+        "pytorch",
+        "react",
+        "research",
+        "typescript"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
     }
   ],
   "header": {
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-08T17:34:35+00:00",
-      "lastSuccessfulAt": "2026-12-08T17:34:35+00:00",
+      "lastAttemptedAt": "2026-12-08T17:52:27+00:00",
+      "lastSuccessfulAt": "2026-12-08T17:52:27+00:00",
       "errorCategory": null,
       "data": {
         "followers": 4,
-        "repositories": 14,
+        "repositories": 15,
         "stars": 0,
         "createdAt": "2025-01-27",
         "recent": [
@@ -596,6 +648,15 @@
           }
         ],
         "latestCreated": [
+          {
+            "id": 1488818486,
+            "name": "oralvision-ai",
+            "url": "https://github.com/brajesh31-dev/oralvision-ai",
+            "description": "",
+            "language": "Python",
+            "createdAt": "2026-12-08T17:41:23+00:00",
+            "stars": 0
+          },
           {
             "id": 1488800024,
             "name": "taskforge-ai",
@@ -676,15 +737,6 @@
             "language": "Python",
             "createdAt": "2026-12-04T19:47:40+00:00",
             "stars": 0
-          },
-          {
-            "id": 1483906437,
-            "name": "Portfolio-Genesis",
-            "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
-            "description": "BrajeshFolio developer portfolio and selected projects by Brajesh Kumar",
-            "language": "HTML",
-            "createdAt": "2026-12-04T19:06:59+00:00",
-            "stars": 0
           }
         ],
         "releaseRepositories": [
@@ -701,6 +753,7 @@
           "Taskora",
           "VerityCore",
           "brajesh31-dev",
+          "oralvision-ai",
           "taskforge-ai"
         ],
         "languages": [
@@ -710,7 +763,7 @@
           },
           {
             "name": "Python",
-            "repositories": 5
+            "repositories": 6
           },
           {
             "name": "HTML",
@@ -731,8 +784,8 @@
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-08T17:34:35+00:00",
-      "lastSuccessfulAt": "2026-12-08T17:34:35+00:00",
+      "lastAttemptedAt": "2026-12-08T17:52:27+00:00",
+      "lastSuccessfulAt": "2026-12-08T17:52:27+00:00",
       "errorCategory": null,
       "data": {
         "total": 0,
@@ -743,11 +796,11 @@
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "current",
-      "lastAttemptedAt": "2026-12-08T17:34:35+00:00",
-      "lastSuccessfulAt": "2026-12-08T17:34:35+00:00",
+      "lastAttemptedAt": "2026-12-08T17:52:27+00:00",
+      "lastSuccessfulAt": "2026-12-08T17:52:27+00:00",
       "errorCategory": null,
       "data": {
-        "total": 4874,
+        "total": 4974,
         "from": "2025-12-09",
         "to": "2026-12-08",
         "activeDays": 14,
@@ -1062,7 +1115,7 @@
           0,
           0,
           17,
-          4857
+          4957
         ]
       }
     },
@@ -1093,8 +1146,8 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-08T17:34:35+00:00",
-      "lastSuccessfulAt": "2026-12-08T17:34:35+00:00",
+      "lastAttemptedAt": "2026-12-08T17:52:27+00:00",
+      "lastSuccessfulAt": "2026-12-08T17:52:27+00:00",
       "errorCategory": null,
       "data": {
         "packages": [
@@ -1108,8 +1161,8 @@
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-08T17:34:35+00:00",
-      "lastSuccessfulAt": "2026-12-08T17:34:35+00:00",
+      "lastAttemptedAt": "2026-12-08T17:52:27+00:00",
+      "lastSuccessfulAt": "2026-12-08T17:52:27+00:00",
       "errorCategory": null,
       "data": {
         "from": "2026-09-09",
@@ -1221,10 +1274,18 @@
     "releases": {
       "source": "GitHub public releases",
       "status": "current",
-      "lastAttemptedAt": "2026-12-08T17:34:37+00:00",
-      "lastSuccessfulAt": "2026-12-08T17:34:37+00:00",
+      "lastAttemptedAt": "2026-12-08T17:52:29+00:00",
+      "lastSuccessfulAt": "2026-12-08T17:52:29+00:00",
       "errorCategory": null,
       "data": [
+        {
+          "repository": "oralvision-ai",
+          "tag": "v1.0.0-rc.1",
+          "name": "OralVision AI v1.0.0-rc.1 | Research Preview",
+          "url": "https://github.com/brajesh31-dev/oralvision-ai/releases/tag/v1.0.0-rc.1",
+          "publishedAt": "2026-12-08T17:51:23Z",
+          "prerelease": true
+        },
         {
           "repository": "taskforge-ai",
           "tag": "v1.0.0rc1",
@@ -1286,46 +1347,46 @@
     "workflows": {
       "source": "GitHub public workflow results",
       "status": "current",
-      "lastAttemptedAt": "2026-12-08T17:34:37+00:00",
-      "lastSuccessfulAt": "2026-12-08T17:34:37+00:00",
+      "lastAttemptedAt": "2026-12-08T17:52:29+00:00",
+      "lastSuccessfulAt": "2026-12-08T17:52:29+00:00",
       "errorCategory": null,
       "data": [
         {
-          "name": "Deploy Developer Universe",
-          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48119682540",
-          "conclusion": "success",
-          "updatedAt": "2026-12-08T17:34:03Z"
-        },
-        {
-          "name": "Update profile header",
-          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48119527694",
-          "conclusion": "success",
-          "updatedAt": "2026-12-08T17:33:18Z"
-        },
-        {
           "name": "Audit repository structure",
-          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48119527879",
-          "conclusion": "failure",
-          "updatedAt": "2026-12-08T17:33:53Z"
-        },
-        {
-          "name": "Deploy Developer Universe",
-          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48119476881",
-          "conclusion": "skipped",
-          "updatedAt": "2026-12-08T17:32:35Z"
-        },
-        {
-          "name": "Audit repository structure",
-          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48119383621",
+          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48123140298",
           "conclusion": "cancelled",
-          "updatedAt": "2026-12-08T17:33:00Z"
+          "updatedAt": "2026-12-08T17:51:15Z"
+        },
+        {
+          "name": "Deploy Developer Universe",
+          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48123140394",
+          "conclusion": "success",
+          "updatedAt": "2026-12-08T17:51:28Z"
+        },
+        {
+          "name": "Audit repository structure",
+          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48123086406",
+          "conclusion": "cancelled",
+          "updatedAt": "2026-12-08T17:51:05Z"
+        },
+        {
+          "name": "Deploy Developer Universe",
+          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48123086641",
+          "conclusion": "cancelled",
+          "updatedAt": "2026-12-08T17:50:50Z"
+        },
+        {
+          "name": "Deploy Developer Universe",
+          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48123074095",
+          "conclusion": "cancelled",
+          "updatedAt": "2026-12-08T17:50:41Z"
         }
       ]
     }
   },
   "clock": {
     "status": "current",
-    "lastSuccessfulAt": "2026-12-08T17:35:09+00:00",
+    "lastSuccessfulAt": "2026-12-08T17:52:39+00:00",
     "data": {
       "from": "2025-12-08",
       "to": "2026-12-07",
@@ -1356,18 +1417,18 @@
         290,
         201
       ],
-      "repositories": 14
+      "repositories": 15
     }
   },
   "supplemental": {
     "daily": {
       "source": "GitHub GraphQL contribution detail",
       "status": "current",
-      "lastAttemptedAt": "2026-12-08T17:35:16+00:00",
-      "lastSuccessfulAt": "2026-12-08T17:35:16+00:00",
+      "lastAttemptedAt": "2026-12-08T17:52:47+00:00",
+      "lastSuccessfulAt": "2026-12-08T17:52:47+00:00",
       "errorCategory": null,
       "data": {
-        "total": 4874,
+        "total": 4974,
         "from": "2025-12-09",
         "to": "2026-12-08",
         "activeDays": 14,
@@ -1682,7 +1743,7 @@
           0,
           0,
           17,
-          4857
+          4957
         ],
         "daily": [
           {
@@ -3143,23 +3204,23 @@
           },
           {
             "date": "2026-12-08",
-            "count": 2774
+            "count": 2874
           }
         ],
         "categories": {
-          "Commits": 4860,
+          "Commits": 4959,
           "Pull requests": 0,
           "Issues": 0,
           "Reviews": 0,
-          "Repositories": 14
+          "Repositories": 15
         }
       }
     },
     "external": {
       "source": "GitHub public issue/PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-08T17:35:16+00:00",
-      "lastSuccessfulAt": "2026-12-08T17:35:16+00:00",
+      "lastAttemptedAt": "2026-12-08T17:52:47+00:00",
+      "lastSuccessfulAt": "2026-12-08T17:52:47+00:00",
       "errorCategory": null,
       "data": {
         "counts": {
@@ -3178,15 +3239,15 @@
     "health": {
       "source": "GitHub default-branch tree checks",
       "status": "current",
-      "lastAttemptedAt": "2026-12-08T17:35:16+00:00",
-      "lastSuccessfulAt": "2026-12-08T17:35:16+00:00",
+      "lastAttemptedAt": "2026-12-08T17:52:47+00:00",
+      "lastSuccessfulAt": "2026-12-08T17:52:47+00:00",
       "errorCategory": null,
       "data": [
         {
           "id": 1471106616,
           "name": "brajesh31-dev",
           "signature": [
-            "2026-12-08T17:34:22+00:00",
+            "2026-12-08T17:51:53+00:00",
             "main",
             "brajesh31-dev/brajesh31-dev"
           ],
@@ -3405,14 +3466,30 @@
             true,
             true
           ]
+        },
+        {
+          "id": 1488818486,
+          "name": "oralvision-ai",
+          "signature": [
+            "2026-12-08T17:52:26+00:00",
+            "main",
+            "brajesh31-dev/oralvision-ai"
+          ],
+          "checks": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
         }
       ]
     },
     "awesome": {
       "source": "Existing Awesome GitHub Stats provider",
       "status": "current",
-      "lastAttemptedAt": "2026-12-08T17:35:16+00:00",
-      "lastSuccessfulAt": "2026-12-08T17:35:16+00:00",
+      "lastAttemptedAt": "2026-12-08T17:52:47+00:00",
+      "lastSuccessfulAt": "2026-12-08T17:52:47+00:00",
       "errorCategory": null,
       "data": false
     }
