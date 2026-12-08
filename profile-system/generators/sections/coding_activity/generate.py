@@ -52,7 +52,7 @@ def docs(data,config):
         "- The REST author filter and the returned GitHub author account must match the profile. The clock buckets the commit’s committer timestamp in Asia/Kolkata and deduplicates commit SHAs across the selected repositories.",
         f'- The reporting window contains the preceding {config["commitDays"]} complete local days. Last successful collection: {clock.get("lastSuccessfulAt","unavailable")}. State: {clock["status"]}.',
         "- Active hours count occupied hourly buckets. Equal peak counts highlight the earliest local hour.",
-        "- The daily Productive Time card retains its own provider, time-bucketing rules and repository scope.",
+        "- The former daily Productive Time integration is retained in Git history; current hourly graphics use the shared E08 activity data.",
         "", "## Commit Weather","",commit_weather.description(weather),"",
         f'- Source: {WEEKLY_SOURCE}. Last successful calendar collection: {weather.get("lastSuccessfulAt","unavailable")}. State: {weather["status"]}.',
         "- Weeks use GitHub’s contribution date labels, Monday through Sunday. A week ending on or after the snapshot’s UTC date is excluded because its final day may still be incomplete.",
