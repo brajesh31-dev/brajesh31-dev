@@ -4,12 +4,16 @@ on:
   schedule:
     - cron: '15 2-23/6 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/contribution-city.yml'
 
 permissions:
   contents: write
 
 concurrency:
-  group: profile-generated-writers
+  group: profile-writer-contribution-city
   cancel-in-progress: false
 
 jobs:
