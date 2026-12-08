@@ -1036,9 +1036,34 @@ Cross-platform applications, visual design, interactive experiences and embedded
 
 <p align="center"><a href="https://play.tetris.com/play-now"><img src="./assets/developer-playground/tetris-arcade.svg" width="100%" alt="Developer Arcade — animated Tetris demonstration; open the playable game" /></a></p>
 
+<!-- PROFILE-SYSTEM:QUOTE-LOUNGE-E17.1:START -->
+
+<p align="center"><img src="./assets/developer-playground/quote-lounge-header.svg" width="100%" alt="The Developer Quote Lounge" /></p>
+
 <p align="center"><img src="./assets/developer-playground/midnight-studio.svg" width="100%" alt="Midnight Coding Studio — animated rainfall, coding monitors and coffee" /></p>
 
-<p align="center"><img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=tokyonight" width="100%" alt="Random developer quote" /></p>
+<table width="100%">
+  <tr>
+    <td width="65%" align="center" valign="middle">
+      <strong>❝ DAILY DEVELOPER QUOTE</strong>
+      <br/><br/>
+      <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=tokyonight" width="100%" alt="Random developer quote" />
+      <br/><br/>
+      <sub>Read. Reflect. Return to the code.</sub>
+    </td>
+    <td width="35%" align="center" valign="middle">
+      <strong>DEVELOPER IN MOTION</strong>
+      <br/><br/>
+      <img src="https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif" width="100%" alt="Original animated developer GIF" />
+      <br/><br/>
+      <sub>Late-night build mode</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><img src="./assets/developer-playground/quote-lounge-footer.svg" width="100%" alt="Developer lounge — always learning; code, coffee, creativity" /></p>
+
+<!-- PROFILE-SYSTEM:QUOTE-LOUNGE-E17.1:END -->
 
 <!-- PROFILE-SYSTEM:DEVELOPER-PLAYGROUND-E17:END -->
 
