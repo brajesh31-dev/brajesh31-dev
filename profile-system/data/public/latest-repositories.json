@@ -2,9 +2,18 @@
   "schemaVersion": 1,
   "developer": "Brajesh Kumar",
   "github": "brajesh31-dev",
-  "lastSuccessfulAt": "2026-12-08T17:34:35+00:00",
+  "lastSuccessfulAt": "2026-12-08T17:52:27+00:00",
   "selection": "Public owned non-forks, newest created first",
   "repositories": [
+    {
+      "id": 1488818486,
+      "name": "oralvision-ai",
+      "url": "https://github.com/brajesh31-dev/oralvision-ai",
+      "description": "",
+      "language": "Python",
+      "createdAt": "2026-12-08T17:41:23+00:00",
+      "stars": 0
+    },
     {
       "id": 1488800024,
       "name": "taskforge-ai",
@@ -84,15 +93,6 @@
       "description": "Mobile-first responsive web design study in HTML, CSS and SCSS",
       "language": "Python",
       "createdAt": "2026-12-04T19:47:40+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1483906437,
-      "name": "Portfolio-Genesis",
-      "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
-      "description": "BrajeshFolio developer portfolio and selected projects by Brajesh Kumar",
-      "language": "HTML",
-      "createdAt": "2026-12-04T19:06:59+00:00",
       "stars": 0
     }
   ]
