@@ -52,6 +52,13 @@ export const projectSections = [
   ["ep-spotlight", "Architecture spotlight"], ["ep-directory", "Project directory"],
   ["ep-open-source", "Open-source engineering"], ["ep-next", "Continue exploring projects"],
 ] as const;
+export const controlSections = [
+  ["bos-top","BrajeshOS overview"], ["bos-workspace","Developer terminal and workspace"],
+  ["bos-architecture","Engineering command center"], ["bos-public","Public engineering signals"],
+  ["bos-commands","Command reference"], ["bos-files","Engineering file system"],
+  ["bos-system","System information"], ["bos-play","Developer playground"],
+  ["bos-nextpage","Workspace applications"],
+] as const;
 export function resolveHash(hash: string): { view: View; anchor?: string } {
   const id = hash.replace(/^#/, "");
   if (mainPages.some(page => page.id === id)) return { view: id as View };
@@ -59,5 +66,6 @@ export function resolveHash(hash: string): { view: View; anchor?: string } {
   if (worldSections.some(section => section[0] === id)) return { view: "world", anchor: id };
   if (journeySections.some(section => section[0] === id) || /^ej-chapter-[0-9]$/.test(id)) return { view: "journey", anchor: id };
   if (projectSections.some(section => section[0] === id)) return { view: "projects", anchor: id };
+  if (controlSections.some(section => section[0] === id)) return { view: "control", anchor: id };
   return { view: "home" };
 }
