@@ -62,7 +62,7 @@ class HeaderTests(unittest.TestCase):
             self.assertNotIn(text, self.block)
 
     def test_manifest_svg_accessibility_and_theming(self):
-        expected = 66 + 2 * len(self.snapshot["sources"]["github"]["data"]["recent"])
+        expected = 60 + 2 * len(self.snapshot["sources"]["github"]["data"]["recent"])
         self.assertEqual(len(self.assets), expected)
         self.assertEqual(len({asset["id"] for asset in self.assets}), expected)
         themes = {}
@@ -102,9 +102,7 @@ class HeaderTests(unittest.TestCase):
                 groups = [child for child in root if child.get("id", "").startswith("panel-")]
                 self.assertEqual(len(groups), 4)
                 self.assertEqual({group.get("transform").split()[-1] for group in groups}, {"66)"})
-                compact = validate_svg(path.with_name("dashboard-compact.svg"))
-                self.assertEqual(compact.get("viewBox"), root.get("viewBox"))
-                self.assertEqual([g.get("transform") for g in compact if g.get("id", "").startswith("panel-")], [g.get("transform") for g in groups])
+                self.assertNotIn("dashboard-compact.svg", self.block)
                 for group, metric in zip(groups, pages[page]["metrics"], strict=True):
                     text_nodes = group.findall(SVG + "text")
                     values = [element.text for element in text_nodes]
