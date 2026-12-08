@@ -49,7 +49,7 @@ jobs:
         run: |
           set -euo pipefail
           source="profile-summary-card-output/github_dark/4-productive-time.svg"
-          target="assets/productive-time.svg"
+          target="profile-system/generated/coding-activity/productive-time/productive-time.svg"
 
           test -s "$source"
           if grep -Eqi 'ERROR!!!|temporarily rate limited|rate limit' "$source"; then
