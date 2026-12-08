@@ -5,12 +5,16 @@ on:
   schedule:
     - cron: '0 */6 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/snake.yml'
 
 permissions:
   contents: write
 
 concurrency:
-  group: profile-generated-writers
+  group: profile-writer-snake
   cancel-in-progress: false
 
 jobs:
