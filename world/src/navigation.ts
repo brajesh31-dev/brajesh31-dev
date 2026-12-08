@@ -11,7 +11,7 @@ export const mainPages = [
   { id: "contributions", label: "Contributions", title: "Contribution Universe" },
   { id: "knowledge", label: "Journal", title: "Knowledge & Engineering Journal" },
 ] as const;
-export const supplementaryPages = [{id:"about",label:"About Me",title:"About Me"},{id:"expertise",label:"Technical Expertise",title:"Technical Expertise"}] as const;
+export const supplementaryPages = [{id:"about",label:"About Me",title:"About Me"},{id:"expertise",label:"Technical Expertise",title:"Technical Expertise"},{id:"engineering-practice",label:"Engineering in Practice",title:"Engineering in Practice"}] as const;
 export const expertiseSections = [["te-top","Technology atlas"],["te-catalog","Technology exhibition"],["te-evidence","Technology in practice"],["te-stack","Connected engineering stack"],["te-atlas","AI Atlas"],["te-directory","Technology domain index"],["te-transparency","Technology transparency"],["te-next","Continue exploring expertise"]] as const;
 export type View = typeof mainPages[number]["id"] | typeof supplementaryPages[number]["id"];
 export type Theme = "nebula" | "aurora";
@@ -103,6 +103,12 @@ export const aboutSections = [
   ["ab-mindset","Engineering mindset"],["ab-education","Education and learning"],["ab-beliefs","Engineering philosophy"],
   ["ab-journey","Beyond the biography"],["ab-presence","Digital presence"],["ab-next","Explore my work"],["ab-connect","Personal collaboration"],
 ] as const;
+export const engineeringSections = [
+  ["epr-top","Engineering Studio entrance"],["epr-design","How I Design"],["epr-delivery","How I Ship"],
+  ["epr-security","How I Secure"],["epr-innovation","How I Innovate"],["epr-decisions","How I Make Decisions"],
+  ["epr-evidence","Public engineering evidence"],["epr-documentation","Engineering documentation"],
+  ["epr-projects","Applied engineering"],["epr-next","Continue exploring engineering"],
+] as const;
 export function resolveHash(hash: string): { view: View; anchor?: string } {
   const id = hash.replace(/^#/, "");
   if (supplementaryPages.some(page => page.id === id)) return { view: id as View };
@@ -119,5 +125,6 @@ export function resolveHash(hash: string): { view: View; anchor?: string } {
   if (museumSections.some(section => section[0] === id) || /^am-(badge|event)-[0-9]+$/.test(id)) return { view: "museum", anchor: id };
   if (contributionSections.some(section => section[0] === id) || contributionExhibits.some(exhibit => "cu-exhibit-"+exhibit[0] === id)) return { view: "contributions", anchor: id };
   if (knowledgeSections.some(section => section[0] === id) || /^kj-module-[0-6]$/.test(id) || /^kj-volume-[0-4]$/.test(id)) return { view: "knowledge", anchor: id };
+  if (engineeringSections.some(section => section[0] === id)) return { view: "engineering-practice", anchor: id };
   return { view: "home" };
 }
