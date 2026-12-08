@@ -50,7 +50,7 @@ jobs:
         shell: bash
         run: |
           cat > .metrics-action/Dockerfile <<'EOF'
-          FROM ghcr.io/lowlighter/metrics:v3.35-beta
+          FROM ghcr.io/lowlighter/metrics:v3.35-beta@sha256:0a24a23b769873639e7d7d3bebce0aade41ded920f8bfd74650328f4c4967b48
           COPY source/plugins/achievements/queries/achievements.graphql /metrics/source/plugins/achievements/queries/achievements.graphql
           COPY source/plugins/achievements/list/users.mjs /metrics/source/plugins/achievements/list/users.mjs
           EOF
