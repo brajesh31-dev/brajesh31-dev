@@ -11,29 +11,29 @@
 - Existing technology categories and icons.
 - Medium automation markers, quote, Kyubey, Git Animals, Tetris, koi, 3D contribution map, snake, skyline, Pacman, Space Shooter, Breakout, Minesweeper, visitor counter, social cards, closing image, footer, and animated banner.
 
-## New concepts implemented
+## Concepts implemented (current replacement paths)
 
 1. Developer DNA: `assets/developer-dna.svg`
-2. Pixel World: `assets/pixel-world.svg`
-3. Developer Terminal: `assets/developer-terminal.svg`
+2. Pixel World: `assets/developer-world/metropolis.svg`
+3. Developer Terminal: `assets/developer-playground/command-center.svg`
 4. Achievement Museum: curated wrapper around the existing achievement gallery
 5. Developer Impact Dashboard: `assets/impact-dashboard.svg` plus existing live GitHub cards
-6. Developer Journey Map: `assets/developer-journey-map.svg`
-7. RPG Developer Character: `assets/rpg-developer-character.svg`
+6. Developer Journey Map: `assets/developer-odyssey/engineering-expedition.svg`
+7. RPG Developer Character: `assets/developer-playground/rpg-workshop.svg`
 8. GitHub Network Graph: `assets/github-network.svg`
 9. Developer Activity Timeline: `assets/developer-activity-timeline.svg`
 10. Activity Radar: `assets/activity-radar.svg`
 11. Commit Clock: `assets/commit-clock.svg`
 12. Programming Language Timeline: `assets/language-timeline.svg`
-13. Coding Mountain: `assets/coding-mountain.svg`
-14. Developer Space Station: `assets/developer-space-station.svg`
+13. Coding Mountain: `assets/developer-odyssey/coding-mountain.svg`
+14. Developer Space Station: `assets/developer-world/space-station.svg`
 15. Commit Weather: `assets/commit-weather.svg`
 
 The new visuals explicitly label qualitative or decorative modules so they are not mistaken for fabricated measurements. Live counts remain delegated to the existing GitHub/WakaTime integrations.
 
 ## Workflow review
 
-Existing workflows were reused and two focused workflows were added:
+Historical redesign workflow inventory, updated for E23 (see architecture for current ownership):
 
 - `3d-profile.yml`
 - `blog-post-workflow.yml`
@@ -47,7 +47,6 @@ Existing workflows were reused and two focused workflows were added:
 - `snake.yml`
 - `space-shooter.yml`
 - `update-productive-time.yml`
-- `update-readme.yml`
 - `deploy-developer-universe.yml` — npm/Vite GitHub Pages deployment.
 - `update-developer-universe.yml` — public GitHub profile/repository/language data refresh with fallback preservation.
 
