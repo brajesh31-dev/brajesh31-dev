@@ -7,6 +7,8 @@ on:
     paths:
       - '.github/workflows/audit-repository-structure.yml'
       - 'profile-system/validation/checks/audit_asset_paths.py'
+      - 'profile-system/config/output-ownership.json'
+      - 'scripts/publish-profile-files.sh'
 
 permissions:
   contents: read
@@ -26,5 +28,5 @@ jobs:
           ref: main
           fetch-depth: 0
           persist-credentials: false
-      - name: Inventory tracked assets and dependencies
+      - name: Verify canonical outputs and absence of retired files
         run: python3 -B profile-system/validation/checks/audit_asset_paths.py
