@@ -39,11 +39,13 @@ class HeaderTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 replace_header(bad, "foo")
         self.assertNotIn("interactive Developer Universe", self.block)
-        self.assertIn(b"interactive Developer Universe", self.readme.split(END)[1])
+        self.assertIn(b"assets/developer-world/universe-button.svg", self.readme.split(END)[1])
+        self.assertNotIn(b"Developer Universe navigation", self.readme)
+        self.assertNotIn(b"### What I Build", self.readme)
 
     def test_inventory_links_and_escaped_metadata(self):
         self.assertEqual(self.block.count("/button.svg\" width="), 9)
-        self.assertEqual(self.block.count("/card.svg\" width="), 13)
+        self.assertEqual(self.block.count("/card.svg\" width="), 9)
         self.assertEqual(self.block.count("/dashboard.svg\" width="), 3)
         self.assertEqual(self.block.count("/divider.svg\" width="), 4)
         self.assertEqual(self.block.count('alt="Think'), 1)
