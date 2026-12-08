@@ -668,6 +668,62 @@ try {
       await page.screenshot({path:resolve(output,name+"-electric-about.png")});
       report.checks.push({name,electricAbout:{originalPortrait:true,principles:4,socialPlatforms:9,sharedHeader:true,contextualEntry:true,sectionDeepLink:true}});
     }
+    // Page 13: exact README logo inventory, filters, project evidence, and persistent navigation.
+    {
+      const inventory=JSON.parse(await readFile(resolve(root,"world/src/technical-expertise.json"),"utf8"));
+      const entries=inventory.domains.flatMap(d=>d.groups.flatMap(g=>g.technologies));
+      assert.equal(entries.length,247);
+      assert.equal(inventory.domains.length,8);
+      assert.equal(inventory.domains.reduce((s,d)=>s+d.groups.length,0),26);
+      const original=readme.split("<!-- PROFILE-SYSTEM:TECHNICAL-EXPERTISE-E13:START -->")[1].split("<!-- PROFILE-SYSTEM:TECHNICAL-EXPERTISE-E13:END -->")[0];
+      const originalLogos=[...original.split("\n").filter(l=>!l.startsWith("###")&&!l.includes("getaiatlas.com/api/badge/")).join("\n").matchAll(/<img[^>]+src="([^"]+)"[^>]+alt="([^"]+)"/g)].map(m=>({name:m[2].replace(/ (icon|logo)$/,""),logo:m[1].replaceAll("&amp;","&")}));
+      assert.deepEqual(entries,originalLogos,"Technology inventory must preserve original README logos");
+      await page.goto(base+"/brajesh31-dev/#home",{waitUntil:"domcontentloaded"});
+      const header=page.locator("[data-site-header=shared]");
+      await header.evaluate(el=>el.dataset.expertisePersistence="verified");
+      await page.getByRole("link",{name:/Explore full technical expertise/}).click();
+      const expertise=page.locator(".electric-expertise");
+      await expertise.waitFor({state:"visible"});
+      assert.equal(await header.getAttribute("data-expertise-persistence"),"verified");
+      assert.deepEqual(await header.locator(".site-nav a").evaluateAll(links=>links.map(a=>a.hash)),views.map(v=>"#"+v));
+      assert.equal(await expertise.locator(".te-technology").count(),247);
+      assert.equal(await expertise.locator(".te-node").count(),8);
+      await expertise.locator(".te-node").filter({hasText:"AI / ML"}).click();
+      assert.equal(await expertise.locator(".te-technology").count(),15);
+      await expertise.getByRole("button",{name:"Clear filters",exact:true}).click();
+      const input=expertise.getByRole("textbox",{name:"Search technologies"});
+      await input.fill("Python");
+      assert.equal(await expertise.locator(".te-technology").count(),1);
+      await expertise.locator(".te-technology").click();
+      const details=expertise.getByRole("dialog",{name:"Technology details"});
+      await details.waitFor();
+      assert.equal(await details.locator("h3").innerText(),"Python");
+      assert(await details.locator(".te-evidence-link").count()>0);
+      await page.keyboard.press("Escape");
+      await details.waitFor({state:"hidden"});
+      await expertise.getByRole("button",{name:"Clear filters",exact:true}).click();
+      await expertise.getByRole("button",{name:"Documented in projects",exact:true}).click();
+      const proofCount=await expertise.locator(".te-technology").count();
+      assert(proofCount>0&&proofCount<247);
+      assert.equal(await expertise.locator(".te-proof-dot").count(),proofCount);
+      await expertise.getByRole("button",{name:"Toggle list layout"}).click();
+      assert.equal(await expertise.locator(".te-list").count(),1);
+      await expertise.getByRole("button",{name:"Clear filters",exact:true}).click();
+      assert.equal(await expertise.locator(".te-technology").count(),247);
+      assert.equal(await expertise.locator(".te-proof-tabs button").count(),10);
+      for(const art of await expertise.locator(".te-banner img,.te-art img").all()){await art.scrollIntoViewIfNeeded();await art.evaluate(el=>el.decode());}
+      const pythonIndex=entries.findIndex(t=>t.name==="Python");
+      await page.goto(base+"/brajesh31-dev/#te-tech-"+pythonIndex,{waitUntil:"domcontentloaded"});
+      await details.waitFor();
+      assert.equal(await details.locator("h3").innerText(),"Python");
+      await page.keyboard.press("Escape");
+      await page.goto(base+"/brajesh31-dev/#expertise",{waitUntil:"domcontentloaded"});
+      await expertise.waitFor({state:"visible"});
+      await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
+      assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"Technical Expertise horizontal overflow");
+      await page.screenshot({path:resolve(output,name+"-electric-expertise.png")});
+      report.checks.push({name,electricExpertise:{technologies:247,domains:8,subcategories:26,originalInventory:true,projectEvidence:true,filters:true,inspector:true,sharedHeader:true}});
+    }
     // Supplementary pages use the same main route catalog, not extra navbar entries.
     for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
       const response=await page.goto(base+"/brajesh31-dev/"+path,{waitUntil:"domcontentloaded"});
