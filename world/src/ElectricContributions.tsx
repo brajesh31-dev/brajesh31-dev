@@ -62,7 +62,7 @@ function Art({exhibit,theme,paused,hero=false}:{exhibit:Exhibit;theme:Theme;paus
   const [staticSrc,setStaticSrc]=useState<{url:string;src:string}|null>(null);
   const [failed,setFailed]=useState<string>();
   useEffect(()=>{let current=true;if(paused&&url&&path.endsWith(".svg"))still(url).then(src=>{if(current)setStaticSrc({url,src})}).catch(()=>{});return()=>{current=false}},[paused,url,path]);
-  const src=paused?(staticSrc?.url===url?staticSrc.src:undefined):url;
+  const src=paused?(staticSrc&&staticSrc.url===url?staticSrc.src:undefined):url;
   return <div className="cu-art">{src&&failed!==src?<img src={src} alt={exhibit.title+" — original contribution artwork"} data-static={paused} loading={hero?"eager":"lazy"} decoding="async" onError={()=>setFailed(src)}/>:<div className="cu-fallback"><strong>{exhibit.title}</strong><div>{paused?"Motion paused.": "Original artwork unavailable."}</div><a href={repo+"/blob/main/profile-system/generated/contribution-universe/"+path} target="_blank" rel="noreferrer">View original ↗</a></div>}</div>;
 }
 function Section({id,index,title,tone="",children}:{id:string;index:string;title:string;tone?:string;children:ReactNode}){
