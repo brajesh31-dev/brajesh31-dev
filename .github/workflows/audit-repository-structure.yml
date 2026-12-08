@@ -43,6 +43,10 @@ jobs:
         run: python3 -B -m unittest discover -s profile-system/validation/tests/publishing -v
       - name: Audit manifest sources, SVGs and direct action pins
         run: python3 -B profile-system/validation/checks/verify_final_profile.py
+      - name: Install the same image decoder as the profile publisher
+        run: |
+          python3 -m pip install --disable-pip-version-check --only-binary=:all: --target "$RUNNER_TEMP/profile-python" Pillow==13.0.0
+          echo "PYTHONPATH=$RUNNER_TEMP/profile-python" >> "$GITHUB_ENV"
       - name: Verify repeat generation from the same committed snapshot
         run: python3 -B profile-system/validation/checks/verify_repeat_generation.py
 
