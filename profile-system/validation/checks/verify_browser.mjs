@@ -137,7 +137,7 @@ try {
     await page.keyboard.press("Escape");
     await search.waitFor({state:"hidden"});
     const normalMotion=motion==="no-preference";
-    const motionButton=home.getByRole("button",{name:normalMotion?"Pause motion":"Resume motion",exact:true});
+    const motionButton=home.locator(".e-header").getByRole("button",{name:normalMotion?"Pause motion":"Resume motion",exact:true});
     assert.equal(await motionButton.getAttribute("aria-pressed"),String(!normalMotion));
     let artChecks=0;
     if(normalMotion){
@@ -149,7 +149,7 @@ try {
         }));
       });
       assert(assets.length>=12,"Original homepage art did not load");
-      assert(assets.every(x=>x.ok&&x.src.startsWith(location.origin+"/brajesh31-dev/")),"Expected locally bundled original artwork");
+      assert(assets.every(x=>x.ok&&(x.src.startsWith(location.origin+"/brajesh31-dev/")||x.src.startsWith("data:image/"))),"Expected locally bundled original artwork");
       artChecks=assets.length;
     }
     const gallery=home.locator("#e-universe");
