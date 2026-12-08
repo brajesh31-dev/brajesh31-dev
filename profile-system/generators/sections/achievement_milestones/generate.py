@@ -52,7 +52,7 @@ def generate():
     result=replace(doc)
     manifest_path=SYSTEM/"ASSET_MANIFEST.json"
     manifest=load_config(manifest_path)
-    # Retain historical files on disk, but stop generating or advertising them as active assets.
+    # Superseded custom artwork is retired; preserve the original gallery and independently owned metrics card.
     manifest["assets"]=[a for a in manifest["assets"] if not a["path"].startswith(FOLDER+"/")]
     write_asset(manifest_path,encode(manifest))
     write_asset(SYSTEM/PUBLIC,encode(inventory()))
