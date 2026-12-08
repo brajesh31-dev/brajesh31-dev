@@ -1,0 +1,61 @@
+/* Page 07: scoped character workshop, shared Electric navigation and typography. */
+.electric-rpg .rg-hero{padding-block:38px 32px;background:radial-gradient(ellipse at 95% 10%,#4265ff20,transparent 60%)}
+.electric-rpg .rg-hero h1{font-size:clamp(3rem,8vw,8.5rem);margin:30px 0 24px}
+.electric-rpg .rg-intro{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:28px}
+.electric-rpg .rg-intro p{font-size:clamp(15px,1.4vw,19px);line-height:1.7;color:var(--electric-muted);max-width:650px;margin:0}
+.electric-rpg .rg-character{background:#101827;color:#e5ecff;border:1px solid #35425c;overflow:hidden}
+.electric-rpg .rg-charbar,.electric-rpg .rg-charfoot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px 18px;background:#182237;color:#b2c5ec;font:11px/1.5 Consolas,monospace}
+.electric-rpg .rg-char-grid{display:grid;grid-template-columns:1.08fr .92fr;border-block:1px solid #35425c}
+.electric-rpg .rg-avatar{position:relative;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 55%,#294778,#101827 70%);border-right:1px solid #35425c;min-height:360px}
+.electric-rpg .rg-avatar svg{width:100%;max-height:470px}
+.electric-rpg .rg-avatar-label{position:absolute;left:15px;top:15px;color:#b5c9f5;font:10px Consolas,monospace}
+.electric-rpg .rg-charinfo{padding:clamp(18px,4vw,55px);display:flex;flex-direction:column;justify-content:center}
+.electric-rpg .rg-charinfo h3{font-size:clamp(30px,5vw,65px);line-height:.98;letter-spacing:-.06em;margin:15px 0}
+.electric-rpg .rg-charinfo p{color:#b4c5e4;line-height:1.7}
+.electric-rpg .rg-charinfo .e-mono{color:#a8bcff}
+.electric-rpg .rg-stat{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #35425c;font-size:13px}
+.electric-rpg .rg-stat span:first-child{color:#a9b9da}
+.electric-rpg .rg-stat span:last-child{text-align:right}
+.electric-rpg .rg-charinfo .e-button{align-self:start;margin-top:22px}
+.electric-rpg .rg-tree-layout{display:grid;grid-template-columns:1.2fr .8fr;gap:20px;margin-top:25px}
+.electric-rpg .rg-tree{position:relative;background:#101827;border:1px solid #35425c;color:#e0e8ff;min-height:440px;aspect-ratio:1.25;overflow:hidden}
+.electric-rpg .rg-tree svg{position:absolute;inset:0;width:100%;height:100%}
+.electric-rpg .rg-node{position:absolute;transform:translate(-50%,-50%);display:grid;justify-items:center;gap:6px;background:#172641;color:#d2dfff;border:1px solid #5d78b9;padding:12px 8px;min-width:76px;max-width:30%;cursor:pointer}
+.electric-rpg .rg-node strong{font:24px Consolas,monospace;color:#a6bcff}
+.electric-rpg .rg-node small{font-size:12px;text-align:center}
+.electric-rpg .rg-node[aria-pressed=true]{background:#3659ed;border-color:#c5d4ff;color:white;box-shadow:0 0 0 4px #4265ff22}
+.electric-rpg .rg-node[aria-pressed=true] strong{color:white}
+.electric-rpg .rg-tree-note{position:absolute;bottom:8px;left:10px;color:#9eb3df;font:9px Consolas,monospace}
+.electric-rpg .rg-detail{background:var(--electric-panel);border:1px solid var(--electric-line);padding:24px;display:flex;flex-direction:column;justify-content:space-between;min-width:0}
+.electric-rpg .rg-detail h3{font-size:clamp(25px,3vw,40px);letter-spacing:-.045em;line-height:1.1;margin:15px 0}
+.electric-rpg .rg-detail h4{font-size:13px;color:var(--electric-muted);margin:20px 0 8px}
+.electric-rpg .rg-detail-symbol{font:38px Consolas,monospace;color:var(--electric-accent);margin:16px 0}
+.electric-rpg .rg-project-link{display:block;padding:12px 0;border-top:1px solid var(--electric-line);font-size:13px;color:var(--electric-accent)}
+.electric-rpg .rg-inventory{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:25px 0 14px}
+.electric-rpg .rg-item{display:grid;gap:12px;justify-items:center;align-content:center;min-width:0;padding:20px 8px;background:var(--electric-panel);border:1px solid var(--electric-line);cursor:pointer}
+.electric-rpg .rg-item strong{font:32px Consolas,monospace;color:var(--electric-accent)}
+.electric-rpg .rg-item span:last-child{font-size:13px;text-align:center}
+.electric-rpg .rg-item[aria-pressed=true]{border-color:var(--electric-accent);box-shadow:inset 0 3px var(--electric-blue)}
+.electric-rpg .rg-item-detail{display:flex;justify-content:space-between;align-items:center;gap:20px;background:var(--electric-panel);border:1px solid var(--electric-line);padding:24px}
+.electric-rpg .rg-item-detail h3{font-size:25px;margin:10px 0;letter-spacing:-.04em}
+.electric-rpg .rg-item-detail p{margin:0}
+.electric-rpg .rg-quest{display:grid;grid-template-columns:36px minmax(0,1fr) 105px;gap:14px;align-items:center;padding:18px 0;border-bottom:1px solid var(--electric-line)}
+.electric-rpg .rg-quest-mark{display:grid;place-items:center;width:32px;height:32px;border:1px solid var(--electric-line);color:var(--electric-accent)}
+.electric-rpg .rg-quest strong{font-size:clamp(15px,1.7vw,22px);letter-spacing:-.02em}
+.electric-rpg .rg-quest small{display:block;color:var(--electric-muted);font-size:12px;line-height:1.6;margin-top:6px}
+.electric-rpg .rg-quest-state{font:10px/1.5 Consolas,monospace;text-transform:uppercase;color:var(--electric-muted);text-align:right}
+.electric-rpg .rg-art{background:#101827;min-height:150px;border:1px solid var(--electric-line);display:grid;place-items:center;overflow:hidden}
+.electric-rpg .rg-art img{display:block;width:100%;height:auto;max-height:650px;object-fit:contain}
+.electric-rpg .rg-art-fallback{color:#c1d2f8;text-align:center;padding:24px;font-size:14px}
+.electric-rpg .rg-art-fallback a{display:block;text-decoration:underline;margin-top:12px}
+.electric-rpg .rg-related{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.electric-rpg .rg-related a{background:var(--electric-panel);border:1px solid var(--electric-line);padding:23px;min-height:135px;display:flex;flex-direction:column;justify-content:space-between;gap:14px}
+.electric-rpg .rg-related strong{font-size:clamp(16px,2vw,24px);letter-spacing:-.04em}
+.electric-rpg .rg-related a:hover,.electric-rpg .rg-item:hover{border-color:var(--electric-accent)}
+.electric-rpg .rg-float{animation:rg-float 3s ease-in-out infinite}
+.electric-rpg .rg-flow{animation:rg-flow 16s linear infinite}
+@keyframes rg-float{50%{transform:translateY(-7px)}}
+@keyframes rg-flow{to{stroke-dashoffset:-100}}
+.electric-rpg [id^=rg-]{scroll-margin-top:145px}
+@media(max-width:900px){.electric-rpg .rg-tree-layout{grid-template-columns:1fr}.electric-rpg .rg-tree{aspect-ratio:1.35;max-height:550px}.electric-rpg .rg-detail{padding:20px}.electric-rpg .rg-inventory{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){.electric-rpg .rg-hero{padding-block:25px}.electric-rpg .rg-hero h1{font-size:clamp(2.8rem,11vw,5rem);letter-spacing:-.07em}.electric-rpg .rg-intro{flex-direction:column;align-items:start;gap:15px}.electric-rpg .rg-char-grid{grid-template-columns:1fr}.electric-rpg .rg-avatar{min-height:245px;border-right:0;border-bottom:1px solid #35425c}.electric-rpg .rg-avatar svg{max-height:300px}.electric-rpg .rg-charinfo{padding:20px}.electric-rpg .rg-tree{min-height:350px}.electric-rpg .rg-node{min-width:62px;padding:8px 4px}.electric-rpg .rg-node small{font-size:10px}.electric-rpg .rg-node strong{font-size:19px}.electric-rpg .rg-item{padding:14px 5px}.electric-rpg .rg-item span:last-child{font-size:11px}.electric-rpg .rg-item-detail{align-items:start;flex-direction:column;padding:17px}.electric-rpg .rg-quest{grid-template-columns:28px minmax(0,1fr) 70px;gap:8px}.electric-rpg .rg-quest-mark{width:25px;height:25px}.electric-rpg .rg-quest-state{font-size:9px}.electric-rpg .rg-related{grid-template-columns:1fr}.electric-rpg .rg-related a{min-height:100px;padding:17px}}
