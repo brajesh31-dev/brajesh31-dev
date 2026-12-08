@@ -57,10 +57,10 @@ jobs:
 
           generated_file='.contribution-city-generator/contribution-city.svg'
           test -s "$generated_file"
-          cp "$generated_file" contribution-city.svg
+          install -D "$generated_file" profile-system/generated/contribution-universe/city/contribution-city.svg
 
       - name: Commit generated city to main
         shell: bash
         run: |
           set -euo pipefail
-          bash scripts/publish-profile-files.sh contribution-city.svg
+          bash scripts/publish-profile-files.sh profile-system/generated/contribution-universe/city/contribution-city.svg
