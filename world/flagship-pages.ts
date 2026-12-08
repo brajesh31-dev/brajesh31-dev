@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import universe from "../profile-system/data/public/project-universe.json";
 import collection from "../profile-system/data/public/flagship-projects.json";
+import { mainPages } from "./src/navigation";
 
 const base = "https://brajesh31-dev.github.io/brajesh31-dev/";
 const gallery = base + "flagship-projects/";
@@ -11,8 +12,8 @@ const escape = (value: string) => value.replace(/[&<>"']/g, character =>
 const htmlLink = (url: string, label: string) => `<a href="${escape(url)}">${escape(label)}</a>`;
 const jsonLd = (value: object) => JSON.stringify(value).replace(/</g, "\\u003c");
 
-const style = `color-scheme:dark light;--bg:#0d1117;--fg:#e6edf3;--panel:#161b22;--accent:#58a6ff;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui`;
-const css = `:root{${style}} @media(prefers-color-scheme:light){:root{--bg:#f6f8fa;--fg:#1f2328;--panel:#fff;--accent:#0756a0}} main{max-width:56rem;margin:0 auto;padding:2rem 1.25rem 4rem} h1{line-height:1.15} a{color:var(--accent)} section,article{background:var(--panel);padding:1rem 1.25rem;margin-block:1rem;border:1px solid #77818b45;border-radius:.65rem} img{display:block;max-width:100%;height:auto;margin-block:1.25rem} small{letter-spacing:.09em;text-transform:uppercase} nav{display:flex;gap:1rem;flex-wrap:wrap} li{margin-bottom:.35rem}`;
+const style = `color-scheme:dark light;--bg:#0c0d10;--fg:#f5f6f8;--panel:#15171d;--accent:#90a6ff;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui`;
+const css = `:root{${style}} @media(prefers-color-scheme:light){:root{--bg:#f6f8fa;--fg:#1f2328;--panel:#fff;--accent:#0756a0}} main{max-width:56rem;margin:0 auto;padding:2rem 1.25rem 4rem} h1{line-height:1.15} a{color:var(--accent)} section,article{background:var(--panel);padding:1rem 1.25rem;margin-block:1rem;border:1px solid #77818b45;border-radius:.65rem} img{display:block;max-width:100%;height:auto;margin-block:1.25rem} small{letter-spacing:.09em;text-transform:uppercase} nav{display:flex;gap:1rem;flex-wrap:wrap} li{margin-bottom:.35rem} body{margin:0} .static-site-header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid #77818b45} .static-site-header a{text-decoration:none;color:var(--fg)} .static-site-top{max-width:1312px;margin:auto;padding:14px clamp(16px,4vw,64px);display:flex;align-items:center;justify-content:space-between;gap:10px} .static-brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-1px;line-height:1.1} .static-mark{display:grid;place-items:center;background:#4265ff;color:white;width:36px;height:36px;font-size:22px;letter-spacing:-2px} .static-brand small{display:block;font-size:8px;font-weight:500;letter-spacing:1.4px;margin-top:4px} .static-site-header .static-nav{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:0;max-width:1312px;margin:auto;padding-inline:clamp(16px,4vw,64px);border-top:1px solid #77818b45} .static-nav a{text-align:center;font-size:13px;font-weight:600;padding:11px 4px 13px;line-height:1.3;display:flex;align-items:center;justify-content:center;border-bottom:2px solid transparent} .static-nav a:hover,.static-nav a[data-parent=true]{color:var(--accent);border-bottom-color:#4265ff} .static-menu{display:none} .static-site-header .static-contact{background:#3659ed;color:#fff;padding:8px 13px;font-size:12px} .static-site-header .static-nav a:focus-visible,.static-site-header a:focus-visible{outline:2px solid var(--accent);outline-offset:2px} @media(max-width:900px){.static-site-header .static-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding-block:8px}.static-site-header details:not([open]) .static-nav{display:none}.static-menu{display:block;padding:9px 20px;cursor:pointer;font-size:13px}.static-nav a{justify-content:flex-start;text-align:left;padding:12px;border-bottom:1px solid #77818b45}} @media(min-width:901px){.static-site-header details:not([open]) .static-nav{display:grid}} @media(max-width:600px){.static-brand{font-size:15px}.static-brand small{font-size:7px;letter-spacing:.5px}.static-mark{width:31px;height:31px;font-size:19px}}`;
 
 function page(title: string, description: string, url: string, schema: object, main: string) {
   return `<!doctype html>
@@ -29,8 +30,8 @@ function page(title: string, description: string, url: string, schema: object, m
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">${jsonLd(schema)}</script>
 <style>${css}</style>
-</head><body><main>
-<nav aria-label="Project navigation">${htmlLink(base + "#projects", "Developer Universe Projects")} ${htmlLink(gallery, "Flagship Projects")}</nav>
+</head><body><header class="static-site-header" data-site-header="shared-static"><div class="static-site-top"><a class="static-brand" href="${escape(new URL(base).pathname + "#home")}"><span class="static-mark">31.</span><span>brajesh.31<small>Developer Universe</small></span></a><a class="static-contact" href="${escape(new URL(base).pathname + "#e-connect")}">Connect ↗</a></div><details><summary class="static-menu">Main navigation</summary><nav class="static-nav" aria-label="Primary navigation">${mainPages.map(p => `<a href="${escape(new URL(base).pathname + "#" + p.id)}" title="${escape(p.title)}"${p.id === "projects" ? ' data-parent="true"' : ""}>${escape(p.label)}</a>`).join("")}</nav></details></header><main>
+<nav aria-label="Project navigation">${htmlLink(new URL(base).pathname + "#projects", "Developer Universe Projects")} ${htmlLink(new URL(gallery).pathname, "Flagship Projects")}</nav>
 ${main}
 </main></body></html>\n`;
 }
