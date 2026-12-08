@@ -4,12 +4,12 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-08T17:02:52+00:00",
-      "lastSuccessfulAt": "2026-12-08T17:02:52+00:00",
+      "lastAttemptedAt": "2026-12-08T17:32:45+00:00",
+      "lastSuccessfulAt": "2026-12-08T17:32:45+00:00",
       "errorCategory": null,
       "data": {
         "followers": 4,
-        "repositories": 13,
+        "repositories": 14,
         "stars": 0,
         "createdAt": "2025-01-27",
         "recent": [
@@ -39,6 +39,15 @@
           }
         ],
         "latestCreated": [
+          {
+            "id": 1488800024,
+            "name": "taskforge-ai",
+            "url": "https://github.com/brajesh31-dev/taskforge-ai",
+            "description": "Reproducible AI coding-task generation, Docker and Harbor evaluation, and mutation testing.",
+            "language": "Python",
+            "createdAt": "2026-12-08T17:25:13+00:00",
+            "stars": 0
+          },
           {
             "id": 1485082357,
             "name": "AirKey-Vision",
@@ -119,15 +128,6 @@
             "language": "HTML",
             "createdAt": "2026-12-04T19:06:59+00:00",
             "stars": 0
-          },
-          {
-            "id": 1483864278,
-            "name": "SkyCast",
-            "url": "https://github.com/brajesh31-dev/SkyCast",
-            "description": "SkyCast is a React app for current city weather using OpenWeather.",
-            "language": "JavaScript",
-            "createdAt": "2026-12-04T18:23:07+00:00",
-            "stars": 0
           }
         ],
         "releaseRepositories": [
@@ -143,7 +143,8 @@
           "SkyCast",
           "Taskora",
           "VerityCore",
-          "brajesh31-dev"
+          "brajesh31-dev",
+          "taskforge-ai"
         ],
         "languages": [
           {
@@ -152,7 +153,7 @@
           },
           {
             "name": "Python",
-            "repositories": 4
+            "repositories": 5
           },
           {
             "name": "HTML",
@@ -173,8 +174,8 @@
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-08T17:02:52+00:00",
-      "lastSuccessfulAt": "2026-12-08T17:02:52+00:00",
+      "lastAttemptedAt": "2026-12-08T17:32:45+00:00",
+      "lastSuccessfulAt": "2026-12-08T17:32:45+00:00",
       "errorCategory": null,
       "data": {
         "total": 0,
@@ -185,11 +186,11 @@
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "current",
-      "lastAttemptedAt": "2026-12-08T17:02:52+00:00",
-      "lastSuccessfulAt": "2026-12-08T17:02:52+00:00",
+      "lastAttemptedAt": "2026-12-08T17:32:45+00:00",
+      "lastSuccessfulAt": "2026-12-08T17:32:45+00:00",
       "errorCategory": null,
       "data": {
-        "total": 4638,
+        "total": 4753,
         "from": "2025-12-09",
         "to": "2026-12-08",
         "activeDays": 14,
@@ -504,7 +505,7 @@
           0,
           0,
           17,
-          4621
+          4736
         ]
       }
     },
@@ -535,8 +536,8 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-08T17:02:52+00:00",
-      "lastSuccessfulAt": "2026-12-08T17:02:52+00:00",
+      "lastAttemptedAt": "2026-12-08T17:32:45+00:00",
+      "lastSuccessfulAt": "2026-12-08T17:32:45+00:00",
       "errorCategory": null,
       "data": {
         "packages": [
@@ -550,8 +551,8 @@
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-08T17:02:52+00:00",
-      "lastSuccessfulAt": "2026-12-08T17:02:52+00:00",
+      "lastAttemptedAt": "2026-12-08T17:32:45+00:00",
+      "lastSuccessfulAt": "2026-12-08T17:32:45+00:00",
       "errorCategory": null,
       "data": {
         "from": "2026-09-09",
