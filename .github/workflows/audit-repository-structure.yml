@@ -14,6 +14,7 @@ on:
       - '.github/workflows/*.yml'
       - 'world/package-lock.json'
       - 'profile-system/validation/checks/verify_browser.mjs'
+      - 'profile-system/validation/checks/verify_all_pages.mjs'
       - 'profile-system/validation/checks/verify_website_routes.mjs'
       - 'profile-system/validation/checks/verify_readme_external.py'
       - 'profile-system/validation/checks/verify_repeat_generation.py'
@@ -56,7 +57,7 @@ jobs:
 
   browser:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
@@ -82,7 +83,11 @@ jobs:
         run: |
           npm install --prefix "$RUNNER_TEMP/profile-browser" --ignore-scripts --no-save --no-audit --no-fund playwright@1.65.2
           node "$RUNNER_TEMP/profile-browser/node_modules/playwright/cli.js" install --with-deps chromium
+      - name: Verify every canonical website page independently
+        id: acceptance
+        run: PROFILE_BROWSER_MODULES="$RUNNER_TEMP/profile-browser/node_modules" node profile-system/validation/checks/verify_all_pages.mjs
       - name: Verify local README images and existing website
+        if: success() || (failure() && steps.acceptance.outcome == 'failure')
         run: PROFILE_BROWSER_MODULES="$RUNNER_TEMP/profile-browser/node_modules" node profile-system/validation/checks/verify_browser.mjs
       - name: Verify all forty website routes and sitemap sections
         if: ${{ always() && steps.site-build.outcome == 'success' && steps.browser-tools.outcome == 'success' }}
