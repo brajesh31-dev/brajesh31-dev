@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T16:39:38.415Z",
+  "generatedAt": "2026-12-09T18:55:51.086Z",
   "source": "GitHub REST API public profile and repositories",
   "profile": {
     "login": "brajesh31-dev",
-    "publicRepos": 13,
+    "publicRepos": 15,
     "followers": 4,
     "following": 41
   },
@@ -14,8 +14,26 @@
       "description": null,
       "stars": 0,
       "forks": 0,
+      "language": "TypeScript",
+      "updatedAt": "2026-12-09T13:35:43Z"
+    },
+    {
+      "name": "oralvision-ai",
+      "url": "https://github.com/brajesh31-dev/oralvision-ai",
+      "description": null,
+      "stars": 0,
+      "forks": 0,
       "language": "Python",
-      "updatedAt": "2026-12-06T16:44:05Z"
+      "updatedAt": "2026-12-08T17:47:38Z"
+    },
+    {
+      "name": "taskforge-ai",
+      "url": "https://github.com/brajesh31-dev/taskforge-ai",
+      "description": "Reproducible AI coding-task generation, Docker and Harbor evaluation, and mutation testing.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-08T17:26:57Z"
     },
     {
       "name": "FailureLens-AI",
@@ -127,13 +145,14 @@
     }
   ],
   "languages": {
-    "Python": 719314,
-    "TypeScript": 287312,
-    "JavaScript": 320373,
-    "Shell": 9875,
-    "HTML": 86426,
-    "CSS": 49762,
-    "Dockerfile": 1450,
+    "TypeScript": 1528700,
+    "Python": 3774737,
+    "JavaScript": 445570,
+    "CSS": 130580,
+    "Shell": 18155,
+    "HTML": 416814,
+    "HCL": 10983,
+    "Dockerfile": 10697,
     "PowerShell": 29926,
     "SCSS": 7828,
     "C++": 4058,
