@@ -1,98 +1,94 @@
-# Contributing
+# Contributing to the Brajesh31 Developer Profile Ecosystem
 
-Thanks for helping maintain this GitHub profile repository. It contains profile-page content, local images and SVGs, and scheduled GitHub Actions that refresh selected generated files. It is not a packaged application and has no build or test suite.
+Maintainer: Brajesh Kumar ([@brajesh31-dev](https://github.com/brajesh31-dev)).
 
-## Before proposing a change
+## 1. Project scope and contribution principles
 
-1. Read `LICENSE` and check the source and terms for any asset you plan to add.
-2. Open an issue or contact the owner for broad changes to the public profile presentation or automated workflows.
-3. Keep changes focused and preserve generated files that are maintained by an Action.
-4. Never include credentials, private analytics, personal data, or confidential information.
+This repository contains the public GitHub profile, its managed README regions, original and generated visual collections, Python-based generators and public data collectors, GitHub Actions automation, and the React/TypeScript Developer Universe companion application. The application includes static case-study and information pages generated during the Vite build. A contribution may affect several of these surfaces even when it changes only one source file.
 
-## Local review
+The guiding principles are source ownership, reproducibility, accessibility, privacy, truthful metrics, preservation of approved artwork, and minimal unrelated change. Read [LICENSE](LICENSE), [NOTICE.md](NOTICE.md), [SECURITY.md](SECURITY.md), and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) before contributing.
 
-Use a Markdown preview to inspect formatting and verify that local images referenced by a change exist at the expected repository path. For workflow edits, review the trigger, permissions, inputs, and outputs. No application tests are defined for this repository.
+## 2. Select the appropriate contribution path
 
-## Pull requests
+| Change | Primary source | Review considerations |
+| --- | --- | --- |
+| Identity or professional links | profile-system/config/identity/ and integration configuration | Current account identity, privacy, destination validity |
+| README composition | profile-system/generators/sections/ and canonical configuration | Managed markers, ordering, original artwork and alt text |
+| Generated visualization | Owning generator or workflow | Manifest registration, theme variants, stable output paths |
+| Public metrics | profile-system/data/ and collector implementation | Measurement window, units, source and fallback status |
+| Website interaction | world/src/ | Route registration, keyboard behavior, mobile layout |
+| Static case or information page | world/project-case-studies/ or world/site-information/ and world/flagship-pages.ts | Canonical URL, shared shell, search and sitemap |
+| Automation | .github/workflows/ and publishing utilities | Permission scope, triggers, output ownership, race safety |
+| Documentation | docs/ or profile-system/documentation/ | Correct paths, real implementation and evidence |
 
-Use a short, descriptive title. Explain the reason for the change, list affected paths, identify any generated or third-party content, and state what you reviewed. Link related issues when applicable. Keep attribution and license notices with reused material.
+Use an issue for a substantial redesign, new integration, new external dependency, changed data-collection scope, or licensing question. A narrowly scoped correction can be proposed directly.
 
-## Maintainer
+## 3. Development setup
 
-The repository is maintained by Brajesh Kumar (`@brajesh31-dev`). Contributors are expected to follow `CODE_OF_CONDUCT.md` and to report security concerns using `SECURITY.md`.
+Clone the public repository and work from its current main revision. Use a short-lived branch for outside contributions. The maintainer may integrate small, validated changes directly to main. Never force-push shared history or use another person's identity in commit metadata.
 
-## Repository scope
+The website uses the lockfile in world/ and npm scripts declared in world/package.json:
 
-Changes should fit a profile repository: profile content, static media, repository documentation, or the automation that refreshes generated profile assets. There is no application source tree to extend.
+```sh
+git clone https://github.com/brajesh31-dev/brajesh31-dev.git
+cd brajesh31-dev
+cd world
+npm ci
+npm run dev
+npm run build
+npm run preview
+```
 
-## Profile page edits
+Use the Node version supported by the checked-in Actions configuration. Follow [installation](docs/installation.md) and the current workflow for exact runner setup. Profile generation uses Python and checked-in configuration; some collectors require optional provider credentials and some generation paths require Pillow. Use an isolated environment and the dependency versions in the workflows rather than installing arbitrary latest versions.
 
-The root `README.md` is rendered as the profile page. The hourly blog-post workflow also updates its marked blog section. Coordinate manual changes to action-managed regions with the maintainer and review the workflow's expected behavior before proposing edits.
+## 4. Protect the approved main README
 
-## Issue first for broad changes
+The root README.md is the public profile. During the current documentation and release programme, do not manually edit it. This rule does not disable its existing authorized scheduled generation and Medium feed updates. Any future intentional composition change must be separately approved, made through the appropriate canonical generator or input, and reviewed as a complete rendered diff.
 
-For a redesign, new external integration, or a change to what is publicly displayed, describe the motivation and proposed scope in an issue before investing in implementation. Small typo fixes and clear asset corrections can be proposed directly.
+Respect the PROFILE-SYSTEM and BLOG-POST-LIST marker boundaries. Do not duplicate a managed section, remove markers, reformat the entire file, or insert a new badge into an unrelated generated region. Verify that all image paths, links and alternative text still work. Preserve the original portrait, historical evidence and artwork rather than replacing them with unverified substitutes.
 
-## Branch and pull request
+## 5. Data and source integrity
 
-Work on a short-lived branch based on the current `main`. Submit changes through a pull request when repository settings permit. Do not force-push to `main` or rewrite shared history.
+Public metrics must retain their source, scope, timestamp, units and recorded collection status. Do not convert unavailable values into zero or use a target as an achieved performance result. Do not infer coding duration from contribution counts. WakaTime's public profile is https://wakatime.com/@Brajesh31; its public link does not establish authenticated all-time measurement.
 
-## Keep the diff focused
+Do not introduce private repository names, credentials, raw editor activity, confidential logs, unapproved personal details or fabricated research evidence into public artifacts. Flag any uncertainty about attribution or redistribution rights before adding an asset.
 
-Change only the files needed for the contribution. Do not reformat unrelated profile markup, replace generated media without checking its producing workflow, or bundle unrelated asset changes with documentation edits.
+## 6. Generated files and canonical ownership
 
-## Commit messages
+Consult profile-system/config/output-ownership.json and profile-system/ASSET_MANIFEST.json before changing generated output. Independently owned contribution, achievement and journal assets must remain in their designated paths. Update the owner rather than a transient scratch copy. A generation change should be repeatable and must not rewrite unrelated output.
 
-Use a concise verb-led subject such as `docs: clarify workflow setup` or `fix: correct asset path`. A pull request may contain multiple logical commits; explain any generated refresh commit separately.
+For a generator change, inspect both dark and light variants, any still or reduced-motion representations, SVG serialization, file size and visual behavior. Do not introduce duplicate copies of original assets merely to make a link convenient. Reuse existing canonical paths where the build supports them.
 
-## Markdown and accessibility
+## 7. Website contribution requirements
 
-Use descriptive headings, meaningful link text, and useful alternative text for informative images. Decorative images should not be presented as meaningful content. Check relative links from the file that contains them.
+Preserve the ten-entry primary navigation and the separation of supplementary destinations, case studies and information pages. Update the appropriate canonical route definitions, global search index, HTML sitemap and static-page generator when a new destination is approved. XML sitemaps should contain canonical document URLs, not duplicate hash-only sections.
 
-## Asset provenance
+Use semantic HTML, labeled controls and visible focus. Keep interactions keyboard-operable, ensure dialogs restore focus appropriately, respect system reduced motion and the existing motion preference, and test dark/light layouts without horizontal scrolling. A local simulation must not be described as a live backend, real security mitigation, clinical tool or production benchmark.
 
-Before adding an image, icon, badge, animation, or font, record its source and license in an appropriate notice. Obtain permission when terms do not allow the intended use. Do not assume an asset is MIT-licensed because it is checked into this repository.
+## 8. Verification before integration
 
-## Generated visual files
+Run checks relevant to the changed source. The repository audit defines the authoritative command sequence; use its current dependency setup and read its results rather than treating a queued workflow as passed.
 
-The `profile-3d-contrib/` and `output/` directories contain files refreshed by scheduled Actions. Edit their producing workflow or source inputs when behavior needs to change; direct edits can be overwritten by the next scheduled run.
+| Verification | Command or evidence |
+| --- | --- |
+| Website production build | From world/: npm ci and npm run build |
+| Asset paths and ownership | python3 -B profile-system/validation/checks/audit_asset_paths.py |
+| README integration | python3 -B profile-system/validation/checks/validate_readme_integration.py |
+| Publishing tests | python3 -B -m unittest discover -s profile-system/validation/tests/publishing -v |
+| Repeat generation | verify_repeat_generation.py using the workflow environment |
+| Browser and route tests | verify_browser.mjs, verify_all_pages.mjs, verify_website_routes.mjs using isolated Playwright tooling |
+| External resources | verify_readme_external.py; report unavailable probes honestly |
 
-## External embeds
+A build passing does not establish complete visual, manual accessibility or external-provider verification. Document exact failing checks and the revision tested. Do not silence a genuine failure simply to obtain a green workflow.
 
-The profile references third-party image and statistics services. Consider availability, privacy, accessibility, and provider terms before adding another service. Prefer a local asset only when its rights and maintenance source are documented.
+## 9. Commit and pull-request checklist
 
-## Workflow permissions
+Use descriptive subjects such as docs(profile): clarify source ownership or fix(website): restore keyboard focus. Keep one file per maintainer documentation commit where practical; dependent changes may require a coherent atomic commit to avoid breaking intermediate revisions. Preserve legitimate contributor attribution. Outside contributors should use their own identity.
 
-Keep each workflow's `GITHUB_TOKEN` permissions limited to the required scope. A job that pushes generated files needs write permission for repository contents; read-only jobs should not receive write access.
+A proposal should explain the problem, change, affected paths and data, test commands and results, accessibility impact, any privacy or security concerns, generated output ownership, and rollback approach. Attach only redacted evidence. Review the full diff and resolve conflicts against the newest main without overwriting concurrent work.
 
-## Workflow dependencies
+## 10. Release and post-integration maintenance
 
-When changing an Action, use a maintained upstream and review its release and permission requirements. Pinning an Action to a reviewed immutable revision can reduce supply-chain risk; document the chosen version and update process.
+Follow [RELEASE.md](RELEASE.md) for release acceptance. Versioned artifacts must come from a validated immutable revision, include applicable notices and contain no secrets. After integration, inspect the appropriate Actions run and deployment if the change affects published website inputs. Report regressions using [SUPPORT.md](SUPPORT.md). A generated change that recurs should be corrected in its producer, not repeatedly patched by hand.
 
-## Workflow triggers
-
-Document whether a workflow runs on a schedule or by manual dispatch, and consider how frequently it writes commits. Avoid introducing a push trigger that recursively causes the same workflow to commit again.
-
-## Secrets
-
-Use GitHub Actions repository or environment secrets for credentials. Never put a token in a committed file, workflow literal, example value, issue, or pull request log. Examples should use the secret name without exposing its value.
-
-## Review checks
-
-Review the final diff for accidental changes, whitespace errors, broken local links, missing image files, and accidentally staged credentials. For workflow edits, inspect the rendered YAML and permissions before proposing the change.
-
-## Changelog notes
-
-For user-visible or operational changes, update `CHANGELOG.md` with a concise description and reference the related pull request when available. Do not invent release versions or claim a deployment that did not happen.
-
-## Documentation accuracy
-
-Describe what is present in the repository and distinguish it from planned work. In particular, do not claim that this repository hosts an API, database, build pipeline, or deployable application.
-
-## Review and response
-
-Be open to specific review feedback. If you disagree with a suggestion, explain the tradeoff and propose a concrete alternative. Keep discussion respectful and focused on the contribution.
-
-## License and attribution
-
-By submitting a contribution, you confirm you have the right to submit it. Your contribution to original text or configuration is offered under this repository's MIT license unless you state otherwise; third-party material keeps its own terms.
+The maintainer may decline changes that violate privacy, provenance, accessibility, reliability or the approved project direction. Good-faith questions and focused improvements are welcome.
