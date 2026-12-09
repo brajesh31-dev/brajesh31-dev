@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
+import { records as changelogRecords } from "./changelog-data";
 import {interests as explorationInterests,frontiers as explorationFrontiers,recentRepositories as explorationRepos} from "./exploration-data";
-import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, supplementaryPages, aboutSections, expertiseSections, engineeringSections, openSourceSections, researchSections, repositorySections, hackathonSections, publicationSections, arcadeSections, loungeSections, contactSections, exploringSections, type View, type Theme } from "./navigation";
+import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, supplementaryPages, aboutSections, expertiseSections, engineeringSections, openSourceSections, researchSections, repositorySections, hackathonSections, publicationSections, arcadeSections, loungeSections, contactSections, exploringSections, changelogSections, type View, type Theme } from "./navigation";
 import {gameCatalog} from "./arcade-engine";
 import {arcadeExhibits} from "./ElectricArcade";
 import { projects, technologies, journey } from "./data";
@@ -63,6 +64,8 @@ const catalog: SearchItem[] = [
   ...researchModules.map(([title,description,tags],i)=>({title,href:"#ar-module-"+i,keywords:description+" "+tags.join(" "),group:"Research modules"})),
   ...contactSections.map(([id,title])=>({title,href:"#"+id,keywords:"contact collaboration opportunities jobs research speaking community message professional networking",group:"Contact & Collaboration sections"})),
   ...exploringSections.map(([id,title])=>({title,href:"#"+id,keywords:"currently exploring learning interests research recent activity",group:"Exploration sections"})),
+  ...changelogSections.map(([id,title])=>({title,href:"#"+id,keywords:"website changelog updates archive development verification",group:"Changelog sections"})),
+  ...changelogRecords.map(r=>({title:r.title,href:"#cl-change-"+r.id,keywords:[r.phase,r.category,r.description].join(" "),group:"Website change records"})),
   ...explorationInterests.map(f=>({title:f[1],href:"#ce-interest-"+f[0],keywords:f[3],group:"Current interests"})),
   ...explorationFrontiers.map(f=>({title:f.title+" — exploration",href:"#ce-frontier-"+f.index,keywords:f.description+" "+f.question,group:"Exploration research directions"})),
   ...explorationRepos.map(r=>({title:r.name+" — recent activity",href:"#ce-repo-"+r.id,keywords:(r.description||"")+" "+(r.language||""),group:"Recent engineering activity"})),
