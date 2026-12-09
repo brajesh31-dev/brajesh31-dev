@@ -31,3 +31,7 @@ These are historical API conclusions, not fresh browser observations. The last l
 - Confirm actual permissions, configured secrets, branch rules and Pages settings through authorized maintainer access during release verification.
 
 Use [repository audit guide](audit-repository-structure.md), [deployment](deploy-developer-universe.md) and [release programme](../release-programme.md) to resolve rather than waive failures.
+
+## Failed Pages run: step-level diagnosis
+
+Job 148640189809 in run 48398155354 completed checkout, fingerprint, dependency installation, build, archive, upload and artifact visibility successfully. The logs report artifact ID 16332196833, size 15,267,794 bytes, and confirmation from the Actions API. The subsequent deploy-pages action reported zero artifacts and failed with “No artifacts named github-pages were found for this workflow run.” This establishes a disagreement between the two artifact lookup stages, not its root cause. No workflow change or retry was made in R04; investigate the Pages artifact lookup and deployment on the current candidate during R06. Do not label the failure a build error or claim a confirmed platform outage.
