@@ -284,7 +284,7 @@ export function ElectricHome({ go, theme, setTheme, paused: sharedPaused, setPau
       </div>
       <div style={{ marginTop: 30 }}><Art scene={{ title: "The Road Ahead", path: "assets/developer-odyssey/road-ahead.svg" }} paused={paused} /></div>
       <div className="e-signature" aria-hidden="true">brajesh<b>.</b>31</div>
-      <div className="e-footer-bottom"><span>© Brajesh Kumar</span><span>Electric Signature · Homepage v1</span><a href={README} target="_blank" rel="noreferrer">Source &amp; attribution ↗</a><a href="#website-changelog">Website Changelog ↗</a><a href="#accessibility">Accessibility ↗</a><a href={BASE + "sitemap/"}>Sitemap</a><a href={BASE + "sitemap.xml"}>XML sitemap</a><a href="#e-home">Back to top ↑</a></div>
+      <div className="e-footer-bottom"><span>© Brajesh Kumar</span><span>Electric Signature · Homepage v1</span><a href={README} target="_blank" rel="noreferrer">Source &amp; attribution ↗</a><a href="#website-changelog">Website Changelog ↗</a><a href="#accessibility">Accessibility ↗</a><a href={BASE + "data-transparency/"}>Data &amp; Transparency</a><a href={BASE + "sitemap/"}>Sitemap</a><a href={BASE + "sitemap.xml"}>XML sitemap</a><a href="#e-home">Back to top ↑</a></div>
       <div className="e-footer-bottom"><span>Data snapshot: {snapshot.github?.lastSuccessfulAt?.slice(0, 10) || "unavailable"}</span><button onClick={toggleTheme}>Switch appearance</button><button onClick={() => setAppearance("system")}>Use system appearance{appearance === "system" ? " ✓" : ""}</button><button onClick={() => setPaused(!paused)}>{paused ? "Resume" : "Pause"} motion</button></div>
     </div></footer>
     {progress > 3 && <button className="e-backtop" aria-label="Back to top" onClick={() => jump("home")}>↑</button>}
