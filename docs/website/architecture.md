@@ -15,7 +15,7 @@ npm run build
 npm run preview
 ```
 
-The build runs tsc -b then vite build; output is world/dist. npm run dev serves local development. The production static HTML emission and copied assets must be verified in a production build rather than assuming the dev server serves all generated routes. Use the Vite base path when testing links. The Pages workflow fingerprints selected inputs and deploys the built artifact; see [deployment workflow](../workflows/deploy-developer-universe.md).
+The build runs tsc -b then vite build; output is world/dist. npm run dev serves local development. The production static HTML emission and copied assets must be verified in a production build rather than assuming the dev server serves all generated routes. Use the Vite base path when testing links. The Pages workflow fingerprints selected inputs, uploads the official artifact from a build job, deploys in a dependent least-privilege-separated job and checks the live fingerprint; see [deployment workflow](../workflows/deploy-developer-universe.md).
 
 ## Source layers
 
