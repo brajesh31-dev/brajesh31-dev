@@ -40,3 +40,15 @@ profile-summary-card-output/
 .cache/
 *.log
 *.tmp
+
+# Local browser verification evidence and transient build metadata
+profile-browser-evidence/
+playwright-report/
+test-results/
+*.tsbuildinfo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Locally generated release staging (never ignore canonical checked-in assets)
+.release-staging/
