@@ -17,4 +17,4 @@ Profiles are desktop-dark and desktop-light at 1440×900, plus mobile-dark-reduc
 
 Capture individual page results, console/network errors, screenshots, test revision, and failing selectors or anchor IDs. Screenshots alone do not establish correct interactions. Keep historical run evidence tied to its revision. Browser test artifacts expire after seven days. Automated route checks do not replace manual keyboard, screen-reader, zoom, contrast and mobile input testing; they are not exhaustive feature tests or live-host checks.
 
-The R04 deployment failure remains an unresolved release gate. No fresh browser execution is part of R05 documentation. R06 must verify the actual release candidate, including the journal deep-link regression and independent live deployment evidence. See [workflow verification](../workflows/verification.md).
+R06 remediated the R04 deployment failure and recorded a successful live fingerprint check in run 48414622981. Browser acceptance and expanded repository audits are separately tracked against their actual revisions; R05 itself was documentation only. See [workflow verification](../workflows/verification.md).
