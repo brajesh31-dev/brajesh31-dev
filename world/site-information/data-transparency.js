@@ -1,0 +1,16 @@
+/* Local inspection of build-time public records, without provider requests. */
+(()=>{const page=document.querySelector(".transparency-page");if(!page)return;
+ const $=id=>page.querySelector("#"+id),all=s=>[...page.querySelectorAll(s)];
+ const press=(key,v)=>all("[data-dt-"+key+"]").forEach(b=>b.setAttribute("aria-pressed",String(b.getAttribute("data-dt-"+key)===v)));
+ let selected=all("[data-dt-inspect]")[0]?.dataset.dtInspect,category="All";
+ function inspect(id){selected=id;for(const d of all("[data-dt-detail]"))d.hidden=d.dataset.dtDetail!==id;press("inspect",id)}
+ for(const b of all("[data-dt-inspect]"))b.addEventListener("click",()=>inspect(b.dataset.dtInspect));
+ for(const b of all("[data-dt-source]"))b.addEventListener("click",()=>{const f=b.dataset.dtSource;const rows=all("[data-source-status]");for(const r of rows)r.hidden=!(f==="all"||(f==="current"?r.dataset.sourceStatus==="current":r.dataset.sourceStatus!=="current"));const visible=rows.filter(r=>!r.hidden);$("dt-source-count").textContent=visible.length+" / "+rows.length+" sources";press("source",f);if(!visible.some(r=>r.querySelector("[data-dt-inspect]").dataset.dtInspect===selected)){if(visible.length)inspect(visible[0].querySelector("[data-dt-inspect]").dataset.dtInspect);else all("[data-dt-detail]").forEach(d=>d.hidden=true)}});
+ function zone(z){const f=new Intl.DateTimeFormat("en-GB",{dateStyle:"medium",timeStyle:"medium",timeZone:z});for(const t of all("[data-dt-time]")){const d=new Date(t.dateTime);t.textContent=Number.isFinite(d.getTime())?f.format(d)+" "+(z==="UTC"?"UTC":"IST"):"Not recorded"}press("zone",z)}
+ for(const b of all("[data-dt-zone]"))b.addEventListener("click",()=>zone(b.dataset.dtZone));zone("UTC");
+ for(const b of all("[data-dt-metric]"))b.addEventListener("click",()=>{const f=b.dataset.dtMetric;for(const m of all("[data-metric-status]"))m.hidden=f!=="all"&&m.dataset.metricStatus!==f;press("metric",f)});
+ function datasets(){const q=$("dt-query").value.trim().toLowerCase(),rows=all("[data-dataset-name]");for(const r of rows)r.hidden=!(category==="All"||r.dataset.datasetCategory===category)||!(r.dataset.datasetName+" "+r.dataset.datasetCategory).toLowerCase().includes(q);const count=rows.filter(r=>!r.hidden).length;$("dt-dataset-count").textContent=count+" / "+rows.length+" files"+(count?"":" — No matching datasets");press("dataset",category)}
+ for(const b of all("[data-dt-dataset]"))b.addEventListener("click",()=>{category=b.dataset.dtDataset;datasets()});$("dt-query").addEventListener("input",datasets);$("dt-clear").addEventListener("click",()=>{category="All";$("dt-query").value="";datasets();$("dt-query").focus()});datasets();
+ for(const b of all("[data-dt-json]"))b.addEventListener("click",()=>{const i=b.dataset.dtJson;for(const x of all("[data-dt-excerpt]"))x.hidden=x.dataset.dtExcerpt!==i;press("json",i);$("dt-copy-status").textContent=""});
+ for(const b of all("[data-dt-copy]"))b.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(b.closest("[data-dt-excerpt]").querySelector("pre").textContent);$("dt-copy-status").textContent="JSON excerpt copied."}catch{$("dt-copy-status").textContent="Clipboard unavailable; select the visible JSON to copy."}});
+})();
