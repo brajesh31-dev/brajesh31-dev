@@ -73,15 +73,50 @@ for attempt in 1 2 3; do
     while IFS= read -r identity; do
         [[ "$identity" == 'Brajesh Kumar|brajesh31.work@gmail.com|Brajesh Kumar|brajesh31.work@gmail.com' ]] || exit 1
     done < <(git log --format='%an|%ae|%cn|%ce' "$base"..HEAD)
-    if git push origin HEAD:main; then
-        printf 'Validated and published %s changed files from one header snapshot.\n' "${#files[@]}" >> "$GITHUB_STEP_SUMMARY"
-        exit 0
-    fi
-    git fetch origin refs/heads/main:"$main_ref"
-    if [[ "$(git rev-parse "$main_ref")" == "$base" ]]; then
-        echo "Push failed without a concurrent main update." >&2
-        exit 1
-    fi
+    # Fast-forward-only publication. Reuse validated output only when concurrent
+    # changes are confined to website implementation files, never profile inputs,
+    # README, generated assets, or collector/validation code.
+    publish_base="$base"
+    for push_attempt in 1 2 3 4 5; do
+        if git push origin HEAD:main; then
+            printf 'Validated and published %s changed files from one header snapshot.\n' "${#files[@]}" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+        fi
+        git fetch origin refs/heads/main:"$main_ref"
+        next_base=$(git rev-parse "$main_ref")
+        if [[ "$next_base" == "$publish_base" ]]; then
+            echo "Push failed without a concurrent main update." >&2
+            exit 1
+        fi
+        if ! git merge-base --is-ancestor "$publish_base" "$next_base"; then
+            echo "main history changed; refusing to overwrite it." >&2
+            exit 1
+        fi
+        website_only=true
+        while IFS= read -r -d '' changed; do
+            case "$changed" in
+                world/src/*|world/project-case-studies/*|world/site-information/*|world/flagship-pages.ts) ;;
+                *) website_only=false ;;
+            esac
+        done < <(git diff --name-only -z "$publish_base" "$next_base")
+        if [[ "$website_only" != true ]]; then
+            echo "Profile inputs or other files changed; regenerate from current main."
+            break
+        fi
+        echo "Only website source changed; replaying validated generated commits."
+        if ! git rebase --onto "$next_base" "$publish_base" HEAD; then
+            git rebase --abort
+            break
+        fi
+        publish_base="$next_base"
+        git diff --check "$publish_base"..HEAD
+        python3 -B profile-system/validation/checks/validate_header_scope.py "$publish_base"
+        python3 -B profile-system/validation/checks/validate_readme_integration.py
+        python3 -B profile-system/validation/checks/audit_asset_paths.py
+        while IFS= read -r identity; do
+            [[ "$identity" == 'Brajesh Kumar|brajesh31.work@gmail.com|Brajesh Kumar|brajesh31.work@gmail.com' ]] || exit 1
+        done < <(git log --format='%an|%ae|%cn|%ce' "$publish_base"..HEAD)
+    done
     echo "main advanced while refreshing; regenerating from the new base."
 done
 
