@@ -1,8 +1,8 @@
-# Code of Conduct
+# Code of Conduct — Brajesh31 Developer Profile Ecosystem
 
 ## Our commitment
 
-Brajesh Kumar (`@brajesh31-dev`) is committed to a respectful, welcoming, and harassment-free environment for everyone participating in this repository. This applies to issues, pull requests, reviews, discussions, and other project spaces.
+Brajesh Kumar (`@brajesh31-dev`) is committed to a respectful, welcoming, and harassment-free environment for everyone participating in this repository. This applies to issues, pull requests, reviews, discussions, the profile and website contribution processes, and other project spaces.
 
 ## Expected behavior
 
@@ -101,3 +101,13 @@ A person's conduct outside project spaces is in scope when it is directly tied t
 ## Relationship to platform rules
 
 GitHub's Terms of Service and Community Guidelines continue to apply. This repository policy may add expectations for participation but does not supersede platform rules.
+
+## Collaboration across project subsystems
+
+Discuss visual designs, generation logic, analytics and research records on their merits. Do not use unverifiable performance claims or misleading attribution to dismiss other work. Respect the maintainer's approved scope and protected README composition while proposing improvements. A report that a feature cannot be used with a particular input method is technical feedback, not a request to disclose personal medical information.
+
+## Reporting workflow and proportionate handling
+
+For a private report, identify the affected interaction, relevant links or revision, and the behavior of concern. The maintainer may request additional context, assess immediate safety concerns, review available evidence and communicate a proportionate response when safe. Avoid public speculation about a report or its participants. A review may result in a request for clarification, a warning, correction of content, participation restrictions or no action if the concern cannot be substantiated. No guaranteed response time or independent moderation panel is established.
+
+When an issue includes both conduct and security concerns, use the private reporting route and do not reproduce exploitable details. See [SECURITY.md](SECURITY.md), [GOVERNANCE.md](GOVERNANCE.md) and [SUPPORT.md](SUPPORT.md). Preserve confidentiality and legitimate attribution in any public summary.
