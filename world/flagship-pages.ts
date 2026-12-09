@@ -3,7 +3,8 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import universe from "../profile-system/data/public/project-universe.json";
 import collection from "../profile-system/data/public/flagship-projects.json";
-import { mainPages } from "./src/navigation";
+import { mainPages, supplementaryPages } from "./src/navigation";
+import { agroTechCase, agroTechSections } from "./project-case-studies/agrotech-ai";
 
 const base = "https://brajesh31-dev.github.io/brajesh31-dev/";
 const gallery = base + "flagship-projects/";
@@ -15,7 +16,9 @@ const jsonLd = (value: object) => JSON.stringify(value).replace(/</g, "\\u003c")
 const style = `color-scheme:dark light;--bg:#0c0d10;--fg:#f5f6f8;--panel:#15171d;--accent:#90a6ff;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui`;
 const css = `:root{${style}} @media(prefers-color-scheme:light){:root{--bg:#f6f8fa;--fg:#1f2328;--panel:#fff;--accent:#0756a0}} main{max-width:56rem;margin:0 auto;padding:2rem 1.25rem 4rem} h1{line-height:1.15} a{color:var(--accent)} section,article{background:var(--panel);padding:1rem 1.25rem;margin-block:1rem;border:1px solid #77818b45;border-radius:.65rem} img{display:block;max-width:100%;height:auto;margin-block:1.25rem} small{letter-spacing:.09em;text-transform:uppercase} nav{display:flex;gap:1rem;flex-wrap:wrap} li{margin-bottom:.35rem} body{margin:0} .static-site-header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid #77818b45} .static-site-header a{text-decoration:none;color:var(--fg)} .static-site-top{max-width:1312px;margin:auto;padding:14px clamp(16px,4vw,64px);display:flex;align-items:center;justify-content:space-between;gap:10px} .static-brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-1px;line-height:1.1} .static-mark{display:grid;place-items:center;background:#4265ff;color:white;width:36px;height:36px;font-size:22px;letter-spacing:-2px} .static-brand small{display:block;font-size:8px;font-weight:500;letter-spacing:1.4px;margin-top:4px} .static-site-header .static-nav{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:0;max-width:1312px;margin:auto;padding-inline:clamp(16px,4vw,64px);border-top:1px solid #77818b45} .static-nav a{text-align:center;font-size:13px;font-weight:600;padding:11px 4px 13px;line-height:1.3;display:flex;align-items:center;justify-content:center;border-bottom:2px solid transparent} .static-nav a:hover,.static-nav a[data-parent=true]{color:var(--accent);border-bottom-color:#4265ff} .static-menu{display:none} .static-site-header .static-contact{background:#3659ed;color:#fff;padding:8px 13px;font-size:12px} .static-site-header .static-nav a:focus-visible,.static-site-header a:focus-visible{outline:2px solid var(--accent);outline-offset:2px} @media(max-width:900px){.static-site-header .static-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding-block:8px}.static-site-header details:not([open]) .static-nav{display:none}.static-menu{display:block;padding:9px 20px;cursor:pointer;font-size:13px}.static-nav a{justify-content:flex-start;text-align:left;padding:12px;border-bottom:1px solid #77818b45}} @media(min-width:901px){.static-site-header details:not([open]) .static-nav{display:grid}} @media(max-width:600px){.static-brand{font-size:15px}.static-brand small{font-size:7px;letter-spacing:.5px}.static-mark{width:31px;height:31px;font-size:19px}}`;
 
-function page(title: string, description: string, url: string, schema: object, main: string) {
+function page(title: string, description: string, url: string, schema: object, main: string, enhanced = false) {
+  const caseAssets = new URL(base).pathname + "case-assets/";
+  const searchEntries = [...mainPages, ...supplementaryPages].map(p => ({label:p.title, href:new URL(base).pathname+"#"+p.id})).concat(collection.projects.map(p=>({label:p.name,href:gallery+p.id+"/"})), agroTechSections.map(([id,label])=>({label:"AgroTech AI — "+label,href:"#"+id})));
   return `<!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8">
@@ -30,10 +33,11 @@ function page(title: string, description: string, url: string, schema: object, m
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">${jsonLd(schema)}</script>
 <style>${css}</style>
-</head><body><header class="static-site-header" data-site-header="shared-static"><div class="static-site-top"><a class="static-brand" href="${escape(new URL(base).pathname + "#home")}"><span class="static-mark">31.</span><span>brajesh.31<small>Developer Universe</small></span></a><a class="static-contact" href="${escape(new URL(base).pathname + "#contact-collaboration")}">Connect ↗</a></div><details open><summary class="static-menu">Main navigation</summary><nav class="static-nav" aria-label="Primary navigation">${mainPages.map(p => `<a href="${escape(new URL(base).pathname + "#" + p.id)}" title="${escape(p.title)}"${p.id === (url === base + "project-universe/" ? "world" : "projects") ? ' data-parent="true"' : ""}>${escape(p.label)}</a>`).join("")}</nav></details></header><script>const menu=document.querySelector(".static-site-header details");const media=matchMedia("(max-width:900px)");const sync=()=>{menu.open=!media.matches};sync();media.addEventListener("change",sync);</script><main>
+${enhanced ? `<link rel="stylesheet" href="${caseAssets}electric-case.css">` : ""}
+</head><body><header class="static-site-header" data-site-header="shared-static"><div class="static-site-top"><a class="static-brand" href="${escape(new URL(base).pathname + "#home")}"><span class="static-mark">31.</span><span>brajesh.31<small>Developer Universe</small></span></a>${enhanced ? `<div class="case-tools"><button type="button" id="case-search-open" aria-label="Search website">⌕</button><button type="button" id="case-theme" aria-label="Toggle theme">☼</button><button type="button" id="case-motion" aria-label="Pause animations">Ⅱ</button><a class="static-contact" href="${escape(new URL(base).pathname + "#contact-collaboration")}">Connect ↗</a></div>` : `<a class="static-contact" href="${escape(new URL(base).pathname + "#contact-collaboration")}">Connect ↗</a>`}</div><details open><summary class="static-menu">Main navigation</summary><nav class="static-nav" aria-label="Primary navigation">${mainPages.map(p => `<a href="${escape(new URL(base).pathname + "#" + p.id)}" title="${escape(p.title)}"${p.id === (url === base + "project-universe/" ? "world" : "projects") ? ' data-parent="true"' : ""}>${escape(p.label)}</a>`).join("")}</nav></details></header><script>const menu=document.querySelector(".static-site-header details");const media=matchMedia("(max-width:900px)");const sync=()=>{menu.open=!media.matches};sync();media.addEventListener("change",sync);</script><main>
 <nav aria-label="Project navigation">${htmlLink(new URL(base).pathname + "#projects", "Developer Universe Projects")} ${htmlLink(new URL(gallery).pathname, "Flagship Projects")}</nav>
 ${main}
-</main></body></html>\n`;
+</main>${enhanced ? `<dialog class="case-search" id="case-search" aria-labelledby="case-search-title"><h2 id="case-search-title">Search Developer Universe</h2><button type="button" id="case-search-close" aria-label="Close search">×</button><label for="case-query">Search pages, projects and sections</label><input id="case-query" type="search" placeholder="Search…"><p id="case-search-status" role="status"></p><ul>${searchEntries.map(e=>`<li>${htmlLink(e.href,e.label)}</li>`).join("")}</ul></dialog><script src="${caseAssets}electric-case.js" defer></script>` : ""}</body></html>\n`;
 }
 
 export function flagshipPages(): Plugin {
@@ -57,19 +61,30 @@ export function flagshipPages(): Plugin {
             about: person, mainEntity: { "@type": "ItemList", itemListElement: records.map((item, index) =>
               ({ "@type": "ListItem", position: index + 1, item })) } },
           `<h1>Flagship Projects</h1><p>${escape(collection.introduction)}</p>${items}`) });
+      for (const file of ["electric-case.css", "electric-case.js"]) {
+        this.emitFile({type:"asset",fileName:"case-assets/"+file,source:readFileSync(resolve("project-case-studies",file))});
+      }
       for (const project of collection.projects) {
         const url = gallery + project.id + "/";
+        const enhanced = project.id === "agrotech-ai";
+        if (enhanced) for (const view of ["exhibition","technical-view","marker"]) for (const theme of ["dark","light"]) {
+          const svg = readFileSync(resolve("../profile-system/generated/flagship-projects/projects",project.id,view,theme,"visual.svg"),"utf8");
+          const name = "flagship-projects/"+project.id+"/artwork/"+view+"-"+theme;
+          this.emitFile({type:"asset",fileName:name+".svg",source:svg});
+          const still=svg.replace(/<(animate(?:Transform|Motion)?|set)\b[^>]*(?:\/>|>[\s\S]*?<\/\1\s*>)/gi,"").replace(/<\/svg\s*>/i,"<style>*{animation:none!important;transition:none!important}.moving{display:none!important}.still{display:inline!important}</style></svg>");
+          this.emitFile({type:"asset",fileName:name+"-still.svg",source:still});
+        }
         const list = (items: string[]) => `<ul>${items.map(item => `<li>${escape(item)}</li>`).join("")}</ul>`;
         this.emitFile({ type: "asset", fileName: `flagship-projects/${project.id}/index.html`,
           source: page(project.seoTitle, project.seoDescription, url,
             { "@context": "https://schema.org", "@graph": [person,
               { "@type": "WebPage", url, mainEntity: { "@type": "CreativeWork", name: project.name,
                 description: project.description, about: project.category }, about: { "@id": person["@id"] } }] },
-            `<small>${escape(project.category)}</small><h1>${escape(project.name)}</h1><p>${escape(project.description)}</p>
+            enhanced ? agroTechCase(project,base) : `<small>${escape(project.category)}</small><h1>${escape(project.name)}</h1><p>${escape(project.description)}</p>
 <img alt="${escape(project.name)} conceptual technical illustration" src="${escape(project.artwork)}" width="620" height="352">
 <section><h2>Documented contribution</h2><p>${escape(project.contribution)}</p></section>
 <section><h2>Technologies</h2>${list(project.technologies)}<h2>Highlights</h2>${list(project.highlights)}</section>
-<p>${htmlLink(project.destination, "Explore Project")} · ${htmlLink(project.atlas, "README Project Atlas")} · ${htmlLink(collection.portfolio, "Portfolio")}</p>`) });
+<p>${htmlLink(project.destination, "Explore Project")} · ${htmlLink(project.atlas, "README Project Atlas")} · ${htmlLink(collection.portfolio, "Portfolio")}</p>`, enhanced) });
       }
       const universeUrl = base + "project-universe/";
       const views = [["constellation", "Project Constellation"], ["launch", "Project Launch Sequence"],
