@@ -1,0 +1,41 @@
+/* Page 32: scoped audio intelligence laboratory. */
+.sed-page .sed-hero-art{background:#141124;border-color:#393450;color:#cbb6ff}
+.sed-page .sed-wave-pulse{transform-origin:210px 165px;animation:sed-pulse 2s ease-in-out infinite}
+@keyframes sed-pulse{50%{opacity:.5;transform:scaleY(.65)}}
+html[data-case-paused=true] .sed-page .sed-wave-pulse{animation-play-state:paused}
+.sed-page .sed-four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.sed-page .sed-five{grid-template-columns:repeat(5,minmax(0,1fr))}
+.sed-page .sed-six{grid-template-columns:repeat(3,minmax(0,1fr))}
+.sed-page .sed-two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sed-page .case-symbol{color:var(--accent)}
+.sed-page .sed-console{background:#0d101b;color:#edf0ff;border:1px solid #383d57;padding:0 14px 14px;margin-top:24px}
+.sed-page .sed-toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid #383d57}
+.sed-page .sed-toolbar .case-actions{margin:0}
+.sed-page .sed-console .case-mono{color:#b0b9e0}
+.sed-page .sed-console .case-button{color:white}
+.sed-page .sed-console select{background:#191d31;color:#f1eeff;border:1px solid #535b7b;padding:10px;font:inherit}
+.sed-page .sed-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0}
+.sed-page .sed-darkpanel{border:1px solid #343b54;background:#151a2b;padding:clamp(12px,2vw,20px);min-width:0}
+.sed-page .sed-darkpanel small,.sed-page .sed-darkpanel p{color:#bfc6de}
+.sed-page .sed-metrics strong{display:block;font-size:clamp(24px,3.5vw,40px);letter-spacing:-.045em;margin:7px 0}
+.sed-page .sed-console-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:10px}
+.sed-page .sed-chart{background:#0d1220;border:1px solid #2c3752}
+.sed-page .sed-chart svg{display:block;width:100%}
+.sed-page .sed-axis{display:flex;justify-content:space-between;gap:8px;color:#b0b9de;font:11px monospace;padding:10px 0 16px}
+.sed-page .sed-prediction{background:linear-gradient(135deg,#342a64,#1b294b);border:1px solid #6e63ad;padding:20px;margin:15px 0}
+.sed-page .sed-prediction strong{display:block;font-size:clamp(27px,4vw,38px);letter-spacing:-.04em;line-height:1.1;margin:10px 0}
+.sed-page .sed-prob-row{display:grid;grid-template-columns:65px minmax(0,1fr) 40px;gap:8px;align-items:center;font-size:12px;margin:14px 0}
+.sed-page .sed-prob-track{background:#252f49;height:11px}
+.sed-page .sed-prob-fill{height:100%;background:#a99aff}
+.sed-page .sed-events{margin-top:10px}
+.sed-page .sed-event{display:grid;grid-template-columns:75px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid #343b54;font:12px/1.5 monospace}
+.sed-page .sed-event span:first-child{color:#b0b9de}
+.sed-page #sed-length-slider{width:100%;accent-color:#4265ff;display:block;margin:18px 0 25px}
+.sed-page .sed-sequence{display:flex;gap:3px;margin:14px 0 20px}
+.sed-page .sed-sequence span{flex:1;min-width:0;height:24px;border:1px solid var(--line);background:var(--panel)}
+.sed-page .sed-sequence span[data-kind=real]{background:#5277e5;border-color:#5277e5}
+.sed-page .sed-sequence span[data-kind=padding]{background:repeating-linear-gradient(135deg,#8b80c8 0,#8b80c8 2px,transparent 2px,transparent 5px);border-color:#8b80c8}
+.sed-page .sed-sequence span[data-kind=excess]{background:#c27e58;border-color:#c27e58}
+@media(max-width:900px){.sed-page .sed-four,.sed-page .sed-five,.sed-page .sed-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.sed-page .sed-console-grid{grid-template-columns:1fr}}
+@media(max-width:550px){.sed-page .sed-six{grid-template-columns:repeat(2,minmax(0,1fr))}.sed-page .sed-console{padding-inline:8px}.sed-page .sed-prob-row{grid-template-columns:55px minmax(0,1fr) 36px}}
+@media(prefers-reduced-motion:reduce){.sed-page .sed-wave-pulse{animation:none}}
