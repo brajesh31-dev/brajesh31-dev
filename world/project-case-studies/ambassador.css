@@ -1,0 +1,40 @@
+/* Page 29 — scoped Electric community workspace. */
+.ambassador-case .case-hero h1{font-size:clamp(42px,6.3vw,100px);overflow-wrap:anywhere}
+.ambassador-case .amb-hero,.ambassador-case .amb-studio,.ambassador-case .amb-architecture{background:#101827;color:#e6edff;border:1px solid #35425c}
+.ambassador-case .amb-hero svg{background:radial-gradient(ellipse at center,#294478,#101827 75%)}
+.ambassador-case .amb-orbit{transform-origin:300px 176px;animation:amb-orbit 35s linear infinite}
+.ambassador-case .amb-signal{animation:amb-signal 3s linear infinite}
+@keyframes amb-orbit{to{transform:rotate(360deg)}}@keyframes amb-signal{to{stroke-dashoffset:-40}}
+html[data-case-paused=true] .ambassador-case .amb-orbit,html[data-case-paused=true] .ambassador-case .amb-signal{animation-play-state:paused}
+.ambassador-case .amb-bar,.ambassador-case .amb-hero .case-caption{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:15px;background:#182237;color:#b5c9ef}
+.ambassador-case .case-strip,.ambassador-case .case-stack{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ambassador-case .amb-dashbody{display:grid;grid-template-columns:160px minmax(0,1fr)}
+.ambassador-case .amb-side{background:#182237;padding:18px 12px;border-right:1px solid #35425c}
+.ambassador-case .amb-side button{display:block;width:100%;padding:12px 8px;text-align:left;background:transparent;border:0;color:#b5c9ef;font-size:13px}
+.ambassador-case .amb-side button[aria-pressed=true]{background:#3659ed;color:#fff}
+.ambassador-case .amb-dashmain{padding:clamp(14px,3vw,30px);min-width:0}
+.ambassador-case .amb-studio .case-mono{color:#b5c9ef}
+.ambassador-case .amb-studio .case-button:not(.case-primary){background:#23365d;color:#e6edff;border-color:#496396}
+.ambassador-case .amb-studio .case-button{min-height:44px}
+.ambassador-case .amb-studio button:focus-visible{outline-color:#a6bcff}
+.ambassador-case .amb-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}
+.ambassador-case .amb-stats>div{background:#182237;border:1px solid #35425c;padding:clamp(9px,2vw,20px);min-width:0}
+.ambassador-case .amb-stats strong{display:block;font-size:clamp(24px,4vw,40px);line-height:1.2;margin:5px 0}
+.ambassador-case .amb-stats small{font-size:11px;color:#b5c9ef;letter-spacing:0;text-transform:none}
+.ambassador-case .amb-record{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px solid #35425c;padding:16px 0}
+.ambassador-case .amb-record strong{display:block;font-size:15px}.ambassador-case .amb-record small{display:block;color:#b5c9ef;font-size:11px;margin-top:5px;letter-spacing:0;text-transform:none}
+.ambassador-case .amb-record-actions{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+.ambassador-case .amb-state{padding:6px 8px;border:1px solid #496396;color:#b5c9ef;font:11px Consolas,monospace;text-transform:uppercase}
+.ambassador-case .amb-state.approved{border-color:#72b49c;color:#a8e7d1}.ambassador-case .amb-state.revision{border-color:#aa8762;color:#f2cb9d}
+.ambassador-case .amb-note{font-size:13px;opacity:.82}
+.ambassador-case .amb-flow{display:flex;flex-direction:column;align-items:center;gap:6px}.ambassador-case .amb-flow button{width:min(100%,340px)}
+.ambassador-case .amb-architecture{margin:24px 0;max-width:950px}.ambassador-case .amb-architecture svg{display:block;width:100%;max-height:520px}
+.ambassador-case .amb-symbol{display:grid;place-items:center;width:44px;height:44px;background:#101827;color:#90a6ff;border:1px solid #35425c;font:24px Consolas,monospace}
+.ambassador-case .amb-provenance,.ambassador-case .amb-directory{border-top:1px solid var(--line);margin:24px 0}
+.ambassador-case .amb-provenance>div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding:17px 0}
+.ambassador-case .amb-provenance dd{margin:0;color:var(--accent);text-align:right;overflow-wrap:anywhere}
+.ambassador-case .amb-directory a{display:grid;grid-template-columns:36px minmax(0,1fr) 22px;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:17px 0}
+.ambassador-case .amb-directory small{display:block;color:var(--fg);opacity:.7;letter-spacing:0;text-transform:none}
+.ambassador-case .amb-signature{font-size:clamp(46px,13vw,150px);letter-spacing:-.09em;font-weight:850;text-align:center}.ambassador-case .amb-signature b{color:#4265ff}
+@media(max-width:750px){.ambassador-case .amb-dashbody{grid-template-columns:1fr}.ambassador-case .amb-side{display:flex;flex-wrap:wrap;gap:4px;border-right:0;border-bottom:1px solid #35425c;padding:8px}.ambassador-case .amb-side button{flex:1;width:auto;min-width:65px;text-align:center;padding:11px 5px;font-size:11px}.ambassador-case .case-stack{grid-template-columns:repeat(2,minmax(0,1fr))}.ambassador-case .case-strip>div{padding:10px}.ambassador-case .case-strip .case-mono{font-size:9px;overflow-wrap:anywhere}.ambassador-case .amb-stats{gap:6px}.ambassador-case .amb-stats small{font-size:10px}.ambassador-case .amb-provenance>div{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.ambassador-case .amb-orbit,.ambassador-case .amb-signal{animation:none}}
