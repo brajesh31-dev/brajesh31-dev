@@ -464,7 +464,7 @@ try {
       assert.equal(await rpg.locator(".rg-item").count(),6);
       await rpg.locator(".rg-item").filter({hasText:"Coffee"}).click();
       assert.equal(await rpg.locator(".rg-item-detail h3").innerText(),"Coffee");
-      assert.equal(await rpg.locator(".rg-item-detail a").getAttribute("href"),"#e-lounge");
+      assert.equal(await rpg.locator(".rg-item-detail a").getAttribute("href"),"#developer-lounge");
       const quests=rpg.locator("#rg-quests");
       assert.equal(await quests.locator(".rg-quest").count(),8);
       for(const [status,count] of [["Documented",5],["Ongoing",1],["Future lab",2],["All quests",8]]){
@@ -1407,6 +1407,66 @@ try {
       await page.evaluate(()=>window.scrollTo(0,0));
       await page.screenshot({path:resolve(output,name+"-ambassador-case.png")});
       report.checks.push({name,ambassadorCase:{roles:2,onboarding:true,proofReview:true,chapters:true,events:true,finance:true,modules:6,originalViews:3,sharedNavigation:true}});
+    }
+    // Page 31: synthetic records only, with counter consistency and shared navigation.
+    {
+      const response=await page.goto(base+"/brajesh31-dev/flagship-projects/self-healing-ids/",{waitUntil:"domcontentloaded"});
+      assert.equal(response?.status(),200);
+      const ids=page.locator(".ids-case");
+      await ids.waitFor();
+      assert.equal(await page.locator(".static-nav a").count(),10);
+      assert.equal(await page.locator('link[rel="canonical"]').getAttribute("href"),"https://brajesh31-dev.github.io/brajesh31-dev/flagship-projects/self-healing-ids/");
+      const counter=async key=>Number(await ids.locator('[data-counter="'+key+'"] strong').innerText());
+      await ids.locator("#ids-single").click();
+      assert.equal(await counter("processed"),1);
+      assert.equal(await counter("normal"),1);
+      assert.equal(await counter("actions"),0);
+      await ids.locator("#ids-scenario").selectOption("dos");
+      await ids.locator("#ids-single").click();
+      assert.match(await ids.locator("#ids-decision").innerText(),/Rate-limit/);
+      assert.equal(await ids.locator('[data-ids-node="dos"]').getAttribute("data-active"),"true");
+      await ids.locator("#ids-batch").click();
+      assert.equal(await counter("processed"),52);
+      assert.equal(await counter("normal"),31);
+      assert.equal(await counter("alert"),21);
+      assert.equal(await counter("actions"),21);
+      assert.equal(await ids.locator(".ids-packet.normal").count(),30);
+      assert.equal(await ids.locator(".ids-packet.alert").count(),20);
+      assert.equal(await ids.locator(".ids-logrow").count(),52);
+      await ids.locator("#ids-log-filter").selectOption("normal");
+      assert.equal(await ids.locator(".ids-logrow").count(),31);
+      await ids.locator("#ids-log-filter").selectOption("alert");
+      assert.equal(await ids.locator(".ids-logrow").count(),21);
+      await ids.locator("#ids-reset").click();
+      assert.equal(await counter("processed"),0);
+      assert.equal(await ids.locator(".ids-logrow").count(),0);
+      await ids.locator('[data-ids-playbook="recon"]').click();
+      assert.match(await ids.locator("#ids-decision").innerText(),/Filter source/);
+      assert.equal(await counter("actions"),1);
+      assert.equal(await ids.locator("[data-case-node]").count(),3);
+      await ids.locator("[data-case-node]").nth(1).click();
+      assert.match(await ids.locator("#case-node-title").innerText(),/Decision tree/);
+      assert.equal(await ids.locator(".case-tech").count(),6);
+      assert.equal(await ids.locator(".ids-directory a").count(),10);
+      for(const kind of ["exhibition","technical-view","marker"]){
+        await ids.locator('[data-case-art="'+kind+'"]').click();
+        const img=ids.locator("#case-art");
+        await img.scrollIntoViewIfNeeded();
+        await img.evaluate(el=>el.decode());
+        assert((await img.getAttribute("src")).includes(kind+"-"));
+      }
+      await page.locator("#case-theme").click();
+      await ids.locator("#case-art").evaluate(el=>el.decode());
+      await page.locator("#case-motion").click();
+      await ids.locator("#case-art").evaluate(el=>el.decode());
+      await page.locator("#case-search-open").click();
+      await page.locator("#case-query").fill("Self-Healing IDS — Security operations center");
+      assert.equal(await page.locator("#case-search li:not([hidden])").count(),1);
+      await page.locator("#case-search-close").click();
+      assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"IDS horizontal overflow");
+      await page.evaluate(()=>window.scrollTo(0,0));
+      await page.screenshot({path:resolve(output,name+"-ids-case.png")});
+      report.checks.push({name,idsCase:{tiers:3,syntheticSequence:50,counters:true,filter:true,playbooks:4,originalViews:3,sharedNavigation:true}});
     }
     for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
       const response=await page.goto(base+"/brajesh31-dev/"+path,{waitUntil:"domcontentloaded"});
