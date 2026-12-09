@@ -22,6 +22,7 @@ import { ElectricLounge } from "./ElectricLounge";
 import { ElectricContact } from "./ElectricContact";
 import { ElectricExploring } from "./ElectricExploring";
 import { ElectricChangelog } from "./ElectricChangelog";
+import { ElectricAccessibility } from "./ElectricAccessibility";
 import { SiteHeader } from "./SiteHeader";
 import { resolveHash, type View, type Theme } from "./navigation";
 
@@ -99,6 +100,7 @@ function App() {
       view==="contact-collaboration" ? <ElectricContact paused={paused}/> :
       view==="currently-exploring" ? <ElectricExploring paused={paused} anchor={anchor}/> :
       view==="website-changelog" ? <ElectricChangelog paused={paused} anchor={anchor}/> :
+      view==="accessibility" ? <ElectricAccessibility paused={paused} theme={theme} toggleTheme={()=>manualTheme(theme==="nebula"?"aurora":"nebula")} toggleMotion={()=>setPaused(value=>!value)}/> :
       <ElectricKnowledge paused={paused} anchor={anchor}/> }
   </div>;
 }
