@@ -17,6 +17,9 @@ on:
       - 'profile-system/validation/checks/verify_readme_external.py'
       - 'profile-system/validation/checks/verify_repeat_generation.py'
       - 'world/src/**'
+      - 'world/project-case-studies/**'
+      - 'world/site-information/**'
+      - 'profile-system/config/integrations/wakatime.json'
       - 'world/flagship-pages.ts'
 
 permissions:
