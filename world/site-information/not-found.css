@@ -1,0 +1,64 @@
+/* Page 40 shared recovery experience; works in the SPA and static error document. */
+.nf-page{--nf-bg:var(--electric-bg,var(--bg,#0c0d10));--nf-fg:var(--electric-fg,var(--fg,#f5f6f8));--nf-panel:var(--electric-panel,var(--panel,#15171d));--nf-line:var(--electric-line,var(--line,#30333b));--nf-accent:var(--electric-accent,var(--accent,#90a6ff));background:var(--nf-bg);color:var(--nf-fg);font:16px/1.6 Inter,Helvetica,Arial,sans-serif;overflow:hidden}
+.nf-page *{box-sizing:border-box}
+.nf-page [hidden]{display:none!important}
+.nf-page a{color:var(--nf-fg);text-decoration:none}
+.nf-page :focus-visible{outline:3px solid var(--nf-accent);outline-offset:4px}
+.nf-page section{margin:0;padding:0;border:0;border-radius:0;border-bottom:1px solid var(--nf-line);background:transparent;scroll-margin-top:155px}
+.nf-page .nf-wrap{max-width:1440px;margin:auto;padding:clamp(32px,5vw,72px) clamp(20px,5vw,80px)}
+.nf-page .nf-meta,.nf-page .nf-caption{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.nf-page .nf-mono{font:500 11px/1.6 monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--nf-accent)}
+.nf-page .nf-hero,.nf-page .nf-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,4vw,50px);align-items:start;margin-top:24px}
+.nf-page .nf-hero{align-items:center}
+.nf-page h1{font-size:clamp(52px,9vw,126px);letter-spacing:-.075em;line-height:.94;margin:20px 0}
+.nf-page h2{font-size:clamp(34px,5vw,70px);letter-spacing:-.06em;line-height:1.04;margin:20px 0}
+.nf-page h1 em,.nf-page h2 em{font-style:normal;color:var(--nf-accent)}
+.nf-page h3{font-size:clamp(20px,2vw,28px);letter-spacing:-.035em;line-height:1.2;margin:12px 0}
+.nf-page p{max-width:72ch;line-height:1.7;overflow-wrap:anywhere}
+.nf-page .nf-art,.nf-page .nf-diagnostic{background:#0b1221;color:#dce8ff;border:1px solid #354865;padding:18px;min-width:0}
+.nf-page .nf-art svg{width:100%;display:block}
+.nf-page .nf-art .nf-caption{border-top:1px solid #354865;padding-top:12px;color:#c2d0e8}
+.nf-page .nf-satellite{transform-origin:210px 170px;animation:nf-orbit 22s linear infinite}
+.nf-page .nf-beacon{animation:nf-beacon 3s ease-in-out infinite}
+.nf-page .nf-signal{stroke-dasharray:5 8;animation:nf-signal 2s linear infinite}
+@keyframes nf-orbit{to{transform:rotate(360deg)}}
+@keyframes nf-beacon{50%{opacity:.3}}
+@keyframes nf-signal{to{stroke-dashoffset:-39}}
+html[data-case-paused=true] .nf-page .nf-satellite,html[data-case-paused=true] .nf-page .nf-beacon,html[data-case-paused=true] .nf-page .nf-signal,.nf-paused .nf-page .nf-satellite,.nf-paused .nf-page .nf-beacon,.nf-paused .nf-page .nf-signal{animation-play-state:paused}
+.nf-page .nf-panel{background:var(--nf-panel);border:1px solid var(--nf-line);padding:clamp(16px,2.5vw,28px);min-width:0;border-radius:0;margin:0}
+.nf-page .nf-panel code{display:block;overflow-wrap:anywhere;margin:8px 0;color:var(--nf-accent)}
+.nf-page .nf-panel small{display:block;overflow-wrap:anywhere}
+.nf-page .nf-actions,.nf-page .nf-filters{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:18px 0}
+.nf-page .nf-button{display:inline-flex;justify-content:center;align-items:center;border:1px solid var(--nf-line);background:transparent;color:var(--nf-fg);font:650 13px/1.4 Inter,Helvetica,Arial,sans-serif;padding:12px 16px;cursor:pointer;text-decoration:none}
+.nf-page .nf-button:hover{border-color:var(--nf-accent)}
+.nf-page .nf-primary,.nf-page button[aria-pressed=true]{background:#3659ed;color:#fff;border-color:#3659ed}
+.nf-page .nf-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--nf-panel);border-block:1px solid var(--nf-line)}
+.nf-page .nf-strip>div{padding:clamp(15px,3vw,30px);border-right:1px solid var(--nf-line)}
+.nf-page .nf-strip strong{display:block;font-size:clamp(22px,3vw,38px);letter-spacing:-.05em;margin:6px 0}
+.nf-page .nf-subnav{display:flex;gap:18px;flex-wrap:wrap;padding-block:16px;border-bottom:1px solid var(--nf-line);font-size:13px}
+.nf-page .nf-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.nf-page .nf-card{display:flex;flex-direction:column}
+.nf-page .nf-card p{flex:1}
+.nf-page .nf-symbol{font-size:32px;color:var(--nf-accent);margin-top:14px}
+.nf-page .nf-field{display:grid;gap:8px;font-weight:600;margin:16px 0}
+.nf-page .nf-field input{min-width:0;width:100%;background:var(--nf-bg);color:var(--nf-fg);border:1px solid var(--nf-line);padding:13px;font:inherit}
+.nf-page .nf-result{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:15px 0;border-top:1px solid var(--nf-line)}
+.nf-page .nf-result small{display:block;opacity:.8;font-size:12px;text-transform:none;letter-spacing:0}
+.nf-page .nf-result:hover strong,.nf-page .nf-result>span:last-child{color:var(--nf-accent)}
+.nf-page .nf-directory{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px;margin-top:16px}
+.nf-page .nf-diagnostic .nf-mono{color:#a7bce5}
+.nf-page .nf-diagnostic .nf-field input{background:#141e32;color:#fff;border-color:#45597e}
+.nf-page .nf-diagnostic .nf-button{color:#fff;border-color:#45597e}
+.nf-page .nf-diagnostic pre{white-space:pre-wrap;overflow-wrap:anywhere;color:#c0d4fb;font:13px/1.8 monospace}
+.nf-page .nf-faq details{padding:16px 0;border-top:1px solid var(--nf-line)}
+.nf-page .nf-faq summary{cursor:pointer;font-weight:650}
+.nf-page .nf-cta{background:#3659ed;color:#fff}
+.nf-page .nf-cta .nf-mono,.nf-page .nf-cta a{color:#fff}
+.nf-page .nf-cta .nf-button{border-color:#fff}
+.nf-page footer{background:var(--nf-panel);border:0;margin:0;padding:0;max-width:none}
+.nf-page .nf-footer{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:24px}
+.nf-page .nf-footer nav{display:grid;align-content:start;gap:10px}
+.nf-page footer .nf-caption{border-top:1px solid var(--nf-line);padding-top:20px;margin-top:24px;font-size:12px}
+@media(max-width:850px){.nf-page .nf-hero,.nf-page .nf-split{grid-template-columns:1fr}.nf-page .nf-strip,.nf-page .nf-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:500px){.nf-page .nf-grid,.nf-page .nf-directory,.nf-page .nf-footer{grid-template-columns:1fr}.nf-page h1{font-size:clamp(48px,12vw,76px)}}
+@media(prefers-reduced-motion:reduce){.nf-page .nf-satellite,.nf-page .nf-beacon,.nf-page .nf-signal{animation:none}}
