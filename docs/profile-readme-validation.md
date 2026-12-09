@@ -1,4 +1,28 @@
-# Profile README redesign validation
+# Profile README validation and historical redesign record
+
+## Current verification contract
+
+The approved root README is protected from manual documentation edits. Authorized header and journal writers may refresh their controlled regions. Treat the actual checkout revision, [managed profile guide](profile/README.md), [ownership registry](../profile-system/config/output-ownership.json), and [manifest](../profile-system/ASSET_MANIFEST.json) as canonical. The historical redesign notes below describe their original checkpoint and are not a list of all current paths or workflows.
+
+| Check | Purpose |
+| --- | --- |
+| [validate_readme_integration.py](../profile-system/validation/checks/validate_readme_integration.py) | Managed regions, integration structure and local references |
+| [audit_asset_paths.py](../profile-system/validation/checks/audit_asset_paths.py) | Canonical assets and output ownership |
+| [verify_final_profile.py](../profile-system/validation/checks/verify_final_profile.py) | Manifest, SVGs, source references, direct action pins and lock integrity |
+| [verify_repeat_generation.py](../profile-system/validation/checks/verify_repeat_generation.py) | Repeated offline generation from the same committed snapshot |
+| [verify_browser.mjs](../profile-system/validation/checks/verify_browser.mjs) | Local README image rendering and website browser evidence |
+| [verify_readme_external.py](../profile-system/validation/checks/verify_readme_external.py) | Bounded external URL response observations; not a universal availability guarantee |
+| [verify_documentation_paths.py](../profile-system/validation/checks/verify_documentation_paths.py) | Tracked relative Markdown link and image targets; not fragment validation |
+
+The current [audit workflow](workflows/audit-repository-structure.md) runs these checks together with ten generator section unit-test suites, publisher fixtures, website build, dependency audit and route/acceptance testing. The [automation handbook](workflows/README.md) lists all 14 current executable workflows. Retired productive-time and metrics definitions from early design phases are not active; do not restore obsolete files solely because they appear in old documentation.
+
+## Evidence rules
+
+Record the exact SHA and step conclusions. Keep historical success separate from a current candidate. An HTTP 403, 429 or provider-specific blocked response does not establish that a destination is deleted; record and manually investigate rather than silently removing a link. Do not claim an independent security or accessibility certification. Consult the [release programme](release-programme.md) and [workflow verification record](workflows/verification.md).
+
+## Historical redesign record (preserved)
+
+The following text describes the original redesign checkpoint. Names and paths may have since been replaced by canonical generators. Use the current references above for operational instructions.
 
 ## Preserved
 
