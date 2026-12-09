@@ -13,7 +13,7 @@ trim_trailing_whitespace = false
 indent_style = space
 indent_size = 2
 
-[*.{html,css,js,ts,svg}]
+[*.{html,css,js,mjs,ts,tsx,svg}]
 indent_style = space
 indent_size = 2
 
@@ -23,3 +23,11 @@ indent_size = 4
 
 [Makefile]
 indent_style = tab
+
+[*.py]
+indent_style = space
+indent_size = 4
+
+[*.sh]
+indent_style = space
+indent_size = 4
