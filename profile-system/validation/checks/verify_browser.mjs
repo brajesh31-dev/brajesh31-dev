@@ -1073,6 +1073,77 @@ try {
       await page.screenshot({path:resolve(output,name+"-electric-publications.png")});
       report.checks.push({name,electricPublications:{references:5,originalArtwork:7,filters:true,readingDesk:true,sessionPersistence:true,volumeViewer:true,globalSearch:true,sharedHeader:true}});
     }
+    // Page 19: local gameplay, original arcade exhibits and persistent navigation.
+    {
+      await page.goto(base+"/brajesh31-dev/#home",{waitUntil:"domcontentloaded"});
+      const header=page.locator("[data-site-header=shared]");
+      await header.evaluate(el=>el.dataset.arcadePersistence="verified");
+      await page.getByRole("link",{name:"Open Developer Arcade ↗",exact:true}).click();
+      const arcade=page.locator(".electric-arcade");
+      await arcade.waitFor();
+      assert.equal(await header.getAttribute("data-arcade-persistence"),"verified");
+      assert.deepEqual(await header.locator(".site-nav a").evaluateAll(links=>links.map(a=>a.hash)),views.map(v=>"#"+v));
+      const console=arcade.locator(".da-console");
+      const status=console.locator("[data-arcade-status]");
+      assert.equal(await status.innerText(),"Ready");
+      await console.getByRole("button",{name:"Start ▶",exact:true}).click();
+      assert.equal(await status.innerText(),"Playing");
+      await console.getByRole("button",{name:"Pause Ⅱ",exact:true}).click();
+      assert.equal(await status.innerText(),"Paused");
+      await console.getByRole("button",{name:"Resume ▶",exact:true}).click();
+      await console.getByRole("button",{name:"Reset ↻",exact:true}).click();
+      assert.equal(await status.innerText(),"Ready");
+      const games=arcade.getByRole("group",{name:"Playable games",exact:true});
+      await games.getByRole("button",{name:"Breakout",exact:true}).click();
+      await console.getByRole("button",{name:"Start ▶",exact:true}).click();
+      await console.getByRole("button",{name:"Left",exact:true}).click();
+      await console.getByRole("button",{name:"Pause Ⅱ",exact:true}).click();
+      assert.equal(await status.innerText(),"Paused");
+      await games.getByRole("button",{name:"Minesweeper",exact:true}).click();
+      const mines=console.getByRole("group",{name:"Minesweeper board",exact:true});
+      assert.equal(await mines.locator("button").count(),64);
+      await console.getByRole("button",{name:"Start ▶",exact:true}).click();
+      await mines.locator("button").first().click();
+      assert.notEqual(await status.innerText(),"Game over");
+      assert(Number(await console.locator("[data-arcade-score]").innerText())>0);
+      if(await status.innerText()==="Playing"){
+        await console.getByRole("button",{name:"Flag mode ⚑",exact:true}).click();
+        const hidden=mines.getByRole("button",{name:/unrevealed/}).first();
+        await hidden.click();
+        assert.equal(await mines.locator(".flagged").count(),1);
+        await mines.locator(".flagged").click();
+        assert.equal(await mines.locator(".flagged").count(),0);
+      }
+      await console.getByRole("button",{name:"Reset ↻",exact:true}).click();
+      assert.equal(await mines.locator(".opened,.flagged").count(),0);
+      const exhibits=arcade.getByRole("group",{name:"Original arcade exhibits",exact:true});
+      for(const label of ["Snake","Pacman","Space Shooter","Breakout","Minesweeper"]){
+        await exhibits.getByRole("button",{name:label,exact:true}).click();
+        const art=arcade.locator("#da-exhibits .da-art");
+        if(label==="Space Shooter"&&await arcade.evaluate(el=>el.classList.contains("e-paused"))){
+          assert.match(await art.innerText(),/motion is paused/);
+        }else{
+          const img=art.locator("img");
+          await img.scrollIntoViewIfNeeded();
+          await img.evaluate(el=>el.decode());
+        }
+      }
+      const tetris=arcade.locator("#da-tetris img");
+      await tetris.scrollIntoViewIfNeeded();
+      await tetris.evaluate(el=>el.decode());
+      assert.equal(await arcade.getByRole("link",{name:"Play official Tetris ↗",exact:true}).getAttribute("href"),"https://play.tetris.com/play-now");
+      await arcade.getByRole("button",{name:"Reset local records",exact:true}).click();
+      assert.deepEqual(await arcade.locator(".da-score-row span:last-child").allTextContents(),["0 pts","0 pts","0 wins"]);
+      await page.goto(base+"/brajesh31-dev/#da-game-snake",{waitUntil:"domcontentloaded"});
+      await games.getByRole("button",{name:"Snake",exact:true}).waitFor();
+      assert.equal(await games.getByRole("button",{name:"Snake",exact:true}).getAttribute("aria-pressed"),"true");
+      await page.goto(base+"/brajesh31-dev/#developer-arcade",{waitUntil:"domcontentloaded"});
+      await arcade.waitFor();
+      await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
+      assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"Developer Arcade horizontal overflow");
+      await page.screenshot({path:resolve(output,name+"-electric-arcade.png")});
+      report.checks.push({name,electricArcade:{playableGames:3,originalArtwork:6,gameLifecycle:true,firstCellSafe:true,flagging:true,localRecords:true,sharedHeader:true}});
+    }
     // Supplementary pages use the same main route catalog, not extra navbar entries.
     for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
       const response=await page.goto(base+"/brajesh31-dev/"+path,{waitUntil:"domcontentloaded"});
