@@ -27,7 +27,7 @@ def build(config, snapshot, view):
     latest = max((r["lastAttemptedAt"] for r in snapshot["sources"].values() if r["lastAttemptedAt"]), default=None)
     freshness = timedelta(hours=config["header"]["freshHours"])
     evidence = {**URLS, "github": f'https://api.github.com/users/{identity["username"]}',
-                "wakatime": f'https://wakatime.com/@{config["waka"]["account"]}'}
+                "wakatime": config["waka"].get("profileUrl", f'https://wakatime.com/@{config["waka"]["account"]}')}
 
     def row(key, label, value, scope, source, entry=None):
         provider = snapshot["sources"][source]
