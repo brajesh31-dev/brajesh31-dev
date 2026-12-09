@@ -6,7 +6,7 @@ Animated repository visualizations for [Brajesh Kumar](https://github.com/brajes
 
 The inventory includes the profile repository when eligible. Recent views exclude forks, archived and disabled repositories. Newness follows repository creation time. Language totals sum GitHub language bytes across eligible repositories.
 
-Published snapshot verified 2026-12-09T12:09:36+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
+Published snapshot verified 2026-12-09T12:39:16+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
 The graphics respect reduced-motion preferences. The links and repository details below are available independently of the animations.
 
 [Interactive profile on GitHub](https://github.com/brajesh31-dev) · [Portfolio](https://brajesh31.com/) · [Developer Universe archive](https://brajesh31-dev.github.io/brajesh31-dev/project-universe/)
@@ -53,7 +53,7 @@ Repository stars rotate with colored language arms, and star size reflects GitHu
 
 ## Developer Solar System
 
-Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: Python (3,774,716 bytes), TypeScript (1,175,200 bytes), HTML (416,814 bytes), JavaScript (402,710 bytes), CSS (67,421 bytes), PowerShell (29,926 bytes), Shell (18,155 bytes), HCL (10,983 bytes), Dockerfile (10,697 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes)
+Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: Python (3,774,716 bytes), TypeScript (1,233,508 bytes), HTML (416,814 bytes), JavaScript (407,594 bytes), CSS (77,875 bytes), PowerShell (29,926 bytes), Shell (18,155 bytes), HCL (10,983 bytes), Dockerfile (10,697 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes)
 
 - [oralvision-ai](https://github.com/brajesh31-dev/oralvision-ai) · 2026-12-08 · Python · 0 stars
 - [taskforge-ai](https://github.com/brajesh31-dev/taskforge-ai) · 2026-12-08 · Python · 0 stars
