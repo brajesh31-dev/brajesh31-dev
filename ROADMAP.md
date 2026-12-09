@@ -1,5 +1,26 @@
 # Repository roadmap
 
+## Current programme — full repository release preparation
+
+The complete profile ecosystem is now the release scope, not only Developer Universe. The 40 website destinations are implemented in source; historical audit outcomes must not be confused with current revision acceptance. The approved main README must not be manually changed during this programme. Existing authorized scheduled updates remain in place.
+
+| Phase | Scope | Acceptance |
+| --- | --- | --- |
+| R01 | Root foundation, governance, community templates | Current policies, safe configuration, ownership and linked documentation |
+| R02 | Profile documentation | Managed README sections, identity, engineering, research and achievements |
+| R03 | Generators, assets and data | Canonical catalog, manifest, output ownership, visualization and schema guides |
+| R04 | Automation and integrations | All existing workflows, real triggers, permissions, secrets, output and recovery |
+| R05 | Developer Universe | Complete 40-page implementation and design documentation |
+| R06 | Repository-wide QA | Actual profile, generator, security, accessibility, link and browser checks |
+| R07 | Release engineering | Reviewed candidate, documentation, artifact rights, manifest and integrity |
+| R08 | Official repository release | Verified unused tag, published release and confirmed artifacts/deployment |
+
+Proposed stable version: v1.0.0, subject to tag availability and all release gates. Track working status in [docs/release-programme.md](docs/release-programme.md). See [RELEASE.md](RELEASE.md) for acceptance and [GOVERNANCE.md](GOVERNANCE.md) for decisions.
+
+## Historical enhancement checkpoints
+
+The following older entries are retained as historical implementation evidence; statements about remaining website phases reflect their original checkpoint, not current status.
+
 The profile README and its companion GitHub Pages application are maintained by Brajesh Kumar (@brajesh31-dev). Visual enhancements E01–E20 are implemented; the final cleanup is tracked in [ENHANCEMENT_TRACKER.md](profile-system/ENHANCEMENT_TRACKER.md).
 
 ## Final integration programme
@@ -9,7 +30,7 @@ The profile README and its companion GitHub Pages application are maintained by 
 - E23 — Repository structure: completed and verified; canonical ownership, 109 cumulative retired tracked files, zero unclassified generated outputs, successful post-cleanup audit and refresh. Unique preview history intentionally retained.
 - E24 — Functional verification complete: final audit, repeat generation, internal assets, hosted Octocat layout, motion, dependency pins and existing Pages build passed. Eight external page links could not be verified by the automated probe; comprehensive independent security/accessibility certification and common-revision reruns of every scheduled writer are not claimed. See the enhancement tracker for evidence.
 
-Do not start the website enhancement programme until these gates are closed. Preserve approved visual artwork, original footer, research display-only behavior, third-party provenance and existing website functionality.
+At this historical checkpoint, the website enhancement programme was gated on these checks. Preserve approved visual artwork, original footer, research display-only behavior, third-party provenance and existing website functionality.
 
 ## Maintenance rules
 
