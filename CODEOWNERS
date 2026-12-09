@@ -1,17 +1,31 @@
-# Assign repository review ownership to the profile maintainer.
+# Review ownership for the complete profile ecosystem.
+# This file does not enable branch protection or mandatory review.
 * @brajesh31-dev
 
-# Workflow definitions and their automation permissions.
-/.github/workflows/ @brajesh31-dev
-
-# Static graphics, badges, and generated contribution visuals.
+# Approved public profile and original artwork.
+/README.md @brajesh31-dev
 /assets/ @brajesh31-dev
-/output/ @brajesh31-dev
-/profile-3d-contrib/ @brajesh31-dev
+/thoughtworks-gif_dribbble.gif @brajesh31-dev
 
-# Repository policy and user-facing documentation.
+# Canonical generators, data, assets and validation.
+/profile-system/ @brajesh31-dev
+/profile-system/config/ @brajesh31-dev
+/profile-system/data/ @brajesh31-dev
+/profile-system/generated/ @brajesh31-dev
+/profile-system/generators/ @brajesh31-dev
+/profile-system/validation/ @brajesh31-dev
+
+# Website, build and shared navigation.
+/world/ @brajesh31-dev
+/scripts/ @brajesh31-dev
+
+# Automation, community policies and release files.
+/.github/ @brajesh31-dev
 /docs/ @brajesh31-dev
 /LICENSE @brajesh31-dev
-/CONTRIBUTING.md @brajesh31-dev
-/CODE_OF_CONDUCT.md @brajesh31-dev
+/NOTICE.md @brajesh31-dev
 /SECURITY.md @brajesh31-dev
+/PRIVACY.md @brajesh31-dev
+/ACCESSIBILITY.md @brajesh31-dev
+/RELEASE.md @brajesh31-dev
+/CITATION.cff @brajesh31-dev
