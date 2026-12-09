@@ -10,7 +10,7 @@ export function notFoundPage(base:string,staticPage=false){
  const link=(route:string,title:string,cls="nf-button")=>`<a class="${cls}" href="${esc(root+route)}">${esc(title)}</a>`;
  const external=(url:string,title:string)=>`<a class="nf-button" href="${esc(url)}" target="_blank" rel="noreferrer">${esc(title)}</a>`;
  const primary:Destination[]=mainPages.map(p=>({title:p.title,route:"#"+p.id,category:"Main pages",keywords:p.label}));
- const secondary:Destination[]=supplementaryPages.filter(p=>!supportIds.includes(p.id)&&p.id!=="not-found").map(p=>({title:p.title,route:"#"+p.id,category:"Supplementary",keywords:p.label}));
+ const secondary:Destination[]=supplementaryPages.filter(p=>!supportIds.includes(p.id)).map(p=>({title:p.title,route:"#"+p.id,category:"Supplementary",keywords:p.label}));
  const support:Destination[]=[...supplementaryPages.filter(p=>supportIds.includes(p.id)).map(p=>({title:p.title,route:"#"+p.id,category:"Support",keywords:"help information policy"})),...([["Sitemap","sitemap/"],["Data & Transparency","data-transparency/"],["Privacy Policy","privacy-policy/"]] as const).map(([title,route])=>({title,route,category:"Support",keywords:"help information policy"}))];
  const projects:Destination[]=collection.projects.map(p=>({title:p.name,route:"flagship-projects/"+p.id+"/",category:"Projects",keywords:[p.category,...p.technologies].join(" ")}));
  const records=[...primary,...secondary,...support,...projects,{title:"Flagship case study index",route:"flagship-projects/",category:"Projects",keywords:"project catalogue"},{title:"Project Universe",route:"project-universe/",category:"Projects",keywords:"repository visualizations"}];
