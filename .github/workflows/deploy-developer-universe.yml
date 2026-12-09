@@ -6,6 +6,9 @@ on:
     paths:
       - "world/**"
       - "README.md"
+      - "CHANGELOG.md"
+      - "ROADMAP.md"
+      - "profile-system/CHANGELOG.md"
       - "profile-system/data/public/research-signals.json"
       - "assets/**"
       - "profile-system/generated/**"
@@ -56,7 +59,7 @@ jobs:
           EVENT: ${{ github.event_name }}
         run: |
           set -euo pipefail
-          fingerprint="$(git ls-tree -r HEAD -- README.md profile-system/data/public/research-signals.json world assets profile-system/generated profile-system/data/analytics/status/header-snapshot.json profile-system/data/public/flagship-projects.json profile-system/data/public/project-universe.json profile-system/data/public/achievements.json profile-system/data/public/achievement-milestones.json profile-system/data/public/contribution-universe.json profile-system/data/analytics/status/engineering-snapshot.json profile-system/data/public/github-insights.json profile-system/config/layout/project-universe | sha256sum | cut -d ' ' -f1)"
+          fingerprint="$(git ls-tree -r HEAD -- README.md CHANGELOG.md ROADMAP.md profile-system/CHANGELOG.md profile-system/data/public/research-signals.json world assets profile-system/generated profile-system/data/analytics/status/header-snapshot.json profile-system/data/public/flagship-projects.json profile-system/data/public/project-universe.json profile-system/data/public/achievements.json profile-system/data/public/achievement-milestones.json profile-system/data/public/contribution-universe.json profile-system/data/analytics/status/engineering-snapshot.json profile-system/data/public/github-insights.json profile-system/config/layout/project-universe | sha256sum | cut -d ' ' -f1)"
           echo "fingerprint=$fingerprint" >> "$GITHUB_OUTPUT"
           if [[ "$EVENT" == workflow_run ]] &&
              curl -fsS --max-time 12 -H 'Cache-Control: no-cache' 'https://brajesh31-dev.github.io/brajesh31-dev/data/homepage-fingerprint.txt' -o "$RUNNER_TEMP/deployed-fingerprint.txt" &&
