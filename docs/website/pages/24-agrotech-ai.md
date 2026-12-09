@@ -20,7 +20,14 @@
 
 | Anchor | Section |
 | --- | --- |
-
+| [ag-overview](https://brajesh31-dev.github.io/brajesh31-dev/flagship-projects/agrotech-ai/#ag-overview) | Overview |
+| [ag-features](https://brajesh31-dev.github.io/brajesh31-dev/flagship-projects/agrotech-ai/#ag-features) | Features |
+| [ag-architecture](https://brajesh31-dev.github.io/brajesh31-dev/flagship-projects/agrotech-ai/#ag-architecture) | Architecture |
+| [ag-gallery](https://brajesh31-dev.github.io/brajesh31-dev/flagship-projects/agrotech-ai/#ag-gallery) | Gallery |
+| [ag-stack](https://brajesh31-dev.github.io/brajesh31-dev/flagship-projects/agrotech-ai/#ag-stack) | Technologies |
+| [ag-flow](https://brajesh31-dev.github.io/brajesh31-dev/flagship-projects/agrotech-ai/#ag-flow) | Walkthrough |
+| [ag-evidence](https://brajesh31-dev.github.io/brajesh31-dev/flagship-projects/agrotech-ai/#ag-evidence) | Documentation |
+| [ag-neighbors](https://brajesh31-dev.github.io/brajesh31-dev/flagship-projects/agrotech-ai/#ag-neighbors) | Project navigation |
 
 ## Interaction and design contract
 
