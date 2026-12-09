@@ -128,7 +128,7 @@
   <text x="728" y="341.0" font-size="13" fill="#F0F6FC" font-weight="500" font-family="ui-monospace, Consolas, monospace">Open Source · Libraries · Software Products</text>
   <text x="574" y="364.5" font-size="12" fill="#8B949E" font-weight="690" font-family="ui-monospace, Consolas, monospace">LANGUAGES</text>
   <path d="M685 361.5H716" fill="none" stroke="#30363D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4" />
-  <text x="728" y="364.5" font-size="13" fill="#F0F6FC" font-weight="500" font-family="ui-monospace, Consolas, monospace">JavaScript · Python · HTML · PowerShell · TypeScript</text>
+  <text x="728" y="364.5" font-size="13" fill="#F0F6FC" font-weight="500" font-family="ui-monospace, Consolas, monospace">JavaScript · Python · TypeScript · HTML · PowerShell</text>
   <text x="574" y="388.0" font-size="12" fill="#8B949E" font-weight="690" font-family="ui-monospace, Consolas, monospace">INTERESTS</text>
   <path d="M685 385.0H716" fill="none" stroke="#30363D" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4" />
   <text x="728" y="388.0" font-size="13" fill="#F0F6FC" font-weight="500" font-family="ui-monospace, Consolas, monospace">Research · Innovation · Emerging Technology</text>
@@ -152,7 +152,7 @@
   <text x="37" y="589" font-size="17" fill="#22D3EE" font-weight="760" font-family="ui-monospace, Consolas, monospace">15</text>
   <rect x="256" y="547" width="220" height="53" rx="11" fill="#0F141B" stroke="#30363D" />
   <text x="268" y="568" font-size="10.5" fill="#8B949E" font-weight="680" font-family="ui-monospace, Consolas, monospace">CONTRIBUTIONS</text>
-  <text x="268" y="589" font-size="17" fill="#22D3EE" font-weight="760" font-family="ui-monospace, Consolas, monospace">6,486</text>
+  <text x="268" y="589" font-size="17" fill="#22D3EE" font-weight="760" font-family="ui-monospace, Consolas, monospace">6,587</text>
   <rect x="487" y="547" width="220" height="53" rx="11" fill="#0F141B" stroke="#30363D" />
   <text x="499" y="568" font-size="10.5" fill="#8B949E" font-weight="680" font-family="ui-monospace, Consolas, monospace">TOTAL STARS</text>
   <text x="499" y="589" font-size="17" fill="#22D3EE" font-weight="760" font-family="ui-monospace, Consolas, monospace">0</text>
