@@ -1,0 +1,18 @@
+/* Only inspect presence and remove the two explicitly named app session keys. */
+(()=>{const page=document.querySelector(".privacy-page");if(!page)return;
+ const $=id=>page.querySelector("#"+id),all=s=>[...page.querySelectorAll(s)];
+ const keys=["brajesh31-arcade-session-records","brajesh31-publication-reading-list"];
+ let pending=[],group="All",trigger=null;
+ const status=t=>$("pv-status").textContent=t;
+ function inspect(){let count=0,unknown=false;for(const row of all("[data-pv-record]")){const key=row.dataset.pvRecord;if(!keys.includes(key))continue;let present=false,available=true;try{present=sessionStorage.getItem(key)!==null}catch{available=false;unknown=true}if(present)count++;row.querySelector("[data-pv-state]").textContent=available?(present?"Present":"Not present"):"Storage unavailable";row.querySelector("[data-pv-clear]").disabled=!available||!present||pending.length>0}
+ $("pv-count").textContent=unknown?"Storage status unavailable":count+" / "+keys.length+" records present";$("pv-clear-all").disabled=unknown||!count||pending.length>0;$("pv-refresh").disabled=pending.length>0}
+ function request(targets,b){pending=targets.filter(k=>keys.includes(k));if(!pending.length)return;trigger=b;$("pv-confirm").hidden=false;$("pv-confirm-text").textContent=pending.length===2?"Remove both named session records? Saved scores and reading selections will be reset.":"Remove this named session record? Its saved selections or scores will be reset.";inspect();$("pv-cancel").focus()}
+ function close(){pending=[];$("pv-confirm").hidden=true;inspect();if(trigger&&!trigger.disabled)trigger.focus();else $("pv-refresh").focus();trigger=null}
+ for(const b of all("[data-pv-clear]"))b.addEventListener("click",()=>request([b.dataset.pvClear],b));
+ $("pv-clear-all").addEventListener("click",()=>request(keys,$("pv-clear-all")));
+ $("pv-cancel").addEventListener("click",()=>{close();status("Removal cancelled. No records changed.")});
+ $("pv-confirm-clear").addEventListener("click",()=>{let removed=0,failed=0;for(const key of pending){try{sessionStorage.removeItem(key);removed++}catch{failed++}}close();status(failed?removed+" named key(s) processed; "+failed+" could not be removed.": "Requested named session keys removed. Other storage was not changed.")});
+ $("pv-refresh").addEventListener("click",()=>{inspect();status("Session status refreshed.")});window.addEventListener("pageshow",inspect);inspect();status("Only presence of the two named session keys is checked.");
+ function filter(){const q=$("pv-query").value.trim().toLowerCase();const rows=all("[data-pv-category]");for(const row of rows){row.hidden=!(group==="All"||row.dataset.pvCategory===group)||!q.split(/\s+/).every(word=>row.textContent.toLowerCase().includes(word));if(q&&!row.hidden)row.open=true}const n=rows.filter(r=>!r.hidden).length;$("pv-results").textContent=n+" / "+rows.length+" policy sections"+(n?"":" — No matching sections");for(const b of all("[data-pv-filter]"))b.setAttribute("aria-pressed",String(b.dataset.pvFilter===group))}
+ for(const b of all("[data-pv-filter]"))b.addEventListener("click",()=>{group=b.dataset.pvFilter;filter()});$("pv-query").addEventListener("input",filter);$("pv-clear-search").addEventListener("click",()=>{group="All";$("pv-query").value="";filter();$("pv-query").focus()});$("pv-expand").addEventListener("click",()=>all("[data-pv-category]:not([hidden])").forEach(d=>d.open=true));$("pv-collapse").addEventListener("click",()=>all("[data-pv-category]").forEach(d=>d.open=false));filter();
+})();
