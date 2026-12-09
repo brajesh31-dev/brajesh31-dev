@@ -17,8 +17,8 @@ The Vite base is /brajesh31-dev/. The production build emits the React applicati
 
 ## Deployment and evidence
 
-The [Pages workflow](workflows/deploy-developer-universe.md) builds world/dist and deploys its artifact. It uses defined path triggers, manual dispatch and successful header/journal completion, with input fingerprinting. The website does not require provider secrets in the browser. Repository Pages and environment settings must permit deployment. See [deployment guide](deployment.md) for actual operational instructions.
+The [Pages workflow](workflows/deploy-developer-universe.md) builds world/dist and deploys its artifact. It uses defined path triggers, manual dispatch and successful completion of the twelve publishing workflows, with input fingerprinting and a separate deploy job. The website does not require provider secrets in the browser. Repository Pages and environment settings must permit deployment. See [deployment guide](deployment.md) for actual operational instructions.
 
 Public site: https://brajesh31-dev.github.io/brajesh31-dev/
 
-The 40-page inventory is source evidence, not a claim of live availability or fresh browser acceptance. The recorded deployment failure remains an open release gate. See [release programme](release-programme.md). The root README and original design remain unchanged by this documentation phase.
+The 40-page inventory is source evidence, not a claim of live availability or fresh browser acceptance. The earlier artifact lookup failure was remediated and the new workflow passed deployment plus live fingerprint verification in run 48414622981. Later candidate revisions require their own evidence. See [release programme](release-programme.md). The root README and original design remain unchanged by this documentation phase.
