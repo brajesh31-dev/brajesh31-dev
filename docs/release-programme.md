@@ -2,7 +2,7 @@
 
 ## Scope and constraints
 
-The release covers Brajesh Kumar's complete brajesh31-dev/brajesh31-dev repository: GitHub profile, managed README, original and generated graphics, Python generation, public data, GitHub Actions, documentation, validation, maintenance and the 40-page Developer Universe. The candidate is v1.0.0, subject to tag availability and release acceptance.
+The release covers Brajesh Kumar's complete brajesh31-dev/brajesh31-dev repository: GitHub profile, managed README, original and generated graphics, Python generation, public data, GitHub Actions, documentation, validation, maintenance and the 40-page Developer Universe. The first stable version v1.0.0 is published; see the [official release record](release-v1.0.0-record.md). Historical checkpoints below retain their original evidence.
 
 **Protected file:** the root README.md must not be manually edited during this programme. Existing authorized scheduled generators and article feed updates are not disabled. Do not add a release badge or change its layout as part of the documentation work. Preserve original assets, legitimate attribution and existing application behavior.
 
@@ -12,14 +12,14 @@ The release covers Brajesh Kumar's complete brajesh31-dev/brajesh31-dev reposito
 
 | Phase | Deliverable | Status at this checkpoint |
 | --- | --- | --- |
-| R01 | Foundation, policy, ownership, community forms and documentation index | Source implementation and scoped documentation checks complete; release-wide verification remains pending |
+| R01 | Foundation, policy, ownership, community forms and documentation index | Complete; candidate audit passed |
 | R02 | Complete GitHub profile and managed section documentation | Source implementation and scoped link checks complete |
 | R03 | Generators, data, configuration, visualizations and assets | Source implementation and scoped link checks complete |
-| R04 | All existing workflows and integrations | Source implementation and scoped path checks complete; runtime verification remains pending |
-| R05 | Developer Universe design and all 40 pages | Source documentation and scoped path checks complete; browser acceptance pending R06 |
+| R04 | All existing workflows and integrations | Complete; documented runtime evidence and provider limitations |
+| R05 | Developer Universe design and all 40 pages | Complete; final candidate browser acceptance passed |
 | R06 | Full repository verification, security and accessibility | Implemented and automated audit passed at 3b9634f; release-wide limitations and final candidate gates recorded |
-| R07 | Release preparation, evidence and artifact integrity | Implemented; candidate metadata, checksums and inventory passed; candidate browser and rights gates remain |
-| R08 | Official versioned repository release | Manual publication mechanism implemented; tag and release not published; approval and candidate audit required |
+| R07 | Release preparation, evidence and artifact integrity | Complete; candidate audit, packaging and integrity passed; configured maintainer approval recorded |
+| R08 | Official versioned repository release | Complete; v1.0.0 published and tag/attachments verified |
 
 ## R01 — Foundation
 
@@ -118,3 +118,7 @@ R06's scoped automated verification is complete. Remaining limitations include t
 The exact proposed v1.0.0 candidate is 1b0d055b3f789baf88909689ad853adb881c9e2c. Preparation run 48425676414 passed, generated nine metadata-only evidence files including a 121-component npm SBOM, direct workflow inventory, manifest and SHA256SUMS, and uploaded artifact 16342309763 (25,937 bytes; server-reported SHA-256 1cbbcf5d2834d005f9c7123693c2d60bd0ac091ddaf78aa49dcff7eea6bd134c). Candidate Pages run 48425676283 succeeded. Candidate audit 48425676236 inventory passed, including 77 generator tests, five publisher fixtures, 292 manifest assets and 3,146 relative paths in 295 documents. The candidate browser job was interrupted by a later main workflow change. Its original run concluded cancelled, and a targeted rerun of browser job 148738519734 was accepted. A successful exact-revision audit is still required.
 
 The manual-only [publication workflow](../.github/workflows/publish-v1-release.yml) and [publication guide](releases/v1.0.0/publication.md) were added on main after the selected candidate. The workflow requires explicit maintainer rights approval and acceptance of limitations, checks all candidate runs, verifies the evidence ZIP and file hashes, checks tag availability, creates and verifies a draft before publication, and checks the final tag target. It has not been executed. Rights review for the exact automatic source archives remains outstanding, and no stable tag or release has been created. The existing approved root README was not edited during release preparation or publication setup.
+
+## Final publication checkpoint — 2026-12-10 (IST)
+
+All eight implementation/release phases have reached their documented scoped acceptance. The exact candidate audit 48425676236 succeeded on attempt 2, and publication run 48427508351 succeeded following maintainer manual dispatch. Release ID 475943608 is published, neither draft nor prerelease, with nine verified attachments. The tag resolves to 1b0d055b3f789baf88909689ad853adb881c9e2c. Historical preparation-stage statements above are superseded by the [official release record](release-v1.0.0-record.md). No independent security/accessibility certification or legal rights clearance is asserted; documented limitations remain maintenance items. Do not move the tag or change the attached evidence.
