@@ -1,3 +1,4 @@
+import { contactLinks as social } from "./contact-data";
 import { journalArticles } from "./knowledge-data";
 import { developerNotes as notes } from "./lounge-data";
 import { useEffect, useState, type ReactNode, type MouseEvent } from "react";
@@ -46,14 +47,7 @@ const artwork = import.meta.glob([
 const portraitAssets = import.meta.glob("./assets/identity/*.jpg", { eager: true, query: "?url", import: "default" }) as Record<string, string>;
 const portrait = portraitAssets["./assets/identity/20260718_163641.jpg"];
 
-const social: [string, string, string][] = [
-  ["Portfolio", "↗", PORTFOLIO], ["GitHub", "GH", PROFILE],
-  ["LinkedIn", "in", "https://www.linkedin.com/in/brajesh31/"],
-  ["YouTube", "▶", "https://www.youtube.com/@lifebetweencommit"],
-  ["X", "𝕏", "https://x.com/lord_Brajesh"], ["Medium", "M", "https://medium.com/@brajesh31"],
-  ["AI Atlas", "A", "https://getaiatlas.com/u/brajesh31-dev"],
-  ["Instagram", "◎", "https://www.instagram.com/_brajesh31/"], ["WakaTime", "W", WAKATIME],
-];
+
 const practice: Scene[] = [
   { title: "How I design", path: G + "engineering/how-i-design/dark/architecture.svg", description: "Architecture and system design." },
   { title: "How I ship", path: G + "engineering/how-i-ship/dark/pipeline.svg", description: "Reliable delivery and deployment." },
@@ -277,13 +271,13 @@ export function ElectricHome({ go, theme, setTheme, paused: sharedPaused, setPau
       <Section id="now"><div className="e-split"><div><Heading id="now">What's <em>next?</em></Heading><p>Exploring intelligent agents, efficient AI systems, software engineering and creative developer experiences.</p><Link href={PROFILE + "?tab=repositories"}>Recently updated repositories</Link></div>{recent.length ? <Rows items={recent} /> : <p>Recent repository data unavailable.</p>}</div></Section>
       <Section id="lounge"><Heading id="lounge">Between the <em>commits.</em></Heading><Art scene={{ title: "Midnight Coding Studio", path: "assets/developer-playground/midnight-studio.svg" }} paused={paused} /><div className="e-scene-caption"><div className="e-quote">{notes[note]}</div><button className="e-tool" aria-label="Another developer note" onClick={() => setNote((note + 1) % notes.length)}>↻</button></div><div className="e-actions"><a className="e-button e-outline" href="#developer-lounge">Enter Developer Lounge ↗</a></div></Section>
       <Section id="gateway" tone="e-paper"><Heading id="gateway">Where would you<br />like to <em>go?</em></Heading><Rows items={directory.filter(([id]) => !["home", "social", "gateway", "connect"].includes(id)).map(([id, title, description]) => ({ title, description, href: sectionHref(id) }))} /></Section>
-      <Section id="connect" tone="e-blue"><Heading id="connect">Good things are<br />built together.</Heading><p>Open-source collaboration, research, engineering opportunities and meaningful conversations.</p><div className="e-actions"><a className="e-button" style={{ background: "#fff", color: "#14244d", borderColor: "white" }} href={PORTFOLIO + "/#contact"} target="_blank" rel="noreferrer">Let's connect ↗</a><a className="e-button e-outline" href={PROFILE} target="_blank" rel="noreferrer">Explore GitHub ↗</a></div></Section>
+      <Section id="connect" tone="e-blue"><Heading id="connect">Good things are<br />built together.</Heading><p>Open-source collaboration, research, engineering opportunities and meaningful conversations.</p><div className="e-actions"><a className="e-button" style={{ background: "#fff", color: "#14244d", borderColor: "white" }} href="#contact-collaboration">Let's connect ↗</a><a className="e-button e-outline" href={PROFILE} target="_blank" rel="noreferrer">Explore GitHub ↗</a></div></Section>
     </main>
     <footer className="e-footer" id="e-footer"><div className="e-wrap e-footer-inner">
       <div className="e-section-label e-mono"><span>THE DEVELOPER UNIVERSE / 031</span><span>ALWAYS BUILDING.</span></div>
       <h2>Build things<br />that <span>matter.</span></h2><p className="e-muted">Brajesh Kumar — software engineer exploring intelligence, technology and the art of building useful software.</p>
       <div className="e-footer-grid">
-        <div><strong>Connect</strong>{social.filter(([name]) => ["Portfolio", "GitHub", "LinkedIn", "WakaTime"].includes(name)).map(([name, , href]) => <a key={name} href={href} target="_blank" rel="noreferrer">{name} ↗</a>)}<a href={PORTFOLIO + "/#contact"} target="_blank" rel="noreferrer">Professional contact ↗</a></div>
+        <div><strong>Connect</strong>{social.filter(([name]) => ["Portfolio", "GitHub", "LinkedIn", "WakaTime"].includes(name)).map(([name, , href]) => <a key={name} href={href} target="_blank" rel="noreferrer">{name} ↗</a>)}<a href="#contact-collaboration">Contact & Collaboration ↗</a></div>
         <div><strong>Explore</strong>{["about", "projects", "skills", "research", "journal", "open-source"].map(id => <a key={id} href={sectionHref(id)}>{directory.find(d => d[0] === id)?.[1]}</a>)}<a href={BASE + "flagship-projects/"}>Project case-study index ↗</a></div>
         <div><strong>Universe</strong>{["universe", "world", "contributions", "playground", "achievements", "odyssey"].map(id => <a key={id} href={sectionHref(id)}>{directory.find(d => d[0] === id)?.[1]}</a>)}<a href="#repository-universe">Full Repository Universe ↗</a><a href="#developer-lounge">Developer Lounge ↗</a></div>
         <div><strong>Elsewhere</strong>{social.filter(([name]) => ["YouTube", "X", "Medium", "Instagram", "AI Atlas"].includes(name)).map(([name, , href]) => <a key={name} href={href} target="_blank" rel="noreferrer">{name} ↗</a>)}</div>
