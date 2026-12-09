@@ -150,7 +150,7 @@ try{
  browser=await chromium.launch({headless:true});
  const discover=await browser.newPage();
  await discover.goto(base+"sitemap/",{waitUntil:"domcontentloaded"});
- const entries=await discover.locator("[data-sm-number]").evaluateAll(rows=>rows.map(row=>({number:Number(row.dataset.smNumber),title:row.dataset.smTitle,href:row.querySelector(".sm-links a")?.getAttribute("href")})));
+ const entries=await discover.locator("[data-sm-number]").evaluateAll(rows=>rows.map(row=>({number:Number(row.dataset.smNumber),title:row.dataset.smTitle,href:row.querySelector(".sm-links a")?.href,anchor:new URL(document.querySelector("[data-sm-section=\""+row.dataset.smNumber+"\"] a")?.href||location.href).hash})));
  await discover.close();
  assert.deepEqual(entries.map(e=>e.number).sort((a,b)=>a-b),Array.from({length:40},(_,i)=>i+1),"Sitemap must enumerate all 40 numbered pages");
  assert(entries.every(e=>e.href),"Every canonical page must have a destination");
@@ -175,16 +175,21 @@ try{
     result.checks.route=true;result.checks.navigation=true;
     const appearance=p.locator(".app.electric-shell");
     if(await appearance.count()){
-     const themeButton=p.locator(".site-header button").filter({hasText:/^$/}); // use existing semantic label rather than button position
+     // Use the shared semantic appearance control.
      const target=p.locator('.site-header button[aria-label*="theme" i]').first();
      if(await target.count()&&await target.isVisible()){
       const desired=theme==="light"?"aurora":"nebula";
       const current=await appearance.getAttribute("class");
       if(!current?.includes(desired))await target.click();
      }
-     void themeButton;
+     assert((await appearance.getAttribute("class")).includes(theme==="light"?"aurora":"nebula"),"Requested application theme");
+    }else if(await p.locator("#case-theme").count()){
+     await p.waitForFunction(()=>["dark","light"].includes(document.documentElement.dataset.caseTheme));
+     assert.equal(await p.locator("html").getAttribute("data-case-theme"),theme,"Static page theme follows system");
     }
-    const broken=await p.evaluate(async()=>{const imgs=[...document.querySelectorAll("main img")].filter(i=>{try{return new URL(i.currentSrc||i.src).origin===location.origin}catch{return false}});return (await Promise.all(imgs.map(async i=>{i.loading="eager";try{await i.decode();return i.naturalWidth?null:i.src}catch{return i.src}}))).filter(Boolean)});
+    if(e.anchor){await p.locator("[id]").evaluateAll((nodes,anchor)=>{if(!nodes.some(n=>n.id===anchor.slice(1)))throw Error("Canonical top section missing: "+anchor)},e.anchor);}
+    result.checks.canonicalSection=true;
+    const broken=await p.evaluate(async()=>{const imgs=[...document.querySelectorAll("main img")].filter(i=>{try{return new URL(i.currentSrc||i.src).origin===location.origin}catch{return false}});return (await Promise.all(imgs.map(async i=>{i.loading="eager";try{await Promise.race([i.decode(),new Promise((_,reject)=>setTimeout(()=>reject(Error("image decode timeout")),8000))]);return i.naturalWidth?null:i.src}catch{return i.src}}))).filter(Boolean)});
     assert.deepEqual(broken,[],"Local content images must decode");
     result.checks.localImages=true;
     const overflow=await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2);
@@ -214,7 +219,7 @@ try{
   }
   await context.close();
  }
- for(const path of localLinks){const res=await fetch(origin+path);report.links.push({path,status:res.status});if(!res.ok)report.errors.push("Internal resource HTTP "+res.status+": "+path);await res.body?.cancel()}
+ for(const path of localLinks){const res=await fetch(origin+path,{signal:AbortSignal.timeout(10000)});report.links.push({path,status:res.status});if(!res.ok)report.errors.push("Internal resource HTTP "+res.status+": "+path);await res.body?.cancel()}
  const xml=await(await fetch(base+"sitemap.xml")).text();assert(!xml.includes("404.html"),"Error document must not be indexed");
  const nojs=await browser.newContext({javaScriptEnabled:false});const p=await nojs.newPage();await p.goto(base+"__acceptance_nojs_missing__/");await p.getByRole("link",{name:/Return to homepage/}).waitFor();assert(await p.locator("#nf-results a").count()>=40-1);await nojs.close();
  report.extra.push({label:"No-JavaScript recovery and XML exclusion",status:"passed"});
