@@ -1,6 +1,6 @@
 # Automation and workflow handbook
 
-This directory documents the 14 original executable workflows inspected for R04 and the read-only R07 release preparation workflow. No replacement or competing publishing workflow is introduced. Each guide links the YAML and run history. Cron is UTC; add 5:30 for IST and adjust the date when crossing midnight. Scheduled execution may be delayed.
+This directory documents the 14 original executable workflows inspected for R04 and the R07 read-only preparation and R08 maintainer-gated publication workflows. No replacement or competing publishing workflow is introduced. Each guide links the YAML and run history. Cron is UTC; add 5:30 for IST and adjust the date when crossing midnight. Scheduled execution may be delayed.
 
 | Workflow | Schedule (UTC) | Output / responsibility |
 | --- | --- | --- |
@@ -19,6 +19,7 @@ This directory documents the 14 original executable workflows inspected for R04 
 | [Website fallback data](update-developer-universe.md) | 05:17 daily | Public GitHub JSON |
 | [Profile refresh](update-profile-header.md) | 00:17 + every 6h | Internal sections and public snapshots |
 | [Release evidence](prepare-release.md) | Event/manual | Metadata-only candidate artifact; no publication |
+| [v1.0.0 publication](../releases/v1.0.0/publication.md) | Maintainer manual only | Exact candidate, rights approval and verified release assets |
 
 ## Operations
 
