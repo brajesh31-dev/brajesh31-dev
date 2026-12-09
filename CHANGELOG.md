@@ -1,8 +1,14 @@
 # Changelog
 
-This changelog records the complete profile ecosystem: managed README, generators, analytics, original and generated artwork, automation and Developer Universe. A stable release is proposed, not published merely by adding an entry. See RELEASE.md.
+This changelog records the complete profile ecosystem: managed README, generators, analytics, original and generated artwork, automation and Developer Universe. The first stable release is published; future entries do not constitute publication until verified. See RELEASE.md.
 
-## [Unreleased] — v1.0.0 candidate preparation (not published)
+## [Unreleased]
+
+Post-release documentation and maintenance are tracked separately from the immutable v1.0.0 source revision.
+
+## [v1.0.0](https://github.com/brajesh31-dev/brajesh31-dev/releases/tag/v1.0.0) — 2026-12-10 (IST)
+
+Published 2026-12-09 23:09:03 UTC; exact tag target 1b0d055b3f789baf88909689ad853adb881c9e2c. See the [official release record](docs/release-v1.0.0-record.md).
 
 ### Added
 - The complete profile generation and public data architecture, canonical output ownership and themed visual collections.
@@ -25,9 +31,9 @@ This changelog records the complete profile ecosystem: managed README, generator
 - Prepared versioned release notes, a distribution review, metadata-only packaging, npm SBOM, direct Actions inventory, manifest and SHA-256 verification. See [v1.0.0 candidate guide](docs/releases/v1.0.0/README.md).
 
 ### Verification and limitations
-- Candidate-specific acceptance, rights review and publication remain separate gates.
+- Candidate audit 48425676236 (attempt 2), Pages deployment 48425676283 and maintainer-triggered publication 48427508351 passed. All nine metadata attachments were verified before publication. The configured approval step passed; independent rights clearance is not asserted.
 - Continuous uptime, independent security certification and complete accessibility conformance are not claimed.
-- No stable version has been assigned by this documentation entry.
+- WakaTime and GitHub-time collection remain optional configuration tasks; external provider availability is not guaranteed.
 
 ## Historical foundation checkpoint — 2026-10-13
 
