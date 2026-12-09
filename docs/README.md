@@ -55,7 +55,7 @@ Each subject should have one canonical detailed reference. Prefer a short cross-
 
 Before editing a policy or guide, inspect the affected implementation and existing documentation. Preserve historical evidence, correct obsolete statements and keep cross-references consistent. Review Markdown links relative to the file, avoid embedding credentials or unapproved personal data, and record test outcomes against the relevant commit.
 
-The first stable release is proposed as v1.0.0; see the release policy for validation and rights gates. This index is not a publication announcement.
+The first stable release v1.0.0 is published. See the [official release record](release-v1.0.0-record.md), the [public release](https://github.com/brajesh31-dev/brajesh31-dev/releases/tag/v1.0.0) and release policy. Versioned preparation documents retain their original candidate context and are not instructions to publish v1.0.0 again.
 
 ## Generation, configuration and data reference
 
