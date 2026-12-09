@@ -1,95 +1,72 @@
-# Security Policy
+# Security policy
 
-## Supported project
+## 1. Scope and supported surfaces
 
-This repository is a GitHub profile page with static media and scheduled GitHub Actions. It does not provide an application server, API, authentication system, or database. Security reports are welcome for repository workflows, configuration, and project-controlled content.
+This policy covers the Brajesh31 Developer Profile Ecosystem maintained by Brajesh Kumar (@brajesh31-dev): source code, profile generators, configuration, public data collection, generated assets, workflow publication, the Developer Universe static website and its release artifacts. The website is a static React/Vite application with browser-based demonstrations and generated HTML. It is not an authenticated production service, payment system, remotely operated security appliance or clinical application.
 
-## Reporting a vulnerability
+The current main branch is the maintained source. A stable v1.0.0 release is planned but not asserted to be published by this document. No formal support period, response SLA or security certification is promised. Third-party services, external projects and account infrastructure are outside direct project control.
 
-Please report suspected vulnerabilities privately. If GitHub displays **Report a vulnerability** on the repository's Security advisories page, use that private form. If the option is unavailable, contact Brajesh Kumar through the private contact options on [GitHub](https://github.com/brajesh31-dev) and ask for a secure reporting channel. Do not publish exploit details in an issue or pull request before coordinating a fix.
+## 2. Responsible disclosure
 
-Include the affected file or workflow, impact, steps to reproduce, and any safe proof of concept. Do not include real credentials, private user data, or unrelated personal information. Reports will be reviewed as promptly as practical; no response-time guarantee is made.
+Report a suspected vulnerability privately using GitHub private vulnerability reporting if enabled on the [Security advisories page](https://github.com/brajesh31-dev/brajesh31-dev/security/advisories). Otherwise use the private contact options on [the maintainer profile](https://github.com/brajesh31-dev) and request a secure reporting channel. Do not post exploitable details, secrets, or sensitive logs in a public issue.
 
-## Secrets and tokens
+Provide the affected revision or run URL, affected path, minimal safe reproduction, expected and observed behavior, plausible impact and any suggested mitigation. Redact personal data, credentials, identifiers that expose private resources, and unrelated information. A report can be useful without a working exploit.
 
-The scheduled workflows may use GitHub's automatically provided `GITHUB_TOKEN`; the productive-time workflow optionally reads the repository secret `SUMMARY_GITHUB_TOKEN`. Never commit token values. If a credential is exposed, revoke or rotate it immediately and review recent workflow runs and repository activity.
+Only test systems and accounts for which you have authorization. Avoid disruptive traffic, access to another person's data, destructive writes, credential testing or persistence. Stop if an investigation unexpectedly reaches sensitive data; report the minimum necessary facts.
 
-## Safe handling
+## 3. Threat boundaries
 
-Treat workflow logs and generated profile artifacts as public. Grant Actions only the permissions required by each job. Review third-party Actions and external image or feed providers before enabling them. Report suspected issues with generated assets or external services to the relevant provider when the issue is outside this repository's control.
+| Surface | Risk to consider | Expected controls |
+| --- | --- | --- |
+| Workflow source and runner | Untrusted Actions, injected input, excess permissions | Review pinned dependencies, narrow job permissions, validate inputs |
+| Provider collection | Token leakage, wrong-account observations, stale values | Secrets in runner environment, documented identity and source checks |
+| Generated outputs | Malicious SVG or unsafe serialized content, unauthorized changes | Canonical ownership, validation and reviewed publication |
+| Website and public JSON | DOM injection, accidental disclosure, broken navigation | Escaping, bounded public records, safe DOM construction, browser tests |
+| Release artifacts | Substituted bytes, unreviewed assets, secret inclusion | Immutable revision, manifest, integrity verification, rights review |
+| External destinations | Provider tracking, unavailability or compromised resource | Explicit boundaries and controlled links; no implied endorsement |
 
-## Scope of this policy
+These are engineering expectations and review targets, not a claim that every attack class is independently mitigated.
 
-This policy covers files and workflows maintained in this repository. It does not promise security support for the external hosting, statistics, image, or feed services embedded by the profile.
+## 4. Secrets and configuration
 
-## Private disclosure
+The inspected workflows reference GITHUB_TOKEN, PROFILE_GITHUB_READ_TOKEN, WAKATIME_API_KEY, GITHUB_TIME_API_TOKEN and METRICS_TOKEN. The default Actions token is supplied by GitHub according to workflow permissions. The other named values are configured only where needed; their presence is not guaranteed. See [.env.example](.env.example) for names without values.
 
-Use a private channel whenever a report could expose a weakness, token, personal data, or a way to modify repository content. Public issues are appropriate only after sensitive details have been removed and coordinated disclosure is complete.
+Do not put credentials in source, committed JSON, SVG metadata, issue bodies, release archives, shell command examples or build-time browser variables. Never embed a private API key in a Vite client bundle. Treat workflow logs and public artifacts as potentially readable by others. Grant a collection token only its documented permissions and avoid enabling a write scope for read-only work.
 
-## GitHub reporting availability
+A public WakaTime link or badge is not an API credential. Do not disclose authenticated provider responses that contain raw activity or private project identifiers.
 
-Private vulnerability reporting is a repository setting. The reporting button is available only if the owner has enabled the feature; follow GitHub's current private-reporting guidance if you need to find it.
+## 5. Workflow and publishing security
 
-## What to include
+Use the smallest permissions that satisfy a job: contents read for validation, contents write only for approved publishers, and Pages deployment permissions only for deployment. Review every new third-party Action, its version and transitive behavior. Prefer reviewed immutable references and explicitly document exceptions. Do not pass untrusted event text directly into executable shell code.
 
-A useful report identifies the affected workflow or file, the conditions needed to reproduce the issue, the likely impact, and a suggested mitigation when known. Keep the report factual and concise.
+Check profile-system/config/output-ownership.json before changing a publisher. Generated commits must preserve the approved paths and legitimate attribution. Fast-forward publication must never overwrite unrelated work. If concurrent inputs change, regenerate from current main rather than blindly replaying stale generated content. No force pushes are authorized as a routine recovery measure.
 
-## What not to include
+## 6. Dependency and artifact review
 
-Do not send live token values, passwords, private keys, personal records, or a payload that can harm another system. Redact logs and screenshots before attaching them.
+Use the checked-in npm lockfile and the actual Python/Playwright versions in the Actions setup. Inspect dependency audit output; a clean audit does not establish complete supply-chain security. Review runtime and development dependencies, licenses, upstream changes and the effects of automated updates. Do not automatically merge a dependency update solely because it was proposed by a bot.
 
-## Token exposure
+Before a release, inspect the exact staged files for secrets and private material, verify required attribution and redistribution permission, create a manifest and verify checksums against the uploaded bytes. Never attach private workflow logs or credentials. Original portraits, third-party badges, logos and unknown-provenance artwork require separate rights consideration.
 
-For an exposed Actions secret, delete or rotate the secret in GitHub settings, revoke the credential at its issuer, and inspect workflow runs and audit activity. Removing a value from the latest file alone does not revoke it.
+## 7. Website security and privacy
 
-## Least privilege
+The contact form prepares text locally; it does not automatically send a message to a backend. The Privacy Policy's controls remove only named session storage keys after confirmation. Optional Website Status refresh requests public GitHub Actions records without credentials and is not persisted. A user should not enter confidential or production data into demonstrations.
 
-A workflow that commits generated assets needs write access to repository contents. Keep that access scoped to the specific workflow and avoid granting broader administration, package, or deployment permissions without a documented need.
+Website availability, third-party endpoints and provider records are not guaranteed by a successful deployment. A recorded status is not live uptime. Review new external resources for privacy and security implications, and update the [privacy notice](PRIVACY.md) when behavior changes.
 
-## Third-party Actions
+## 8. Incident response
 
-Actions execute code in the workflow context. Review their maintainers, releases, requested permissions, and transitive dependencies before adoption. Immutable commit pinning can make the selected implementation auditable.
+1. Record the affected revision, run, time and impacted scope without collecting unnecessary sensitive data.
+2. If a token is exposed, revoke or rotate it at its issuer immediately; removal from the latest commit alone is insufficient.
+3. Contain the affected publisher or workflow when necessary. Avoid disrupting unrelated scheduled automation.
+4. Inspect recent commits, published artifacts and workflow outputs to establish the actual impact. Preserve restricted evidence securely.
+5. Correct the canonical producer or vulnerable source, validate the fix and publish from a reviewed revision.
+6. Coordinate any disclosure with affected parties. Do not reproduce secrets in an incident summary.
+7. Document remediation, limitations and any further checks needed.
 
-## Workflow output
+A failed or cancelled workflow is not automatically a security incident. Investigate its reason before changing permissions or publishing configuration.
 
-Workflow logs and artifacts may be visible to repository collaborators or the public. Do not print secrets, private feed data, or sensitive information to logs, and use GitHub's secret handling rather than shell literals.
+## 9. Verification and communication
 
-## Scheduled content updates
+The repository includes asset validation, scoped publication tests, repeat generation, dependency auditing and Chromium browser testing. Review actual outcomes in [Actions](https://github.com/brajesh31-dev/brajesh31-dev/actions). Passing results apply to the tested revision and conditions only. No independent penetration test or certification is claimed.
 
-The blog, contribution graph, snake, and productive-time workflows refresh profile files on schedules. If a generated change is unexpected, inspect the triggering workflow run and upstream action before editing its output manually.
-
-## External embeds
-
-Remote image requests can disclose ordinary request metadata to the provider and can fail independently of this repository. Avoid embedding confidential content or URLs with private access tokens.
-
-## Dependency alerts
-
-Review GitHub security alerts for Actions and any future dependencies. The repository currently has no application package manifest or server runtime to scan.
-
-## Data classification
-
-Keep private account data, unpublished analytics, and personal contact information out of tracked assets and workflow artifacts unless there is a clear need and permission to publish them.
-
-## Asset integrity
-
-Use documented sources for profile images and badges. If an asset appears modified without authorization, compare it with its known source and review the commits or workflow run that wrote it.
-
-## Incident coordination
-
-The maintainer may ask for clarification or a safer proof of concept. Please allow reasonable time to assess the report and coordinate a fix before public disclosure.
-
-## Acknowledgment
-
-With the reporter's consent, the maintainer may credit them in a release note or security notice. Reports can remain anonymous if the reporting channel permits it.
-
-## Vulnerability severity
-
-Severity depends on realistic impact, required access, and affected users. A failing external badge or a broken profile image is generally an availability or presentation issue, not automatically a security vulnerability.
-
-## Unsupported systems
-
-This repository cannot fix vulnerabilities in GitHub, external image hosts, Medium, WakaTime, or other linked providers. Report provider issues through their own security channels and avoid sharing private data here.
-
-## Policy maintenance
-
-The maintainer may revise this policy as repository workflows and GitHub reporting features change. Use the current version on the default branch when reporting an issue.
+For ordinary bugs use [SUPPORT.md](SUPPORT.md). For conduct matters use [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). The maintainer will review security reports as promptly as practical and communicate when safe; no fixed resolution deadline is promised.
