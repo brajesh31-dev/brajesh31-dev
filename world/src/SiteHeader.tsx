@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, supplementaryPages, aboutSections, expertiseSections, engineeringSections, openSourceSections, researchSections, repositorySections, hackathonSections, publicationSections, arcadeSections, type View, type Theme } from "./navigation";
+import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, supplementaryPages, aboutSections, expertiseSections, engineeringSections, openSourceSections, researchSections, repositorySections, hackathonSections, publicationSections, arcadeSections, loungeSections, type View, type Theme } from "./navigation";
 import {gameCatalog} from "./arcade-engine";
 import {arcadeExhibits} from "./ElectricArcade";
 import { projects, technologies, journey } from "./data";
@@ -60,6 +60,7 @@ const catalog: SearchItem[] = [
   ...researchFrontiers.map(([title,description])=>({title,href:"#ar-frontier",keywords:description,group:"Proposed research directions"})),
   ...knowledgeSections.map(([id,title])=>({title,href:"#"+id,keywords:"journal research knowledge library",group:"Knowledge sections"})),
   ...researchModules.map(([title,description,tags],i)=>({title,href:"#ar-module-"+i,keywords:description+" "+tags.join(" "),group:"Research modules"})),
+  ...loungeSections.map(([id,title])=>({title,href:"#"+id,keywords:"developer lounge midnight coding studio sanctuary focus timer pomodoro quotes life between commits",group:"Developer Lounge sections"})),
   ...publicationSections.map(([id,title])=>({title,href:"#"+id,keywords:"research publications IEEE Elsevier bibliography reference library",group:"Publication library sections"})),
   ...publicationVolumes.map(v=>({title:v.title,href:"#"+publicationAnchor(v.index),keywords:[v.topic,v.venue,v.year,v.subject].join(" "),group:"Publication references"})),
 ];
