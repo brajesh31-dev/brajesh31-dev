@@ -1332,6 +1332,82 @@ try {
       await page.screenshot({path:resolve(output,name+"-campaign-case.png")});
       report.checks.push({name,campaignCase:{roles:2,requestLifecycle:true,apiExamples:3,scheduler:true,workflowStages:5,originalViews:3,sharedNavigation:true}});
     }
+    // Page 29: local student/admin workflow, original artwork and persistent navigation.
+    {
+      const response=await page.goto(base+"/brajesh31-dev/flagship-projects/bharatxr-ambassador-portal/",{waitUntil:"domcontentloaded"});
+      assert.equal(response?.status(),200);
+      const amb=page.locator(".ambassador-case");
+      await amb.waitFor();
+      assert.equal(await page.locator(".static-nav a").count(),10);
+      assert.equal(await page.locator('link[rel="canonical"]').getAttribute("href"),"https://brajesh31-dev.github.io/brajesh31-dev/flagship-projects/bharatxr-ambassador-portal/");
+      const tab=id=>amb.locator('[data-amb-tab="'+id+'"]');
+      const role=id=>amb.locator('[data-amb-role="'+id+'"]');
+      const task=amb.locator('[data-task-id="1"]');
+      await tab("onboarding").click();
+      await amb.getByRole("button",{name:"Complete demo onboarding",exact:true}).click();
+      assert.match(await amb.locator("#amb-content").innerText(),/completed/i);
+      await tab("tasks").click();
+      await task.getByRole("button",{name:"Submit example proof",exact:true}).click();
+      assert.match(await task.locator(".amb-state").innerText(),/submitted/i);
+      await role("admin").click();
+      await tab("tasks").click();
+      await task.getByRole("button",{name:"Request revision",exact:true}).click();
+      assert.match(await task.locator(".amb-state").innerText(),/revision/i);
+      await role("student").click();
+      await tab("tasks").click();
+      await task.getByRole("button",{name:"Resubmit example proof",exact:true}).click();
+      await role("admin").click();
+      await tab("tasks").click();
+      await task.getByRole("button",{name:"Approve",exact:true}).click();
+      assert.match(await task.locator(".amb-state").innerText(),/approved/i);
+      await role("student").click();
+      await tab("chapters").click();
+      await amb.getByRole("button",{name:"Join demo chapter",exact:true}).click();
+      await tab("events").click();
+      await amb.getByRole("button",{name:"Register for demo",exact:true}).click();
+      await role("admin").click();
+      await tab("chapters").click();
+      assert.match(await amb.locator("#amb-content").innerText(),/1 demo member/i);
+      await tab("events").click();
+      assert.match(await amb.locator("#amb-content").innerText(),/1 registration/i);
+      await tab("finance").click();
+      await amb.getByRole("button",{name:"Mark reviewed",exact:true}).click();
+      assert.match(await amb.locator(".amb-state").innerText(),/reviewed/i);
+      await amb.locator("#amb-reset").click();
+      assert.equal(await role("student").getAttribute("aria-pressed"),"true");
+      assert.equal(await tab("finance").count(),0);
+      await tab("tasks").click();
+      assert.match(await task.locator(".amb-state").innerText(),/available/i);
+      assert.equal(await amb.locator("[data-case-node]").count(),5);
+      await amb.locator("[data-case-node]").nth(3).click();
+      assert.equal(await amb.locator("#case-node-title").innerText(),"Administrator review");
+      assert.equal(await amb.locator("[data-amb-module]").count(),6);
+      await amb.locator('[data-amb-module="finance"]').click();
+      assert.equal(await role("admin").getAttribute("aria-pressed"),"true");
+      assert.equal(await amb.locator("#amb-dash-title").innerText(),"Finance");
+      assert.equal(await amb.locator(".case-tech").count(),6);
+      assert.equal(await amb.locator(".amb-directory a").count(),10);
+      for(const kind of ["exhibition","technical-view","marker"]){
+        await amb.locator('[data-case-art="'+kind+'"]').click();
+        const img=amb.locator("#case-art");
+        await img.scrollIntoViewIfNeeded();
+        await img.evaluate(el=>el.decode());
+        assert((await img.getAttribute("src")).includes(kind+"-"));
+      }
+      await page.locator("#case-theme").click();
+      await amb.locator("#case-art").evaluate(el=>el.decode());
+      await page.locator("#case-motion").click();
+      await amb.locator("#case-art").evaluate(el=>el.decode());
+      await page.locator("#case-search-open").click();
+      await page.locator("#case-query").fill("Ambassador Portal — Task and proof lifecycle");
+      assert.equal(await page.locator("#case-search li:not([hidden])").count(),1);
+      await page.locator("#case-search-close").click();
+      assert.equal(await amb.locator('input[type="file"]').count(),0);
+      assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"Ambassador portal horizontal overflow");
+      await page.evaluate(()=>window.scrollTo(0,0));
+      await page.screenshot({path:resolve(output,name+"-ambassador-case.png")});
+      report.checks.push({name,ambassadorCase:{roles:2,onboarding:true,proofReview:true,chapters:true,events:true,finance:true,modules:6,originalViews:3,sharedNavigation:true}});
+    }
     for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
       const response=await page.goto(base+"/brajesh31-dev/"+path,{waitUntil:"domcontentloaded"});
       assert.equal(response?.status(),200,"Supporting page resolves");
