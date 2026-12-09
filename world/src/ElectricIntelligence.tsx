@@ -1,3 +1,4 @@
+import wakaConfig from "../../profile-system/config/integrations/wakatime.json";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { mainPages, intelligenceSections } from "./navigation";
 import headerSnapshot from "../../profile-system/data/analytics/status/header-snapshot.json";
@@ -21,7 +22,7 @@ const base=import.meta.env.BASE_URL;
 const profile="https://github.com/brajesh31-dev";
 const readme=profile+"/brajesh31-dev";
 const prefix="../../profile-system/generated/";
-const waka="https://wakatime.com/@d55f1647-8848-4cc5-accd-7347e1a3d7b8";
+const waka=wakaConfig.profileUrl;
 const artwork=import.meta.glob([
   "../../profile-system/generated/github-insights/*/dark/visual.svg",
   "../../profile-system/generated/language-analytics/*/dark/visual.svg",
