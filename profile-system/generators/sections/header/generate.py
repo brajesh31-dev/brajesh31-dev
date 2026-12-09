@@ -66,7 +66,7 @@ def read_settings():
         elif key == "ai-atlas":
             link[2] = link[3].rsplit("/", 1)[1]
         elif key == "wakatime":
-            link[3] = f'https://wakatime.com/@{config["waka"]["account"]}'
+            link[3] = config["waka"].get("profileUrl", f'https://wakatime.com/@{config["waka"]["account"]}')
     config["links"] = links
     for key in ("achievements", "project", "production", "waka", "views", "npm"):
         if config[key]["version"] != 1:
