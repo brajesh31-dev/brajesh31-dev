@@ -30,7 +30,7 @@ For any acceptance report retain the workflow URL, head SHA, event, relevant ste
 
 ## Failure recovery and maintenance
 
-Review API errors and existing cached data. A successful no-op is not a fresh snapshot. The deploy workflow does not list this workflow in workflow_run, so independently verify the live site's data rather than assume built-in token push triggers Pages.
+Review API errors and existing cached data. A successful no-op is not a fresh snapshot. The deploy workflow now lists this publisher in workflow_run; independently verify the live site's data and fingerprint rather than assume a distinct deployment for each run.
 
 Review the [troubleshooting guide](../troubleshooting.md) before changing permissions or rerunning a job. Preserve previous known-good output and avoid destructive branch operations. Changes to output paths must be coordinated with manifest, consumers and ownership registry.
 
