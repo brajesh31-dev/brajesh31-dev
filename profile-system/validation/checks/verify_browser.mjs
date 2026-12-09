@@ -1487,6 +1487,7 @@ try {
       assert.equal(await sm.locator('[data-sm-number="33"] a').getAttribute("href"),"#sm-top");
       assert.equal(await sm.locator('[data-sm-number="35"] a').getAttribute("href"),"/brajesh31-dev/data-transparency/");
       assert.equal(await sm.locator('[data-sm-number="37"] a').getAttribute("href"),"/brajesh31-dev/privacy-policy/");
+      assert.equal(await sm.locator('[data-sm-number="39"] a').getAttribute("href"),"/brajesh31-dev/website-status/");
       await sm.locator("#sm-clear").click();
       await sm.locator("#sm-query").fill("Self-Healing Intrusion Detection");
       assert.equal(await sm.locator("[data-sm-number]:not([hidden])").count(),1);
@@ -1516,6 +1517,7 @@ try {
       assert(urls.includes("https://brajesh31-dev.github.io/brajesh31-dev/sitemap/"));
       assert(urls.includes("https://brajesh31-dev.github.io/brajesh31-dev/data-transparency/"));
       assert(urls.includes("https://brajesh31-dev.github.io/brajesh31-dev/privacy-policy/"));
+      assert(urls.includes("https://brajesh31-dev.github.io/brajesh31-dev/website-status/"));
       assert.equal(new Set(urls).size,urls.length);
       assert(urls.every(url=>!url.includes("#")),"XML must contain canonical documents only");
       assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"Sitemap horizontal overflow");
@@ -1616,6 +1618,48 @@ try {
       await page.evaluate(()=>window.scrollTo(0,0));
       await page.screenshot({path:resolve(output,name+"-privacy-policy.png")});
       report.checks.push({name,privacyPolicy:{scopedRemoval:true,cancel:true,unrelatedStorageRetained:true,policySearch:true,sharedNavigation:true}});
+    }
+    // Page 39: recorded status, filtered history and explicitly requested public refresh.
+    {
+      const response=await page.goto(base+"/brajesh31-dev/website-status/",{waitUntil:"domcontentloaded"});
+      assert.equal(response?.status(),200);
+      const ws=page.locator(".status-page");
+      await ws.waitFor();
+      assert.equal(await page.locator(".static-nav a").count(),10);
+      assert.equal(await page.locator('link[rel="canonical"]').getAttribute("href"),"https://brajesh31-dev.github.io/brajesh31-dev/website-status/");
+      assert.equal(await ws.locator('a[href="https://wakatime.com/@Brajesh31"]').count(),1);
+      assert.equal(await ws.locator("[data-ws-source-state]").count(),8);
+      await ws.locator('[data-ws-source="current"]').click();
+      assert.equal(await ws.locator('[data-ws-source-state]:not([hidden]):not([data-ws-source-state="current"])').count(),0);
+      await ws.locator('[data-ws-source="all"]').click();
+      assert.equal(await ws.locator("[data-ws-link-state]").count(),10);
+      await ws.locator('[data-ws-link="verified"]').click();
+      assert.equal(await ws.locator('[data-ws-link-state]:not([hidden]):not([data-ws-link-state="verified"])').count(),0);
+      const endpoint="https://api.github.com/repos/brajesh31-dev/brajesh31-dev/actions/runs?per_page=30";
+      await page.route(endpoint,route=>route.fulfill({status:200,contentType:"application/json",body:JSON.stringify({workflow_runs:[{name:"Deploy Developer Universe",html_url:"https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/123",conclusion:"success",updated_at:"2026-12-09T18:49:23Z"},{name:"Audit repository structure",html_url:"https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/124",conclusion:"failure",updated_at:"2026-12-09T18:50:23Z"}]})}));
+      await ws.locator("#ws-refresh").click();
+      await ws.locator("#ws-refresh-status").getByText("Public sample refreshed.",{exact:false}).waitFor();
+      assert.equal(await ws.locator("[data-ws-run]").count(),2);
+      await ws.locator('[data-ws-filter="success"]').click();
+      assert.equal(await ws.locator("[data-ws-run]").count(),1);
+      await ws.locator("#ws-clear").click();
+      await ws.locator("#ws-query").fill("Audit");
+      assert.equal(await ws.locator("[data-ws-run]").count(),1);
+      await ws.locator("#ws-clear").click();
+      await ws.locator("#ws-zone").selectOption("UTC");
+      assert.match(await ws.locator("#ws-run-detail").innerText(),/UTC/);
+      await page.unroute(endpoint);
+      await page.route(endpoint,route=>route.fulfill({status:403,body:"rate limited"}));
+      await ws.locator("#ws-refresh").click();
+      await ws.locator("#ws-refresh-status").getByText("Existing observations retained.",{exact:false}).waitFor();
+      assert.equal(await ws.locator("[data-ws-run]").count(),2);
+      await page.unroute(endpoint);
+      await page.locator("#case-search-open").click();
+      await page.locator("#case-query").fill("Website Status — Workflow activity");
+      assert.equal(await page.locator("#case-search li:not([hidden])").count(),1);
+      await page.locator("#case-search-close").click();
+      assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"Website status overflow");
+      report.checks.push({name,websiteStatus:{history:true,refresh:true,retainedOnFailure:true,sourceFilters:true,timezone:true}});
     }
     for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
       const response=await page.goto(base+"/brajesh31-dev/"+path,{waitUntil:"domcontentloaded"});
