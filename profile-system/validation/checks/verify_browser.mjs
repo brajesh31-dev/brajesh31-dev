@@ -1485,6 +1485,7 @@ try {
       }
       assert.equal(await sm.locator('[data-sm-number="34"] a').getAttribute("href"),"/brajesh31-dev/#website-changelog");
       assert.equal(await sm.locator('[data-sm-number="33"] a').getAttribute("href"),"#sm-top");
+      assert.equal(await sm.locator('[data-sm-number="35"] a').getAttribute("href"),"/brajesh31-dev/data-transparency/");
       await sm.locator("#sm-clear").click();
       await sm.locator("#sm-query").fill("Self-Healing Intrusion Detection");
       assert.equal(await sm.locator("[data-sm-number]:not([hidden])").count(),1);
@@ -1512,12 +1513,60 @@ try {
       assert.equal(xml.status(),200);
       const urls=[...(await xml.text()).matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
       assert(urls.includes("https://brajesh31-dev.github.io/brajesh31-dev/sitemap/"));
+      assert(urls.includes("https://brajesh31-dev.github.io/brajesh31-dev/data-transparency/"));
       assert.equal(new Set(urls).size,urls.length);
       assert(urls.every(url=>!url.includes("#")),"XML must contain canonical documents only");
       assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"Sitemap horizontal overflow");
       await page.evaluate(()=>window.scrollTo(0,0));
       await page.screenshot({path:resolve(output,name+"-sitemap.png")});
       report.checks.push({name,sitemap:{plannedPages:40,groups:4,filters:true,sorting:true,sectionLinks:true,xml:true,sharedNavigation:true}});
+    }
+    // Page 35: source provenance and public record inspection.
+    {
+      const response=await page.goto(base+"/brajesh31-dev/data-transparency/",{waitUntil:"domcontentloaded"});
+      assert.equal(response?.status(),200);
+      const dt=page.locator(".transparency-page");
+      await dt.waitFor();
+      assert.equal(await page.locator(".static-nav a").count(),10);
+      const snapshot=JSON.parse(await readFile(resolve(root,"profile-system/data/analytics/status/header-snapshot.json"),"utf8"));
+      const sources=Object.values(snapshot.sources);
+      const current=sources.filter(s=>s.status==="current").length;
+      assert.equal(await dt.locator("[data-source-status]").count(),sources.length);
+      await dt.locator('[data-dt-source="current"]').click();
+      assert.equal(await dt.locator("[data-source-status]:not([hidden])").count(),current);
+      await dt.locator('[data-dt-source="other"]').click();
+      assert.equal(await dt.locator("[data-source-status]:not([hidden])").count(),sources.length-current);
+      await dt.locator('[data-dt-source="all"]').click();
+      await dt.locator('[data-dt-inspect="githubTime"]').click();
+      assert.equal(await dt.locator('[data-dt-detail="githubTime"]').isVisible(),true);
+      await dt.locator('[data-dt-zone="Asia/Kolkata"]').click();
+      assert.match(await dt.locator("[data-dt-time]").first().innerText(),/IST$/);
+      await dt.locator('[data-dt-zone="UTC"]').click();
+      assert.match(await dt.locator("[data-dt-time]").first().innerText(),/UTC$/);
+      await dt.locator('[data-dt-metric="target_not_measured"]').click();
+      assert.equal(await dt.locator("[data-metric-status]:not([hidden])").count(),1);
+      await dt.locator('[data-dt-metric="unavailable"]').click();
+      assert(await dt.locator("[data-metric-status]:not([hidden])").count()>=4);
+      await dt.locator("#dt-query").fill("project-performance");
+      assert.equal(await dt.locator("[data-dataset-name]:not([hidden])").count(),1);
+      await dt.locator("#dt-clear").click();
+      assert.equal(await dt.locator("[data-dataset-name]:not([hidden])").count(),await dt.locator("[data-dataset-name]").count());
+      assert.equal(await dt.locator("[data-case-node]").count(),6);
+      await dt.locator("[data-case-node]").last().click();
+      assert.equal(await dt.locator("#case-node-title").innerText(),"Publish");
+      await dt.locator('[data-dt-json="3"]').click();
+      const data=JSON.parse(await dt.locator('[data-dt-excerpt="3"] pre').innerText());
+      assert(data.metrics.every(m=>m.value===null&&m.status==="unavailable"));
+      await page.locator("#case-search-open").click();
+      await page.locator("#case-query").fill("Data & Transparency — Snapshot inspector");
+      assert.equal(await page.locator("#case-search li:not([hidden])").count(),1);
+      await page.locator("#case-search-close").click();
+      await page.locator("#case-theme").click();
+      await page.locator("#case-motion").click();
+      assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"Transparency horizontal overflow");
+      await page.evaluate(()=>window.scrollTo(0,0));
+      await page.screenshot({path:resolve(output,name+"-data-transparency.png")});
+      report.checks.push({name,dataTransparency:{sourceRegistry:true,provenance:true,timezone:true,publicInventory:true,nullValues:true}});
     }
     for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
       const response=await page.goto(base+"/brajesh31-dev/"+path,{waitUntil:"domcontentloaded"});
