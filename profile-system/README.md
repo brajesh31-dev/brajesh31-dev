@@ -17,3 +17,13 @@ This directory contains the source, configuration and generated artwork for Braj
 - [Complete engineering profile](documentation/engineering/README.md)
 
 - [Flagship Projects](documentation/seo/flagship-projects.md) · [E06 visual specification](documentation/design-system/enhancement-06/VISUAL_SPECIFICATION.md)
+
+## Complete ecosystem handbook
+
+- [Profile documentation](../docs/profile/README.md): approved current presentation and managed boundaries.
+- [Generator and component registry](documentation/architecture/component-registry.md) and [generation pipeline](documentation/architecture/generation-pipeline.md).
+- [Configuration inventory](documentation/architecture/configuration-reference.md), [data catalog](../docs/data/data-catalog.md) and [data dictionary](../docs/data/data-dictionary.md).
+- [Visualization catalog](../docs/visualizations/README.md) and [asset handbook](../docs/assets/README.md).
+- [Safe regeneration](documentation/maintenance/regeneration.md) and [output ownership](documentation/maintenance/output-ownership.md).
+
+These guides extend the original section references without modifying the root profile README. See [programme tracker](../docs/release-programme.md) for phase status and release gates.
