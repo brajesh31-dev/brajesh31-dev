@@ -14,7 +14,7 @@ Use repository Settings → Secrets and variables → Actions for custom values.
 
 ## Permissions
 
-The audit is contents: read with checkout credentials disabled. Pages declares contents/actions read and pages/id-token write, with checkout credentials disabled. Header declares contents write and actions read. Other publishers declare contents write. Separate upstream checkouts for Metrics and City explicitly disable persisted credentials. Direct action pins, Docker digest and upstream source pins identify code versions but do not guarantee transitive safety.
+The audit is contents: read with checkout credentials disabled. Pages build declares contents read and disables checkout credentials; the dependent deploy job alone has contents/actions read and pages/id-token write. Header declares contents write and actions read. Other publishers declare contents write. Separate upstream checkouts for Metrics and City explicitly disable persisted credentials. Direct action pins, Docker digest and upstream source pins identify code versions but do not guarantee transitive safety.
 
 ## Handling incidents
 
