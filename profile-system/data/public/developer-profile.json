@@ -20,6 +20,14 @@
   ],
   "recentRepositories": [
     {
+      "name": "Portfolio-Genesis",
+      "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
+      "description": "BrajeshFolio developer portfolio and selected projects by Brajesh Kumar",
+      "language": "HTML",
+      "pushedAt": "2026-12-09T17:14:26+00:00",
+      "stars": 0
+    },
+    {
       "name": "taskforge-ai",
       "url": "https://github.com/brajesh31-dev/taskforge-ai",
       "description": "Reproducible AI coding-task generation, Docker and Harbor evaluation, and mutation testing.",
@@ -33,14 +41,6 @@
       "description": "AirKey Vision is a Python-based gesture-controlled virtual keyboard using OpenCV, MediaPipe and real-time hand tracking for touchless human-computer interaction, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).",
       "language": "Python",
       "pushedAt": "2026-12-06T12:25:59+00:00",
-      "stars": 0
-    },
-    {
-      "name": "ChatterSphere",
-      "url": "https://github.com/brajesh31-dev/ChatterSphere",
-      "description": "ChatterSphere is a full-stack real-time communication application built with React, JavaScript, Express, Socket.IO and PeerJS, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-05T22:26:09+00:00",
       "stars": 0
     }
   ],
@@ -119,22 +119,22 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-09T17:08:41+00:00",
-      "lastSuccessfulAt": "2026-12-09T17:08:41+00:00",
+      "lastAttemptedAt": "2026-12-09T17:28:26+00:00",
+      "lastSuccessfulAt": "2026-12-09T17:28:26+00:00",
       "errorCategory": null
     },
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-09T17:08:41+00:00",
-      "lastSuccessfulAt": "2026-12-09T17:08:41+00:00",
+      "lastAttemptedAt": "2026-12-09T17:28:26+00:00",
+      "lastSuccessfulAt": "2026-12-09T17:28:26+00:00",
       "errorCategory": null
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "current",
-      "lastAttemptedAt": "2026-12-09T17:08:41+00:00",
-      "lastSuccessfulAt": "2026-12-09T17:08:41+00:00",
+      "lastAttemptedAt": "2026-12-09T17:28:26+00:00",
+      "lastSuccessfulAt": "2026-12-09T17:28:26+00:00",
       "errorCategory": null
     },
     "wakatime": {
@@ -161,15 +161,15 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-09T17:08:41+00:00",
-      "lastSuccessfulAt": "2026-12-09T17:08:41+00:00",
+      "lastAttemptedAt": "2026-12-09T17:28:26+00:00",
+      "lastSuccessfulAt": "2026-12-09T17:28:26+00:00",
       "errorCategory": null
     },
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-09T17:08:41+00:00",
-      "lastSuccessfulAt": "2026-12-09T17:08:41+00:00",
+      "lastAttemptedAt": "2026-12-09T17:28:26+00:00",
+      "lastSuccessfulAt": "2026-12-09T17:28:26+00:00",
       "errorCategory": null
     },
     "achievements": {
