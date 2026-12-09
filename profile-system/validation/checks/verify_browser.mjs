@@ -1265,6 +1265,73 @@ try {
       await page.screenshot({path:resolve(output,name+"-glaucoma-case.png")});
       report.checks.push({name,glaucomaCase:{pipelineStages:6,validationFolds:5,optimizationModes:3,overlay:true,originalViews:3,sharedNavigation:true}});
     }
+    // Page 27: local campaign studio, API examples, scheduled checks and shared shell.
+    {
+      const url=base+"/brajesh31-dev/flagship-projects/influencer-sponsor-platform/";
+      const response=await page.goto(url,{waitUntil:"domcontentloaded"});
+      assert.equal(response?.status(),200);
+      const ic=page.locator(".campaign-case");
+      await ic.waitFor();
+      assert.equal(await page.locator(".static-nav a").count(),10);
+      assert.equal(await page.locator('link[rel="canonical"]').getAttribute("href"),"https://brajesh31-dev.github.io/brajesh31-dev/flagship-projects/influencer-sponsor-platform/");
+      await ic.locator(".ic-request").first().waitFor();
+      assert.equal(await ic.locator(".ic-request").count(),3);
+      await ic.locator("#ic-create").click();
+      assert.equal(await ic.locator(".ic-request").count(),4);
+      await ic.locator('[data-ic-role="influencer"]').click();
+      assert.equal(await ic.locator("#ic-create").isVisible(),false);
+      const newRequest=ic.locator('[data-request-id="4"]');
+      await newRequest.getByRole("button",{name:"Accept",exact:true}).click();
+      assert.equal(await newRequest.locator(".ic-state").innerText(),"ACCEPTED");
+      await ic.locator('[data-request-id="1"]').getByRole("button",{name:"Decline",exact:true}).click();
+      await ic.locator('[data-ic-filter="declined"]').click();
+      assert.equal(await ic.locator(".ic-request").count(),1);
+      await ic.locator('[data-ic-role="sponsor"]').click();
+      assert.equal(await ic.locator(".ic-request").count(),4);
+      assert.equal(await ic.locator(".ic-request button").count(),0);
+      await ic.locator("#ic-run-api").click();
+      assert.equal(JSON.parse(await ic.locator("#ic-response-code").innerText()).count,4);
+      for(const [op,status] of [["create",201],["update",200]]){
+        await ic.locator("#ic-operation").selectOption(op);
+        await ic.locator("#ic-run-api").click();
+        const result=JSON.parse(await ic.locator("#ic-response-code").innerText());
+        assert.equal(result.status,status);
+        assert.equal(result.persisted,false);
+        assert.equal(await ic.locator(".ic-request").count(),4);
+      }
+      await ic.locator("#ic-check").click();
+      assert.equal(await ic.locator("#ic-scanned").innerText(),"4");
+      assert.equal(await ic.locator("#ic-pending").innerText(),"1");
+      assert.equal(await ic.locator("#ic-runs").innerText(),"1");
+      await ic.locator("#ic-clear-log").click();
+      assert.equal(await ic.locator("#ic-runs").innerText(),"0");
+      await ic.locator("#ic-reset").click();
+      assert.equal(await ic.locator(".ic-request").count(),3);
+      assert.equal(await ic.locator("[data-case-node]").count(),5);
+      await ic.locator("[data-case-node]").last().click();
+      assert.equal(await ic.locator("#case-node-title").innerText(),"Scheduled checks");
+      assert.equal(await ic.locator(".case-tech").count(),6);
+      assert.equal(await ic.locator(".ic-directory a").count(),10);
+      for(const kind of ["exhibition","technical-view","marker"]){
+        await ic.locator('[data-case-art="'+kind+'"]').click();
+        const img=ic.locator("#case-art");
+        await img.scrollIntoViewIfNeeded();
+        await img.evaluate(el=>el.decode());
+        assert((await img.getAttribute("src")).includes(kind+"-"));
+      }
+      await page.locator("#case-theme").click();
+      await ic.locator("#case-art").evaluate(el=>el.decode());
+      await page.locator("#case-motion").click();
+      await ic.locator("#case-art").evaluate(el=>el.decode());
+      await page.locator("#case-search-open").click();
+      await page.locator("#case-query").fill("Campaign Platform — REST API explorer");
+      assert.equal(await page.locator("#case-search li:not([hidden])").count(),1);
+      await page.locator("#case-search-close").click();
+      assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"Campaign studio horizontal overflow");
+      await page.evaluate(()=>window.scrollTo(0,0));
+      await page.screenshot({path:resolve(output,name+"-campaign-case.png")});
+      report.checks.push({name,campaignCase:{roles:2,requestLifecycle:true,apiExamples:3,scheduler:true,workflowStages:5,originalViews:3,sharedNavigation:true}});
+    }
     for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
       const response=await page.goto(base+"/brajesh31-dev/"+path,{waitUntil:"domcontentloaded"});
       assert.equal(response?.status(),200,"Supporting page resolves");
