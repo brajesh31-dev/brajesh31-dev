@@ -15,7 +15,7 @@ Maintainer: Brajesh Kumar ([@brajesh31-dev](https://github.com/brajesh31-dev)). 
 | [Storage](database.md) | Current JSON and browser storage architecture |
 | [Deployment](deployment.md) | Existing operations guide; expansion scheduled in R04/R07 |
 | [Developer Universe](developer-universe.md) | Existing website guide; expansion scheduled in R05 |
-| [FAQ](faq.md) | Existing questions; reconciliation scheduled in R03 |
+| [FAQ](faq.md) | Current full-repository questions and answers |
 | [Troubleshooting](troubleshooting.md) | Existing recovery guide; expansion scheduled in R04 |
 | [Profile README validation](profile-readme-validation.md) | Existing profile verification guide; reconciliation scheduled in R06 |
 
