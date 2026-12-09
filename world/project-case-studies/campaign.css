@@ -1,0 +1,46 @@
+/* Page 27 — scoped campaign studio, shared Electric shell. */
+.campaign-case .case-hero h1{font-size:clamp(38px,5.7vw,88px);overflow-wrap:anywhere}
+.campaign-case .ic-hero-art,.campaign-case .ic-studio,.campaign-case .ic-architecture{background:#101827;color:#e6edff;border:1px solid #35425c}
+.campaign-case .ic-hero-art svg{background:radial-gradient(ellipse at center,#294478,#101827 75%)}
+.campaign-case .ic-signal{animation:ic-signal 3s linear infinite}.campaign-case .ic-float{animation:ic-float 4s ease-in-out infinite}
+@keyframes ic-signal{to{stroke-dashoffset:-40}}@keyframes ic-float{50%{transform:translateY(-5px)}}
+html[data-case-paused=true] .campaign-case .ic-signal,html[data-case-paused=true] .campaign-case .ic-float{animation-play-state:paused}
+.campaign-case .ic-bar,.campaign-case .ic-hero-art .case-caption{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:15px;background:#182237;color:#b5c9ef}
+.campaign-case .case-strip,.campaign-case .case-stack{grid-template-columns:repeat(3,minmax(0,1fr))}
+.campaign-case .ic-dashbody{display:grid;grid-template-columns:160px minmax(0,1fr)}
+.campaign-case .ic-side{background:#182237;padding:18px 12px;border-right:1px solid #35425c}
+.campaign-case .ic-side strong{display:block;margin-bottom:16px;font-size:13px}
+.campaign-case .ic-side button{display:block;width:100%;padding:12px 8px;text-align:left;background:transparent;border:0;color:#b5c9ef;font-size:13px}
+.campaign-case .ic-side button[aria-pressed=true]{background:#3659ed;color:#fff}
+.campaign-case .ic-dashmain,.campaign-case .ic-api-body{padding:clamp(14px,3vw,30px);min-width:0}
+.campaign-case .ic-studio .case-mono{color:#b5c9ef}
+.campaign-case .ic-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}
+.campaign-case .ic-stats>div{background:#182237;border:1px solid #35425c;padding:clamp(9px,2vw,20px);min-width:0}
+.campaign-case .ic-stats strong{display:block;font-size:clamp(24px,4vw,40px);line-height:1.2;margin:5px 0}
+.campaign-case .ic-stats small{font-size:11px;color:#b5c9ef;letter-spacing:0;text-transform:none}
+.campaign-case .ic-request{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px solid #35425c;padding:16px 0}
+.campaign-case .ic-request strong{display:block;font-size:15px}.campaign-case .ic-request small{display:block;color:#b5c9ef;font-size:11px;margin-top:5px}
+.campaign-case .ic-request-actions{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+.campaign-case .ic-state{padding:6px 8px;border:1px solid #496396;color:#b5c9ef;font:11px Consolas,monospace;text-transform:uppercase}
+.campaign-case .ic-state.accepted{border-color:#72b49c;color:#a8e7d1}.campaign-case .ic-state.declined{border-color:#a87681;color:#efb5c0}
+.campaign-case .ic-studio .case-button:not(.case-primary){background:#23365d;color:#e6edff;border-color:#496396}
+.campaign-case .ic-studio .case-button{min-height:44px}
+.campaign-case .ic-note{font-size:13px;opacity:.8}
+.campaign-case .ic-flow{display:flex;flex-direction:column;align-items:center;gap:6px}.campaign-case .ic-flow button{width:min(100%,340px)}
+.campaign-case .ic-architecture{margin:24px 0;max-width:950px}.campaign-case .ic-architecture svg{display:block;width:100%;max-height:520px}
+.campaign-case .ic-api-controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:18px}
+.campaign-case .ic-api-controls select{flex:1;min-width:140px;font:inherit;font-size:13px;color:#e6edff;background:#182237;border:1px solid #496396;padding:12px}
+.campaign-case .ic-api-controls select:focus-visible{outline:2px solid #90a6ff;outline-offset:3px}
+.campaign-case pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#080e19;border:1px solid #35425c;color:#b5c9ef;padding:16px;font:13px/1.7 Consolas,monospace;max-height:420px;overflow:auto}
+.campaign-case .ic-sched-stats{padding:0 15px}
+.campaign-case .ic-log{padding:0 15px 15px;max-height:260px;overflow:auto}
+.campaign-case .ic-log div{border-bottom:1px solid #35425c;padding:12px 0;font:12px/1.6 Consolas,monospace;color:#b5c9ef}
+.campaign-case .ic-provenance,.campaign-case .ic-directory{border-top:1px solid var(--line);margin:24px 0}
+.campaign-case .ic-provenance>div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding:17px 0}
+.campaign-case .ic-provenance dd{margin:0;color:var(--accent);text-align:right;overflow-wrap:anywhere}
+.campaign-case .ic-directory a{display:grid;grid-template-columns:36px minmax(0,1fr) 22px;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:17px 0}
+.campaign-case .ic-directory small{display:block;color:var(--fg);opacity:.7;letter-spacing:0;text-transform:none}
+.campaign-case .ic-signature{font-size:clamp(46px,13vw,150px);letter-spacing:-.09em;font-weight:850;text-align:center}.campaign-case .ic-signature b{color:#4265ff}
+.campaign-case [hidden]{display:none!important}
+@media(max-width:750px){.campaign-case .ic-dashbody{grid-template-columns:1fr}.campaign-case .ic-side{display:flex;flex-wrap:wrap;gap:4px;border-right:0;border-bottom:1px solid #35425c;padding:8px}.campaign-case .ic-side strong{display:none}.campaign-case .ic-side button{flex:1;width:auto;min-width:60px;text-align:center;padding:10px 5px;font-size:11px}.campaign-case .case-stack{grid-template-columns:repeat(2,minmax(0,1fr))}.campaign-case .case-strip>div{padding:10px}.campaign-case .case-strip .case-mono{font-size:9px;overflow-wrap:anywhere}.campaign-case .ic-stats{gap:6px}.campaign-case .ic-stats small{font-size:10px}.campaign-case .ic-provenance>div{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.campaign-case .ic-signal,.campaign-case .ic-float{animation:none}}
