@@ -16,7 +16,7 @@ The header job works on a disposable checkout, resets to current remote main, ge
 
 Per-workflow concurrency groups serialize runs of a single group, not all writers across the repository. Both the journal and header publish controlled README changes; this is a shared path, not permission to replace each other's regions. The rebase/scope guards reduce risk but do not establish global transactionality: one-file commits can expose intermediate revisions. Review consumer assumptions when updating several dependent outputs.
 
-Built-in token pushes generally do not start new workflows. Pages uses explicit successful workflow_run triggers for header and journal; other independent publishers and the website fallback-data workflow are not listed. A later qualifying deployment can incorporate those changes; verify propagation rather than assuming immediate refresh. Do not add a competing Pages workflow to compensate without reviewing event and privilege boundaries.
+Built-in token pushes generally do not start new workflows. Pages now lists all twelve publishing workflows as explicit workflow_run triggers and accepts successful main completions only. Fingerprinting skips unchanged inputs; workflow-level concurrency serializes build/deploy handoff. Pending runs may be replaced, so verify actual propagation rather than assuming each publisher causes a distinct deployment. Do not add a competing Pages workflow to compensate without reviewing event and privilege boundaries.
 
 ## Recovery
 
