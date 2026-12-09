@@ -96,7 +96,7 @@ function App() {
       view==="research-observatory" ? <ElectricResearch paused={paused} anchor={anchor}/> :
       view==="repository-universe" ? <ElectricRepositoryUniverse theme={theme} paused={paused} anchor={anchor}/> :
       view==="hackathon-hall-of-fame" ? <ElectricHackathons paused={paused} anchor={anchor}/> :
-      view==="publication-library" ? <ElectricPublications paused={paused} anchor={anchor}/> :
+      view==="publication-library" ? <ElectricPublications key={anchor?.startsWith("pl-volume-")?anchor:"publication-library"} paused={paused} anchor={anchor}/> :
       view==="developer-arcade" ? <ElectricArcade theme={theme} paused={paused} anchor={anchor}/> :
       view==="developer-lounge" ? <ElectricLounge paused={paused}/> :
       view==="contact-collaboration" ? <ElectricContact paused={paused}/> :
@@ -105,7 +105,7 @@ function App() {
       view==="accessibility" ? <ElectricAccessibility paused={paused} theme={theme} toggleTheme={()=>manualTheme(theme==="nebula"?"aurora":"nebula")} toggleMotion={()=>setPaused(value=>!value)}/> :
       view==="license-attribution" ? <ElectricLicense paused={paused}/> :
       view==="not-found" ? <ElectricNotFound paused={paused} hash={hash}/> :
-      <ElectricKnowledge paused={paused} anchor={anchor}/> }
+      <ElectricKnowledge key={anchor?.startsWith("kj-volume-")?anchor:"knowledge"} paused={paused} anchor={anchor}/> }
   </div>;
 }
 
