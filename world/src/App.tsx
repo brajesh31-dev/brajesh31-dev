@@ -19,6 +19,7 @@ import { ElectricHackathons } from "./ElectricHackathons";
 import { ElectricPublications } from "./ElectricPublications";
 import { ElectricArcade } from "./ElectricArcade";
 import { ElectricLounge } from "./ElectricLounge";
+import { ElectricContact } from "./ElectricContact";
 import { SiteHeader } from "./SiteHeader";
 import { resolveHash, type View, type Theme } from "./navigation";
 
@@ -93,6 +94,7 @@ function App() {
       view==="publication-library" ? <ElectricPublications paused={paused} anchor={anchor}/> :
       view==="developer-arcade" ? <ElectricArcade theme={theme} paused={paused} anchor={anchor}/> :
       view==="developer-lounge" ? <ElectricLounge paused={paused}/> :
+      view==="contact-collaboration" ? <ElectricContact paused={paused}/> :
       <ElectricKnowledge paused={paused} anchor={anchor}/> }
   </div>;
 }
