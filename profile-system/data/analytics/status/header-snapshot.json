@@ -4,8 +4,8 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-08T20:28:03+00:00",
-      "lastSuccessfulAt": "2026-12-08T20:28:03+00:00",
+      "lastAttemptedAt": "2026-12-09T11:25:35+00:00",
+      "lastSuccessfulAt": "2026-12-09T11:25:35+00:00",
       "errorCategory": null,
       "data": {
         "followers": 4,
@@ -175,26 +175,26 @@
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-08T20:28:03+00:00",
-      "lastSuccessfulAt": "2026-12-08T20:28:03+00:00",
+      "lastAttemptedAt": "2026-12-09T11:25:35+00:00",
+      "lastSuccessfulAt": "2026-12-09T11:25:35+00:00",
       "errorCategory": null,
       "data": {
         "total": 0,
-        "from": "2025-12-09",
-        "to": "2026-12-08"
+        "from": "2025-12-10",
+        "to": "2026-12-09"
       }
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "current",
-      "lastAttemptedAt": "2026-12-08T20:28:03+00:00",
-      "lastSuccessfulAt": "2026-12-08T20:28:03+00:00",
+      "lastAttemptedAt": "2026-12-09T11:25:35+00:00",
+      "lastSuccessfulAt": "2026-12-09T11:25:35+00:00",
       "errorCategory": null,
       "data": {
-        "total": 5893,
-        "from": "2025-12-09",
-        "to": "2026-12-08",
-        "activeDays": 14,
+        "total": 6070,
+        "from": "2025-12-10",
+        "to": "2026-12-09",
+        "activeDays": 15,
         "calendarWeeks": [
           {
             "from": "2025-12-15",
@@ -452,8 +452,8 @@
             "count": 1766
           }
         ],
-        "weeklyFrom": "2025-12-10",
-        "weeklyTo": "2026-12-08",
+        "weeklyFrom": "2025-12-11",
+        "weeklyTo": "2026-12-09",
         "weekly": [
           0,
           0,
@@ -504,9 +504,9 @@
           0,
           0,
           0,
-          0,
-          17,
-          5876
+          3,
+          15,
+          6052
         ]
       }
     },
@@ -537,8 +537,8 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-08T20:28:03+00:00",
-      "lastSuccessfulAt": "2026-12-08T20:28:03+00:00",
+      "lastAttemptedAt": "2026-12-09T11:25:35+00:00",
+      "lastSuccessfulAt": "2026-12-09T11:25:35+00:00",
       "errorCategory": null,
       "data": {
         "packages": [
@@ -552,17 +552,16 @@
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-08T20:28:03+00:00",
-      "lastSuccessfulAt": "2026-12-08T20:28:03+00:00",
+      "lastAttemptedAt": "2026-12-09T11:25:35+00:00",
+      "lastSuccessfulAt": "2026-12-09T11:25:35+00:00",
       "errorCategory": null,
       "data": {
-        "from": "2026-09-09",
-        "to": "2026-12-07",
+        "from": "2026-09-10",
+        "to": "2026-12-08",
         "packages": [
           "vfx-ui-anime"
         ],
         "daily": [
-          0,
           0,
           0,
           0,
@@ -651,10 +650,11 @@
           5,
           7,
           1,
-          3
+          3,
+          0
         ],
         "totals": {
-          "7": 37,
+          "7": 25,
           "30": 414,
           "90": 414
         }
