@@ -1,0 +1,19 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /world
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 3
+    groups:
+      website-tooling:
+        patterns:
+          - "@types/*"
+          - "@vitejs/*"
+          - "vite"
+          - "typescript"
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 3
