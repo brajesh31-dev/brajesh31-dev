@@ -1,0 +1,23 @@
+changelog:
+  categories:
+    - title: Profile, visualizations and data
+      labels:
+        - profile
+        - visualization
+        - data
+    - title: Developer Universe
+      labels:
+        - website
+        - accessibility
+    - title: Automation and verification
+      labels:
+        - automation
+        - testing
+        - security
+    - title: Documentation and maintenance
+      labels:
+        - documentation
+        - dependencies
+    - title: Other changes
+      labels:
+        - "*"
