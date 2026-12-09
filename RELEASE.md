@@ -44,6 +44,8 @@ Prefer the standard source archives plus a small set of useful, nonredundant add
 
 A manifest should identify filename, size, SHA-256, purpose, source revision and applicable licensing or omission notes. Generate the dependency inventory from actual package and workflow data; do not invent component versions. Hash final files before upload and compare downloaded bytes or trusted server-provided digests after publication.
 
+The [v1.0.0 preparation handbook](docs/releases/v1.0.0/README.md) describes the read-only candidate packager and explicit asset exclusions. Its temporary Actions artifact does not authorize public publication or clear source-archive rights.
+
 ## 5. Release notes
 
 Describe repository-wide features, actual changes, breaking changes if any, setup, deployment, supported scope and known limitations. Include links to relevant documentation and verified test evidence. Keep version declarations consistent with actual tags. The root README is excluded from manual release edits by the maintainer's current instruction.
