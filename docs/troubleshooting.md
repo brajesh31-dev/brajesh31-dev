@@ -1,41 +1,31 @@
 # Troubleshooting
 
-## Profile page is missing
+## Start with evidence
 
-GitHub displays a profile README when the public repository name matches the account name and the root README is present and non-empty. Check repository visibility, repository name, file location, and profile settings. See GitHub's [profile README guide](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme).
+Identify the affected surface: profile README, committed image, external provider, generated data, local website build or deployed Pages. Record the exact path, revision, workflow run and step, viewport and expected versus actual result. Avoid editing generated files before finding their producer. See [automation index](workflows/README.md) and [ownership guide](workflows/publishing.md).
 
-## Local image does not render
+| Symptom | First checks | Follow-up |
+| --- | --- | --- |
+| Profile absent | Public username-matching repo, root README, account | GitHub profile settings |
+| Local image broken | Exact casing, tracked path, SVG/GIF validity | Manifest and producer |
+| Remote badge broken | Provider response and content type | [External displays](integrations/external-displays.md) |
+| Journal stale | Medium feed, marker count, hourly run | [Journal](workflows/blog-post-workflow.md) |
+| Contribution graphic stale | Correct independent producer, token and output | [Workflow index](workflows/README.md) |
+| Coding time stale | Account identity, source status, last success | [Coding time](integrations/coding-time.md) |
+| npm totals stale | Package verification, date window and complete days | [npm](integrations/npm.md) |
+| Achievement card missing | METRICS_TOKEN, pinned Metrics source and Projects V2 query | [Achievements](workflows/github-achievements.md) |
+| Website data stale | Fallback versus canonical snapshot, live fingerprint | [Data refresh](workflows/update-developer-universe.md) |
+| Deployment failed | Artifact ID, visibility, expiry, permissions and deploy logs | [Pages](workflows/deploy-developer-universe.md) |
+| Browser check failed | Exact revision, failed page, route/anchor/viewport evidence | [Audit](workflows/audit-repository-structure.md) |
 
-Check the relative path from the README or document, exact filename capitalization, and whether the asset is tracked. A local editor may resolve paths differently from GitHub. Confirm that the file was not moved or renamed.
+## Provider and publishing failures
 
-## Remote badge or card is blank
+Missing provider setup is not a zero measurement. Check current, failed, pending_setup, not_configured, unavailable and cached data as applicable; use the source-specific guide. Never paste tokens or raw private activity into a public issue. For write failures review contents permission and branch rules, and distinguish authentication from concurrent main advancement. Shared publishers attempt non-forced reconciliation; the header regenerates when its inputs have changed. Preserve prior valid output and never force-push to bypass conflict checks.
 
-External services can be unavailable, rate-limited, or change their response format. Open the provider URL directly and check the provider's status or documentation. A failed external image does not necessarily indicate a repository problem.
+## Browser and Pages diagnosis
 
-## Blog section has stale entries
+Use npm ci and npm run build in world from a reviewed checkout. Read the actual audit definition for isolated Playwright installation and required checks. Compare screenshots and route failures with the actual checkout SHA. Check failed, skipped and cancelled steps separately. Browser evidence expires after seven days; Pages archives after one day. A successful build or uploaded artifact does not establish that the public page is serving the expected revision.
 
-The blog-post workflow runs hourly and reads the configured Medium feed. Inspect its latest Actions run and the feed response. The workflow owns the marked blog-list region, so manual edits there may be replaced.
+## Security, accessibility and support
 
-## README timestamp handling
-
-The update-readme workflow runs manually and removes old `Last updated:` lines. It does not add new timestamps.
-
-## Contribution graphics are stale
-
-Check the last run of 3d-profile.yml or snake.yml and verify that the generated output path is correct. A workflow may complete successfully without a new commit when generated content is unchanged.
-
-## Productive-time card does not refresh
-
-The productive-time workflow skips generation when SUMMARY_GITHUB_TOKEN is absent. Check that the repository secret is configured, that the latest run can read it, and that generated output is non-empty and free of rate-limit errors.
-
-## Push or permission failure
-
-A workflow that commits files needs contents write permission and a token available to the job. Review repository Actions permissions, branch protection, workflow permissions, and the run log. Never paste a token into a public issue.
-
-## Generated changes are overwritten
-
-Identify the workflow that produces the file and change its inputs or configuration rather than editing generated output alone. The next scheduled run may replace manual output.
-
-## Security or private-data concern
-
-Do not post token values or sensitive data publicly. Follow [SECURITY.md](../SECURITY.md), revoke any exposed credentials, and review relevant workflow logs and repository activity.
+Report credential exposure privately according to [SECURITY.md](../SECURITY.md), revoke affected credentials and review outputs. For motion and visual issues include reduced-motion setting, browser and screenshot where appropriate; see [ACCESSIBILITY.md](../ACCESSIBILITY.md). For other reproducible issues follow [SUPPORT.md](../SUPPORT.md). No workaround should bypass ownership, validation or release gates.
