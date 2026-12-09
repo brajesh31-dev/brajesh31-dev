@@ -1,3 +1,4 @@
+import wakaConfig from "../../profile-system/config/integrations/wakatime.json";
 import { contactLinks as social } from "./contact-data";
 import { journalArticles } from "./knowledge-data";
 import { developerNotes as notes } from "./lounge-data";
@@ -15,7 +16,7 @@ const PORTFOLIO = "https://brajesh31.com";
 const BASE = import.meta.env.BASE_URL;
 const G = "profile-system/generated/";
 const C = G + "contribution-universe/";
-const WAKATIME = "https://wakatime.com/@d55f1647-8848-4cc5-accd-7347e1a3d7b8";
+const WAKATIME = wakaConfig.profileUrl;
 
 // These are bundled locally by Vite; the README's canonical artwork is not copied
 // into a second tracked asset tree or dependent on remote image requests.
