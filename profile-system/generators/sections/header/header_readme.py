@@ -65,7 +65,7 @@ def component_destination(config, metric, record):
     if target.startswith("?"):
         return config["identity"]["github_url"] + target
     if target == "wakatime":
-        return "https://wakatime.com/@" + config["waka"]["account"]
+        return config["waka"].get("profileUrl", "https://wakatime.com/@" + config["waka"]["account"])
     if target == "pull-requests":
         query = f"author:{username} is:pr is:public"
         period = record["measurementPeriod"]
@@ -107,7 +107,7 @@ def render_header(config, presentation, metrics, dashboards):
             sections.append(center([link(identity["github_url"], external_badge(
                 config["views"]["badge"], "Live Komarev profile badge requests"))]))
         if group == "developer-activity" and metrics["wakatime"]["value"] is None:
-            waka_url = "https://wakatime.com/@" + config["waka"]["account"]
+            waka_url = config["waka"].get("profileUrl", "https://wakatime.com/@" + config["waka"]["account"])
             badge = "https://wakatime.com/badge/user/" + config["waka"]["account"] + ".svg"
             sections.append(center([link(waka_url, external_badge(badge, "Official WakaTime accumulated coding duration"))]))
     sections.append(divider("circuit"))
