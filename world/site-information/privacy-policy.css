@@ -1,0 +1,31 @@
+/* Page 37 — Privacy control center. */
+.privacy-page .case-hero h1{font-size:clamp(44px,7vw,106px)}
+.privacy-page .case-strip{grid-template-columns:repeat(3,minmax(0,1fr))}
+.privacy-page .pv-network,.privacy-page .pv-console{background:#101827;color:#e6edff;border:1px solid #35425c}
+.privacy-page .pv-network svg{background:radial-gradient(ellipse at center,#294478,#101827 75%)}
+.privacy-page .pv-bar{padding:14px;background:#182237;color:#b5c9ef}
+.privacy-page .pv-ring{transform-origin:300px 170px;animation:pv-ring 38s linear infinite}.privacy-page .pv-signal{animation:pv-signal 3s linear infinite}
+@keyframes pv-ring{to{transform:rotate(360deg)}}@keyframes pv-signal{to{stroke-dashoffset:-40}}
+html[data-case-paused=true] .privacy-page .pv-ring,html[data-case-paused=true] .privacy-page .pv-signal{animation-play-state:paused}
+.privacy-page .pv-console{margin-top:24px}.privacy-page .pv-console-body{padding:clamp(15px,3vw,30px)}
+.privacy-page .pv-console h3{color:#e6edff}.privacy-page .pv-console p,.privacy-page .pv-console code{color:#b5c9ef}
+.privacy-page .pv-console .case-button:not(.case-primary){background:#23365d;color:#e6edff;border-color:#496396}
+.privacy-page .pv-console button:disabled{opacity:.5;cursor:not-allowed}
+.privacy-page .pv-console button:focus-visible{outline:2px solid #a6bcff;outline-offset:3px}
+.privacy-page .pv-record,.privacy-page .pv-provider{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;border:0;border-bottom:1px solid var(--line);padding:17px 0;background:transparent}
+.privacy-page .pv-record{border-color:#35425c}.privacy-page .pv-record>div,.privacy-page .pv-provider>div{min-width:0;flex:1}
+.privacy-page .pv-record h3,.privacy-page .pv-provider h3{font-size:18px;margin:0 0 8px}
+.privacy-page .pv-record p,.privacy-page .pv-provider p{font-size:13px;margin:5px 0;overflow-wrap:anywhere}
+.privacy-page .pv-record code{font-size:11px;overflow-wrap:anywhere}
+.privacy-page #pv-confirm{margin-top:18px;padding:16px;border:1px solid #90a6ff;background:#182237}
+.privacy-page .pv-search{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:22px;padding:12px;background:var(--panel);border:1px solid var(--line)}
+.privacy-page .pv-search input{min-width:100px;flex:1;max-width:100%;font:inherit;background:var(--panel);color:var(--fg);border:1px solid var(--line);padding:11px}
+.privacy-page .pv-search input:focus-visible,.privacy-page summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.privacy-page .pv-article{border-bottom:1px solid var(--line);padding:18px 0}.privacy-page summary{cursor:pointer;font-weight:650}
+.privacy-page .pv-article p{margin:12px 0 0}
+.privacy-page .pv-flow{list-style:decimal-leading-zero;padding-left:28px;margin:20px 0}
+.privacy-page .pv-flow li{padding:14px 0;border-bottom:1px solid var(--line)}.privacy-page .pv-flow li span{display:block;font-size:13px;opacity:.8;margin-top:6px}
+.privacy-page .pv-signature{font-size:clamp(46px,13vw,150px);letter-spacing:-.09em;font-weight:850;text-align:center}.privacy-page .pv-signature b{color:#4265ff}
+.privacy-page [hidden]{display:none!important}
+@media(max-width:600px){.privacy-page .case-strip>div{padding:9px}.privacy-page .case-strip strong{font-size:clamp(20px,6vw,36px)}.privacy-page .case-strip .case-mono{font-size:9px;overflow-wrap:anywhere}.privacy-page .pv-search label{width:100%}.privacy-page .pv-record>div,.privacy-page .pv-provider>div{flex-basis:100%}}
+@media(prefers-reduced-motion:reduce){.privacy-page .pv-ring,.privacy-page .pv-signal{animation:none}}
