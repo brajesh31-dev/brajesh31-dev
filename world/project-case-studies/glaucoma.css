@@ -1,0 +1,40 @@
+/* Page 25: research-only retinal illustration and interactive conceptual labs. */
+.glaucoma-case .case-hero h1{font-size:clamp(40px,6.1vw,96px);overflow-wrap:anywhere}
+.glaucoma-case .gl-retinal,.glaucoma-case .gl-plot,.glaucoma-case .gl-compare figure{background:#101827;color:#e6edff;border:1px solid #35425c}
+.glaucoma-case .gl-bar{background:#182237;color:#b5c9ef;padding:14px}
+.glaucoma-case .gl-retinal .case-caption{background:#182237;color:#b5c9ef}
+.glaucoma-case .gl-retinal svg{max-height:470px}
+.glaucoma-case .case-strip,.glaucoma-case .case-stack{grid-template-columns:repeat(3,minmax(0,1fr))}
+.glaucoma-case .gl-pipeline{display:flex;flex-direction:column;align-items:center;gap:8px}
+.glaucoma-case .gl-pipeline button{width:min(100%,340px)}
+.glaucoma-case .gl-note{font-size:13px;opacity:.82}
+.glaucoma-case .gl-folds{display:grid;gap:8px;max-width:900px;margin:24px 0}
+.glaucoma-case .gl-foldrow{display:grid;grid-template-columns:80px repeat(5,minmax(0,1fr));gap:6px;align-items:center;padding:7px;background:transparent;border:1px solid var(--line);text-align:left}
+.glaucoma-case .gl-foldrow[aria-pressed=true]{border-color:var(--accent);box-shadow:inset 3px 0 #4265ff}
+.glaucoma-case .gl-foldrow>span:first-child{font-size:12px}
+.glaucoma-case .gl-foldcell{display:grid;place-items:center;min-height:42px;font:12px Consolas,monospace;background:#dce5fc;color:#243d79;border:1px solid #b7c9ed}
+.glaucoma-case .gl-foldcell.val{background:#4265ff;color:white;border-color:#4265ff}
+.glaucoma-case .gl-plot{max-width:950px;margin-top:22px}
+.glaucoma-case .gl-plot svg{display:block;width:100%;max-height:430px}
+.glaucoma-case .gl-front-line{visibility:hidden}
+.glaucoma-case .gl-plot[data-opt="1"] .gl-front-line,.glaucoma-case .gl-plot[data-opt="2"] .gl-front-line{visibility:visible}
+.glaucoma-case .gl-plot:not([data-opt="0"]) .gl-front-point{fill:#90a6ff;stroke:#dce7ff}
+.glaucoma-case .gl-plot:not([data-opt="0"]) .gl-dominated{opacity:.4}
+.glaucoma-case .gl-plot[data-opt="2"] .gl-spaced{r:10}
+.glaucoma-case .gl-chartinfo{background:#182237;padding:20px;border-top:1px solid #35425c}
+.glaucoma-case .gl-chartinfo p{color:#b5c9ef}
+.glaucoma-case .gl-compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:920px;margin:24px 0}
+.glaucoma-case .gl-compare figure{margin:0;padding:10px;min-width:0}
+.glaucoma-case .gl-compare svg{width:100%;display:block}
+.glaucoma-case .gl-compare figcaption{font:12px/1.6 Consolas,monospace;color:#b5c9ef;padding:8px}
+.glaucoma-case .gl-slider{display:flex;gap:14px;align-items:center;flex-wrap:wrap;max-width:920px;margin:22px 0}
+.glaucoma-case .gl-slider input{flex:1;min-width:100px;accent-color:#4265ff}
+.glaucoma-case .gl-slider output{min-width:45px;font-weight:700}
+.glaucoma-case .gl-provenance,.glaucoma-case .gl-directory{border-top:1px solid var(--line);margin:24px 0}
+.glaucoma-case .gl-provenance>div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding:17px 0}
+.glaucoma-case .gl-provenance dd{margin:0;color:var(--accent);text-align:right;overflow-wrap:anywhere}
+.glaucoma-case .gl-directory a{display:grid;grid-template-columns:36px minmax(0,1fr) 22px;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:17px 0}
+.glaucoma-case .gl-directory small{display:block;color:var(--fg);opacity:.7}
+.glaucoma-case .gl-signature{font-size:clamp(46px,13vw,150px);letter-spacing:-.09em;font-weight:850;text-align:center}
+.glaucoma-case .gl-signature b{color:#4265ff}
+@media(max-width:550px){.glaucoma-case .case-stack{grid-template-columns:repeat(2,minmax(0,1fr))}.glaucoma-case .case-strip>div{padding:10px}.glaucoma-case .case-strip .case-mono{font-size:9px;overflow-wrap:anywhere}.glaucoma-case .gl-foldrow{grid-template-columns:50px repeat(5,minmax(0,1fr));gap:3px;padding:4px}.glaucoma-case .gl-foldcell{font-size:9px;min-height:36px}.glaucoma-case .gl-foldrow>span:first-child{font-size:10px}.glaucoma-case .gl-compare{gap:7px}.glaucoma-case .gl-compare figure{padding:5px}.glaucoma-case .gl-compare figcaption{font-size:10px}.glaucoma-case .gl-provenance>div{font-size:13px}}
