@@ -1,8 +1,28 @@
 # Changelog
 
-This changelog records repository-level documentation and workflow changes. It does not claim application releases; this repository is a profile page with static media and GitHub Actions.
+This changelog records the complete profile ecosystem: managed README, generators, analytics, original and generated artwork, automation and Developer Universe. A stable release is proposed, not published merely by adding an entry. See RELEASE.md.
 
-## [Unreleased] — 2026-10-13
+## [Unreleased] — repository release preparation
+
+### Added
+- The complete profile generation and public data architecture, canonical output ownership and themed visual collections.
+- Developer Universe with 40 registered website destinations, including ten flagship case studies and website information pages.
+- Repository-wide governance, maintainer, privacy, authorship, acknowledgment, notice and release guidance.
+- A phased documentation programme that treats the profile, data, visualization, automation and website as one project.
+
+### Changed
+- Contribution, security, support and accessibility policies now describe the application, generators and automation as well as the GitHub profile.
+- WakaTime public profile identity uses https://wakatime.com/@Brajesh31 independently of the API account identifier.
+- Publication dialog lifecycle and deployment concurrency were corrected during website verification.
+- Documentation preparation preserves the root README; existing authorized scheduled producers remain active.
+
+### Verification and limitations
+- Previous completed detailed Chromium audit: [48393758089](https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48393758089). This is historical evidence, not proof of the current release candidate.
+- Expanded route verification and the complete release acceptance report require current-revision confirmation.
+- Continuous uptime, independent security certification and complete accessibility conformance are not claimed.
+- No stable version has been assigned by this documentation entry.
+
+## Historical foundation checkpoint — 2026-10-13
 
 - Added repository licensing and contribution guidance for the profile project.
 - Documented the existing scheduled profile workflows and their operational boundaries.
