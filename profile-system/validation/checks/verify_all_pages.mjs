@@ -1,4 +1,4 @@
-/** Independent acceptance matrix: all 40 canonical destinations, four viewports/themes.
+/** Complementary acceptance suite: all 40 pages for local image/link checks; targeted functional checks in four profiles.
  * Each page is isolated; one failure never suppresses later results.
  * Tests the locked production build locally; external providers are intentionally blocked.
  */
@@ -32,7 +32,9 @@ await new Promise(r=>server.listen(0,"127.0.0.1",r));
 const origin="http://127.0.0.1:"+server.address().port,base=origin+prefix;
 const configs=[["desktop-dark",1440,900,"dark","no-preference"],["desktop-light",1440,900,"light","no-preference"],["mobile-dark-reduced",390,844,"dark","reduce"],["mobile-light-reduced",390,844,"light","reduce"]];
 const nav=["home","world","journey","projects","analytics","control","rpg","museum","contributions","knowledge"];
-const report={revision:process.env.GITHUB_SHA||"local",scope:"Local production Chromium: 40 canonical routes x 4 configurations, selected functional regressions, shared shell, links and overflow. Not a live-host or exhaustive accessibility assessment.",pages:[],extra:[],errors:[],links:[]};
+const targetedPages=new Set([10,20,22,24,26,28,30,32,34,36,38,40]);
+const expected=40+3*targetedPages.size;
+const report={revision:process.env.GITHUB_SHA||"local",scope:"All 40 canonical routes in desktop dark for local images/links, 12 targeted functional regressions in four configurations. The separate route audit covers all 160 page/profile combinations. Not a live-host or exhaustive accessibility assessment.",pages:[],extra:[],errors:[],links:[]};
 const localLinks=new Set();
 let browser;
 const text=async(p,s)=>await p.locator(s).innerText();
@@ -106,7 +108,7 @@ async function functional(p,n){
   await p.locator("#sed-sample").selectOption({index:1});
   await p.locator("#sed-run").click();
   assert((await text(p,"#sed-label")).trim().length>0);
-  await p.locator("#sed-length-slider").fill("64");
+  await p.locator("#sed-length-slider").evaluate(input=>{input.value="64";input.dispatchEvent(new Event("input",{bubbles:true}))});
   await p.waitForFunction(()=>document.querySelector("#sed-input-length")?.textContent?.includes("64"));
   break;
  case 34:
@@ -149,6 +151,7 @@ async function functional(p,n){
 try{
  browser=await chromium.launch({headless:true});
  const discover=await browser.newPage();
+ await discover.route("**/*",r=>r.request().url().startsWith(origin+"/")?r.continue():r.abort());
  await discover.goto(base+"sitemap/",{waitUntil:"domcontentloaded"});
  const entries=await discover.locator("[data-sm-number]").evaluateAll(rows=>rows.map(row=>({number:Number(row.dataset.smNumber),title:row.dataset.smTitle,href:row.querySelector(".sm-links a")?.href,anchor:new URL(document.querySelector("[data-sm-section=\""+row.dataset.smNumber+"\"] a")?.href||location.href).hash})));
  await discover.close();
@@ -157,7 +160,7 @@ try{
  for(const [name,width,height,theme,motion] of configs){
   const context=await browser.newContext({viewport:{width,height},colorScheme:theme,reducedMotion:motion});
   await context.route("**/*",r=>r.request().url().startsWith(origin+"/")?r.continue():r.abort());
-  for(const e of entries){
+  for(const e of entries.filter(e=>name==="desktop-dark"||targetedPages.has(e.number))){
    const p=await context.newPage();p.setDefaultTimeout(8500);
    const errors=[],failed=[];p.on("pageerror",err=>errors.push(String(err)));
    p.on("response",res=>{if(res.url().startsWith(origin+"/")&&res.status()>=400)failed.push({url:res.url(),status:res.status()})});
@@ -228,6 +231,6 @@ finally{
  if(browser)await browser.close();
  await new Promise(r=>server.close(r));
  await writeFile(resolve(output,"report.json"),JSON.stringify(report,null,2)+"\n");
- console.log(JSON.stringify({revision:report.revision,expected:160,passed:report.pages.filter(p=>p.status==="passed").length,failed:report.pages.filter(p=>p.status==="failed").length,extra:report.extra,errors:report.errors},null,2));
+ console.log(JSON.stringify({revision:report.revision,expected,passed:report.pages.filter(p=>p.status==="passed").length,failed:report.pages.filter(p=>p.status==="failed").length,extra:report.extra,errors:report.errors},null,2));
 }
-if(report.pages.length!==160||report.errors.length)process.exitCode=1;
+if(report.pages.length!==expected||report.errors.length)process.exitCode=1;
