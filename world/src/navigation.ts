@@ -14,7 +14,7 @@ export const mainPages = [
 export const supplementaryPages = [{id:"about",label:"About Me",title:"About Me"},{id:"expertise",label:"Technical Expertise",title:"Technical Expertise"},{id:"engineering-practice",label:"Engineering in Practice",title:"Engineering in Practice"},{id:"open-source",label:"Open-Source Ecosystem",title:"Open-Source Ecosystem"},{id:"research-observatory",label:"AI Research Observatory",title:"AI Research Observatory"},{id:"repository-universe",label:"Repository Universe",title:"Repository Universe"},{id:"hackathon-hall-of-fame",label:"Hackathon Hall of Fame",title:"Hackathon Hall of Fame"},{id:"publication-library",label:"Research Publication Library",title:"Research Publication Library"},{id:"developer-arcade",label:"Developer Arcade",title:"Developer Arcade"},{id:"developer-lounge",label:"Developer Lounge",title:"Developer Lounge"},{id:"contact-collaboration",label:"Contact & Collaboration",title:"Contact & Collaboration"},{id:"currently-exploring",label:"Currently Exploring",title:"Currently Exploring"},{id:"website-changelog",label:"Website Changelog",title:"Website Changelog"},{id:"accessibility",label:"Accessibility",title:"Accessibility"},{id:"license-attribution",label:"License & Attribution",title:"License & Attribution"}] as const;
 export const openSourceSections = [["os-top","Open-source exhibition"],["os-packages","Package registry and downloads"],["os-repos","Public repository exhibition"],["os-releases","Software release timeline"],["os-contributions","External open-source contributions"],["os-docs","Open engineering standards"],["os-collaborate","Contributor gateway"],["os-transparency","Open-source data and transparency"],["os-next","Continue exploring open source"]] as const;
 export const expertiseSections = [["te-top","Technology atlas"],["te-catalog","Technology exhibition"],["te-evidence","Technology in practice"],["te-stack","Connected engineering stack"],["te-atlas","AI Atlas"],["te-directory","Technology domain index"],["te-transparency","Technology transparency"],["te-next","Continue exploring expertise"]] as const;
-export type View = typeof mainPages[number]["id"] | typeof supplementaryPages[number]["id"];
+export type View = typeof mainPages[number]["id"] | typeof supplementaryPages[number]["id"] | "not-found";
 export type Theme = "nebula" | "aurora";
 export const homeSections: [string, string, string][] = [
   ["home", "Home", "Brajesh Kumar personal portrait"], ["social", "Social presence", "Portfolio GitHub LinkedIn YouTube X Medium AI Atlas Instagram WakaTime"],
@@ -131,6 +131,9 @@ export const accessibilitySections = [["ac-top","Accessibility"],["ac-principles
 export const licenseSections = [["lc-top","License & Attribution"],["lc-license","Repository MIT license"],["lc-scope","License boundaries"],["lc-advisor","Reuse guidance"],["lc-ledger","Attribution ledger"],["lc-attribution","Attribution generator"],["lc-checklist","Redistribution checklist"],["lc-sources","Canonical license records"],["lc-feedback","Attribution feedback"]] as const;
 export function resolveHash(hash: string): { view: View; anchor?: string } {
   const id = hash.replace(/^#/, "");
+  if (!id) return { view: "home" };
+  if (id === "not-found" || id === "404") return { view: "not-found" };
+  if (["nf-top","nf-recovery","nf-search-area","nf-directory-area","nf-diagnostics","nf-support"].includes(id)) return { view: "not-found", anchor: id };
   if (supplementaryPages.some(page => page.id === id)) return { view: id as View };
   if (licenseSections.some(section => section[0] === id)) return { view: "license-attribution", anchor: id };
   if (accessibilitySections.some(section => section[0] === id)) return { view: "accessibility", anchor: id };
@@ -158,5 +161,5 @@ export function resolveHash(hash: string): { view: View; anchor?: string } {
   if (engineeringSections.some(section => section[0] === id)) return { view: "engineering-practice", anchor: id };
   if (researchSections.some(section => section[0] === id) || /^ar-module-[0-6]$/.test(id)) return { view: "research-observatory", anchor: id };
   if (hackathonSections.some(section => section[0] === id) || /^hf-event-\d+$/.test(id)) return { view: "hackathon-hall-of-fame", anchor: id };
-  return { view: "home" };
+  return { view: "not-found" };
 }
