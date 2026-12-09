@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="145" viewBox="0 0 380 145" role="img" aria-labelledby="title description">
   <title id="title">GitHub Since</title>
   <desc id="description">GitHub Since: 2025-01-27. Current account · 1 y 10 mo.</desc>
-  <metadata>{"displayValue":"2025-01-27","evidenceUrl":"https://api.github.com/users/brajesh31-dev","label":"GitHub Since","lastAttemptedAt":"2026-12-09T17:45:48+00:00","lastSuccessfulAt":"2026-12-09T17:45:48+00:00","measurementPeriod":null,"metricId":"github-since","scope":"Current account · 1 y 10 mo","source":"GitHub REST","status":"current","unit":"date","value":"2025-01-27","verificationStatus":"verified"}</metadata>
+  <metadata>{"displayValue":"2025-01-27","evidenceUrl":"https://api.github.com/users/brajesh31-dev","label":"GitHub Since","lastAttemptedAt":"2026-12-09T18:47:36+00:00","lastSuccessfulAt":"2026-12-09T18:47:36+00:00","measurementPeriod":null,"metricId":"github-since","scope":"Current account · 1 y 10 mo","source":"GitHub REST","status":"current","unit":"date","value":"2025-01-27","verificationStatus":"verified"}</metadata>
   <rect x="0.5" y="0.5" width="379" height="144" rx="8" fill="#161B22" stroke="#30363D" />
   <path d="M9 143H371" fill="none" stroke="#58A6FF" stroke-width="3" />
   <g transform="translate(20 20) scale(1)">
