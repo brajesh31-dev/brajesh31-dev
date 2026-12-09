@@ -8,6 +8,7 @@ import { bharatXRCase, bharatXRSections } from "./project-case-studies/bharat-xr
 import { agroTechCase, agroTechSections } from "./project-case-studies/agrotech-ai";
 import { glaucomaCase, glaucomaSections } from "./project-case-studies/glaucoma-detection";
 import { observabilityCase, observabilitySections } from "./project-case-studies/multi-agent-observability";
+import { arexaCase, arexaSections } from "./project-case-studies/arexa-website";
 
 const base = "https://brajesh31-dev.github.io/brajesh31-dev/";
 const gallery = base + "flagship-projects/";
@@ -21,7 +22,7 @@ const css = `:root{${style}} @media(prefers-color-scheme:light){:root{--bg:#f6f8
 
 function page(title: string, description: string, url: string, schema: object, main: string, enhanced = false) {
   const caseAssets = new URL(base).pathname + "case-assets/";
-  const searchEntries = [...mainPages, ...supplementaryPages].map<{label:string;href:string}>(p => ({label:p.title, href:new URL(base).pathname+"#"+p.id})).concat(collection.projects.map(p=>({label:p.name,href:gallery+p.id+"/"})), agroTechSections.map(([id,label])=>({label:"AgroTech AI — "+label,href:gallery+"agrotech-ai/#"+id})), bharatXRSections.map(([id,label])=>({label:"Bharat XR — "+label,href:gallery+"bharat-xr-platform/#"+id})), observabilitySections.map(([id,label])=>({label:"Multi-Agent Observability — "+label,href:gallery+"multi-agent-observability/#"+id})), glaucomaSections.map(([id,label])=>({label:"Glaucoma Detection — "+label,href:gallery+"glaucoma-detection/#"+id})));
+  const searchEntries = [...mainPages, ...supplementaryPages].map<{label:string;href:string}>(p => ({label:p.title, href:new URL(base).pathname+"#"+p.id})).concat(collection.projects.map(p=>({label:p.name,href:gallery+p.id+"/"})), agroTechSections.map(([id,label])=>({label:"AgroTech AI — "+label,href:gallery+"agrotech-ai/#"+id})), bharatXRSections.map(([id,label])=>({label:"Bharat XR — "+label,href:gallery+"bharat-xr-platform/#"+id})), observabilitySections.map(([id,label])=>({label:"Multi-Agent Observability — "+label,href:gallery+"multi-agent-observability/#"+id})), glaucomaSections.map(([id,label])=>({label:"Glaucoma Detection — "+label,href:gallery+"glaucoma-detection/#"+id})), arexaSections.map(([id,label])=>({label:"Arexa Website — "+label,href:gallery+"arexa-website/#"+id})));
   return `<!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8">
@@ -37,12 +38,13 @@ function page(title: string, description: string, url: string, schema: object, m
 <script type="application/ld+json">${jsonLd(schema)}</script>
 <style>${css}</style>
 ${enhanced ? `<link rel="stylesheet" href="${caseAssets}electric-case.css">` : ""}
+${url===gallery+"arexa-website/" ? `<link rel="stylesheet" href="${caseAssets}arexa.css">` : ""}
 ${url===gallery+"multi-agent-observability/" ? `<link rel="stylesheet" href="${caseAssets}observability.css">` : ""}
 ${url===gallery+"glaucoma-detection/" ? `<link rel="stylesheet" href="${caseAssets}glaucoma.css">` : ""}
 </head><body><header class="static-site-header" data-site-header="shared-static"><div class="static-site-top"><a class="static-brand" href="${escape(new URL(base).pathname + "#home")}"><span class="static-mark">31.</span><span>brajesh.31<small>Developer Universe</small></span></a>${enhanced ? `<div class="case-tools"><button type="button" id="case-search-open" aria-label="Search website">⌕</button><button type="button" id="case-theme" aria-label="Toggle theme">☼</button><button type="button" id="case-motion" aria-label="Pause animations">Ⅱ</button><a class="static-contact" href="${escape(new URL(base).pathname + "#contact-collaboration")}">Connect ↗</a></div>` : `<a class="static-contact" href="${escape(new URL(base).pathname + "#contact-collaboration")}">Connect ↗</a>`}</div><details open><summary class="static-menu">Main navigation</summary><nav class="static-nav" aria-label="Primary navigation">${mainPages.map(p => `<a href="${escape(new URL(base).pathname + "#" + p.id)}" title="${escape(p.title)}"${p.id === (url === base + "project-universe/" ? "world" : "projects") ? ' data-parent="true"' : ""}>${escape(p.label)}</a>`).join("")}</nav></details></header><script>const menu=document.querySelector(".static-site-header details");const media=matchMedia("(max-width:900px)");const sync=()=>{menu.open=!media.matches};sync();media.addEventListener("change",sync);</script><main>
 <nav aria-label="Project navigation">${htmlLink(new URL(base).pathname + "#projects", "Developer Universe Projects")} ${htmlLink(new URL(gallery).pathname, "Flagship Projects")}</nav>
 ${main}
-</main>${enhanced ? `<dialog class="case-search" id="case-search" aria-labelledby="case-search-title"><h2 id="case-search-title">Search Developer Universe</h2><button type="button" id="case-search-close" aria-label="Close search">×</button><label for="case-query">Search pages, projects and sections</label><input id="case-query" type="search" placeholder="Search…"><p id="case-search-status" role="status"></p><ul>${searchEntries.map(e=>`<li>${htmlLink(e.href,e.label)}</li>`).join("")}</ul></dialog><script src="${caseAssets}electric-case.js" defer></script>` : ""}${url===gallery+"multi-agent-observability/" ? `<script src="${caseAssets}observability.js" defer></script>` : ""}${url===gallery+"glaucoma-detection/" ? `<script src="${caseAssets}glaucoma.js" defer></script>` : ""}</body></html>\n`;
+</main>${enhanced ? `<dialog class="case-search" id="case-search" aria-labelledby="case-search-title"><h2 id="case-search-title">Search Developer Universe</h2><button type="button" id="case-search-close" aria-label="Close search">×</button><label for="case-query">Search pages, projects and sections</label><input id="case-query" type="search" placeholder="Search…"><p id="case-search-status" role="status"></p><ul>${searchEntries.map(e=>`<li>${htmlLink(e.href,e.label)}</li>`).join("")}</ul></dialog><script src="${caseAssets}electric-case.js" defer></script>` : ""}${url===gallery+"multi-agent-observability/" ? `<script src="${caseAssets}observability.js" defer></script>` : ""}${url===gallery+"glaucoma-detection/" ? `<script src="${caseAssets}glaucoma.js" defer></script>` : ""}${url===gallery+"arexa-website/" ? `<script src="${caseAssets}arexa.js" defer></script>` : ""}</body></html>\n`;
 }
 
 export function flagshipPages(): Plugin {
@@ -66,12 +68,12 @@ export function flagshipPages(): Plugin {
             about: person, mainEntity: { "@type": "ItemList", itemListElement: records.map((item, index) =>
               ({ "@type": "ListItem", position: index + 1, item })) } },
           `<h1>Flagship Projects</h1><p>${escape(collection.introduction)}</p>${items}`) });
-      for (const file of ["electric-case.css", "electric-case.js", "observability.css", "observability.js", "glaucoma.css", "glaucoma.js"]) {
+      for (const file of ["electric-case.css", "electric-case.js", "observability.css", "observability.js", "glaucoma.css", "glaucoma.js", "arexa.css", "arexa.js"]) {
         this.emitFile({type:"asset",fileName:"case-assets/"+file,source:readFileSync(resolve("project-case-studies",file))});
       }
       for (const project of collection.projects) {
         const url = gallery + project.id + "/";
-        const enhanced = ["agrotech-ai","bharat-xr-platform","multi-agent-observability","glaucoma-detection"].includes(project.id);
+        const enhanced = ["agrotech-ai","bharat-xr-platform","multi-agent-observability","glaucoma-detection","arexa-website"].includes(project.id);
         if (enhanced) for (const view of ["exhibition","technical-view","marker"]) for (const theme of ["dark","light"]) {
           const svg = readFileSync(resolve("../profile-system/generated/flagship-projects/projects",project.id,view,theme,"visual.svg"),"utf8");
           const name = "flagship-projects/"+project.id+"/artwork/"+view+"-"+theme;
@@ -85,7 +87,7 @@ export function flagshipPages(): Plugin {
             { "@context": "https://schema.org", "@graph": [person,
               { "@type": "WebPage", url, mainEntity: { "@type": "CreativeWork", name: project.name,
                 description: project.description, about: project.category }, about: { "@id": person["@id"] } }] },
-            project.id === "glaucoma-detection" ? glaucomaCase(project,base) : project.id === "multi-agent-observability" ? observabilityCase(project,base) : project.id === "bharat-xr-platform" ? bharatXRCase(project,base) : enhanced ? agroTechCase(project,base) : `<small>${escape(project.category)}</small><h1>${escape(project.name)}</h1><p>${escape(project.description)}</p>
+            project.id === "arexa-website" ? arexaCase(project,base) : project.id === "glaucoma-detection" ? glaucomaCase(project,base) : project.id === "multi-agent-observability" ? observabilityCase(project,base) : project.id === "bharat-xr-platform" ? bharatXRCase(project,base) : enhanced ? agroTechCase(project,base) : `<small>${escape(project.category)}</small><h1>${escape(project.name)}</h1><p>${escape(project.description)}</p>
 <img alt="${escape(project.name)} conceptual technical illustration" src="${escape(project.artwork)}" width="620" height="352">
 <section><h2>Documented contribution</h2><p>${escape(project.contribution)}</p></section>
 <section><h2>Technologies</h2>${list(project.technologies)}<h2>Highlights</h2>${list(project.highlights)}</section>
