@@ -1,27 +1,24 @@
 # Developer Universe
 
-The `/world` directory is a static React/Vite companion for the GitHub profile README. It uses public, repository-grounded data and provides working navigation, project search/filtering, technology exploration, journey panels, a safe terminal command parser, achievement filters, theme switching, and contribution links.
+The website is the static React/Vite companion to Brajesh Kumar's GitHub profile. The [complete website handbook](website/README.md) documents all 40 numbered pages, exact routes, canonical anchors, source dependencies, interactive controls and page-specific acceptance requirements. It distinguishes 10 main pages, 12 supplementary views, 10 case studies and eight website-information pages.
 
-## Local development
+## Development
 
-```powershell
+```sh
 cd world
-npm install
+npm ci
 npm run dev
-```
-
-Production validation:
-
-```powershell
+# Production validation:
 npm run build
+npm run preview
 ```
 
-## GitHub Pages
+The Vite base is /brajesh31-dev/. The production build emits the React application and static case study, information, archive and recovery documents. See [architecture](website/architecture.md), [navigation and design](website/navigation-design.md), [data and assets](website/data-assets.md), [testing](website/testing.md) and [maintenance](website/maintenance.md).
 
-`deploy-developer-universe.yml` builds the app with npm and deploys `world/dist` using the official Pages artifact flow. It runs on changes under `world/` and through `workflow_dispatch`. The Vite base path is `/brajesh31-dev/`.
+## Deployment and evidence
 
-Repository settings must have Pages configured to **GitHub Actions** once. No repository secrets are required. The expected URL after a successful deployment is:
+The [Pages workflow](workflows/deploy-developer-universe.md) builds world/dist and deploys its artifact. It uses defined path triggers, manual dispatch and successful header/journal completion, with input fingerprinting. The website does not require provider secrets in the browser. Repository Pages and environment settings must permit deployment. See [deployment guide](deployment.md) for actual operational instructions.
 
-`https://brajesh31-dev.github.io/brajesh31-dev/`
+Public site: https://brajesh31-dev.github.io/brajesh31-dev/
 
-The app deliberately uses static public data. Live GitHub metrics remain in the existing README cards and generated assets; no client-side token is used.
+The 40-page inventory is source evidence, not a claim of live availability or fresh browser acceptance. The recorded deployment failure remains an open release gate. See [release programme](release-programme.md). The root README and original design remain unchanged by this documentation phase.
