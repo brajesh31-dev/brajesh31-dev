@@ -47,7 +47,7 @@ The [workflow directory](../.github/workflows/) contains the executable definiti
 
 ## Documentation programme
 
-Follow [release-programme.md](release-programme.md) for the eight-phase implementation plan and actual status. The planned profile, visualization, data, workflow, website, testing, security, privacy, accessibility, operations and release guides will be linked here as they are written. Do not add links to documents that do not exist.
+Follow [release-programme.md](release-programme.md) for the eight-phase implementation plan and actual status. The complete [GitHub profile documentation](profile/README.md) now includes 31 reader-oriented guides and an index of the actual managed regions. The planned visualization, data, workflow, website, testing, security, privacy, accessibility, operations and release guides will be linked here as they are written. Do not add links to documents that do not exist.
 
 Each subject should have one canonical detailed reference. Prefer a short cross-reference to an existing deep document over duplicating its full contents. Record facts from the repository, distinguish illustrative features from live systems, and include exact source paths and runnable commands where applicable.
 
