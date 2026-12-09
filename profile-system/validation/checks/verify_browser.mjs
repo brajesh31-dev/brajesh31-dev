@@ -1220,6 +1220,51 @@ try {
       await page.screenshot({path:resolve(output,name+"-bharat-xr-case.png")});
       report.checks.push({name,bharatXRCase:{domains:3,originalViews:3,sharedNavigation:true}});
     }
+    // Page 25: interactive research demonstrations, canonical metadata and original artwork.
+    {
+      const url=base+"/brajesh31-dev/flagship-projects/glaucoma-detection/";
+      const response=await page.goto(url,{waitUntil:"domcontentloaded"});
+      assert.equal(response?.status(),200);
+      const gl=page.locator(".glaucoma-case");
+      await gl.waitFor();
+      assert.equal(await page.locator(".static-nav a").count(),10);
+      assert.equal(await gl.locator("[data-case-node]").count(),6);
+      await gl.locator("[data-case-node]").nth(3).click();
+      assert.match(await gl.locator("#case-node-title").innerText(),/NSGA-II/);
+      assert.equal(await gl.locator(".gl-foldrow").count(),5);
+      for(let i=0;i<5;i++){
+        const round=gl.locator("[data-gl-fold]").nth(i);
+        await round.click();
+        assert.equal(await round.getAttribute("aria-pressed"),"true");
+        assert.equal(await round.locator(".val").count(),1);
+        assert.match(await gl.locator("#gl-foldnote").innerText(),new RegExp("subset "+(i+1)));
+      }
+      for(let i=0;i<3;i++){
+        await gl.locator("[data-gl-opt]").nth(i).click();
+        assert.equal(await gl.locator(".gl-plot").getAttribute("data-opt"),String(i));
+      }
+      await gl.locator("#gl-opacity").fill("35");
+      assert.equal(await gl.locator("#gl-heat-group").getAttribute("opacity"),"0.35");
+      assert.equal(await gl.locator("#gl-opacity-value").innerText(),"35%");
+      assert.equal(await gl.locator(".case-tech").count(),6);
+      assert.equal(await gl.locator(".gl-directory a").count(),10);
+      for(const kind of ["exhibition","technical-view","marker"]){
+        await gl.locator('[data-case-art="'+kind+'"]').click();
+        const img=gl.locator("#case-art");
+        await img.scrollIntoViewIfNeeded();
+        await img.evaluate(el=>el.decode());
+        assert((await img.getAttribute("src")).includes(kind+"-"));
+      }
+      await page.locator("#case-theme").click();
+      await gl.locator("#case-art").evaluate(el=>el.decode());
+      await page.locator("#case-motion").click();
+      await gl.locator("#case-art").evaluate(el=>el.decode());
+      assert.equal(await gl.locator('input[type="file"]').count(),0);
+      assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"Glaucoma horizontal overflow");
+      await page.evaluate(()=>window.scrollTo(0,0));
+      await page.screenshot({path:resolve(output,name+"-glaucoma-case.png")});
+      report.checks.push({name,glaucomaCase:{pipelineStages:6,validationFolds:5,optimizationModes:3,overlay:true,originalViews:3,sharedNavigation:true}});
+    }
     for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
       const response=await page.goto(base+"/brajesh31-dev/"+path,{waitUntil:"domcontentloaded"});
       assert.equal(response?.status(),200,"Supporting page resolves");
