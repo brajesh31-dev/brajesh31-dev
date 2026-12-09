@@ -4,12 +4,12 @@ Public profile information for Brajesh Kumar (`brajesh31-dev`).
 
 | Metric | Value | Unit | Scope | Period | Source | Verification and status | Last successful collection |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Followers | 4 | count | Current account | — | [GitHub REST](<https://api.github.com/users/brajesh31-dev>) | verified · current | 2026-12-09T20:17:43+00:00 |
-| Public repositories | 15 | count | Owned public repositories | — | [GitHub REST](<https://api.github.com/users/brajesh31-dev>) | verified · current | 2026-12-09T20:17:43+00:00 |
+| Followers | 4 | count | Current account | — | [GitHub REST](<https://api.github.com/users/brajesh31-dev>) | verified · current | 2026-12-09T21:59:34+00:00 |
+| Public repositories | 15 | count | Owned public repositories | — | [GitHub REST](<https://api.github.com/users/brajesh31-dev>) | verified · current | 2026-12-09T21:59:34+00:00 |
 | Profile views | Live badge | count | Live badge requests | — | Profile views | official-badge · live_badge | — |
-| Total stars | 0 | count | Owned public non-forks | — | [GitHub REST](<https://api.github.com/users/brajesh31-dev>) | verified · current | 2026-12-09T20:17:43+00:00 |
-| Contributions | 7,361 | count | Public contribution calendar · 365 days | 2025-12-10 through 2026-12-09 | [GitHub GraphQL](<https://docs.github.com/en/graphql/reference/objects#contributionscollection>) | verified · current | 2026-12-09T20:17:43+00:00 |
-| Pull requests | 0 | count | Public PRs authored · 365 days | 2025-12-10 through 2026-12-09 | [GitHub public PR search](<https://github.com/search?q=author%3Abrajesh31-dev+is%3Apr+is%3Apublic&type=pullrequests>) | verified · current | 2026-12-09T20:17:43+00:00 |
+| Total stars | 0 | count | Owned public non-forks | — | [GitHub REST](<https://api.github.com/users/brajesh31-dev>) | verified · current | 2026-12-09T21:59:34+00:00 |
+| Contributions | 7,440 | count | Public contribution calendar · 365 days | 2025-12-10 through 2026-12-09 | [GitHub GraphQL](<https://docs.github.com/en/graphql/reference/objects#contributionscollection>) | verified · current | 2026-12-09T21:59:34+00:00 |
+| Pull requests | 0 | count | Public PRs authored · 365 days | 2025-12-10 through 2026-12-09 | [GitHub public PR search](<https://github.com/search?q=author%3Abrajesh31-dev+is%3Apr+is%3Apublic&type=pullrequests>) | verified · current | 2026-12-09T21:59:34+00:00 |
 
 The companion JSON preserves raw normalized values, chart samples when available, and source fields. A live badge is delivered independently. A missing observation has a null raw value.
 
