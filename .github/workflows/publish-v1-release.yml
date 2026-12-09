@@ -1,0 +1,171 @@
+name: Publish v1.0.0 release
+
+# Deliberately manual: never create a tag from a scheduled or push event.
+on:
+  workflow_dispatch:
+    inputs:
+      rights_review_complete:
+        description: "I have reviewed redistribution rights for the exact candidate, including automatic source archives."
+        required: true
+        type: boolean
+        default: false
+      limitations_accepted:
+        description: "I accept the documented provider, accessibility, security and external-link limitations."
+        required: true
+        type: boolean
+        default: false
+      confirmation:
+        description: "Enter PUBLISH v1.0.0 to authorize public publication."
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-v1-release
+  cancel-in-progress: false
+
+env:
+  CANDIDATE: 1b0d055b3f789baf88909689ad853adb881c9e2c
+  TAG: v1.0.0
+  PREPARE_RUN: '48425676414'
+  AUDIT_RUN: '48425676236'
+  PAGES_RUN: '48425676283'
+  ARTIFACT_ID: '16342309763'
+  ARCHIVE_SHA256: 1cbbcf5d2834d005f9c7123693c2d60bd0ac091ddaf78aa49dcff7eea6bd134c
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - name: Require explicit maintainer approval
+        env:
+          ACTOR: ${{ github.actor }}
+          TRIGGERING_ACTOR: ${{ github.triggering_actor }}
+          REF: ${{ github.ref }}
+          RIGHTS: ${{ inputs.rights_review_complete }}
+          LIMITATIONS: ${{ inputs.limitations_accepted }}
+          CONFIRMATION: ${{ inputs.confirmation }}
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_REPOSITORY" == 'brajesh31-dev/brajesh31-dev' ]]
+          [[ "$REF" == 'refs/heads/main' ]]
+          [[ "$ACTOR" == 'brajesh31-dev' && "$TRIGGERING_ACTOR" == 'brajesh31-dev' ]]
+          [[ "$RIGHTS" == true && "$LIMITATIONS" == true && "$CONFIRMATION" == "PUBLISH $TAG" ]]
+      - name: Checkout the exact reviewed candidate
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ env.CANDIDATE }}
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Validate run results, artifact and unused version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          [[ "$(git rev-parse HEAD)" == "$CANDIDATE" ]]
+          for id in "$PREPARE_RUN" "$AUDIT_RUN" "$PAGES_RUN"; do
+            gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id" > "$RUNNER_TEMP/run-$id.json"
+            jq -e --arg revision "$CANDIDATE" '.head_sha == $revision and .status == "completed" and .conclusion == "success"' "$RUNNER_TEMP/run-$id.json" >/dev/null
+          done
+          jq -e '.name == "Prepare release evidence"' "$RUNNER_TEMP/run-$PREPARE_RUN.json" >/dev/null
+          jq -e '.name == "Audit repository structure"' "$RUNNER_TEMP/run-$AUDIT_RUN.json" >/dev/null
+          jq -e '.name == "Deploy Developer Universe"' "$RUNNER_TEMP/run-$PAGES_RUN.json" >/dev/null
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$ARTIFACT_ID" > "$RUNNER_TEMP/artifact.json"
+          jq -e --arg id "$ARTIFACT_ID" --arg name "v1.0.0-evidence-$CANDIDATE" --arg digest "sha256:$ARCHIVE_SHA256" --arg run "$PREPARE_RUN" --arg revision "$CANDIDATE" '
+            (.id|tostring) == $id and .name == $name and .expired == false and .digest == $digest
+            and (.workflow_run.id|tostring) == $run and .workflow_run.head_sha == $revision
+          ' "$RUNNER_TEMP/artifact.json" >/dev/null
+          tags="$(git ls-remote --tags origin "refs/tags/$TAG" "refs/tags/$TAG^{}")"
+          [[ -z "$tags" ]]
+          existing="$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq ".[] | select(.tag_name == \"$TAG\") | .id")"
+          [[ -z "$existing" ]]
+      - name: Retrieve and verify the approved evidence package
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$ARTIFACT_ID/zip" > "$RUNNER_TEMP/evidence.zip"
+          printf '%s  %s\n' "$ARCHIVE_SHA256" "$RUNNER_TEMP/evidence.zip" | sha256sum -c -
+          python3 -B - <<'PY'
+          import os, pathlib, zipfile, stat
+          base = pathlib.Path(os.environ["RUNNER_TEMP"])
+          expected = {"LICENSE", "NOTICE.md", "RELEASE-NOTES.md", "distribution-review.md",
+                      "candidate.json", "manifest.json", "npm-sbom.cdx.json",
+                      "workflow-dependencies.json", "SHA256SUMS"}
+          out = base / "release-evidence"
+          out.mkdir()
+          with zipfile.ZipFile(base / "evidence.zip") as z:
+              files = z.infolist()
+              assert len(files) == len(expected) and {f.filename for f in files} == expected
+              for f in files:
+                  assert not f.is_dir() and not stat.S_ISLNK(f.external_attr >> 16)
+                  assert 0 < f.file_size < 5_000_000
+                  (out / f.filename).write_bytes(z.read(f))
+          PY
+          python3 -B scripts/release/prepare_release.py --output "$RUNNER_TEMP/release-evidence" --verify-only
+          jq -e --arg revision "$CANDIDATE" '.source_revision == $revision and .version == "1.0.0"' "$RUNNER_TEMP/release-evidence/candidate.json" >/dev/null
+          (cd "$RUNNER_TEMP/release-evidence" && sha256sum -c SHA256SUMS)
+      - name: Prepare publication notes
+        run: |
+          set -euo pipefail
+          python3 -B - <<'PY'
+          import os, pathlib
+          base = pathlib.Path(os.environ["RUNNER_TEMP"])
+          notes = (base / "release-evidence/RELEASE-NOTES.md").read_text()
+          notes = notes.replace("**Proposed first stable release.** Publication is not established by this draft.",
+                                "**First stable repository release.**")
+          notes = notes.replace("no separate media or website binary is approved by this draft.",
+                                "no separate media or website binary is included as a release attachment.")
+          notes += "\n## Candidate-specific evidence\n\n"
+          notes += "Candidate: " + os.environ["CANDIDATE"] + "\n\n"
+          for label, key in [("Preparation", "PREPARE_RUN"), ("Audit", "AUDIT_RUN"), ("Pages", "PAGES_RUN")]:
+              notes += f"- [{label} run](https://github.com/{os.environ['GITHUB_REPOSITORY']}/actions/runs/{os.environ[key]})\n"
+          notes += "\nThe attached files are the verified pre-publication metadata evidence; they retain their original candidate wording and hashes.\n"
+          (base / "publication-notes.md").write_text(notes)
+          PY
+      - name: Create draft and upload the nine verified attachments
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create "$TAG" "$RUNNER_TEMP"/release-evidence/* \
+            --repo "$GITHUB_REPOSITORY" --target "$CANDIDATE" --draft \
+            --title "Brajesh31 Developer Profile Ecosystem — $TAG" \
+            --notes-file "$RUNNER_TEMP/publication-notes.md"
+      - name: Verify draft and downloaded attachment bytes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json isDraft,targetCommitish,tagName,assets > "$RUNNER_TEMP/draft.json"
+          jq -e --arg tag "$TAG" --arg revision "$CANDIDATE" '.isDraft and .tagName == $tag and .targetCommitish == $revision and (.assets|length) == 9' "$RUNNER_TEMP/draft.json" >/dev/null
+          mkdir "$RUNNER_TEMP/downloaded"
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern '*' --dir "$RUNNER_TEMP/downloaded"
+          diff -r "$RUNNER_TEMP/release-evidence" "$RUNNER_TEMP/downloaded"
+          (cd "$RUNNER_TEMP/downloaded" && sha256sum -c SHA256SUMS)
+          refs="$(git ls-remote --tags origin "refs/tags/$TAG" "refs/tags/$TAG^{}")"
+          if [[ -n "$refs" ]]; then
+            actual="$(printf '%s\n' "$refs" | awk -v peeled="refs/tags/$TAG^{}" '$2==peeled {print $1}')"
+            if [[ -z "$actual" ]]; then actual="$(printf '%s\n' "$refs" | awk -v ref="refs/tags/$TAG" '$2==ref {print $1}')"; fi
+            [[ "$actual" == "$CANDIDATE" ]]
+          fi
+      - name: Publish verified draft and check public tag target
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --draft=false
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json isDraft,isPrerelease,tagName,url,assets > "$RUNNER_TEMP/published.json"
+          jq -e --arg tag "$TAG" '(.isDraft|not) and (.isPrerelease|not) and .tagName == $tag and (.assets|length) == 9' "$RUNNER_TEMP/published.json" >/dev/null
+          refs="$(git ls-remote --tags origin "refs/tags/$TAG" "refs/tags/$TAG^{}")"
+          actual="$(printf '%s\n' "$refs" | awk -v peeled="refs/tags/$TAG^{}" '$2==peeled {print $1}')"
+          if [[ -z "$actual" ]]; then actual="$(printf '%s\n' "$refs" | awk -v ref="refs/tags/$TAG" '$2==ref {print $1}')"; fi
+          [[ "$actual" == "$CANDIDATE" ]]
+          printf 'Published %s at %s\n' "$TAG" "$CANDIDATE" >> "$GITHUB_STEP_SUMMARY"
+          jq -r .url "$RUNNER_TEMP/published.json" >> "$GITHUB_STEP_SUMMARY"
