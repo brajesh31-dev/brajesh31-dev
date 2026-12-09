@@ -37,7 +37,7 @@ The achievement records and registered generator supply canonical milestone mate
 - [`assets/8.png`](../../assets/8.png)
 - [`assets/assertion-XkuMujUWTASFmoCJW7fpVw.png`](../../assets/assertion-XkuMujUWTASFmoCJW7fpVw.png)
 - [`assets/Git Explorer.png`](../../assets/Git%20Explorer.png)
-- [`assets/Hack-Web3Conf 2024 Badge (2).png`](../../assets/Hack-Web3Conf%202024%20Badge%20(2).png)
+- [`assets/Hack-Web3Conf 2024 Badge (2).png`](../../assets/Hack-Web3Conf%202024%20Badge%20%282%29.png)
 - [`assets/achievement-museum/aws-cloud-practitioner.png`](../../assets/achievement-museum/aws-cloud-practitioner.png)
 - [`assets/achievement-museum/aws-solutions-architect-associate.png`](../../assets/achievement-museum/aws-solutions-architect-associate.png)
 
