@@ -20,7 +20,16 @@
 
 | Anchor | Section |
 | --- | --- |
-
+| [bx-overview](https://brajesh31-dev.github.io/brajesh31-dev/flagship-projects/bharat-xr-platform/#bx-overview) | Overview |
+| [bx-contribution](https://brajesh31-dev.github.io/brajesh31-dev/flagship-projects/bharat-xr-platform/#bx-contribution) | Contribution |
+| [bx-architecture](https://brajesh31-dev.github.io/brajesh31-dev/flagship-projects/bharat-xr-platform/#bx-architecture) | Technical explorer |
+| [bx-tech](https://brajesh31-dev.github.io/brajesh31-dev/flagship-projects/bharat-xr-platform/#bx-tech) | Technology |
+| [bx-highlights](https://brajesh31-dev.github.io/brajesh31-dev/flagship-projects/bharat-xr-platform/#bx-highlights) | Highlights |
+| [bx-live](https://brajesh31-dev.github.io/brajesh31-dev/flagship-projects/bharat-xr-platform/#bx-live) | Live platform |
+| [bx-gallery](https://brajesh31-dev.github.io/brajesh31-dev/flagship-projects/bharat-xr-platform/#bx-gallery) | Exhibition |
+| [bx-evidence](https://brajesh31-dev.github.io/brajesh31-dev/flagship-projects/bharat-xr-platform/#bx-evidence) | Evidence |
+| [bx-related](https://brajesh31-dev.github.io/brajesh31-dev/flagship-projects/bharat-xr-platform/#bx-related) | Related projects |
+| [bx-directory](https://brajesh31-dev.github.io/brajesh31-dev/flagship-projects/bharat-xr-platform/#bx-directory) | Directory |
 
 ## Interaction and design contract
 
