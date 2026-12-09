@@ -1468,6 +1468,57 @@ try {
       await page.screenshot({path:resolve(output,name+"-ids-case.png")});
       report.checks.push({name,idsCase:{tiers:3,syntheticSequence:50,counters:true,filter:true,playbooks:4,originalViews:3,sharedNavigation:true}});
     }
+    // Page 33: the HTML sitemap uses registered routes, not speculative live URLs.
+    {
+      const response=await page.goto(base+"/brajesh31-dev/sitemap/",{waitUntil:"domcontentloaded"});
+      assert.equal(response?.status(),200);
+      const sm=page.locator(".sitemap-page");
+      await sm.waitFor();
+      assert.equal(await page.locator(".static-nav a").count(),10);
+      assert.equal(await page.locator('link[rel="canonical"]').getAttribute("href"),"https://brajesh31-dev.github.io/brajesh31-dev/sitemap/");
+      const entries=sm.locator("[data-sm-number]");
+      assert.equal(await entries.count(),40);
+      assert.equal(new Set(await entries.evaluateAll(es=>es.map(e=>e.dataset.smNumber))).size,40);
+      for(const [group,n] of [["main",10],["extra",12],["projects",10],["info",8]]){
+        await sm.locator('[data-sm-filter="'+group+'"]').click();
+        assert.equal(await sm.locator("[data-sm-number]:not([hidden])").count(),n);
+      }
+      assert.equal(await sm.locator('[data-sm-number="34"] a').getAttribute("href"),"/brajesh31-dev/#website-changelog");
+      assert.equal(await sm.locator('[data-sm-number="33"] a').getAttribute("href"),"#sm-top");
+      await sm.locator("#sm-clear").click();
+      await sm.locator("#sm-query").fill("Self-Healing Intrusion Detection");
+      assert.equal(await sm.locator("[data-sm-number]:not([hidden])").count(),1);
+      assert.match(await sm.locator("[data-sm-number]:not([hidden]) a").getAttribute("href"),/self-healing-ids/);
+      await sm.locator("#sm-query").fill("does-not-exist-xyz");
+      assert.equal(await sm.locator("[data-sm-number]:not([hidden])").count(),0);
+      await sm.locator("#sm-clear").click();
+      await sm.locator("#sm-layout").selectOption("cards");
+      assert.equal(await sm.locator("#sm-results.cards").count(),1);
+      await sm.locator("#sm-sort").selectOption("az");
+      const titles=await entries.evaluateAll(es=>es.map(e=>e.dataset.smTitle));
+      assert.deepEqual(titles,[...titles].sort((a,b)=>a.localeCompare(b)));
+      await sm.locator("#sm-sort").selectOption("number");
+      await sm.locator("#sm-layout").selectOption("list");
+      await sm.locator("#sm-expand").click();
+      assert.equal(await sm.locator(".sm-tree details[open]").count(),4);
+      await sm.locator("#sm-collapse").click();
+      assert.equal(await sm.locator(".sm-tree details[open]").count(),0);
+      await sm.locator("#sm-section-select").selectOption("31");
+      assert.equal(await sm.locator("[data-sm-section]:not([hidden])").count(),1);
+      assert.equal(await sm.locator('[data-sm-section="31"] a[href$="#ids-lab"]').count(),1);
+      await page.locator("#case-theme").click();
+      await page.locator("#case-motion").click();
+      const xml=await page.request.get(base+"/brajesh31-dev/sitemap.xml");
+      assert.equal(xml.status(),200);
+      const urls=[...(await xml.text()).matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
+      assert(urls.includes("https://brajesh31-dev.github.io/brajesh31-dev/sitemap/"));
+      assert.equal(new Set(urls).size,urls.length);
+      assert(urls.every(url=>!url.includes("#")),"XML must contain canonical documents only");
+      assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"Sitemap horizontal overflow");
+      await page.evaluate(()=>window.scrollTo(0,0));
+      await page.screenshot({path:resolve(output,name+"-sitemap.png")});
+      report.checks.push({name,sitemap:{plannedPages:40,groups:4,filters:true,sorting:true,sectionLinks:true,xml:true,sharedNavigation:true}});
+    }
     for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
       const response=await page.goto(base+"/brajesh31-dev/"+path,{waitUntil:"domcontentloaded"});
       assert.equal(response?.status(),200,"Supporting page resolves");
