@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, supplementaryPages, aboutSections, expertiseSections, engineeringSections, openSourceSections, researchSections, repositorySections, hackathonSections, publicationSections, arcadeSections, loungeSections, type View, type Theme } from "./navigation";
+import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, supplementaryPages, aboutSections, expertiseSections, engineeringSections, openSourceSections, researchSections, repositorySections, hackathonSections, publicationSections, arcadeSections, loungeSections, contactSections, type View, type Theme } from "./navigation";
 import {gameCatalog} from "./arcade-engine";
 import {arcadeExhibits} from "./ElectricArcade";
 import { projects, technologies, journey } from "./data";
@@ -60,6 +60,7 @@ const catalog: SearchItem[] = [
   ...researchFrontiers.map(([title,description])=>({title,href:"#ar-frontier",keywords:description,group:"Proposed research directions"})),
   ...knowledgeSections.map(([id,title])=>({title,href:"#"+id,keywords:"journal research knowledge library",group:"Knowledge sections"})),
   ...researchModules.map(([title,description,tags],i)=>({title,href:"#ar-module-"+i,keywords:description+" "+tags.join(" "),group:"Research modules"})),
+  ...contactSections.map(([id,title])=>({title,href:"#"+id,keywords:"contact collaboration opportunities jobs research speaking community message professional networking",group:"Contact & Collaboration sections"})),
   ...loungeSections.map(([id,title])=>({title,href:"#"+id,keywords:"developer lounge midnight coding studio sanctuary focus timer pomodoro quotes life between commits",group:"Developer Lounge sections"})),
   ...publicationSections.map(([id,title])=>({title,href:"#"+id,keywords:"research publications IEEE Elsevier bibliography reference library",group:"Publication library sections"})),
   ...publicationVolumes.map(v=>({title:v.title,href:"#"+publicationAnchor(v.index),keywords:[v.topic,v.venue,v.year,v.subject].join(" "),group:"Publication references"})),
@@ -99,13 +100,13 @@ export function SiteHeader({ view, theme, paused, toggleTheme, toggleMotion, nav
         <button className="site-tool" aria-label="Switch theme" title="Switch theme" onClick={toggleTheme}>{theme==="aurora"?"☀":"◐"}</button>
         <button className="site-tool" aria-label={paused?"Resume motion":"Pause motion"} aria-pressed={paused} onClick={toggleMotion}>{paused?"▶":"Ⅱ"}</button>
         <a className="site-tool site-github" href="https://github.com/brajesh31-dev" aria-label="GitHub" target="_blank" rel="noreferrer">GH</a>
-        <a className="site-connect" href="#e-connect" onClick={event=>link("#e-connect",event)}>Connect ↗</a>
+        <a className="site-connect" href="#contact-collaboration" onClick={event=>link("#contact-collaboration",event)}>Connect ↗</a>
         <button className="site-tool site-mobile" aria-label="Toggle navigation" aria-expanded={menu} aria-controls="site-main-navigation" onClick={()=>setMenu(!menu)}>☰</button>
       </div>
     </div>
     <div className={"site-nav-wrap"+(menu?" is-open":"")} id="site-main-navigation">
       <nav className="site-wrap site-nav" aria-label="Primary navigation">{mainPages.map(p=><a key={p.id} href={"#"+p.id} title={p.title} aria-current={view===p.id?"page":undefined} onClick={event=>link("#"+p.id,event)}>{p.label}</a>)}</nav>
-      {menu&&<div className="site-wrap site-mobile-contact"><a href="#e-connect" onClick={event=>link("#e-connect",event)}>Connect ↗</a></div>}
+      {menu&&<div className="site-wrap site-mobile-contact"><a href="#contact-collaboration" onClick={event=>link("#contact-collaboration",event)}>Connect ↗</a></div>}
     </div>
     <div className="site-progress" style={{width:progress+"%"}} aria-hidden="true"/>
     <dialog className="site-dialog" ref={dialog} aria-label="Search Developer Universe" onClose={()=>searchButton.current?.focus()} onClick={event=>{if(event.target===dialog.current)dialog.current.close();}}>
