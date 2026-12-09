@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { journalArticles, publications, researchModules, researchFrontiers, researchMetrics } from "./knowledge-data";
 import { mainPages, knowledgeSections } from "./navigation";
 import "./electric.css";
@@ -53,7 +53,7 @@ export function ElectricKnowledge({paused,anchor}:{paused:boolean;anchor?:string
  const [bookQuery,setBookQuery]=useState("");
  const [tab,setTab]=useState(0);
  const [openModule,setOpenModule]=useState<number|null>(0);
- const [volume,setVolume]=useState<number|null>(null);
+ const [volume,setVolume]=useState<number|null>(()=>{const match=anchor?.match(/^kj-volume-([0-4])$/);return match?Number(match[1]):null});
  const dialog=useRef<HTMLDialogElement>(null);
  const origin=useRef<HTMLElement|null>(null);
  const featured=journalArticles[0];
@@ -62,8 +62,8 @@ export function ElectricKnowledge({paused,anchor}:{paused:boolean;anchor?:string
  const articles=journalArticles.filter(a=>(category==="All"||a.category===category)&&(a.title+" "+a.category).toLowerCase().includes(query.trim().toLowerCase()));
  const books=publications.map(([title,topic],i)=>({title,topic,i})).filter(b=>(b.title+" "+b.topic).toLowerCase().includes(bookQuery.trim().toLowerCase()));
  const inspect=(i:number)=>{origin.current=document.activeElement as HTMLElement;setVolume(i);};
- useEffect(()=>{if(volume!==null&&!dialog.current?.open)dialog.current?.showModal();},[volume]);
- useEffect(()=>{
+ useLayoutEffect(()=>{if(volume!==null&&!dialog.current?.open)dialog.current?.showModal();},[volume]);
+ useLayoutEffect(()=>{
   const chapter=anchor?.match(/^kj-module-([0-6])$/);if(chapter)setOpenModule(Number(chapter[1]));
   const book=anchor?.match(/^kj-volume-([0-4])$/);if(book){setBookQuery("");setVolume(Number(book[1]));}
  },[anchor]);
@@ -92,6 +92,6 @@ export function ElectricKnowledge({paused,anchor}:{paused:boolean;anchor?:string
  <Section id="collaboration" n={8} label="Engineering together" tag="Collaboration / community" tone="e-blue"><h2>Good ideas<br/>travel further.</h2><p>Open to collaboration on AI research, software engineering, developer tools, open-source projects and thoughtful technical writing.</p><Destinations items={[["01 / Collaborate","Build something together.","#e-connect","Connect ↗"],["02 / Read","Follow the journal.",medium,"Medium ↗"],["03 / Contribute","Explore the source code.","https://github.com/brajesh31-dev","GitHub ↗"]]}/></Section>
  <Section id="next" n={9} label="Continue exploring" tag="Universe index"><h2>The end of a page.<br/>Not the <em>journey.</em></h2><Destinations items={[["Previous / 09","Contribution Universe","#contributions","← Explore"],["Return / 01","Developer Universe","#home","Back home ↗"],["Related","Flagship Projects","#projects","Explore ↗"]]}/></Section>
  </main><footer className="e-footer"><div className="e-wrap e-footer-inner"><div className="e-section-label e-mono"><span>Brajesh Kumar / Developer Universe</span><span>Always building.</span></div><h2>Stay curious.<br/>Keep <span>building.</span></h2><p className="e-muted">Learn in public. Build with purpose. Share what matters.</p><a className="e-button" href="#e-connect">Let's connect ↗</a><div className="e-footer-grid"><div><strong>Navigate</strong>{mainPages.slice(0,5).map(p=><a key={p.id} href={"#"+p.id}>{p.title}</a>)}</div><div><strong>Explore</strong>{mainPages.slice(5).map(p=><a key={p.id} href={"#"+p.id}>{p.title}</a>)}</div><div><strong>Knowledge</strong>{knowledgeSections.slice(1,-1).map(([id,title])=><a key={id} href={"#"+id}>{title}</a>)}</div><div><strong>Connect</strong>{[["Portfolio","https://brajesh31.com"],["GitHub","https://github.com/brajesh31-dev"],["Medium",medium],["AI Atlas","https://getaiatlas.com/u/brajesh31-dev"]].map(([title,url])=><a key={url} href={url} target="_blank" rel="noreferrer">{title} ↗</a>)}</div></div><div className="e-signature" aria-hidden="true">brajesh<b>.</b>31</div><div className="e-footer-bottom"><span>© Brajesh Kumar</span><span>Electric Signature / Knowledge</span><a href={base+"sitemap.xml"}>Sitemap</a><a href="#kj-top">Back to top ↑</a></div></div></footer>
- <dialog className="kj-dialog" ref={dialog} aria-labelledby="kj-volume-title" onClose={()=>{setVolume(null);origin.current?.focus();}} onClick={e=>{if(e.target===dialog.current)dialog.current?.close();}}><div className="kj-dialog-head"><span className="e-mono e-muted">Library / Volume viewer</span><button className="e-tool" aria-label="Close volume" onClick={()=>dialog.current?.close()}>×</button></div>{volume!==null&&<div className="kj-dialog-content"><Art path={volumePath(volume)} title={publications[volume][0]} paused={paused}/><span className="e-mono kj-accent">Volume {num(volume+1)} / {publications[volume][1]}</span><h3 id="kj-volume-title">{publications[volume][0]}</h3><p>Original supplied publication reference. Authorship and bibliographic details have not been independently verified.</p><a className="e-button e-outline" href={repo+"/blob/main/"+volumePath(volume)} target="_blank" rel="noreferrer">View original cover ↗</a></div>}</dialog>
+ <dialog className="kj-dialog" ref={dialog} aria-labelledby="kj-volume-title" onClose={()=>{if(dialog.current?.open)return;setVolume(null);if(origin.current?.isConnected)origin.current.focus({preventScroll:true});}} onClick={e=>{if(e.target===dialog.current)dialog.current?.close();}}><div className="kj-dialog-head"><span className="e-mono e-muted">Library / Volume viewer</span><button className="e-tool" aria-label="Close volume" onClick={()=>dialog.current?.close()}>×</button></div>{volume!==null&&<div className="kj-dialog-content"><Art path={volumePath(volume)} title={publications[volume][0]} paused={paused}/><span className="e-mono kj-accent">Volume {num(volume+1)} / {publications[volume][1]}</span><h3 id="kj-volume-title">{publications[volume][0]}</h3><p>Original supplied publication reference. Authorship and bibliographic details have not been independently verified.</p><a className="e-button e-outline" href={repo+"/blob/main/"+volumePath(volume)} target="_blank" rel="noreferrer">View original cover ↗</a></div>}</dialog>
  </div>;
 }
