@@ -1,7 +1,8 @@
+import wakaConfig from "../../profile-system/config/integrations/wakatime.json";
 export const contactLinks: [string,string,string][] = [
  ["Portfolio","↗","https://brajesh31.com"],["GitHub","GH","https://github.com/brajesh31-dev"],["LinkedIn","in","https://www.linkedin.com/in/brajesh31/"],
  ["YouTube","▶","https://www.youtube.com/@lifebetweencommit"],["X","𝕏","https://x.com/lord_Brajesh"],["Medium","M","https://medium.com/@brajesh31"],
- ["AI Atlas","A","https://getaiatlas.com/u/brajesh31-dev"],["Instagram","◎","https://www.instagram.com/_brajesh31/"],["WakaTime","W","https://wakatime.com/@d55f1647-8848-4cc5-accd-7347e1a3d7b8"]
+ ["AI Atlas","A","https://getaiatlas.com/u/brajesh31-dev"],["Instagram","◎","https://www.instagram.com/_brajesh31/"],["WakaTime","W",wakaConfig.profileUrl]
 ];
 export const professionalContact="https://brajesh31.com/#contact";
 export const collaborationTopics=[
