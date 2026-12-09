@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "If you reference or reuse this profile repository, cite it using this metadata and follow the applicable licenses for each file."
-title: "brajesh31-dev GitHub Profile"
+message: "Cite an immutable repository revision or published release when referencing this project; follow the applicable license and notices."
+title: "Brajesh31 Developer Profile Ecosystem"
 type: software
 authors:
   - family-names: Kumar
@@ -8,16 +8,22 @@ authors:
 identifiers:
   - type: url
     value: "https://github.com/brajesh31-dev/brajesh31-dev"
-    description: "GitHub profile repository"
+    description: "Canonical GitHub repository"
 repository-code: "https://github.com/brajesh31-dev/brajesh31-dev"
-url: "https://github.com/brajesh31-dev"
+url: "https://brajesh31-dev.github.io/brajesh31-dev/"
 license: MIT
 keywords:
   - GitHub profile
-  - profile page
+  - profile generation
+  - public analytics
+  - SVG visualization
   - GitHub Actions
+  - React
+  - TypeScript
+  - developer portfolio
 abstract: >
-  A personal GitHub profile repository containing profile-page content,
-  static visual assets, and scheduled automation for selected profile elements.
-  The MIT license applies only to original material in the scope described by
-  LICENSE; third-party assets and services may have separate terms.
+  A personal developer profile ecosystem combining a managed GitHub README,
+  Python-based generation and public data collection, canonical visual assets,
+  scheduled automation, validation, and the Developer Universe static website.
+  The MIT license applies to original material within the scope described
+  by LICENSE. Third-party assets and services retain applicable terms.
