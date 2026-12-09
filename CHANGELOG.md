@@ -2,7 +2,7 @@
 
 This changelog records the complete profile ecosystem: managed README, generators, analytics, original and generated artwork, automation and Developer Universe. A stable release is proposed, not published merely by adding an entry. See RELEASE.md.
 
-## [Unreleased] — repository release preparation
+## [Unreleased] — v1.0.0 candidate preparation (not published)
 
 ### Added
 - The complete profile generation and public data architecture, canonical output ownership and themed visual collections.
@@ -16,9 +16,16 @@ This changelog records the complete profile ecosystem: managed README, generator
 - Publication dialog lifecycle and deployment concurrency were corrected during website verification.
 - Documentation preparation preserves the root README; existing authorized scheduled producers remain active.
 
+### Fixed and verified
+- Remediated the Pages artifact handoff with separate build/deploy jobs, pinned official artifact uploader and live fingerprint verification.
+- Expanded generator and publishing tests, dependency review and tracked documentation path checks.
+- R06 audit [48414952274](https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48414952274) passed 76 acceptance and 160 route/profile checks at its recorded revision.
+
+### Release preparation
+- Prepared versioned release notes, a distribution review, metadata-only packaging, npm SBOM, direct Actions inventory, manifest and SHA-256 verification. See [v1.0.0 candidate guide](docs/releases/v1.0.0/README.md).
+
 ### Verification and limitations
-- Previous completed detailed Chromium audit: [48393758089](https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48393758089). This is historical evidence, not proof of the current release candidate.
-- Expanded route verification and the complete release acceptance report require current-revision confirmation.
+- Candidate-specific acceptance, rights review and publication remain separate gates.
 - Continuous uptime, independent security certification and complete accessibility conformance are not claimed.
 - No stable version has been assigned by this documentation entry.
 
