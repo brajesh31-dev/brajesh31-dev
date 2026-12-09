@@ -202,15 +202,15 @@
   "releasesFreshness": {
     "source": "GitHub public releases",
     "status": "current",
-    "lastAttemptedAt": "2026-12-09T20:16:36+00:00",
-    "lastSuccessfulAt": "2026-12-09T20:16:36+00:00",
+    "lastAttemptedAt": "2026-12-09T20:17:46+00:00",
+    "lastSuccessfulAt": "2026-12-09T20:17:46+00:00",
     "errorCategory": null
   },
   "workflowsFreshness": {
     "source": "GitHub public workflow results",
     "status": "current",
-    "lastAttemptedAt": "2026-12-09T20:16:36+00:00",
-    "lastSuccessfulAt": "2026-12-09T20:16:36+00:00",
+    "lastAttemptedAt": "2026-12-09T20:17:46+00:00",
+    "lastSuccessfulAt": "2026-12-09T20:17:46+00:00",
     "errorCategory": null
   }
 }
