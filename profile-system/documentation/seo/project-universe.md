@@ -6,7 +6,7 @@ Animated repository visualizations for [Brajesh Kumar](https://github.com/brajes
 
 The inventory includes the profile repository when eligible. Recent views exclude forks, archived and disabled repositories. Newness follows repository creation time. Language totals sum GitHub language bytes across eligible repositories.
 
-Published snapshot verified 2026-12-09T17:08:54+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
+Published snapshot verified 2026-12-09T17:28:39+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
 The graphics respect reduced-motion preferences. The links and repository details below are available independently of the animations.
 
 [Interactive profile on GitHub](https://github.com/brajesh31-dev) · [Portfolio](https://brajesh31.com/) · [Developer Universe archive](https://brajesh31-dev.github.io/brajesh31-dev/project-universe/)
@@ -66,6 +66,7 @@ Language planets orbit the avatar, recent repositories appear as moons, and come
 - [Blogora](https://github.com/brajesh31-dev/Blogora) · 2026-12-04 · JavaScript · 0 stars
 - [Flexora](https://github.com/brajesh31-dev/Flexora) · 2026-12-04 · Python · 0 stars
 - [brajesh31-dev](https://github.com/brajesh31-dev/brajesh31-dev) · 2026-11-25 · TypeScript · 0 stars
+- [Portfolio-Genesis](https://github.com/brajesh31-dev/Portfolio-Genesis) · 2026-12-04 · HTML · 0 stars
 
 ## Commit Metro
 
