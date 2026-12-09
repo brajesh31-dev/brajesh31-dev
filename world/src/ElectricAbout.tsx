@@ -1,3 +1,4 @@
+import wakaConfig from "../../profile-system/config/integrations/wakatime.json";
 import {useEffect,useState,type ReactNode} from "react";
 import {mainPages,type Theme} from "./navigation";
 import "./electric.css";
@@ -43,7 +44,7 @@ const social=[
   ["Portfolio","↗",portfolio],["GitHub","GH",profile],["LinkedIn","in",linkedin],
   ["YouTube","▶","https://www.youtube.com/@lifebetweencommit"],["X","𝕏","https://x.com/lord_Brajesh"],
   ["Medium","M","https://medium.com/@brajesh31"],["AI Atlas","A","https://getaiatlas.com/u/brajesh31-dev"],
-  ["Instagram","◎","https://www.instagram.com/_brajesh31/"],["WakaTime","W","https://wakatime.com/@d55f1647-8848-4cc5-accd-7347e1a3d7b8"],
+  ["Instagram","◎","https://www.instagram.com/_brajesh31/"],["WakaTime","W",wakaConfig.profileUrl],
 ] as const;
 const focus=[
   ["Software","</>","Full-Stack Engineering","Applications, services, APIs and meaningful user experiences.","#projects","Explore my projects"],
