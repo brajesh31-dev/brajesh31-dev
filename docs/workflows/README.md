@@ -1,6 +1,6 @@
 # Automation and workflow handbook
 
-This directory documents all 14 executable workflows on main as inspected for R04. No replacement or competing publishing workflow is introduced. Each guide links the YAML and run history. Cron is UTC; add 5:30 for IST and adjust the date when crossing midnight. Scheduled execution may be delayed.
+This directory documents the 14 original executable workflows inspected for R04 and the read-only R07 release preparation workflow. No replacement or competing publishing workflow is introduced. Each guide links the YAML and run history. Cron is UTC; add 5:30 for IST and adjust the date when crossing midnight. Scheduled execution may be delayed.
 
 | Workflow | Schedule (UTC) | Output / responsibility |
 | --- | --- | --- |
@@ -18,6 +18,7 @@ This directory documents all 14 executable workflows on main as inspected for R0
 | [Space Shooter](space-shooter.md) | 05:15 + every 6h | game.gif |
 | [Website fallback data](update-developer-universe.md) | 05:17 daily | Public GitHub JSON |
 | [Profile refresh](update-profile-header.md) | 00:17 + every 6h | Internal sections and public snapshots |
+| [Release evidence](prepare-release.md) | Event/manual | Metadata-only candidate artifact; no publication |
 
 ## Operations
 
