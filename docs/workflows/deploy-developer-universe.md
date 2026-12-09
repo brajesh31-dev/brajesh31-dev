@@ -8,13 +8,13 @@ This is one of the existing automation definitions for Brajesh Kumar's GitHub pr
 
 | Setting | Observed value |
 | --- | --- |
-| Triggers | Manual, main pushes affecting listed website/README/assets/data/license/changelog/workflow inputs, and completed Update profile header or Engineering Journal — Medium Refresh runs on main (successful only). No cron. |
-| Permissions | contents: read; actions: read; pages: write; id-token: write |
-| Concurrency | pages job group; cancel-in-progress false |
+| Triggers | Manual, main pushes affecting listed website/README/assets/data/license/changelog/workflow inputs, and successful completion of any of the 12 existing profile, journal, fallback-data and independent visualization publishers listed in YAML. No cron. |
+| Permissions | Build: contents read; deployment: contents/actions read, pages and id-token write |
+| Concurrency | pages workflow group; cancel-in-progress false |
 
 ## Execution and dependencies
 
-10-minute Ubuntu job in github-pages environment. Checks out current main without persisted credentials, hashes selected Git tree entries, compares the deployed homepage-fingerprint.txt using curl (12 seconds) except manual dispatch, skips if unchanged. Node 22, npm ci, npm run build, records fingerprint in world/dist/data, creates artifact.tar excluding .git, .github and dotfiles; uploads github-pages artifact for one day. Polls Actions API ten times with three-second sleeps until the exact unexpired artifact ID is visible; then actions/deploy-pages.
+The 15-minute build job checks out main without persisted credentials, calculates the input fingerprint and checkout revision, and skips unchanged non-manual deployments. Node 22 runs npm ci and npm run build. It records the fingerprint, validates required HTML and rejects symbolic links, then uses pinned actions/upload-pages-artifact v5 to create and upload the Pages artifact (one-day retention). The separate 15-minute deploy job depends on the completed build, validates artifact ID, polls the Actions API for the exact unexpired artifact, and deploys using pinned actions/deploy-pages v5. A final bounded check compares the actual live fingerprint with the build output. Only the deploy job has Pages/OIDC permissions and the github-pages environment.
 
 ## Canonical output and publication
 
@@ -24,7 +24,7 @@ Writing workflows use the [shared publisher](../../scripts/publish-profile-files
 
 ## Verification and acceptance
 
-Inspect fingerprint/publish decision, build, upload, visibility and deployment steps. Verify page_url and deployed fingerprint separately. Latest observed failed deployment run 48398155354 is an open release gate; earlier success is not current proof.
+Inspect fingerprint/publish decision, build, upload, visibility and deployment steps. Verify page_url and deployed fingerprint separately. The artifact lookup failure in run 48398155354 was remediated by the split-job workflow. [Run 48414622981](https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48414622981) passed both jobs and the live fingerprint check at 8bc9cc4e65db0ea6eecb3a823494d1804634d3e8. Recheck later revisions separately.
 
 For any acceptance report retain the workflow URL, head SHA, event, relevant step outcomes and actual output evidence. Distinguish completed success, failure, cancellation, skip and unchanged output; none is an independent assertion of provider freshness or accessibility.
 
@@ -40,4 +40,4 @@ Built-in github.token for artifact query; Pages OIDC, no deployment secret. Buil
 
 Do not copy credential values into documentation or issues. A pinned direct dependency does not prove its transitive dependencies safe. Review new source and run applicable tests before modifying this workflow.
 
-This is source documentation, not a fresh run or a release approval. See the [release programme](../release-programme.md).
+The cited execution is evidence for its specific revision, not a release approval. See the [release programme](../release-programme.md).
