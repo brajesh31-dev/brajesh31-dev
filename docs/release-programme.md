@@ -1,0 +1,74 @@
+# Full-repository documentation and release programme
+
+## Scope and constraints
+
+The release covers Brajesh Kumar's complete brajesh31-dev/brajesh31-dev repository: GitHub profile, managed README, original and generated graphics, Python generation, public data, GitHub Actions, documentation, validation, maintenance and the 40-page Developer Universe. The candidate is v1.0.0, subject to tag availability and release acceptance.
+
+**Protected file:** the root README.md must not be manually edited during this programme. Existing authorized scheduled generators and article feed updates are not disabled. Do not add a release badge or change its layout as part of the documentation work. Preserve original assets, legitimate attribution and existing application behavior.
+
+**Execution approach:** use focused individual commits, inspect source before documenting, preserve historical evidence, avoid duplicate canonical documents, and verify the actual result of each phase before reporting completion.
+
+## Phase register
+
+| Phase | Deliverable | Status at this checkpoint |
+| --- | --- | --- |
+| R01 | Foundation, policy, ownership, community forms and documentation index | Source implementation complete; final checks pending |
+| R02 | Complete GitHub profile and managed section documentation | Planned |
+| R03 | Generators, data, configuration, visualizations and assets | Planned |
+| R04 | All existing workflows and integrations | Planned |
+| R05 | Developer Universe design and all 40 pages | Planned |
+| R06 | Full repository verification, security and accessibility | Planned |
+| R07 | Release preparation, evidence and artifact integrity | Planned |
+| R08 | Official versioned repository release | Planned |
+
+## R01 — Foundation
+
+Deliver the root contribution, security, accessibility, support, conduct, privacy, governance, maintainer, author, acknowledgment, notice, license, citation, release, roadmap and changelog files. Correct environment examples to match actual workflow secret names. Review formatting, ignores and ownership. Add community issue forms, pull-request checklist, release categorization and reviewed dependency update proposals. Establish this phase tracker and the documentation index.
+
+Acceptance: all files exist, references are grounded, no root README manual change, current policy scope replaces obsolete static-only descriptions, and no required notice is removed. Dependency proposals are not automatically merged.
+
+## R02 — Profile documentation
+
+Inspect each managed PROFILE-SYSTEM and BLOG-POST-LIST region. Document its purpose, order, renderer, canonical configuration, original assets, public data, links, accessibility, update workflow and verification. Cover the header, identity, developer experience, engineering, project exhibitions, repository universe, coding and language analytics, statistics, contribution universe, achievements, expertise, journal, research, hackathons, odyssey, developer world, playground, quote lounge, gateway and closing sections.
+
+Use docs/profile/ as the reader-oriented index and existing profile-system/documentation/sections/ as the detailed implementation reference. Do not copy the approved main README or replace its generated regions.
+
+## R03 — Generator, asset and data architecture
+
+Inventory actual generators, configuration groups, resources, public snapshots, manifests, validation schemas and output paths. Update the general installation and architecture guides and document local build and generation commands. Create visualization documentation for actual repository and contribution graphics, including theme and motion variants. Preserve original asset paths and identify independent workflow ownership.
+
+Acceptance: each documented source, output and command exists; provenance, metric units, retention, fallback and public/private boundaries are explicit. Do not fabricate missing rights or source measurements.
+
+## R04 — Automation and integrations
+
+Inspect every current workflow definition, including the 14 existing workflows at the initial inventory. Record actual triggers, cron schedules, permissions, dependencies, secrets by name only, inputs, generated outputs, commit behavior, validation and failure recovery. Document GitHub REST/GraphQL, WakaTime, npm, Medium and external badge integrations from source. Review concurrency, token scope and upstream pinning without inventing security assurances.
+
+Acceptance: one canonical document per workflow, accurate workflow index and ownership table, no secret values, no duplicate competing publishing workflow.
+
+## R05 — Website
+
+Document the React/Vite application and static page generation as one subsystem. Create a directory of all 40 page-specific guides, with actual route, component, CSS, interaction, data, asset, search, footer, accessibility, tests and limitations. Cross-link original flagship project descriptions instead of copying unsupported claims.
+
+Acceptance: 40 real destinations and correct numbering, canonical routes and section IDs, shared navigation and real source paths. Existing website functionality remains intact.
+
+## R06 — Quality assurance
+
+Inspect current audit results and resolve release-blocking issues in profile, generators, assets, workflow publishing and website. Review dependency audit, documentation links, accessibility, animations and reduced motion, browser configurations, routes, external resource probes and release scope.
+
+Acceptance: record exact revision and successful/failed/not-tested results for each gate. Existing completed browser results are historical, not an automatic pass for a later revision. Do not claim independent certification or continuous uptime.
+
+## R07 — Release engineering
+
+Select an immutable release candidate, confirm the unused tag, finalize release-specific notes and manifest, review assets and licenses, generate dependency and verification evidence, build only approved bundles and calculate checksums. Design release automation around the actual repository rather than duplicate the existing CI. Keep the main README unchanged.
+
+Acceptance: no unresolved release-blocking verification failure; actual asset rights reviewed; no credentials or private evidence; staged files and checksums verified; maintainer release authority retained.
+
+## R08 — Publication
+
+Publish the official full-repository GitHub release for the verified revision. Confirm the tag target, release metadata, reviewed attachments and applicable Pages deployment. Record the result in changelog and release documentation. If publishing or artifact verification is unavailable, state the blocker rather than claim success.
+
+## Evidence and status rules
+
+A phase's source implementation can finish before its associated audit. A queued, cancelled or skipped job is not a successful verification. Keep old evidence tied to its tested revision. For every phase record changed files, individual commits, source inspections, actual test results, unresolved items and any scope decision. No stable release is announced by this tracker.
+
+See [RELEASE.md](../RELEASE.md) for release acceptance, [ROADMAP.md](../ROADMAP.md) for historical context and [documentation index](README.md) for existing guides.
