@@ -1,0 +1,58 @@
+# Repository documentation
+
+## Brajesh31 Developer Profile Ecosystem
+
+Maintainer: Brajesh Kumar ([@brajesh31-dev](https://github.com/brajesh31-dev)). This index covers the complete repository, not only its companion website. The approved root README is the public profile and is deliberately excluded from manual edits in the current documentation programme.
+
+## Start here
+
+| Document | Purpose |
+| --- | --- |
+| [Repository architecture](architecture.md) | Existing architecture guide; modernization scheduled in R03 |
+| [Installation](installation.md) | Existing setup guide; modernization scheduled in R03 |
+| [Development](development.md) | Existing development guide; modernization scheduled in R03 |
+| [API](api.md) | Existing interface guide; expansion scheduled in R03/R04 |
+| [Storage](database.md) | Existing storage guide; expansion scheduled in R03 |
+| [Deployment](deployment.md) | Existing operations guide; expansion scheduled in R04/R07 |
+| [Developer Universe](developer-universe.md) | Existing website guide; expansion scheduled in R05 |
+| [FAQ](faq.md) | Existing questions; reconciliation scheduled in R03 |
+| [Troubleshooting](troubleshooting.md) | Existing recovery guide; expansion scheduled in R04 |
+| [Profile README validation](profile-readme-validation.md) | Existing profile verification guide; reconciliation scheduled in R06 |
+
+The existing guides may still contain historical scope or commands. Until their assigned phases are completed, use current source, lockfiles and workflow definitions for exact operational instructions. Do not treat an older document as proof of a current feature or successful run.
+
+## Repository foundation
+
+| Policy | Purpose |
+| --- | --- |
+| [Contributing](../CONTRIBUTING.md) | Focused changes, source ownership and verification |
+| [Security](../SECURITY.md) | Private reporting and repository security boundaries |
+| [Accessibility](../ACCESSIBILITY.md) | Profile, graphics, documentation and website accessibility |
+| [Privacy](../PRIVACY.md) | Data handling, external services and browser storage |
+| [Code of conduct](../CODE_OF_CONDUCT.md) | Community expectations and reporting |
+| [Support](../SUPPORT.md) | Issue routing and troubleshooting |
+| [Governance](../GOVERNANCE.md) | Decisions and review authority |
+| [Maintainers](../MAINTAINERS.md) | Ownership and responsibility |
+| [Authors](../AUTHORS.md) | Original authorship and contribution boundaries |
+| [Acknowledgments](../ACKNOWLEDGMENTS.md) | Technology and source acknowledgment |
+| [License](../LICENSE) and [notices](../NOTICE.md) | Applicable rights and distribution limits |
+| [Release policy](../RELEASE.md) | Stable release acceptance |
+| [Roadmap](../ROADMAP.md) and [changelog](../CHANGELOG.md) | Programme and historical changes |
+
+## Canonical subsystems
+
+The profile system's [README](../profile-system/README.md), [architecture](../profile-system/ARCHITECTURE.md), [enhancement tracker](../profile-system/ENHANCEMENT_TRACKER.md), [asset manifest](../profile-system/ASSET_MANIFEST.json) and [output ownership](../profile-system/config/output-ownership.json) remain the canonical references for generation. The website is implemented under [world/](../world/), with its actual dependency and build definitions in [package.json](../world/package.json).
+
+The [workflow directory](../.github/workflows/) contains the executable definitions. Scheduled provider data and rendered assets must be interpreted through their actual producer and observation metadata. The public [website](https://brajesh31-dev.github.io/brajesh31-dev/) and [profile](https://github.com/brajesh31-dev) are the presentation surfaces.
+
+## Documentation programme
+
+Follow [release-programme.md](release-programme.md) for the eight-phase implementation plan and actual status. The planned profile, visualization, data, workflow, website, testing, security, privacy, accessibility, operations and release guides will be linked here as they are written. Do not add links to documents that do not exist.
+
+Each subject should have one canonical detailed reference. Prefer a short cross-reference to an existing deep document over duplicating its full contents. Record facts from the repository, distinguish illustrative features from live systems, and include exact source paths and runnable commands where applicable.
+
+## Working with this index
+
+Before editing a policy or guide, inspect the affected implementation and existing documentation. Preserve historical evidence, correct obsolete statements and keep cross-references consistent. Review Markdown links relative to the file, avoid embedding credentials or unapproved personal data, and record test outcomes against the relevant commit.
+
+The first stable release is proposed as v1.0.0; see the release policy for validation and rights gates. This index is not a publication announcement.
