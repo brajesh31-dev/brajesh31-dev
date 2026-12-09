@@ -1486,6 +1486,7 @@ try {
       assert.equal(await sm.locator('[data-sm-number="34"] a').getAttribute("href"),"/brajesh31-dev/#website-changelog");
       assert.equal(await sm.locator('[data-sm-number="33"] a').getAttribute("href"),"#sm-top");
       assert.equal(await sm.locator('[data-sm-number="35"] a').getAttribute("href"),"/brajesh31-dev/data-transparency/");
+      assert.equal(await sm.locator('[data-sm-number="37"] a').getAttribute("href"),"/brajesh31-dev/privacy-policy/");
       await sm.locator("#sm-clear").click();
       await sm.locator("#sm-query").fill("Self-Healing Intrusion Detection");
       assert.equal(await sm.locator("[data-sm-number]:not([hidden])").count(),1);
@@ -1514,6 +1515,7 @@ try {
       const urls=[...(await xml.text()).matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
       assert(urls.includes("https://brajesh31-dev.github.io/brajesh31-dev/sitemap/"));
       assert(urls.includes("https://brajesh31-dev.github.io/brajesh31-dev/data-transparency/"));
+      assert(urls.includes("https://brajesh31-dev.github.io/brajesh31-dev/privacy-policy/"));
       assert.equal(new Set(urls).size,urls.length);
       assert(urls.every(url=>!url.includes("#")),"XML must contain canonical documents only");
       assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"Sitemap horizontal overflow");
@@ -1567,6 +1569,53 @@ try {
       await page.evaluate(()=>window.scrollTo(0,0));
       await page.screenshot({path:resolve(output,name+"-data-transparency.png")});
       report.checks.push({name,dataTransparency:{sourceRegistry:true,provenance:true,timezone:true,publicInventory:true,nullValues:true}});
+    }
+    // Page 37: confirmed deletion of named keys only, plus policy navigation.
+    {
+      const response=await page.goto(base+"/brajesh31-dev/privacy-policy/",{waitUntil:"domcontentloaded"});
+      assert.equal(response?.status(),200);
+      const pv=page.locator(".privacy-page");
+      await pv.waitFor();
+      assert.equal(await page.locator(".static-nav a").count(),10);
+      assert.equal(await page.locator('link[rel="canonical"]').getAttribute("href"),"https://brajesh31-dev.github.io/brajesh31-dev/privacy-policy/");
+      const a="brajesh31-arcade-session-records",b="brajesh31-publication-reading-list",sentinel="privacy-test-unrelated";
+      await page.evaluate(([a,b,c])=>{sessionStorage.setItem(a,'{"snake":12}');sessionStorage.setItem(b,"[1]");sessionStorage.setItem(c,"retain")},[a,b,sentinel]);
+      await pv.locator("#pv-refresh").click();
+      assert.match(await pv.locator("#pv-count").innerText(),/2 \/ 2/);
+      await pv.locator('[data-pv-clear="'+a+'"]').click();
+      await pv.locator("#pv-cancel").click();
+      assert.equal(await page.evaluate(k=>sessionStorage.getItem(k),a),'{"snake":12}');
+      await pv.locator('[data-pv-clear="'+a+'"]').click();
+      await pv.locator("#pv-confirm-clear").click();
+      assert.equal(await page.evaluate(k=>sessionStorage.getItem(k),a),null);
+      assert.equal(await page.evaluate(k=>sessionStorage.getItem(k),b),"[1]");
+      await pv.locator("#pv-clear-all").click();
+      await pv.locator("#pv-confirm-clear").click();
+      assert.match(await pv.locator("#pv-count").innerText(),/0 \/ 2/);
+      assert.equal(await page.evaluate(k=>sessionStorage.getItem(k),b),null);
+      assert.equal(await page.evaluate(k=>sessionStorage.getItem(k),sentinel),"retain");
+      await page.evaluate(k=>sessionStorage.removeItem(k),sentinel);
+      assert.equal(await pv.locator("[data-pv-category]").count(),12);
+      await pv.locator('[data-pv-filter="Communication"]').click();
+      assert.equal(await pv.locator("[data-pv-category]:not([hidden])").count(),2);
+      await pv.locator("#pv-clear-search").click();
+      await pv.locator("#pv-query").fill("Cookies and tracking");
+      assert.equal(await pv.locator("[data-pv-category]:not([hidden])").count(),1);
+      await pv.locator("#pv-clear-search").click();
+      await pv.locator("#pv-expand").click();
+      assert.equal(await pv.locator(".pv-article[open]").count(),12);
+      await pv.locator("#pv-collapse").click();
+      assert.equal(await pv.locator(".pv-article[open]").count(),0);
+      await page.locator("#case-search-open").click();
+      await page.locator("#case-query").fill("Privacy Policy — Privacy control center");
+      assert.equal(await page.locator("#case-search li:not([hidden])").count(),1);
+      await page.locator("#case-search-close").click();
+      await page.locator("#case-theme").click();
+      await page.locator("#case-motion").click();
+      assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"Privacy policy horizontal overflow");
+      await page.evaluate(()=>window.scrollTo(0,0));
+      await page.screenshot({path:resolve(output,name+"-privacy-policy.png")});
+      report.checks.push({name,privacyPolicy:{scopedRemoval:true,cancel:true,unrelatedStorageRetained:true,policySearch:true,sharedNavigation:true}});
     }
     for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
       const response=await page.goto(base+"/brajesh31-dev/"+path,{waitUntil:"domcontentloaded"});
