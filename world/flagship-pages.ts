@@ -19,7 +19,7 @@ const css = `:root{${style}} @media(prefers-color-scheme:light){:root{--bg:#f6f8
 
 function page(title: string, description: string, url: string, schema: object, main: string, enhanced = false) {
   const caseAssets = new URL(base).pathname + "case-assets/";
-  const searchEntries = [...mainPages, ...supplementaryPages].map(p => ({label:p.title, href:new URL(base).pathname+"#"+p.id})).concat(collection.projects.map(p=>({label:p.name,href:gallery+p.id+"/"})), agroTechSections.map(([id,label])=>({label:"AgroTech AI — "+label,href:gallery+"agrotech-ai/#"+id})), bharatXRSections.map(([id,label])=>({label:"Bharat XR — "+label,href:gallery+"bharat-xr-platform/#"+id})));
+  const searchEntries = [...mainPages, ...supplementaryPages].map<{label:string;href:string}>(p => ({label:p.title, href:new URL(base).pathname+"#"+p.id})).concat(collection.projects.map(p=>({label:p.name,href:gallery+p.id+"/"})), agroTechSections.map(([id,label])=>({label:"AgroTech AI — "+label,href:gallery+"agrotech-ai/#"+id})), bharatXRSections.map(([id,label])=>({label:"Bharat XR — "+label,href:gallery+"bharat-xr-platform/#"+id})));
   return `<!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8">
