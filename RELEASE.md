@@ -4,7 +4,7 @@
 
 A release represents the complete Brajesh31 Developer Profile Ecosystem: profile presentation, canonical generators, public data, visualizations, workflow definitions, documentation and Developer Universe. The private npm application under world/ is built for GitHub Pages, not published as a public npm package by default.
 
-The proposed first stable repository version is v1.0.0, aligned with world/package.json. A candidate version is not published until the tag and GitHub Release are verified. Do not infer an available tag from package metadata. Maintainer: Brajesh Kumar (@brajesh31-dev).
+The first stable repository version v1.0.0 is published, aligned with world/package.json; see the [official release record](docs/release-v1.0.0-record.md). A candidate version is not published until the tag and GitHub Release are verified. Do not infer an available tag from package metadata. Maintainer: Brajesh Kumar (@brajesh31-dev).
 
 ## 1. Freeze and select the release revision
 
