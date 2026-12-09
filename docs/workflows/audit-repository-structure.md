@@ -8,7 +8,7 @@ This is one of the existing automation definitions for Brajesh Kumar's GitHub pr
 
 | Setting | Observed value |
 | --- | --- |
-| Triggers | No schedule; manual and main pushes matching the explicit source, workflow, lockfile, validation and website filters. |
+| Triggers | No schedule; manual and main pushes matching the explicit workflow, generator, validation, package, lockfile, Vite/TypeScript and website source filters. |
 | Permissions | contents: read |
 | Concurrency | profile-structure-audit; cancel-in-progress true |
 
@@ -24,7 +24,7 @@ Writing workflows use the [shared publisher](../../scripts/publish-profile-files
 
 ## Verification and acceptance
 
-Inventory runs audit_asset_paths.py, publishing unittest fixtures, verify_final_profile.py, installs Pillow 13.0.0, and checks repeat generation. Browser runs verify_all_pages.mjs, verify_browser.mjs, verify_website_routes.mjs and verify_readme_external.py. Some checks run even after earlier failures; read each step outcome.
+Inventory runs audit_asset_paths.py, publishing unittest fixtures, verify_final_profile.py, installs Pillow 13.0.0, checks repeat generation, runs all ten generator section unit-test suites, and validates tracked relative documentation paths using verify_documentation_paths.py. Browser runs verify_all_pages.mjs, verify_browser.mjs, verify_website_routes.mjs and verify_readme_external.py. Some checks run even after earlier failures; read each step outcome.
 
 For any acceptance report retain the workflow URL, head SHA, event, relevant step outcomes and actual output evidence. Distinguish completed success, failure, cancellation, skip and unchanged output; none is an independent assertion of provider freshness or accessibility.
 
