@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from "react";
-import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, supplementaryPages, aboutSections, expertiseSections, engineeringSections, openSourceSections, researchSections, repositorySections, hackathonSections, publicationSections, type View, type Theme } from "./navigation";
+import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, supplementaryPages, aboutSections, expertiseSections, engineeringSections, openSourceSections, researchSections, repositorySections, hackathonSections, publicationSections, arcadeSections, type View, type Theme } from "./navigation";
+import {gameCatalog} from "./arcade-engine";
+import {arcadeExhibits} from "./ElectricArcade";
 import { projects, technologies, journey } from "./data";
 import {repositories as openRepositories,packages as openPackages,releases as openReleases,documentation as openDocumentation,repoAnchor,packageAnchor,releaseAnchor} from "./open-source-data";
 import {scenes as universeScenes,repositories as universeRepositories,repoAnchor as universeRepoAnchor} from "./repository-universe-data";
@@ -16,6 +18,9 @@ const base = import.meta.env.BASE_URL;
 const catalog: SearchItem[] = [
   ...mainPages.map(p => ({ title: p.title, href: "#" + p.id, keywords: p.label, group: "Main pages" })),
   ...supplementaryPages.map(p=>({title:p.title,href:"#"+p.id,keywords:p.id==="engineering-practice"?"engineering studio design ship secure innovate decision architecture proof of work":p.title,group:"Supplementary pages"})),
+  ...arcadeSections.map(([id,title])=>({title,href:"#"+id,keywords:"arcade playable games game controls scores",group:"Developer Arcade sections"})),
+  ...gameCatalog.map(g=>({title:g.title,href:"#da-game-"+g.id,keywords:g.description,group:"Playable arcade games"})),
+  ...arcadeExhibits.map(a=>({title:a[2],href:"#da-exhibit-"+a[0],keywords:a[3],group:"Arcade artwork"})),
   ...repositorySections.map(([id,title])=>({title,href:"#"+id,keywords:"repository cosmos universe galaxy solar metro constellation mixtape",group:"Repository Universe sections"})),
   ...universeScenes.map(([id,,title,keywords])=>({title,href:"#ru-scene-"+id,keywords,group:"Repository environments"})),
   ...universeRepositories.map(r=>({title:"Inspect "+r.name,href:"#"+universeRepoAnchor(r.id),keywords:(r.description||"")+" "+(r.language||""),group:"Repository inspector"})),
