@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Private security reporting
+    url: https://github.com/brajesh31-dev/brajesh31-dev/security/advisories
+    about: See SECURITY.md for private alternatives if reporting is unavailable. Never expose secrets publicly.
+  - name: Contact and collaboration
+    url: https://brajesh31-dev.github.io/brajesh31-dev/#contact-collaboration
+    about: Professional inquiries, privacy questions and general contact.
+  - name: Repository support guide
+    url: https://github.com/brajesh31-dev/brajesh31-dev/blob/main/SUPPORT.md
+    about: Choose the correct reporting channel and include reproducible evidence.
