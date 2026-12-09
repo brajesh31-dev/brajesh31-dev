@@ -1,0 +1,63 @@
+/* Page 19 — Electric arcade, shared website shell */
+.electric-arcade .da-hero{padding:38px 0 32px;background:radial-gradient(ellipse at 80% 0,#4265ff24,transparent 70%)}
+.electric-arcade .da-hero h1{font-size:clamp(3rem,8vw,8.8rem);line-height:.9;margin:30px 0 22px}
+.electric-arcade .da-intro{display:flex;justify-content:space-between;align-items:end;gap:22px;margin-bottom:26px}
+.electric-arcade .da-intro p{max-width:650px;font-size:clamp(15px,1.5vw,20px);line-height:1.75;color:var(--electric-muted);margin:0}
+.electric-arcade .da-cabinet,.electric-arcade .da-console{background:#101827;color:#e6edff;border:1px solid #35425c;overflow:hidden}
+.electric-arcade .da-bar,.electric-arcade .da-caption{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#182237;color:#b5c9ef;padding:15px 18px;flex-wrap:wrap}
+.electric-arcade .da-caption strong{display:block;font-size:clamp(19px,2vw,28px);letter-spacing:-.04em;color:#e6edff}
+.electric-arcade .da-caption small{display:block;font-size:13px;margin-top:6px}
+.electric-arcade .da-cabinet-art{background:radial-gradient(ellipse at 50% 40%,#294778,#101827 70%);display:grid;place-items:center}
+.electric-arcade .da-cabinet-art svg{width:100%;height:auto;max-height:500px}
+.electric-arcade .da-float{animation:da-float 3s ease-in-out infinite}
+@keyframes da-float{50%{transform:translateY(-6px)}}
+.electric-arcade .da-metrics{background:var(--electric-panel);border-block:1px solid var(--electric-line)}
+.electric-arcade .da-metric-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.electric-arcade .da-metric-grid>div{padding:24px 16px;border-right:1px solid var(--electric-line)}
+.electric-arcade .da-metric-grid>div:last-child{border:0}
+.electric-arcade .da-metric-grid strong{display:block;font-size:clamp(28px,5vw,68px);letter-spacing:-.065em;line-height:1.1;margin-bottom:8px}
+.electric-arcade .da-metric-grid small{font-size:13px;color:var(--electric-muted)}
+.electric-arcade .da-console{margin-top:18px}
+.electric-arcade .da-status{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:12px;padding:18px;background:#182237;border-bottom:1px solid #35425c}
+.electric-arcade .da-status small{display:block;color:#9eb1d7;margin-bottom:6px;font-size:11px}
+.electric-arcade .da-status strong{display:block;font-size:clamp(14px,2vw,22px)}
+.electric-arcade .da-screen{background:#080e19;padding:clamp(10px,2vw,22px)}
+.electric-arcade .da-board{display:block;width:100%;max-width:880px;margin:auto;height:auto;background:#0b1220;touch-action:none;outline-offset:4px}
+.electric-arcade .da-board:focus-visible,.electric-arcade .da-mines button:focus-visible{outline:2px solid #b5c9ff}
+.electric-arcade .da-controls,.electric-arcade .da-dpad{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:14px 18px;background:#182237}
+.electric-arcade .da-controls button,.electric-arcade .da-dpad button{background:#23365d;color:#e6edff;border:1px solid #496396;padding:11px 15px;cursor:pointer;font-size:13px;min-height:44px}
+.electric-arcade .da-controls button:first-child{background:#4265ff}
+.electric-arcade .da-controls button:disabled{opacity:.5;cursor:default}
+.electric-arcade .da-controls button[aria-pressed=true]{background:#4265ff}
+.electric-arcade .da-dpad{justify-content:center;background:#101827}
+.electric-arcade .da-dpad button{font-size:20px;min-width:48px}
+.electric-arcade .da-help{padding:0 18px 15px;color:#b5c9ef;font-size:13px;line-height:1.7}
+.electric-arcade .da-mines{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;max-width:480px;margin:auto;aspect-ratio:1}
+.electric-arcade .da-mines button{background:#23365d;color:#e6edff;border:1px solid #496396;font-weight:700;font-size:clamp(12px,2vw,20px);min-width:0;padding:0;cursor:pointer}
+.electric-arcade .da-mines button.opened{background:#101827;border-color:#263854}
+.electric-arcade .da-mines button.bomb{background:#b34255;color:white}
+.electric-arcade .da-mines button.flagged{color:#ffd27c}
+.electric-arcade .da-games,.electric-arcade .da-features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:24px}
+.electric-arcade .da-game,.electric-arcade .da-features>div{background:var(--electric-panel);border:1px solid var(--electric-line);padding:22px;min-width:0}
+.electric-arcade .da-game{display:flex;flex-direction:column;align-items:start;justify-content:space-between;gap:18px;min-height:225px}
+.electric-arcade .da-game h3{font-size:clamp(18px,2vw,28px);letter-spacing:-.04em;margin:12px 0}
+.electric-arcade .da-icon{display:grid;place-items:center;width:50px;height:50px;background:#101827;border:1px solid #35425c;color:#a6bcff;font:26px Consolas,monospace;margin-bottom:10px}
+.electric-arcade .da-features strong{display:block;font-size:19px;margin:10px 0}
+.electric-arcade .da-art{background:#101827;color:#c1d2f8;border:1px solid #35425c;min-height:130px;display:grid;place-items:center;overflow:hidden;margin-top:22px}
+.electric-arcade .da-cabinet .da-art{margin:0;border:0}
+.electric-arcade .da-art img{display:block;width:100%;height:auto;max-height:650px;object-fit:contain}
+.electric-arcade .da-fallback{padding:25px;text-align:center}
+.electric-arcade .da-fallback a{display:block;text-decoration:underline;margin-top:10px}
+.electric-arcade .da-exhibits,.electric-arcade .da-scores{border-top:1px solid var(--electric-line);margin-top:24px}
+.electric-arcade .da-exhibits button,.electric-arcade .da-score-row{display:grid;grid-template-columns:32px 36px minmax(0,1fr) 22px;gap:12px;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--electric-line);padding:18px 0}
+.electric-arcade .da-exhibits button{cursor:pointer}
+.electric-arcade .da-exhibits strong,.electric-arcade .da-score-row strong{font-size:clamp(15px,1.8vw,22px);letter-spacing:-.025em}
+.electric-arcade .da-exhibits small{display:block;color:var(--electric-muted);margin-top:7px}
+.electric-arcade .da-symbol{font-size:25px;color:var(--electric-accent)}
+.electric-arcade .da-score-row{grid-template-columns:32px minmax(0,1fr) 90px}
+.electric-arcade .da-score-row span:last-child{text-align:right;color:var(--electric-accent);font-weight:700}
+.electric-arcade .da-related{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.electric-arcade .da-related a{background:var(--electric-panel);border:1px solid var(--electric-line);padding:20px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;min-height:135px}
+.electric-arcade .da-related strong{font-size:clamp(17px,2vw,24px);letter-spacing:-.04em}
+.electric-arcade [id^=da-]{scroll-margin-top:145px}
+@media(max-width:750px){.electric-arcade .da-hero{padding-block:25px}.electric-arcade .da-hero h1{font-size:clamp(2.8rem,11vw,5.5rem)}.electric-arcade .da-intro{flex-direction:column;align-items:start;gap:15px}.electric-arcade .da-metric-grid>div{padding:17px 8px}.electric-arcade .da-metric-grid small{font-size:11px}.electric-arcade .da-status{padding:12px;gap:7px}.electric-arcade .da-status small{font-size:9px}.electric-arcade .da-controls,.electric-arcade .da-dpad{padding:10px;gap:6px}.electric-arcade .da-controls button{padding:10px;font-size:12px}.electric-arcade .da-games,.electric-arcade .da-features{gap:8px}.electric-arcade .da-game,.electric-arcade .da-features>div{padding:13px}.electric-arcade .da-game .e-button{white-space:normal}.electric-arcade .da-related{grid-template-columns:1fr}.electric-arcade .da-related a{min-height:90px}.electric-arcade .da-bar,.electric-arcade .da-caption{padding:12px}}
