@@ -12,7 +12,7 @@ The release covers Brajesh Kumar's complete brajesh31-dev/brajesh31-dev reposito
 
 | Phase | Deliverable | Status at this checkpoint |
 | --- | --- | --- |
-| R01 | Foundation, policy, ownership, community forms and documentation index | Source implementation complete; final checks pending |
+| R01 | Foundation, policy, ownership, community forms and documentation index | Source implementation and scoped documentation checks complete; release-wide verification remains pending |
 | R02 | Complete GitHub profile and managed section documentation | Planned |
 | R03 | Generators, data, configuration, visualizations and assets | Planned |
 | R04 | All existing workflows and integrations | Planned |
@@ -72,3 +72,9 @@ Publish the official full-repository GitHub release for the verified revision. C
 A phase's source implementation can finish before its associated audit. A queued, cancelled or skipped job is not a successful verification. Keep old evidence tied to its tested revision. For every phase record changed files, individual commits, source inspections, actual test results, unresolved items and any scope decision. No stable release is announced by this tracker.
 
 See [RELEASE.md](../RELEASE.md) for release acceptance, [ROADMAP.md](../ROADMAP.md) for historical context and [documentation index](README.md) for existing guides.
+
+## R01 verification record
+
+The initial R01 checkpoint (a03d085fe0733bc51565a67021c5963a3f1c8902) contains 39 individual commits attributed to Brajesh Kumar. All 39 expected changed paths were found in the repository. The root README Git blob was 77cfc34cd5db9aed28bf43ab5ed0a24101710adf both before and after this checkpoint, confirming byte-identical content at those observations. The existing .gitattributes was reviewed and retained unchanged.
+
+A scoped check of 15 policy and index documents found 85 relative Markdown links with zero missing target paths. This is a path-existence check, not an anchor, external-link or complete documentation audit. The first dependency-update checks were triggered; no automatic dependency merge was authorized. A Pages deployment triggered during R01 failed in the deployment step ([run 48398155354](https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48398155354)); the broader release gate remains open. No stable release was created. R02 can proceed independently of that outstanding verification.
