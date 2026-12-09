@@ -1,0 +1,31 @@
+/* Page 35 — data observatory, scoped to Electric shell. */
+.transparency-page .case-hero h1{font-size:clamp(44px,7vw,108px)}
+.transparency-page .dt-network,.transparency-page .dt-inspector{background:#101827;color:#e6edff;border:1px solid #35425c}
+.transparency-page .dt-network svg{background:radial-gradient(ellipse at center,#294478,#101827 75%)}
+.transparency-page .dt-bar{padding:14px;background:#182237;color:#b5c9ef}
+.transparency-page .dt-ring{transform-origin:300px 174px;animation:dt-ring 38s linear infinite}.transparency-page .dt-signal{animation:dt-signal 3s linear infinite}
+@keyframes dt-ring{to{transform:rotate(360deg)}}@keyframes dt-signal{to{stroke-dashoffset:-40}}
+html[data-case-paused=true] .transparency-page .dt-ring,html[data-case-paused=true] .transparency-page .dt-signal{animation-play-state:paused}
+.transparency-page .dt-source-row{display:grid;grid-template-columns:36px minmax(0,1fr) auto;align-items:center;gap:12px;border:0;border-bottom:1px solid var(--line);padding:15px 0;background:transparent}
+.transparency-page .dt-source-row h3{margin:0;font-size:18px}.transparency-page .dt-source-row p{margin:5px 0 0;font-size:13px}
+.transparency-page .dt-source-row button[aria-pressed=true]{background:#3659ed;color:white;border-color:#3659ed}
+.transparency-page .dt-inspector{margin-top:24px}.transparency-page .dt-detail{padding:22px;border:0;background:transparent;margin:0;color:#e6edff}
+.transparency-page .dt-detail .case-button{background:#23365d;border-color:#496396;color:#e6edff}
+.transparency-page .dt-ledger{margin:16px 0;border-top:1px solid var(--line)}
+.transparency-page .dt-ledger>div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.transparency-page .dt-ledger dd{margin:0;color:var(--accent);text-align:right;overflow-wrap:anywhere}
+.transparency-page .dt-inspector .dt-ledger,.transparency-page .dt-inspector .dt-ledger>div{border-color:#35425c}.transparency-page .dt-inspector dd{color:#b5c9ef}
+.transparency-page .dt-flow{display:flex;flex-direction:column;align-items:center;gap:6px}.transparency-page .dt-flow button{width:min(100%,340px)}
+.transparency-page .dt-value{font-size:clamp(29px,4vw,48px);letter-spacing:-.05em;display:block;overflow-wrap:anywhere;margin:12px 0}
+.transparency-page .dt-metric h3{margin:12px 0}
+.transparency-page .dt-search{display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding:12px;border:1px solid var(--line);background:var(--panel);margin-top:20px}
+.transparency-page .dt-search input{flex:1;min-width:100px;max-width:100%;font:inherit;background:var(--panel);color:var(--fg);padding:11px;border:1px solid var(--line)}
+.transparency-page .dt-search input:focus-visible,.transparency-page summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.transparency-page .dt-dataset{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 0;border:0;border-bottom:1px solid var(--line);background:transparent;overflow-wrap:anywhere}
+.transparency-page .dt-dataset>div{min-width:0}.transparency-page .dt-dataset p{font-size:12px;margin:4px 0}.transparency-page .dt-dataset a{flex-shrink:0}
+.transparency-page .dt-json{background:#080e19;color:#b5c9ef;border:1px solid #35425c;padding:18px;font:13px/1.7 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;max-height:420px;overflow:auto}
+.transparency-page .dt-limit{padding:16px 0;border-bottom:1px solid var(--line)}.transparency-page summary{cursor:pointer;font-weight:650}
+.transparency-page .dt-signature{font-size:clamp(46px,13vw,150px);letter-spacing:-.09em;font-weight:850;text-align:center}.transparency-page .dt-signature b{color:#4265ff}
+.transparency-page [hidden]{display:none!important}
+@media(max-width:600px){.transparency-page .dt-source-row{grid-template-columns:26px minmax(0,1fr) auto;gap:7px}.transparency-page .dt-source-row h3{font-size:15px}.transparency-page .dt-ledger>div{font-size:12px}.transparency-page .dt-detail{padding:15px}.transparency-page .dt-search label{width:100%}}
+@media(prefers-reduced-motion:reduce){.transparency-page .dt-ring,.transparency-page .dt-signal{animation:none}}
