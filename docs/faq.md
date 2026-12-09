@@ -1,49 +1,49 @@
 # Frequently asked questions
 
-## What is this repository?
+## What does this repository contain?
 
-It is the public profile repository for the GitHub account brajesh31-dev. It contains a profile README, local visual assets, generated SVGs, and Actions that refresh selected files.
+The complete Brajesh31 Developer Profile Ecosystem includes the approved GitHub profile README, original and generated visuals, Python generators, curated records and public analytics, GitHub Actions automation, documentation and the 40-destination Developer Universe companion website. See [architecture](architecture.md) and [profile documentation](profile/README.md).
 
-## Is this a web application?
+## Is Developer Universe a web application?
 
-No. There is no application server, package manifest, build command, API, database, or release pipeline. GitHub renders the profile README and repository Markdown.
+Yes. It is a React/TypeScript application built with Vite and deployed as static GitHub Pages content. It also generates standalone case-study and information documents. It does not implement a dedicated application server, production authentication backend or relational database. The public JSON records and local browser demonstrations should not be described as a remote write API. See [API](api.md) and [storage](database.md).
 
-## Why is README.md important here?
+## Why is the main README protected?
 
-It is the profile's main page. GitHub displays the root README of a public repository with the same name as the username. This handbook leaves that file out of its changes.
+The root README is the native GitHub profile presentation. The current documentation and release programme explicitly excludes manual edits to that file. Existing authorized generation and the independent journal refresh may still maintain their scoped markers. The profile guides document those markers rather than replacing the composition.
 
-## Why does README still receive automated commits?
+## Can I preview the project without installing anything?
 
-The repository includes workflows that update its blog-post section and a timestamp. Those workflows can commit changes to the profile page. Review their run history and schedule if the updates are unexpected.
+The public profile and deployed website can be opened directly. A local Markdown/SVG viewer is enough to inspect checked-in content, although external image caching and GitHub-specific HTML rendering may differ. For a local website build, use Node and npm with the checked-in lockfile; for generator work, use Python and the dependencies specified by the audit. See [installation](installation.md) and [quick start](quick-start.md).
 
-## How do I preview the profile locally?
+## How do I safely regenerate a visual?
 
-Open the repository in a Markdown editor with preview support. External badges and GitHub-specific rendering may differ from the final profile page. See [installation](installation.md).
+Locate the owning producer in the [manifest](../profile-system/ASSET_MANIFEST.json) and [ownership map](../profile-system/config/output-ownership.json). Internal generators can also update data, documentation and controlled README regions, so reproduce cached generation in a disposable checkout. Independently owned outputs have their own workflows. Do not use the CI publisher as a local preview command. See [regeneration](../profile-system/documentation/maintenance/regeneration.md).
 
-## Do I need to install dependencies?
+## Does every workflow create a commit?
 
-No local app dependencies are required to view or edit the static profile files. Git and a Markdown editor are sufficient for ordinary documentation work.
+No. Publication depends on changed output, validation, scope and the actual job outcome. A cancelled, skipped or failed job is not a successful refresh. Successful collection of one provider does not establish freshness for every other source. The Pages deployment produces a hosting artifact instead of committing the website dist directory.
 
-## Why does an image fail to load?
+## Which credentials are needed?
 
-Check the path, filename capitalization, and whether the asset is tracked. Remote badges also depend on external provider availability.
+Viewing the public profile and local cached website does not require private provider credentials. Optional collection variables depend on the actual workflow. The names-only [.env.example](../.env.example) and [environment guide](environment-variables.md) identify current names, including the optional WakaTime key. Never place secrets in a client bundle or tracked configuration.
 
-## Does every workflow run create a commit?
+## Does the WakaTime profile prove all-time coding hours?
 
-No. The generated-file workflows may skip committing when the output has not changed. The timestamp workflow changes its value on scheduled runs, so its behavior differs.
+No. The public URL is https://wakatime.com/@Brajesh31. Authenticated measurements and the provider account identifier are distinct. A GitHub contribution or hourly commit count does not measure editor session duration. See [coding-time reference](data/coding-time.md).
 
-## Where are workflow permissions and secrets configured?
+## Why is a metric stale or an image unavailable?
 
-Workflow permissions are declared in YAML and repository settings. The optional SUMMARY_GITHUB_TOKEN is a GitHub Actions secret, not a local application variable. Never put its value in a tracked file.
+Inspect exact source status, timestamps and scope. A retained observation may be displayed after a failed refresh. Remote badge or image availability is separate from local asset validation. Check capitalization, tracked path and producer. See [data freshness](data/data-freshness.md) and [asset inventory](assets/asset-inventory.md).
 
-## Can I reuse the images under assets?
+## Can I reuse artwork?
 
-Check the asset source and license first. The repository's MIT license applies only to material within its documented scope; it does not automatically grant rights to third-party images or marks.
+Review the exact source, applicable license, permission and required attribution. MIT does not automatically cover every third-party image, logo, portrait or generated asset. Unknown provenance requires further review before redistribution. See [NOTICE.md](../NOTICE.md) and [asset licensing](assets/asset-licensing.md).
 
-## Is there a database or external API owned by this project?
+## What has been verified?
 
-No. External badges and data providers operate their own services. The repository itself does not expose an API or store application records.
+Historical audit results apply only to their tested revision and configuration. Source inventory, structural validation, rendering, browser interaction and external availability establish different properties. The full release acceptance remains governed by [RELEASE.md](../RELEASE.md) and the [programme tracker](release-programme.md). No continuous uptime or independent certification is implied.
 
 ## How do I report a problem?
 
-Use GitHub Issues if enabled for ordinary problems, or contact the maintainer through the profile. For a possible vulnerability, follow [SECURITY.md](../SECURITY.md) and avoid public disclosure.
+Use the appropriate issue form or maintainer contact and include reproducible, redacted evidence. For sensitive vulnerability reports follow [SECURITY.md](../SECURITY.md). See [SUPPORT.md](../SUPPORT.md) and [ACCESSIBILITY.md](../ACCESSIBILITY.md).
