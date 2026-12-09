@@ -1,4 +1,5 @@
 import { journalArticles } from "./knowledge-data";
+import { developerNotes as notes } from "./lounge-data";
 import { useEffect, useState, type ReactNode, type MouseEvent } from "react";
 import { projects, technologies } from "./data";
 import headerSnapshot from "../../profile-system/data/analytics/status/header-snapshot.json";
@@ -194,7 +195,7 @@ export function ElectricHome({ go, theme, setTheme, paused: sharedPaused, setPau
   const [portraitError, setPortraitError] = useState(false);
   const [copied, setCopied] = useState(false);
   const [note, setNote] = useState(0);
-  const notes = ["Make it work. Make it useful. Make it better.", "Curiosity is an engineering tool.", "Understand the problem before building the solution.", "Good software is built one decision at a time."];
+
   const toggleTheme = () => { setAppearance("manual"); setTheme(theme === "nebula" ? "aurora" : "nebula"); };
   const jump = (id: string) => {
     const target = document.getElementById("e-" + id);
@@ -274,7 +275,7 @@ export function ElectricHome({ go, theme, setTheme, paused: sharedPaused, setPau
       <Section id="playground"><Heading id="playground">Enter the <em>system.</em></Heading><div className="e-split"><Art scene={{ title: "Engineering Command Center", path: "assets/developer-playground/command-center.svg" }} paused={paused} /><Terminal jump={jump} /></div><Tags items={["Command center", "File explorer", "RPG character", "Skill tree", "Inventory", "Developer arcade", "Git Animals"]} /><div className="e-actions"><button className="e-button e-outline" onClick={() => go("control")}>Control center ↗</button><button className="e-button e-outline" onClick={() => go("rpg")}>RPG workshop ↗</button><a className="e-button" href="#developer-arcade">Open Developer Arcade ↗</a></div></Section>
       <Section id="journal" tone="e-paper"><Heading id="journal">Ideas worth <em>sharing.</em></Heading><Rows items={articles} /><div style={{ marginTop: 20 }}><Link href="https://medium.com/@brajesh31">Read the journal</Link> <button className="e-button e-outline" onClick={() => go("knowledge")}>Open Engineering Journal ↗</button></div></Section>
       <Section id="now"><div className="e-split"><div><Heading id="now">What's <em>next?</em></Heading><p>Exploring intelligent agents, efficient AI systems, software engineering and creative developer experiences.</p><Link href={PROFILE + "?tab=repositories"}>Recently updated repositories</Link></div>{recent.length ? <Rows items={recent} /> : <p>Recent repository data unavailable.</p>}</div></Section>
-      <Section id="lounge"><Heading id="lounge">Between the <em>commits.</em></Heading><Art scene={{ title: "Midnight Coding Studio", path: "assets/developer-playground/midnight-studio.svg" }} paused={paused} /><div className="e-scene-caption"><div className="e-quote">{notes[note]}</div><button className="e-tool" aria-label="Another developer note" onClick={() => setNote((note + 1) % notes.length)}>↻</button></div></Section>
+      <Section id="lounge"><Heading id="lounge">Between the <em>commits.</em></Heading><Art scene={{ title: "Midnight Coding Studio", path: "assets/developer-playground/midnight-studio.svg" }} paused={paused} /><div className="e-scene-caption"><div className="e-quote">{notes[note]}</div><button className="e-tool" aria-label="Another developer note" onClick={() => setNote((note + 1) % notes.length)}>↻</button></div><div className="e-actions"><a className="e-button e-outline" href="#developer-lounge">Enter Developer Lounge ↗</a></div></Section>
       <Section id="gateway" tone="e-paper"><Heading id="gateway">Where would you<br />like to <em>go?</em></Heading><Rows items={directory.filter(([id]) => !["home", "social", "gateway", "connect"].includes(id)).map(([id, title, description]) => ({ title, description, href: sectionHref(id) }))} /></Section>
       <Section id="connect" tone="e-blue"><Heading id="connect">Good things are<br />built together.</Heading><p>Open-source collaboration, research, engineering opportunities and meaningful conversations.</p><div className="e-actions"><a className="e-button" style={{ background: "#fff", color: "#14244d", borderColor: "white" }} href={PORTFOLIO + "/#contact"} target="_blank" rel="noreferrer">Let's connect ↗</a><a className="e-button e-outline" href={PROFILE} target="_blank" rel="noreferrer">Explore GitHub ↗</a></div></Section>
     </main>
@@ -284,7 +285,7 @@ export function ElectricHome({ go, theme, setTheme, paused: sharedPaused, setPau
       <div className="e-footer-grid">
         <div><strong>Connect</strong>{social.filter(([name]) => ["Portfolio", "GitHub", "LinkedIn", "WakaTime"].includes(name)).map(([name, , href]) => <a key={name} href={href} target="_blank" rel="noreferrer">{name} ↗</a>)}<a href={PORTFOLIO + "/#contact"} target="_blank" rel="noreferrer">Professional contact ↗</a></div>
         <div><strong>Explore</strong>{["about", "projects", "skills", "research", "journal", "open-source"].map(id => <a key={id} href={sectionHref(id)}>{directory.find(d => d[0] === id)?.[1]}</a>)}<a href={BASE + "flagship-projects/"}>Project case-study index ↗</a></div>
-        <div><strong>Universe</strong>{["universe", "world", "contributions", "playground", "achievements", "odyssey"].map(id => <a key={id} href={sectionHref(id)}>{directory.find(d => d[0] === id)?.[1]}</a>)}<a href="#repository-universe">Full Repository Universe ↗</a></div>
+        <div><strong>Universe</strong>{["universe", "world", "contributions", "playground", "achievements", "odyssey"].map(id => <a key={id} href={sectionHref(id)}>{directory.find(d => d[0] === id)?.[1]}</a>)}<a href="#repository-universe">Full Repository Universe ↗</a><a href="#developer-lounge">Developer Lounge ↗</a></div>
         <div><strong>Elsewhere</strong>{social.filter(([name]) => ["YouTube", "X", "Medium", "Instagram", "AI Atlas"].includes(name)).map(([name, , href]) => <a key={name} href={href} target="_blank" rel="noreferrer">{name} ↗</a>)}</div>
       </div>
       <div style={{ marginTop: 30 }}><Art scene={{ title: "The Road Ahead", path: "assets/developer-odyssey/road-ahead.svg" }} paused={paused} /></div>
