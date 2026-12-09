@@ -1,0 +1,7 @@
+# External badges, links and display services
+
+The [profile-views configuration](../../profile-system/config/integrations/profile-views.json) identifies Komarev and its current GitHub username. historicalBaseline is null; the collector labels this source live_badge rather than inventing a historical numeric total. A badge load, view count and unique human visitor count are not interchangeable.
+
+The [component link configuration](../../profile-system/config/integrations/component-links.json) maps profile cards to their corresponding provider or explanatory destination. [Existing component reference](../../profile-system/documentation/integrations/component-links.md) documents link behavior. The [external probe](../../profile-system/validation/checks/verify_readme_external.py) checks current README links and image services during the repository audit. Do not infer an authenticated integration merely from a linked badge or social profile.
+
+Remote imagery can fail due to availability, rate limits, changed endpoints, account registration or response type. Distinguish a broken committed path from a remote provider failure. Inspect the actual destination and media response; test rendering separately. Do not cache or redistribute externally generated content without applicable rights. Keep independently registered provider handles as configured; do not blindly replace them with the GitHub username.
