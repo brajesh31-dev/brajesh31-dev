@@ -1,0 +1,47 @@
+/* Page 30 — scoped augmented reality laboratory. */
+.ar-page .ar-hero-art{background:#0b1822;border-color:#345264;color:#b0d7e4}
+.ar-page .ar-orbit{transform-origin:210px 155px;animation:ar-orbit 24s linear infinite}
+.ar-page .ar-scan{animation:ar-scan 4s ease-in-out infinite alternate}
+@keyframes ar-orbit{to{transform:rotate(360deg)}}
+@keyframes ar-scan{from{transform:translateY(-30px)}to{transform:translateY(65px)}}
+html[data-case-paused=true] .ar-page .ar-orbit,html[data-case-paused=true] .ar-page .ar-scan{animation-play-state:paused}
+.ar-page .ar-four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.ar-page .ar-six{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ar-page .case-symbol{color:var(--accent)}
+.ar-page .ar-studio{background:#0b121c;color:#e3f1ff;border:1px solid #33485c;margin-top:24px}
+.ar-page .ar-toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 18px;border-bottom:1px solid #33485c}
+.ar-page .ar-studio .case-mono{color:#a5c5da}
+.ar-page .ar-studio .case-button{color:#e3f1ff;border-color:#526a81;background:#172a3b}
+.ar-page .ar-studio button[aria-pressed=true]{background:#3159ac;border-color:#83abf9}
+.ar-page .ar-studio-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:12px;padding:15px}
+.ar-page .ar-viewport{position:relative;align-self:start;background:#12212f;border:1px solid #3a5268;min-width:0}
+.ar-page .ar-viewport svg{width:100%;display:block}
+.ar-page .ar-camera-label{position:absolute;top:12px;left:12px;font:11px monospace;letter-spacing:.06em;color:#b9d9ec;background:#0b1822e8;padding:8px}
+.ar-page .ar-capture-controls{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px;border-top:1px solid #33485c;background:#0e1825}
+.ar-page .ar-capture{display:grid;place-items:center;border:3px solid #c3e2f4;border-radius:50%;background:#ffffff22;color:white;width:48px;height:48px;font-size:18px;flex-shrink:0}
+.ar-page .ar-panel{background:#111e2a;border:1px solid #33485c;padding:17px;min-width:0}
+.ar-page .ar-panel p{color:#bdd5e4;font-size:13px}
+.ar-page .ar-lenses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:16px 0}
+.ar-page .ar-lenses button{min-width:0;display:flex;flex-direction:column;align-items:center;gap:7px;padding:12px 4px;background:#172a3b;color:#e3f1ff;border:1px solid #526a81;font-size:11px;overflow-wrap:anywhere}
+.ar-page .ar-lenses b{font-size:26px;color:#b5dcf7}
+.ar-page .ar-kv{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid #33485c;font-size:13px}
+.ar-page .ar-kv span:first-child,.ar-page .ar-note{color:#bdd6e8}
+.ar-page .ar-note{font-size:12px;border-top:1px solid #33485c;border-bottom:0}
+.ar-page .ar-admin{border:1px solid var(--line);background:var(--panel);margin-top:25px}
+.ar-page .ar-admin .ar-toolbar{border-color:var(--line)}
+.ar-page .ar-admin-grid{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr)}
+.ar-page .ar-admin-side{border-right:1px solid var(--line);padding:15px;min-width:0}
+.ar-page .ar-admin-side button{display:block;width:100%;text-align:left;margin:8px 0}
+.ar-page .ar-admin-side button[aria-pressed=true]{background:#3659ed;color:white;border-color:#3659ed}
+.ar-page .ar-admin-main{padding:20px;min-width:0}
+.ar-page .ar-admin-row{display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:center;gap:12px;padding:14px 0;border-top:1px solid var(--line)}
+.ar-page .ar-thumb{width:34px;height:34px;display:grid;place-items:center;background:#27456b;color:#d4ecff}
+.ar-page .ar-admin-row small{display:block}
+.ar-page .ar-admin-row button{font-size:12px;padding:7px 10px}
+.ar-page .ar-chunks{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:7px;margin:20px 0}
+.ar-page .ar-chunks span{height:12px;background:var(--line);border:1px solid var(--line)}
+.ar-page .ar-chunks span[data-complete=true]{background:#65c7b4;border-color:#65c7b4}
+.ar-page button:disabled{cursor:not-allowed;opacity:.55}
+@media(max-width:900px){.ar-page .ar-four{grid-template-columns:repeat(2,minmax(0,1fr))}.ar-page .ar-studio-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.ar-page .ar-admin-grid{grid-template-columns:1fr}.ar-page .ar-admin-side{border-right:0;border-bottom:1px solid var(--line)}.ar-page .ar-six{grid-template-columns:repeat(2,minmax(0,1fr))}.ar-page .ar-studio-grid{padding:8px}.ar-page .ar-toolbar{padding:12px}.ar-page .ar-capture-controls .case-button{font-size:11px;padding:8px}}
+@media(prefers-reduced-motion:reduce){.ar-page .ar-orbit,.ar-page .ar-scan{animation:none}}
