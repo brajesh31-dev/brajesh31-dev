@@ -1192,6 +1192,34 @@ try {
       report.checks.push({name,electricExploring:{interests:4,frontiers:5,recentRepositories:recent.length,canonicalData:true,radar:true,filters:true,originalArtwork:true,sharedHeader:true}});
     }
     // Supplementary pages use the same main route catalog, not extra navbar entries.
+    // Page 23: canonical Bharat XR case study, local artwork and shared navigation.
+    {
+      await page.goto(base+"/brajesh31-dev/flagship-projects/bharat-xr-platform/",{waitUntil:"domcontentloaded"});
+      const bx=page.locator(".bharat-case");
+      await bx.waitFor();
+      assert.equal(await page.locator(".static-nav a").count(),10);
+      assert.equal(await bx.locator(".case-node").count(),3);
+      await bx.locator(".case-node").nth(1).click();
+      assert.equal(await bx.locator("#case-node-title").innerText(),"AR / VR");
+      await bx.locator("#bx-highlights summary").first().click();
+      assert.equal(await bx.locator("#bx-highlights details[open]").count(),1);
+      for(const kind of ["exhibition","technical-view","marker"]){
+        await bx.locator('[data-case-art="'+kind+'"]').click();
+        const img=bx.locator("#case-art");
+        await img.scrollIntoViewIfNeeded();
+        await img.evaluate(el=>el.decode());
+        assert((await img.getAttribute("src")).includes(kind+"-"));
+      }
+      await page.locator("#case-theme").click();
+      await bx.locator("#case-art").evaluate(el=>el.decode());
+      await page.locator("#case-motion").click();
+      await bx.locator("#case-art").evaluate(el=>el.decode());
+      assert.equal(await bx.locator(".bx-directory a").count(),10);
+      assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"Bharat XR horizontal overflow");
+      await page.evaluate(()=>window.scrollTo(0,0));
+      await page.screenshot({path:resolve(output,name+"-bharat-xr-case.png")});
+      report.checks.push({name,bharatXRCase:{domains:3,originalViews:3,sharedNavigation:true}});
+    }
     for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
       const response=await page.goto(base+"/brajesh31-dev/"+path,{waitUntil:"domcontentloaded"});
       assert.equal(response?.status(),200,"Supporting page resolves");
