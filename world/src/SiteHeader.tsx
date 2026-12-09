@@ -56,6 +56,7 @@ const catalog: SearchItem[] = [
   ...projects.map(p => ({ title:p.title, href:base+"flagship-projects/"+p.id+"/", keywords:p.description+" "+p.technologies.join(" "), group:"Project case studies" })),
   { title:"Full flagship project index", href:base+"flagship-projects/", keywords:"all projects cases", group:"Supporting pages" },
   { title:"Original Repository Universe archive", href:base+"project-universe/", keywords:"galaxy solar metro constellation repository map", group:"Supporting pages" },
+  { title:"Privacy Policy", href:base+"privacy-policy/", keywords:"privacy cookies session storage contact information data controls", group:"Website information" },
   { title:"Data & Transparency", href:base+"data-transparency/", keywords:"sources metrics evidence data freshness JSON provenance", group:"Website information" },
   { title:"Sitemap", href:base+"sitemap/", keywords:"navigation directory all pages site map", group:"Website information" },
   { title:"XML sitemap", href:base+"sitemap.xml", keywords:"search engine canonical URLs", group:"Supporting pages" },
