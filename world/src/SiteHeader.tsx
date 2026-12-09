@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
-import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, supplementaryPages, aboutSections, expertiseSections, engineeringSections, openSourceSections, researchSections, repositorySections, hackathonSections, publicationSections, arcadeSections, loungeSections, contactSections, type View, type Theme } from "./navigation";
+import {interests as explorationInterests,frontiers as explorationFrontiers,recentRepositories as explorationRepos} from "./exploration-data";
+import { mainPages, homeSections, worldSections, journeySections, projectSections, controlSections, intelligenceSections, rpgSections, museumSections, contributionSections, contributionExhibits, knowledgeSections, supplementaryPages, aboutSections, expertiseSections, engineeringSections, openSourceSections, researchSections, repositorySections, hackathonSections, publicationSections, arcadeSections, loungeSections, contactSections, exploringSections, type View, type Theme } from "./navigation";
 import {gameCatalog} from "./arcade-engine";
 import {arcadeExhibits} from "./ElectricArcade";
 import { projects, technologies, journey } from "./data";
@@ -61,6 +62,10 @@ const catalog: SearchItem[] = [
   ...knowledgeSections.map(([id,title])=>({title,href:"#"+id,keywords:"journal research knowledge library",group:"Knowledge sections"})),
   ...researchModules.map(([title,description,tags],i)=>({title,href:"#ar-module-"+i,keywords:description+" "+tags.join(" "),group:"Research modules"})),
   ...contactSections.map(([id,title])=>({title,href:"#"+id,keywords:"contact collaboration opportunities jobs research speaking community message professional networking",group:"Contact & Collaboration sections"})),
+  ...exploringSections.map(([id,title])=>({title,href:"#"+id,keywords:"currently exploring learning interests research recent activity",group:"Exploration sections"})),
+  ...explorationInterests.map(f=>({title:f[1],href:"#ce-interest-"+f[0],keywords:f[3],group:"Current interests"})),
+  ...explorationFrontiers.map(f=>({title:f.title+" — exploration",href:"#ce-frontier-"+f.index,keywords:f.description+" "+f.question,group:"Exploration research directions"})),
+  ...explorationRepos.map(r=>({title:r.name+" — recent activity",href:"#ce-repo-"+r.id,keywords:(r.description||"")+" "+(r.language||""),group:"Recent engineering activity"})),
   ...loungeSections.map(([id,title])=>({title,href:"#"+id,keywords:"developer lounge midnight coding studio sanctuary focus timer pomodoro quotes life between commits",group:"Developer Lounge sections"})),
   ...publicationSections.map(([id,title])=>({title,href:"#"+id,keywords:"research publications IEEE Elsevier bibliography reference library",group:"Publication library sections"})),
   ...publicationVolumes.map(v=>({title:v.title,href:"#"+publicationAnchor(v.index),keywords:[v.topic,v.venue,v.year,v.subject].join(" "),group:"Publication references"})),
