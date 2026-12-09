@@ -1,0 +1,55 @@
+name: "Feature proposal"
+description: "Propose an improvement to the existing profile ecosystem."
+title: "[Feature proposal] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve the complete Brajesh31 Developer Profile Ecosystem.
+        Do not include credentials, private data, confidential logs or exploitable details.
+        Use the repository SECURITY.md for private security reporting.
+  - type: input
+    id: affected
+    attributes:
+      label: "Affected subsystem"
+      placeholder: "Exact path, URL, workflow or section"
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Revision, release or observation time
+      description: "Use a commit SHA, release tag, Actions run URL or timestamp when available."
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What problem should be solved?"
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: "What is the proposed improvement?"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Reproduction and evidence
+      description: "Describe alternatives, impact, accessibility and maintenance."
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context and proposed correction
+      description: "Include only relevant, redacted information."
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Submission checklist
+      options:
+        - label: "I have removed credentials, private information and sensitive security details."
+          required: true
+        - label: "I checked for existing relevant issues and documentation."
+          required: true
