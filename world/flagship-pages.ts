@@ -4,6 +4,7 @@ import { resolve } from "node:path";
 import universe from "../profile-system/data/public/project-universe.json";
 import collection from "../profile-system/data/public/flagship-projects.json";
 import { mainPages, supplementaryPages } from "./src/navigation";
+import { bharatXRCase, bharatXRSections } from "./project-case-studies/bharat-xr-platform";
 import { agroTechCase, agroTechSections } from "./project-case-studies/agrotech-ai";
 
 const base = "https://brajesh31-dev.github.io/brajesh31-dev/";
@@ -18,7 +19,7 @@ const css = `:root{${style}} @media(prefers-color-scheme:light){:root{--bg:#f6f8
 
 function page(title: string, description: string, url: string, schema: object, main: string, enhanced = false) {
   const caseAssets = new URL(base).pathname + "case-assets/";
-  const searchEntries = [...mainPages, ...supplementaryPages].map(p => ({label:p.title, href:new URL(base).pathname+"#"+p.id})).concat(collection.projects.map(p=>({label:p.name,href:gallery+p.id+"/"})), agroTechSections.map(([id,label])=>({label:"AgroTech AI — "+label,href:"#"+id})));
+  const searchEntries = [...mainPages, ...supplementaryPages].map(p => ({label:p.title, href:new URL(base).pathname+"#"+p.id})).concat(collection.projects.map(p=>({label:p.name,href:gallery+p.id+"/"})), agroTechSections.map(([id,label])=>({label:"AgroTech AI — "+label,href:gallery+"agrotech-ai/#"+id})), bharatXRSections.map(([id,label])=>({label:"Bharat XR — "+label,href:gallery+"bharat-xr-platform/#"+id})));
   return `<!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8">
@@ -66,7 +67,7 @@ export function flagshipPages(): Plugin {
       }
       for (const project of collection.projects) {
         const url = gallery + project.id + "/";
-        const enhanced = project.id === "agrotech-ai";
+        const enhanced = ["agrotech-ai","bharat-xr-platform"].includes(project.id);
         if (enhanced) for (const view of ["exhibition","technical-view","marker"]) for (const theme of ["dark","light"]) {
           const svg = readFileSync(resolve("../profile-system/generated/flagship-projects/projects",project.id,view,theme,"visual.svg"),"utf8");
           const name = "flagship-projects/"+project.id+"/artwork/"+view+"-"+theme;
@@ -80,7 +81,7 @@ export function flagshipPages(): Plugin {
             { "@context": "https://schema.org", "@graph": [person,
               { "@type": "WebPage", url, mainEntity: { "@type": "CreativeWork", name: project.name,
                 description: project.description, about: project.category }, about: { "@id": person["@id"] } }] },
-            enhanced ? agroTechCase(project,base) : `<small>${escape(project.category)}</small><h1>${escape(project.name)}</h1><p>${escape(project.description)}</p>
+            project.id === "bharat-xr-platform" ? bharatXRCase(project,base) : enhanced ? agroTechCase(project,base) : `<small>${escape(project.category)}</small><h1>${escape(project.name)}</h1><p>${escape(project.description)}</p>
 <img alt="${escape(project.name)} conceptual technical illustration" src="${escape(project.artwork)}" width="620" height="352">
 <section><h2>Documented contribution</h2><p>${escape(project.contribution)}</p></section>
 <section><h2>Technologies</h2>${list(project.technologies)}<h2>Highlights</h2>${list(project.highlights)}</section>
