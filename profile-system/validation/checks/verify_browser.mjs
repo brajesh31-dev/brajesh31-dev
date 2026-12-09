@@ -1144,6 +1144,53 @@ try {
       await page.screenshot({path:resolve(output,name+"-electric-arcade.png")});
       report.checks.push({name,electricArcade:{playableGames:3,originalArtwork:6,gameLifecycle:true,firstCellSafe:true,flagging:true,localRecords:true,sharedHeader:true}});
     }
+    // Page 21: exploration radar, shared research topics and canonical recent activity.
+    {
+      const inventory=JSON.parse(await readFile(resolve(root,"profile-system/data/public/project-universe.json"),"utf8"));
+      const recent=inventory.repositories.filter(r=>r.visibility==="public"&&!r.archived&&!r.disabled&&!r.fork&&r.pushedAt).sort((a,b)=>b.pushedAt.localeCompare(a.pushedAt)||a.name.localeCompare(b.name)).slice(0,6);
+      await page.goto(base+"/brajesh31-dev/#home",{waitUntil:"domcontentloaded"});
+      const header=page.locator("[data-site-header=shared]");
+      await header.evaluate(el=>el.dataset.exploringPersistence="verified");
+      await page.getByRole("link",{name:"Open Currently Exploring ↗",exact:true}).click();
+      const ce=page.locator(".electric-exploring");
+      await ce.waitFor();
+      assert.equal(await header.getAttribute("data-exploring-persistence"),"verified");
+      assert.deepEqual(await header.locator(".site-nav a").evaluateAll(links=>links.map(a=>a.hash)),views.map(v=>"#"+v));
+      assert.equal(await ce.locator(".ce-focuscard").count(),4);
+      const domains=ce.getByRole("group",{name:"Exploration radar domains"});
+      for(const [label,title] of [["Agent systems","Intelligent Agents"],["AI efficiency","Efficient AI Systems"],["Engineering","Software Engineering"],["Creative technology","Creative Developer Experiences"]]){
+        await domains.getByRole("button",{name:label,exact:true}).click();
+        assert.equal(await ce.locator(".ce-inspector h3").innerText(),title);
+      }
+      assert.equal(await ce.locator(".ce-frontier").count(),5);
+      const first=ce.locator("#ce-frontier-0 button");
+      await first.click();
+      assert.equal(await first.getAttribute("aria-expanded"),"true");
+      assert.match(await ce.locator("#ce-f-body-0").innerText(),/Suggested investigation/);
+      await first.click();
+      assert.equal(await first.getAttribute("aria-expanded"),"false");
+      assert.deepEqual(await ce.locator(".ce-feedrow strong").allTextContents(),recent.map(r=>r.name));
+      if(recent.length){
+        await ce.getByRole("textbox",{name:"Search recent repositories"}).fill(recent[0].name);
+        assert(await ce.locator(".ce-feedrow strong").allTextContents().then(names=>names.includes(recent[0].name)));
+        await ce.getByRole("button",{name:"Clear filters",exact:true}).click();
+        const lang=recent[0].language||"Unclassified";
+        await ce.getByRole("group",{name:"Recent repository languages"}).getByRole("button",{name:lang,exact:true}).click();
+        assert.equal(await ce.locator(".ce-feedrow").count(),recent.filter(r=>(r.language||"Unclassified")===lang).length);
+        await ce.getByRole("button",{name:"Clear filters",exact:true}).click();
+      }
+      const img=ce.locator(".ce-art img");
+      await img.scrollIntoViewIfNeeded();
+      await img.evaluate(el=>el.decode());
+      await page.goto(base+"/brajesh31-dev/#ce-frontier-2",{waitUntil:"domcontentloaded"});
+      await ce.locator("#ce-f-body-2").waitFor({state:"visible"});
+      await page.goto(base+"/brajesh31-dev/#currently-exploring",{waitUntil:"domcontentloaded"});
+      await ce.waitFor();
+      await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
+      assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2)),"Currently Exploring horizontal overflow");
+      await page.screenshot({path:resolve(output,name+"-electric-exploring.png")});
+      report.checks.push({name,electricExploring:{interests:4,frontiers:5,recentRepositories:recent.length,canonicalData:true,radar:true,filters:true,originalArtwork:true,sharedHeader:true}});
+    }
     // Supplementary pages use the same main route catalog, not extra navbar entries.
     for(const path of ["flagship-projects/","flagship-projects/self-healing-ids/","project-universe/"]){
       const response=await page.goto(base+"/brajesh31-dev/"+path,{waitUntil:"domcontentloaded"});
