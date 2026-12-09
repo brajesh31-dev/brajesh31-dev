@@ -14,7 +14,7 @@ Maintainer: Brajesh Kumar ([@brajesh31-dev](https://github.com/brajesh31-dev)). 
 | [API](api.md) | Current public data interfaces; provider-specific setup in the integration handbook |
 | [Storage](database.md) | Current JSON and browser storage architecture |
 | [Deployment](deployment.md) | Current deployment and publishing guide; release packaging in R07 |
-| [Developer Universe](developer-universe.md) | Existing website guide; expansion scheduled in R05 |
+| [Developer Universe](developer-universe.md) | Complete website handbook and all 40 page references |
 | [FAQ](faq.md) | Current full-repository questions and answers |
 | [Troubleshooting](troubleshooting.md) | Current workflow, provider and deployment recovery guide |
 | [Profile README validation](profile-readme-validation.md) | Existing profile verification guide; reconciliation scheduled in R06 |
@@ -47,7 +47,7 @@ The [workflow directory](../.github/workflows/) contains the executable definiti
 
 ## Documentation programme
 
-Follow [release-programme.md](release-programme.md) for the eight-phase implementation plan and actual status. The complete [GitHub profile documentation](profile/README.md) now includes 31 reader-oriented guides and an index of the actual managed regions. The [visualization catalog](visualizations/README.md), [data handbook](data/README.md) and [asset handbook](assets/README.md) are now available. The [automation handbook](workflows/README.md) documents all 14 workflows, publication, credentials and verification. The [provider handbook](integrations/README.md) explains GitHub, WakaTime, coding time, npm, Medium and remote display boundaries. Website, testing, security, privacy, accessibility and release guides will be linked here as they are written. Do not add links to documents that do not exist.
+Follow [release-programme.md](release-programme.md) for the eight-phase implementation plan and actual status. The complete [GitHub profile documentation](profile/README.md) now includes 31 reader-oriented guides and an index of the actual managed regions. The [visualization catalog](visualizations/README.md), [data handbook](data/README.md) and [asset handbook](assets/README.md) are now available. The [automation handbook](workflows/README.md) documents all 14 workflows, publication, credentials and verification. The [provider handbook](integrations/README.md) explains GitHub, WakaTime, coding time, npm, Medium and remote display boundaries. The [Developer Universe handbook](website/README.md) now documents all 40 numbered pages, architecture, navigation/design, data/assets, testing and maintenance. Release-wide testing, security, privacy, accessibility and release guides will be linked here as they are written. Do not add links to documents that do not exist.
 
 Each subject should have one canonical detailed reference. Prefer a short cross-reference to an existing deep document over duplicating its full contents. Record facts from the repository, distinguish illustrative features from live systems, and include exact source paths and runnable commands where applicable.
 
