@@ -1,0 +1,53 @@
+name: Prepare release evidence
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/prepare-release.yml'
+      - 'scripts/release/**'
+      - 'docs/releases/**'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-evidence-${{ github.sha }}
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out immutable candidate
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Verify version tag is unused
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          tags="$(git ls-remote --tags origin refs/tags/v1.0.0)"
+          test -z "$tags"
+      - name: Verify tracked documentation links
+        run: python3 -B profile-system/validation/checks/verify_documentation_paths.py
+      - name: Prepare candidate metadata
+        run: python3 -B scripts/release/prepare_release.py --output "$RUNNER_TEMP/release-evidence"
+      - name: Independently verify output inventory and checksums
+        run: |
+          set -euo pipefail
+          python3 -B scripts/release/prepare_release.py --output "$RUNNER_TEMP/release-evidence" --verify-only
+          cd "$RUNNER_TEMP/release-evidence"
+          sha256sum -c SHA256SUMS
+      - name: Upload temporary candidate evidence
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: v1.0.0-evidence-${{ github.sha }}
+          path: ${{ runner.temp }}/release-evidence/
+          retention-days: 14
+          if-no-files-found: error
