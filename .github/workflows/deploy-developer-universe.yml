@@ -31,27 +31,40 @@ on:
       - ".github/workflows/deploy-developer-universe.yml"
   workflow_dispatch:
   workflow_run:
-    workflows: ["Update profile header", "Engineering Journal — Medium Refresh"]
+    workflows:
+      - "Update profile header"
+      - "Engineering Journal — Medium Refresh"
+      - "Update Developer Universe Data"
+      - "GitHub-Profile-3D-Contrib"
+      - "Contribution City"
+      - "GitHub Achievements"
+      - "GitHub Breakout Contribution Game"
+      - "Koi"
+      - "Pacman Contribution Graph"
+      - "Skyline Contribution City"
+      - "Contribution Snake"
+      - "Space Shooter Contribution Game"
     types: [completed]
     branches: [main]
 
 permissions:
   contents: read
-  actions: read
-  pages: write
-  id-token: write
+
+# Serialize the complete build/deploy handoff, not only individual jobs.
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   build:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
-    concurrency:
-      group: pages
-      cancel-in-progress: false
     runs-on: ubuntu-latest
-    timeout-minutes: 10
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    timeout-minutes: 15
+    outputs:
+      publish: ${{ steps.changes.outputs.publish }}
+      fingerprint: ${{ steps.changes.outputs.fingerprint }}
+      artifact_id: ${{ steps.upload.outputs.artifact_id }}
+      revision: ${{ steps.changes.outputs.revision }}
     steps:
       - name: Checkout
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
@@ -66,6 +79,7 @@ jobs:
           set -euo pipefail
           fingerprint="$(git ls-tree -r HEAD -- README.md LICENSE profile-system/ASSET_MANIFEST.json profile-system/resources/icons/platforms/SIMPLE-ICONS-LICENSE.md CHANGELOG.md ROADMAP.md profile-system/CHANGELOG.md profile-system/data/public world assets profile-system/generated profile-system/data/analytics/status/header-snapshot.json profile-system/data/public/flagship-projects.json profile-system/data/public/project-universe.json profile-system/data/public/achievements.json profile-system/data/public/achievement-milestones.json profile-system/data/public/contribution-universe.json profile-system/data/analytics/status/engineering-snapshot.json profile-system/data/public/github-insights.json profile-system/config/layout/project-universe profile-system/config/integrations/wakatime.json profile-system/data/analytics/status/flagship-links.json .github/workflows | sha256sum | cut -d ' ' -f1)"
           echo "fingerprint=$fingerprint" >> "$GITHUB_OUTPUT"
+          echo "revision=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           if [[ "$EVENT" != workflow_dispatch ]] &&
              curl -fsS --max-time 12 -H 'Cache-Control: no-cache' 'https://brajesh31-dev.github.io/brajesh31-dev/data/homepage-fingerprint.txt' -o "$RUNNER_TEMP/deployed-fingerprint.txt" &&
              [[ "$(cat "$RUNNER_TEMP/deployed-fingerprint.txt")" == "$fingerprint" ]]; then
@@ -93,37 +107,71 @@ jobs:
         env:
           FINGERPRINT: ${{ steps.changes.outputs.fingerprint }}
         run: printf '%s\n' "$FINGERPRINT" > world/dist/data/homepage-fingerprint.txt
-      - name: Archive Pages artifact
+      - name: Verify Pages archive inputs
         if: steps.changes.outputs.publish == 'true'
         run: |
           set -euo pipefail
-          tar --dereference --hard-dereference --directory world/dist -cf "$RUNNER_TEMP/artifact.tar" --exclude=.git --exclude=.github --exclude=".[^/]*" .
-      - name: Upload Pages artifact
+          test -s world/dist/index.html
+          test -s world/dist/sitemap/index.html
+          test -s world/dist/404.html
+          test -s world/dist/data/homepage-fingerprint.txt
+          test -z "$(find world/dist -type l -print -quit)"
+      - name: Upload official Pages artifact
         if: steps.changes.outputs.publish == 'true'
         id: upload
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
         with:
-          name: github-pages
-          path: ${{ runner.temp }}/artifact.tar
+          path: world/dist
           retention-days: 1
-          if-no-files-found: error
-      - name: Confirm Pages artifact is visible
-        if: steps.changes.outputs.publish == 'true'
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.publish == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      actions: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Confirm uploaded artifact in the completed build run
         env:
           GH_TOKEN: ${{ github.token }}
-          ARTIFACT_ID: ${{ steps.upload.outputs.artifact-id }}
+          ARTIFACT_ID: ${{ needs.build.outputs.artifact_id }}
         run: |
           set -euo pipefail
+          [[ "$ARTIFACT_ID" =~ ^[0-9]+$ ]]
           for attempt in 1 2 3 4 5 6 7 8 9 10; do
-            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" --jq ".artifacts[] | select(.id == ($ARTIFACT_ID | tonumber) and .name == \"github-pages\" and .expired == false) | .id" | grep -qx "$ARTIFACT_ID"; then
-              echo "Pages artifact $ARTIFACT_ID is visible"
+            if gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" --jq ".artifacts[] | select(.id == ($ARTIFACT_ID | tonumber) and .name == \"github-pages\" and .expired == false) | .id" | grep -Fx "$ARTIFACT_ID" >/dev/null; then
+              echo "Pages artifact $ARTIFACT_ID is visible after the build job completed"
               exit 0
             fi
             sleep 3
           done
-          echo "::error::The uploaded Pages artifact is not yet visible to the deployment API"
+          echo '::error::The completed build artifact is not visible; refusing deployment.'
           exit 1
       - name: Deploy to GitHub Pages
-        if: steps.changes.outputs.publish == 'true'
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
+      - name: Verify published input fingerprint
+        env:
+          EXPECTED: ${{ needs.build.outputs.fingerprint }}
+          REVISION: ${{ needs.build.outputs.revision }}
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          set -euo pipefail
+          [[ "$EXPECTED" =~ ^[0-9a-f]{64}$ && "$REVISION" =~ ^[0-9a-f]{40}$ ]]
+          [[ "$PAGE_URL" == 'https://brajesh31-dev.github.io/brajesh31-dev/' || "$PAGE_URL" == 'https://brajesh31-dev.github.io/brajesh31-dev' ]]
+          for attempt in {1..12}; do
+            if observed="$(curl -fsS --max-time 10 -H 'Cache-Control: no-cache' "${PAGE_URL%/}/data/homepage-fingerprint.txt?revision=$REVISION&attempt=$attempt")" && [[ "$observed" == "$EXPECTED" ]]; then
+              printf 'Verified deployed fingerprint for checkout %s.\n' "$REVISION" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "::error::Pages reported a deployment but its expected fingerprint was not observed."
+          exit 1
