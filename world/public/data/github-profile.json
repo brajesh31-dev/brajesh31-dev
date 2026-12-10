@@ -1,13 +1,67 @@
 {
-  "generatedAt": "2026-12-09T18:55:51.086Z",
+  "generatedAt": "2026-12-10T20:50:54.072Z",
   "source": "GitHub REST API public profile and repositories",
   "profile": {
     "login": "brajesh31-dev",
-    "publicRepos": 15,
+    "publicRepos": 21,
     "followers": 4,
     "following": 41
   },
   "repositories": [
+    {
+      "name": "SpendCovenant",
+      "url": "https://github.com/brajesh31-dev/SpendCovenant",
+      "description": null,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-10T17:35:03Z"
+    },
+    {
+      "name": "AeroVerde-AI",
+      "url": "https://github.com/brajesh31-dev/AeroVerde-AI",
+      "description": "Bilingual air-quality dashboard and sustainable living planner by Brajesh Kumar. Explore Open-Meteo forecasts, indicative NAQI, and personalized routines with optional Gemini guidance.",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "updatedAt": "2026-12-10T15:02:54Z"
+    },
+    {
+      "name": "HandoverProof",
+      "url": "https://github.com/brajesh31-dev/HandoverProof",
+      "description": null,
+      "stars": 0,
+      "forks": 0,
+      "language": null,
+      "updatedAt": "2026-12-10T13:15:35Z"
+    },
+    {
+      "name": "RecurringTrace",
+      "url": "https://github.com/brajesh31-dev/RecurringTrace",
+      "description": null,
+      "stars": 0,
+      "forks": 0,
+      "language": null,
+      "updatedAt": "2026-12-10T13:15:25Z"
+    },
+    {
+      "name": "CodeVerity-AI",
+      "url": "https://github.com/brajesh31-dev/CodeVerity-AI",
+      "description": "CodeVerity AI — AI-powered pull request review, static code analysis, similarity detection and intelligent mentor triage. Maintained by Brajesh Kumar.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-10T12:43:10Z"
+    },
+    {
+      "name": "SignalForge-AI",
+      "url": "https://github.com/brajesh31-dev/SignalForge-AI",
+      "description": "SignalForge AI — An asynchronous AI ecosystem intelligence engine with intelligent data ingestion, entity resolution, LLM orchestration and structured exports. Built by Brajesh Kumar.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-10T11:22:39Z"
+    },
     {
       "name": "brajesh31-dev",
       "url": "https://github.com/brajesh31-dev/brajesh31-dev",
@@ -145,14 +199,14 @@
     }
   ],
   "languages": {
-    "TypeScript": 1528700,
-    "Python": 3774737,
-    "JavaScript": 445570,
-    "CSS": 130580,
-    "Shell": 18155,
-    "HTML": 416814,
+    "Python": 4437308,
+    "TypeScript": 2232771,
+    "JavaScript": 495095,
+    "CSS": 149986,
+    "HTML": 436531,
+    "Dockerfile": 12871,
+    "Shell": 19990,
     "HCL": 10983,
-    "Dockerfile": 10697,
     "PowerShell": 29926,
     "SCSS": 7828,
     "C++": 4058,
