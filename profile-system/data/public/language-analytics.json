@@ -2,29 +2,31 @@
   "version": 1,
   "username": "brajesh31-dev",
   "source": "project-universe.json",
-  "generatedAt": "2026-12-10T03:04:44+00:00",
+  "generatedAt": "2026-12-11T15:09:17+00:00",
   "cached": false,
-  "repositoryCount": 15,
-  "totalBytes": 6483793,
+  "repositoryCount": 20,
+  "totalBytes": 7559750,
   "languages": {
-    "Python": 3786534,
-    "TypeScript": 1576129,
-    "JavaScript": 478976,
-    "HTML": 416814,
-    "CSS": 140470,
+    "Python": 4232144,
+    "TypeScript": 2111137,
+    "JavaScript": 505187,
+    "HTML": 450522,
+    "CSS": 145116,
     "PowerShell": 29926,
+    "Jupyter Notebook": 28600,
     "Shell": 19990,
+    "Dockerfile": 12871,
     "HCL": 10983,
-    "Dockerfile": 10697,
     "SCSS": 7828,
     "C++": 4058,
     "CMake": 1388
   },
   "primaryLanguages": {
+    "Python": 8,
     "JavaScript": 6,
-    "Python": 5,
-    "TypeScript": 2,
+    "TypeScript": 3,
     "HTML": 1,
+    "Jupyter Notebook": 1,
     "PowerShell": 1
   },
   "cohortUnit": "month",
@@ -43,20 +45,21 @@
     },
     {
       "period": "2026-12",
-      "repositories": 14,
+      "repositories": 19,
       "languages": {
-        "HTML": 13,
-        "JavaScript": 12,
-        "CSS": 11,
-        "Python": 6,
-        "Dockerfile": 4,
+        "HTML": 18,
+        "JavaScript": 16,
+        "CSS": 13,
+        "Python": 11,
+        "Dockerfile": 6,
+        "TypeScript": 5,
         "PowerShell": 4,
-        "TypeScript": 3,
         "SCSS": 2,
         "Shell": 2,
         "C++": 1,
         "CMake": 1,
-        "HCL": 1
+        "HCL": 1,
+        "Jupyter Notebook": 1
       }
     }
   ],
@@ -72,7 +75,7 @@
         "Vue",
         "Svelte"
       ],
-      "repositories": 14
+      "repositories": 19
     },
     {
       "group": "JS / TS",
@@ -80,14 +83,14 @@
         "JavaScript",
         "TypeScript"
       ],
-      "repositories": 13
+      "repositories": 17
     },
     {
       "group": "Python",
       "languages": [
         "Python"
       ],
-      "repositories": 7
+      "repositories": 12
     },
     {
       "group": "Automation",
@@ -118,30 +121,102 @@
         "Dockerfile",
         "Containerfile"
       ],
-      "repositories": 4
+      "repositories": 6
     },
     {
       "group": "Other",
       "languages": [
-        "HCL"
+        "HCL",
+        "Jupyter Notebook"
       ],
-      "repositories": 1
+      "repositories": 2
     }
   ],
   "matrixLimit": 10,
   "latestRepositoryIds": [
+    1492596110,
+    1492544751,
+    1491296358,
+    1491213351,
+    1491160005,
     1488818486,
     1488800024,
     1485082357,
     1484781631,
-    1484616590,
-    1484585433,
-    1484552471,
-    1484011856,
-    1483995155,
-    1483944082
+    1484616590
   ],
   "repositories": [
+    {
+      "id": 1492596110,
+      "name": "GestureCanvas",
+      "url": "https://github.com/brajesh31-dev/GestureCanvas",
+      "lang": "Python",
+      "created": "2026-12-11T11:50:28+00:00",
+      "pushed": "2026-12-11T14:23:17+00:00",
+      "bytes": {
+        "HTML": 3677,
+        "JavaScript": 18610,
+        "Python": 81566
+      }
+    },
+    {
+      "id": 1492544751,
+      "name": "HeartAttack-Prediction-Lab",
+      "url": "https://github.com/brajesh31-dev/HeartAttack-Prediction-Lab",
+      "lang": "Jupyter Notebook",
+      "created": "2026-12-11T10:58:18+00:00",
+      "pushed": "2026-12-11T11:50:09+00:00",
+      "bytes": {
+        "HTML": 10314,
+        "JavaScript": 1380,
+        "Jupyter Notebook": 28600,
+        "Python": 6420
+      }
+    },
+    {
+      "id": 1491296358,
+      "name": "AeroVerde-AI",
+      "url": "https://github.com/brajesh31-dev/AeroVerde-AI",
+      "lang": "TypeScript",
+      "created": "2026-12-10T12:48:23+00:00",
+      "pushed": "2026-12-10T14:00:53+00:00",
+      "bytes": {
+        "CSS": 2638,
+        "Dockerfile": 1233,
+        "HTML": 6466,
+        "JavaScript": 6154,
+        "Python": 4960,
+        "TypeScript": 476457
+      }
+    },
+    {
+      "id": 1491213351,
+      "name": "CodeVerity-AI",
+      "url": "https://github.com/brajesh31-dev/CodeVerity-AI",
+      "lang": "Python",
+      "created": "2026-12-10T11:31:32+00:00",
+      "pushed": "2026-12-10T12:44:17+00:00",
+      "bytes": {
+        "CSS": 2008,
+        "Dockerfile": 941,
+        "HTML": 6714,
+        "JavaScript": 67,
+        "Python": 122135,
+        "TypeScript": 58551
+      }
+    },
+    {
+      "id": 1491160005,
+      "name": "SignalForge-AI",
+      "url": "https://github.com/brajesh31-dev/SignalForge-AI",
+      "lang": "Python",
+      "created": "2026-12-10T10:41:35+00:00",
+      "pushed": "2026-12-10T11:27:39+00:00",
+      "bytes": {
+        "HTML": 6537,
+        "Python": 230529
+      }
+    },
     {
       "id": 1488818486,
       "name": "oralvision-ai",
@@ -261,7 +336,7 @@
       "url": "https://github.com/brajesh31-dev/Blogora",
       "lang": "JavaScript",
       "created": "2026-12-04T20:45:55+00:00",
-      "pushed": "2026-12-05T12:21:59+00:00",
+      "pushed": "2026-12-11T03:54:23+00:00",
       "bytes": {
         "CSS": 3715,
         "HTML": 6086,
@@ -276,7 +351,7 @@
       "url": "https://github.com/brajesh31-dev/Flexora",
       "lang": "Python",
       "created": "2026-12-04T19:47:40+00:00",
-      "pushed": "2026-12-04T20:16:50+00:00",
+      "pushed": "2026-12-11T11:08:54+00:00",
       "bytes": {
         "HTML": 4868,
         "JavaScript": 3272,
@@ -291,7 +366,7 @@
       "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
       "lang": "HTML",
       "created": "2026-12-04T19:06:59+00:00",
-      "pushed": "2026-12-09T17:14:26+00:00",
+      "pushed": "2026-12-10T18:47:43+00:00",
       "bytes": {
         "CSS": 2751,
         "HTML": 21269,
@@ -348,7 +423,7 @@
       "url": "https://github.com/brajesh31-dev/brajesh31-dev",
       "lang": "TypeScript",
       "created": "2026-11-25T02:17:28+00:00",
-      "pushed": "2026-12-10T01:29:05+00:00",
+      "pushed": "2026-12-11T12:00:35+00:00",
       "bytes": {
         "CSS": 78715,
         "HTML": 3449,
