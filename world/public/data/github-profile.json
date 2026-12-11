@@ -1,21 +1,111 @@
 {
-  "generatedAt": "2026-12-10T20:50:54.072Z",
+  "generatedAt": "2026-12-11T21:56:09.509Z",
   "source": "GitHub REST API public profile and repositories",
   "profile": {
     "login": "brajesh31-dev",
-    "publicRepos": 21,
-    "followers": 4,
-    "following": 41
+    "publicRepos": 29,
+    "followers": 5,
+    "following": 42
   },
   "repositories": [
     {
-      "name": "SpendCovenant",
-      "url": "https://github.com/brajesh31-dev/SpendCovenant",
-      "description": null,
+      "name": "Cognivora-AI",
+      "url": "https://github.com/brajesh31-dev/Cognivora-AI",
+      "description": "Cognivora AI is a conversational workspace by Brajesh Kumar, built with React and Vite. Its public demo uses local replies and needs no API key.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-11T19:39:57Z"
+    },
+    {
+      "name": "Multilingual-AI-Voice-Agent-and-CRM-Platform",
+      "url": "https://github.com/brajesh31-dev/Multilingual-AI-Voice-Agent-and-CRM-Platform",
+      "description": "VoxNexus AI is a multilingual voice-agent and CRM project by Brajesh Kumar, with simulated conversations, lead workflows, and appointment scheduling.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-11T19:39:47Z"
+    },
+    {
+      "name": "Fashion-MNIST-CNN-Classification-and-Feature-Extraction",
+      "url": "https://github.com/brajesh31-dev/Fashion-MNIST-CNN-Classification-and-Feature-Extraction",
+      "description": "FashionVision AI: Fashion-MNIST CNN classification, feature extraction, and Grad-CAM research tools, with a browser demo that runs inference locally.",
       "stars": 0,
       "forks": 0,
       "language": "Python",
-      "updatedAt": "2026-12-10T17:35:03Z"
+      "updatedAt": "2026-12-11T19:07:14Z"
+    },
+    {
+      "name": "Student-Awareness-and-Acceptance-of-Blockchain-Authentication-in-IoT",
+      "url": "https://github.com/brajesh31-dev/Student-Awareness-and-Acceptance-of-Blockchain-Authentication-in-IoT",
+      "description": "Research software for studying student awareness and acceptance of blockchain authentication in IoT, with survey diagnostics and an exploratory mediation dashboard.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-11T19:05:51Z"
+    },
+    {
+      "name": "Global-CO2-Emissions-Analytics-and-Visualization",
+      "url": "https://github.com/brajesh31-dev/Global-CO2-Emissions-Analytics-and-Visualization",
+      "description": "Carbon Atlas: Python tools for analyzing annual CO₂ emissions per person, with data validation, coverage checks, regional comparisons and an interactive dashboard using fictional data.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-11T18:17:41Z"
+    },
+    {
+      "name": "Pneumonia-Classification-Using-VGG16-Transfer-Learning",
+      "url": "https://github.com/brajesh31-dev/Pneumonia-Classification-Using-VGG16-Transfer-Learning",
+      "description": "Research-only VGG16 transfer-learning project for chest X-ray classification, with reproducible evaluation tools and a showcase of historical results. No live diagnosis or image uploads.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-11T17:48:22Z"
+    },
+    {
+      "name": "Diabetes-Prediction",
+      "url": "https://github.com/brajesh31-dev/Diabetes-Prediction",
+      "description": "Educational binary classification lab with synthetic data, leakage-safe preprocessing, stratified evaluation and an aggregate-only static showcase. Not a medical prediction tool.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-11T17:39:23Z"
+    },
+    {
+      "name": "InsightNexus",
+      "url": "https://github.com/brajesh31-dev/InsightNexus",
+      "description": "Synthetic multi-domain analytics dashboard for climate temperatures, appointment attendance and retail sales, with data-quality checks, interactive charts and aggregate CSV export.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-11T17:36:31Z"
+    },
+    {
+      "name": "PixelSpectrum-Lab",
+      "url": "https://github.com/brajesh31-dev/PixelSpectrum-Lab",
+      "description": "MATLAB-first digital image processing lab covering enhancement, segmentation, morphology and frequency analysis, with a browser showcase using original procedural images.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-11T17:36:30Z"
+    },
+    {
+      "name": "GestureCanvas",
+      "url": "https://github.com/brajesh31-dev/GestureCanvas",
+      "description": "Camera-free browser drawing studio with pointer, touch, keyboard, simulated pinch, undo/redo, and transparent PNG export.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-11T15:17:58Z"
+    },
+    {
+      "name": "HeartAttack-Prediction-Lab",
+      "url": "https://github.com/brajesh31-dev/HeartAttack-Prediction-Lab",
+      "description": "Heart attack risk classification research using Python, Jupyter Notebook, comparative machine learning, cross-validation, biomarker ablation and explainable ML. Maintained by Brajesh Kumar.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Jupyter Notebook",
+      "updatedAt": "2026-12-11T11:48:27Z"
     },
     {
       "name": "AeroVerde-AI",
@@ -25,24 +115,6 @@
       "forks": 0,
       "language": "TypeScript",
       "updatedAt": "2026-12-10T15:02:54Z"
-    },
-    {
-      "name": "HandoverProof",
-      "url": "https://github.com/brajesh31-dev/HandoverProof",
-      "description": null,
-      "stars": 0,
-      "forks": 0,
-      "language": null,
-      "updatedAt": "2026-12-10T13:15:35Z"
-    },
-    {
-      "name": "RecurringTrace",
-      "url": "https://github.com/brajesh31-dev/RecurringTrace",
-      "description": null,
-      "stars": 0,
-      "forks": 0,
-      "language": null,
-      "updatedAt": "2026-12-10T13:15:25Z"
     },
     {
       "name": "CodeVerity-AI",
@@ -199,11 +271,13 @@
     }
   ],
   "languages": {
-    "Python": 4437308,
-    "TypeScript": 2232771,
-    "JavaScript": 495095,
-    "CSS": 149986,
-    "HTML": 436531,
+    "JavaScript": 763838,
+    "Python": 4418447,
+    "HTML": 493774,
+    "CSS": 159503,
+    "Jupyter Notebook": 51264,
+    "MATLAB": 12312,
+    "TypeScript": 2112682,
     "Dockerfile": 12871,
     "Shell": 19990,
     "HCL": 10983,
