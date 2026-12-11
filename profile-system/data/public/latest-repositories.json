@@ -2,9 +2,54 @@
   "schemaVersion": 1,
   "developer": "Brajesh Kumar",
   "github": "brajesh31-dev",
-  "lastSuccessfulAt": "2026-12-10T03:04:31+00:00",
+  "lastSuccessfulAt": "2026-12-11T15:09:06+00:00",
   "selection": "Public owned non-forks, newest created first",
   "repositories": [
+    {
+      "id": 1492596110,
+      "name": "GestureCanvas",
+      "url": "https://github.com/brajesh31-dev/GestureCanvas",
+      "description": "Camera-free browser drawing studio with pointer, touch, keyboard, simulated pinch, undo/redo, and transparent PNG export.",
+      "language": "Python",
+      "createdAt": "2026-12-11T11:50:28+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1492544751,
+      "name": "HeartAttack-Prediction-Lab",
+      "url": "https://github.com/brajesh31-dev/HeartAttack-Prediction-Lab",
+      "description": "Heart attack risk classification research using Python, Jupyter Notebook, comparative machine learning, cross-validation, biomarker ablation and explainable ML. Maintained by Brajesh Kumar.",
+      "language": "Jupyter Notebook",
+      "createdAt": "2026-12-11T10:58:18+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1491296358,
+      "name": "AeroVerde-AI",
+      "url": "https://github.com/brajesh31-dev/AeroVerde-AI",
+      "description": "Bilingual air-quality dashboard and sustainable living planner by Brajesh Kumar. Explore Open-Meteo forecasts, indicative NAQI, and personalized routines with optional Gemini guidance.",
+      "language": "TypeScript",
+      "createdAt": "2026-12-10T12:48:23+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1491213351,
+      "name": "CodeVerity-AI",
+      "url": "https://github.com/brajesh31-dev/CodeVerity-AI",
+      "description": "CodeVerity AI — AI-powered pull request review, static code analysis, similarity detection and intelligent mentor triage. Maintained by Brajesh Kumar.",
+      "language": "Python",
+      "createdAt": "2026-12-10T11:31:32+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1491160005,
+      "name": "SignalForge-AI",
+      "url": "https://github.com/brajesh31-dev/SignalForge-AI",
+      "description": "SignalForge AI — An asynchronous AI ecosystem intelligence engine with intelligent data ingestion, entity resolution, LLM orchestration and structured exports. Built by Brajesh Kumar.",
+      "language": "Python",
+      "createdAt": "2026-12-10T10:41:35+00:00",
+      "stars": 0
+    },
     {
       "id": 1488818486,
       "name": "oralvision-ai",
@@ -48,51 +93,6 @@
       "description": "FailureLens AI is an evidence-driven business failure intelligence platform combining financial analysis, AI agents, source-linked timelines and conversational research tools, maintained by Brajesh Kumar (brajesh31, braj",
       "language": "Python",
       "createdAt": "2026-12-05T11:41:27+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1484585433,
-      "name": "Portfolio-Evolution",
-      "url": "https://github.com/brajesh31-dev/Portfolio-Evolution",
-      "description": "Portfolio Evolution is the second-generation personal developer portfolio of Brajesh Kumar (brajesh31, brajesh31-dev), showcasing technical expertise, projects and professional growth.",
-      "language": "JavaScript",
-      "createdAt": "2026-12-05T11:02:48+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1484552471,
-      "name": "GitScope",
-      "url": "https://github.com/brajesh31-dev/GitScope",
-      "description": "Browser-based GitHub user finder and public profile explorer built with HTML, Tailwind CSS and vanilla JavaScript.",
-      "language": "JavaScript",
-      "createdAt": "2026-12-05T10:22:22+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1484011856,
-      "name": "VerityCore",
-      "url": "https://github.com/brajesh31-dev/VerityCore",
-      "description": "VerityCore is a Next.js demo for timed online exams with webcam-based proctoring, score reports, and an invigilator dashboard.",
-      "language": "TypeScript",
-      "createdAt": "2026-12-04T21:05:47+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1483995155,
-      "name": "Blogora",
-      "url": "https://github.com/brajesh31-dev/Blogora",
-      "description": "Blogora is a responsive fashion-agency layout study built with HTML, CSS, and SCSS, maintained by Brajesh Kumar.",
-      "language": "JavaScript",
-      "createdAt": "2026-12-04T20:45:55+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1483944082,
-      "name": "Flexora",
-      "url": "https://github.com/brajesh31-dev/Flexora",
-      "description": "Mobile-first responsive web design study in HTML, CSS and SCSS",
-      "language": "Python",
-      "createdAt": "2026-12-04T19:47:40+00:00",
       "stars": 0
     }
   ]
