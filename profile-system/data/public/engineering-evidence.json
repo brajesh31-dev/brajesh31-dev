@@ -78,6 +78,38 @@
   ],
   "releases": [
     {
+      "repository": "HeartAttack-Prediction-Lab",
+      "tag": "v1.0.0",
+      "name": "HeartAttack Prediction Lab — Initial Research Release",
+      "url": "https://github.com/brajesh31-dev/HeartAttack-Prediction-Lab/releases/tag/v1.0.0",
+      "publishedAt": "2026-12-11T11:50:09Z",
+      "prerelease": false
+    },
+    {
+      "repository": "AeroVerde-AI",
+      "tag": "v1.0.1",
+      "name": "AeroVerde AI v1.0.1",
+      "url": "https://github.com/brajesh31-dev/AeroVerde-AI/releases/tag/v1.0.1",
+      "publishedAt": "2026-12-10T14:00:53Z",
+      "prerelease": false
+    },
+    {
+      "repository": "AeroVerde-AI",
+      "tag": "v1.0.0",
+      "name": "AeroVerde AI v1.0.0",
+      "url": "https://github.com/brajesh31-dev/AeroVerde-AI/releases/tag/v1.0.0",
+      "publishedAt": "2026-12-10T13:55:41Z",
+      "prerelease": false
+    },
+    {
+      "repository": "CodeVerity-AI",
+      "tag": "v1.0.0",
+      "name": "CodeVerity AI v1.0.0",
+      "url": "https://github.com/brajesh31-dev/CodeVerity-AI/releases/tag/v1.0.0",
+      "publishedAt": "2026-12-10T12:44:18Z",
+      "prerelease": false
+    },
+    {
       "repository": "brajesh31-dev",
       "tag": "v1.0.0",
       "name": "Brajesh31 Developer Profile Ecosystem — v1.0.0",
@@ -153,33 +185,33 @@
   "workflows": [
     {
       "name": "Deploy Developer Universe",
-      "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48448768508",
+      "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48800851355",
       "conclusion": "success",
-      "updatedAt": "2026-12-10T01:29:59Z"
+      "updatedAt": "2026-12-11T14:18:16Z"
+    },
+    {
+      "name": "Engineering Journal — Medium Refresh",
+      "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48800813900",
+      "conclusion": "success",
+      "updatedAt": "2026-12-11T14:17:59Z"
+    },
+    {
+      "name": "Deploy Developer Universe",
+      "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48778343922",
+      "conclusion": "success",
+      "updatedAt": "2026-12-11T12:01:58Z"
     },
     {
       "name": "Space Shooter Contribution Game",
-      "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48448702994",
+      "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48778245124",
       "conclusion": "success",
-      "updatedAt": "2026-12-10T01:29:09Z"
+      "updatedAt": "2026-12-11T12:00:39Z"
     },
     {
       "name": "Deploy Developer Universe",
-      "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48446029349",
+      "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48776739233",
       "conclusion": "success",
-      "updatedAt": "2026-12-10T01:10:30Z"
-    },
-    {
-      "name": "GitHub Breakout Contribution Game",
-      "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48445991585",
-      "conclusion": "success",
-      "updatedAt": "2026-12-10T01:09:42Z"
-    },
-    {
-      "name": "Deploy Developer Universe",
-      "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48444812081",
-      "conclusion": "success",
-      "updatedAt": "2026-12-10T01:01:52Z"
+      "updatedAt": "2026-12-11T11:50:47Z"
     }
   ],
   "packages": [
@@ -199,26 +231,27 @@
       "stars": 0
     },
     {
+      "id": 1485082357,
       "name": "AirKey-Vision",
       "url": "https://github.com/brajesh31-dev/AirKey-Vision",
       "description": "AirKey Vision is a Python-based gesture-controlled virtual keyboard using OpenCV, MediaPipe and real-time hand tracking for touchless human-computer interaction, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).",
       "language": "Python",
-      "pushedAt": "2026-12-06T12:25:59+00:00",
+      "createdAt": "2026-12-05T20:22:07+00:00",
       "stars": 0
     }
   ],
   "releasesFreshness": {
     "source": "GitHub public releases",
     "status": "current",
-    "lastAttemptedAt": "2026-12-10T03:04:34+00:00",
-    "lastSuccessfulAt": "2026-12-10T03:04:34+00:00",
+    "lastAttemptedAt": "2026-12-11T15:09:08+00:00",
+    "lastSuccessfulAt": "2026-12-11T15:09:08+00:00",
     "errorCategory": null
   },
   "workflowsFreshness": {
     "source": "GitHub public workflow results",
     "status": "current",
-    "lastAttemptedAt": "2026-12-10T03:04:34+00:00",
-    "lastSuccessfulAt": "2026-12-10T03:04:34+00:00",
+    "lastAttemptedAt": "2026-12-11T15:09:08+00:00",
+    "lastSuccessfulAt": "2026-12-11T15:09:08+00:00",
     "errorCategory": null
   }
 }
