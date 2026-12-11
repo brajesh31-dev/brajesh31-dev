@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [Portfolio-Genesis](<https://github.com/brajesh31-dev/Portfolio-Genesis>) · BrajeshFolio developer portfolio and selected projects by Brajesh Kumar
-- [taskforge-ai](<https://github.com/brajesh31-dev/taskforge-ai>) · Reproducible AI coding-task generation, Docker and Harbor evaluation, and mutation testing.
-- [AirKey-Vision](<https://github.com/brajesh31-dev/AirKey-Vision>) · AirKey Vision is a Python-based gesture-controlled virtual keyboard using OpenCV, MediaPipe and real-time hand tracking for touchless human-computer interaction, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).
+- [GestureCanvas](<https://github.com/brajesh31-dev/GestureCanvas>) · Camera-free browser drawing studio with pointer, touch, keyboard, simulated pinch, undo/redo, and transparent PNG export.
+- [HeartAttack-Prediction-Lab](<https://github.com/brajesh31-dev/HeartAttack-Prediction-Lab>) · Heart attack risk classification research using Python, Jupyter Notebook, comparative machine learning, cross-validation, biomarker ablation and explainable ML. Maintained by Brajesh Kumar.
+- [Flexora](<https://github.com/brajesh31-dev/Flexora>) · Mobile-first responsive web design study in HTML, CSS and SCSS
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
