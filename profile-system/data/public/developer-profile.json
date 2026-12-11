@@ -20,27 +20,27 @@
   ],
   "recentRepositories": [
     {
-      "name": "Portfolio-Genesis",
-      "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
-      "description": "BrajeshFolio developer portfolio and selected projects by Brajesh Kumar",
-      "language": "HTML",
-      "pushedAt": "2026-12-09T17:14:26+00:00",
+      "name": "GestureCanvas",
+      "url": "https://github.com/brajesh31-dev/GestureCanvas",
+      "description": "Camera-free browser drawing studio with pointer, touch, keyboard, simulated pinch, undo/redo, and transparent PNG export.",
+      "language": "Python",
+      "pushedAt": "2026-12-11T14:23:17+00:00",
       "stars": 0
     },
     {
-      "name": "taskforge-ai",
-      "url": "https://github.com/brajesh31-dev/taskforge-ai",
-      "description": "Reproducible AI coding-task generation, Docker and Harbor evaluation, and mutation testing.",
-      "language": "Python",
-      "pushedAt": "2026-12-08T17:33:19+00:00",
+      "name": "HeartAttack-Prediction-Lab",
+      "url": "https://github.com/brajesh31-dev/HeartAttack-Prediction-Lab",
+      "description": "Heart attack risk classification research using Python, Jupyter Notebook, comparative machine learning, cross-validation, biomarker ablation and explainable ML. Maintained by Brajesh Kumar.",
+      "language": "Jupyter Notebook",
+      "pushedAt": "2026-12-11T11:50:09+00:00",
       "stars": 0
     },
     {
-      "name": "AirKey-Vision",
-      "url": "https://github.com/brajesh31-dev/AirKey-Vision",
-      "description": "AirKey Vision is a Python-based gesture-controlled virtual keyboard using OpenCV, MediaPipe and real-time hand tracking for touchless human-computer interaction, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).",
+      "name": "Flexora",
+      "url": "https://github.com/brajesh31-dev/Flexora",
+      "description": "Mobile-first responsive web design study in HTML, CSS and SCSS",
       "language": "Python",
-      "pushedAt": "2026-12-06T12:25:59+00:00",
+      "pushedAt": "2026-12-11T11:08:54+00:00",
       "stars": 0
     }
   ],
@@ -94,19 +94,23 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/196661072?v=4",
   "languages": [
     {
+      "name": "Python",
+      "repositories": 8
+    },
+    {
       "name": "JavaScript",
       "repositories": 6
     },
     {
-      "name": "Python",
-      "repositories": 5
-    },
-    {
       "name": "TypeScript",
-      "repositories": 2
+      "repositories": 3
     },
     {
       "name": "HTML",
+      "repositories": 1
+    },
+    {
+      "name": "Jupyter Notebook",
       "repositories": 1
     },
     {
@@ -119,22 +123,22 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-10T03:04:31+00:00",
-      "lastSuccessfulAt": "2026-12-10T03:04:31+00:00",
+      "lastAttemptedAt": "2026-12-11T15:09:06+00:00",
+      "lastSuccessfulAt": "2026-12-11T15:09:06+00:00",
       "errorCategory": null
     },
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-10T03:04:31+00:00",
-      "lastSuccessfulAt": "2026-12-10T03:04:31+00:00",
+      "lastAttemptedAt": "2026-12-11T15:09:06+00:00",
+      "lastSuccessfulAt": "2026-12-11T15:09:06+00:00",
       "errorCategory": null
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "current",
-      "lastAttemptedAt": "2026-12-10T03:04:31+00:00",
-      "lastSuccessfulAt": "2026-12-10T03:04:31+00:00",
+      "lastAttemptedAt": "2026-12-11T15:09:06+00:00",
+      "lastSuccessfulAt": "2026-12-11T15:09:06+00:00",
       "errorCategory": null
     },
     "wakatime": {
@@ -161,15 +165,15 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-10T03:04:31+00:00",
-      "lastSuccessfulAt": "2026-12-10T03:04:31+00:00",
+      "lastAttemptedAt": "2026-12-11T15:09:06+00:00",
+      "lastSuccessfulAt": "2026-12-11T15:09:06+00:00",
       "errorCategory": null
     },
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-10T03:04:31+00:00",
-      "lastSuccessfulAt": "2026-12-10T03:04:31+00:00",
+      "lastAttemptedAt": "2026-12-11T15:09:06+00:00",
+      "lastSuccessfulAt": "2026-12-11T15:09:06+00:00",
       "errorCategory": null
     },
     "achievements": {
