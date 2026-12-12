@@ -1,21 +1,30 @@
 {
-  "generatedAt": "2026-12-11T21:56:09.509Z",
+  "generatedAt": "2026-12-12T20:42:25.367Z",
   "source": "GitHub REST API public profile and repositories",
   "profile": {
     "login": "brajesh31-dev",
-    "publicRepos": 29,
+    "publicRepos": 31,
     "followers": 5,
-    "following": 42
+    "following": 50
   },
   "repositories": [
     {
-      "name": "Cognivora-AI",
-      "url": "https://github.com/brajesh31-dev/Cognivora-AI",
-      "description": "Cognivora AI is a conversational workspace by Brajesh Kumar, built with React and Vite. Its public demo uses local replies and needs no API key.",
+      "name": "HoloPull-UI",
+      "url": "https://github.com/brajesh31-dev/HoloPull-UI",
+      "description": "HoloPull UI by Brajesh Kumar — eight interactive Web Components, 50 stickers and 78 sound effects",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-12T18:51:54Z"
+    },
+    {
+      "name": "CelRift-UI",
+      "url": "https://github.com/brajesh31-dev/CelRift-UI",
+      "description": null,
       "stars": 0,
       "forks": 0,
       "language": "JavaScript",
-      "updatedAt": "2026-12-11T19:39:57Z"
+      "updatedAt": "2026-12-12T17:31:58Z"
     },
     {
       "name": "Multilingual-AI-Voice-Agent-and-CRM-Platform",
@@ -24,7 +33,16 @@
       "stars": 0,
       "forks": 0,
       "language": "JavaScript",
-      "updatedAt": "2026-12-11T19:39:47Z"
+      "updatedAt": "2026-12-12T02:05:08Z"
+    },
+    {
+      "name": "Cognivora-AI",
+      "url": "https://github.com/brajesh31-dev/Cognivora-AI",
+      "description": "Cognivora AI is a conversational workspace by Brajesh Kumar, built with React and Vite. Its public demo uses local replies and needs no API key.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-12T00:05:58Z"
     },
     {
       "name": "Fashion-MNIST-CNN-Classification-and-Feature-Extraction",
@@ -271,15 +289,15 @@
     }
   ],
   "languages": {
-    "JavaScript": 763838,
-    "Python": 4418447,
-    "HTML": 493774,
-    "CSS": 159503,
+    "HTML": 1257456,
+    "JavaScript": 11779046,
+    "Python": 4601061,
+    "TypeScript": 2165926,
+    "Shell": 21870,
+    "CSS": 169617,
     "Jupyter Notebook": 51264,
     "MATLAB": 12312,
-    "TypeScript": 2112682,
     "Dockerfile": 12871,
-    "Shell": 19990,
     "HCL": 10983,
     "PowerShell": 29926,
     "SCSS": 7828,
