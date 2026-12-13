@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T20:42:25.367Z",
+  "generatedAt": "2026-12-13T19:54:07.837Z",
   "source": "GitHub REST API public profile and repositories",
   "profile": {
     "login": "brajesh31-dev",
@@ -9,22 +9,22 @@
   },
   "repositories": [
     {
-      "name": "HoloPull-UI",
-      "url": "https://github.com/brajesh31-dev/HoloPull-UI",
-      "description": "HoloPull UI by Brajesh Kumar — eight interactive Web Components, 50 stickers and 78 sound effects",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "updatedAt": "2026-12-12T18:51:54Z"
-    },
-    {
       "name": "CelRift-UI",
       "url": "https://github.com/brajesh31-dev/CelRift-UI",
-      "description": null,
+      "description": "CelRift-UI development preview: 60 anime-inspired Web Components, 61 interactive demos, and the CelRiftFX motion engine.",
       "stars": 0,
       "forks": 0,
       "language": "JavaScript",
-      "updatedAt": "2026-12-12T17:31:58Z"
+      "updatedAt": "2026-12-13T06:38:06Z"
+    },
+    {
+      "name": "HoloPull-UI",
+      "url": "https://github.com/brajesh31-dev/HoloPull-UI",
+      "description": "HoloPull UI development preview: eight browser-native Web Components, six cel-shaded WebGL2 scenes, and two CSS controls.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-12T22:14:16Z"
     },
     {
       "name": "Multilingual-AI-Voice-Agent-and-CRM-Platform",
@@ -289,11 +289,11 @@
     }
   ],
   "languages": {
-    "HTML": 1257456,
-    "JavaScript": 11779046,
-    "Python": 4601061,
-    "TypeScript": 2165926,
-    "Shell": 21870,
+    "JavaScript": 11815552,
+    "HTML": 1271867,
+    "Python": 4668435,
+    "TypeScript": 2166271,
+    "Shell": 22729,
     "CSS": 169617,
     "Jupyter Notebook": 51264,
     "MATLAB": 12312,
