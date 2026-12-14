@@ -241,11 +241,16 @@ def docs(d,descriptions):
         lines.extend((f'<a id="{key}"></a>',f"## {title}","",descriptions[key],""))
     lines.extend(("## Latest projects","","Ordered by UTC creation timestamp descending, stable repository ID tie-break. Last push does not change selection. All selected language columns are retained; large inventories split into panels.",""))
     for repo in d["repositories"][:d["matrixLimit"]]:
-        lines.append(f'- [{repo["name"]}]({repo["url"]}) — created {repo["created"]}, pushed {repo["pushed"]}; '+", ".join(f'{k}: {n:,} bytes' for k,n in ranked(Counter(repo["bytes"]))))
+        sizes=", ".join(f'{k}: {n:,} bytes' for k,n in ranked(Counter(repo["bytes"])))
+        lines.append(f'- [{repo["name"]}]({repo["url"]}) — created {repo["created"]}, pushed {repo["pushed"]}'+(f"; {sizes}" if sizes else ""))
     lines.extend(("","## Technology coverage","", "Groups overlap. Unmapped languages are shown in Other; no skill scores. Cohorts group current language presence by creation date, not historical adoption.",""))
-    for g in d["coverage"]:lines.append(f'- {g["group"]}: {g["repositories"]} repositories; '+", ".join(g["languages"]))
+    for g in d["coverage"]:
+        languages=", ".join(g["languages"])
+        lines.append(f'- {g["group"]}: {g["repositories"]} repositories'+(f"; {languages}" if languages else ""))
     lines.extend(("","## Complete inventory",""))
-    for repo in d["repositories"]:lines.append(f'- [{repo["name"]}]({repo["url"]}) — {repo["lang"]}; '+", ".join(f'{k}: {n:,} bytes' for k,n in ranked(Counter(repo["bytes"]))))
+    for repo in d["repositories"]:
+        sizes=", ".join(f'{k}: {n:,} bytes' for k,n in ranked(Counter(repo["bytes"])))
+        lines.append(f'- [{repo["name"]}]({repo["url"]}) — {repo["lang"]}'+(f"; {sizes}" if sizes else ""))
     lines.extend(("","The existing profile workflow refreshes this dataset every six hours. The images animate independently and respect reduced motion. Known reference colors are maintained; other colors use the existing attributed Linguist data or a deterministic fallback.",""))
     return "\n".join(lines).encode()
 def generate(live=False):
