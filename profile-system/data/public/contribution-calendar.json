@@ -3,10 +3,10 @@
   "developer": "Brajesh Kumar",
   "github": "brajesh31-dev",
   "scope": "Trailing 365 UTC dates for totals; latest 364 dates for 52 seven-day bins",
-  "total": 8450,
-  "from": "2025-12-12",
-  "to": "2026-12-11",
-  "activeDays": 17,
+  "total": 12713,
+  "from": "2025-12-15",
+  "to": "2026-12-14",
+  "activeDays": 20,
   "calendarWeeks": [
     {
       "from": "2025-12-15",
@@ -262,10 +262,15 @@
       "from": "2026-11-30",
       "to": "2026-12-06",
       "count": 1766
+    },
+    {
+      "from": "2026-12-07",
+      "to": "2026-12-13",
+      "count": 8636
     }
   ],
-  "weeklyFrom": "2025-12-13",
-  "weeklyTo": "2026-12-11",
+  "weeklyFrom": "2025-12-16",
+  "weeklyTo": "2026-12-14",
   "weekly": [
     0,
     0,
@@ -316,8 +321,8 @@
     0,
     0,
     0,
-    8,
-    170,
-    8272
+    15,
+    2085,
+    10613
   ]
 }
