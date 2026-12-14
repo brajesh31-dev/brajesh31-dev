@@ -1,13 +1,265 @@
 {
-  "generatedAt": "2026-12-13T19:54:07.837Z",
+  "generatedAt": "2026-12-14T16:58:21.242Z",
   "source": "GitHub REST API public profile and repositories",
   "profile": {
     "login": "brajesh31-dev",
-    "publicRepos": 31,
-    "followers": 5,
-    "following": 50
+    "publicRepos": 58,
+    "followers": 3,
+    "following": 47
   },
   "repositories": [
+    {
+      "name": "moss-circuit-ui",
+      "url": "https://github.com/brajesh31-dev/moss-circuit-ui",
+      "description": "An original botanical workbench with eight browser-native controls, from dew, moss and mycelium to slow material motion.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T15:43:06Z"
+    },
+    {
+      "name": "ink-meridian-ui",
+      "url": "https://github.com/brajesh31-dev/ink-meridian-ui",
+      "description": "Eight tactile, browser-native mapmaking controls with original paper and brass artwork and standalone packages.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T15:39:34Z"
+    },
+    {
+      "name": "halftone-relay-ui",
+      "url": "https://github.com/brajesh31-dev/halftone-relay-ui",
+      "description": "Screenprint-inspired motion and six browser-native controls.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T15:39:14Z"
+    },
+    {
+      "name": "enamel-orbit-ui",
+      "url": "https://github.com/brajesh31-dev/enamel-orbit-ui",
+      "description": "Eight original enamel and cloisonne-inspired browser instruments with staged material motion and independent packages.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T15:10:07Z"
+    },
+    {
+      "name": "swatch-wave-ui",
+      "url": "https://github.com/brajesh31-dev/swatch-wave-ui",
+      "description": "A 3D paper-swatch palette studio with eight native Web Components for color exploration, contrast checks, and CSS gradients.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T15:09:27Z"
+    },
+    {
+      "name": "sable-observatory-ui",
+      "url": "https://github.com/brajesh31-dev/sable-observatory-ui",
+      "description": "Eight original optical astronomy controls with a fictional star atlas, real instrument motion, and standalone packages.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T14:16:51Z"
+    },
+    {
+      "name": "frost-signal-ui",
+      "url": "https://github.com/brajesh31-dev/frost-signal-ui",
+      "description": "Eight original winter-shelter instruments and practical browser controls with staged motion and standalone packages.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T14:16:39Z"
+    },
+    {
+      "name": "bamboo-weave-ui",
+      "url": "https://github.com/brajesh31-dev/bamboo-weave-ui",
+      "description": "Original bamboo-weaving and lacquer controls with eight distinct staged-motion Web Components and standalone packages.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T14:16:38Z"
+    },
+    {
+      "name": "lantern-current-ui",
+      "url": "https://github.com/brajesh31-dev/lantern-current-ui",
+      "description": "Eight original river and lantern instruments built with layered vector art, staged motion and standalone Web Components.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T13:58:32Z"
+    },
+    {
+      "name": "porcelain-traverse-ui",
+      "url": "https://github.com/brajesh31-dev/porcelain-traverse-ui",
+      "description": "Eight original kiln, glaze, and porcelain handcraft controls with layered motion and standalone Web Component packages.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T13:52:47Z"
+    },
+    {
+      "name": "chromaforge-transit-ui",
+      "url": "https://github.com/brajesh31-dev/chromaforge-transit-ui",
+      "description": "Eight cel-animated transit controls with original vector artwork, responsive motion, and standalone Web Component packages.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T13:39:35Z"
+    },
+    {
+      "name": "relay-canopy-ui",
+      "url": "https://github.com/brajesh31-dev/relay-canopy-ui",
+      "description": "Eight browser-native forest weather instruments with layered artwork, staged movement, and standalone packages.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T13:35:59Z"
+    },
+    {
+      "name": "sealcurrent-ui",
+      "url": "https://github.com/brajesh31-dev/sealcurrent-ui",
+      "description": "Eight tactile browser controls inspired by carved seals, ink, and woven silk, with original artwork and staged motion.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T13:35:49Z"
+    },
+    {
+      "name": "foldwater-ui",
+      "url": "https://github.com/brajesh31-dev/foldwater-ui",
+      "description": "Eight tactile web components inspired by folded lacquer, paper, and water reflections.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T12:34:27Z"
+    },
+    {
+      "name": "lumen-weir-ui",
+      "url": "https://github.com/brajesh31-dev/lumen-weir-ui",
+      "description": "Eight web components with glass, flowing light, and waterworks-inspired motion.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T12:34:21Z"
+    },
+    {
+      "name": "swatch-relief-ui",
+      "url": "https://github.com/brajesh31-dev/swatch-relief-ui",
+      "description": "An original spatial palette studio with interactive pigments, lighting and CSS export.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T06:21:30Z"
+    },
+    {
+      "name": "chroma-crucible-ui",
+      "url": "https://github.com/brajesh31-dev/chroma-crucible-ui",
+      "description": "Stained-glass and molten-enamel motion in six native Web Components.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T05:55:00Z"
+    },
+    {
+      "name": "orbit-loom-ui",
+      "url": "https://github.com/brajesh31-dev/orbit-loom-ui",
+      "description": "Constellation and tether interactions for the open web.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T05:54:58Z"
+    },
+    {
+      "name": "rivet-aspect-ui",
+      "url": "https://github.com/brajesh31-dev/rivet-aspect-ui",
+      "description": "Six tactile industrial restraint controls with original cargo-bench mechanisms.",
+      "stars": 0,
+      "forks": 0,
+      "language": null,
+      "updatedAt": "2026-12-14T05:22:29Z"
+    },
+    {
+      "name": "ion-canticle-ui",
+      "url": "https://github.com/brajesh31-dev/ion-canticle-ui",
+      "description": "Six browser-native energy controls with original vector motion, native inputs, and reduced-motion support.",
+      "stars": 0,
+      "forks": 0,
+      "language": null,
+      "updatedAt": "2026-12-14T05:22:17Z"
+    },
+    {
+      "name": "kiln-atlas-ui",
+      "url": "https://github.com/brajesh31-dev/kiln-atlas-ui",
+      "description": "Six ceramic-studio Web Components with tactile, material-driven motion.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T05:17:26Z"
+    },
+    {
+      "name": "tideglass-ui",
+      "url": "https://github.com/brajesh31-dev/tideglass-ui",
+      "description": "Animation-led bathymetric Web Components for responsive interfaces.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T04:55:54Z"
+    },
+    {
+      "name": "papersignal-ui",
+      "url": "https://github.com/brajesh31-dev/papersignal-ui",
+      "description": "Six animated Web Components inspired by paper, ink, and the printing press.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T04:55:41Z"
+    },
+    {
+      "name": "Iridesce-UI",
+      "url": "https://github.com/brajesh31-dev/Iridesce-UI",
+      "description": "Eight browser-native soap-film controls by Brajesh Kumar, rendered with WebGL2 fluid simulation and synthesized Web Audio.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T01:34:40Z"
+    },
+    {
+      "name": "PopForge-3D",
+      "url": "https://github.com/brajesh31-dev/PopForge-3D",
+      "description": "A tactile first-person bubble-popping playground by Brajesh Kumar, built with TypeScript, Three.js, and Rapier. Play in your browser on desktop or touch.",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "updatedAt": "2026-12-14T01:29:55Z"
+    },
+    {
+      "name": "HoloPull-UI",
+      "url": "https://github.com/brajesh31-dev/HoloPull-UI",
+      "description": "Fourteen mechanical Web Components by Brajesh Kumar, combining six interactive WebGL scenes with eight CSS controls for browser interfaces.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-14T01:29:09Z"
+    },
+    {
+      "name": "pulpkit-ui",
+      "url": "https://github.com/brajesh31-dev/pulpkit-ui",
+      "description": "Four fruit-inspired Web Components by Brajesh Kumar, with tactile gestures, WebGL juice effects, and synthesized audio. No runtime framework required.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T01:27:32Z"
+    },
+    {
+      "name": "vapordeck-ui",
+      "url": "https://github.com/brajesh31-dev/vapordeck-ui",
+      "description": "Seven vaporwave Web Components by Brajesh Kumar, inspired by 1990s desktops and powered by Canvas, WebGL, spring physics, and Web Audio.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T01:19:27Z"
+    },
     {
       "name": "CelRift-UI",
       "url": "https://github.com/brajesh31-dev/CelRift-UI",
@@ -16,15 +268,6 @@
       "forks": 0,
       "language": "JavaScript",
       "updatedAt": "2026-12-13T06:38:06Z"
-    },
-    {
-      "name": "HoloPull-UI",
-      "url": "https://github.com/brajesh31-dev/HoloPull-UI",
-      "description": "HoloPull UI development preview: eight browser-native Web Components, six cel-shaded WebGL2 scenes, and two CSS controls.",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "updatedAt": "2026-12-12T22:14:16Z"
     },
     {
       "name": "Multilingual-AI-Voice-Agent-and-CRM-Platform",
@@ -289,12 +532,12 @@
     }
   ],
   "languages": {
-    "JavaScript": 11815552,
-    "HTML": 1271867,
-    "Python": 4668435,
-    "TypeScript": 2166271,
-    "Shell": 22729,
-    "CSS": 169617,
+    "JavaScript": 19277512,
+    "HTML": 1753390,
+    "CSS": 255224,
+    "Python": 4860174,
+    "Shell": 29925,
+    "TypeScript": 2610356,
     "Jupyter Notebook": 51264,
     "MATLAB": 12312,
     "Dockerfile": 12871,
