@@ -2,97 +2,97 @@
   "schemaVersion": 1,
   "developer": "Brajesh Kumar",
   "github": "brajesh31-dev",
-  "lastSuccessfulAt": "2026-12-11T15:09:06+00:00",
+  "lastSuccessfulAt": "2026-12-14T16:59:11+00:00",
   "selection": "Public owned non-forks, newest created first",
   "repositories": [
     {
-      "id": 1492596110,
-      "name": "GestureCanvas",
-      "url": "https://github.com/brajesh31-dev/GestureCanvas",
-      "description": "Camera-free browser drawing studio with pointer, touch, keyboard, simulated pinch, undo/redo, and transparent PNG export.",
-      "language": "Python",
-      "createdAt": "2026-12-11T11:50:28+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1492544751,
-      "name": "HeartAttack-Prediction-Lab",
-      "url": "https://github.com/brajesh31-dev/HeartAttack-Prediction-Lab",
-      "description": "Heart attack risk classification research using Python, Jupyter Notebook, comparative machine learning, cross-validation, biomarker ablation and explainable ML. Maintained by Brajesh Kumar.",
-      "language": "Jupyter Notebook",
-      "createdAt": "2026-12-11T10:58:18+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1491296358,
-      "name": "AeroVerde-AI",
-      "url": "https://github.com/brajesh31-dev/AeroVerde-AI",
-      "description": "Bilingual air-quality dashboard and sustainable living planner by Brajesh Kumar. Explore Open-Meteo forecasts, indicative NAQI, and personalized routines with optional Gemini guidance.",
-      "language": "TypeScript",
-      "createdAt": "2026-12-10T12:48:23+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1491213351,
-      "name": "CodeVerity-AI",
-      "url": "https://github.com/brajesh31-dev/CodeVerity-AI",
-      "description": "CodeVerity AI — AI-powered pull request review, static code analysis, similarity detection and intelligent mentor triage. Maintained by Brajesh Kumar.",
-      "language": "Python",
-      "createdAt": "2026-12-10T11:31:32+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1491160005,
-      "name": "SignalForge-AI",
-      "url": "https://github.com/brajesh31-dev/SignalForge-AI",
-      "description": "SignalForge AI — An asynchronous AI ecosystem intelligence engine with intelligent data ingestion, entity resolution, LLM orchestration and structured exports. Built by Brajesh Kumar.",
-      "language": "Python",
-      "createdAt": "2026-12-10T10:41:35+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1488818486,
-      "name": "oralvision-ai",
-      "url": "https://github.com/brajesh31-dev/oralvision-ai",
-      "description": "",
-      "language": "Python",
-      "createdAt": "2026-12-08T17:41:23+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1488800024,
-      "name": "taskforge-ai",
-      "url": "https://github.com/brajesh31-dev/taskforge-ai",
-      "description": "Reproducible AI coding-task generation, Docker and Harbor evaluation, and mutation testing.",
-      "language": "Python",
-      "createdAt": "2026-12-08T17:25:13+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1485082357,
-      "name": "AirKey-Vision",
-      "url": "https://github.com/brajesh31-dev/AirKey-Vision",
-      "description": "AirKey Vision is a Python-based gesture-controlled virtual keyboard using OpenCV, MediaPipe and real-time hand tracking for touchless human-computer interaction, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).",
-      "language": "Python",
-      "createdAt": "2026-12-05T20:22:07+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1484781631,
-      "name": "ChatterSphere",
-      "url": "https://github.com/brajesh31-dev/ChatterSphere",
-      "description": "ChatterSphere is a full-stack real-time communication application built with React, JavaScript, Express, Socket.IO and PeerJS, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).",
+      "id": 1496539231,
+      "name": "moss-circuit-ui",
+      "url": "https://github.com/brajesh31-dev/moss-circuit-ui",
+      "description": "An original botanical workbench with eight browser-native controls, from dew, moss and mycelium to slow material motion.",
       "language": "JavaScript",
-      "createdAt": "2026-12-05T14:46:52+00:00",
+      "createdAt": "2026-12-14T15:37:57+00:00",
       "stars": 0
     },
     {
-      "id": 1484616590,
-      "name": "FailureLens-AI",
-      "url": "https://github.com/brajesh31-dev/FailureLens-AI",
-      "description": "FailureLens AI is an evidence-driven business failure intelligence platform combining financial analysis, AI agents, source-linked timelines and conversational research tools, maintained by Brajesh Kumar (brajesh31, braj",
-      "language": "Python",
-      "createdAt": "2026-12-05T11:41:27+00:00",
+      "id": 1496436269,
+      "name": "enamel-orbit-ui",
+      "url": "https://github.com/brajesh31-dev/enamel-orbit-ui",
+      "description": "Eight original enamel and cloisonne-inspired browser instruments with staged material motion and independent packages.",
+      "language": "JavaScript",
+      "createdAt": "2026-12-14T14:19:26+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1496422290,
+      "name": "sable-observatory-ui",
+      "url": "https://github.com/brajesh31-dev/sable-observatory-ui",
+      "description": "Eight original optical astronomy controls with a fictional star atlas, real instrument motion, and standalone packages.",
+      "language": "JavaScript",
+      "createdAt": "2026-12-14T14:08:23+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1496422005,
+      "name": "frost-signal-ui",
+      "url": "https://github.com/brajesh31-dev/frost-signal-ui",
+      "description": "Eight original winter-shelter instruments and practical browser controls with staged motion and standalone packages.",
+      "language": "JavaScript",
+      "createdAt": "2026-12-14T14:08:10+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1496421739,
+      "name": "bamboo-weave-ui",
+      "url": "https://github.com/brajesh31-dev/bamboo-weave-ui",
+      "description": "Original bamboo-weaving and lacquer controls with eight distinct staged-motion Web Components and standalone packages.",
+      "language": "JavaScript",
+      "createdAt": "2026-12-14T14:07:59+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1496402383,
+      "name": "lantern-current-ui",
+      "url": "https://github.com/brajesh31-dev/lantern-current-ui",
+      "description": "Eight original river and lantern instruments built with layered vector art, staged motion and standalone Web Components.",
+      "language": "JavaScript",
+      "createdAt": "2026-12-14T13:52:59+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1496402174,
+      "name": "ink-meridian-ui",
+      "url": "https://github.com/brajesh31-dev/ink-meridian-ui",
+      "description": "Eight tactile, browser-native mapmaking controls with original paper and brass artwork and standalone packages.",
+      "language": "JavaScript",
+      "createdAt": "2026-12-14T13:52:49+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1496397950,
+      "name": "porcelain-traverse-ui",
+      "url": "https://github.com/brajesh31-dev/porcelain-traverse-ui",
+      "description": "Eight original kiln, glaze, and porcelain handcraft controls with layered motion and standalone Web Component packages.",
+      "language": "JavaScript",
+      "createdAt": "2026-12-14T13:49:45+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1496380996,
+      "name": "chromaforge-transit-ui",
+      "url": "https://github.com/brajesh31-dev/chromaforge-transit-ui",
+      "description": "Eight cel-animated transit controls with original vector artwork, responsive motion, and standalone Web Component packages.",
+      "language": "JavaScript",
+      "createdAt": "2026-12-14T13:36:26+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1496373187,
+      "name": "relay-canopy-ui",
+      "url": "https://github.com/brajesh31-dev/relay-canopy-ui",
+      "description": "Eight browser-native forest weather instruments with layered artwork, staged movement, and standalone packages.",
+      "language": "JavaScript",
+      "createdAt": "2026-12-14T13:30:06+00:00",
       "stars": 0
     }
   ]
