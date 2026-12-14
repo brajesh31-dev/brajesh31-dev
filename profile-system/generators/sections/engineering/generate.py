@@ -115,7 +115,7 @@ def public_documents(identity,cfg,evidence):
     directory=SYSTEM/"documentation/engineering"
 
     def write(name,lines):
-        write_asset(directory/f"{name}.md",("\n".join(lines)+"\n").encode())
+        write_asset(directory/f"{name}.md",("\n".join(lines).rstrip()+"\n").encode())
 
     def safe(value):
         return escape(str(value)).replace("[","&#91;").replace("]","&#93;")
