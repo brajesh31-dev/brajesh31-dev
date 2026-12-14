@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [GestureCanvas](<https://github.com/brajesh31-dev/GestureCanvas>) · Camera-free browser drawing studio with pointer, touch, keyboard, simulated pinch, undo/redo, and transparent PNG export.
-- [HeartAttack-Prediction-Lab](<https://github.com/brajesh31-dev/HeartAttack-Prediction-Lab>) · Heart attack risk classification research using Python, Jupyter Notebook, comparative machine learning, cross-validation, biomarker ablation and explainable ML. Maintained by Brajesh Kumar.
-- [Flexora](<https://github.com/brajesh31-dev/Flexora>) · Mobile-first responsive web design study in HTML, CSS and SCSS
+- [chroma-crucible-ui](<https://github.com/brajesh31-dev/chroma-crucible-ui>) · Stained-glass and molten-enamel motion in six native Web Components.
+- [tideglass-ui](<https://github.com/brajesh31-dev/tideglass-ui>) · Animation-led bathymetric Web Components for responsive interfaces.
+- [kiln-atlas-ui](<https://github.com/brajesh31-dev/kiln-atlas-ui>) · Six ceramic-studio Web Components with tactile, material-driven motion.
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
