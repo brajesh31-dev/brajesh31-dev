@@ -3,7 +3,7 @@
   "developer": "Brajesh Kumar",
   "github": "brajesh31-dev",
   "scope": "Trailing 365 UTC dates for totals; latest 364 dates for 52 seven-day bins",
-  "total": 12713,
+  "total": 12851,
   "from": "2025-12-15",
   "to": "2026-12-14",
   "activeDays": 20,
@@ -323,6 +323,6 @@
     0,
     15,
     2085,
-    10613
+    10751
   ]
 }
