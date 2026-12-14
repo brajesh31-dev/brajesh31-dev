@@ -2,25 +2,25 @@
 
 10 eligible repositories. Newest creation date first. Private, archived, disabled, forked and configured exclusions are omitted.
 
-Last successful GitHub refresh 2026-12-11T15:09:06+00:00.
+Last successful GitHub refresh 2026-12-14T16:59:11+00:00.
 
-1. [GestureCanvas](https://github.com/brajesh31-dev/GestureCanvas) · 2026-12-11 · Python · 0 stars
-   Camera-free browser drawing studio with pointer, touch, keyboard, simulated pinch, undo/redo, and transparent PNG export.
-2. [HeartAttack-Prediction-Lab](https://github.com/brajesh31-dev/HeartAttack-Prediction-Lab) · 2026-12-11 · Jupyter Notebook · 0 stars
-   Heart attack risk classification research using Python, Jupyter Notebook, comparative machine learning, cross-validation, biomarker ablation and explainable ML. Maintained by Brajesh Kumar.
-3. [AeroVerde-AI](https://github.com/brajesh31-dev/AeroVerde-AI) · 2026-12-10 · TypeScript · 0 stars
-   Bilingual air-quality dashboard and sustainable living planner by Brajesh Kumar. Explore Open-Meteo forecasts, indicative NAQI, and personalized routines with optional Gemini guidance.
-4. [CodeVerity-AI](https://github.com/brajesh31-dev/CodeVerity-AI) · 2026-12-10 · Python · 0 stars
-   CodeVerity AI — AI-powered pull request review, static code analysis, similarity detection and intelligent mentor triage. Maintained by Brajesh Kumar.
-5. [SignalForge-AI](https://github.com/brajesh31-dev/SignalForge-AI) · 2026-12-10 · Python · 0 stars
-   SignalForge AI — An asynchronous AI ecosystem intelligence engine with intelligent data ingestion, entity resolution, LLM orchestration and structured exports. Built by Brajesh Kumar.
-6. [oralvision-ai](https://github.com/brajesh31-dev/oralvision-ai) · 2026-12-08 · Python · 0 stars
-   No repository description supplied.
-7. [taskforge-ai](https://github.com/brajesh31-dev/taskforge-ai) · 2026-12-08 · Python · 0 stars
-   Reproducible AI coding-task generation, Docker and Harbor evaluation, and mutation testing.
-8. [AirKey-Vision](https://github.com/brajesh31-dev/AirKey-Vision) · 2026-12-05 · Python · 0 stars
-   AirKey Vision is a Python-based gesture-controlled virtual keyboard using OpenCV, MediaPipe and real-time hand tracking for touchless human-computer interaction, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).
-9. [ChatterSphere](https://github.com/brajesh31-dev/ChatterSphere) · 2026-12-05 · JavaScript · 0 stars
-   ChatterSphere is a full-stack real-time communication application built with React, JavaScript, Express, Socket.IO and PeerJS, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).
-10. [FailureLens-AI](https://github.com/brajesh31-dev/FailureLens-AI) · 2026-12-05 · Python · 0 stars
-   FailureLens AI is an evidence-driven business failure intelligence platform combining financial analysis, AI agents, source-linked timelines and conversational research tools, maintained by Brajesh Kumar (brajesh31, braj
+1. [moss-circuit-ui](https://github.com/brajesh31-dev/moss-circuit-ui) · 2026-12-14 · JavaScript · 0 stars
+   An original botanical workbench with eight browser-native controls, from dew, moss and mycelium to slow material motion.
+2. [enamel-orbit-ui](https://github.com/brajesh31-dev/enamel-orbit-ui) · 2026-12-14 · JavaScript · 0 stars
+   Eight original enamel and cloisonne-inspired browser instruments with staged material motion and independent packages.
+3. [sable-observatory-ui](https://github.com/brajesh31-dev/sable-observatory-ui) · 2026-12-14 · JavaScript · 0 stars
+   Eight original optical astronomy controls with a fictional star atlas, real instrument motion, and standalone packages.
+4. [frost-signal-ui](https://github.com/brajesh31-dev/frost-signal-ui) · 2026-12-14 · JavaScript · 0 stars
+   Eight original winter-shelter instruments and practical browser controls with staged motion and standalone packages.
+5. [bamboo-weave-ui](https://github.com/brajesh31-dev/bamboo-weave-ui) · 2026-12-14 · JavaScript · 0 stars
+   Original bamboo-weaving and lacquer controls with eight distinct staged-motion Web Components and standalone packages.
+6. [lantern-current-ui](https://github.com/brajesh31-dev/lantern-current-ui) · 2026-12-14 · JavaScript · 0 stars
+   Eight original river and lantern instruments built with layered vector art, staged motion and standalone Web Components.
+7. [ink-meridian-ui](https://github.com/brajesh31-dev/ink-meridian-ui) · 2026-12-14 · JavaScript · 0 stars
+   Eight tactile, browser-native mapmaking controls with original paper and brass artwork and standalone packages.
+8. [porcelain-traverse-ui](https://github.com/brajesh31-dev/porcelain-traverse-ui) · 2026-12-14 · JavaScript · 0 stars
+   Eight original kiln, glaze, and porcelain handcraft controls with layered motion and standalone Web Component packages.
+9. [chromaforge-transit-ui](https://github.com/brajesh31-dev/chromaforge-transit-ui) · 2026-12-14 · JavaScript · 0 stars
+   Eight cel-animated transit controls with original vector artwork, responsive motion, and standalone Web Component packages.
+10. [relay-canopy-ui](https://github.com/brajesh31-dev/relay-canopy-ui) · 2026-12-14 · JavaScript · 0 stars
+   Eight browser-native forest weather instruments with layered artwork, staged movement, and standalone packages.
