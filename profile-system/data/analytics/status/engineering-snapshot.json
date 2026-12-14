@@ -2,8 +2,8 @@
   "releases": {
     "source": "GitHub public releases",
     "status": "current",
-    "lastAttemptedAt": "2026-12-14T16:59:13+00:00",
-    "lastSuccessfulAt": "2026-12-14T16:59:13+00:00",
+    "lastAttemptedAt": "2026-12-14T17:01:22+00:00",
+    "lastSuccessfulAt": "2026-12-14T17:01:22+00:00",
     "errorCategory": null,
     "data": [
       {
@@ -579,8 +579,8 @@
   "workflows": {
     "source": "GitHub public workflow results",
     "status": "current",
-    "lastAttemptedAt": "2026-12-14T16:59:13+00:00",
-    "lastSuccessfulAt": "2026-12-14T16:59:13+00:00",
+    "lastAttemptedAt": "2026-12-14T17:01:22+00:00",
+    "lastSuccessfulAt": "2026-12-14T17:01:22+00:00",
     "errorCategory": null,
     "data": [
       {
