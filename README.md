@@ -515,6 +515,8 @@ A selection of projects that represent the systems I build across AI, full-stack
 
 <p align="center"><a href="./profile-system/documentation/seo/github-insights.md#packages"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/packages/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/packages/light/visual.svg"><img src="./profile-system/generated/github-insights/packages/dark/visual.svg" width="100%" alt="Package Intelligence: Verified npm package download history"></picture></a></p>
 
+<p align="center"><a href="./profile-system/documentation/engineering/package-catalog.md"><strong>Browse the package catalog</strong></a> · <a href="https://github.com/brajesh31-dev?tab=packages&amp;visibility=public">Live GitHub Packages directory</a><br><sub>The download chart tracks npmjs.com only.</sub></p>
+
 <p align="center"><a href="./profile-system/documentation/seo/github-insights.md#workflows"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/github-insights/workflows/dark/visual.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/github-insights/workflows/light/visual.svg"><img src="./profile-system/generated/github-insights/workflows/dark/visual.svg" width="100%" alt="Workflow Operations: Recent profile-repository GitHub Actions results"></picture></a></p>
 
 <p align="center"><a href="https://github.com/brajesh31-dev"><img src="https://github-trophies.vercel.app/?username=brajesh31-dev&amp;theme=darkhub&amp;no-frame=true&amp;no-bg=true&amp;margin-w=8&amp;row=2&amp;column=6&amp;cache=latest1" alt="Original GitHub Trophies" width="100%"></a></p>
