@@ -907,8 +907,8 @@ Cross-platform applications, visual design, interactive experiences and embedded
 <p align="center"><a href="https://medium.com/@brajesh31"><img src="./assets/engineering-journal/header.svg" width="100%" alt="The Engineering Journal — open Brajesh Kumar's Medium profile" /></a></p>
 
 <!-- BLOG-POST-LIST:START -->
-<p align="center"><a href="https://brajesh31.medium.com/how-chatgpt-actually-works-a97ad85ccf85?source=rss-a0a2c966e2f7------2"><img src="./profile-system/generated/engineering-journal/article-1.svg" width="100%" alt="How ChatGPT Actually Works" /></a></p>
-<p align="center"><a href="https://brajesh31.medium.com/rest-vs-graphql-3415a270d3ac?source=rss-a0a2c966e2f7------2"><img src="./profile-system/generated/engineering-journal/article-2.svg" width="49%" alt="REST vs GraphQL" /></a> <a href="https://brajesh31.medium.com/git-commands-you-actually-use-every-day-74a36f0f38f1?source=rss-a0a2c966e2f7------2"><img src="./profile-system/generated/engineering-journal/article-3.svg" width="49%" alt="Git Commands You Actually Use Every Day" /></a></p>
+<p align="center"><a href="https://brajesh31.medium.com/why-kubernetes-is-so-hard-to-learn-a28bdb6dd469?source=rss-a0a2c966e2f7------2"><img src="./profile-system/generated/engineering-journal/article-1.svg" width="100%" alt="Why Kubernetes Is So Hard to Learn" /></a></p>
+<p align="center"><a href="https://brajesh31.medium.com/10-linux-commands-every-developer-uses-daily-b12107b84589?source=rss-a0a2c966e2f7------2"><img src="./profile-system/generated/engineering-journal/article-2.svg" width="49%" alt="10 Linux Commands Every Developer Uses Daily" /></a> <a href="https://brajesh31.medium.com/redis-explained-like-youre-15-eb7a75e0f491?source=rss-a0a2c966e2f7------2"><img src="./profile-system/generated/engineering-journal/article-3.svg" width="49%" alt="Redis Explained Like You’re 15" /></a></p>
 <!-- BLOG-POST-LIST:END -->
 
 <!-- PROFILE-SYSTEM:ENGINEERING-JOURNAL-E14:END -->
