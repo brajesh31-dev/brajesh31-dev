@@ -2,10 +2,474 @@
   "releases": {
     "source": "GitHub public releases",
     "status": "current",
-    "lastAttemptedAt": "2026-12-11T15:09:08+00:00",
-    "lastSuccessfulAt": "2026-12-11T15:09:08+00:00",
+    "lastAttemptedAt": "2026-12-14T16:59:13+00:00",
+    "lastSuccessfulAt": "2026-12-14T16:59:13+00:00",
     "errorCategory": null,
     "data": [
+      {
+        "repository": "moss-circuit-ui",
+        "tag": "v1.0.0",
+        "name": "Moss Circuit UI v1.0.0",
+        "url": "https://github.com/brajesh31-dev/moss-circuit-ui/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-14T15:52:34Z",
+        "prerelease": false
+      },
+      {
+        "repository": "orbit-loom-ui",
+        "tag": "v1.4.0",
+        "name": "v1.4.0",
+        "url": "https://github.com/brajesh31-dev/orbit-loom-ui/releases/tag/v1.4.0",
+        "publishedAt": "2026-12-14T15:13:10Z",
+        "prerelease": false
+      },
+      {
+        "repository": "enamel-orbit-ui",
+        "tag": "v1.0.0",
+        "name": "Enamel Orbit UI v1.0.0",
+        "url": "https://github.com/brajesh31-dev/enamel-orbit-ui/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-14T14:27:01Z",
+        "prerelease": false
+      },
+      {
+        "repository": "sable-observatory-ui",
+        "tag": "v1.0.0",
+        "name": "Sable Observatory UI v1.0.0",
+        "url": "https://github.com/brajesh31-dev/sable-observatory-ui/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-14T14:23:52Z",
+        "prerelease": false
+      },
+      {
+        "repository": "frost-signal-ui",
+        "tag": "v1.0.0",
+        "name": "Frost Signal UI v1.0.0",
+        "url": "https://github.com/brajesh31-dev/frost-signal-ui/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-14T14:19:39Z",
+        "prerelease": false
+      },
+      {
+        "repository": "bamboo-weave-ui",
+        "tag": "v1.0.0",
+        "name": "Bamboo Weave UI v1.0.0",
+        "url": "https://github.com/brajesh31-dev/bamboo-weave-ui/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-14T14:19:33Z",
+        "prerelease": false
+      },
+      {
+        "repository": "ink-meridian-ui",
+        "tag": "v1.0.0",
+        "name": "Ink Meridian UI v1.0.0",
+        "url": "https://github.com/brajesh31-dev/ink-meridian-ui/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-14T14:02:40Z",
+        "prerelease": false
+      },
+      {
+        "repository": "porcelain-traverse-ui",
+        "tag": "v1.0.0",
+        "name": "Porcelain Traverse UI v1.0.0",
+        "url": "https://github.com/brajesh31-dev/porcelain-traverse-ui/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-14T14:02:39Z",
+        "prerelease": false
+      },
+      {
+        "repository": "lantern-current-ui",
+        "tag": "v1.0.0",
+        "name": "Lantern Current UI v1.0.0",
+        "url": "https://github.com/brajesh31-dev/lantern-current-ui/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-14T14:01:43Z",
+        "prerelease": false
+      },
+      {
+        "repository": "relay-canopy-ui",
+        "tag": "v1.0.0",
+        "name": "Relay Canopy UI v1.0.0",
+        "url": "https://github.com/brajesh31-dev/relay-canopy-ui/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-14T13:45:21Z",
+        "prerelease": false
+      },
+      {
+        "repository": "chromaforge-transit-ui",
+        "tag": "v1.0.0",
+        "name": "Chromaforge Transit UI v1.0.0",
+        "url": "https://github.com/brajesh31-dev/chromaforge-transit-ui/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-14T13:43:49Z",
+        "prerelease": false
+      },
+      {
+        "repository": "sealcurrent-ui",
+        "tag": "v1.0.0",
+        "name": "Sealcurrent UI v1.0.0",
+        "url": "https://github.com/brajesh31-dev/sealcurrent-ui/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-14T13:43:39Z",
+        "prerelease": false
+      },
+      {
+        "repository": "foldwater-ui",
+        "tag": "v1.0.0",
+        "name": "Foldwater UI v1.0.0",
+        "url": "https://github.com/brajesh31-dev/foldwater-ui/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-14T13:26:20Z",
+        "prerelease": false
+      },
+      {
+        "repository": "swatch-wave-ui",
+        "tag": "v1.0.0",
+        "name": "Swatch Wave UI v1.0.0",
+        "url": "https://github.com/brajesh31-dev/swatch-wave-ui/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-14T13:25:39Z",
+        "prerelease": false
+      },
+      {
+        "repository": "lumen-weir-ui",
+        "tag": "v1.0.0",
+        "name": "Lumen Weir UI v1.0.0",
+        "url": "https://github.com/brajesh31-dev/lumen-weir-ui/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-14T13:15:57Z",
+        "prerelease": false
+      },
+      {
+        "repository": "halftone-relay-ui",
+        "tag": "v1.3.0",
+        "name": "v1.3.0",
+        "url": "https://github.com/brajesh31-dev/halftone-relay-ui/releases/tag/v1.3.0",
+        "publishedAt": "2026-12-14T05:42:36Z",
+        "prerelease": false
+      },
+      {
+        "repository": "kiln-atlas-ui",
+        "tag": "v1.1.0",
+        "name": "v1.1.0",
+        "url": "https://github.com/brajesh31-dev/kiln-atlas-ui/releases/tag/v1.1.0",
+        "publishedAt": "2026-12-14T05:41:28Z",
+        "prerelease": false
+      },
+      {
+        "repository": "chroma-crucible-ui",
+        "tag": "v1.3.0",
+        "name": "v1.3.0",
+        "url": "https://github.com/brajesh31-dev/chroma-crucible-ui/releases/tag/v1.3.0",
+        "publishedAt": "2026-12-14T05:41:03Z",
+        "prerelease": false
+      },
+      {
+        "repository": "swatch-relief-ui",
+        "tag": "v1.1.0",
+        "name": "v1.1.0",
+        "url": "https://github.com/brajesh31-dev/swatch-relief-ui/releases/tag/v1.1.0",
+        "publishedAt": "2026-12-14T05:39:41Z",
+        "prerelease": false
+      },
+      {
+        "repository": "tideglass-ui",
+        "tag": "v1.3.0",
+        "name": "v1.3.0",
+        "url": "https://github.com/brajesh31-dev/tideglass-ui/releases/tag/v1.3.0",
+        "publishedAt": "2026-12-14T05:37:30Z",
+        "prerelease": false
+      },
+      {
+        "repository": "orbit-loom-ui",
+        "tag": "v1.3.0",
+        "name": "v1.3.0",
+        "url": "https://github.com/brajesh31-dev/orbit-loom-ui/releases/tag/v1.3.0",
+        "publishedAt": "2026-12-14T05:36:22Z",
+        "prerelease": false
+      },
+      {
+        "repository": "papersignal-ui",
+        "tag": "v1.3.1",
+        "name": "v1.3.1",
+        "url": "https://github.com/brajesh31-dev/papersignal-ui/releases/tag/v1.3.1",
+        "publishedAt": "2026-12-14T05:33:29Z",
+        "prerelease": false
+      },
+      {
+        "repository": "papersignal-ui",
+        "tag": "v1.3.0",
+        "name": "v1.3.0",
+        "url": "https://github.com/brajesh31-dev/papersignal-ui/releases/tag/v1.3.0",
+        "publishedAt": "2026-12-14T05:31:52Z",
+        "prerelease": false
+      },
+      {
+        "repository": "swatch-relief-ui",
+        "tag": "v1.0.0",
+        "name": "v1.0.0",
+        "url": "https://github.com/brajesh31-dev/swatch-relief-ui/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-14T05:20:13Z",
+        "prerelease": false
+      },
+      {
+        "repository": "kiln-atlas-ui",
+        "tag": "v1.0.0",
+        "name": "v1.0.0",
+        "url": "https://github.com/brajesh31-dev/kiln-atlas-ui/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-14T05:18:28Z",
+        "prerelease": false
+      },
+      {
+        "repository": "orbit-loom-ui",
+        "tag": "v1.2.0",
+        "name": "v1.2.0",
+        "url": "https://github.com/brajesh31-dev/orbit-loom-ui/releases/tag/v1.2.0",
+        "publishedAt": "2026-12-14T05:11:20Z",
+        "prerelease": false
+      },
+      {
+        "repository": "tideglass-ui",
+        "tag": "v1.2.0",
+        "name": "v1.2.0",
+        "url": "https://github.com/brajesh31-dev/tideglass-ui/releases/tag/v1.2.0",
+        "publishedAt": "2026-12-14T05:11:00Z",
+        "prerelease": false
+      },
+      {
+        "repository": "halftone-relay-ui",
+        "tag": "v1.2.0",
+        "name": "v1.2.0",
+        "url": "https://github.com/brajesh31-dev/halftone-relay-ui/releases/tag/v1.2.0",
+        "publishedAt": "2026-12-14T05:10:47Z",
+        "prerelease": false
+      },
+      {
+        "repository": "papersignal-ui",
+        "tag": "v1.2.0",
+        "name": "v1.2.0",
+        "url": "https://github.com/brajesh31-dev/papersignal-ui/releases/tag/v1.2.0",
+        "publishedAt": "2026-12-14T05:10:38Z",
+        "prerelease": false
+      },
+      {
+        "repository": "chroma-crucible-ui",
+        "tag": "v1.2.0",
+        "name": "v1.2.0",
+        "url": "https://github.com/brajesh31-dev/chroma-crucible-ui/releases/tag/v1.2.0",
+        "publishedAt": "2026-12-14T05:10:25Z",
+        "prerelease": false
+      },
+      {
+        "repository": "orbit-loom-ui",
+        "tag": "v1.1.0",
+        "name": "v1.1.0",
+        "url": "https://github.com/brajesh31-dev/orbit-loom-ui/releases/tag/v1.1.0",
+        "publishedAt": "2026-12-14T05:03:44Z",
+        "prerelease": false
+      },
+      {
+        "repository": "halftone-relay-ui",
+        "tag": "v1.1.0",
+        "name": "v1.1.0",
+        "url": "https://github.com/brajesh31-dev/halftone-relay-ui/releases/tag/v1.1.0",
+        "publishedAt": "2026-12-14T05:03:28Z",
+        "prerelease": false
+      },
+      {
+        "repository": "tideglass-ui",
+        "tag": "v1.1.0",
+        "name": "v1.1.0",
+        "url": "https://github.com/brajesh31-dev/tideglass-ui/releases/tag/v1.1.0",
+        "publishedAt": "2026-12-14T05:02:59Z",
+        "prerelease": false
+      },
+      {
+        "repository": "papersignal-ui",
+        "tag": "v1.1.0",
+        "name": "v1.1.0",
+        "url": "https://github.com/brajesh31-dev/papersignal-ui/releases/tag/v1.1.0",
+        "publishedAt": "2026-12-14T05:02:42Z",
+        "prerelease": false
+      },
+      {
+        "repository": "chroma-crucible-ui",
+        "tag": "v1.1.0",
+        "name": "v1.1.0",
+        "url": "https://github.com/brajesh31-dev/chroma-crucible-ui/releases/tag/v1.1.0",
+        "publishedAt": "2026-12-14T05:02:26Z",
+        "prerelease": false
+      },
+      {
+        "repository": "tideglass-ui",
+        "tag": "v1.0.0",
+        "name": "v1.0.0",
+        "url": "https://github.com/brajesh31-dev/tideglass-ui/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-14T04:57:33Z",
+        "prerelease": false
+      },
+      {
+        "repository": "chroma-crucible-ui",
+        "tag": "v1.0.0",
+        "name": "v1.0.0",
+        "url": "https://github.com/brajesh31-dev/chroma-crucible-ui/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-14T04:56:18Z",
+        "prerelease": false
+      },
+      {
+        "repository": "orbit-loom-ui",
+        "tag": "v1.0.0",
+        "name": "v1.0.0",
+        "url": "https://github.com/brajesh31-dev/orbit-loom-ui/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-14T04:55:54Z",
+        "prerelease": false
+      },
+      {
+        "repository": "halftone-relay-ui",
+        "tag": "v1.0.0",
+        "name": "v1.0.0",
+        "url": "https://github.com/brajesh31-dev/halftone-relay-ui/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-14T04:55:45Z",
+        "prerelease": false
+      },
+      {
+        "repository": "papersignal-ui",
+        "tag": "v1.0.0",
+        "name": "v1.0.0",
+        "url": "https://github.com/brajesh31-dev/papersignal-ui/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-14T04:55:40Z",
+        "prerelease": false
+      },
+      {
+        "repository": "Iridesce-UI",
+        "tag": "v1.0.0",
+        "name": "Iridesce UI v1.0.0",
+        "url": "https://github.com/brajesh31-dev/Iridesce-UI/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-14T02:19:55Z",
+        "prerelease": false
+      },
+      {
+        "repository": "vapordeck-ui",
+        "tag": "v1.0.0",
+        "name": "VaporDeck UI v1.0.0",
+        "url": "https://github.com/brajesh31-dev/vapordeck-ui/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-14T01:31:20Z",
+        "prerelease": false
+      },
+      {
+        "repository": "pulpkit-ui",
+        "tag": "v1.0.2",
+        "name": "PulpKit UI v1.0.2",
+        "url": "https://github.com/brajesh31-dev/pulpkit-ui/releases/tag/v1.0.2",
+        "publishedAt": "2026-12-14T01:12:05Z",
+        "prerelease": false
+      },
+      {
+        "repository": "HoloPull-UI",
+        "tag": "v1.2.0",
+        "name": "HoloPull UI 1.2.0 by Brajesh Kumar",
+        "url": "https://github.com/brajesh31-dev/HoloPull-UI/releases/tag/v1.2.0",
+        "publishedAt": "2026-12-14T01:09:41Z",
+        "prerelease": false
+      },
+      {
+        "repository": "pulpkit-ui",
+        "tag": "v1.0.1",
+        "name": "PulpKit UI v1.0.1",
+        "url": "https://github.com/brajesh31-dev/pulpkit-ui/releases/tag/v1.0.1",
+        "publishedAt": "2026-12-14T01:04:33Z",
+        "prerelease": false
+      },
+      {
+        "repository": "PopForge-3D",
+        "tag": "v1.0.0",
+        "name": "PopForge 3D v1.0.0",
+        "url": "https://github.com/brajesh31-dev/PopForge-3D/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-14T00:59:36Z",
+        "prerelease": false
+      },
+      {
+        "repository": "pulpkit-ui",
+        "tag": "v1.0.0",
+        "name": "PulpKit UI v1.0.0",
+        "url": "https://github.com/brajesh31-dev/pulpkit-ui/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-14T00:51:10Z",
+        "prerelease": false
+      },
+      {
+        "repository": "CelRift-UI",
+        "tag": "v1.0.1",
+        "name": "CelRift-UI v1.0.1",
+        "url": "https://github.com/brajesh31-dev/CelRift-UI/releases/tag/v1.0.1",
+        "publishedAt": "2026-12-13T21:28:07Z",
+        "prerelease": false
+      },
+      {
+        "repository": "CelRift-UI",
+        "tag": "v1.0.0",
+        "name": "CelRift-UI v1.0.0",
+        "url": "https://github.com/brajesh31-dev/CelRift-UI/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-13T20:12:48Z",
+        "prerelease": false
+      },
+      {
+        "repository": "Multilingual-AI-Voice-Agent-and-CRM-Platform",
+        "tag": "v1.0.0",
+        "name": "VoxNexus AI v1.0.0",
+        "url": "https://github.com/brajesh31-dev/Multilingual-AI-Voice-Agent-and-CRM-Platform/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-12T02:05:57Z",
+        "prerelease": false
+      },
+      {
+        "repository": "Cognivora-AI",
+        "tag": "v1.0.0",
+        "name": "Cognivora AI v1.0.0",
+        "url": "https://github.com/brajesh31-dev/Cognivora-AI/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-12T00:06:50Z",
+        "prerelease": false
+      },
+      {
+        "repository": "Student-Awareness-and-Acceptance-of-Blockchain-Authentication-in-IoT",
+        "tag": "v1.0.0",
+        "name": "Blockchain IoT Acceptance | Initial Research Software Release",
+        "url": "https://github.com/brajesh31-dev/Student-Awareness-and-Acceptance-of-Blockchain-Authentication-in-IoT/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-11T19:07:00Z",
+        "prerelease": false
+      },
+      {
+        "repository": "Fashion-MNIST-CNN-Classification-and-Feature-Extraction",
+        "tag": "v0.1.0-rc.1",
+        "name": "FashionVision AI v0.1.0-rc.1 — verified research candidate",
+        "url": "https://github.com/brajesh31-dev/Fashion-MNIST-CNN-Classification-and-Feature-Extraction/releases/tag/v0.1.0-rc.1",
+        "publishedAt": "2026-12-11T19:01:10Z",
+        "prerelease": true
+      },
+      {
+        "repository": "Global-CO2-Emissions-Analytics-and-Visualization",
+        "tag": "v0.1.0",
+        "name": "Carbon Atlas v0.1.0 — Fictional Analytics Preview",
+        "url": "https://github.com/brajesh31-dev/Global-CO2-Emissions-Analytics-and-Visualization/releases/tag/v0.1.0",
+        "publishedAt": "2026-12-11T18:17:55Z",
+        "prerelease": true
+      },
+      {
+        "repository": "Pneumonia-Classification-Using-VGG16-Transfer-Learning",
+        "tag": "v1.0.0-cleared",
+        "name": "VGG16 Transfer Learning v1.0.0 — Cleared Research Code",
+        "url": "https://github.com/brajesh31-dev/Pneumonia-Classification-Using-VGG16-Transfer-Learning/releases/tag/v1.0.0-cleared",
+        "publishedAt": "2026-12-11T18:10:31Z",
+        "prerelease": false
+      },
+      {
+        "repository": "Diabetes-Prediction",
+        "tag": "v0.1.0",
+        "name": "Diabetes-Prediction v0.1.0 — Synthetic Classification Lab",
+        "url": "https://github.com/brajesh31-dev/Diabetes-Prediction/releases/tag/v0.1.0",
+        "publishedAt": "2026-12-11T17:39:55Z",
+        "prerelease": false
+      },
+      {
+        "repository": "InsightNexus",
+        "tag": "v0.1.0",
+        "name": "InsightNexus v0.1.0 — Synthetic Analytics Studio",
+        "url": "https://github.com/brajesh31-dev/InsightNexus/releases/tag/v0.1.0",
+        "publishedAt": "2026-12-11T17:38:31Z",
+        "prerelease": false
+      },
+      {
+        "repository": "PixelSpectrum-Lab",
+        "tag": "v0.1.0",
+        "name": "PixelSpectrum-Lab v0.1.0 — Image Processing Preview",
+        "url": "https://github.com/brajesh31-dev/PixelSpectrum-Lab/releases/tag/v0.1.0",
+        "publishedAt": "2026-12-11T17:38:29Z",
+        "prerelease": true
+      },
       {
         "repository": "HeartAttack-Prediction-Lab",
         "tag": "v1.0.0",
@@ -115,39 +579,39 @@
   "workflows": {
     "source": "GitHub public workflow results",
     "status": "current",
-    "lastAttemptedAt": "2026-12-11T15:09:08+00:00",
-    "lastSuccessfulAt": "2026-12-11T15:09:08+00:00",
+    "lastAttemptedAt": "2026-12-14T16:59:13+00:00",
+    "lastSuccessfulAt": "2026-12-14T16:59:13+00:00",
     "errorCategory": null,
     "data": [
       {
         "name": "Deploy Developer Universe",
-        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48800851355",
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/49341694550",
         "conclusion": "success",
-        "updatedAt": "2026-12-11T14:18:16Z"
+        "updatedAt": "2026-12-14T16:59:21Z"
       },
       {
-        "name": "Engineering Journal — Medium Refresh",
-        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48800813900",
+        "name": "Update Developer Universe Data",
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/49341580935",
         "conclusion": "success",
-        "updatedAt": "2026-12-11T14:17:59Z"
-      },
-      {
-        "name": "Deploy Developer Universe",
-        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48778343922",
-        "conclusion": "success",
-        "updatedAt": "2026-12-11T12:01:58Z"
-      },
-      {
-        "name": "Space Shooter Contribution Game",
-        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48778245124",
-        "conclusion": "success",
-        "updatedAt": "2026-12-11T12:00:39Z"
+        "updatedAt": "2026-12-14T16:58:26Z"
       },
       {
         "name": "Deploy Developer Universe",
-        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/48776739233",
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/49341250044",
         "conclusion": "success",
-        "updatedAt": "2026-12-11T11:50:47Z"
+        "updatedAt": "2026-12-14T16:57:13Z"
+      },
+      {
+        "name": "Deploy Developer Universe",
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/49341239853",
+        "conclusion": "skipped",
+        "updatedAt": "2026-12-14T16:56:27Z"
+      },
+      {
+        "name": "Audit repository structure",
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/49340901468",
+        "conclusion": "cancelled",
+        "updatedAt": "2026-12-14T16:57:17Z"
       }
     ]
   }
