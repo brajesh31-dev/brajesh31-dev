@@ -4,129 +4,129 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-11T15:09:06+00:00",
-      "lastSuccessfulAt": "2026-12-11T15:09:06+00:00",
+      "lastAttemptedAt": "2026-12-14T16:59:11+00:00",
+      "lastSuccessfulAt": "2026-12-14T16:59:11+00:00",
       "errorCategory": null,
       "data": {
-        "followers": 5,
-        "repositories": 20,
+        "followers": 3,
+        "repositories": 58,
         "stars": 0,
         "createdAt": "2025-01-27",
         "recent": [
           {
-            "name": "GestureCanvas",
-            "url": "https://github.com/brajesh31-dev/GestureCanvas",
-            "description": "Camera-free browser drawing studio with pointer, touch, keyboard, simulated pinch, undo/redo, and transparent PNG export.",
-            "language": "Python",
-            "pushedAt": "2026-12-11T14:23:17+00:00",
+            "name": "chroma-crucible-ui",
+            "url": "https://github.com/brajesh31-dev/chroma-crucible-ui",
+            "description": "Stained-glass and molten-enamel motion in six native Web Components.",
+            "language": "JavaScript",
+            "pushedAt": "2026-12-14T16:50:26+00:00",
             "stars": 0
           },
           {
-            "name": "HeartAttack-Prediction-Lab",
-            "url": "https://github.com/brajesh31-dev/HeartAttack-Prediction-Lab",
-            "description": "Heart attack risk classification research using Python, Jupyter Notebook, comparative machine learning, cross-validation, biomarker ablation and explainable ML. Maintained by Brajesh Kumar.",
-            "language": "Jupyter Notebook",
-            "pushedAt": "2026-12-11T11:50:09+00:00",
+            "name": "tideglass-ui",
+            "url": "https://github.com/brajesh31-dev/tideglass-ui",
+            "description": "Animation-led bathymetric Web Components for responsive interfaces.",
+            "language": "JavaScript",
+            "pushedAt": "2026-12-14T16:50:00+00:00",
             "stars": 0
           },
           {
-            "name": "Flexora",
-            "url": "https://github.com/brajesh31-dev/Flexora",
-            "description": "Mobile-first responsive web design study in HTML, CSS and SCSS",
-            "language": "Python",
-            "pushedAt": "2026-12-11T11:08:54+00:00",
+            "name": "kiln-atlas-ui",
+            "url": "https://github.com/brajesh31-dev/kiln-atlas-ui",
+            "description": "Six ceramic-studio Web Components with tactile, material-driven motion.",
+            "language": "JavaScript",
+            "pushedAt": "2026-12-14T16:49:59+00:00",
             "stars": 0
           }
         ],
         "latestCreated": [
           {
-            "id": 1492596110,
-            "name": "GestureCanvas",
-            "url": "https://github.com/brajesh31-dev/GestureCanvas",
-            "description": "Camera-free browser drawing studio with pointer, touch, keyboard, simulated pinch, undo/redo, and transparent PNG export.",
-            "language": "Python",
-            "createdAt": "2026-12-11T11:50:28+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1492544751,
-            "name": "HeartAttack-Prediction-Lab",
-            "url": "https://github.com/brajesh31-dev/HeartAttack-Prediction-Lab",
-            "description": "Heart attack risk classification research using Python, Jupyter Notebook, comparative machine learning, cross-validation, biomarker ablation and explainable ML. Maintained by Brajesh Kumar.",
-            "language": "Jupyter Notebook",
-            "createdAt": "2026-12-11T10:58:18+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1491296358,
-            "name": "AeroVerde-AI",
-            "url": "https://github.com/brajesh31-dev/AeroVerde-AI",
-            "description": "Bilingual air-quality dashboard and sustainable living planner by Brajesh Kumar. Explore Open-Meteo forecasts, indicative NAQI, and personalized routines with optional Gemini guidance.",
-            "language": "TypeScript",
-            "createdAt": "2026-12-10T12:48:23+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1491213351,
-            "name": "CodeVerity-AI",
-            "url": "https://github.com/brajesh31-dev/CodeVerity-AI",
-            "description": "CodeVerity AI — AI-powered pull request review, static code analysis, similarity detection and intelligent mentor triage. Maintained by Brajesh Kumar.",
-            "language": "Python",
-            "createdAt": "2026-12-10T11:31:32+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1491160005,
-            "name": "SignalForge-AI",
-            "url": "https://github.com/brajesh31-dev/SignalForge-AI",
-            "description": "SignalForge AI — An asynchronous AI ecosystem intelligence engine with intelligent data ingestion, entity resolution, LLM orchestration and structured exports. Built by Brajesh Kumar.",
-            "language": "Python",
-            "createdAt": "2026-12-10T10:41:35+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1488818486,
-            "name": "oralvision-ai",
-            "url": "https://github.com/brajesh31-dev/oralvision-ai",
-            "description": "",
-            "language": "Python",
-            "createdAt": "2026-12-08T17:41:23+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1488800024,
-            "name": "taskforge-ai",
-            "url": "https://github.com/brajesh31-dev/taskforge-ai",
-            "description": "Reproducible AI coding-task generation, Docker and Harbor evaluation, and mutation testing.",
-            "language": "Python",
-            "createdAt": "2026-12-08T17:25:13+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1485082357,
-            "name": "AirKey-Vision",
-            "url": "https://github.com/brajesh31-dev/AirKey-Vision",
-            "description": "AirKey Vision is a Python-based gesture-controlled virtual keyboard using OpenCV, MediaPipe and real-time hand tracking for touchless human-computer interaction, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).",
-            "language": "Python",
-            "createdAt": "2026-12-05T20:22:07+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1484781631,
-            "name": "ChatterSphere",
-            "url": "https://github.com/brajesh31-dev/ChatterSphere",
-            "description": "ChatterSphere is a full-stack real-time communication application built with React, JavaScript, Express, Socket.IO and PeerJS, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).",
+            "id": 1496539231,
+            "name": "moss-circuit-ui",
+            "url": "https://github.com/brajesh31-dev/moss-circuit-ui",
+            "description": "An original botanical workbench with eight browser-native controls, from dew, moss and mycelium to slow material motion.",
             "language": "JavaScript",
-            "createdAt": "2026-12-05T14:46:52+00:00",
+            "createdAt": "2026-12-14T15:37:57+00:00",
             "stars": 0
           },
           {
-            "id": 1484616590,
-            "name": "FailureLens-AI",
-            "url": "https://github.com/brajesh31-dev/FailureLens-AI",
-            "description": "FailureLens AI is an evidence-driven business failure intelligence platform combining financial analysis, AI agents, source-linked timelines and conversational research tools, maintained by Brajesh Kumar (brajesh31, braj",
-            "language": "Python",
-            "createdAt": "2026-12-05T11:41:27+00:00",
+            "id": 1496436269,
+            "name": "enamel-orbit-ui",
+            "url": "https://github.com/brajesh31-dev/enamel-orbit-ui",
+            "description": "Eight original enamel and cloisonne-inspired browser instruments with staged material motion and independent packages.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-14T14:19:26+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1496422290,
+            "name": "sable-observatory-ui",
+            "url": "https://github.com/brajesh31-dev/sable-observatory-ui",
+            "description": "Eight original optical astronomy controls with a fictional star atlas, real instrument motion, and standalone packages.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-14T14:08:23+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1496422005,
+            "name": "frost-signal-ui",
+            "url": "https://github.com/brajesh31-dev/frost-signal-ui",
+            "description": "Eight original winter-shelter instruments and practical browser controls with staged motion and standalone packages.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-14T14:08:10+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1496421739,
+            "name": "bamboo-weave-ui",
+            "url": "https://github.com/brajesh31-dev/bamboo-weave-ui",
+            "description": "Original bamboo-weaving and lacquer controls with eight distinct staged-motion Web Components and standalone packages.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-14T14:07:59+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1496402383,
+            "name": "lantern-current-ui",
+            "url": "https://github.com/brajesh31-dev/lantern-current-ui",
+            "description": "Eight original river and lantern instruments built with layered vector art, staged motion and standalone Web Components.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-14T13:52:59+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1496402174,
+            "name": "ink-meridian-ui",
+            "url": "https://github.com/brajesh31-dev/ink-meridian-ui",
+            "description": "Eight tactile, browser-native mapmaking controls with original paper and brass artwork and standalone packages.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-14T13:52:49+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1496397950,
+            "name": "porcelain-traverse-ui",
+            "url": "https://github.com/brajesh31-dev/porcelain-traverse-ui",
+            "description": "Eight original kiln, glaze, and porcelain handcraft controls with layered motion and standalone Web Component packages.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-14T13:49:45+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1496380996,
+            "name": "chromaforge-transit-ui",
+            "url": "https://github.com/brajesh31-dev/chromaforge-transit-ui",
+            "description": "Eight cel-animated transit controls with original vector artwork, responsive motion, and standalone Web Component packages.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-14T13:36:26+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1496373187,
+            "name": "relay-canopy-ui",
+            "url": "https://github.com/brajesh31-dev/relay-canopy-ui",
+            "description": "Eight browser-native forest weather instruments with layered artwork, staged movement, and standalone packages.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-14T13:30:06+00:00",
             "stars": 0
           }
         ],
@@ -134,40 +134,78 @@
           "AeroVerde-AI",
           "AirKey-Vision",
           "Blogora",
+          "CelRift-UI",
           "ChatterSphere",
           "CodeVerity-AI",
+          "Cognivora-AI",
+          "Diabetes-Prediction",
           "EduNexus",
           "FailureLens-AI",
+          "Fashion-MNIST-CNN-Classification-and-Feature-Extraction",
           "Flexora",
           "GestureCanvas",
           "GitScope",
+          "Global-CO2-Emissions-Analytics-and-Visualization",
           "HeartAttack-Prediction-Lab",
+          "HoloPull-UI",
+          "InsightNexus",
+          "Iridesce-UI",
+          "Multilingual-AI-Voice-Agent-and-CRM-Platform",
+          "PixelSpectrum-Lab",
+          "Pneumonia-Classification-Using-VGG16-Transfer-Learning",
+          "PopForge-3D",
           "Portfolio-Evolution",
           "Portfolio-Genesis",
           "SignalForge-AI",
           "SkyCast",
+          "Student-Awareness-and-Acceptance-of-Blockchain-Authentication-in-IoT",
           "Taskora",
           "VerityCore",
+          "bamboo-weave-ui",
           "brajesh31-dev",
+          "chroma-crucible-ui",
+          "chromaforge-transit-ui",
+          "enamel-orbit-ui",
+          "foldwater-ui",
+          "frost-signal-ui",
+          "halftone-relay-ui",
+          "ink-meridian-ui",
+          "ion-canticle-ui",
+          "kiln-atlas-ui",
+          "lantern-current-ui",
+          "lumen-weir-ui",
+          "moss-circuit-ui",
           "oralvision-ai",
-          "taskforge-ai"
+          "orbit-loom-ui",
+          "papersignal-ui",
+          "porcelain-traverse-ui",
+          "pulpkit-ui",
+          "relay-canopy-ui",
+          "rivet-aspect-ui",
+          "sable-observatory-ui",
+          "sealcurrent-ui",
+          "swatch-relief-ui",
+          "swatch-wave-ui",
+          "taskforge-ai",
+          "tideglass-ui",
+          "vapordeck-ui"
         ],
         "languages": [
           {
-            "name": "Python",
-            "repositories": 8
+            "name": "JavaScript",
+            "repositories": 33
           },
           {
-            "name": "JavaScript",
-            "repositories": 6
+            "name": "Python",
+            "repositories": 15
           },
           {
             "name": "TypeScript",
-            "repositories": 3
+            "repositories": 4
           },
           {
             "name": "HTML",
-            "repositories": 1
+            "repositories": 2
           },
           {
             "name": "Jupyter Notebook",
@@ -184,26 +222,26 @@
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-11T15:09:06+00:00",
-      "lastSuccessfulAt": "2026-12-11T15:09:06+00:00",
+      "lastAttemptedAt": "2026-12-14T16:59:11+00:00",
+      "lastSuccessfulAt": "2026-12-14T16:59:11+00:00",
       "errorCategory": null,
       "data": {
-        "total": 0,
-        "from": "2025-12-12",
-        "to": "2026-12-11"
+        "total": 6,
+        "from": "2025-12-15",
+        "to": "2026-12-14"
       }
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "current",
-      "lastAttemptedAt": "2026-12-11T15:09:06+00:00",
-      "lastSuccessfulAt": "2026-12-11T15:09:06+00:00",
+      "lastAttemptedAt": "2026-12-14T16:59:11+00:00",
+      "lastSuccessfulAt": "2026-12-14T16:59:11+00:00",
       "errorCategory": null,
       "data": {
-        "total": 8450,
-        "from": "2025-12-12",
-        "to": "2026-12-11",
-        "activeDays": 17,
+        "total": 12713,
+        "from": "2025-12-15",
+        "to": "2026-12-14",
+        "activeDays": 20,
         "calendarWeeks": [
           {
             "from": "2025-12-15",
@@ -459,10 +497,15 @@
             "from": "2026-11-30",
             "to": "2026-12-06",
             "count": 1766
+          },
+          {
+            "from": "2026-12-07",
+            "to": "2026-12-13",
+            "count": 8636
           }
         ],
-        "weeklyFrom": "2025-12-13",
-        "weeklyTo": "2026-12-11",
+        "weeklyFrom": "2025-12-16",
+        "weeklyTo": "2026-12-14",
         "weekly": [
           0,
           0,
@@ -513,9 +556,9 @@
           0,
           0,
           0,
-          8,
-          170,
-          8272
+          15,
+          2085,
+          10613
         ]
       }
     },
@@ -546,8 +589,8 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-11T15:09:06+00:00",
-      "lastSuccessfulAt": "2026-12-11T15:09:06+00:00",
+      "lastAttemptedAt": "2026-12-14T16:59:11+00:00",
+      "lastSuccessfulAt": "2026-12-14T16:59:11+00:00",
       "errorCategory": null,
       "data": {
         "packages": [
@@ -561,19 +604,16 @@
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-11T15:09:06+00:00",
-      "lastSuccessfulAt": "2026-12-11T15:09:06+00:00",
+      "lastAttemptedAt": "2026-12-14T16:59:11+00:00",
+      "lastSuccessfulAt": "2026-12-14T16:59:11+00:00",
       "errorCategory": null,
       "data": {
-        "from": "2026-09-12",
-        "to": "2026-12-10",
+        "from": "2026-09-15",
+        "to": "2026-12-13",
         "packages": [
           "vfx-ui-anime"
         ],
         "daily": [
-          0,
-          0,
-          0,
           0,
           0,
           0,
@@ -660,12 +700,15 @@
           3,
           1,
           3,
-          10
+          10,
+          5,
+          0,
+          1
         ],
         "totals": {
-          "7": 30,
-          "30": 428,
-          "90": 428
+          "7": 23,
+          "30": 434,
+          "90": 434
         }
       }
     }
