@@ -7,14 +7,14 @@
     {
       "metricId": "followers",
       "label": "Followers",
-      "value": 5,
-      "displayValue": "5",
+      "value": 3,
+      "displayValue": "3",
       "unit": "count",
       "source": "GitHub REST",
       "scope": "Current account",
       "measurementPeriod": null,
-      "lastSuccessfulAt": "2026-12-11T15:09:06+00:00",
-      "lastAttemptedAt": "2026-12-11T15:09:06+00:00",
+      "lastSuccessfulAt": "2026-12-14T16:59:11+00:00",
+      "lastAttemptedAt": "2026-12-14T16:59:11+00:00",
       "verificationStatus": "verified",
       "status": "current",
       "evidenceUrl": "https://api.github.com/users/brajesh31-dev"
@@ -22,14 +22,14 @@
     {
       "metricId": "repositories",
       "label": "Public repositories",
-      "value": 20,
-      "displayValue": "20",
+      "value": 58,
+      "displayValue": "58",
       "unit": "count",
       "source": "GitHub REST",
       "scope": "Owned public repositories",
       "measurementPeriod": null,
-      "lastSuccessfulAt": "2026-12-11T15:09:06+00:00",
-      "lastAttemptedAt": "2026-12-11T15:09:06+00:00",
+      "lastSuccessfulAt": "2026-12-14T16:59:11+00:00",
+      "lastAttemptedAt": "2026-12-14T16:59:11+00:00",
       "verificationStatus": "verified",
       "status": "current",
       "evidenceUrl": "https://api.github.com/users/brajesh31-dev"
@@ -58,8 +58,8 @@
       "source": "GitHub REST",
       "scope": "Owned public non-forks",
       "measurementPeriod": null,
-      "lastSuccessfulAt": "2026-12-11T15:09:06+00:00",
-      "lastAttemptedAt": "2026-12-11T15:09:06+00:00",
+      "lastSuccessfulAt": "2026-12-14T16:59:11+00:00",
+      "lastAttemptedAt": "2026-12-14T16:59:11+00:00",
       "verificationStatus": "verified",
       "status": "current",
       "evidenceUrl": "https://api.github.com/users/brajesh31-dev"
@@ -67,17 +67,17 @@
     {
       "metricId": "contributions",
       "label": "Contributions",
-      "value": 8450,
-      "displayValue": "8,450",
+      "value": 12713,
+      "displayValue": "12,713",
       "unit": "count",
       "source": "GitHub GraphQL",
       "scope": "Public contribution calendar · 365 days",
       "measurementPeriod": {
-        "from": "2025-12-12",
-        "through": "2026-12-11"
+        "from": "2025-12-15",
+        "through": "2026-12-14"
       },
-      "lastSuccessfulAt": "2026-12-11T15:09:06+00:00",
-      "lastAttemptedAt": "2026-12-11T15:09:06+00:00",
+      "lastSuccessfulAt": "2026-12-14T16:59:11+00:00",
+      "lastAttemptedAt": "2026-12-14T16:59:11+00:00",
       "verificationStatus": "verified",
       "status": "current",
       "evidenceUrl": "https://docs.github.com/en/graphql/reference/objects#contributionscollection"
@@ -85,17 +85,17 @@
     {
       "metricId": "pull-requests",
       "label": "Pull requests",
-      "value": 0,
-      "displayValue": "0",
+      "value": 6,
+      "displayValue": "6",
       "unit": "count",
       "source": "GitHub public PR search",
       "scope": "Public PRs authored · 365 days",
       "measurementPeriod": {
-        "from": "2025-12-12",
-        "through": "2026-12-11"
+        "from": "2025-12-15",
+        "through": "2026-12-14"
       },
-      "lastSuccessfulAt": "2026-12-11T15:09:06+00:00",
-      "lastAttemptedAt": "2026-12-11T15:09:06+00:00",
+      "lastSuccessfulAt": "2026-12-14T16:59:11+00:00",
+      "lastAttemptedAt": "2026-12-14T16:59:11+00:00",
       "verificationStatus": "verified",
       "status": "current",
       "evidenceUrl": "https://github.com/search?q=author%3Abrajesh31-dev+is%3Apr+is%3Apublic&type=pullrequests"
