@@ -63,5 +63,7 @@ def render(desc,awesome_available=False):
            "### Coding Statistics & Productivity",row(orig(2,50),art("summary",50)),row(orig(4,48),art("activity-field-guide",48)),pair("breakdown","monthly"),
            "### Contribution Activity",row(orig(7,100)),row(art("chronicle")),pair("contribution-dna","fingerprint"),row(art("pulse")),
            "### Repository Intelligence",pair("growth","freshness"),row(art("engineering-health")),row(art("open-source")),
-           "### Releases, Milestones & Developer Impact",row(art("release-timeline")),row(art("packages")),row(art("workflows")),row(orig(6,100)),row(art("milestones")),row(art("impact")),row(art("divider"))]
+           "### Releases, Milestones & Developer Impact",row(art("release-timeline")),row(art("packages")),
+           '<p align="center"><a href="./profile-system/documentation/engineering/package-catalog.md"><strong>Browse the package catalog</strong></a> · <a href="https://github.com/brajesh31-dev?tab=packages&amp;visibility=public">Live GitHub Packages directory</a><br><sub>The download chart tracks npmjs.com only.</sub></p>',
+           row(art("workflows")),row(orig(6,100)),row(art("milestones")),row(art("impact")),row(art("divider"))]
     return "\n\n".join(parts)+"\n"
