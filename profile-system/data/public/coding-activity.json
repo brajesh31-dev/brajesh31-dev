@@ -2,7 +2,7 @@
   "version": 1,
   "username": "brajesh31-dev",
   "clock": {
-    "status": "current",
+    "status": "cached",
     "lastSuccessfulAt": "2026-12-14T17:01:56+00:00",
     "data": {
       "from": "2025-12-14",
@@ -39,7 +39,7 @@
   },
   "weather": {
     "status": "current",
-    "lastSuccessfulAt": "2026-12-14T17:01:19+00:00",
+    "lastSuccessfulAt": "2026-12-15T13:58:14+00:00",
     "data": {
       "weeks": [
         {
@@ -70,7 +70,7 @@
         {
           "from": "2026-11-23",
           "to": "2026-11-29",
-          "count": 13
+          "count": 12
         },
         {
           "from": "2026-11-30",
