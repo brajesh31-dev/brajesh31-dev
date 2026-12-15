@@ -4,129 +4,129 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-14T17:01:19+00:00",
-      "lastSuccessfulAt": "2026-12-14T17:01:19+00:00",
+      "lastAttemptedAt": "2026-12-15T13:58:14+00:00",
+      "lastSuccessfulAt": "2026-12-15T13:58:14+00:00",
       "errorCategory": null,
       "data": {
-        "followers": 3,
-        "repositories": 58,
+        "followers": 4,
+        "repositories": 102,
         "stars": 0,
         "createdAt": "2025-01-27",
         "recent": [
           {
-            "name": "chroma-crucible-ui",
-            "url": "https://github.com/brajesh31-dev/chroma-crucible-ui",
-            "description": "Stained-glass and molten-enamel motion in six native Web Components.",
+            "name": "floramesh-js",
+            "url": "https://github.com/brajesh31-dev/floramesh-js",
+            "description": "FloraMesh JS · Procedural vegetation for Three.js and WebGPU",
             "language": "JavaScript",
-            "pushedAt": "2026-12-14T16:50:26+00:00",
+            "pushedAt": "2026-12-15T13:54:30+00:00",
             "stars": 0
           },
           {
-            "name": "tideglass-ui",
-            "url": "https://github.com/brajesh31-dev/tideglass-ui",
-            "description": "Animation-led bathymetric Web Components for responsive interfaces.",
+            "name": "amber-causeway-ui",
+            "url": "https://github.com/brajesh31-dev/amber-causeway-ui",
+            "description": "Bridge-light web components: checkpoint routes, signal duty cycles and fixture reserves.",
             "language": "JavaScript",
-            "pushedAt": "2026-12-14T16:50:00+00:00",
+            "pushedAt": "2026-12-15T13:47:00+00:00",
             "stars": 0
           },
           {
-            "name": "kiln-atlas-ui",
-            "url": "https://github.com/brajesh31-dev/kiln-atlas-ui",
-            "description": "Six ceramic-studio Web Components with tactile, material-driven motion.",
-            "language": "JavaScript",
-            "pushedAt": "2026-12-14T16:49:59+00:00",
+            "name": "PopForge-3D",
+            "url": "https://github.com/brajesh31-dev/PopForge-3D",
+            "description": "A tactile first-person bubble-popping playground by Brajesh Kumar, built with TypeScript, Three.js, and Rapier. Play in your browser on desktop or touch.",
+            "language": "TypeScript",
+            "pushedAt": "2026-12-15T13:28:41+00:00",
             "stars": 0
           }
         ],
         "latestCreated": [
           {
-            "id": 1496539231,
-            "name": "moss-circuit-ui",
-            "url": "https://github.com/brajesh31-dev/moss-circuit-ui",
-            "description": "An original botanical workbench with eight browser-native controls, from dew, moss and mycelium to slow material motion.",
+            "id": 1497340691,
+            "name": "shotreel-3d",
+            "url": "https://github.com/brajesh31-dev/shotreel-3d",
+            "description": "ShotReel 3D — Storyboard camera moves in Three.js and export WebM films.",
             "language": "JavaScript",
-            "createdAt": "2026-12-14T15:37:57+00:00",
+            "createdAt": "2026-12-15T06:05:12+00:00",
             "stars": 0
           },
           {
-            "id": 1496436269,
-            "name": "enamel-orbit-ui",
-            "url": "https://github.com/brajesh31-dev/enamel-orbit-ui",
-            "description": "Eight original enamel and cloisonne-inspired browser instruments with staged material motion and independent packages.",
+            "id": 1497339530,
+            "name": "fencecraft-3d",
+            "url": "https://github.com/brajesh31-dev/fencecraft-3d",
+            "description": "FenceCraft 3D — A procedural Three.js editor for five timber fence types with terrain checks and camera tours.",
             "language": "JavaScript",
-            "createdAt": "2026-12-14T14:19:26+00:00",
+            "createdAt": "2026-12-15T06:03:50+00:00",
             "stars": 0
           },
           {
-            "id": 1496422290,
-            "name": "sable-observatory-ui",
-            "url": "https://github.com/brajesh31-dev/sable-observatory-ui",
-            "description": "Eight original optical astronomy controls with a fictional star atlas, real instrument motion, and standalone packages.",
+            "id": 1497334561,
+            "name": "framepulse-3d",
+            "url": "https://github.com/brajesh31-dev/framepulse-3d",
+            "description": "FramePulse 3D — Browser 3D performance profiling, adaptive quality and frame pacing for three.js",
             "language": "JavaScript",
-            "createdAt": "2026-12-14T14:08:23+00:00",
+            "createdAt": "2026-12-15T05:58:22+00:00",
             "stars": 0
           },
           {
-            "id": 1496422005,
-            "name": "frost-signal-ui",
-            "url": "https://github.com/brajesh31-dev/frost-signal-ui",
-            "description": "Eight original winter-shelter instruments and practical browser controls with staged motion and standalone packages.",
+            "id": 1497198238,
+            "name": "cragforge-3d",
+            "url": "https://github.com/brajesh31-dev/cragforge-3d",
+            "description": "Draw terrain footprints and generate watertight procedural rock fields and cliffs in a Three.js workshop. Inspect the mesh, material, and topology live.",
             "language": "JavaScript",
-            "createdAt": "2026-12-14T14:08:10+00:00",
+            "createdAt": "2026-12-15T03:11:45+00:00",
             "stars": 0
           },
           {
-            "id": 1496421739,
-            "name": "bamboo-weave-ui",
-            "url": "https://github.com/brajesh31-dev/bamboo-weave-ui",
-            "description": "Original bamboo-weaving and lacquer controls with eight distinct staged-motion Web Components and standalone packages.",
-            "language": "JavaScript",
-            "createdAt": "2026-12-14T14:07:59+00:00",
+            "id": 1497148601,
+            "name": "timbergrid-studio",
+            "url": "https://github.com/brajesh31-dev/timbergrid-studio",
+            "description": "TimberGrid Studio — design timber-frame facades and export PNG or JSON.",
+            "language": "TypeScript",
+            "createdAt": "2026-12-15T02:11:20+00:00",
             "stars": 0
           },
           {
-            "id": 1496402383,
-            "name": "lantern-current-ui",
-            "url": "https://github.com/brajesh31-dev/lantern-current-ui",
-            "description": "Eight original river and lantern instruments built with layered vector art, staged motion and standalone Web Components.",
+            "id": 1497144254,
+            "name": "tidepost-gazette-ui",
+            "url": "https://github.com/brajesh31-dev/tidepost-gazette-ui",
+            "description": "Ten newsroom components featuring an original brass hand press, retained proof impressions, and editorial planning tools.",
             "language": "JavaScript",
-            "createdAt": "2026-12-14T13:52:59+00:00",
+            "createdAt": "2026-12-15T02:06:00+00:00",
             "stars": 0
           },
           {
-            "id": 1496402174,
-            "name": "ink-meridian-ui",
-            "url": "https://github.com/brajesh31-dev/ink-meridian-ui",
-            "description": "Eight tactile, browser-native mapmaking controls with original paper and brass artwork and standalone packages.",
+            "id": 1497143727,
+            "name": "kite-atlas-ui",
+            "url": "https://github.com/brajesh31-dev/kite-atlas-ui",
+            "description": "Ten travel instruments centered on a tactile etched atlas and a movable glass viewfinder.",
             "language": "JavaScript",
-            "createdAt": "2026-12-14T13:52:49+00:00",
+            "createdAt": "2026-12-15T02:05:22+00:00",
             "stars": 0
           },
           {
-            "id": 1496397950,
-            "name": "porcelain-traverse-ui",
-            "url": "https://github.com/brajesh31-dev/porcelain-traverse-ui",
-            "description": "Eight original kiln, glaze, and porcelain handcraft controls with layered motion and standalone Web Component packages.",
+            "id": 1497143485,
+            "name": "lacquer-score-ui",
+            "url": "https://github.com/brajesh31-dev/lacquer-score-ui",
+            "description": "Ten rhythm-studio components with a physical silent beat board, measured rebound, and independent practice instruments.",
             "language": "JavaScript",
-            "createdAt": "2026-12-14T13:49:45+00:00",
+            "createdAt": "2026-12-15T02:05:06+00:00",
             "stars": 0
           },
           {
-            "id": 1496380996,
-            "name": "chromaforge-transit-ui",
-            "url": "https://github.com/brajesh31-dev/chromaforge-transit-ui",
-            "description": "Eight cel-animated transit controls with original vector artwork, responsive motion, and standalone Web Component packages.",
+            "id": 1497142387,
+            "name": "floramesh-js",
+            "url": "https://github.com/brajesh31-dev/floramesh-js",
+            "description": "FloraMesh JS · Procedural vegetation for Three.js and WebGPU",
             "language": "JavaScript",
-            "createdAt": "2026-12-14T13:36:26+00:00",
+            "createdAt": "2026-12-15T02:03:46+00:00",
             "stars": 0
           },
           {
-            "id": 1496373187,
-            "name": "relay-canopy-ui",
-            "url": "https://github.com/brajesh31-dev/relay-canopy-ui",
-            "description": "Eight browser-native forest weather instruments with layered artwork, staged movement, and standalone packages.",
-            "language": "JavaScript",
-            "createdAt": "2026-12-14T13:30:06+00:00",
+            "id": 1497140252,
+            "name": "arcatlas",
+            "url": "https://github.com/brajesh31-dev/arcatlas",
+            "description": "An offline-capable story-map editor for plotting routes, sequencing scenes, and exporting reader or presentation views.",
+            "language": "HTML",
+            "createdAt": "2026-12-15T02:00:59+00:00",
             "stars": 0
           }
         ],
@@ -161,39 +161,83 @@
           "Student-Awareness-and-Acceptance-of-Blockchain-Authentication-in-IoT",
           "Taskora",
           "VerityCore",
+          "amber-causeway-ui",
+          "arcatlas",
           "bamboo-weave-ui",
+          "basalt-dispatch-ui",
           "brajesh31-dev",
+          "caliper-study-ui",
           "chroma-crucible-ui",
           "chromaforge-transit-ui",
+          "cinderfolio-ui",
+          "cinnabar-inlay-ui",
+          "cragforge-3d",
           "enamel-orbit-ui",
+          "feldspar-lab-ui",
+          "fencecraft-3d",
+          "floramesh-js",
           "foldwater-ui",
+          "framepulse-3d",
           "frost-signal-ui",
+          "garnet-console-ui",
+          "glasshouse-index-ui",
+          "halation-bench-ui",
           "halftone-relay-ui",
           "ink-meridian-ui",
           "ion-canticle-ui",
+          "iris-cabinet-ui",
+          "juniper-abacus-ui",
+          "kelp-ledger-ui",
           "kiln-atlas-ui",
+          "kite-atlas-ui",
+          "kiteglass-ui",
+          "lacquer-score-ui",
           "lantern-current-ui",
+          "lantern-market-ui",
+          "lapis-orrery-ui",
+          "linseed-foundry-ui",
           "lumen-weir-ui",
+          "marrowtide-ui",
+          "mezzotint-rail-ui",
+          "mica-rain-ui",
+          "mineral-relay-ui",
+          "monsoon-terminal-ui",
+          "moonkiln-ui",
           "moss-circuit-ui",
+          "opal-archive-ui",
           "oralvision-ai",
           "orbit-loom-ui",
           "papersignal-ui",
+          "porcelain-parcel-ui",
           "porcelain-traverse-ui",
           "pulpkit-ui",
+          "rainprint-press-ui",
           "relay-canopy-ui",
+          "rime-atrium-ui",
           "rivet-aspect-ui",
           "sable-observatory-ui",
+          "screenprint-relay-ui",
           "sealcurrent-ui",
+          "shoji-reservoir-ui",
+          "shotreel-3d",
+          "slate-causeway-ui",
+          "soot-binding-ui",
           "swatch-relief-ui",
           "swatch-wave-ui",
           "taskforge-ai",
+          "terracotta-spindle-ui",
+          "thermal-loom-ui",
           "tideglass-ui",
-          "vapordeck-ui"
+          "tidepost-gazette-ui",
+          "timbergrid-studio",
+          "vapordeck-ui",
+          "verdigris-index-ui",
+          "vermilion-switchboard-ui"
         ],
         "languages": [
           {
             "name": "JavaScript",
-            "repositories": 33
+            "repositories": 75
           },
           {
             "name": "Python",
@@ -201,11 +245,11 @@
           },
           {
             "name": "TypeScript",
-            "repositories": 4
+            "repositories": 5
           },
           {
             "name": "HTML",
-            "repositories": 2
+            "repositories": 3
           },
           {
             "name": "Jupyter Notebook",
@@ -222,32 +266,27 @@
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-14T17:01:19+00:00",
-      "lastSuccessfulAt": "2026-12-14T17:01:19+00:00",
+      "lastAttemptedAt": "2026-12-15T13:58:14+00:00",
+      "lastSuccessfulAt": "2026-12-15T13:58:14+00:00",
       "errorCategory": null,
       "data": {
         "total": 6,
-        "from": "2025-12-15",
-        "to": "2026-12-14"
+        "from": "2025-12-16",
+        "to": "2026-12-15"
       }
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "current",
-      "lastAttemptedAt": "2026-12-14T17:01:19+00:00",
-      "lastSuccessfulAt": "2026-12-14T17:01:19+00:00",
+      "lastAttemptedAt": "2026-12-15T13:58:14+00:00",
+      "lastSuccessfulAt": "2026-12-15T13:58:14+00:00",
       "errorCategory": null,
       "data": {
-        "total": 12851,
-        "from": "2025-12-15",
-        "to": "2026-12-14",
-        "activeDays": 20,
+        "total": 16340,
+        "from": "2025-12-16",
+        "to": "2026-12-15",
+        "activeDays": 21,
         "calendarWeeks": [
-          {
-            "from": "2025-12-15",
-            "to": "2025-12-21",
-            "count": 0
-          },
           {
             "from": "2025-12-22",
             "to": "2025-12-28",
@@ -491,7 +530,7 @@
           {
             "from": "2026-11-23",
             "to": "2026-11-29",
-            "count": 13
+            "count": 12
           },
           {
             "from": "2026-11-30",
@@ -504,8 +543,8 @@
             "count": 8636
           }
         ],
-        "weeklyFrom": "2025-12-16",
-        "weeklyTo": "2026-12-14",
+        "weeklyFrom": "2025-12-17",
+        "weeklyTo": "2026-12-15",
         "weekly": [
           0,
           0,
@@ -556,9 +595,9 @@
           0,
           0,
           0,
-          15,
-          2085,
-          10751
+          16,
+          5963,
+          10361
         ]
       }
     },
@@ -589,8 +628,8 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-14T17:01:19+00:00",
-      "lastSuccessfulAt": "2026-12-14T17:01:19+00:00",
+      "lastAttemptedAt": "2026-12-15T13:58:14+00:00",
+      "lastSuccessfulAt": "2026-12-15T13:58:14+00:00",
       "errorCategory": null,
       "data": {
         "packages": [
@@ -604,17 +643,16 @@
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-14T17:01:19+00:00",
-      "lastSuccessfulAt": "2026-12-14T17:01:19+00:00",
+      "lastAttemptedAt": "2026-12-15T13:58:14+00:00",
+      "lastSuccessfulAt": "2026-12-15T13:58:14+00:00",
       "errorCategory": null,
       "data": {
-        "from": "2026-09-15",
-        "to": "2026-12-13",
+        "from": "2026-09-16",
+        "to": "2026-12-14",
         "packages": [
           "vfx-ui-anime"
         ],
         "daily": [
-          0,
           0,
           0,
           0,
@@ -703,12 +741,13 @@
           10,
           5,
           0,
-          1
+          1,
+          11
         ],
         "totals": {
-          "7": 23,
-          "30": 434,
-          "90": 434
+          "7": 31,
+          "30": 445,
+          "90": 445
         }
       }
     }
