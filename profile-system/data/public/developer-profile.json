@@ -20,27 +20,27 @@
   ],
   "recentRepositories": [
     {
-      "name": "chroma-crucible-ui",
-      "url": "https://github.com/brajesh31-dev/chroma-crucible-ui",
-      "description": "Stained-glass and molten-enamel motion in six native Web Components.",
+      "name": "floramesh-js",
+      "url": "https://github.com/brajesh31-dev/floramesh-js",
+      "description": "FloraMesh JS · Procedural vegetation for Three.js and WebGPU",
       "language": "JavaScript",
-      "pushedAt": "2026-12-14T16:50:26+00:00",
+      "pushedAt": "2026-12-15T13:54:30+00:00",
       "stars": 0
     },
     {
-      "name": "tideglass-ui",
-      "url": "https://github.com/brajesh31-dev/tideglass-ui",
-      "description": "Animation-led bathymetric Web Components for responsive interfaces.",
+      "name": "amber-causeway-ui",
+      "url": "https://github.com/brajesh31-dev/amber-causeway-ui",
+      "description": "Bridge-light web components: checkpoint routes, signal duty cycles and fixture reserves.",
       "language": "JavaScript",
-      "pushedAt": "2026-12-14T16:50:00+00:00",
+      "pushedAt": "2026-12-15T13:47:00+00:00",
       "stars": 0
     },
     {
-      "name": "kiln-atlas-ui",
-      "url": "https://github.com/brajesh31-dev/kiln-atlas-ui",
-      "description": "Six ceramic-studio Web Components with tactile, material-driven motion.",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-14T16:49:59+00:00",
+      "name": "PopForge-3D",
+      "url": "https://github.com/brajesh31-dev/PopForge-3D",
+      "description": "A tactile first-person bubble-popping playground by Brajesh Kumar, built with TypeScript, Three.js, and Rapier. Play in your browser on desktop or touch.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-15T13:28:41+00:00",
       "stars": 0
     }
   ],
@@ -95,7 +95,7 @@
   "languages": [
     {
       "name": "JavaScript",
-      "repositories": 33
+      "repositories": 75
     },
     {
       "name": "Python",
@@ -103,11 +103,11 @@
     },
     {
       "name": "TypeScript",
-      "repositories": 4
+      "repositories": 5
     },
     {
       "name": "HTML",
-      "repositories": 2
+      "repositories": 3
     },
     {
       "name": "Jupyter Notebook",
@@ -123,22 +123,22 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-14T17:01:19+00:00",
-      "lastSuccessfulAt": "2026-12-14T17:01:19+00:00",
+      "lastAttemptedAt": "2026-12-15T13:58:14+00:00",
+      "lastSuccessfulAt": "2026-12-15T13:58:14+00:00",
       "errorCategory": null
     },
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-14T17:01:19+00:00",
-      "lastSuccessfulAt": "2026-12-14T17:01:19+00:00",
+      "lastAttemptedAt": "2026-12-15T13:58:14+00:00",
+      "lastSuccessfulAt": "2026-12-15T13:58:14+00:00",
       "errorCategory": null
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "current",
-      "lastAttemptedAt": "2026-12-14T17:01:19+00:00",
-      "lastSuccessfulAt": "2026-12-14T17:01:19+00:00",
+      "lastAttemptedAt": "2026-12-15T13:58:14+00:00",
+      "lastSuccessfulAt": "2026-12-15T13:58:14+00:00",
       "errorCategory": null
     },
     "wakatime": {
@@ -165,15 +165,15 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-14T17:01:19+00:00",
-      "lastSuccessfulAt": "2026-12-14T17:01:19+00:00",
+      "lastAttemptedAt": "2026-12-15T13:58:14+00:00",
+      "lastSuccessfulAt": "2026-12-15T13:58:14+00:00",
       "errorCategory": null
     },
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-14T17:01:19+00:00",
-      "lastSuccessfulAt": "2026-12-14T17:01:19+00:00",
+      "lastAttemptedAt": "2026-12-15T13:58:14+00:00",
+      "lastSuccessfulAt": "2026-12-15T13:58:14+00:00",
       "errorCategory": null
     },
     "achievements": {
