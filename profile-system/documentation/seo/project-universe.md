@@ -2,108 +2,151 @@
 
 Animated repository visualizations for [Brajesh Kumar](https://github.com/brajesh31-dev) (brajesh31-dev, previously brajesh31).
 
-58 public repositories on GitHub. The visualization inventory covers 58 eligible repositories with 0 stars.
+102 public repositories on GitHub. The visualization inventory covers 102 eligible repositories with 0 stars.
 
 The inventory includes the profile repository when eligible. Recent views exclude forks, archived and disabled repositories. Newness follows repository creation time. Language totals sum GitHub language bytes across eligible repositories.
 
-Published snapshot verified 2026-12-14T17:01:54+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
+Published snapshot verified 2026-12-15T13:59:01+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
 The graphics respect reduced-motion preferences. The links and repository details below are available independently of the animations.
 
 [Interactive profile on GitHub](https://github.com/brajesh31-dev) · [Portfolio](https://brajesh31.com/) · [Developer Universe archive](https://brajesh31-dev.github.io/brajesh31-dev/project-universe/)
 
 ## Project Constellation
 
-The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: moss-circuit-ui, enamel-orbit-ui, sable-observatory-ui, frost-signal-ui
+The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: shotreel-3d, fencecraft-3d, framepulse-3d, cragforge-3d
 
-- [moss-circuit-ui](https://github.com/brajesh31-dev/moss-circuit-ui) · 2026-12-14 · JavaScript · 0 stars
-- [enamel-orbit-ui](https://github.com/brajesh31-dev/enamel-orbit-ui) · 2026-12-14 · JavaScript · 0 stars
-- [sable-observatory-ui](https://github.com/brajesh31-dev/sable-observatory-ui) · 2026-12-14 · JavaScript · 0 stars
-- [frost-signal-ui](https://github.com/brajesh31-dev/frost-signal-ui) · 2026-12-14 · JavaScript · 0 stars
+- [shotreel-3d](https://github.com/brajesh31-dev/shotreel-3d) · 2026-12-15 · JavaScript · 0 stars
+- [fencecraft-3d](https://github.com/brajesh31-dev/fencecraft-3d) · 2026-12-15 · JavaScript · 0 stars
+- [framepulse-3d](https://github.com/brajesh31-dev/framepulse-3d) · 2026-12-15 · JavaScript · 0 stars
+- [cragforge-3d](https://github.com/brajesh31-dev/cragforge-3d) · 2026-12-15 · JavaScript · 0 stars
 
 ## Project Launch Sequence
 
-An animated timeline shows the selected repositories in creation order, oldest first. Repositories: lantern-current-ui, bamboo-weave-ui, frost-signal-ui, sable-observatory-ui, enamel-orbit-ui, moss-circuit-ui
+An animated timeline shows the selected repositories in creation order, oldest first. Repositories: tidepost-gazette-ui, timbergrid-studio, cragforge-3d, framepulse-3d, fencecraft-3d, shotreel-3d
 
-- [lantern-current-ui](https://github.com/brajesh31-dev/lantern-current-ui) · 2026-12-14 · JavaScript · 0 stars
-  Eight original river and lantern instruments built with layered vector art, staged motion and standalone Web Components.
-- [bamboo-weave-ui](https://github.com/brajesh31-dev/bamboo-weave-ui) · 2026-12-14 · JavaScript · 0 stars
-  Original bamboo-weaving and lacquer controls with eight distinct staged-motion Web Components and standalone packages.
-- [frost-signal-ui](https://github.com/brajesh31-dev/frost-signal-ui) · 2026-12-14 · JavaScript · 0 stars
-  Eight original winter-shelter instruments and practical browser controls with staged motion and standalone packages.
-- [sable-observatory-ui](https://github.com/brajesh31-dev/sable-observatory-ui) · 2026-12-14 · JavaScript · 0 stars
-  Eight original optical astronomy controls with a fictional star atlas, real instrument motion, and standalone packages.
-- [enamel-orbit-ui](https://github.com/brajesh31-dev/enamel-orbit-ui) · 2026-12-14 · JavaScript · 0 stars
-  Eight original enamel and cloisonne-inspired browser instruments with staged material motion and independent packages.
-- [moss-circuit-ui](https://github.com/brajesh31-dev/moss-circuit-ui) · 2026-12-14 · JavaScript · 0 stars
-  An original botanical workbench with eight browser-native controls, from dew, moss and mycelium to slow material motion.
+- [tidepost-gazette-ui](https://github.com/brajesh31-dev/tidepost-gazette-ui) · 2026-12-15 · JavaScript · 0 stars
+  Ten newsroom components featuring an original brass hand press, retained proof impressions, and editorial planning tools.
+- [timbergrid-studio](https://github.com/brajesh31-dev/timbergrid-studio) · 2026-12-15 · TypeScript · 0 stars
+  TimberGrid Studio — design timber-frame facades and export PNG or JSON.
+- [cragforge-3d](https://github.com/brajesh31-dev/cragforge-3d) · 2026-12-15 · JavaScript · 0 stars
+  Draw terrain footprints and generate watertight procedural rock fields and cliffs in a Three.js workshop. Inspect the mesh, material, and topology live.
+- [framepulse-3d](https://github.com/brajesh31-dev/framepulse-3d) · 2026-12-15 · JavaScript · 0 stars
+  FramePulse 3D — Browser 3D performance profiling, adaptive quality and frame pacing for three.js
+- [fencecraft-3d](https://github.com/brajesh31-dev/fencecraft-3d) · 2026-12-15 · JavaScript · 0 stars
+  FenceCraft 3D — A procedural Three.js editor for five timber fence types with terrain checks and camera tours.
+- [shotreel-3d](https://github.com/brajesh31-dev/shotreel-3d) · 2026-12-15 · JavaScript · 0 stars
+  ShotReel 3D — Storyboard camera moves in Three.js and export WebM films.
 
 ## Developer Repo Galaxy
 
-Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: moss-circuit-ui, enamel-orbit-ui, sable-observatory-ui, frost-signal-ui, bamboo-weave-ui, lantern-current-ui, ink-meridian-ui, porcelain-traverse-ui, chromaforge-transit-ui, relay-canopy-ui
+Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: shotreel-3d, fencecraft-3d, framepulse-3d, cragforge-3d, timbergrid-studio, tidepost-gazette-ui, kite-atlas-ui, lacquer-score-ui, floramesh-js, arcatlas
 
-- [moss-circuit-ui](https://github.com/brajesh31-dev/moss-circuit-ui) · 2026-12-14 · JavaScript · 0 stars
-- [enamel-orbit-ui](https://github.com/brajesh31-dev/enamel-orbit-ui) · 2026-12-14 · JavaScript · 0 stars
-- [sable-observatory-ui](https://github.com/brajesh31-dev/sable-observatory-ui) · 2026-12-14 · JavaScript · 0 stars
-- [frost-signal-ui](https://github.com/brajesh31-dev/frost-signal-ui) · 2026-12-14 · JavaScript · 0 stars
-- [bamboo-weave-ui](https://github.com/brajesh31-dev/bamboo-weave-ui) · 2026-12-14 · JavaScript · 0 stars
-- [lantern-current-ui](https://github.com/brajesh31-dev/lantern-current-ui) · 2026-12-14 · JavaScript · 0 stars
-- [ink-meridian-ui](https://github.com/brajesh31-dev/ink-meridian-ui) · 2026-12-14 · JavaScript · 0 stars
-- [porcelain-traverse-ui](https://github.com/brajesh31-dev/porcelain-traverse-ui) · 2026-12-14 · JavaScript · 0 stars
-- [chromaforge-transit-ui](https://github.com/brajesh31-dev/chromaforge-transit-ui) · 2026-12-14 · JavaScript · 0 stars
-- [relay-canopy-ui](https://github.com/brajesh31-dev/relay-canopy-ui) · 2026-12-14 · JavaScript · 0 stars
+- [shotreel-3d](https://github.com/brajesh31-dev/shotreel-3d) · 2026-12-15 · JavaScript · 0 stars
+- [fencecraft-3d](https://github.com/brajesh31-dev/fencecraft-3d) · 2026-12-15 · JavaScript · 0 stars
+- [framepulse-3d](https://github.com/brajesh31-dev/framepulse-3d) · 2026-12-15 · JavaScript · 0 stars
+- [cragforge-3d](https://github.com/brajesh31-dev/cragforge-3d) · 2026-12-15 · JavaScript · 0 stars
+- [timbergrid-studio](https://github.com/brajesh31-dev/timbergrid-studio) · 2026-12-15 · TypeScript · 0 stars
+- [tidepost-gazette-ui](https://github.com/brajesh31-dev/tidepost-gazette-ui) · 2026-12-15 · JavaScript · 0 stars
+- [kite-atlas-ui](https://github.com/brajesh31-dev/kite-atlas-ui) · 2026-12-15 · JavaScript · 0 stars
+- [lacquer-score-ui](https://github.com/brajesh31-dev/lacquer-score-ui) · 2026-12-15 · JavaScript · 0 stars
+- [floramesh-js](https://github.com/brajesh31-dev/floramesh-js) · 2026-12-15 · JavaScript · 0 stars
+- [arcatlas](https://github.com/brajesh31-dev/arcatlas) · 2026-12-15 · HTML · 0 stars
 
 ## Developer Solar System
 
-Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (19,277,512 bytes), Python (4,860,174 bytes), TypeScript (2,610,356 bytes), HTML (1,753,390 bytes), CSS (255,224 bytes), Jupyter Notebook (51,264 bytes), PowerShell (29,926 bytes), Shell (29,925 bytes), Dockerfile (12,871 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes)
+Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (22,260,224 bytes), Python (4,895,513 bytes), HTML (4,124,465 bytes), TypeScript (2,886,591 bytes), CSS (340,348 bytes), Jupyter Notebook (51,264 bytes), PowerShell (30,219 bytes), Shell (29,925 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes)
 
-- [moss-circuit-ui](https://github.com/brajesh31-dev/moss-circuit-ui) · 2026-12-14 · JavaScript · 0 stars
-- [enamel-orbit-ui](https://github.com/brajesh31-dev/enamel-orbit-ui) · 2026-12-14 · JavaScript · 0 stars
-- [sable-observatory-ui](https://github.com/brajesh31-dev/sable-observatory-ui) · 2026-12-14 · JavaScript · 0 stars
-- [frost-signal-ui](https://github.com/brajesh31-dev/frost-signal-ui) · 2026-12-14 · JavaScript · 0 stars
-- [bamboo-weave-ui](https://github.com/brajesh31-dev/bamboo-weave-ui) · 2026-12-14 · JavaScript · 0 stars
-- [lantern-current-ui](https://github.com/brajesh31-dev/lantern-current-ui) · 2026-12-14 · JavaScript · 0 stars
-- [ink-meridian-ui](https://github.com/brajesh31-dev/ink-meridian-ui) · 2026-12-14 · JavaScript · 0 stars
-- [porcelain-traverse-ui](https://github.com/brajesh31-dev/porcelain-traverse-ui) · 2026-12-14 · JavaScript · 0 stars
-- [chromaforge-transit-ui](https://github.com/brajesh31-dev/chromaforge-transit-ui) · 2026-12-14 · JavaScript · 0 stars
-- [relay-canopy-ui](https://github.com/brajesh31-dev/relay-canopy-ui) · 2026-12-14 · JavaScript · 0 stars
-- [brajesh31-dev](https://github.com/brajesh31-dev/brajesh31-dev) · 2026-11-25 · TypeScript · 0 stars
-- [chroma-crucible-ui](https://github.com/brajesh31-dev/chroma-crucible-ui) · 2026-12-14 · JavaScript · 0 stars
-- [tideglass-ui](https://github.com/brajesh31-dev/tideglass-ui) · 2026-12-14 · JavaScript · 0 stars
+- [shotreel-3d](https://github.com/brajesh31-dev/shotreel-3d) · 2026-12-15 · JavaScript · 0 stars
+- [fencecraft-3d](https://github.com/brajesh31-dev/fencecraft-3d) · 2026-12-15 · JavaScript · 0 stars
+- [framepulse-3d](https://github.com/brajesh31-dev/framepulse-3d) · 2026-12-15 · JavaScript · 0 stars
+- [cragforge-3d](https://github.com/brajesh31-dev/cragforge-3d) · 2026-12-15 · JavaScript · 0 stars
+- [timbergrid-studio](https://github.com/brajesh31-dev/timbergrid-studio) · 2026-12-15 · TypeScript · 0 stars
+- [tidepost-gazette-ui](https://github.com/brajesh31-dev/tidepost-gazette-ui) · 2026-12-15 · JavaScript · 0 stars
+- [kite-atlas-ui](https://github.com/brajesh31-dev/kite-atlas-ui) · 2026-12-15 · JavaScript · 0 stars
+- [lacquer-score-ui](https://github.com/brajesh31-dev/lacquer-score-ui) · 2026-12-15 · JavaScript · 0 stars
+- [floramesh-js](https://github.com/brajesh31-dev/floramesh-js) · 2026-12-15 · JavaScript · 0 stars
+- [arcatlas](https://github.com/brajesh31-dev/arcatlas) · 2026-12-15 · HTML · 0 stars
+- [amber-causeway-ui](https://github.com/brajesh31-dev/amber-causeway-ui) · 2026-12-15 · JavaScript · 0 stars
+- [PopForge-3D](https://github.com/brajesh31-dev/PopForge-3D) · 2026-12-13 · TypeScript · 0 stars
 
 ## Commit Metro
 
-Trains travel along primary-language routes with repository stations and a shared profile interchange. Repositories: moss-circuit-ui, enamel-orbit-ui, sable-observatory-ui, frost-signal-ui, bamboo-weave-ui, lantern-current-ui, ink-meridian-ui, porcelain-traverse-ui, chromaforge-transit-ui, relay-canopy-ui
+Trains travel along primary-language routes with repository stations and a shared profile interchange. Repositories: shotreel-3d, fencecraft-3d, framepulse-3d, cragforge-3d, timbergrid-studio, tidepost-gazette-ui, kite-atlas-ui, lacquer-score-ui, floramesh-js, arcatlas
 
-- [moss-circuit-ui](https://github.com/brajesh31-dev/moss-circuit-ui) · 2026-12-14 · JavaScript · 0 stars
-- [enamel-orbit-ui](https://github.com/brajesh31-dev/enamel-orbit-ui) · 2026-12-14 · JavaScript · 0 stars
-- [sable-observatory-ui](https://github.com/brajesh31-dev/sable-observatory-ui) · 2026-12-14 · JavaScript · 0 stars
-- [frost-signal-ui](https://github.com/brajesh31-dev/frost-signal-ui) · 2026-12-14 · JavaScript · 0 stars
-- [bamboo-weave-ui](https://github.com/brajesh31-dev/bamboo-weave-ui) · 2026-12-14 · JavaScript · 0 stars
-- [lantern-current-ui](https://github.com/brajesh31-dev/lantern-current-ui) · 2026-12-14 · JavaScript · 0 stars
-- [ink-meridian-ui](https://github.com/brajesh31-dev/ink-meridian-ui) · 2026-12-14 · JavaScript · 0 stars
-- [porcelain-traverse-ui](https://github.com/brajesh31-dev/porcelain-traverse-ui) · 2026-12-14 · JavaScript · 0 stars
-- [chromaforge-transit-ui](https://github.com/brajesh31-dev/chromaforge-transit-ui) · 2026-12-14 · JavaScript · 0 stars
-- [relay-canopy-ui](https://github.com/brajesh31-dev/relay-canopy-ui) · 2026-12-14 · JavaScript · 0 stars
+- [shotreel-3d](https://github.com/brajesh31-dev/shotreel-3d) · 2026-12-15 · JavaScript · 0 stars
+- [fencecraft-3d](https://github.com/brajesh31-dev/fencecraft-3d) · 2026-12-15 · JavaScript · 0 stars
+- [framepulse-3d](https://github.com/brajesh31-dev/framepulse-3d) · 2026-12-15 · JavaScript · 0 stars
+- [cragforge-3d](https://github.com/brajesh31-dev/cragforge-3d) · 2026-12-15 · JavaScript · 0 stars
+- [timbergrid-studio](https://github.com/brajesh31-dev/timbergrid-studio) · 2026-12-15 · TypeScript · 0 stars
+- [tidepost-gazette-ui](https://github.com/brajesh31-dev/tidepost-gazette-ui) · 2026-12-15 · JavaScript · 0 stars
+- [kite-atlas-ui](https://github.com/brajesh31-dev/kite-atlas-ui) · 2026-12-15 · JavaScript · 0 stars
+- [lacquer-score-ui](https://github.com/brajesh31-dev/lacquer-score-ui) · 2026-12-15 · JavaScript · 0 stars
+- [floramesh-js](https://github.com/brajesh31-dev/floramesh-js) · 2026-12-15 · JavaScript · 0 stars
+- [arcatlas](https://github.com/brajesh31-dev/arcatlas) · 2026-12-15 · HTML · 0 stars
 
 ## Project Map
 
-Repository nodes drift while connections follow them. Faint edges indicate common ownership, solid edges indicate shared technical topics, and dashed edges indicate a shared primary language. These edges describe relationships between public metadata. Repositories: moss-circuit-ui, enamel-orbit-ui, sable-observatory-ui, frost-signal-ui, bamboo-weave-ui, lantern-current-ui, ink-meridian-ui, porcelain-traverse-ui, chromaforge-transit-ui, relay-canopy-ui
+Repository nodes drift while connections follow them. Faint edges indicate common ownership, solid edges indicate shared technical topics, and dashed edges indicate a shared primary language. These edges describe relationships between public metadata. Repositories: shotreel-3d, fencecraft-3d, framepulse-3d, cragforge-3d, timbergrid-studio, tidepost-gazette-ui, kite-atlas-ui, lacquer-score-ui, floramesh-js, arcatlas
 
-- [moss-circuit-ui](https://github.com/brajesh31-dev/moss-circuit-ui) · 2026-12-14 · JavaScript · 0 stars
-- [enamel-orbit-ui](https://github.com/brajesh31-dev/enamel-orbit-ui) · 2026-12-14 · JavaScript · 0 stars
-- [sable-observatory-ui](https://github.com/brajesh31-dev/sable-observatory-ui) · 2026-12-14 · JavaScript · 0 stars
-- [frost-signal-ui](https://github.com/brajesh31-dev/frost-signal-ui) · 2026-12-14 · JavaScript · 0 stars
-- [bamboo-weave-ui](https://github.com/brajesh31-dev/bamboo-weave-ui) · 2026-12-14 · JavaScript · 0 stars
-- [lantern-current-ui](https://github.com/brajesh31-dev/lantern-current-ui) · 2026-12-14 · JavaScript · 0 stars
-- [ink-meridian-ui](https://github.com/brajesh31-dev/ink-meridian-ui) · 2026-12-14 · JavaScript · 0 stars
-- [porcelain-traverse-ui](https://github.com/brajesh31-dev/porcelain-traverse-ui) · 2026-12-14 · JavaScript · 0 stars
-- [chromaforge-transit-ui](https://github.com/brajesh31-dev/chromaforge-transit-ui) · 2026-12-14 · JavaScript · 0 stars
-- [relay-canopy-ui](https://github.com/brajesh31-dev/relay-canopy-ui) · 2026-12-14 · JavaScript · 0 stars
+- [shotreel-3d](https://github.com/brajesh31-dev/shotreel-3d) · 2026-12-15 · JavaScript · 0 stars
+- [fencecraft-3d](https://github.com/brajesh31-dev/fencecraft-3d) · 2026-12-15 · JavaScript · 0 stars
+- [framepulse-3d](https://github.com/brajesh31-dev/framepulse-3d) · 2026-12-15 · JavaScript · 0 stars
+- [cragforge-3d](https://github.com/brajesh31-dev/cragforge-3d) · 2026-12-15 · JavaScript · 0 stars
+- [timbergrid-studio](https://github.com/brajesh31-dev/timbergrid-studio) · 2026-12-15 · TypeScript · 0 stars
+- [tidepost-gazette-ui](https://github.com/brajesh31-dev/tidepost-gazette-ui) · 2026-12-15 · JavaScript · 0 stars
+- [kite-atlas-ui](https://github.com/brajesh31-dev/kite-atlas-ui) · 2026-12-15 · JavaScript · 0 stars
+- [lacquer-score-ui](https://github.com/brajesh31-dev/lacquer-score-ui) · 2026-12-15 · JavaScript · 0 stars
+- [floramesh-js](https://github.com/brajesh31-dev/floramesh-js) · 2026-12-15 · JavaScript · 0 stars
+- [arcatlas](https://github.com/brajesh31-dev/arcatlas) · 2026-12-15 · HTML · 0 stars
 
 ## Public inventory
 
 [Machine-readable repository snapshot](../../data/public/project-universe.json)
 
+- [shotreel-3d](https://github.com/brajesh31-dev/shotreel-3d) · 2026-12-15 · HTML, JavaScript — ShotReel 3D — Storyboard camera moves in Three.js and export WebM films.
+- [fencecraft-3d](https://github.com/brajesh31-dev/fencecraft-3d) · 2026-12-15 · HTML, JavaScript — FenceCraft 3D — A procedural Three.js editor for five timber fence types with terrain checks and camera tours.
+- [framepulse-3d](https://github.com/brajesh31-dev/framepulse-3d) · 2026-12-15 · Batchfile, HTML, JavaScript — FramePulse 3D — Browser 3D performance profiling, adaptive quality and frame pacing for three.js
+- [cragforge-3d](https://github.com/brajesh31-dev/cragforge-3d) · 2026-12-15 · HTML, JavaScript — Draw terrain footprints and generate watertight procedural rock fields and cliffs in a Three.js workshop. Inspect the mesh, material, and topology live.
+- [timbergrid-studio](https://github.com/brajesh31-dev/timbergrid-studio) · 2026-12-15 · CSS, HTML, JavaScript, TypeScript — TimberGrid Studio — design timber-frame facades and export PNG or JSON.
+- [tidepost-gazette-ui](https://github.com/brajesh31-dev/tidepost-gazette-ui) · 2026-12-15 · HTML, JavaScript — Ten newsroom components featuring an original brass hand press, retained proof impressions, and editorial planning tools.
+- [kite-atlas-ui](https://github.com/brajesh31-dev/kite-atlas-ui) · 2026-12-15 · HTML, JavaScript — Ten travel instruments centered on a tactile etched atlas and a movable glass viewfinder.
+- [lacquer-score-ui](https://github.com/brajesh31-dev/lacquer-score-ui) · 2026-12-15 · HTML, JavaScript — Ten rhythm-studio components with a physical silent beat board, measured rebound, and independent practice instruments.
+- [floramesh-js](https://github.com/brajesh31-dev/floramesh-js) · 2026-12-15 · HTML, JavaScript — FloraMesh JS · Procedural vegetation for Three.js and WebGPU
+- [arcatlas](https://github.com/brajesh31-dev/arcatlas) · 2026-12-15 · CSS, HTML, JavaScript — An offline-capable story-map editor for plotting routes, sequencing scenes, and exporting reader or presentation views.
+- [iris-cabinet-ui](https://github.com/brajesh31-dev/iris-cabinet-ui) · 2026-12-15 · CSS, HTML, JavaScript — Ten original optical Web Components: tactile iris, lens geometry, exposure, color and optical planning.
+- [screenprint-relay-ui](https://github.com/brajesh31-dev/screenprint-relay-ui) · 2026-12-15 · HTML, JavaScript — Ten comic-inspired storyboard tools for editable playback, cropping, frame timing, captions and production handoff.
+- [kelp-ledger-ui](https://github.com/brajesh31-dev/kelp-ledger-ui) · 2026-12-15 · HTML, JavaScript — A coastal stockkeeping cabinet for count corrections, reorder thresholds, and dated reconciliations.
+- [lantern-market-ui](https://github.com/brajesh31-dev/lantern-market-ui) · 2026-12-15 · HTML, JavaScript — Animated night-market itinerary, budgeted stops and exact weighted allocations in standalone Web Components.
+- [caliper-study-ui](https://github.com/brajesh31-dev/caliper-study-ui) · 2026-12-15 · CSS, HTML, JavaScript — Original brass-and-slate measuring tools for tolerance checks, exact unit conversion, and a dimension register.
+- [soot-binding-ui](https://github.com/brajesh31-dev/soot-binding-ui) · 2026-12-15 · CSS, HTML, JavaScript — Browser-native bindery instruments for signature imposition, spine estimates and paper stock planning.
+- [porcelain-parcel-ui](https://github.com/brajesh31-dev/porcelain-parcel-ui) · 2026-12-15 · HTML, JavaScript — Original porcelain and indigo web components for carton fit, padding planning, and dimensional weight.
+- [glasshouse-index-ui](https://github.com/brajesh31-dev/glasshouse-index-ui) · 2026-12-15 · HTML, JavaScript — Glasshouse bench ledger and browser-native light calculation tools with layered vector optics.
+- [thermal-loom-ui](https://github.com/brajesh31-dev/thermal-loom-ui) · 2026-12-15 · HTML, JavaScript — Copper and ceramic temperature instruments: sample ranges, signed gradients, and local threshold policy previews.
+- [juniper-abacus-ui](https://github.com/brajesh31-dev/juniper-abacus-ui) · 2026-12-15 · HTML, JavaScript — Wood-and-ink editorial tools: allocate pieces, quote marginal tiers, and plan restock dates.
+- [rainprint-press-ui](https://github.com/brajesh31-dev/rainprint-press-ui) · 2026-12-15 · CSS, HTML, JavaScript — Print-studio web components: two-ink registration, bleed and safe areas, and an edition ledger.
+- [feldspar-lab-ui](https://github.com/brajesh31-dev/feldspar-lab-ui) · 2026-12-15 · CSS, HTML, JavaScript — Geology web components: edit measured strata, filter specimens, and calculate tare-corrected recovery.
+- [amber-causeway-ui](https://github.com/brajesh31-dev/amber-causeway-ui) · 2026-12-15 · HTML, JavaScript — Bridge-light web components: checkpoint routes, signal duty cycles and fixture reserves.
+- [basalt-dispatch-ui](https://github.com/brajesh31-dev/basalt-dispatch-ui) · 2026-12-15 · HTML, JavaScript — Industrial dispatch web components: route assignments, weighted check digits, and exact batch splits.
+- [lapis-orrery-ui](https://github.com/brajesh31-dev/lapis-orrery-ui) · 2026-12-15 · HTML, JavaScript — Original ceramic observatory UI: IANA-zone appointment comparison, shortest bearing difference, and complete-session budget.
+- [vermilion-switchboard-ui](https://github.com/brajesh31-dev/vermilion-switchboard-ui) · 2026-12-15 · HTML, JavaScript — Three original analog switching desk components: exclusive or multi-signal routing, equal-power pan, and a cue counter.
+- [linseed-foundry-ui](https://github.com/brajesh31-dev/linseed-foundry-ui) · 2026-12-15 · CSS, HTML, JavaScript — Original brass-and-oiled-wood instruments: a conserved allocation editor, specimen tally with undo, and exact tolerance gauge.
+- [shoji-reservoir-ui](https://github.com/brajesh31-dev/shoji-reservoir-ui) · 2026-12-15 · HTML, JavaScript — Original paper-screen reservoir UI: conserved allocation, captured-volume estimator, and threshold latch simulator.
+- [opal-archive-ui](https://github.com/brajesh31-dev/opal-archive-ui) · 2026-12-14 · HTML, JavaScript — Original microfilm archive controls: a filterable reel timeline, optical frame loupe, and independent review flags.
+- [monsoon-terminal-ui](https://github.com/brajesh31-dev/monsoon-terminal-ui) · 2026-12-14 · HTML, JavaScript — Three original fictional station controls: split-flap dispatch queue, transfer margin, and staged platform selection.
+- [garnet-console-ui](https://github.com/brajesh31-dev/garnet-console-ui) · 2026-12-14 · CSS, HTML, JavaScript — Original astronomy-planning Web Components: target lookup, exact exposure accounting, and shortest-turn azimuth offset.
+- [terracotta-spindle-ui](https://github.com/brajesh31-dev/terracotta-spindle-ui) · 2026-12-14 · HTML, JavaScript — Three original clay-and-fiber controls: stable thread-order composer, live warp pitch, and an editable stencil repeat.
+- [mezzotint-rail-ui](https://github.com/brajesh31-dev/mezzotint-rail-ui) · 2026-12-14 · CSS, HTML, JavaScript — Original copperplate print-layout UI: real two-axis crop editing, review ordering, and a form-associated impression ticket.
+- [rime-atrium-ui](https://github.com/brajesh31-dev/rime-atrium-ui) · 2026-12-14 · HTML, JavaScript — Interactive frosted-greenhouse Web Components: overnight light window, frost-interlocked vent, and light-hour budget.
+- [halation-bench-ui](https://github.com/brajesh31-dev/halation-bench-ui) · 2026-12-14 · HTML, JavaScript — Three original cinema print-lab controls for registration comparison, a density wedge, and exact crop masks.
+- [verdigris-index-ui](https://github.com/brajesh31-dev/verdigris-index-ui) · 2026-12-14 · HTML, JavaScript — Browser-native botanical cabinet: an orbital specimen selector, annotation drawer, and engraved provenance tag editor.
+- [slate-causeway-ui](https://github.com/brajesh31-dev/slate-causeway-ui) · 2026-12-14 · CSS, HTML, JavaScript — Three original river-survey Web Components: reach bracket, lock stages, and datum switch.
+- [kiteglass-ui](https://github.com/brajesh31-dev/kiteglass-ui) · 2026-12-14 · HTML, JavaScript — Browser-native alpine workshop controls: two-dimensional bridle placement, gust limit, and line reel.
+- [cinnabar-inlay-ui](https://github.com/brajesh31-dev/cinnabar-inlay-ui) · 2026-12-14 · CSS, HTML, JavaScript — Three accessible lacquerware-inspired Web Components: Pearl Fold disclosure, Seal Selector, and Tea Timer.
+- [mica-rain-ui](https://github.com/brajesh31-dev/mica-rain-ui) · 2026-12-14 · HTML, JavaScript — An interactive night-station dashboard: rain-glass shutter, departure filter, platform scope and last-train controls.
+- [marrowtide-ui](https://github.com/brajesh31-dev/marrowtide-ui) · 2026-12-14 · HTML, JavaScript — Three tactile, accessible Web Components modeled as instruments on a bioluminescent research vessel.
+- [moonkiln-ui](https://github.com/brajesh31-dev/moonkiln-ui) · 2026-12-14 · HTML, JavaScript — Four porcelain-studio Web Components with original artwork, layered motion, and accessible native controls.
+- [cinderfolio-ui](https://github.com/brajesh31-dev/cinderfolio-ui) · 2026-12-14 · CSS, HTML, JavaScript — Five browser-native animation-cel controls with original ink-and-ember artwork, accessible inputs, and no runtime dependencies.
+- [mineral-relay-ui](https://github.com/brajesh31-dev/mineral-relay-ui) · 2026-12-14 · HTML, JavaScript — Eight illustrated Web Components for an interactive mineral bench, with layered SVG motion, standalone demos, and keyboard controls.
 - [moss-circuit-ui](https://github.com/brajesh31-dev/moss-circuit-ui) · 2026-12-14 · HTML, JavaScript — An original botanical workbench with eight browser-native controls, from dew, moss and mycelium to slow material motion.
 - [enamel-orbit-ui](https://github.com/brajesh31-dev/enamel-orbit-ui) · 2026-12-14 · HTML, JavaScript — Eight original enamel and cloisonne-inspired browser instruments with staged material motion and independent packages.
 - [sable-observatory-ui](https://github.com/brajesh31-dev/sable-observatory-ui) · 2026-12-14 · HTML, JavaScript — Eight original optical astronomy controls with a fictional star atlas, real instrument motion, and standalone packages.
@@ -123,10 +166,10 @@ Repository nodes drift while connections follow them. Faint edges indicate commo
 - [swatch-relief-ui](https://github.com/brajesh31-dev/swatch-relief-ui) · 2026-12-14 · HTML, JavaScript, Shell — An original spatial palette studio with interactive pigments, lighting and CSS export.
 - [kiln-atlas-ui](https://github.com/brajesh31-dev/kiln-atlas-ui) · 2026-12-14 · HTML, JavaScript, Shell — Six ceramic-studio Web Components with tactile, material-driven motion.
 - [tideglass-ui](https://github.com/brajesh31-dev/tideglass-ui) · 2026-12-14 · HTML, JavaScript — Animation-led bathymetric Web Components for responsive interfaces.
-- [orbit-loom-ui](https://github.com/brajesh31-dev/orbit-loom-ui) · 2026-12-14 · CSS, HTML, JavaScript, Shell — Constellation and tether interactions for the open web.
-- [chroma-crucible-ui](https://github.com/brajesh31-dev/chroma-crucible-ui) · 2026-12-14 · CSS, HTML, JavaScript — Stained-glass and molten-enamel motion in six native Web Components.
+- [orbit-loom-ui](https://github.com/brajesh31-dev/orbit-loom-ui) · 2026-12-14 · CSS, HTML, JavaScript, Shell — Eight browser-native observatory controls with keyboard and touch support, reduced motion, and standalone installs.
+- [chroma-crucible-ui](https://github.com/brajesh31-dev/chroma-crucible-ui) · 2026-12-14 · CSS, HTML, JavaScript — Six browser-native controls shaped by stained glass, with a gesture-driven Refraction Dial, reduced-motion support, and isolated demos.
 - [halftone-relay-ui](https://github.com/brajesh31-dev/halftone-relay-ui) · 2026-12-14 · CSS, HTML, JavaScript, Python — Screenprint-inspired motion and six browser-native controls.
-- [papersignal-ui](https://github.com/brajesh31-dev/papersignal-ui) · 2026-12-14 · CSS, HTML, JavaScript, Shell — Six animated Web Components inspired by paper, ink, and the printing press.
+- [papersignal-ui](https://github.com/brajesh31-dev/papersignal-ui) · 2026-12-14 · CSS, HTML, JavaScript, Shell — Seven browser-native paper and ink controls with accessible interaction and standalone installs.
 - [Iridesce-UI](https://github.com/brajesh31-dev/Iridesce-UI) · 2026-12-14 · HTML, JavaScript, Python — Eight browser-native soap-film controls by Brajesh Kumar, rendered with WebGL2 fluid simulation and synthesized Web Audio.
 - [vapordeck-ui](https://github.com/brajesh31-dev/vapordeck-ui) · 2026-12-14 · CSS, HTML, JavaScript, Python — Seven vaporwave Web Components by Brajesh Kumar, inspired by 1990s desktops and powered by Canvas, WebGL, spring physics, and Web Audio.
 - [pulpkit-ui](https://github.com/brajesh31-dev/pulpkit-ui) · 2026-12-13 · HTML, JavaScript, Python, Shell — Four fruit-inspired Web Components by Brajesh Kumar, with tactile gestures, WebGL juice effects, and synthesized audio. No runtime framework required.
@@ -147,7 +190,7 @@ Repository nodes drift while connections follow them. Faint edges indicate commo
 - [AeroVerde-AI](https://github.com/brajesh31-dev/AeroVerde-AI) · 2026-12-10 · CSS, Dockerfile, HTML, JavaScript, Python, TypeScript — Bilingual air-quality dashboard and sustainable living planner by Brajesh Kumar. Explore Open-Meteo forecasts, indicative NAQI, and personalized routines with optional Gemini guidance.
 - [CodeVerity-AI](https://github.com/brajesh31-dev/CodeVerity-AI) · 2026-12-10 · CSS, Dockerfile, HTML, JavaScript, Python, TypeScript — CodeVerity AI — AI-powered pull request review, static code analysis, similarity detection and intelligent mentor triage. Maintained by Brajesh Kumar.
 - [SignalForge-AI](https://github.com/brajesh31-dev/SignalForge-AI) · 2026-12-10 · HTML, Python — SignalForge AI — An asynchronous AI ecosystem intelligence engine with intelligent data ingestion, entity resolution, LLM orchestration and structured exports. Built by Brajesh Kumar.
-- [oralvision-ai](https://github.com/brajesh31-dev/oralvision-ai) · 2026-12-08 · CSS, Dockerfile, HCL, HTML, JavaScript, Python, Shell, TypeScript
+- [oralvision-ai](https://github.com/brajesh31-dev/oralvision-ai) · 2026-12-08 · CSS, Dockerfile, HCL, HTML, JavaScript, Python, Shell, TypeScript — Oral-image analysis research prototype with a FastAPI service, React interface, and model evaluation tooling. Not for diagnosis or clinical use.
 - [taskforge-ai](https://github.com/brajesh31-dev/taskforge-ai) · 2026-12-08 · Dockerfile, Python, Shell — Reproducible AI coding-task generation, Docker and Harbor evaluation, and mutation testing.
 - [AirKey-Vision](https://github.com/brajesh31-dev/AirKey-Vision) · 2026-12-05 · CSS, HTML, JavaScript, Python — AirKey Vision is a Python-based gesture-controlled virtual keyboard using OpenCV, MediaPipe and real-time hand tracking for touchless human-computer interaction, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).
 - [ChatterSphere](https://github.com/brajesh31-dev/ChatterSphere) · 2026-12-05 · CSS, HTML, JavaScript — ChatterSphere is a full-stack real-time communication application built with React, JavaScript, Express, Socket.IO and PeerJS, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).
