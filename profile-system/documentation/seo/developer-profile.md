@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [chroma-crucible-ui](<https://github.com/brajesh31-dev/chroma-crucible-ui>) · Stained-glass and molten-enamel motion in six native Web Components.
-- [tideglass-ui](<https://github.com/brajesh31-dev/tideglass-ui>) · Animation-led bathymetric Web Components for responsive interfaces.
-- [kiln-atlas-ui](<https://github.com/brajesh31-dev/kiln-atlas-ui>) · Six ceramic-studio Web Components with tactile, material-driven motion.
+- [floramesh-js](<https://github.com/brajesh31-dev/floramesh-js>) · FloraMesh JS · Procedural vegetation for Three.js and WebGPU
+- [amber-causeway-ui](<https://github.com/brajesh31-dev/amber-causeway-ui>) · Bridge-light web components: checkpoint routes, signal duty cycles and fixture reserves.
+- [PopForge-3D](<https://github.com/brajesh31-dev/PopForge-3D>) · A tactile first-person bubble-popping playground by Brajesh Kumar, built with TypeScript, Three.js, and Rapier. Play in your browser on desktop or touch.
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
