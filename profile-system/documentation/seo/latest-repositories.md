@@ -2,25 +2,25 @@
 
 10 eligible repositories. Newest creation date first. Private, archived, disabled, forked and configured exclusions are omitted.
 
-Last successful GitHub refresh 2026-12-14T17:01:19+00:00.
+Last successful GitHub refresh 2026-12-15T13:58:14+00:00.
 
-1. [moss-circuit-ui](https://github.com/brajesh31-dev/moss-circuit-ui) · 2026-12-14 · JavaScript · 0 stars
-   An original botanical workbench with eight browser-native controls, from dew, moss and mycelium to slow material motion.
-2. [enamel-orbit-ui](https://github.com/brajesh31-dev/enamel-orbit-ui) · 2026-12-14 · JavaScript · 0 stars
-   Eight original enamel and cloisonne-inspired browser instruments with staged material motion and independent packages.
-3. [sable-observatory-ui](https://github.com/brajesh31-dev/sable-observatory-ui) · 2026-12-14 · JavaScript · 0 stars
-   Eight original optical astronomy controls with a fictional star atlas, real instrument motion, and standalone packages.
-4. [frost-signal-ui](https://github.com/brajesh31-dev/frost-signal-ui) · 2026-12-14 · JavaScript · 0 stars
-   Eight original winter-shelter instruments and practical browser controls with staged motion and standalone packages.
-5. [bamboo-weave-ui](https://github.com/brajesh31-dev/bamboo-weave-ui) · 2026-12-14 · JavaScript · 0 stars
-   Original bamboo-weaving and lacquer controls with eight distinct staged-motion Web Components and standalone packages.
-6. [lantern-current-ui](https://github.com/brajesh31-dev/lantern-current-ui) · 2026-12-14 · JavaScript · 0 stars
-   Eight original river and lantern instruments built with layered vector art, staged motion and standalone Web Components.
-7. [ink-meridian-ui](https://github.com/brajesh31-dev/ink-meridian-ui) · 2026-12-14 · JavaScript · 0 stars
-   Eight tactile, browser-native mapmaking controls with original paper and brass artwork and standalone packages.
-8. [porcelain-traverse-ui](https://github.com/brajesh31-dev/porcelain-traverse-ui) · 2026-12-14 · JavaScript · 0 stars
-   Eight original kiln, glaze, and porcelain handcraft controls with layered motion and standalone Web Component packages.
-9. [chromaforge-transit-ui](https://github.com/brajesh31-dev/chromaforge-transit-ui) · 2026-12-14 · JavaScript · 0 stars
-   Eight cel-animated transit controls with original vector artwork, responsive motion, and standalone Web Component packages.
-10. [relay-canopy-ui](https://github.com/brajesh31-dev/relay-canopy-ui) · 2026-12-14 · JavaScript · 0 stars
-   Eight browser-native forest weather instruments with layered artwork, staged movement, and standalone packages.
+1. [shotreel-3d](https://github.com/brajesh31-dev/shotreel-3d) · 2026-12-15 · JavaScript · 0 stars
+   ShotReel 3D — Storyboard camera moves in Three.js and export WebM films.
+2. [fencecraft-3d](https://github.com/brajesh31-dev/fencecraft-3d) · 2026-12-15 · JavaScript · 0 stars
+   FenceCraft 3D — A procedural Three.js editor for five timber fence types with terrain checks and camera tours.
+3. [framepulse-3d](https://github.com/brajesh31-dev/framepulse-3d) · 2026-12-15 · JavaScript · 0 stars
+   FramePulse 3D — Browser 3D performance profiling, adaptive quality and frame pacing for three.js
+4. [cragforge-3d](https://github.com/brajesh31-dev/cragforge-3d) · 2026-12-15 · JavaScript · 0 stars
+   Draw terrain footprints and generate watertight procedural rock fields and cliffs in a Three.js workshop. Inspect the mesh, material, and topology live.
+5. [timbergrid-studio](https://github.com/brajesh31-dev/timbergrid-studio) · 2026-12-15 · TypeScript · 0 stars
+   TimberGrid Studio — design timber-frame facades and export PNG or JSON.
+6. [tidepost-gazette-ui](https://github.com/brajesh31-dev/tidepost-gazette-ui) · 2026-12-15 · JavaScript · 0 stars
+   Ten newsroom components featuring an original brass hand press, retained proof impressions, and editorial planning tools.
+7. [kite-atlas-ui](https://github.com/brajesh31-dev/kite-atlas-ui) · 2026-12-15 · JavaScript · 0 stars
+   Ten travel instruments centered on a tactile etched atlas and a movable glass viewfinder.
+8. [lacquer-score-ui](https://github.com/brajesh31-dev/lacquer-score-ui) · 2026-12-15 · JavaScript · 0 stars
+   Ten rhythm-studio components with a physical silent beat board, measured rebound, and independent practice instruments.
+9. [floramesh-js](https://github.com/brajesh31-dev/floramesh-js) · 2026-12-15 · JavaScript · 0 stars
+   FloraMesh JS · Procedural vegetation for Three.js and WebGPU
+10. [arcatlas](https://github.com/brajesh31-dev/arcatlas) · 2026-12-15 · HTML · 0 stars
+   An offline-capable story-map editor for plotting routes, sequencing scenes, and exporting reader or presentation views.
