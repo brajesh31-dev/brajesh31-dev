@@ -2,107 +2,118 @@
 
 Animated repository visualizations for [Brajesh Kumar](https://github.com/brajesh31-dev) (brajesh31-dev, previously brajesh31).
 
-102 public repositories on GitHub. The visualization inventory covers 102 eligible repositories with 0 stars.
+114 public repositories on GitHub. The visualization inventory covers 114 eligible repositories with 0 stars.
 
 The inventory includes the profile repository when eligible. Recent views exclude forks, archived and disabled repositories. Newness follows repository creation time. Language totals sum GitHub language bytes across eligible repositories.
 
-Published snapshot verified 2026-12-15T13:59:01+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
+Published snapshot verified 2026-12-16T08:36:32+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
 The graphics respect reduced-motion preferences. The links and repository details below are available independently of the animations.
 
 [Interactive profile on GitHub](https://github.com/brajesh31-dev) · [Portfolio](https://brajesh31.com/) · [Developer Universe archive](https://brajesh31-dev.github.io/brajesh31-dev/project-universe/)
 
 ## Project Constellation
 
-The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: shotreel-3d, fencecraft-3d, framepulse-3d, cragforge-3d
+The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: lantern-ledger-ui, specimen-meridian-ui, peelward-ui, indexwell-ui
 
-- [shotreel-3d](https://github.com/brajesh31-dev/shotreel-3d) · 2026-12-15 · JavaScript · 0 stars
-- [fencecraft-3d](https://github.com/brajesh31-dev/fencecraft-3d) · 2026-12-15 · JavaScript · 0 stars
-- [framepulse-3d](https://github.com/brajesh31-dev/framepulse-3d) · 2026-12-15 · JavaScript · 0 stars
-- [cragforge-3d](https://github.com/brajesh31-dev/cragforge-3d) · 2026-12-15 · JavaScript · 0 stars
+- [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) · 2026-12-16 · JavaScript · 0 stars
+- [specimen-meridian-ui](https://github.com/brajesh31-dev/specimen-meridian-ui) · 2026-12-16 · JavaScript · 0 stars
+- [peelward-ui](https://github.com/brajesh31-dev/peelward-ui) · 2026-12-16 · JavaScript · 0 stars
+- [indexwell-ui](https://github.com/brajesh31-dev/indexwell-ui) · 2026-12-16 · JavaScript · 0 stars
 
 ## Project Launch Sequence
 
-An animated timeline shows the selected repositories in creation order, oldest first. Repositories: tidepost-gazette-ui, timbergrid-studio, cragforge-3d, framepulse-3d, fencecraft-3d, shotreel-3d
+An animated timeline shows the selected repositories in creation order, oldest first. Repositories: skillforge-ai, arenapass-3d, indexwell-ui, peelward-ui, specimen-meridian-ui, lantern-ledger-ui
 
-- [tidepost-gazette-ui](https://github.com/brajesh31-dev/tidepost-gazette-ui) · 2026-12-15 · JavaScript · 0 stars
-  Ten newsroom components featuring an original brass hand press, retained proof impressions, and editorial planning tools.
-- [timbergrid-studio](https://github.com/brajesh31-dev/timbergrid-studio) · 2026-12-15 · TypeScript · 0 stars
-  TimberGrid Studio — design timber-frame facades and export PNG or JSON.
-- [cragforge-3d](https://github.com/brajesh31-dev/cragforge-3d) · 2026-12-15 · JavaScript · 0 stars
-  Draw terrain footprints and generate watertight procedural rock fields and cliffs in a Three.js workshop. Inspect the mesh, material, and topology live.
-- [framepulse-3d](https://github.com/brajesh31-dev/framepulse-3d) · 2026-12-15 · JavaScript · 0 stars
-  FramePulse 3D — Browser 3D performance profiling, adaptive quality and frame pacing for three.js
-- [fencecraft-3d](https://github.com/brajesh31-dev/fencecraft-3d) · 2026-12-15 · JavaScript · 0 stars
-  FenceCraft 3D — A procedural Three.js editor for five timber fence types with terrain checks and camera tours.
-- [shotreel-3d](https://github.com/brajesh31-dev/shotreel-3d) · 2026-12-15 · JavaScript · 0 stars
-  ShotReel 3D — Storyboard camera moves in Three.js and export WebM films.
+- [skillforge-ai](https://github.com/brajesh31-dev/skillforge-ai) · 2026-12-16 · Python · 0 stars
+  SkillForge AI by Brajesh Kumar | CV skill gap analysis and personalized learning guidance with Streamlit, Chroma and Groq
+- [arenapass-3d](https://github.com/brajesh31-dev/arenapass-3d) · 2026-12-16 · TypeScript · 0 stars
+  ArenaPass 3D – Interactive stadium seating, match simulation and demo ticket checkout
+- [indexwell-ui](https://github.com/brajesh31-dev/indexwell-ui) · 2026-12-16 · JavaScript · 0 stars
+  Browser-native archive controls for finding and reviewing working files.
+- [peelward-ui](https://github.com/brajesh31-dev/peelward-ui) · 2026-12-16 · JavaScript · 0 stars
+  Print-room Web Components for tactile proofing and deliberate handoffs.
+- [specimen-meridian-ui](https://github.com/brajesh31-dev/specimen-meridian-ui) · 2026-12-16 · JavaScript · 0 stars
+  Curved, keyboard-accessible ceramic specimen galleries and independent browser-native components.
+- [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) · 2026-12-16 · JavaScript · 0 stars
+  An illustrated paper-lantern gallery and accessible Web Components for browsing, inspecting, and comparing small collections.
 
 ## Developer Repo Galaxy
 
-Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: shotreel-3d, fencecraft-3d, framepulse-3d, cragforge-3d, timbergrid-studio, tidepost-gazette-ui, kite-atlas-ui, lacquer-score-ui, floramesh-js, arcatlas
+Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: lantern-ledger-ui, specimen-meridian-ui, peelward-ui, indexwell-ui, arenapass-3d, skillforge-ai, eigenspace-pca, convvit-vision, macrolens-ai, foliodepth-ui
 
-- [shotreel-3d](https://github.com/brajesh31-dev/shotreel-3d) · 2026-12-15 · JavaScript · 0 stars
-- [fencecraft-3d](https://github.com/brajesh31-dev/fencecraft-3d) · 2026-12-15 · JavaScript · 0 stars
-- [framepulse-3d](https://github.com/brajesh31-dev/framepulse-3d) · 2026-12-15 · JavaScript · 0 stars
-- [cragforge-3d](https://github.com/brajesh31-dev/cragforge-3d) · 2026-12-15 · JavaScript · 0 stars
-- [timbergrid-studio](https://github.com/brajesh31-dev/timbergrid-studio) · 2026-12-15 · TypeScript · 0 stars
-- [tidepost-gazette-ui](https://github.com/brajesh31-dev/tidepost-gazette-ui) · 2026-12-15 · JavaScript · 0 stars
-- [kite-atlas-ui](https://github.com/brajesh31-dev/kite-atlas-ui) · 2026-12-15 · JavaScript · 0 stars
-- [lacquer-score-ui](https://github.com/brajesh31-dev/lacquer-score-ui) · 2026-12-15 · JavaScript · 0 stars
-- [floramesh-js](https://github.com/brajesh31-dev/floramesh-js) · 2026-12-15 · JavaScript · 0 stars
-- [arcatlas](https://github.com/brajesh31-dev/arcatlas) · 2026-12-15 · HTML · 0 stars
+- [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) · 2026-12-16 · JavaScript · 0 stars
+- [specimen-meridian-ui](https://github.com/brajesh31-dev/specimen-meridian-ui) · 2026-12-16 · JavaScript · 0 stars
+- [peelward-ui](https://github.com/brajesh31-dev/peelward-ui) · 2026-12-16 · JavaScript · 0 stars
+- [indexwell-ui](https://github.com/brajesh31-dev/indexwell-ui) · 2026-12-16 · JavaScript · 0 stars
+- [arenapass-3d](https://github.com/brajesh31-dev/arenapass-3d) · 2026-12-16 · TypeScript · 0 stars
+- [skillforge-ai](https://github.com/brajesh31-dev/skillforge-ai) · 2026-12-16 · Python · 0 stars
+- [eigenspace-pca](https://github.com/brajesh31-dev/eigenspace-pca) · 2026-12-16 · Jupyter Notebook · 0 stars
+- [convvit-vision](https://github.com/brajesh31-dev/convvit-vision) · 2026-12-16 · Jupyter Notebook · 0 stars
+- [macrolens-ai](https://github.com/brajesh31-dev/macrolens-ai) · 2026-12-16 · Python · 0 stars
+- [foliodepth-ui](https://github.com/brajesh31-dev/foliodepth-ui) · 2026-12-15 · JavaScript · 0 stars
 
 ## Developer Solar System
 
-Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (22,260,224 bytes), Python (4,895,513 bytes), HTML (4,124,465 bytes), TypeScript (2,886,591 bytes), CSS (340,348 bytes), Jupyter Notebook (51,264 bytes), PowerShell (30,219 bytes), Shell (29,925 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes)
+Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (23,296,074 bytes), Jupyter Notebook (12,759,595 bytes), Python (5,315,661 bytes), HTML (5,145,529 bytes), TypeScript (3,763,508 bytes), CSS (370,939 bytes), PowerShell (30,219 bytes), Shell (29,925 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes)
 
-- [shotreel-3d](https://github.com/brajesh31-dev/shotreel-3d) · 2026-12-15 · JavaScript · 0 stars
-- [fencecraft-3d](https://github.com/brajesh31-dev/fencecraft-3d) · 2026-12-15 · JavaScript · 0 stars
-- [framepulse-3d](https://github.com/brajesh31-dev/framepulse-3d) · 2026-12-15 · JavaScript · 0 stars
-- [cragforge-3d](https://github.com/brajesh31-dev/cragforge-3d) · 2026-12-15 · JavaScript · 0 stars
-- [timbergrid-studio](https://github.com/brajesh31-dev/timbergrid-studio) · 2026-12-15 · TypeScript · 0 stars
-- [tidepost-gazette-ui](https://github.com/brajesh31-dev/tidepost-gazette-ui) · 2026-12-15 · JavaScript · 0 stars
-- [kite-atlas-ui](https://github.com/brajesh31-dev/kite-atlas-ui) · 2026-12-15 · JavaScript · 0 stars
-- [lacquer-score-ui](https://github.com/brajesh31-dev/lacquer-score-ui) · 2026-12-15 · JavaScript · 0 stars
-- [floramesh-js](https://github.com/brajesh31-dev/floramesh-js) · 2026-12-15 · JavaScript · 0 stars
-- [arcatlas](https://github.com/brajesh31-dev/arcatlas) · 2026-12-15 · HTML · 0 stars
-- [amber-causeway-ui](https://github.com/brajesh31-dev/amber-causeway-ui) · 2026-12-15 · JavaScript · 0 stars
-- [PopForge-3D](https://github.com/brajesh31-dev/PopForge-3D) · 2026-12-13 · TypeScript · 0 stars
+- [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) · 2026-12-16 · JavaScript · 0 stars
+- [specimen-meridian-ui](https://github.com/brajesh31-dev/specimen-meridian-ui) · 2026-12-16 · JavaScript · 0 stars
+- [peelward-ui](https://github.com/brajesh31-dev/peelward-ui) · 2026-12-16 · JavaScript · 0 stars
+- [indexwell-ui](https://github.com/brajesh31-dev/indexwell-ui) · 2026-12-16 · JavaScript · 0 stars
+- [arenapass-3d](https://github.com/brajesh31-dev/arenapass-3d) · 2026-12-16 · TypeScript · 0 stars
+- [skillforge-ai](https://github.com/brajesh31-dev/skillforge-ai) · 2026-12-16 · Python · 0 stars
+- [eigenspace-pca](https://github.com/brajesh31-dev/eigenspace-pca) · 2026-12-16 · Jupyter Notebook · 0 stars
+- [convvit-vision](https://github.com/brajesh31-dev/convvit-vision) · 2026-12-16 · Jupyter Notebook · 0 stars
+- [macrolens-ai](https://github.com/brajesh31-dev/macrolens-ai) · 2026-12-16 · Python · 0 stars
+- [foliodepth-ui](https://github.com/brajesh31-dev/foliodepth-ui) · 2026-12-15 · JavaScript · 0 stars
+- [brajesh31-dev](https://github.com/brajesh31-dev/brajesh31-dev) · 2026-11-25 · TypeScript · 0 stars
 
 ## Commit Metro
 
-Trains travel along primary-language routes with repository stations and a shared profile interchange. Repositories: shotreel-3d, fencecraft-3d, framepulse-3d, cragforge-3d, timbergrid-studio, tidepost-gazette-ui, kite-atlas-ui, lacquer-score-ui, floramesh-js, arcatlas
+Trains travel along primary-language routes with repository stations and a shared profile interchange. Repositories: lantern-ledger-ui, specimen-meridian-ui, peelward-ui, indexwell-ui, arenapass-3d, skillforge-ai, eigenspace-pca, convvit-vision, macrolens-ai, foliodepth-ui
 
-- [shotreel-3d](https://github.com/brajesh31-dev/shotreel-3d) · 2026-12-15 · JavaScript · 0 stars
-- [fencecraft-3d](https://github.com/brajesh31-dev/fencecraft-3d) · 2026-12-15 · JavaScript · 0 stars
-- [framepulse-3d](https://github.com/brajesh31-dev/framepulse-3d) · 2026-12-15 · JavaScript · 0 stars
-- [cragforge-3d](https://github.com/brajesh31-dev/cragforge-3d) · 2026-12-15 · JavaScript · 0 stars
-- [timbergrid-studio](https://github.com/brajesh31-dev/timbergrid-studio) · 2026-12-15 · TypeScript · 0 stars
-- [tidepost-gazette-ui](https://github.com/brajesh31-dev/tidepost-gazette-ui) · 2026-12-15 · JavaScript · 0 stars
-- [kite-atlas-ui](https://github.com/brajesh31-dev/kite-atlas-ui) · 2026-12-15 · JavaScript · 0 stars
-- [lacquer-score-ui](https://github.com/brajesh31-dev/lacquer-score-ui) · 2026-12-15 · JavaScript · 0 stars
-- [floramesh-js](https://github.com/brajesh31-dev/floramesh-js) · 2026-12-15 · JavaScript · 0 stars
-- [arcatlas](https://github.com/brajesh31-dev/arcatlas) · 2026-12-15 · HTML · 0 stars
+- [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) · 2026-12-16 · JavaScript · 0 stars
+- [specimen-meridian-ui](https://github.com/brajesh31-dev/specimen-meridian-ui) · 2026-12-16 · JavaScript · 0 stars
+- [peelward-ui](https://github.com/brajesh31-dev/peelward-ui) · 2026-12-16 · JavaScript · 0 stars
+- [indexwell-ui](https://github.com/brajesh31-dev/indexwell-ui) · 2026-12-16 · JavaScript · 0 stars
+- [arenapass-3d](https://github.com/brajesh31-dev/arenapass-3d) · 2026-12-16 · TypeScript · 0 stars
+- [skillforge-ai](https://github.com/brajesh31-dev/skillforge-ai) · 2026-12-16 · Python · 0 stars
+- [eigenspace-pca](https://github.com/brajesh31-dev/eigenspace-pca) · 2026-12-16 · Jupyter Notebook · 0 stars
+- [convvit-vision](https://github.com/brajesh31-dev/convvit-vision) · 2026-12-16 · Jupyter Notebook · 0 stars
+- [macrolens-ai](https://github.com/brajesh31-dev/macrolens-ai) · 2026-12-16 · Python · 0 stars
+- [foliodepth-ui](https://github.com/brajesh31-dev/foliodepth-ui) · 2026-12-15 · JavaScript · 0 stars
 
 ## Project Map
 
-Repository nodes drift while connections follow them. Faint edges indicate common ownership, solid edges indicate shared technical topics, and dashed edges indicate a shared primary language. These edges describe relationships between public metadata. Repositories: shotreel-3d, fencecraft-3d, framepulse-3d, cragforge-3d, timbergrid-studio, tidepost-gazette-ui, kite-atlas-ui, lacquer-score-ui, floramesh-js, arcatlas
+Repository nodes drift while connections follow them. Faint edges indicate common ownership, solid edges indicate shared technical topics, and dashed edges indicate a shared primary language. These edges describe relationships between public metadata. Repositories: lantern-ledger-ui, specimen-meridian-ui, peelward-ui, indexwell-ui, arenapass-3d, skillforge-ai, eigenspace-pca, convvit-vision, macrolens-ai, foliodepth-ui
 
-- [shotreel-3d](https://github.com/brajesh31-dev/shotreel-3d) · 2026-12-15 · JavaScript · 0 stars
-- [fencecraft-3d](https://github.com/brajesh31-dev/fencecraft-3d) · 2026-12-15 · JavaScript · 0 stars
-- [framepulse-3d](https://github.com/brajesh31-dev/framepulse-3d) · 2026-12-15 · JavaScript · 0 stars
-- [cragforge-3d](https://github.com/brajesh31-dev/cragforge-3d) · 2026-12-15 · JavaScript · 0 stars
-- [timbergrid-studio](https://github.com/brajesh31-dev/timbergrid-studio) · 2026-12-15 · TypeScript · 0 stars
-- [tidepost-gazette-ui](https://github.com/brajesh31-dev/tidepost-gazette-ui) · 2026-12-15 · JavaScript · 0 stars
-- [kite-atlas-ui](https://github.com/brajesh31-dev/kite-atlas-ui) · 2026-12-15 · JavaScript · 0 stars
-- [lacquer-score-ui](https://github.com/brajesh31-dev/lacquer-score-ui) · 2026-12-15 · JavaScript · 0 stars
-- [floramesh-js](https://github.com/brajesh31-dev/floramesh-js) · 2026-12-15 · JavaScript · 0 stars
-- [arcatlas](https://github.com/brajesh31-dev/arcatlas) · 2026-12-15 · HTML · 0 stars
+- [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) · 2026-12-16 · JavaScript · 0 stars
+- [specimen-meridian-ui](https://github.com/brajesh31-dev/specimen-meridian-ui) · 2026-12-16 · JavaScript · 0 stars
+- [peelward-ui](https://github.com/brajesh31-dev/peelward-ui) · 2026-12-16 · JavaScript · 0 stars
+- [indexwell-ui](https://github.com/brajesh31-dev/indexwell-ui) · 2026-12-16 · JavaScript · 0 stars
+- [arenapass-3d](https://github.com/brajesh31-dev/arenapass-3d) · 2026-12-16 · TypeScript · 0 stars
+- [skillforge-ai](https://github.com/brajesh31-dev/skillforge-ai) · 2026-12-16 · Python · 0 stars
+- [eigenspace-pca](https://github.com/brajesh31-dev/eigenspace-pca) · 2026-12-16 · Jupyter Notebook · 0 stars
+- [convvit-vision](https://github.com/brajesh31-dev/convvit-vision) · 2026-12-16 · Jupyter Notebook · 0 stars
+- [macrolens-ai](https://github.com/brajesh31-dev/macrolens-ai) · 2026-12-16 · Python · 0 stars
+- [foliodepth-ui](https://github.com/brajesh31-dev/foliodepth-ui) · 2026-12-15 · JavaScript · 0 stars
 
 ## Public inventory
 
 [Machine-readable repository snapshot](../../data/public/project-universe.json)
 
+- [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) · 2026-12-16 · CSS, HTML, JavaScript — An illustrated paper-lantern gallery and accessible Web Components for browsing, inspecting, and comparing small collections.
+- [specimen-meridian-ui](https://github.com/brajesh31-dev/specimen-meridian-ui) · 2026-12-16 · CSS, HTML, JavaScript — Curved, keyboard-accessible ceramic specimen galleries and independent browser-native components.
+- [peelward-ui](https://github.com/brajesh31-dev/peelward-ui) · 2026-12-16 · CSS, HTML, JavaScript — Print-room Web Components for tactile proofing and deliberate handoffs.
+- [indexwell-ui](https://github.com/brajesh31-dev/indexwell-ui) · 2026-12-16 · HTML, JavaScript — Browser-native archive controls for finding and reviewing working files.
+- [arenapass-3d](https://github.com/brajesh31-dev/arenapass-3d) · 2026-12-16 · CSS, JavaScript, TypeScript — ArenaPass 3D – Interactive stadium seating, match simulation and demo ticket checkout
+- [skillforge-ai](https://github.com/brajesh31-dev/skillforge-ai) · 2026-12-16 · Python — SkillForge AI by Brajesh Kumar | CV skill gap analysis and personalized learning guidance with Streamlit, Chroma and Groq
+- [eigenspace-pca](https://github.com/brajesh31-dev/eigenspace-pca) · 2026-12-16 · Jupyter Notebook — Jupyter notebook exploring feature selection and principal component analysis
+- [convvit-vision](https://github.com/brajesh31-dev/convvit-vision) · 2026-12-16 · Jupyter Notebook — ConvViT Vision compares EfficientNet-B0 and ViT-Small on HAM10000.
+- [macrolens-ai](https://github.com/brajesh31-dev/macrolens-ai) · 2026-12-16 · Python — MacroLens AI — English and Bangla nutrition tracker built with Streamlit
+- [foliodepth-ui](https://github.com/brajesh31-dev/foliodepth-ui) · 2026-12-15 · CSS, HTML, JavaScript, Python — Original, individually packaged Web Components for layered editorial interfaces. First release: Scroll Card Stack.
+- [kitewright-ui](https://github.com/brajesh31-dev/kitewright-ui) · 2026-12-15 · HTML, JavaScript — Ten original illustrated Web Components with input-driven motion, accessible controls, and zero runtime dependencies.
+- [celadon-detent-ui](https://github.com/brajesh31-dev/celadon-detent-ui) · 2026-12-15 · HTML, JavaScript, Python — Ten tactile Web Components for time and attention, with an original ceramic-and-brass interval dial.
 - [shotreel-3d](https://github.com/brajesh31-dev/shotreel-3d) · 2026-12-15 · HTML, JavaScript — ShotReel 3D — Storyboard camera moves in Three.js and export WebM films.
 - [fencecraft-3d](https://github.com/brajesh31-dev/fencecraft-3d) · 2026-12-15 · HTML, JavaScript — FenceCraft 3D — A procedural Three.js editor for five timber fence types with terrain checks and camera tours.
 - [framepulse-3d](https://github.com/brajesh31-dev/framepulse-3d) · 2026-12-15 · Batchfile, HTML, JavaScript — FramePulse 3D — Browser 3D performance profiling, adaptive quality and frame pacing for three.js
@@ -162,7 +173,7 @@ Repository nodes drift while connections follow them. Faint edges indicate commo
 - [foldwater-ui](https://github.com/brajesh31-dev/foldwater-ui) · 2026-12-14 · HTML, JavaScript — Eight tactile web components inspired by folded lacquer, paper, and water reflections.
 - [swatch-wave-ui](https://github.com/brajesh31-dev/swatch-wave-ui) · 2026-12-14 · HTML, JavaScript — A 3D paper-swatch palette studio with eight native Web Components for color exploration, contrast checks, and CSS gradients.
 - [rivet-aspect-ui](https://github.com/brajesh31-dev/rivet-aspect-ui) · 2026-12-14 · No detected language bytes — Six tactile industrial restraint controls with original cargo-bench mechanisms.
-- [ion-canticle-ui](https://github.com/brajesh31-dev/ion-canticle-ui) · 2026-12-14 · No detected language bytes — Six browser-native energy controls with original vector motion, native inputs, and reduced-motion support.
+- [ion-canticle-ui](https://github.com/brajesh31-dev/ion-canticle-ui) · 2026-12-14 · HTML, JavaScript — Six browser-native energy controls with original vector motion, native inputs, and reduced-motion support.
 - [swatch-relief-ui](https://github.com/brajesh31-dev/swatch-relief-ui) · 2026-12-14 · HTML, JavaScript, Shell — An original spatial palette studio with interactive pigments, lighting and CSS export.
 - [kiln-atlas-ui](https://github.com/brajesh31-dev/kiln-atlas-ui) · 2026-12-14 · HTML, JavaScript, Shell — Six ceramic-studio Web Components with tactile, material-driven motion.
 - [tideglass-ui](https://github.com/brajesh31-dev/tideglass-ui) · 2026-12-14 · HTML, JavaScript — Animation-led bathymetric Web Components for responsive interfaces.
