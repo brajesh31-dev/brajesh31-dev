@@ -20,27 +20,27 @@
   ],
   "recentRepositories": [
     {
-      "name": "floramesh-js",
-      "url": "https://github.com/brajesh31-dev/floramesh-js",
-      "description": "FloraMesh JS · Procedural vegetation for Three.js and WebGPU",
+      "name": "specimen-meridian-ui",
+      "url": "https://github.com/brajesh31-dev/specimen-meridian-ui",
+      "description": "Curved, keyboard-accessible ceramic specimen galleries and independent browser-native components.",
       "language": "JavaScript",
-      "pushedAt": "2026-12-15T13:54:30+00:00",
+      "pushedAt": "2026-12-16T07:48:59+00:00",
       "stars": 0
     },
     {
-      "name": "amber-causeway-ui",
-      "url": "https://github.com/brajesh31-dev/amber-causeway-ui",
-      "description": "Bridge-light web components: checkpoint routes, signal duty cycles and fixture reserves.",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-15T13:47:00+00:00",
+      "name": "Portfolio-Genesis",
+      "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
+      "description": "BrajeshFolio developer portfolio and selected projects by Brajesh Kumar",
+      "language": "HTML",
+      "pushedAt": "2026-12-16T07:26:12+00:00",
       "stars": 0
     },
     {
-      "name": "PopForge-3D",
-      "url": "https://github.com/brajesh31-dev/PopForge-3D",
-      "description": "A tactile first-person bubble-popping playground by Brajesh Kumar, built with TypeScript, Three.js, and Rapier. Play in your browser on desktop or touch.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-15T13:28:41+00:00",
+      "name": "peelward-ui",
+      "url": "https://github.com/brajesh31-dev/peelward-ui",
+      "description": "Print-room Web Components for tactile proofing and deliberate handoffs.",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-16T06:19:46+00:00",
       "stars": 0
     }
   ],
@@ -95,23 +95,23 @@
   "languages": [
     {
       "name": "JavaScript",
-      "repositories": 75
+      "repositories": 82
     },
     {
       "name": "Python",
-      "repositories": 15
+      "repositories": 17
     },
     {
       "name": "TypeScript",
-      "repositories": 5
+      "repositories": 6
     },
     {
       "name": "HTML",
-      "repositories": 3
+      "repositories": 4
     },
     {
       "name": "Jupyter Notebook",
-      "repositories": 1
+      "repositories": 3
     },
     {
       "name": "PowerShell",
@@ -123,22 +123,22 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-15T13:58:14+00:00",
-      "lastSuccessfulAt": "2026-12-15T13:58:14+00:00",
+      "lastAttemptedAt": "2026-12-16T08:35:47+00:00",
+      "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": null
     },
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-15T13:58:14+00:00",
-      "lastSuccessfulAt": "2026-12-15T13:58:14+00:00",
+      "lastAttemptedAt": "2026-12-16T08:35:47+00:00",
+      "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": null
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "current",
-      "lastAttemptedAt": "2026-12-15T13:58:14+00:00",
-      "lastSuccessfulAt": "2026-12-15T13:58:14+00:00",
+      "lastAttemptedAt": "2026-12-16T08:35:47+00:00",
+      "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": null
     },
     "wakatime": {
@@ -165,15 +165,15 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-15T13:58:14+00:00",
-      "lastSuccessfulAt": "2026-12-15T13:58:14+00:00",
+      "lastAttemptedAt": "2026-12-16T08:35:47+00:00",
+      "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": null
     },
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-15T13:58:14+00:00",
-      "lastSuccessfulAt": "2026-12-15T13:58:14+00:00",
+      "lastAttemptedAt": "2026-12-16T08:35:47+00:00",
+      "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": null
     },
     "achievements": {
