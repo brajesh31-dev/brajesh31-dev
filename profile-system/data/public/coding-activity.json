@@ -38,7 +38,7 @@
     }
   },
   "weather": {
-    "status": "current",
+    "status": "cached",
     "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
     "data": {
       "weeks": [
