@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [specimen-meridian-ui](<https://github.com/brajesh31-dev/specimen-meridian-ui>) · Curved, keyboard-accessible ceramic specimen galleries and independent browser-native components.
-- [Portfolio-Genesis](<https://github.com/brajesh31-dev/Portfolio-Genesis>) · BrajeshFolio developer portfolio and selected projects by Brajesh Kumar
-- [peelward-ui](<https://github.com/brajesh31-dev/peelward-ui>) · Print-room Web Components for tactile proofing and deliberate handoffs.
+- [afterlight-book-flip](<https://github.com/brajesh31-dev/afterlight-book-flip>) · Browser-native 3D page turning with real paper curl, local PDF import, and a 22-page interactive magazine.
+- [fieldplate-gallery-grid](<https://github.com/brajesh31-dev/fieldplate-gallery-grid>) · 20 lightweight Web Components and live previews for photography, image grids, and media galleries.
+- [arcflow-media-gallery](<https://github.com/brajesh31-dev/arcflow-media-gallery>) · 19 browser-native image and video galleries with live demos, motion controls, and individual npm and shadcn installs.
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
