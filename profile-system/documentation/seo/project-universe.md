@@ -2,106 +2,110 @@
 
 Animated repository visualizations for [Brajesh Kumar](https://github.com/brajesh31-dev) (brajesh31-dev, previously brajesh31).
 
-114 public repositories on GitHub. The visualization inventory covers 114 eligible repositories with 0 stars.
+118 public repositories on GitHub. The visualization inventory covers 118 eligible repositories with 0 stars.
 
 The inventory includes the profile repository when eligible. Recent views exclude forks, archived and disabled repositories. Newness follows repository creation time. Language totals sum GitHub language bytes across eligible repositories.
 
-Published snapshot verified 2026-12-16T08:36:32+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
+Published snapshot verified 2026-12-16T21:06:14+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
 The graphics respect reduced-motion preferences. The links and repository details below are available independently of the animations.
 
 [Interactive profile on GitHub](https://github.com/brajesh31-dev) · [Portfolio](https://brajesh31.com/) · [Developer Universe archive](https://brajesh31-dev.github.io/brajesh31-dev/project-universe/)
 
 ## Project Constellation
 
-The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: lantern-ledger-ui, specimen-meridian-ui, peelward-ui, indexwell-ui
+The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: afterlight-book-flip, fieldplate-gallery-grid, arcflow-media-gallery, pocketfold-ui
 
-- [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) · 2026-12-16 · JavaScript · 0 stars
-- [specimen-meridian-ui](https://github.com/brajesh31-dev/specimen-meridian-ui) · 2026-12-16 · JavaScript · 0 stars
-- [peelward-ui](https://github.com/brajesh31-dev/peelward-ui) · 2026-12-16 · JavaScript · 0 stars
-- [indexwell-ui](https://github.com/brajesh31-dev/indexwell-ui) · 2026-12-16 · JavaScript · 0 stars
+- [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) · 2026-12-16 · JavaScript · 0 stars
+- [fieldplate-gallery-grid](https://github.com/brajesh31-dev/fieldplate-gallery-grid) · 2026-12-16 · JavaScript · 0 stars
+- [arcflow-media-gallery](https://github.com/brajesh31-dev/arcflow-media-gallery) · 2026-12-16 · JavaScript · 0 stars
+- [pocketfold-ui](https://github.com/brajesh31-dev/pocketfold-ui) · 2026-12-16 · JavaScript · 0 stars
 
 ## Project Launch Sequence
 
-An animated timeline shows the selected repositories in creation order, oldest first. Repositories: skillforge-ai, arenapass-3d, indexwell-ui, peelward-ui, specimen-meridian-ui, lantern-ledger-ui
+An animated timeline shows the selected repositories in creation order, oldest first. Repositories: specimen-meridian-ui, lantern-ledger-ui, pocketfold-ui, arcflow-media-gallery, fieldplate-gallery-grid, afterlight-book-flip
 
-- [skillforge-ai](https://github.com/brajesh31-dev/skillforge-ai) · 2026-12-16 · Python · 0 stars
-  SkillForge AI by Brajesh Kumar | CV skill gap analysis and personalized learning guidance with Streamlit, Chroma and Groq
-- [arenapass-3d](https://github.com/brajesh31-dev/arenapass-3d) · 2026-12-16 · TypeScript · 0 stars
-  ArenaPass 3D – Interactive stadium seating, match simulation and demo ticket checkout
-- [indexwell-ui](https://github.com/brajesh31-dev/indexwell-ui) · 2026-12-16 · JavaScript · 0 stars
-  Browser-native archive controls for finding and reviewing working files.
-- [peelward-ui](https://github.com/brajesh31-dev/peelward-ui) · 2026-12-16 · JavaScript · 0 stars
-  Print-room Web Components for tactile proofing and deliberate handoffs.
 - [specimen-meridian-ui](https://github.com/brajesh31-dev/specimen-meridian-ui) · 2026-12-16 · JavaScript · 0 stars
   Curved, keyboard-accessible ceramic specimen galleries and independent browser-native components.
 - [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) · 2026-12-16 · JavaScript · 0 stars
   An illustrated paper-lantern gallery and accessible Web Components for browsing, inspecting, and comparing small collections.
+- [pocketfold-ui](https://github.com/brajesh31-dev/pocketfold-ui) · 2026-12-16 · JavaScript · 0 stars
+  Seven tactile paper interactions by Brajesh Kumar, with live demos, Web Components, optional sound, and 3D instruments.
+- [arcflow-media-gallery](https://github.com/brajesh31-dev/arcflow-media-gallery) · 2026-12-16 · JavaScript · 0 stars
+  19 browser-native image and video galleries with live demos, motion controls, and individual npm and shadcn installs.
+- [fieldplate-gallery-grid](https://github.com/brajesh31-dev/fieldplate-gallery-grid) · 2026-12-16 · JavaScript · 0 stars
+  20 lightweight Web Components and live previews for photography, image grids, and media galleries.
+- [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) · 2026-12-16 · JavaScript · 0 stars
+  Browser-native 3D page turning with real paper curl, local PDF import, and a 22-page interactive magazine.
 
 ## Developer Repo Galaxy
 
-Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: lantern-ledger-ui, specimen-meridian-ui, peelward-ui, indexwell-ui, arenapass-3d, skillforge-ai, eigenspace-pca, convvit-vision, macrolens-ai, foliodepth-ui
+Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: afterlight-book-flip, fieldplate-gallery-grid, arcflow-media-gallery, pocketfold-ui, lantern-ledger-ui, specimen-meridian-ui, peelward-ui, indexwell-ui, arenapass-3d, skillforge-ai
 
+- [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) · 2026-12-16 · JavaScript · 0 stars
+- [fieldplate-gallery-grid](https://github.com/brajesh31-dev/fieldplate-gallery-grid) · 2026-12-16 · JavaScript · 0 stars
+- [arcflow-media-gallery](https://github.com/brajesh31-dev/arcflow-media-gallery) · 2026-12-16 · JavaScript · 0 stars
+- [pocketfold-ui](https://github.com/brajesh31-dev/pocketfold-ui) · 2026-12-16 · JavaScript · 0 stars
 - [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) · 2026-12-16 · JavaScript · 0 stars
 - [specimen-meridian-ui](https://github.com/brajesh31-dev/specimen-meridian-ui) · 2026-12-16 · JavaScript · 0 stars
 - [peelward-ui](https://github.com/brajesh31-dev/peelward-ui) · 2026-12-16 · JavaScript · 0 stars
 - [indexwell-ui](https://github.com/brajesh31-dev/indexwell-ui) · 2026-12-16 · JavaScript · 0 stars
 - [arenapass-3d](https://github.com/brajesh31-dev/arenapass-3d) · 2026-12-16 · TypeScript · 0 stars
 - [skillforge-ai](https://github.com/brajesh31-dev/skillforge-ai) · 2026-12-16 · Python · 0 stars
-- [eigenspace-pca](https://github.com/brajesh31-dev/eigenspace-pca) · 2026-12-16 · Jupyter Notebook · 0 stars
-- [convvit-vision](https://github.com/brajesh31-dev/convvit-vision) · 2026-12-16 · Jupyter Notebook · 0 stars
-- [macrolens-ai](https://github.com/brajesh31-dev/macrolens-ai) · 2026-12-16 · Python · 0 stars
-- [foliodepth-ui](https://github.com/brajesh31-dev/foliodepth-ui) · 2026-12-15 · JavaScript · 0 stars
 
 ## Developer Solar System
 
-Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (23,296,074 bytes), Jupyter Notebook (12,759,595 bytes), Python (5,315,661 bytes), HTML (5,145,529 bytes), TypeScript (3,763,508 bytes), CSS (370,939 bytes), PowerShell (30,219 bytes), Shell (29,925 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes)
+Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (23,952,310 bytes), Jupyter Notebook (12,759,595 bytes), Python (5,341,257 bytes), HTML (5,208,945 bytes), TypeScript (3,763,508 bytes), CSS (388,926 bytes), Shell (36,246 bytes), PowerShell (30,219 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes)
 
+- [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) · 2026-12-16 · JavaScript · 0 stars
+- [fieldplate-gallery-grid](https://github.com/brajesh31-dev/fieldplate-gallery-grid) · 2026-12-16 · JavaScript · 0 stars
+- [arcflow-media-gallery](https://github.com/brajesh31-dev/arcflow-media-gallery) · 2026-12-16 · JavaScript · 0 stars
+- [pocketfold-ui](https://github.com/brajesh31-dev/pocketfold-ui) · 2026-12-16 · JavaScript · 0 stars
 - [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) · 2026-12-16 · JavaScript · 0 stars
 - [specimen-meridian-ui](https://github.com/brajesh31-dev/specimen-meridian-ui) · 2026-12-16 · JavaScript · 0 stars
 - [peelward-ui](https://github.com/brajesh31-dev/peelward-ui) · 2026-12-16 · JavaScript · 0 stars
 - [indexwell-ui](https://github.com/brajesh31-dev/indexwell-ui) · 2026-12-16 · JavaScript · 0 stars
 - [arenapass-3d](https://github.com/brajesh31-dev/arenapass-3d) · 2026-12-16 · TypeScript · 0 stars
 - [skillforge-ai](https://github.com/brajesh31-dev/skillforge-ai) · 2026-12-16 · Python · 0 stars
-- [eigenspace-pca](https://github.com/brajesh31-dev/eigenspace-pca) · 2026-12-16 · Jupyter Notebook · 0 stars
-- [convvit-vision](https://github.com/brajesh31-dev/convvit-vision) · 2026-12-16 · Jupyter Notebook · 0 stars
-- [macrolens-ai](https://github.com/brajesh31-dev/macrolens-ai) · 2026-12-16 · Python · 0 stars
-- [foliodepth-ui](https://github.com/brajesh31-dev/foliodepth-ui) · 2026-12-15 · JavaScript · 0 stars
 - [brajesh31-dev](https://github.com/brajesh31-dev/brajesh31-dev) · 2026-11-25 · TypeScript · 0 stars
 
 ## Commit Metro
 
-Trains travel along primary-language routes with repository stations and a shared profile interchange. Repositories: lantern-ledger-ui, specimen-meridian-ui, peelward-ui, indexwell-ui, arenapass-3d, skillforge-ai, eigenspace-pca, convvit-vision, macrolens-ai, foliodepth-ui
+Trains travel along primary-language routes with repository stations and a shared profile interchange. Repositories: afterlight-book-flip, fieldplate-gallery-grid, arcflow-media-gallery, pocketfold-ui, lantern-ledger-ui, specimen-meridian-ui, peelward-ui, indexwell-ui, arenapass-3d, skillforge-ai
 
+- [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) · 2026-12-16 · JavaScript · 0 stars
+- [fieldplate-gallery-grid](https://github.com/brajesh31-dev/fieldplate-gallery-grid) · 2026-12-16 · JavaScript · 0 stars
+- [arcflow-media-gallery](https://github.com/brajesh31-dev/arcflow-media-gallery) · 2026-12-16 · JavaScript · 0 stars
+- [pocketfold-ui](https://github.com/brajesh31-dev/pocketfold-ui) · 2026-12-16 · JavaScript · 0 stars
 - [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) · 2026-12-16 · JavaScript · 0 stars
 - [specimen-meridian-ui](https://github.com/brajesh31-dev/specimen-meridian-ui) · 2026-12-16 · JavaScript · 0 stars
 - [peelward-ui](https://github.com/brajesh31-dev/peelward-ui) · 2026-12-16 · JavaScript · 0 stars
 - [indexwell-ui](https://github.com/brajesh31-dev/indexwell-ui) · 2026-12-16 · JavaScript · 0 stars
 - [arenapass-3d](https://github.com/brajesh31-dev/arenapass-3d) · 2026-12-16 · TypeScript · 0 stars
 - [skillforge-ai](https://github.com/brajesh31-dev/skillforge-ai) · 2026-12-16 · Python · 0 stars
-- [eigenspace-pca](https://github.com/brajesh31-dev/eigenspace-pca) · 2026-12-16 · Jupyter Notebook · 0 stars
-- [convvit-vision](https://github.com/brajesh31-dev/convvit-vision) · 2026-12-16 · Jupyter Notebook · 0 stars
-- [macrolens-ai](https://github.com/brajesh31-dev/macrolens-ai) · 2026-12-16 · Python · 0 stars
-- [foliodepth-ui](https://github.com/brajesh31-dev/foliodepth-ui) · 2026-12-15 · JavaScript · 0 stars
 
 ## Project Map
 
-Repository nodes drift while connections follow them. Faint edges indicate common ownership, solid edges indicate shared technical topics, and dashed edges indicate a shared primary language. These edges describe relationships between public metadata. Repositories: lantern-ledger-ui, specimen-meridian-ui, peelward-ui, indexwell-ui, arenapass-3d, skillforge-ai, eigenspace-pca, convvit-vision, macrolens-ai, foliodepth-ui
+Repository nodes drift while connections follow them. Faint edges indicate common ownership, solid edges indicate shared technical topics, and dashed edges indicate a shared primary language. These edges describe relationships between public metadata. Repositories: afterlight-book-flip, fieldplate-gallery-grid, arcflow-media-gallery, pocketfold-ui, lantern-ledger-ui, specimen-meridian-ui, peelward-ui, indexwell-ui, arenapass-3d, skillforge-ai
 
+- [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) · 2026-12-16 · JavaScript · 0 stars
+- [fieldplate-gallery-grid](https://github.com/brajesh31-dev/fieldplate-gallery-grid) · 2026-12-16 · JavaScript · 0 stars
+- [arcflow-media-gallery](https://github.com/brajesh31-dev/arcflow-media-gallery) · 2026-12-16 · JavaScript · 0 stars
+- [pocketfold-ui](https://github.com/brajesh31-dev/pocketfold-ui) · 2026-12-16 · JavaScript · 0 stars
 - [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) · 2026-12-16 · JavaScript · 0 stars
 - [specimen-meridian-ui](https://github.com/brajesh31-dev/specimen-meridian-ui) · 2026-12-16 · JavaScript · 0 stars
 - [peelward-ui](https://github.com/brajesh31-dev/peelward-ui) · 2026-12-16 · JavaScript · 0 stars
 - [indexwell-ui](https://github.com/brajesh31-dev/indexwell-ui) · 2026-12-16 · JavaScript · 0 stars
 - [arenapass-3d](https://github.com/brajesh31-dev/arenapass-3d) · 2026-12-16 · TypeScript · 0 stars
 - [skillforge-ai](https://github.com/brajesh31-dev/skillforge-ai) · 2026-12-16 · Python · 0 stars
-- [eigenspace-pca](https://github.com/brajesh31-dev/eigenspace-pca) · 2026-12-16 · Jupyter Notebook · 0 stars
-- [convvit-vision](https://github.com/brajesh31-dev/convvit-vision) · 2026-12-16 · Jupyter Notebook · 0 stars
-- [macrolens-ai](https://github.com/brajesh31-dev/macrolens-ai) · 2026-12-16 · Python · 0 stars
-- [foliodepth-ui](https://github.com/brajesh31-dev/foliodepth-ui) · 2026-12-15 · JavaScript · 0 stars
 
 ## Public inventory
 
 [Machine-readable repository snapshot](../../data/public/project-universe.json)
 
+- [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) · 2026-12-16 · CSS, HTML, JavaScript, Python — Browser-native 3D page turning with real paper curl, local PDF import, and a 22-page interactive magazine.
+- [fieldplate-gallery-grid](https://github.com/brajesh31-dev/fieldplate-gallery-grid) · 2026-12-16 · CSS, HTML, JavaScript, Python, Shell — 20 lightweight Web Components and live previews for photography, image grids, and media galleries.
+- [arcflow-media-gallery](https://github.com/brajesh31-dev/arcflow-media-gallery) · 2026-12-16 · CSS, HTML, JavaScript, Python — 19 browser-native image and video galleries with live demos, motion controls, and individual npm and shadcn installs.
+- [pocketfold-ui](https://github.com/brajesh31-dev/pocketfold-ui) · 2026-12-16 · HTML, JavaScript, Shell — Seven tactile paper interactions by Brajesh Kumar, with live demos, Web Components, optional sound, and 3D instruments.
 - [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) · 2026-12-16 · CSS, HTML, JavaScript — An illustrated paper-lantern gallery and accessible Web Components for browsing, inspecting, and comparing small collections.
 - [specimen-meridian-ui](https://github.com/brajesh31-dev/specimen-meridian-ui) · 2026-12-16 · CSS, HTML, JavaScript — Curved, keyboard-accessible ceramic specimen galleries and independent browser-native components.
 - [peelward-ui](https://github.com/brajesh31-dev/peelward-ui) · 2026-12-16 · CSS, HTML, JavaScript — Print-room Web Components for tactile proofing and deliberate handoffs.
