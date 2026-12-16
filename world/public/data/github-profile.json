@@ -1,13 +1,769 @@
 {
-  "generatedAt": "2026-12-14T22:31:00.711Z",
+  "generatedAt": "2026-12-16T01:07:28.624Z",
   "source": "GitHub REST API public profile and repositories",
   "profile": {
     "login": "brajesh31-dev",
-    "publicRepos": 62,
-    "followers": 3,
-    "following": 47
+    "publicRepos": 109,
+    "followers": 4,
+    "following": 57
   },
   "repositories": [
+    {
+      "name": "skillforge-ai",
+      "url": "https://github.com/brajesh31-dev/skillforge-ai",
+      "description": "SkillForge AI by Brajesh Kumar | CV skill gap analysis and personalized learning guidance with Streamlit, Chroma and Groq",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-16T00:59:27Z"
+    },
+    {
+      "name": "eigenspace-pca",
+      "url": "https://github.com/brajesh31-dev/eigenspace-pca",
+      "description": "Jupyter notebook exploring feature selection and principal component analysis",
+      "stars": 0,
+      "forks": 0,
+      "language": "Jupyter Notebook",
+      "updatedAt": "2026-12-16T00:59:02Z"
+    },
+    {
+      "name": "convvit-vision",
+      "url": "https://github.com/brajesh31-dev/convvit-vision",
+      "description": "ConvViT Vision compares EfficientNet-B0 and ViT-Small on HAM10000.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Jupyter Notebook",
+      "updatedAt": "2026-12-16T00:53:44Z"
+    },
+    {
+      "name": "macrolens-ai",
+      "url": "https://github.com/brajesh31-dev/macrolens-ai",
+      "description": "MacroLens AI — English and Bangla nutrition tracker built with Streamlit",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-16T00:51:17Z"
+    },
+    {
+      "name": "foliodepth-ui",
+      "url": "https://github.com/brajesh31-dev/foliodepth-ui",
+      "description": "Original, individually packaged Web Components for layered editorial interfaces. First release: Scroll Card Stack.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T23:39:36Z"
+    },
+    {
+      "name": "celadon-detent-ui",
+      "url": "https://github.com/brajesh31-dev/celadon-detent-ui",
+      "description": "Ten tactile Web Components for time and attention, with an original ceramic-and-brass interval dial.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-15T23:25:37Z"
+    },
+    {
+      "name": "kitewright-ui",
+      "url": "https://github.com/brajesh31-dev/kitewright-ui",
+      "description": "Ten original illustrated Web Components with input-driven motion, accessible controls, and zero runtime dependencies.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T23:01:55Z"
+    },
+    {
+      "name": "Portfolio-Genesis",
+      "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
+      "description": "BrajeshFolio developer portfolio and selected projects by Brajesh Kumar",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-15T20:37:50Z"
+    },
+    {
+      "name": "porcelain-traverse-ui",
+      "url": "https://github.com/brajesh31-dev/porcelain-traverse-ui",
+      "description": "Eight original kiln, glaze, and porcelain handcraft controls with layered motion and standalone Web Component packages.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T20:27:51Z"
+    },
+    {
+      "name": "moss-circuit-ui",
+      "url": "https://github.com/brajesh31-dev/moss-circuit-ui",
+      "description": "An original botanical workbench with eight browser-native controls, from dew, moss and mycelium to slow material motion.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T20:00:51Z"
+    },
+    {
+      "name": "mineral-relay-ui",
+      "url": "https://github.com/brajesh31-dev/mineral-relay-ui",
+      "description": "Eight illustrated Web Components for an interactive mineral bench, with layered SVG motion, standalone demos, and keyboard controls.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T19:40:08Z"
+    },
+    {
+      "name": "lantern-current-ui",
+      "url": "https://github.com/brajesh31-dev/lantern-current-ui",
+      "description": "Eight original river and lantern instruments built with layered vector art, staged motion and standalone Web Components.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T18:26:18Z"
+    },
+    {
+      "name": "kiteglass-ui",
+      "url": "https://github.com/brajesh31-dev/kiteglass-ui",
+      "description": "Browser-native alpine workshop controls: two-dimensional bridle placement, gust limit, and line reel.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T17:48:38Z"
+    },
+    {
+      "name": "kite-atlas-ui",
+      "url": "https://github.com/brajesh31-dev/kite-atlas-ui",
+      "description": "Ten travel instruments centered on a tactile etched atlas and a movable glass viewfinder.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T17:15:24Z"
+    },
+    {
+      "name": "kelp-ledger-ui",
+      "url": "https://github.com/brajesh31-dev/kelp-ledger-ui",
+      "description": "A coastal stockkeeping cabinet for count corrections, reorder thresholds, and dated reconciliations.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T17:08:33Z"
+    },
+    {
+      "name": "juniper-abacus-ui",
+      "url": "https://github.com/brajesh31-dev/juniper-abacus-ui",
+      "description": "Wood-and-ink editorial tools: allocate pieces, quote marginal tiers, and plan restock dates.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T17:02:20Z"
+    },
+    {
+      "name": "iris-cabinet-ui",
+      "url": "https://github.com/brajesh31-dev/iris-cabinet-ui",
+      "description": "Ten original optical Web Components: tactile iris, lens geometry, exposure, color and optical planning.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T16:56:35Z"
+    },
+    {
+      "name": "ion-canticle-ui",
+      "url": "https://github.com/brajesh31-dev/ion-canticle-ui",
+      "description": "Six browser-native energy controls with original vector motion, native inputs, and reduced-motion support.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T16:51:58Z"
+    },
+    {
+      "name": "ink-meridian-ui",
+      "url": "https://github.com/brajesh31-dev/ink-meridian-ui",
+      "description": "Eight tactile, browser-native mapmaking controls with original paper and brass artwork and standalone packages.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T16:26:53Z"
+    },
+    {
+      "name": "halation-bench-ui",
+      "url": "https://github.com/brajesh31-dev/halation-bench-ui",
+      "description": "Three original cinema print-lab controls for registration comparison, a density wedge, and exact crop masks.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T16:20:20Z"
+    },
+    {
+      "name": "glasshouse-index-ui",
+      "url": "https://github.com/brajesh31-dev/glasshouse-index-ui",
+      "description": "Glasshouse bench ledger and browser-native light calculation tools with layered vector optics.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T16:08:26Z"
+    },
+    {
+      "name": "garnet-console-ui",
+      "url": "https://github.com/brajesh31-dev/garnet-console-ui",
+      "description": "Original astronomy-planning Web Components: target lookup, exact exposure accounting, and shortest-turn azimuth offset.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T16:01:10Z"
+    },
+    {
+      "name": "frost-signal-ui",
+      "url": "https://github.com/brajesh31-dev/frost-signal-ui",
+      "description": "Eight original winter-shelter instruments and practical browser controls with staged motion and standalone packages.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T15:53:47Z"
+    },
+    {
+      "name": "foldwater-ui",
+      "url": "https://github.com/brajesh31-dev/foldwater-ui",
+      "description": "Eight tactile web components inspired by folded lacquer, paper, and water reflections.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T15:46:45Z"
+    },
+    {
+      "name": "feldspar-lab-ui",
+      "url": "https://github.com/brajesh31-dev/feldspar-lab-ui",
+      "description": "Geology web components: edit measured strata, filter specimens, and calculate tare-corrected recovery.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T15:38:55Z"
+    },
+    {
+      "name": "enamel-orbit-ui",
+      "url": "https://github.com/brajesh31-dev/enamel-orbit-ui",
+      "description": "Eight original enamel and cloisonne-inspired browser instruments with staged material motion and independent packages.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T15:29:17Z"
+    },
+    {
+      "name": "cinnabar-inlay-ui",
+      "url": "https://github.com/brajesh31-dev/cinnabar-inlay-ui",
+      "description": "Three accessible lacquerware-inspired Web Components: Pearl Fold disclosure, Seal Selector, and Tea Timer.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T15:21:18Z"
+    },
+    {
+      "name": "cinderfolio-ui",
+      "url": "https://github.com/brajesh31-dev/cinderfolio-ui",
+      "description": "Five browser-native animation-cel controls with original ink-and-ember artwork, accessible inputs, and no runtime dependencies.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T15:10:51Z"
+    },
+    {
+      "name": "chromaforge-transit-ui",
+      "url": "https://github.com/brajesh31-dev/chromaforge-transit-ui",
+      "description": "Eight cel-animated transit controls with original vector artwork, responsive motion, and standalone Web Component packages.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T15:01:04Z"
+    },
+    {
+      "name": "caliper-study-ui",
+      "url": "https://github.com/brajesh31-dev/caliper-study-ui",
+      "description": "Original brass-and-slate measuring tools for tolerance checks, exact unit conversion, and a dimension register.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T14:53:31Z"
+    },
+    {
+      "name": "basalt-dispatch-ui",
+      "url": "https://github.com/brajesh31-dev/basalt-dispatch-ui",
+      "description": "Industrial dispatch web components: route assignments, weighted check digits, and exact batch splits.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T14:39:01Z"
+    },
+    {
+      "name": "bamboo-weave-ui",
+      "url": "https://github.com/brajesh31-dev/bamboo-weave-ui",
+      "description": "Original bamboo-weaving and lacquer controls with eight distinct staged-motion Web Components and standalone packages.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T14:24:29Z"
+    },
+    {
+      "name": "amber-causeway-ui",
+      "url": "https://github.com/brajesh31-dev/amber-causeway-ui",
+      "description": "Bridge-light web components: checkpoint routes, signal duty cycles and fixture reserves.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T13:47:46Z"
+    },
+    {
+      "name": "PopForge-3D",
+      "url": "https://github.com/brajesh31-dev/PopForge-3D",
+      "description": "A tactile first-person bubble-popping playground by Brajesh Kumar, built with TypeScript, Three.js, and Rapier. Play in your browser on desktop or touch.",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "updatedAt": "2026-12-15T13:29:34Z"
+    },
+    {
+      "name": "Pneumonia-Classification-Using-VGG16-Transfer-Learning",
+      "url": "https://github.com/brajesh31-dev/Pneumonia-Classification-Using-VGG16-Transfer-Learning",
+      "description": "Research-only VGG16 transfer-learning project for chest X-ray classification, with reproducible evaluation tools and a showcase of historical results. No live diagnosis or image uploads.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-15T13:25:07Z"
+    },
+    {
+      "name": "PixelSpectrum-Lab",
+      "url": "https://github.com/brajesh31-dev/PixelSpectrum-Lab",
+      "description": "MATLAB-first digital image processing lab covering enhancement, segmentation, morphology and frequency analysis, with a browser showcase using original procedural images.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-15T13:20:55Z"
+    },
+    {
+      "name": "papersignal-ui",
+      "url": "https://github.com/brajesh31-dev/papersignal-ui",
+      "description": "Seven browser-native paper and ink controls with accessible interaction and standalone installs.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T13:16:44Z"
+    },
+    {
+      "name": "orbit-loom-ui",
+      "url": "https://github.com/brajesh31-dev/orbit-loom-ui",
+      "description": "Eight browser-native observatory controls with keyboard and touch support, reduced motion, and standalone installs.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T13:12:08Z"
+    },
+    {
+      "name": "oralvision-ai",
+      "url": "https://github.com/brajesh31-dev/oralvision-ai",
+      "description": "Oral-image analysis research prototype with a FastAPI service, React interface, and model evaluation tooling. Not for diagnosis or clinical use.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-15T09:48:16Z"
+    },
+    {
+      "name": "Multilingual-AI-Voice-Agent-and-CRM-Platform",
+      "url": "https://github.com/brajesh31-dev/Multilingual-AI-Voice-Agent-and-CRM-Platform",
+      "description": "VoxNexus AI is a multilingual voice-agent and CRM project by Brajesh Kumar, with simulated conversations, lead workflows, and appointment scheduling.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T09:45:30Z"
+    },
+    {
+      "name": "kiln-atlas-ui",
+      "url": "https://github.com/brajesh31-dev/kiln-atlas-ui",
+      "description": "Six ceramic-studio Web Components with tactile, material-driven motion.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T09:39:03Z"
+    },
+    {
+      "name": "Iridesce-UI",
+      "url": "https://github.com/brajesh31-dev/Iridesce-UI",
+      "description": "Eight browser-native soap-film controls by Brajesh Kumar, rendered with WebGL2 fluid simulation and synthesized Web Audio.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T09:34:47Z"
+    },
+    {
+      "name": "InsightNexus",
+      "url": "https://github.com/brajesh31-dev/InsightNexus",
+      "description": "Synthetic multi-domain analytics dashboard for climate temperatures, appointment attendance and retail sales, with data-quality checks, interactive charts and aggregate CSV export.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-15T09:29:27Z"
+    },
+    {
+      "name": "HoloPull-UI",
+      "url": "https://github.com/brajesh31-dev/HoloPull-UI",
+      "description": "Fourteen mechanical Web Components by Brajesh Kumar, combining six interactive WebGL scenes with eight CSS controls for browser interfaces.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-15T09:21:32Z"
+    },
+    {
+      "name": "HeartAttack-Prediction-Lab",
+      "url": "https://github.com/brajesh31-dev/HeartAttack-Prediction-Lab",
+      "description": "Heart attack risk classification research using Python, Jupyter Notebook, comparative machine learning, cross-validation, biomarker ablation and explainable ML. Maintained by Brajesh Kumar.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Jupyter Notebook",
+      "updatedAt": "2026-12-15T09:17:49Z"
+    },
+    {
+      "name": "halftone-relay-ui",
+      "url": "https://github.com/brajesh31-dev/halftone-relay-ui",
+      "description": "Screenprint-inspired motion and six browser-native controls.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T09:07:47Z"
+    },
+    {
+      "name": "Global-CO2-Emissions-Analytics-and-Visualization",
+      "url": "https://github.com/brajesh31-dev/Global-CO2-Emissions-Analytics-and-Visualization",
+      "description": "Carbon Atlas: Python tools for analyzing annual CO₂ emissions per person, with data validation, coverage checks, regional comparisons and an interactive dashboard using fictional data.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-15T09:01:56Z"
+    },
+    {
+      "name": "GitScope",
+      "url": "https://github.com/brajesh31-dev/GitScope",
+      "description": "Browser-based GitHub user finder and public profile explorer built with HTML, Tailwind CSS and vanilla JavaScript.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T08:56:29Z"
+    },
+    {
+      "name": "GestureCanvas",
+      "url": "https://github.com/brajesh31-dev/GestureCanvas",
+      "description": "Camera-free browser drawing studio with pointer, touch, keyboard, simulated pinch, undo/redo, and transparent PNG export.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-15T08:46:20Z"
+    },
+    {
+      "name": "floramesh-js",
+      "url": "https://github.com/brajesh31-dev/floramesh-js",
+      "description": "FloraMesh JS · Procedural vegetation for Three.js and WebGPU",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T08:32:01Z"
+    },
+    {
+      "name": "Flexora",
+      "url": "https://github.com/brajesh31-dev/Flexora",
+      "description": "Mobile-first responsive web design study in HTML, CSS and SCSS",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-15T08:28:08Z"
+    },
+    {
+      "name": "Fashion-MNIST-CNN-Classification-and-Feature-Extraction",
+      "url": "https://github.com/brajesh31-dev/Fashion-MNIST-CNN-Classification-and-Feature-Extraction",
+      "description": "FashionVision AI: Fashion-MNIST CNN classification, feature extraction, and Grad-CAM research tools, with a browser demo that runs inference locally.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-15T08:23:09Z"
+    },
+    {
+      "name": "EduNexus",
+      "url": "https://github.com/brajesh31-dev/EduNexus",
+      "description": "EduNexus student management system with a portable C++17 console and browser roster demo.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T08:15:58Z"
+    },
+    {
+      "name": "Diabetes-Prediction",
+      "url": "https://github.com/brajesh31-dev/Diabetes-Prediction",
+      "description": "Educational binary classification lab with synthetic data, leakage-safe preprocessing, stratified evaluation and an aggregate-only static showcase. Not a medical prediction tool.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-15T07:30:58Z"
+    },
+    {
+      "name": "cragforge-3d",
+      "url": "https://github.com/brajesh31-dev/cragforge-3d",
+      "description": "Draw terrain footprints and generate watertight procedural rock fields and cliffs in a Three.js workshop. Inspect the mesh, material, and topology live.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T07:27:52Z"
+    },
+    {
+      "name": "Cognivora-AI",
+      "url": "https://github.com/brajesh31-dev/Cognivora-AI",
+      "description": "Cognivora AI is a conversational workspace by Brajesh Kumar, built with React and Vite. Its public demo uses local replies and needs no API key.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T07:23:15Z"
+    },
+    {
+      "name": "AirKey-Vision",
+      "url": "https://github.com/brajesh31-dev/AirKey-Vision",
+      "description": "AirKey Vision is a Python-based gesture-controlled virtual keyboard using OpenCV, MediaPipe and real-time hand tracking for touchless human-computer interaction, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-15T07:17:45Z"
+    },
+    {
+      "name": "CodeVerity-AI",
+      "url": "https://github.com/brajesh31-dev/CodeVerity-AI",
+      "description": "CodeVerity AI — AI-powered pull request review, static code analysis, similarity detection and intelligent mentor triage. Maintained by Brajesh Kumar.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-15T07:16:20Z"
+    },
+    {
+      "name": "chroma-crucible-ui",
+      "url": "https://github.com/brajesh31-dev/chroma-crucible-ui",
+      "description": "Six browser-native controls shaped by stained glass, with a gesture-driven Refraction Dial, reduced-motion support, and isolated demos.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T06:52:50Z"
+    },
+    {
+      "name": "arcatlas",
+      "url": "https://github.com/brajesh31-dev/arcatlas",
+      "description": "An offline-capable story-map editor for plotting routes, sequencing scenes, and exporting reader or presentation views.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-15T06:36:35Z"
+    },
+    {
+      "name": "shotreel-3d",
+      "url": "https://github.com/brajesh31-dev/shotreel-3d",
+      "description": "ShotReel 3D — Storyboard camera moves in Three.js and export WebM films.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T06:05:48Z"
+    },
+    {
+      "name": "fencecraft-3d",
+      "url": "https://github.com/brajesh31-dev/fencecraft-3d",
+      "description": "FenceCraft 3D — A procedural Three.js editor for five timber fence types with terrain checks and camera tours.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T06:04:08Z"
+    },
+    {
+      "name": "framepulse-3d",
+      "url": "https://github.com/brajesh31-dev/framepulse-3d",
+      "description": "FramePulse 3D — Browser 3D performance profiling, adaptive quality and frame pacing for three.js",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T05:58:40Z"
+    },
+    {
+      "name": "tidepost-gazette-ui",
+      "url": "https://github.com/brajesh31-dev/tidepost-gazette-ui",
+      "description": "Ten newsroom components featuring an original brass hand press, retained proof impressions, and editorial planning tools.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T02:14:13Z"
+    },
+    {
+      "name": "timbergrid-studio",
+      "url": "https://github.com/brajesh31-dev/timbergrid-studio",
+      "description": "TimberGrid Studio — design timber-frame facades and export PNG or JSON.",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "updatedAt": "2026-12-15T02:13:17Z"
+    },
+    {
+      "name": "lacquer-score-ui",
+      "url": "https://github.com/brajesh31-dev/lacquer-score-ui",
+      "description": "Ten rhythm-studio components with a physical silent beat board, measured rebound, and independent practice instruments.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T02:13:14Z"
+    },
+    {
+      "name": "screenprint-relay-ui",
+      "url": "https://github.com/brajesh31-dev/screenprint-relay-ui",
+      "description": "Ten comic-inspired storyboard tools for editable playback, cropping, frame timing, captions and production handoff.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T01:45:26Z"
+    },
+    {
+      "name": "lantern-market-ui",
+      "url": "https://github.com/brajesh31-dev/lantern-market-ui",
+      "description": "Animated night-market itinerary, budgeted stops and exact weighted allocations in standalone Web Components.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T01:33:10Z"
+    },
+    {
+      "name": "soot-binding-ui",
+      "url": "https://github.com/brajesh31-dev/soot-binding-ui",
+      "description": "Browser-native bindery instruments for signature imposition, spine estimates and paper stock planning.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T01:26:39Z"
+    },
+    {
+      "name": "porcelain-parcel-ui",
+      "url": "https://github.com/brajesh31-dev/porcelain-parcel-ui",
+      "description": "Original porcelain and indigo web components for carton fit, padding planning, and dimensional weight.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T01:26:35Z"
+    },
+    {
+      "name": "thermal-loom-ui",
+      "url": "https://github.com/brajesh31-dev/thermal-loom-ui",
+      "description": "Copper and ceramic temperature instruments: sample ranges, signed gradients, and local threshold policy previews.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T01:15:23Z"
+    },
+    {
+      "name": "rainprint-press-ui",
+      "url": "https://github.com/brajesh31-dev/rainprint-press-ui",
+      "description": "Print-studio web components: two-ink registration, bleed and safe areas, and an edition ledger.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T01:06:53Z"
+    },
+    {
+      "name": "lapis-orrery-ui",
+      "url": "https://github.com/brajesh31-dev/lapis-orrery-ui",
+      "description": "Original ceramic observatory UI: IANA-zone appointment comparison, shortest bearing difference, and complete-session budget.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T00:25:48Z"
+    },
+    {
+      "name": "vermilion-switchboard-ui",
+      "url": "https://github.com/brajesh31-dev/vermilion-switchboard-ui",
+      "description": "Three original analog switching desk components: exclusive or multi-signal routing, equal-power pan, and a cue counter.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T00:18:01Z"
+    },
+    {
+      "name": "linseed-foundry-ui",
+      "url": "https://github.com/brajesh31-dev/linseed-foundry-ui",
+      "description": "Original brass-and-oiled-wood instruments: a conserved allocation editor, specimen tally with undo, and exact tolerance gauge.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T00:12:05Z"
+    },
+    {
+      "name": "shoji-reservoir-ui",
+      "url": "https://github.com/brajesh31-dev/shoji-reservoir-ui",
+      "description": "Original paper-screen reservoir UI: conserved allocation, captured-volume estimator, and threshold latch simulator.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T00:07:26Z"
+    },
+    {
+      "name": "opal-archive-ui",
+      "url": "https://github.com/brajesh31-dev/opal-archive-ui",
+      "description": "Original microfilm archive controls: a filterable reel timeline, optical frame loupe, and independent review flags.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-15T00:01:17Z"
+    },
+    {
+      "name": "monsoon-terminal-ui",
+      "url": "https://github.com/brajesh31-dev/monsoon-terminal-ui",
+      "description": "Three original fictional station controls: split-flap dispatch queue, transfer margin, and staged platform selection.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T23:53:14Z"
+    },
+    {
+      "name": "terracotta-spindle-ui",
+      "url": "https://github.com/brajesh31-dev/terracotta-spindle-ui",
+      "description": "Three original clay-and-fiber controls: stable thread-order composer, live warp pitch, and an editable stencil repeat.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T23:37:30Z"
+    },
+    {
+      "name": "mezzotint-rail-ui",
+      "url": "https://github.com/brajesh31-dev/mezzotint-rail-ui",
+      "description": "Original copperplate print-layout UI: real two-axis crop editing, review ordering, and a form-associated impression ticket.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T23:36:19Z"
+    },
+    {
+      "name": "rime-atrium-ui",
+      "url": "https://github.com/brajesh31-dev/rime-atrium-ui",
+      "description": "Interactive frosted-greenhouse Web Components: overnight light window, frost-interlocked vent, and light-hour budget.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T23:26:35Z"
+    },
+    {
+      "name": "verdigris-index-ui",
+      "url": "https://github.com/brajesh31-dev/verdigris-index-ui",
+      "description": "Browser-native botanical cabinet: an orbital specimen selector, annotation drawer, and engraved provenance tag editor.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T23:07:48Z"
+    },
+    {
+      "name": "slate-causeway-ui",
+      "url": "https://github.com/brajesh31-dev/slate-causeway-ui",
+      "description": "Three original river-survey Web Components: reach bracket, lock stages, and datum switch.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T23:01:51Z"
+    },
+    {
+      "name": "mica-rain-ui",
+      "url": "https://github.com/brajesh31-dev/mica-rain-ui",
+      "description": "An interactive night-station dashboard: rain-glass shutter, departure filter, platform scope and last-train controls.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-14T22:36:23Z"
+    },
     {
       "name": "marrowtide-ui",
       "url": "https://github.com/brajesh31-dev/marrowtide-ui",
@@ -36,15 +792,6 @@
       "updatedAt": "2026-12-14T22:00:05Z"
     },
     {
-      "name": "cinderfolio-ui",
-      "url": "https://github.com/brajesh31-dev/cinderfolio-ui",
-      "description": "Five browser-native animation-cel controls with original ink-and-ember artwork, accessible inputs, and no runtime dependencies.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-14T21:01:38Z"
-    },
-    {
       "name": "pulpkit-ui",
       "url": "https://github.com/brajesh31-dev/pulpkit-ui",
       "description": "Four fruit-inspired Web Components by Brajesh Kumar, with tactile gestures, WebGL juice effects, and synthesized audio. No runtime framework required.",
@@ -52,51 +799,6 @@
       "forks": 0,
       "language": "JavaScript",
       "updatedAt": "2026-12-14T19:49:26Z"
-    },
-    {
-      "name": "mineral-relay-ui",
-      "url": "https://github.com/brajesh31-dev/mineral-relay-ui",
-      "description": "Eight illustrated Web Components for an interactive mineral bench, with layered SVG motion, standalone demos, and keyboard controls.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-14T17:26:04Z"
-    },
-    {
-      "name": "moss-circuit-ui",
-      "url": "https://github.com/brajesh31-dev/moss-circuit-ui",
-      "description": "An original botanical workbench with eight browser-native controls, from dew, moss and mycelium to slow material motion.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-14T15:43:06Z"
-    },
-    {
-      "name": "ink-meridian-ui",
-      "url": "https://github.com/brajesh31-dev/ink-meridian-ui",
-      "description": "Eight tactile, browser-native mapmaking controls with original paper and brass artwork and standalone packages.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-14T15:39:34Z"
-    },
-    {
-      "name": "halftone-relay-ui",
-      "url": "https://github.com/brajesh31-dev/halftone-relay-ui",
-      "description": "Screenprint-inspired motion and six browser-native controls.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-14T15:39:14Z"
-    },
-    {
-      "name": "enamel-orbit-ui",
-      "url": "https://github.com/brajesh31-dev/enamel-orbit-ui",
-      "description": "Eight original enamel and cloisonne-inspired browser instruments with staged material motion and independent packages.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-14T15:10:07Z"
     },
     {
       "name": "swatch-wave-ui",
@@ -117,51 +819,6 @@
       "updatedAt": "2026-12-14T14:16:51Z"
     },
     {
-      "name": "frost-signal-ui",
-      "url": "https://github.com/brajesh31-dev/frost-signal-ui",
-      "description": "Eight original winter-shelter instruments and practical browser controls with staged motion and standalone packages.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-14T14:16:39Z"
-    },
-    {
-      "name": "bamboo-weave-ui",
-      "url": "https://github.com/brajesh31-dev/bamboo-weave-ui",
-      "description": "Original bamboo-weaving and lacquer controls with eight distinct staged-motion Web Components and standalone packages.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-14T14:16:38Z"
-    },
-    {
-      "name": "lantern-current-ui",
-      "url": "https://github.com/brajesh31-dev/lantern-current-ui",
-      "description": "Eight original river and lantern instruments built with layered vector art, staged motion and standalone Web Components.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-14T13:58:32Z"
-    },
-    {
-      "name": "porcelain-traverse-ui",
-      "url": "https://github.com/brajesh31-dev/porcelain-traverse-ui",
-      "description": "Eight original kiln, glaze, and porcelain handcraft controls with layered motion and standalone Web Component packages.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-14T13:52:47Z"
-    },
-    {
-      "name": "chromaforge-transit-ui",
-      "url": "https://github.com/brajesh31-dev/chromaforge-transit-ui",
-      "description": "Eight cel-animated transit controls with original vector artwork, responsive motion, and standalone Web Component packages.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-14T13:39:35Z"
-    },
-    {
       "name": "relay-canopy-ui",
       "url": "https://github.com/brajesh31-dev/relay-canopy-ui",
       "description": "Eight browser-native forest weather instruments with layered artwork, staged movement, and standalone packages.",
@@ -178,15 +835,6 @@
       "forks": 0,
       "language": "JavaScript",
       "updatedAt": "2026-12-14T13:35:49Z"
-    },
-    {
-      "name": "foldwater-ui",
-      "url": "https://github.com/brajesh31-dev/foldwater-ui",
-      "description": "Eight tactile web components inspired by folded lacquer, paper, and water reflections.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-14T12:34:27Z"
     },
     {
       "name": "lumen-weir-ui",
@@ -207,24 +855,6 @@
       "updatedAt": "2026-12-14T06:21:30Z"
     },
     {
-      "name": "chroma-crucible-ui",
-      "url": "https://github.com/brajesh31-dev/chroma-crucible-ui",
-      "description": "Stained-glass and molten-enamel motion in six native Web Components.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-14T05:55:00Z"
-    },
-    {
-      "name": "orbit-loom-ui",
-      "url": "https://github.com/brajesh31-dev/orbit-loom-ui",
-      "description": "Constellation and tether interactions for the open web.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-14T05:54:58Z"
-    },
-    {
       "name": "rivet-aspect-ui",
       "url": "https://github.com/brajesh31-dev/rivet-aspect-ui",
       "description": "Six tactile industrial restraint controls with original cargo-bench mechanisms.",
@@ -234,24 +864,6 @@
       "updatedAt": "2026-12-14T05:22:29Z"
     },
     {
-      "name": "ion-canticle-ui",
-      "url": "https://github.com/brajesh31-dev/ion-canticle-ui",
-      "description": "Six browser-native energy controls with original vector motion, native inputs, and reduced-motion support.",
-      "stars": 0,
-      "forks": 0,
-      "language": null,
-      "updatedAt": "2026-12-14T05:22:17Z"
-    },
-    {
-      "name": "kiln-atlas-ui",
-      "url": "https://github.com/brajesh31-dev/kiln-atlas-ui",
-      "description": "Six ceramic-studio Web Components with tactile, material-driven motion.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-14T05:17:26Z"
-    },
-    {
       "name": "tideglass-ui",
       "url": "https://github.com/brajesh31-dev/tideglass-ui",
       "description": "Animation-led bathymetric Web Components for responsive interfaces.",
@@ -259,42 +871,6 @@
       "forks": 0,
       "language": "JavaScript",
       "updatedAt": "2026-12-14T04:55:54Z"
-    },
-    {
-      "name": "papersignal-ui",
-      "url": "https://github.com/brajesh31-dev/papersignal-ui",
-      "description": "Six animated Web Components inspired by paper, ink, and the printing press.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-14T04:55:41Z"
-    },
-    {
-      "name": "Iridesce-UI",
-      "url": "https://github.com/brajesh31-dev/Iridesce-UI",
-      "description": "Eight browser-native soap-film controls by Brajesh Kumar, rendered with WebGL2 fluid simulation and synthesized Web Audio.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-14T01:34:40Z"
-    },
-    {
-      "name": "PopForge-3D",
-      "url": "https://github.com/brajesh31-dev/PopForge-3D",
-      "description": "A tactile first-person bubble-popping playground by Brajesh Kumar, built with TypeScript, Three.js, and Rapier. Play in your browser on desktop or touch.",
-      "stars": 0,
-      "forks": 0,
-      "language": "TypeScript",
-      "updatedAt": "2026-12-14T01:29:55Z"
-    },
-    {
-      "name": "HoloPull-UI",
-      "url": "https://github.com/brajesh31-dev/HoloPull-UI",
-      "description": "Fourteen mechanical Web Components by Brajesh Kumar, combining six interactive WebGL scenes with eight CSS controls for browser interfaces.",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "updatedAt": "2026-12-14T01:29:09Z"
     },
     {
       "name": "vapordeck-ui",
@@ -315,33 +891,6 @@
       "updatedAt": "2026-12-13T06:38:06Z"
     },
     {
-      "name": "Multilingual-AI-Voice-Agent-and-CRM-Platform",
-      "url": "https://github.com/brajesh31-dev/Multilingual-AI-Voice-Agent-and-CRM-Platform",
-      "description": "VoxNexus AI is a multilingual voice-agent and CRM project by Brajesh Kumar, with simulated conversations, lead workflows, and appointment scheduling.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-12T02:05:08Z"
-    },
-    {
-      "name": "Cognivora-AI",
-      "url": "https://github.com/brajesh31-dev/Cognivora-AI",
-      "description": "Cognivora AI is a conversational workspace by Brajesh Kumar, built with React and Vite. Its public demo uses local replies and needs no API key.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-12T00:05:58Z"
-    },
-    {
-      "name": "Fashion-MNIST-CNN-Classification-and-Feature-Extraction",
-      "url": "https://github.com/brajesh31-dev/Fashion-MNIST-CNN-Classification-and-Feature-Extraction",
-      "description": "FashionVision AI: Fashion-MNIST CNN classification, feature extraction, and Grad-CAM research tools, with a browser demo that runs inference locally.",
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "updatedAt": "2026-12-11T19:07:14Z"
-    },
-    {
       "name": "Student-Awareness-and-Acceptance-of-Blockchain-Authentication-in-IoT",
       "url": "https://github.com/brajesh31-dev/Student-Awareness-and-Acceptance-of-Blockchain-Authentication-in-IoT",
       "description": "Research software for studying student awareness and acceptance of blockchain authentication in IoT, with survey diagnostics and an exploratory mediation dashboard.",
@@ -351,69 +900,6 @@
       "updatedAt": "2026-12-11T19:05:51Z"
     },
     {
-      "name": "Global-CO2-Emissions-Analytics-and-Visualization",
-      "url": "https://github.com/brajesh31-dev/Global-CO2-Emissions-Analytics-and-Visualization",
-      "description": "Carbon Atlas: Python tools for analyzing annual CO₂ emissions per person, with data validation, coverage checks, regional comparisons and an interactive dashboard using fictional data.",
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "updatedAt": "2026-12-11T18:17:41Z"
-    },
-    {
-      "name": "Pneumonia-Classification-Using-VGG16-Transfer-Learning",
-      "url": "https://github.com/brajesh31-dev/Pneumonia-Classification-Using-VGG16-Transfer-Learning",
-      "description": "Research-only VGG16 transfer-learning project for chest X-ray classification, with reproducible evaluation tools and a showcase of historical results. No live diagnosis or image uploads.",
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "updatedAt": "2026-12-11T17:48:22Z"
-    },
-    {
-      "name": "Diabetes-Prediction",
-      "url": "https://github.com/brajesh31-dev/Diabetes-Prediction",
-      "description": "Educational binary classification lab with synthetic data, leakage-safe preprocessing, stratified evaluation and an aggregate-only static showcase. Not a medical prediction tool.",
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "updatedAt": "2026-12-11T17:39:23Z"
-    },
-    {
-      "name": "InsightNexus",
-      "url": "https://github.com/brajesh31-dev/InsightNexus",
-      "description": "Synthetic multi-domain analytics dashboard for climate temperatures, appointment attendance and retail sales, with data-quality checks, interactive charts and aggregate CSV export.",
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "updatedAt": "2026-12-11T17:36:31Z"
-    },
-    {
-      "name": "PixelSpectrum-Lab",
-      "url": "https://github.com/brajesh31-dev/PixelSpectrum-Lab",
-      "description": "MATLAB-first digital image processing lab covering enhancement, segmentation, morphology and frequency analysis, with a browser showcase using original procedural images.",
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "updatedAt": "2026-12-11T17:36:30Z"
-    },
-    {
-      "name": "GestureCanvas",
-      "url": "https://github.com/brajesh31-dev/GestureCanvas",
-      "description": "Camera-free browser drawing studio with pointer, touch, keyboard, simulated pinch, undo/redo, and transparent PNG export.",
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "updatedAt": "2026-12-11T15:17:58Z"
-    },
-    {
-      "name": "HeartAttack-Prediction-Lab",
-      "url": "https://github.com/brajesh31-dev/HeartAttack-Prediction-Lab",
-      "description": "Heart attack risk classification research using Python, Jupyter Notebook, comparative machine learning, cross-validation, biomarker ablation and explainable ML. Maintained by Brajesh Kumar.",
-      "stars": 0,
-      "forks": 0,
-      "language": "Jupyter Notebook",
-      "updatedAt": "2026-12-11T11:48:27Z"
-    },
-    {
       "name": "AeroVerde-AI",
       "url": "https://github.com/brajesh31-dev/AeroVerde-AI",
       "description": "Bilingual air-quality dashboard and sustainable living planner by Brajesh Kumar. Explore Open-Meteo forecasts, indicative NAQI, and personalized routines with optional Gemini guidance.",
@@ -421,15 +907,6 @@
       "forks": 0,
       "language": "TypeScript",
       "updatedAt": "2026-12-10T15:02:54Z"
-    },
-    {
-      "name": "CodeVerity-AI",
-      "url": "https://github.com/brajesh31-dev/CodeVerity-AI",
-      "description": "CodeVerity AI — AI-powered pull request review, static code analysis, similarity detection and intelligent mentor triage. Maintained by Brajesh Kumar.",
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "updatedAt": "2026-12-10T12:43:10Z"
     },
     {
       "name": "SignalForge-AI",
@@ -450,15 +927,6 @@
       "updatedAt": "2026-12-09T13:35:43Z"
     },
     {
-      "name": "oralvision-ai",
-      "url": "https://github.com/brajesh31-dev/oralvision-ai",
-      "description": null,
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "updatedAt": "2026-12-08T17:47:38Z"
-    },
-    {
       "name": "taskforge-ai",
       "url": "https://github.com/brajesh31-dev/taskforge-ai",
       "description": "Reproducible AI coding-task generation, Docker and Harbor evaluation, and mutation testing.",
@@ -466,15 +934,6 @@
       "forks": 0,
       "language": "Python",
       "updatedAt": "2026-12-08T17:26:57Z"
-    },
-    {
-      "name": "AirKey-Vision",
-      "url": "https://github.com/brajesh31-dev/AirKey-Vision",
-      "description": "AirKey Vision is a Python-based gesture-controlled virtual keyboard using OpenCV, MediaPipe and real-time hand tracking for touchless human-computer interaction, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).",
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "updatedAt": "2026-12-05T20:29:27Z"
     },
     {
       "name": "ChatterSphere",
@@ -495,15 +954,6 @@
       "updatedAt": "2026-12-05T11:35:27Z"
     },
     {
-      "name": "GitScope",
-      "url": "https://github.com/brajesh31-dev/GitScope",
-      "description": "Browser-based GitHub user finder and public profile explorer built with HTML, Tailwind CSS and vanilla JavaScript.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-05T10:41:33Z"
-    },
-    {
       "name": "VerityCore",
       "url": "https://github.com/brajesh31-dev/VerityCore",
       "description": "VerityCore is a Next.js demo for timed online exams with webcam-based proctoring, score reports, and an invigilator dashboard.",
@@ -522,24 +972,6 @@
       "updatedAt": "2026-12-04T22:59:56Z"
     },
     {
-      "name": "Flexora",
-      "url": "https://github.com/brajesh31-dev/Flexora",
-      "description": "Mobile-first responsive web design study in HTML, CSS and SCSS",
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "updatedAt": "2026-12-04T20:10:27Z"
-    },
-    {
-      "name": "Portfolio-Genesis",
-      "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
-      "description": "BrajeshFolio developer portfolio and selected projects by Brajesh Kumar",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "updatedAt": "2026-12-04T19:36:43Z"
-    },
-    {
       "name": "SkyCast",
       "url": "https://github.com/brajesh31-dev/SkyCast",
       "description": "SkyCast is a React app for current city weather using OpenWeather.",
@@ -556,31 +988,23 @@
       "forks": 0,
       "language": "PowerShell",
       "updatedAt": "2026-12-04T18:09:49Z"
-    },
-    {
-      "name": "EduNexus",
-      "url": "https://github.com/brajesh31-dev/EduNexus",
-      "description": "EduNexus student management system with a portable C++17 console and browser roster demo.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-04T17:50:51Z"
     }
   ],
   "languages": {
-    "JavaScript": 19630089,
-    "HTML": 1815957,
-    "Python": 4875054,
-    "TypeScript": 2610356,
-    "CSS": 256638,
-    "Dockerfile": 12871,
-    "Shell": 29925,
-    "Jupyter Notebook": 51264,
+    "Python": 4972276,
+    "Jupyter Notebook": 12759595,
+    "JavaScript": 22629166,
+    "HTML": 4968789,
+    "PowerShell": 30219,
+    "CSS": 340348,
+    "TypeScript": 2886591,
     "MATLAB": 12312,
+    "Shell": 29925,
     "HCL": 10983,
-    "PowerShell": 29926,
+    "Dockerfile": 12920,
     "SCSS": 7828,
     "C++": 4058,
-    "CMake": 1388
+    "CMake": 1388,
+    "Batchfile": 951
   }
 }
