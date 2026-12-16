@@ -2,9 +2,45 @@
   "schemaVersion": 1,
   "developer": "Brajesh Kumar",
   "github": "brajesh31-dev",
-  "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
+  "lastSuccessfulAt": "2026-12-16T21:05:12+00:00",
   "selection": "Public owned non-forks, newest created first",
   "repositories": [
+    {
+      "id": 1499719554,
+      "name": "afterlight-book-flip",
+      "url": "https://github.com/brajesh31-dev/afterlight-book-flip",
+      "description": "Browser-native 3D page turning with real paper curl, local PDF import, and a 22-page interactive magazine.",
+      "language": "JavaScript",
+      "createdAt": "2026-12-16T19:39:21+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1499679385,
+      "name": "fieldplate-gallery-grid",
+      "url": "https://github.com/brajesh31-dev/fieldplate-gallery-grid",
+      "description": "20 lightweight Web Components and live previews for photography, image grids, and media galleries.",
+      "language": "JavaScript",
+      "createdAt": "2026-12-16T19:00:33+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1499610360,
+      "name": "arcflow-media-gallery",
+      "url": "https://github.com/brajesh31-dev/arcflow-media-gallery",
+      "description": "19 browser-native image and video galleries with live demos, motion controls, and individual npm and shadcn installs.",
+      "language": "JavaScript",
+      "createdAt": "2026-12-16T17:55:38+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1499204968,
+      "name": "pocketfold-ui",
+      "url": "https://github.com/brajesh31-dev/pocketfold-ui",
+      "description": "Seven tactile paper interactions by Brajesh Kumar, with live demos, Web Components, optional sound, and 3D instruments.",
+      "language": "JavaScript",
+      "createdAt": "2026-12-16T12:26:37+00:00",
+      "stars": 0
+    },
     {
       "id": 1498911721,
       "name": "lantern-ledger-ui",
@@ -57,42 +93,6 @@
       "description": "SkillForge AI by Brajesh Kumar | CV skill gap analysis and personalized learning guidance with Streamlit, Chroma and Groq",
       "language": "Python",
       "createdAt": "2026-12-16T00:59:02+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1498548555,
-      "name": "eigenspace-pca",
-      "url": "https://github.com/brajesh31-dev/eigenspace-pca",
-      "description": "Jupyter notebook exploring feature selection and principal component analysis",
-      "language": "Jupyter Notebook",
-      "createdAt": "2026-12-16T00:58:22+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1498544684,
-      "name": "convvit-vision",
-      "url": "https://github.com/brajesh31-dev/convvit-vision",
-      "description": "ConvViT Vision compares EfficientNet-B0 and ViT-Small on HAM10000.",
-      "language": "Jupyter Notebook",
-      "createdAt": "2026-12-16T00:53:22+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1498542730,
-      "name": "macrolens-ai",
-      "url": "https://github.com/brajesh31-dev/macrolens-ai",
-      "description": "MacroLens AI — English and Bangla nutrition tracker built with Streamlit",
-      "language": "Python",
-      "createdAt": "2026-12-16T00:50:57+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1498481387,
-      "name": "foliodepth-ui",
-      "url": "https://github.com/brajesh31-dev/foliodepth-ui",
-      "description": "Original, individually packaged Web Components for layered editorial interfaces. First release: Scroll Card Stack.",
-      "language": "JavaScript",
-      "createdAt": "2026-12-15T23:28:36+00:00",
       "stars": 0
     }
   ]
