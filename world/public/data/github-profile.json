@@ -1,13 +1,67 @@
 {
-  "generatedAt": "2026-12-16T01:07:28.624Z",
+  "generatedAt": "2026-12-16T15:57:15.236Z",
   "source": "GitHub REST API public profile and repositories",
   "profile": {
     "login": "brajesh31-dev",
-    "publicRepos": 109,
+    "publicRepos": 115,
     "followers": 4,
     "following": 57
   },
   "repositories": [
+    {
+      "name": "pocketfold-ui",
+      "url": "https://github.com/brajesh31-dev/pocketfold-ui",
+      "description": "Light editorial Web Components by Brajesh Kumar, starting with an interactive folder reveal and a standalone motion engine.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-16T12:30:53Z"
+    },
+    {
+      "name": "lantern-ledger-ui",
+      "url": "https://github.com/brajesh31-dev/lantern-ledger-ui",
+      "description": "An illustrated paper-lantern gallery and accessible Web Components for browsing, inspecting, and comparing small collections.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-16T11:54:20Z"
+    },
+    {
+      "name": "specimen-meridian-ui",
+      "url": "https://github.com/brajesh31-dev/specimen-meridian-ui",
+      "description": "Curved, keyboard-accessible ceramic specimen galleries and independent browser-native components.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-16T07:44:23Z"
+    },
+    {
+      "name": "peelward-ui",
+      "url": "https://github.com/brajesh31-dev/peelward-ui",
+      "description": "Print-room Web Components for tactile proofing and deliberate handoffs.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-16T06:16:31Z"
+    },
+    {
+      "name": "indexwell-ui",
+      "url": "https://github.com/brajesh31-dev/indexwell-ui",
+      "description": "Browser-native archive controls for finding and reviewing working files.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-16T04:24:16Z"
+    },
+    {
+      "name": "arenapass-3d",
+      "url": "https://github.com/brajesh31-dev/arenapass-3d",
+      "description": "ArenaPass 3D – Interactive stadium seating, match simulation and demo ticket checkout",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "updatedAt": "2026-12-16T01:10:01Z"
+    },
     {
       "name": "skillforge-ai",
       "url": "https://github.com/brajesh31-dev/skillforge-ai",
@@ -991,13 +1045,13 @@
     }
   ],
   "languages": {
-    "Python": 4972276,
+    "JavaScript": 23484633,
+    "HTML": 5192893,
+    "TypeScript": 3763687,
+    "CSS": 373344,
+    "Python": 5315661,
     "Jupyter Notebook": 12759595,
-    "JavaScript": 22629166,
-    "HTML": 4968789,
     "PowerShell": 30219,
-    "CSS": 340348,
-    "TypeScript": 2886591,
     "MATLAB": 12312,
     "Shell": 29925,
     "HCL": 10983,
