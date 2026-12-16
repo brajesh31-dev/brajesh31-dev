@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [floramesh-js](<https://github.com/brajesh31-dev/floramesh-js>) · FloraMesh JS · Procedural vegetation for Three.js and WebGPU
-- [amber-causeway-ui](<https://github.com/brajesh31-dev/amber-causeway-ui>) · Bridge-light web components: checkpoint routes, signal duty cycles and fixture reserves.
-- [PopForge-3D](<https://github.com/brajesh31-dev/PopForge-3D>) · A tactile first-person bubble-popping playground by Brajesh Kumar, built with TypeScript, Three.js, and Rapier. Play in your browser on desktop or touch.
+- [specimen-meridian-ui](<https://github.com/brajesh31-dev/specimen-meridian-ui>) · Curved, keyboard-accessible ceramic specimen galleries and independent browser-native components.
+- [Portfolio-Genesis](<https://github.com/brajesh31-dev/Portfolio-Genesis>) · BrajeshFolio developer portfolio and selected projects by Brajesh Kumar
+- [peelward-ui](<https://github.com/brajesh31-dev/peelward-ui>) · Print-room Web Components for tactile proofing and deliberate handoffs.
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
