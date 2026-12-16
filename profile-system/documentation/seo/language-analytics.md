@@ -2,7 +2,7 @@
 
 Brajesh Kumar · [brajesh31-dev](https://github.com/brajesh31-dev) · previous username brajesh31 · [Portfolio](https://brajesh31.com/)
 
-102 eligible public repositories; 15 detected classifications; 34,668,989 detected bytes. Snapshot: 2026-12-15T13:59:01+00:00. Cached: False.
+114 eligible public repositories; 15 detected classifications; 50,761,890 detected bytes. Snapshot: 2026-12-16T08:36:32+00:00. Cached: False.
 
 Source: shared E07 repository inventory. Archived, disabled and forked repositories excluded. GitHub language bytes are not coding duration or skill. Primary languages count each repository once (unclassified separately).
 
@@ -11,122 +11,134 @@ Source: shared E07 repository inventory. Archived, disabled and forked repositor
 <a id="language-spectrum"></a>
 ## Top Programming Languages
 
-JavaScript: 22,260,224 bytes, Python: 4,895,513 bytes, HTML: 4,124,465 bytes, TypeScript: 2,886,591 bytes, CSS: 340,348 bytes, Jupyter Notebook: 51,264 bytes, PowerShell: 30,219 bytes, Shell: 29,925 bytes, Dockerfile: 12,920 bytes, MATLAB: 12,312 bytes, HCL: 10,983 bytes, SCSS: 7,828 bytes, C++: 4,058 bytes, CMake: 1,388 bytes, Batchfile: 951 bytes
+JavaScript: 23,296,074 bytes, Jupyter Notebook: 12,759,595 bytes, Python: 5,315,661 bytes, HTML: 5,145,529 bytes, TypeScript: 3,763,508 bytes, CSS: 370,939 bytes, PowerShell: 30,219 bytes, Shell: 29,925 bytes, Dockerfile: 12,920 bytes, MATLAB: 12,312 bytes, HCL: 10,983 bytes, SCSS: 7,828 bytes, C++: 4,058 bytes, CMake: 1,388 bytes, Batchfile: 951 bytes
 
 <a id="repository-distribution"></a>
 ## Repository Language Distribution
 
-JavaScript: 75 repositories, Python: 15 repositories, TypeScript: 5 repositories, HTML: 3 repositories, Unclassified: 2 repositories, Jupyter Notebook: 1 repositories, PowerShell: 1 repositories
+JavaScript: 82 repositories, Python: 17 repositories, TypeScript: 6 repositories, HTML: 4 repositories, Jupyter Notebook: 3 repositories, PowerShell: 1 repositories, Unclassified: 1 repositories
 
 <a id="language-timeline"></a>
 ## Programming Language Timeline
 
-Current language presence by actual repository creation cohorts; not historical learning dates. [{"period": "2026-11", "repositories": 1, "languages": {"CSS": 1, "HTML": 1, "JavaScript": 1, "Python": 1, "Shell": 1, "TypeScript": 1}}, {"period": "2026-12", "repositories": 101, "languages": {"HTML": 98, "JavaScript": 96, "CSS": 33, "Python": 27, "TypeScript": 9, "Shell": 8, "Dockerfile": 6, "Jupyter Notebook": 4, "PowerShell": 4, "SCSS": 2, "Batchfile": 1, "C++": 1, "CMake": 1, "HCL": 1, "MATLAB": 1}}]
+Current language presence by actual repository creation cohorts; not historical learning dates. [{"period": "2026-11", "repositories": 1, "languages": {"CSS": 1, "HTML": 1, "JavaScript": 1, "Python": 1, "Shell": 1, "TypeScript": 1}}, {"period": "2026-12", "repositories": 113, "languages": {"HTML": 106, "JavaScript": 105, "CSS": 38, "Python": 31, "TypeScript": 10, "Shell": 8, "Dockerfile": 6, "Jupyter Notebook": 6, "PowerShell": 4, "SCSS": 2, "Batchfile": 1, "C++": 1, "CMake": 1, "HCL": 1, "MATLAB": 1}}]
 
 <a id="activity-radar"></a>
 ## Developer Activity Radar
 
-Web: 99/102, JS / TS: 97/102, Python: 28/102, Automation: 14/102, Systems: 1/102, Containers: 6/102, Other: 6/102; overlapping technology groups, not proficiency.
+Web: 108/114, JS / TS: 106/114, Python: 32/114, Automation: 14/114, Systems: 1/114, Containers: 6/114, Other: 8/114; overlapping technology groups, not proficiency.
 
 <a id="latest-projects-matrix"></a>
 ## Latest projects. Every language.
 
-Newest eligible repositories by UTC creation date, each cell a share of repository detected bytes. shotreel-3d, fencecraft-3d, framepulse-3d, cragforge-3d, timbergrid-studio, tidepost-gazette-ui, kite-atlas-ui, lacquer-score-ui, floramesh-js, arcatlas
+Newest eligible repositories by UTC creation date, each cell a share of repository detected bytes. lantern-ledger-ui, specimen-meridian-ui, peelward-ui, indexwell-ui, arenapass-3d, skillforge-ai, eigenspace-pca, convvit-vision, macrolens-ai, foliodepth-ui
 
 <a id="language-territory"></a>
 ## The shape of my codebase
 
-Proportional territory areas represent GitHub language bytes, with a complete legend. JavaScript: 22260224, Python: 4895513, HTML: 4124465, TypeScript: 2886591, CSS: 340348, Jupyter Notebook: 51264, PowerShell: 30219, Shell: 29925, Dockerfile: 12920, MATLAB: 12312, HCL: 10983, SCSS: 7828, C++: 4058, CMake: 1388, Batchfile: 951
+Proportional territory areas represent GitHub language bytes, with a complete legend. JavaScript: 23296074, Jupyter Notebook: 12759595, Python: 5315661, HTML: 5145529, TypeScript: 3763508, CSS: 370939, PowerShell: 30219, Shell: 29925, Dockerfile: 12920, MATLAB: 12312, HCL: 10983, SCSS: 7828, C++: 4058, CMake: 1388, Batchfile: 951
 
 ## Latest projects
 
 Ordered by UTC creation timestamp descending, stable repository ID tie-break. Last push does not change selection. All selected language columns are retained; large inventories split into panels.
 
-- [shotreel-3d](https://github.com/brajesh31-dev/shotreel-3d) — created 2026-12-15T06:05:12+00:00, pushed 2026-12-15T06:05:44+00:00; JavaScript: 32,557 bytes, HTML: 3,173 bytes
-- [fencecraft-3d](https://github.com/brajesh31-dev/fencecraft-3d) — created 2026-12-15T06:03:50+00:00, pushed 2026-12-15T06:04:05+00:00; JavaScript: 111,578 bytes, HTML: 18,793 bytes
-- [framepulse-3d](https://github.com/brajesh31-dev/framepulse-3d) — created 2026-12-15T05:58:22+00:00, pushed 2026-12-15T06:06:32+00:00; JavaScript: 116,441 bytes, HTML: 1,763 bytes, Batchfile: 951 bytes
-- [cragforge-3d](https://github.com/brajesh31-dev/cragforge-3d) — created 2026-12-15T03:11:45+00:00, pushed 2026-12-15T07:27:40+00:00; JavaScript: 108,241 bytes, HTML: 42,408 bytes
-- [timbergrid-studio](https://github.com/brajesh31-dev/timbergrid-studio) — created 2026-12-15T02:11:20+00:00, pushed 2026-12-15T02:52:29+00:00; TypeScript: 276,155 bytes, HTML: 104,370 bytes, CSS: 7,377 bytes, JavaScript: 1,870 bytes
-- [tidepost-gazette-ui](https://github.com/brajesh31-dev/tidepost-gazette-ui) — created 2026-12-15T02:06:00+00:00, pushed 2026-12-15T02:22:45+00:00; JavaScript: 45,554 bytes, HTML: 10,335 bytes
-- [kite-atlas-ui](https://github.com/brajesh31-dev/kite-atlas-ui) — created 2026-12-15T02:05:22+00:00, pushed 2026-12-15T02:24:19+00:00; JavaScript: 16,517 bytes, HTML: 5,357 bytes
-- [lacquer-score-ui](https://github.com/brajesh31-dev/lacquer-score-ui) — created 2026-12-15T02:05:06+00:00, pushed 2026-12-15T02:15:11+00:00; JavaScript: 80,076 bytes, HTML: 5,512 bytes
-- [floramesh-js](https://github.com/brajesh31-dev/floramesh-js) — created 2026-12-15T02:03:46+00:00, pushed 2026-12-15T13:54:30+00:00; JavaScript: 907,374 bytes, HTML: 38,883 bytes
-- [arcatlas](https://github.com/brajesh31-dev/arcatlas) — created 2026-12-15T02:00:59+00:00, pushed 2026-12-15T06:37:00+00:00; HTML: 1,959,927 bytes, JavaScript: 341,940 bytes, CSS: 61,772 bytes
+- [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) — created 2026-12-16T08:00:32+00:00, pushed 2026-12-16T08:33:04+00:00; JavaScript: 27,595 bytes, HTML: 9,253 bytes, CSS: 6,703 bytes
+- [specimen-meridian-ui](https://github.com/brajesh31-dev/specimen-meridian-ui) — created 2026-12-16T06:30:09+00:00, pushed 2026-12-16T07:48:59+00:00; JavaScript: 164,828 bytes, HTML: 48,842 bytes, CSS: 9,617 bytes
+- [peelward-ui](https://github.com/brajesh31-dev/peelward-ui) — created 2026-12-16T05:00:46+00:00, pushed 2026-12-16T06:19:46+00:00; JavaScript: 157,466 bytes, HTML: 47,607 bytes, CSS: 8,467 bytes
+- [indexwell-ui](https://github.com/brajesh31-dev/indexwell-ui) — created 2026-12-16T03:00:23+00:00, pushed 2026-12-16T04:29:15+00:00; JavaScript: 218,839 bytes, HTML: 48,684 bytes
+- [arenapass-3d](https://github.com/brajesh31-dev/arenapass-3d) — created 2026-12-16T01:09:07+00:00, pushed 2026-12-16T01:18:00+00:00; TypeScript: 876,917 bytes, CSS: 4,032 bytes, JavaScript: 1,902 bytes
+- [skillforge-ai](https://github.com/brajesh31-dev/skillforge-ai) — created 2026-12-16T00:59:02+00:00, pushed 2026-12-16T01:00:57+00:00; Python: 24,303 bytes
+- [eigenspace-pca](https://github.com/brajesh31-dev/eigenspace-pca) — created 2026-12-16T00:58:22+00:00, pushed 2026-12-16T00:59:09+00:00; Jupyter Notebook: 11,557,552 bytes
+- [convvit-vision](https://github.com/brajesh31-dev/convvit-vision) — created 2026-12-16T00:53:22+00:00, pushed 2026-12-16T00:53:44+00:00; Jupyter Notebook: 1,150,779 bytes
+- [macrolens-ai](https://github.com/brajesh31-dev/macrolens-ai) — created 2026-12-16T00:50:57+00:00, pushed 2026-12-16T00:53:12+00:00; Python: 335,050 bytes
+- [foliodepth-ui](https://github.com/brajesh31-dev/foliodepth-ui) — created 2026-12-15T23:28:36+00:00, pushed 2026-12-16T02:31:46+00:00; JavaScript: 167,820 bytes, HTML: 56,785 bytes, Python: 10,297 bytes, CSS: 1,772 bytes
 
 ## Technology coverage
 
 Groups overlap. Unmapped languages are shown in Other; no skill scores. Cohorts group current language presence by creation date, not historical adoption.
 
-- Web: 99 repositories; HTML, CSS, SCSS, Sass, Less, Vue, Svelte
-- JS / TS: 97 repositories; JavaScript, TypeScript
-- Python: 28 repositories; Python
+- Web: 108 repositories; HTML, CSS, SCSS, Sass, Less, Vue, Svelte
+- JS / TS: 106 repositories; JavaScript, TypeScript
+- Python: 32 repositories; Python
 - Automation: 14 repositories; Shell, PowerShell, Batchfile, Makefile
 - Systems: 1 repositories; C++, C, CMake, Rust, Go, Assembly, Zig
 - Containers: 6 repositories; Dockerfile, Containerfile
-- Other: 6 repositories; HCL, Jupyter Notebook, MATLAB
+- Other: 8 repositories; HCL, Jupyter Notebook, MATLAB
 
 ## Complete inventory
 
+- [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) — JavaScript; JavaScript: 27,595 bytes, HTML: 9,253 bytes, CSS: 6,703 bytes
+- [specimen-meridian-ui](https://github.com/brajesh31-dev/specimen-meridian-ui) — JavaScript; JavaScript: 164,828 bytes, HTML: 48,842 bytes, CSS: 9,617 bytes
+- [peelward-ui](https://github.com/brajesh31-dev/peelward-ui) — JavaScript; JavaScript: 157,466 bytes, HTML: 47,607 bytes, CSS: 8,467 bytes
+- [indexwell-ui](https://github.com/brajesh31-dev/indexwell-ui) — JavaScript; JavaScript: 218,839 bytes, HTML: 48,684 bytes
+- [arenapass-3d](https://github.com/brajesh31-dev/arenapass-3d) — TypeScript; TypeScript: 876,917 bytes, CSS: 4,032 bytes, JavaScript: 1,902 bytes
+- [skillforge-ai](https://github.com/brajesh31-dev/skillforge-ai) — Python; Python: 24,303 bytes
+- [eigenspace-pca](https://github.com/brajesh31-dev/eigenspace-pca) — Jupyter Notebook; Jupyter Notebook: 11,557,552 bytes
+- [convvit-vision](https://github.com/brajesh31-dev/convvit-vision) — Jupyter Notebook; Jupyter Notebook: 1,150,779 bytes
+- [macrolens-ai](https://github.com/brajesh31-dev/macrolens-ai) — Python; Python: 335,050 bytes
+- [foliodepth-ui](https://github.com/brajesh31-dev/foliodepth-ui) — JavaScript; JavaScript: 167,820 bytes, HTML: 56,785 bytes, Python: 10,297 bytes, CSS: 1,772 bytes
+- [kitewright-ui](https://github.com/brajesh31-dev/kitewright-ui) — JavaScript; JavaScript: 110,050 bytes, HTML: 11,153 bytes
+- [celadon-detent-ui](https://github.com/brajesh31-dev/celadon-detent-ui) — HTML; HTML: 787,984 bytes, JavaScript: 92,477 bytes, Python: 50,498 bytes
 - [shotreel-3d](https://github.com/brajesh31-dev/shotreel-3d) — JavaScript; JavaScript: 32,557 bytes, HTML: 3,173 bytes
 - [fencecraft-3d](https://github.com/brajesh31-dev/fencecraft-3d) — JavaScript; JavaScript: 111,578 bytes, HTML: 18,793 bytes
 - [framepulse-3d](https://github.com/brajesh31-dev/framepulse-3d) — JavaScript; JavaScript: 116,441 bytes, HTML: 1,763 bytes, Batchfile: 951 bytes
 - [cragforge-3d](https://github.com/brajesh31-dev/cragforge-3d) — JavaScript; JavaScript: 108,241 bytes, HTML: 42,408 bytes
 - [timbergrid-studio](https://github.com/brajesh31-dev/timbergrid-studio) — TypeScript; TypeScript: 276,155 bytes, HTML: 104,370 bytes, CSS: 7,377 bytes, JavaScript: 1,870 bytes
 - [tidepost-gazette-ui](https://github.com/brajesh31-dev/tidepost-gazette-ui) — JavaScript; JavaScript: 45,554 bytes, HTML: 10,335 bytes
-- [kite-atlas-ui](https://github.com/brajesh31-dev/kite-atlas-ui) — JavaScript; JavaScript: 16,517 bytes, HTML: 5,357 bytes
-- [lacquer-score-ui](https://github.com/brajesh31-dev/lacquer-score-ui) — JavaScript; JavaScript: 80,076 bytes, HTML: 5,512 bytes
+- [kite-atlas-ui](https://github.com/brajesh31-dev/kite-atlas-ui) — JavaScript; JavaScript: 19,679 bytes, HTML: 5,357 bytes
+- [lacquer-score-ui](https://github.com/brajesh31-dev/lacquer-score-ui) — JavaScript; JavaScript: 81,354 bytes, HTML: 5,512 bytes
 - [floramesh-js](https://github.com/brajesh31-dev/floramesh-js) — JavaScript; JavaScript: 907,374 bytes, HTML: 38,883 bytes
 - [arcatlas](https://github.com/brajesh31-dev/arcatlas) — HTML; HTML: 1,959,927 bytes, JavaScript: 341,940 bytes, CSS: 61,772 bytes
-- [iris-cabinet-ui](https://github.com/brajesh31-dev/iris-cabinet-ui) — JavaScript; JavaScript: 15,017 bytes, HTML: 5,618 bytes, CSS: 1,076 bytes
+- [iris-cabinet-ui](https://github.com/brajesh31-dev/iris-cabinet-ui) — JavaScript; JavaScript: 18,260 bytes, HTML: 5,618 bytes, CSS: 1,076 bytes
 - [screenprint-relay-ui](https://github.com/brajesh31-dev/screenprint-relay-ui) — JavaScript; JavaScript: 19,422 bytes, HTML: 5,418 bytes
-- [kelp-ledger-ui](https://github.com/brajesh31-dev/kelp-ledger-ui) — JavaScript; JavaScript: 46,927 bytes, HTML: 10,381 bytes
-- [lantern-market-ui](https://github.com/brajesh31-dev/lantern-market-ui) — JavaScript; JavaScript: 18,517 bytes, HTML: 5,505 bytes
-- [caliper-study-ui](https://github.com/brajesh31-dev/caliper-study-ui) — JavaScript; JavaScript: 73,852 bytes, HTML: 5,968 bytes, CSS: 1,476 bytes
+- [kelp-ledger-ui](https://github.com/brajesh31-dev/kelp-ledger-ui) — JavaScript; JavaScript: 50,288 bytes, HTML: 10,381 bytes
+- [lantern-market-ui](https://github.com/brajesh31-dev/lantern-market-ui) — JavaScript; JavaScript: 19,994 bytes, HTML: 5,505 bytes
+- [caliper-study-ui](https://github.com/brajesh31-dev/caliper-study-ui) — JavaScript; JavaScript: 76,529 bytes, HTML: 5,968 bytes, CSS: 1,476 bytes
 - [soot-binding-ui](https://github.com/brajesh31-dev/soot-binding-ui) — JavaScript; JavaScript: 19,635 bytes, HTML: 2,198 bytes, CSS: 1,049 bytes
-- [porcelain-parcel-ui](https://github.com/brajesh31-dev/porcelain-parcel-ui) — JavaScript; JavaScript: 14,430 bytes, HTML: 3,932 bytes
-- [glasshouse-index-ui](https://github.com/brajesh31-dev/glasshouse-index-ui) — JavaScript; JavaScript: 10,065 bytes, HTML: 2,074 bytes
+- [porcelain-parcel-ui](https://github.com/brajesh31-dev/porcelain-parcel-ui) — JavaScript; JavaScript: 14,508 bytes, HTML: 3,932 bytes
+- [glasshouse-index-ui](https://github.com/brajesh31-dev/glasshouse-index-ui) — JavaScript; JavaScript: 12,922 bytes, HTML: 2,074 bytes
 - [thermal-loom-ui](https://github.com/brajesh31-dev/thermal-loom-ui) — JavaScript; JavaScript: 34,139 bytes, HTML: 4,068 bytes
-- [juniper-abacus-ui](https://github.com/brajesh31-dev/juniper-abacus-ui) — JavaScript; JavaScript: 10,037 bytes, HTML: 1,944 bytes
-- [rainprint-press-ui](https://github.com/brajesh31-dev/rainprint-press-ui) — JavaScript; JavaScript: 16,064 bytes, HTML: 2,303 bytes, CSS: 990 bytes
-- [feldspar-lab-ui](https://github.com/brajesh31-dev/feldspar-lab-ui) — JavaScript; JavaScript: 50,348 bytes, HTML: 4,519 bytes, CSS: 1,530 bytes
-- [amber-causeway-ui](https://github.com/brajesh31-dev/amber-causeway-ui) — JavaScript; JavaScript: 10,007 bytes, HTML: 1,957 bytes
-- [basalt-dispatch-ui](https://github.com/brajesh31-dev/basalt-dispatch-ui) — JavaScript; JavaScript: 20,760 bytes, HTML: 2,290 bytes
-- [lapis-orrery-ui](https://github.com/brajesh31-dev/lapis-orrery-ui) — JavaScript; JavaScript: 25,528 bytes, HTML: 3,870 bytes
+- [juniper-abacus-ui](https://github.com/brajesh31-dev/juniper-abacus-ui) — JavaScript; JavaScript: 13,124 bytes, HTML: 1,944 bytes
+- [rainprint-press-ui](https://github.com/brajesh31-dev/rainprint-press-ui) — JavaScript; JavaScript: 16,119 bytes, HTML: 2,303 bytes, CSS: 990 bytes
+- [feldspar-lab-ui](https://github.com/brajesh31-dev/feldspar-lab-ui) — JavaScript; JavaScript: 53,227 bytes, HTML: 4,519 bytes, CSS: 1,530 bytes
+- [amber-causeway-ui](https://github.com/brajesh31-dev/amber-causeway-ui) — JavaScript; JavaScript: 13,654 bytes, HTML: 2,772 bytes
+- [basalt-dispatch-ui](https://github.com/brajesh31-dev/basalt-dispatch-ui) — JavaScript; JavaScript: 24,861 bytes, HTML: 2,842 bytes
+- [lapis-orrery-ui](https://github.com/brajesh31-dev/lapis-orrery-ui) — JavaScript; JavaScript: 27,038 bytes, HTML: 3,870 bytes
 - [vermilion-switchboard-ui](https://github.com/brajesh31-dev/vermilion-switchboard-ui) — JavaScript; JavaScript: 17,232 bytes, HTML: 2,327 bytes
 - [linseed-foundry-ui](https://github.com/brajesh31-dev/linseed-foundry-ui) — JavaScript; JavaScript: 53,388 bytes, HTML: 4,543 bytes, CSS: 1,528 bytes
 - [shoji-reservoir-ui](https://github.com/brajesh31-dev/shoji-reservoir-ui) — JavaScript; JavaScript: 27,404 bytes, HTML: 3,835 bytes
-- [opal-archive-ui](https://github.com/brajesh31-dev/opal-archive-ui) — JavaScript; JavaScript: 9,761 bytes, HTML: 2,227 bytes
-- [monsoon-terminal-ui](https://github.com/brajesh31-dev/monsoon-terminal-ui) — JavaScript; JavaScript: 29,688 bytes, HTML: 3,867 bytes
-- [garnet-console-ui](https://github.com/brajesh31-dev/garnet-console-ui) — JavaScript; JavaScript: 48,067 bytes, HTML: 4,606 bytes, CSS: 1,558 bytes
+- [opal-archive-ui](https://github.com/brajesh31-dev/opal-archive-ui) — JavaScript; JavaScript: 9,816 bytes, HTML: 2,227 bytes
+- [monsoon-terminal-ui](https://github.com/brajesh31-dev/monsoon-terminal-ui) — JavaScript; JavaScript: 29,738 bytes, HTML: 3,867 bytes
+- [garnet-console-ui](https://github.com/brajesh31-dev/garnet-console-ui) — JavaScript; JavaScript: 51,155 bytes, HTML: 4,606 bytes, CSS: 1,558 bytes
 - [terracotta-spindle-ui](https://github.com/brajesh31-dev/terracotta-spindle-ui) — JavaScript; JavaScript: 22,008 bytes, HTML: 2,376 bytes
 - [mezzotint-rail-ui](https://github.com/brajesh31-dev/mezzotint-rail-ui) — JavaScript; JavaScript: 46,698 bytes, HTML: 4,487 bytes, CSS: 1,557 bytes
 - [rime-atrium-ui](https://github.com/brajesh31-dev/rime-atrium-ui) — JavaScript; JavaScript: 14,269 bytes, HTML: 3,763 bytes
-- [halation-bench-ui](https://github.com/brajesh31-dev/halation-bench-ui) — JavaScript; JavaScript: 13,386 bytes, HTML: 2,356 bytes
+- [halation-bench-ui](https://github.com/brajesh31-dev/halation-bench-ui) — JavaScript; JavaScript: 17,347 bytes, HTML: 2,356 bytes
 - [verdigris-index-ui](https://github.com/brajesh31-dev/verdigris-index-ui) — JavaScript; JavaScript: 30,696 bytes, HTML: 2,557 bytes
 - [slate-causeway-ui](https://github.com/brajesh31-dev/slate-causeway-ui) — JavaScript; JavaScript: 53,552 bytes, HTML: 4,525 bytes, CSS: 1,566 bytes
-- [kiteglass-ui](https://github.com/brajesh31-dev/kiteglass-ui) — JavaScript; JavaScript: 26,925 bytes, HTML: 3,671 bytes
-- [cinnabar-inlay-ui](https://github.com/brajesh31-dev/cinnabar-inlay-ui) — JavaScript; JavaScript: 41,528 bytes, HTML: 5,162 bytes, CSS: 1,846 bytes
-- [mica-rain-ui](https://github.com/brajesh31-dev/mica-rain-ui) — JavaScript; JavaScript: 26,203 bytes, HTML: 5,108 bytes
-- [marrowtide-ui](https://github.com/brajesh31-dev/marrowtide-ui) — JavaScript; JavaScript: 49,702 bytes, HTML: 4,277 bytes
-- [moonkiln-ui](https://github.com/brajesh31-dev/moonkiln-ui) — JavaScript; JavaScript: 21,573 bytes, HTML: 7,497 bytes
-- [cinderfolio-ui](https://github.com/brajesh31-dev/cinderfolio-ui) — JavaScript; JavaScript: 50,494 bytes, HTML: 3,913 bytes, CSS: 1,414 bytes
+- [kiteglass-ui](https://github.com/brajesh31-dev/kiteglass-ui) — JavaScript; JavaScript: 30,209 bytes, HTML: 3,671 bytes
+- [cinnabar-inlay-ui](https://github.com/brajesh31-dev/cinnabar-inlay-ui) — JavaScript; JavaScript: 44,744 bytes, HTML: 5,162 bytes, CSS: 1,846 bytes
+- [mica-rain-ui](https://github.com/brajesh31-dev/mica-rain-ui) — JavaScript; JavaScript: 26,236 bytes, HTML: 5,108 bytes
+- [marrowtide-ui](https://github.com/brajesh31-dev/marrowtide-ui) — JavaScript; JavaScript: 49,715 bytes, HTML: 4,277 bytes
+- [moonkiln-ui](https://github.com/brajesh31-dev/moonkiln-ui) — JavaScript; JavaScript: 21,644 bytes, HTML: 7,497 bytes
+- [cinderfolio-ui](https://github.com/brajesh31-dev/cinderfolio-ui) — JavaScript; JavaScript: 53,977 bytes, HTML: 3,913 bytes, CSS: 1,414 bytes
 - [mineral-relay-ui](https://github.com/brajesh31-dev/mineral-relay-ui) — JavaScript; JavaScript: 14,934 bytes, HTML: 5,890 bytes
 - [moss-circuit-ui](https://github.com/brajesh31-dev/moss-circuit-ui) — JavaScript; JavaScript: 14,979 bytes, HTML: 13,866 bytes
-- [enamel-orbit-ui](https://github.com/brajesh31-dev/enamel-orbit-ui) — JavaScript; JavaScript: 87,828 bytes, HTML: 9,610 bytes
+- [enamel-orbit-ui](https://github.com/brajesh31-dev/enamel-orbit-ui) — JavaScript; JavaScript: 90,838 bytes, HTML: 9,610 bytes
 - [sable-observatory-ui](https://github.com/brajesh31-dev/sable-observatory-ui) — JavaScript; JavaScript: 15,009 bytes, HTML: 14,077 bytes
-- [frost-signal-ui](https://github.com/brajesh31-dev/frost-signal-ui) — JavaScript; JavaScript: 14,812 bytes, HTML: 5,734 bytes
-- [bamboo-weave-ui](https://github.com/brajesh31-dev/bamboo-weave-ui) — JavaScript; JavaScript: 87,168 bytes, HTML: 9,584 bytes
-- [lantern-current-ui](https://github.com/brajesh31-dev/lantern-current-ui) — JavaScript; JavaScript: 13,406 bytes, HTML: 5,841 bytes
-- [ink-meridian-ui](https://github.com/brajesh31-dev/ink-meridian-ui) — JavaScript; JavaScript: 14,692 bytes, HTML: 13,866 bytes
-- [porcelain-traverse-ui](https://github.com/brajesh31-dev/porcelain-traverse-ui) — JavaScript; JavaScript: 86,232 bytes, HTML: 9,724 bytes
-- [chromaforge-transit-ui](https://github.com/brajesh31-dev/chromaforge-transit-ui) — JavaScript; JavaScript: 14,917 bytes, HTML: 13,822 bytes
+- [frost-signal-ui](https://github.com/brajesh31-dev/frost-signal-ui) — JavaScript; JavaScript: 17,958 bytes, HTML: 5,734 bytes
+- [bamboo-weave-ui](https://github.com/brajesh31-dev/bamboo-weave-ui) — JavaScript; JavaScript: 91,077 bytes, HTML: 10,237 bytes
+- [lantern-current-ui](https://github.com/brajesh31-dev/lantern-current-ui) — JavaScript; JavaScript: 15,556 bytes, HTML: 5,841 bytes
+- [ink-meridian-ui](https://github.com/brajesh31-dev/ink-meridian-ui) — JavaScript; JavaScript: 17,698 bytes, HTML: 13,866 bytes
+- [porcelain-traverse-ui](https://github.com/brajesh31-dev/porcelain-traverse-ui) — JavaScript; JavaScript: 86,520 bytes, HTML: 9,724 bytes
+- [chromaforge-transit-ui](https://github.com/brajesh31-dev/chromaforge-transit-ui) — JavaScript; JavaScript: 17,557 bytes, HTML: 13,822 bytes
 - [relay-canopy-ui](https://github.com/brajesh31-dev/relay-canopy-ui) — JavaScript; JavaScript: 80,475 bytes, HTML: 5,580 bytes
 - [sealcurrent-ui](https://github.com/brajesh31-dev/sealcurrent-ui) — JavaScript; JavaScript: 85,373 bytes, HTML: 9,425 bytes
 - [lumen-weir-ui](https://github.com/brajesh31-dev/lumen-weir-ui) — JavaScript; JavaScript: 42,833 bytes, HTML: 5,723 bytes
-- [foldwater-ui](https://github.com/brajesh31-dev/foldwater-ui) — JavaScript; JavaScript: 30,234 bytes, HTML: 9,289 bytes
+- [foldwater-ui](https://github.com/brajesh31-dev/foldwater-ui) — JavaScript; JavaScript: 33,172 bytes, HTML: 9,289 bytes
 - [swatch-wave-ui](https://github.com/brajesh31-dev/swatch-wave-ui) — JavaScript; JavaScript: 45,758 bytes, HTML: 32,605 bytes
 - [rivet-aspect-ui](https://github.com/brajesh31-dev/rivet-aspect-ui) — Unclassified
-- [ion-canticle-ui](https://github.com/brajesh31-dev/ion-canticle-ui) — Unclassified
+- [ion-canticle-ui](https://github.com/brajesh31-dev/ion-canticle-ui) — JavaScript; JavaScript: 23,227 bytes, HTML: 8,736 bytes
 - [swatch-relief-ui](https://github.com/brajesh31-dev/swatch-relief-ui) — JavaScript; JavaScript: 27,640 bytes, HTML: 8,956 bytes, Shell: 548 bytes
 - [kiln-atlas-ui](https://github.com/brajesh31-dev/kiln-atlas-ui) — JavaScript; JavaScript: 31,186 bytes, HTML: 8,125 bytes, Shell: 576 bytes
 - [tideglass-ui](https://github.com/brajesh31-dev/tideglass-ui) — JavaScript; JavaScript: 65,207 bytes, HTML: 14,895 bytes
@@ -159,7 +171,7 @@ Groups overlap. Unmapped languages are shown in Other; no skill scores. Cohorts 
 - [AirKey-Vision](https://github.com/brajesh31-dev/AirKey-Vision) — Python; Python: 29,269 bytes, HTML: 8,824 bytes, CSS: 2,172 bytes, JavaScript: 587 bytes
 - [ChatterSphere](https://github.com/brajesh31-dev/ChatterSphere) — JavaScript; JavaScript: 101,532 bytes, HTML: 5,799 bytes, CSS: 1,561 bytes
 - [FailureLens-AI](https://github.com/brajesh31-dev/FailureLens-AI) — Python; Python: 172,093 bytes, TypeScript: 76,752 bytes, CSS: 22,335 bytes, HTML: 10,255 bytes, JavaScript: 2,773 bytes, Dockerfile: 857 bytes
-- [Portfolio-Evolution](https://github.com/brajesh31-dev/Portfolio-Evolution) — JavaScript; JavaScript: 63,916 bytes, HTML: 5,760 bytes, CSS: 4,018 bytes
+- [Portfolio-Evolution](https://github.com/brajesh31-dev/Portfolio-Evolution) — JavaScript; JavaScript: 63,809 bytes, HTML: 5,760 bytes, CSS: 4,018 bytes
 - [GitScope](https://github.com/brajesh31-dev/GitScope) — JavaScript; JavaScript: 24,611 bytes, HTML: 4,476 bytes
 - [VerityCore](https://github.com/brajesh31-dev/VerityCore) — TypeScript; TypeScript: 172,368 bytes, JavaScript: 7,208 bytes, HTML: 2,747 bytes, CSS: 2,254 bytes
 - [Blogora](https://github.com/brajesh31-dev/Blogora) — JavaScript; JavaScript: 11,395 bytes, HTML: 6,086 bytes, PowerShell: 6,049 bytes, SCSS: 4,880 bytes, CSS: 3,715 bytes
