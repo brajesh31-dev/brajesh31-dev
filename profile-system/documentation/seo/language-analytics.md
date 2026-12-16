@@ -2,7 +2,7 @@
 
 Brajesh Kumar · [brajesh31-dev](https://github.com/brajesh31-dev) · previous username brajesh31 · [Portfolio](https://brajesh31.com/)
 
-114 eligible public repositories; 15 detected classifications; 50,761,890 detected bytes. Snapshot: 2026-12-16T08:36:32+00:00. Cached: False.
+118 eligible public repositories; 15 detected classifications; 51,531,446 detected bytes. Snapshot: 2026-12-16T21:06:14+00:00. Cached: False.
 
 Source: shared E07 repository inventory. Archived, disabled and forked repositories excluded. GitHub language bytes are not coding duration or skill. Primary languages count each repository once (unclassified separately).
 
@@ -11,63 +11,67 @@ Source: shared E07 repository inventory. Archived, disabled and forked repositor
 <a id="language-spectrum"></a>
 ## Top Programming Languages
 
-JavaScript: 23,296,074 bytes, Jupyter Notebook: 12,759,595 bytes, Python: 5,315,661 bytes, HTML: 5,145,529 bytes, TypeScript: 3,763,508 bytes, CSS: 370,939 bytes, PowerShell: 30,219 bytes, Shell: 29,925 bytes, Dockerfile: 12,920 bytes, MATLAB: 12,312 bytes, HCL: 10,983 bytes, SCSS: 7,828 bytes, C++: 4,058 bytes, CMake: 1,388 bytes, Batchfile: 951 bytes
+JavaScript: 23,952,310 bytes, Jupyter Notebook: 12,759,595 bytes, Python: 5,341,257 bytes, HTML: 5,208,945 bytes, TypeScript: 3,763,508 bytes, CSS: 388,926 bytes, Shell: 36,246 bytes, PowerShell: 30,219 bytes, Dockerfile: 12,920 bytes, MATLAB: 12,312 bytes, HCL: 10,983 bytes, SCSS: 7,828 bytes, C++: 4,058 bytes, CMake: 1,388 bytes, Batchfile: 951 bytes
 
 <a id="repository-distribution"></a>
 ## Repository Language Distribution
 
-JavaScript: 82 repositories, Python: 17 repositories, TypeScript: 6 repositories, HTML: 4 repositories, Jupyter Notebook: 3 repositories, PowerShell: 1 repositories, Unclassified: 1 repositories
+JavaScript: 86 repositories, Python: 17 repositories, TypeScript: 6 repositories, HTML: 4 repositories, Jupyter Notebook: 3 repositories, PowerShell: 1 repositories, Unclassified: 1 repositories
 
 <a id="language-timeline"></a>
 ## Programming Language Timeline
 
-Current language presence by actual repository creation cohorts; not historical learning dates. [{"period": "2026-11", "repositories": 1, "languages": {"CSS": 1, "HTML": 1, "JavaScript": 1, "Python": 1, "Shell": 1, "TypeScript": 1}}, {"period": "2026-12", "repositories": 113, "languages": {"HTML": 106, "JavaScript": 105, "CSS": 38, "Python": 31, "TypeScript": 10, "Shell": 8, "Dockerfile": 6, "Jupyter Notebook": 6, "PowerShell": 4, "SCSS": 2, "Batchfile": 1, "C++": 1, "CMake": 1, "HCL": 1, "MATLAB": 1}}]
+Current language presence by actual repository creation cohorts; not historical learning dates. [{"period": "2026-11", "repositories": 1, "languages": {"CSS": 1, "HTML": 1, "JavaScript": 1, "Python": 1, "Shell": 1, "TypeScript": 1}}, {"period": "2026-12", "repositories": 117, "languages": {"HTML": 110, "JavaScript": 109, "CSS": 41, "Python": 34, "Shell": 10, "TypeScript": 10, "Dockerfile": 6, "Jupyter Notebook": 6, "PowerShell": 4, "SCSS": 2, "Batchfile": 1, "C++": 1, "CMake": 1, "HCL": 1, "MATLAB": 1}}]
 
 <a id="activity-radar"></a>
 ## Developer Activity Radar
 
-Web: 108/114, JS / TS: 106/114, Python: 32/114, Automation: 14/114, Systems: 1/114, Containers: 6/114, Other: 8/114; overlapping technology groups, not proficiency.
+Web: 112/118, JS / TS: 110/118, Python: 35/118, Automation: 16/118, Systems: 1/118, Containers: 6/118, Other: 8/118; overlapping technology groups, not proficiency.
 
 <a id="latest-projects-matrix"></a>
 ## Latest projects. Every language.
 
-Newest eligible repositories by UTC creation date, each cell a share of repository detected bytes. lantern-ledger-ui, specimen-meridian-ui, peelward-ui, indexwell-ui, arenapass-3d, skillforge-ai, eigenspace-pca, convvit-vision, macrolens-ai, foliodepth-ui
+Newest eligible repositories by UTC creation date, each cell a share of repository detected bytes. afterlight-book-flip, fieldplate-gallery-grid, arcflow-media-gallery, pocketfold-ui, lantern-ledger-ui, specimen-meridian-ui, peelward-ui, indexwell-ui, arenapass-3d, skillforge-ai
 
 <a id="language-territory"></a>
 ## The shape of my codebase
 
-Proportional territory areas represent GitHub language bytes, with a complete legend. JavaScript: 23296074, Jupyter Notebook: 12759595, Python: 5315661, HTML: 5145529, TypeScript: 3763508, CSS: 370939, PowerShell: 30219, Shell: 29925, Dockerfile: 12920, MATLAB: 12312, HCL: 10983, SCSS: 7828, C++: 4058, CMake: 1388, Batchfile: 951
+Proportional territory areas represent GitHub language bytes, with a complete legend. JavaScript: 23952310, Jupyter Notebook: 12759595, Python: 5341257, HTML: 5208945, TypeScript: 3763508, CSS: 388926, Shell: 36246, PowerShell: 30219, Dockerfile: 12920, MATLAB: 12312, HCL: 10983, SCSS: 7828, C++: 4058, CMake: 1388, Batchfile: 951
 
 ## Latest projects
 
 Ordered by UTC creation timestamp descending, stable repository ID tie-break. Last push does not change selection. All selected language columns are retained; large inventories split into panels.
 
-- [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) — created 2026-12-16T08:00:32+00:00, pushed 2026-12-16T08:33:04+00:00; JavaScript: 27,595 bytes, HTML: 9,253 bytes, CSS: 6,703 bytes
+- [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) — created 2026-12-16T19:39:21+00:00, pushed 2026-12-16T21:04:02+00:00; JavaScript: 25,149 bytes, Python: 4,910 bytes, CSS: 4,229 bytes, HTML: 3,215 bytes
+- [fieldplate-gallery-grid](https://github.com/brajesh31-dev/fieldplate-gallery-grid) — created 2026-12-16T19:00:33+00:00, pushed 2026-12-16T19:23:45+00:00; JavaScript: 103,401 bytes, CSS: 11,646 bytes, Python: 10,022 bytes, HTML: 4,450 bytes, Shell: 1,460 bytes
+- [arcflow-media-gallery](https://github.com/brajesh31-dev/arcflow-media-gallery) — created 2026-12-16T17:55:38+00:00, pushed 2026-12-16T18:33:55+00:00; JavaScript: 302,063 bytes, Python: 10,664 bytes, HTML: 1,485 bytes, CSS: 240 bytes
+- [pocketfold-ui](https://github.com/brajesh31-dev/pocketfold-ui) — created 2026-12-16T12:26:37+00:00, pushed 2026-12-16T16:52:16+00:00; JavaScript: 97,053 bytes, HTML: 16,000 bytes, Shell: 4,861 bytes
+- [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) — created 2026-12-16T08:00:32+00:00, pushed 2026-12-16T12:07:12+00:00; JavaScript: 156,165 bytes, HTML: 47,519 bytes, CSS: 8,575 bytes
 - [specimen-meridian-ui](https://github.com/brajesh31-dev/specimen-meridian-ui) — created 2026-12-16T06:30:09+00:00, pushed 2026-12-16T07:48:59+00:00; JavaScript: 164,828 bytes, HTML: 48,842 bytes, CSS: 9,617 bytes
 - [peelward-ui](https://github.com/brajesh31-dev/peelward-ui) — created 2026-12-16T05:00:46+00:00, pushed 2026-12-16T06:19:46+00:00; JavaScript: 157,466 bytes, HTML: 47,607 bytes, CSS: 8,467 bytes
 - [indexwell-ui](https://github.com/brajesh31-dev/indexwell-ui) — created 2026-12-16T03:00:23+00:00, pushed 2026-12-16T04:29:15+00:00; JavaScript: 218,839 bytes, HTML: 48,684 bytes
 - [arenapass-3d](https://github.com/brajesh31-dev/arenapass-3d) — created 2026-12-16T01:09:07+00:00, pushed 2026-12-16T01:18:00+00:00; TypeScript: 876,917 bytes, CSS: 4,032 bytes, JavaScript: 1,902 bytes
 - [skillforge-ai](https://github.com/brajesh31-dev/skillforge-ai) — created 2026-12-16T00:59:02+00:00, pushed 2026-12-16T01:00:57+00:00; Python: 24,303 bytes
-- [eigenspace-pca](https://github.com/brajesh31-dev/eigenspace-pca) — created 2026-12-16T00:58:22+00:00, pushed 2026-12-16T00:59:09+00:00; Jupyter Notebook: 11,557,552 bytes
-- [convvit-vision](https://github.com/brajesh31-dev/convvit-vision) — created 2026-12-16T00:53:22+00:00, pushed 2026-12-16T00:53:44+00:00; Jupyter Notebook: 1,150,779 bytes
-- [macrolens-ai](https://github.com/brajesh31-dev/macrolens-ai) — created 2026-12-16T00:50:57+00:00, pushed 2026-12-16T00:53:12+00:00; Python: 335,050 bytes
-- [foliodepth-ui](https://github.com/brajesh31-dev/foliodepth-ui) — created 2026-12-15T23:28:36+00:00, pushed 2026-12-16T02:31:46+00:00; JavaScript: 167,820 bytes, HTML: 56,785 bytes, Python: 10,297 bytes, CSS: 1,772 bytes
 
 ## Technology coverage
 
 Groups overlap. Unmapped languages are shown in Other; no skill scores. Cohorts group current language presence by creation date, not historical adoption.
 
-- Web: 108 repositories; HTML, CSS, SCSS, Sass, Less, Vue, Svelte
-- JS / TS: 106 repositories; JavaScript, TypeScript
-- Python: 32 repositories; Python
-- Automation: 14 repositories; Shell, PowerShell, Batchfile, Makefile
+- Web: 112 repositories; HTML, CSS, SCSS, Sass, Less, Vue, Svelte
+- JS / TS: 110 repositories; JavaScript, TypeScript
+- Python: 35 repositories; Python
+- Automation: 16 repositories; Shell, PowerShell, Batchfile, Makefile
 - Systems: 1 repositories; C++, C, CMake, Rust, Go, Assembly, Zig
 - Containers: 6 repositories; Dockerfile, Containerfile
 - Other: 8 repositories; HCL, Jupyter Notebook, MATLAB
 
 ## Complete inventory
 
-- [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) — JavaScript; JavaScript: 27,595 bytes, HTML: 9,253 bytes, CSS: 6,703 bytes
+- [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) — JavaScript; JavaScript: 25,149 bytes, Python: 4,910 bytes, CSS: 4,229 bytes, HTML: 3,215 bytes
+- [fieldplate-gallery-grid](https://github.com/brajesh31-dev/fieldplate-gallery-grid) — JavaScript; JavaScript: 103,401 bytes, CSS: 11,646 bytes, Python: 10,022 bytes, HTML: 4,450 bytes, Shell: 1,460 bytes
+- [arcflow-media-gallery](https://github.com/brajesh31-dev/arcflow-media-gallery) — JavaScript; JavaScript: 302,063 bytes, Python: 10,664 bytes, HTML: 1,485 bytes, CSS: 240 bytes
+- [pocketfold-ui](https://github.com/brajesh31-dev/pocketfold-ui) — JavaScript; JavaScript: 97,053 bytes, HTML: 16,000 bytes, Shell: 4,861 bytes
+- [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) — JavaScript; JavaScript: 156,165 bytes, HTML: 47,519 bytes, CSS: 8,575 bytes
 - [specimen-meridian-ui](https://github.com/brajesh31-dev/specimen-meridian-ui) — JavaScript; JavaScript: 164,828 bytes, HTML: 48,842 bytes, CSS: 9,617 bytes
 - [peelward-ui](https://github.com/brajesh31-dev/peelward-ui) — JavaScript; JavaScript: 157,466 bytes, HTML: 47,607 bytes, CSS: 8,467 bytes
 - [indexwell-ui](https://github.com/brajesh31-dev/indexwell-ui) — JavaScript; JavaScript: 218,839 bytes, HTML: 48,684 bytes
