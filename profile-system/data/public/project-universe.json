@@ -4,7 +4,7 @@
   "displayName": "Brajesh Kumar",
   "profileUrl": "https://github.com/brajesh31-dev",
   "avatarUrl": "https://avatars.githubusercontent.com/u/196661072?v=4",
-  "publicRepositoryCount": 114,
+  "publicRepositoryCount": 118,
   "repositories": [
     {
       "id": 1471106616,
@@ -15,7 +15,7 @@
       "homepage": null,
       "createdAt": "2026-11-25T02:17:28+00:00",
       "updatedAt": "2026-12-09T13:35:43+00:00",
-      "pushedAt": "2026-12-16T08:09:43+00:00",
+      "pushedAt": "2026-12-16T19:59:24+00:00",
       "language": "TypeScript",
       "languages": {
         "CSS": 78715,
@@ -25,7 +25,7 @@
         "Shell": 11710,
         "TypeScript": 814292
       },
-      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
+      "languageCheckedAt": "2026-12-16T21:06:14+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [],
@@ -157,14 +157,14 @@
       "homepage": "https://brajesh31-dev.github.io/Portfolio-Genesis/",
       "createdAt": "2026-12-04T19:06:59+00:00",
       "updatedAt": "2026-12-15T20:37:50+00:00",
-      "pushedAt": "2026-12-16T07:26:12+00:00",
+      "pushedAt": "2026-12-16T14:46:29+00:00",
       "language": "HTML",
       "languages": {
         "CSS": 2751,
         "HTML": 21269,
         "PowerShell": 9280
       },
-      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
+      "languageCheckedAt": "2026-12-16T21:06:14+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -4127,15 +4127,15 @@
       "description": "An illustrated paper-lantern gallery and accessible Web Components for browsing, inspecting, and comparing small collections.",
       "homepage": "https://brajesh31-dev.github.io/lantern-ledger-ui/",
       "createdAt": "2026-12-16T08:00:32+00:00",
-      "updatedAt": "2026-12-16T08:10:11+00:00",
-      "pushedAt": "2026-12-16T08:33:04+00:00",
+      "updatedAt": "2026-12-16T11:54:20+00:00",
+      "pushedAt": "2026-12-16T12:07:12+00:00",
       "language": "JavaScript",
       "languages": {
-        "CSS": 6703,
-        "HTML": 9253,
-        "JavaScript": 27595
+        "CSS": 8575,
+        "HTML": 47519,
+        "JavaScript": 156165
       },
-      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
+      "languageCheckedAt": "2026-12-16T21:06:14+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -4152,12 +4152,158 @@
       "disabled": false,
       "visibility": "public",
       "defaultBranch": "main"
+    },
+    {
+      "id": 1499204968,
+      "name": "pocketfold-ui",
+      "fullName": "brajesh31-dev/pocketfold-ui",
+      "url": "https://github.com/brajesh31-dev/pocketfold-ui",
+      "description": "Seven tactile paper interactions by Brajesh Kumar, with live demos, Web Components, optional sound, and 3D instruments.",
+      "homepage": "https://brajesh31-dev.github.io/pocketfold-ui/",
+      "createdAt": "2026-12-16T12:26:37+00:00",
+      "updatedAt": "2026-12-16T16:44:04+00:00",
+      "pushedAt": "2026-12-16T16:52:16+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 16000,
+        "JavaScript": 97053,
+        "Shell": 4861
+      },
+      "languageCheckedAt": "2026-12-16T21:06:14+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "brajesh31",
+        "brajesh31-dev",
+        "interactive-demos",
+        "motion-design",
+        "reduced-motion",
+        "web-components"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1499610360,
+      "name": "arcflow-media-gallery",
+      "fullName": "brajesh31-dev/arcflow-media-gallery",
+      "url": "https://github.com/brajesh31-dev/arcflow-media-gallery",
+      "description": "19 browser-native image and video galleries with live demos, motion controls, and individual npm and shadcn installs.",
+      "homepage": "https://brajesh31-dev.github.io/arcflow-media-gallery/collection.html",
+      "createdAt": "2026-12-16T17:55:38+00:00",
+      "updatedAt": "2026-12-16T18:29:35+00:00",
+      "pushedAt": "2026-12-16T18:33:55+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "CSS": 240,
+        "HTML": 1485,
+        "JavaScript": 302063,
+        "Python": 10664
+      },
+      "languageCheckedAt": "2026-12-16T21:06:14+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "arcflow",
+        "brajesh31",
+        "brajesh31-dev",
+        "carousel",
+        "image-gallery",
+        "motion-design",
+        "reduced-motion",
+        "shadcn-registry",
+        "web-components"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1499679385,
+      "name": "fieldplate-gallery-grid",
+      "fullName": "brajesh31-dev/fieldplate-gallery-grid",
+      "url": "https://github.com/brajesh31-dev/fieldplate-gallery-grid",
+      "description": "20 lightweight Web Components and live previews for photography, image grids, and media galleries.",
+      "homepage": "https://brajesh31-dev.github.io/fieldplate-gallery-grid/",
+      "createdAt": "2026-12-16T19:00:33+00:00",
+      "updatedAt": "2026-12-16T19:06:57+00:00",
+      "pushedAt": "2026-12-16T19:23:45+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "CSS": 11646,
+        "HTML": 4450,
+        "JavaScript": 103401,
+        "Python": 10022,
+        "Shell": 1460
+      },
+      "languageCheckedAt": "2026-12-16T21:06:14+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "brajesh31-dev",
+        "frontend",
+        "lightbox",
+        "masonry-layout",
+        "photo-gallery",
+        "ui-components",
+        "web-components"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1499719554,
+      "name": "afterlight-book-flip",
+      "fullName": "brajesh31-dev/afterlight-book-flip",
+      "url": "https://github.com/brajesh31-dev/afterlight-book-flip",
+      "description": "Browser-native 3D page turning with real paper curl, local PDF import, and a 22-page interactive magazine.",
+      "homepage": "https://brajesh31-dev.github.io/afterlight-book-flip/",
+      "createdAt": "2026-12-16T19:39:21+00:00",
+      "updatedAt": "2026-12-16T20:08:04+00:00",
+      "pushedAt": "2026-12-16T21:04:02+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "CSS": 4229,
+        "HTML": 3215,
+        "JavaScript": 25149,
+        "Python": 4910
+      },
+      "languageCheckedAt": "2026-12-16T21:06:14+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "3d-animation",
+        "accessibility",
+        "brajesh31",
+        "brajesh31-dev",
+        "flipbook",
+        "github-pages",
+        "interactive-design",
+        "page-flip",
+        "pdf-viewer",
+        "web-components"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
     }
   ],
-  "generatedAt": "2026-12-16T08:36:32+00:00",
-  "lastSuccessfulRefresh": "2026-12-16T08:36:32+00:00",
+  "generatedAt": "2026-12-16T21:06:14+00:00",
+  "lastSuccessfulRefresh": "2026-12-16T21:06:14+00:00",
   "cached": false,
-  "eligibleRepositoryCount": 114,
+  "eligibleRepositoryCount": 118,
   "eligibleRepositoryStars": 0,
-  "artworkSha256": "28e13e922625a0564f86d87875caa89f9f5fd6d619ffc133e7c7e0e07cdaefc3"
+  "artworkSha256": "382aa0b5b538d0f0ae536f037abf6167e2e40e7d21864f63dbbb0fd84c2d97fd"
 }
