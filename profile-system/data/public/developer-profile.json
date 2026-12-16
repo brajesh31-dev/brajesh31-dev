@@ -20,27 +20,27 @@
   ],
   "recentRepositories": [
     {
-      "name": "specimen-meridian-ui",
-      "url": "https://github.com/brajesh31-dev/specimen-meridian-ui",
-      "description": "Curved, keyboard-accessible ceramic specimen galleries and independent browser-native components.",
+      "name": "afterlight-book-flip",
+      "url": "https://github.com/brajesh31-dev/afterlight-book-flip",
+      "description": "Browser-native 3D page turning with real paper curl, local PDF import, and a 22-page interactive magazine.",
       "language": "JavaScript",
-      "pushedAt": "2026-12-16T07:48:59+00:00",
+      "pushedAt": "2026-12-16T21:04:02+00:00",
       "stars": 0
     },
     {
-      "name": "Portfolio-Genesis",
-      "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
-      "description": "BrajeshFolio developer portfolio and selected projects by Brajesh Kumar",
-      "language": "HTML",
-      "pushedAt": "2026-12-16T07:26:12+00:00",
+      "name": "fieldplate-gallery-grid",
+      "url": "https://github.com/brajesh31-dev/fieldplate-gallery-grid",
+      "description": "20 lightweight Web Components and live previews for photography, image grids, and media galleries.",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-16T19:23:45+00:00",
       "stars": 0
     },
     {
-      "name": "peelward-ui",
-      "url": "https://github.com/brajesh31-dev/peelward-ui",
-      "description": "Print-room Web Components for tactile proofing and deliberate handoffs.",
+      "name": "arcflow-media-gallery",
+      "url": "https://github.com/brajesh31-dev/arcflow-media-gallery",
+      "description": "19 browser-native image and video galleries with live demos, motion controls, and individual npm and shadcn installs.",
       "language": "JavaScript",
-      "pushedAt": "2026-12-16T06:19:46+00:00",
+      "pushedAt": "2026-12-16T18:33:55+00:00",
       "stars": 0
     }
   ],
@@ -95,7 +95,7 @@
   "languages": [
     {
       "name": "JavaScript",
-      "repositories": 82
+      "repositories": 86
     },
     {
       "name": "Python",
@@ -123,23 +123,23 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-16T08:35:47+00:00",
-      "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
+      "lastAttemptedAt": "2026-12-16T21:05:12+00:00",
+      "lastSuccessfulAt": "2026-12-16T21:05:12+00:00",
       "errorCategory": null
     },
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-16T08:35:47+00:00",
-      "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
+      "lastAttemptedAt": "2026-12-16T21:05:12+00:00",
+      "lastSuccessfulAt": "2026-12-16T21:05:12+00:00",
       "errorCategory": null
     },
     "graphql": {
       "source": "GitHub GraphQL",
-      "status": "current",
-      "lastAttemptedAt": "2026-12-16T08:35:47+00:00",
+      "status": "failed",
+      "lastAttemptedAt": "2026-12-16T21:05:12+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
-      "errorCategory": null
+      "errorCategory": "restricted_calendar"
     },
     "wakatime": {
       "source": "WakaTime",
@@ -165,15 +165,15 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-16T08:35:47+00:00",
-      "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
+      "lastAttemptedAt": "2026-12-16T21:05:12+00:00",
+      "lastSuccessfulAt": "2026-12-16T21:05:12+00:00",
       "errorCategory": null
     },
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-16T08:35:47+00:00",
-      "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
+      "lastAttemptedAt": "2026-12-16T21:05:12+00:00",
+      "lastSuccessfulAt": "2026-12-16T21:05:12+00:00",
       "errorCategory": null
     },
     "achievements": {
