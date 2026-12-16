@@ -16,9 +16,9 @@ Commit Clock. 8,848 authored commits across 22 active hourly buckets. Peak hour:
 
 ## Commit Weather
 
-Commit Weather. Aurora metaphor. 8,636 contributions for Dec 7 – 13, 2026, compared with 1,754 for Nov 30 – Dec 6, 2026. Increased activity.
+Commit Weather. Aurora metaphor. 8,636 contributions for Dec 7 – 13, 2026, compared with 1,754 for Nov 30 – Dec 6, 2026. Increased activity. Cached observation.
 
-- Source: GitHub GraphQL contribution calendar. Last successful calendar collection: 2026-12-16T08:35:47+00:00. State: current.
+- Source: GitHub GraphQL contribution calendar. Last successful calendar collection: 2026-12-16T08:35:47+00:00. State: cached.
 - Weeks use GitHub’s contribution date labels, Monday through Sunday. A week ending on or after the snapshot’s UTC date is excluded because its final day may still be incomplete.
 - The comparison uses counts from the latest two complete weeks. Relative change is unavailable when the previous count is zero.
 - The state uses up to 26 weeks. The baseline is the median of earlier positive weeks, with a lower bound of one. The elevated threshold is the larger of the upper quartile and 1.5 times the median.
