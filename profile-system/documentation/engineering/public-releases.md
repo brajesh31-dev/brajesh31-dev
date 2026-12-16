@@ -2,6 +2,25 @@
 
 Public releases verified.
 
+- [fieldplate-gallery-grid v0.2.1](<https://github.com/brajesh31-dev/fieldplate-gallery-grid/releases/tag/v0.2.1>) · 2026-12-16
+- [arcflow-media-gallery v1.1.0](<https://github.com/brajesh31-dev/arcflow-media-gallery/releases/tag/v1.1.0>) · 2026-12-16
+- [pocketfold-ui v1.0.0](<https://github.com/brajesh31-dev/pocketfold-ui/releases/tag/v1.0.0>) · 2026-12-16
+- [pocketfold-ui folio-balance-v1.0.0](<https://github.com/brajesh31-dev/pocketfold-ui/releases/tag/folio-balance-v1.0.0>) · 2026-12-16
+- [pocketfold-ui fiber-bend-v1.0.0](<https://github.com/brajesh31-dev/pocketfold-ui/releases/tag/fiber-bend-v1.0.0>) · 2026-12-16
+- [pocketfold-ui carbon-duplex-v1.0.0](<https://github.com/brajesh31-dev/pocketfold-ui/releases/tag/carbon-duplex-v1.0.0>) · 2026-12-16
+- [pocketfold-ui watermark-lift-v1.0.0](<https://github.com/brajesh31-dev/pocketfold-ui/releases/tag/watermark-lift-v1.0.0>) · 2026-12-16
+- [pocketfold-ui paper-loom-v1.0.0](<https://github.com/brajesh31-dev/pocketfold-ui/releases/tag/paper-loom-v1.0.0>) · 2026-12-16
+- [pocketfold-ui gatefold-proof-v1.0.0](<https://github.com/brajesh31-dev/pocketfold-ui/releases/tag/gatefold-proof-v1.0.0>) · 2026-12-16
+- [pocketfold-ui foldout-stack-v1.0.0](<https://github.com/brajesh31-dev/pocketfold-ui/releases/tag/foldout-stack-v1.0.0>) · 2026-12-16
+- [lantern-ledger-ui template-v1.0.0](<https://github.com/brajesh31-dev/lantern-ledger-ui/releases/tag/template-v1.0.0>) · 2026-12-16
+- [lantern-ledger-ui opening-cue-register-v1.0.0](<https://github.com/brajesh31-dev/lantern-ledger-ui/releases/tag/opening-cue-register-v1.0.0>) · 2026-12-16
+- [lantern-ledger-ui crate-layout-v1.0.0](<https://github.com/brajesh31-dev/lantern-ledger-ui/releases/tag/crate-layout-v1.0.0>) · 2026-12-16
+- [lantern-ledger-ui custody-trail-v1.0.0](<https://github.com/brajesh31-dev/lantern-ledger-ui/releases/tag/custody-trail-v1.0.0>) · 2026-12-16
+- [lantern-ledger-ui mounting-gauge-v1.0.0](<https://github.com/brajesh31-dev/lantern-ledger-ui/releases/tag/mounting-gauge-v1.0.0>) · 2026-12-16
+- [lantern-ledger-ui exposure-ledger-v1.0.0](<https://github.com/brajesh31-dev/lantern-ledger-ui/releases/tag/exposure-ledger-v1.0.0>) · 2026-12-16
+- [lantern-ledger-ui condition-map-v1.0.0](<https://github.com/brajesh31-dev/lantern-ledger-ui/releases/tag/condition-map-v1.0.0>) · 2026-12-16
+- [lantern-ledger-ui exhibition-sequence-v1.0.0](<https://github.com/brajesh31-dev/lantern-ledger-ui/releases/tag/exhibition-sequence-v1.0.0>) · 2026-12-16
+- [lantern-ledger-ui accession-label-composer-v1.0.0](<https://github.com/brajesh31-dev/lantern-ledger-ui/releases/tag/accession-label-composer-v1.0.0>) · 2026-12-16
 - [lantern-ledger-ui light-table-compare-v1.0.0](<https://github.com/brajesh31-dev/lantern-ledger-ui/releases/tag/light-table-compare-v1.0.0>) · 2026-12-16
 - [lantern-ledger-ui lantern-contact-sheet-v1.0.0](<https://github.com/brajesh31-dev/lantern-ledger-ui/releases/tag/lantern-contact-sheet-v1.0.0>) · 2026-12-16
 - [specimen-meridian-ui template-v1.0.0](<https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/template-v1.0.0>) · 2026-12-16
