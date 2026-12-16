@@ -4,7 +4,7 @@
   "displayName": "Brajesh Kumar",
   "profileUrl": "https://github.com/brajesh31-dev",
   "avatarUrl": "https://avatars.githubusercontent.com/u/196661072?v=4",
-  "publicRepositoryCount": 102,
+  "publicRepositoryCount": 114,
   "repositories": [
     {
       "id": 1471106616,
@@ -15,7 +15,7 @@
       "homepage": null,
       "createdAt": "2026-11-25T02:17:28+00:00",
       "updatedAt": "2026-12-09T13:35:43+00:00",
-      "pushedAt": "2026-12-15T08:37:27+00:00",
+      "pushedAt": "2026-12-16T08:09:43+00:00",
       "language": "TypeScript",
       "languages": {
         "CSS": 78715,
@@ -25,7 +25,7 @@
         "Shell": 11710,
         "TypeScript": 814292
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [],
@@ -156,18 +156,22 @@
       "description": "BrajeshFolio developer portfolio and selected projects by Brajesh Kumar",
       "homepage": "https://brajesh31-dev.github.io/Portfolio-Genesis/",
       "createdAt": "2026-12-04T19:06:59+00:00",
-      "updatedAt": "2026-12-04T19:36:43+00:00",
-      "pushedAt": "2026-12-15T12:09:02+00:00",
+      "updatedAt": "2026-12-15T20:37:50+00:00",
+      "pushedAt": "2026-12-16T07:26:12+00:00",
       "language": "HTML",
       "languages": {
         "CSS": 2751,
         "HTML": 21269,
         "PowerShell": 9280
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
-      "topics": [],
+      "topics": [
+        "brajesh31",
+        "developer-portfolio",
+        "github-pages"
+      ],
       "archived": false,
       "fork": false,
       "disabled": false,
@@ -353,14 +357,14 @@
       "homepage": "https://brajesh31-dev.github.io/Portfolio-Evolution/",
       "createdAt": "2026-12-05T11:02:48+00:00",
       "updatedAt": "2026-12-05T11:35:27+00:00",
-      "pushedAt": "2026-12-15T12:09:00+00:00",
+      "pushedAt": "2026-12-15T23:41:30+00:00",
       "language": "JavaScript",
       "languages": {
         "CSS": 4018,
         "HTML": 5760,
-        "JavaScript": 63916
+        "JavaScript": 63809
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -548,7 +552,7 @@
         "Python": 2158663,
         "Shell": 4836
       },
-      "languageCheckedAt": "2026-12-08T17:35:08+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -977,7 +981,7 @@
       "homepage": "https://brajesh31-dev.github.io/Pneumonia-Classification-Using-VGG16-Transfer-Learning/",
       "createdAt": "2026-12-11T17:13:20+00:00",
       "updatedAt": "2026-12-15T13:25:07+00:00",
-      "pushedAt": "2026-12-15T13:26:28+00:00",
+      "pushedAt": "2026-12-15T17:28:26+00:00",
       "language": "Python",
       "languages": {
         "HTML": 5641,
@@ -985,7 +989,7 @@
         "Jupyter Notebook": 8029,
         "Python": 13919
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -1757,20 +1761,27 @@
       "fullName": "brajesh31-dev/ion-canticle-ui",
       "url": "https://github.com/brajesh31-dev/ion-canticle-ui",
       "description": "Six browser-native energy controls with original vector motion, native inputs, and reduced-motion support.",
-      "homepage": null,
+      "homepage": "https://brajesh31-dev.github.io/ion-canticle-ui/",
       "createdAt": "2026-12-14T05:21:50+00:00",
-      "updatedAt": "2026-12-14T05:22:17+00:00",
-      "pushedAt": "2026-12-14T05:21:52+00:00",
-      "language": null,
-      "languages": {},
-      "languageCheckedAt": "2026-12-14T16:59:38+00:00",
+      "updatedAt": "2026-12-15T16:51:58+00:00",
+      "pushedAt": "2026-12-15T16:35:37+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 8736,
+        "JavaScript": 23227
+      },
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
         "accessibility",
+        "brajesh31",
+        "brajesh31-dev",
+        "custom-elements",
         "interactive-demo",
         "javascript",
         "motion-design",
+        "reduced-motion",
         "svg-animation",
         "ui-components",
         "web-components"
@@ -1842,19 +1853,30 @@
       "fullName": "brajesh31-dev/foldwater-ui",
       "url": "https://github.com/brajesh31-dev/foldwater-ui",
       "description": "Eight tactile web components inspired by folded lacquer, paper, and water reflections.",
-      "homepage": null,
+      "homepage": "https://brajesh31-dev.github.io/foldwater-ui/",
       "createdAt": "2026-12-14T12:28:53+00:00",
-      "updatedAt": "2026-12-14T12:34:27+00:00",
-      "pushedAt": "2026-12-14T13:26:19+00:00",
+      "updatedAt": "2026-12-15T15:46:45+00:00",
+      "pushedAt": "2026-12-15T15:48:20+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 9289,
-        "JavaScript": 30234
+        "JavaScript": 33172
       },
-      "languageCheckedAt": "2026-12-14T16:59:38+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
-      "topics": [],
+      "topics": [
+        "accessibility",
+        "brajesh31",
+        "brajesh31-dev",
+        "custom-elements",
+        "motion-design",
+        "paper-art",
+        "reduced-motion",
+        "svg",
+        "ui-library",
+        "web-components"
+      ],
       "archived": false,
       "fork": false,
       "disabled": false,
@@ -1870,13 +1892,13 @@
       "homepage": null,
       "createdAt": "2026-12-14T12:29:01+00:00",
       "updatedAt": "2026-12-14T12:34:21+00:00",
-      "pushedAt": "2026-12-14T13:15:57+00:00",
+      "pushedAt": "2026-12-15T19:34:14+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 5723,
         "JavaScript": 42833
       },
-      "languageCheckedAt": "2026-12-14T16:59:38+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [],
@@ -1942,19 +1964,30 @@
       "fullName": "brajesh31-dev/chromaforge-transit-ui",
       "url": "https://github.com/brajesh31-dev/chromaforge-transit-ui",
       "description": "Eight cel-animated transit controls with original vector artwork, responsive motion, and standalone Web Component packages.",
-      "homepage": null,
+      "homepage": "https://brajesh31-dev.github.io/chromaforge-transit-ui/",
       "createdAt": "2026-12-14T13:36:26+00:00",
-      "updatedAt": "2026-12-14T13:39:35+00:00",
-      "pushedAt": "2026-12-14T13:43:48+00:00",
+      "updatedAt": "2026-12-15T15:01:04+00:00",
+      "pushedAt": "2026-12-15T15:03:50+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 13822,
-        "JavaScript": 14917
+        "JavaScript": 17557
       },
-      "languageCheckedAt": "2026-12-14T16:59:38+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
-      "topics": [],
+      "topics": [
+        "brajesh31",
+        "brajesh31-dev",
+        "cel-animation",
+        "custom-elements",
+        "motion-design",
+        "reduced-motion",
+        "svg",
+        "transit-ui",
+        "ui-library",
+        "web-components"
+      ],
       "archived": false,
       "fork": false,
       "disabled": false,
@@ -1967,19 +2000,23 @@
       "fullName": "brajesh31-dev/porcelain-traverse-ui",
       "url": "https://github.com/brajesh31-dev/porcelain-traverse-ui",
       "description": "Eight original kiln, glaze, and porcelain handcraft controls with layered motion and standalone Web Component packages.",
-      "homepage": null,
+      "homepage": "https://brajesh31-dev.github.io/porcelain-traverse-ui/",
       "createdAt": "2026-12-14T13:49:45+00:00",
-      "updatedAt": "2026-12-14T13:52:47+00:00",
-      "pushedAt": "2026-12-14T14:02:35+00:00",
+      "updatedAt": "2026-12-15T20:27:51+00:00",
+      "pushedAt": "2026-12-15T20:29:30+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 9724,
-        "JavaScript": 86232
+        "JavaScript": 86520
       },
-      "languageCheckedAt": "2026-12-14T16:59:38+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
-      "topics": [],
+      "topics": [
+        "brajesh31",
+        "porcelain",
+        "web-components"
+      ],
       "archived": false,
       "fork": false,
       "disabled": false,
@@ -1994,23 +2031,27 @@
       "description": "Eight tactile, browser-native mapmaking controls with original paper and brass artwork and standalone packages.",
       "homepage": null,
       "createdAt": "2026-12-14T13:52:49+00:00",
-      "updatedAt": "2026-12-14T15:39:34+00:00",
-      "pushedAt": "2026-12-14T15:38:15+00:00",
+      "updatedAt": "2026-12-15T16:26:53+00:00",
+      "pushedAt": "2026-12-15T16:28:22+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 13866,
-        "JavaScript": 14692
+        "JavaScript": 17698
       },
-      "languageCheckedAt": "2026-12-14T16:59:38+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
         "accessibility",
+        "brajesh31",
+        "brajesh31-dev",
         "cartography",
         "custom-elements",
         "design-system",
+        "interactive-demo",
         "javascript",
         "motion-design",
+        "reduced-motion",
         "svg",
         "ui-components",
         "web-components"
@@ -2027,19 +2068,28 @@
       "fullName": "brajesh31-dev/lantern-current-ui",
       "url": "https://github.com/brajesh31-dev/lantern-current-ui",
       "description": "Eight original river and lantern instruments built with layered vector art, staged motion and standalone Web Components.",
-      "homepage": null,
+      "homepage": "https://brajesh31-dev.github.io/lantern-current-ui/",
       "createdAt": "2026-12-14T13:52:59+00:00",
-      "updatedAt": "2026-12-14T13:58:32+00:00",
-      "pushedAt": "2026-12-14T14:01:43+00:00",
+      "updatedAt": "2026-12-15T18:26:18+00:00",
+      "pushedAt": "2026-12-15T18:26:16+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 5841,
-        "JavaScript": 13406
+        "JavaScript": 15556
       },
-      "languageCheckedAt": "2026-12-14T16:59:38+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
-      "topics": [],
+      "topics": [
+        "accessibility",
+        "brajesh31",
+        "brajesh31-dev",
+        "github-pages",
+        "motion-design",
+        "svg-animation",
+        "ui-components",
+        "web-components"
+      ],
       "archived": false,
       "fork": false,
       "disabled": false,
@@ -2052,19 +2102,28 @@
       "fullName": "brajesh31-dev/bamboo-weave-ui",
       "url": "https://github.com/brajesh31-dev/bamboo-weave-ui",
       "description": "Original bamboo-weaving and lacquer controls with eight distinct staged-motion Web Components and standalone packages.",
-      "homepage": null,
+      "homepage": "https://brajesh31-dev.github.io/bamboo-weave-ui/",
       "createdAt": "2026-12-14T14:07:59+00:00",
-      "updatedAt": "2026-12-14T14:16:38+00:00",
-      "pushedAt": "2026-12-14T14:19:27+00:00",
+      "updatedAt": "2026-12-15T14:24:29+00:00",
+      "pushedAt": "2026-12-15T14:30:11+00:00",
       "language": "JavaScript",
       "languages": {
-        "HTML": 9584,
-        "JavaScript": 87168
+        "HTML": 10237,
+        "JavaScript": 91077
       },
-      "languageCheckedAt": "2026-12-14T16:59:38+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
-      "topics": [],
+      "topics": [
+        "accessibility",
+        "bamboo",
+        "brajesh31",
+        "canvas",
+        "custom-elements",
+        "motion-design",
+        "reduced-motion",
+        "web-components"
+      ],
       "archived": false,
       "fork": false,
       "disabled": false,
@@ -2077,19 +2136,30 @@
       "fullName": "brajesh31-dev/frost-signal-ui",
       "url": "https://github.com/brajesh31-dev/frost-signal-ui",
       "description": "Eight original winter-shelter instruments and practical browser controls with staged motion and standalone packages.",
-      "homepage": null,
+      "homepage": "https://brajesh31-dev.github.io/frost-signal-ui/",
       "createdAt": "2026-12-14T14:08:10+00:00",
-      "updatedAt": "2026-12-14T14:16:39+00:00",
-      "pushedAt": "2026-12-14T14:19:39+00:00",
+      "updatedAt": "2026-12-15T15:53:47+00:00",
+      "pushedAt": "2026-12-15T15:55:47+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 5734,
-        "JavaScript": 14812
+        "JavaScript": 17958
       },
-      "languageCheckedAt": "2026-12-14T16:59:38+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
-      "topics": [],
+      "topics": [
+        "accessibility",
+        "brajesh31",
+        "brajesh31-dev",
+        "custom-elements",
+        "motion-design",
+        "reduced-motion",
+        "svg",
+        "ui-library",
+        "web-components",
+        "winter-design"
+      ],
       "archived": false,
       "fork": false,
       "disabled": false,
@@ -2129,20 +2199,25 @@
       "description": "Eight original enamel and cloisonne-inspired browser instruments with staged material motion and independent packages.",
       "homepage": "https://brajesh31-dev.github.io/enamel-orbit-ui/",
       "createdAt": "2026-12-14T14:19:26+00:00",
-      "updatedAt": "2026-12-14T15:10:07+00:00",
-      "pushedAt": "2026-12-14T15:23:02+00:00",
+      "updatedAt": "2026-12-15T15:29:17+00:00",
+      "pushedAt": "2026-12-15T15:31:35+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 9610,
-        "JavaScript": 87828
+        "JavaScript": 90838
       },
-      "languageCheckedAt": "2026-12-14T16:59:38+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
+        "brajesh31",
+        "brajesh31-dev",
         "canvas",
         "cloisonne",
         "creative-coding",
+        "custom-elements",
+        "motion-design",
+        "reduced-motion",
         "ui-animation",
         "ui-components",
         "web-components"
@@ -2159,19 +2234,22 @@
       "fullName": "brajesh31-dev/moss-circuit-ui",
       "url": "https://github.com/brajesh31-dev/moss-circuit-ui",
       "description": "An original botanical workbench with eight browser-native controls, from dew, moss and mycelium to slow material motion.",
-      "homepage": null,
+      "homepage": "https://brajesh31-dev.github.io/moss-circuit-ui/",
       "createdAt": "2026-12-14T15:37:57+00:00",
-      "updatedAt": "2026-12-14T15:43:06+00:00",
-      "pushedAt": "2026-12-14T15:52:33+00:00",
+      "updatedAt": "2026-12-15T20:00:51+00:00",
+      "pushedAt": "2026-12-15T20:03:33+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 13866,
         "JavaScript": 14979
       },
-      "languageCheckedAt": "2026-12-14T16:59:38+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
-      "topics": [],
+      "topics": [
+        "brajesh31",
+        "web-components"
+      ],
       "archived": false,
       "fork": false,
       "disabled": false,
@@ -2184,19 +2262,22 @@
       "fullName": "brajesh31-dev/mineral-relay-ui",
       "url": "https://github.com/brajesh31-dev/mineral-relay-ui",
       "description": "Eight illustrated Web Components for an interactive mineral bench, with layered SVG motion, standalone demos, and keyboard controls.",
-      "homepage": null,
+      "homepage": "https://brajesh31-dev.github.io/mineral-relay-ui/",
       "createdAt": "2026-12-14T17:22:31+00:00",
-      "updatedAt": "2026-12-14T17:26:04+00:00",
-      "pushedAt": "2026-12-14T17:29:10+00:00",
+      "updatedAt": "2026-12-15T19:40:08+00:00",
+      "pushedAt": "2026-12-15T19:41:33+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 5890,
         "JavaScript": 14934
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
-      "topics": [],
+      "topics": [
+        "brajesh31",
+        "web-components"
+      ],
       "archived": false,
       "fork": false,
       "disabled": false,
@@ -2211,24 +2292,28 @@
       "description": "Five browser-native animation-cel controls with original ink-and-ember artwork, accessible inputs, and no runtime dependencies.",
       "homepage": "https://brajesh31-dev.github.io/cinderfolio-ui/",
       "createdAt": "2026-12-14T20:57:20+00:00",
-      "updatedAt": "2026-12-14T21:01:38+00:00",
-      "pushedAt": "2026-12-14T21:54:21+00:00",
+      "updatedAt": "2026-12-15T15:10:51+00:00",
+      "pushedAt": "2026-12-15T15:12:38+00:00",
       "language": "JavaScript",
       "languages": {
         "CSS": 1414,
         "HTML": 3913,
-        "JavaScript": 50494
+        "JavaScript": 53977
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
         "accessible-ui",
         "animation",
         "brajesh31",
+        "brajesh31-dev",
         "canvas-2d",
+        "cel-animation",
+        "custom-elements",
         "design-system",
         "javascript",
+        "reduced-motion",
         "ui-library",
         "web-components"
       ],
@@ -2247,13 +2332,13 @@
       "homepage": "https://brajesh31-dev.github.io/moonkiln-ui/",
       "createdAt": "2026-12-14T21:56:43+00:00",
       "updatedAt": "2026-12-14T22:00:05+00:00",
-      "pushedAt": "2026-12-14T22:02:36+00:00",
+      "pushedAt": "2026-12-15T19:53:51+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 7497,
-        "JavaScript": 21573
+        "JavaScript": 21644
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -2281,13 +2366,13 @@
       "homepage": "https://brajesh31-dev.github.io/marrowtide-ui/",
       "createdAt": "2026-12-14T22:22:54+00:00",
       "updatedAt": "2026-12-14T22:27:06+00:00",
-      "pushedAt": "2026-12-14T22:29:14+00:00",
+      "pushedAt": "2026-12-15T19:30:56+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 4277,
-        "JavaScript": 49702
+        "JavaScript": 49715
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -2315,13 +2400,13 @@
       "homepage": "https://brajesh31-dev.github.io/mica-rain-ui/",
       "createdAt": "2026-12-14T22:32:17+00:00",
       "updatedAt": "2026-12-14T22:36:23+00:00",
-      "pushedAt": "2026-12-14T22:37:45+00:00",
+      "pushedAt": "2026-12-15T19:29:51+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 5108,
-        "JavaScript": 26203
+        "JavaScript": 26236
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -2348,23 +2433,27 @@
       "description": "Three accessible lacquerware-inspired Web Components: Pearl Fold disclosure, Seal Selector, and Tea Timer.",
       "homepage": "https://brajesh31-dev.github.io/cinnabar-inlay-ui/",
       "createdAt": "2026-12-14T22:40:44+00:00",
-      "updatedAt": "2026-12-14T22:43:55+00:00",
-      "pushedAt": "2026-12-14T22:45:17+00:00",
+      "updatedAt": "2026-12-15T15:21:18+00:00",
+      "pushedAt": "2026-12-15T15:23:09+00:00",
       "language": "JavaScript",
       "languages": {
         "CSS": 1846,
         "HTML": 5162,
-        "JavaScript": 41528
+        "JavaScript": 44744
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
         "accessible-ui",
         "brajesh31",
+        "brajesh31-dev",
+        "custom-elements",
         "design-system",
+        "form-controls",
         "javascript",
         "lacquer",
+        "reduced-motion",
         "svg",
         "ui-animation",
         "web-components"
@@ -2383,22 +2472,25 @@
       "description": "Browser-native alpine workshop controls: two-dimensional bridle placement, gust limit, and line reel.",
       "homepage": "https://brajesh31-dev.github.io/kiteglass-ui/",
       "createdAt": "2026-12-14T22:51:40+00:00",
-      "updatedAt": "2026-12-14T22:55:16+00:00",
-      "pushedAt": "2026-12-14T22:56:33+00:00",
+      "updatedAt": "2026-12-15T17:48:38+00:00",
+      "pushedAt": "2026-12-15T17:49:05+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 3671,
-        "JavaScript": 26925
+        "JavaScript": 30209
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
         "accessible-ui",
         "brajesh31",
+        "brajesh31-dev",
+        "custom-elements",
         "interactive-demo",
         "javascript",
         "kite",
+        "reduced-motion",
         "svg",
         "ui-animation",
         "web-components"
@@ -2486,22 +2578,26 @@
       "description": "Three original cinema print-lab controls for registration comparison, a density wedge, and exact crop masks.",
       "homepage": "https://brajesh31-dev.github.io/halation-bench-ui/",
       "createdAt": "2026-12-14T23:12:59+00:00",
-      "updatedAt": "2026-12-14T23:16:17+00:00",
-      "pushedAt": "2026-12-14T23:21:06+00:00",
+      "updatedAt": "2026-12-15T16:20:20+00:00",
+      "pushedAt": "2026-12-15T16:19:52+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 2356,
-        "JavaScript": 13386
+        "JavaScript": 17347
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
         "accessible-ui",
         "brajesh31",
+        "brajesh31-dev",
+        "custom-elements",
+        "image-comparison",
         "interactive-demo",
         "javascript",
         "printmaking",
+        "reduced-motion",
         "svg",
         "ui-animation",
         "web-components"
@@ -2555,14 +2651,14 @@
       "homepage": "https://brajesh31-dev.github.io/mezzotint-rail-ui/",
       "createdAt": "2026-12-14T23:27:40+00:00",
       "updatedAt": "2026-12-14T23:36:19+00:00",
-      "pushedAt": "2026-12-14T23:37:37+00:00",
+      "pushedAt": "2026-12-15T19:18:03+00:00",
       "language": "JavaScript",
       "languages": {
         "CSS": 1557,
         "HTML": 4487,
         "JavaScript": 46698
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -2623,23 +2719,27 @@
       "description": "Original astronomy-planning Web Components: target lookup, exact exposure accounting, and shortest-turn azimuth offset.",
       "homepage": "https://brajesh31-dev.github.io/garnet-console-ui/",
       "createdAt": "2026-12-14T23:40:22+00:00",
-      "updatedAt": "2026-12-14T23:44:11+00:00",
-      "pushedAt": "2026-12-14T23:45:15+00:00",
+      "updatedAt": "2026-12-15T16:01:10+00:00",
+      "pushedAt": "2026-12-15T16:03:29+00:00",
       "language": "JavaScript",
       "languages": {
         "CSS": 1558,
         "HTML": 4606,
-        "JavaScript": 48067
+        "JavaScript": 51155
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
         "accessible-ui",
         "astronomy",
         "brajesh31",
+        "brajesh31-dev",
+        "custom-elements",
+        "data-visualization",
         "interactive-demo",
         "javascript",
+        "reduced-motion",
         "svg",
         "ui-animation",
         "web-components"
@@ -2659,13 +2759,13 @@
       "homepage": "https://brajesh31-dev.github.io/monsoon-terminal-ui/",
       "createdAt": "2026-12-14T23:46:13+00:00",
       "updatedAt": "2026-12-14T23:53:14+00:00",
-      "pushedAt": "2026-12-14T23:54:42+00:00",
+      "pushedAt": "2026-12-15T19:49:14+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 3867,
-        "JavaScript": 29688
+        "JavaScript": 29738
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -2693,13 +2793,13 @@
       "homepage": "https://brajesh31-dev.github.io/opal-archive-ui/",
       "createdAt": "2026-12-14T23:56:39+00:00",
       "updatedAt": "2026-12-15T00:01:17+00:00",
-      "pushedAt": "2026-12-15T00:02:33+00:00",
+      "pushedAt": "2026-12-15T20:08:01+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 2227,
-        "JavaScript": 9761
+        "JavaScript": 9816
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -2761,14 +2861,14 @@
       "homepage": "https://brajesh31-dev.github.io/linseed-foundry-ui/",
       "createdAt": "2026-12-15T00:06:27+00:00",
       "updatedAt": "2026-12-15T00:12:05+00:00",
-      "pushedAt": "2026-12-15T00:12:53+00:00",
+      "pushedAt": "2026-12-15T19:30:54+00:00",
       "language": "JavaScript",
       "languages": {
         "CSS": 1528,
         "HTML": 4543,
         "JavaScript": 53388
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -2830,13 +2930,13 @@
       "homepage": "https://brajesh31-dev.github.io/lapis-orrery-ui/",
       "createdAt": "2026-12-15T00:19:57+00:00",
       "updatedAt": "2026-12-15T00:25:48+00:00",
-      "pushedAt": "2026-12-15T00:26:57+00:00",
+      "pushedAt": "2026-12-15T18:46:21+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 3870,
-        "JavaScript": 25528
+        "JavaScript": 27038
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -2863,22 +2963,25 @@
       "description": "Industrial dispatch web components: route assignments, weighted check digits, and exact batch splits.",
       "homepage": "https://brajesh31-dev.github.io/basalt-dispatch-ui/",
       "createdAt": "2026-12-15T00:26:37+00:00",
-      "updatedAt": "2026-12-15T00:31:52+00:00",
-      "pushedAt": "2026-12-15T00:33:06+00:00",
+      "updatedAt": "2026-12-15T14:39:01+00:00",
+      "pushedAt": "2026-12-15T14:40:18+00:00",
       "language": "JavaScript",
       "languages": {
-        "HTML": 2290,
-        "JavaScript": 20760
+        "HTML": 2842,
+        "JavaScript": 24861
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
         "accessibility",
         "brajesh31",
         "brajesh31-dev",
+        "checksum",
+        "custom-elements",
         "design-systems",
         "motion-design",
+        "reduced-motion",
         "svg",
         "ui-library",
         "web-components"
@@ -2898,13 +3001,13 @@
       "homepage": "https://brajesh31-dev.github.io/amber-causeway-ui/",
       "createdAt": "2026-12-15T00:29:17+00:00",
       "updatedAt": "2026-12-15T13:47:46+00:00",
-      "pushedAt": "2026-12-15T13:47:00+00:00",
+      "pushedAt": "2026-12-15T14:08:30+00:00",
       "language": "JavaScript",
       "languages": {
-        "HTML": 1957,
-        "JavaScript": 10007
+        "HTML": 2772,
+        "JavaScript": 13654
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -2933,23 +3036,26 @@
       "description": "Geology web components: edit measured strata, filter specimens, and calculate tare-corrected recovery.",
       "homepage": "https://brajesh31-dev.github.io/feldspar-lab-ui/",
       "createdAt": "2026-12-15T00:31:11+00:00",
-      "updatedAt": "2026-12-15T01:01:17+00:00",
-      "pushedAt": "2026-12-15T01:07:00+00:00",
+      "updatedAt": "2026-12-15T15:38:55+00:00",
+      "pushedAt": "2026-12-15T15:40:34+00:00",
       "language": "JavaScript",
       "languages": {
         "CSS": 1530,
         "HTML": 4519,
-        "JavaScript": 50348
+        "JavaScript": 53227
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
         "accessibility",
         "brajesh31",
         "brajesh31-dev",
+        "custom-elements",
+        "data-visualization",
         "geology",
         "motion-design",
+        "reduced-motion",
         "svg",
         "ui-library",
         "web-components"
@@ -2969,14 +3075,14 @@
       "homepage": "https://brajesh31-dev.github.io/rainprint-press-ui/",
       "createdAt": "2026-12-15T00:33:29+00:00",
       "updatedAt": "2026-12-15T01:06:53+00:00",
-      "pushedAt": "2026-12-15T01:08:15+00:00",
+      "pushedAt": "2026-12-15T20:42:01+00:00",
       "language": "JavaScript",
       "languages": {
         "CSS": 990,
         "HTML": 2303,
-        "JavaScript": 16064
+        "JavaScript": 16119
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -3003,22 +3109,26 @@
       "description": "Wood-and-ink editorial tools: allocate pieces, quote marginal tiers, and plan restock dates.",
       "homepage": "https://brajesh31-dev.github.io/juniper-abacus-ui/",
       "createdAt": "2026-12-15T01:10:27+00:00",
-      "updatedAt": "2026-12-15T01:15:41+00:00",
-      "pushedAt": "2026-12-15T01:17:55+00:00",
+      "updatedAt": "2026-12-15T17:02:20+00:00",
+      "pushedAt": "2026-12-15T17:02:37+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 1944,
-        "JavaScript": 10037
+        "JavaScript": 13124
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
         "accessibility",
         "brajesh31",
         "brajesh31-dev",
+        "custom-elements",
+        "editorial-tools",
+        "interactive-demo",
         "inventory-management",
         "motion-design",
+        "reduced-motion",
         "svg",
         "ui-library",
         "web-components"
@@ -3071,22 +3181,25 @@
       "description": "Glasshouse bench ledger and browser-native light calculation tools with layered vector optics.",
       "homepage": "https://brajesh31-dev.github.io/glasshouse-index-ui/",
       "createdAt": "2026-12-15T01:16:44+00:00",
-      "updatedAt": "2026-12-15T01:18:43+00:00",
-      "pushedAt": "2026-12-15T01:21:24+00:00",
+      "updatedAt": "2026-12-15T16:08:26+00:00",
+      "pushedAt": "2026-12-15T16:09:55+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 2074,
-        "JavaScript": 10065
+        "JavaScript": 12922
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
         "accessibility",
         "brajesh31",
         "brajesh31-dev",
+        "custom-elements",
+        "data-visualization",
         "greenhouse",
         "motion-design",
+        "reduced-motion",
         "svg",
         "ui-library",
         "web-components"
@@ -3106,13 +3219,13 @@
       "homepage": "https://brajesh31-dev.github.io/porcelain-parcel-ui/",
       "createdAt": "2026-12-15T01:23:02+00:00",
       "updatedAt": "2026-12-15T01:26:35+00:00",
-      "pushedAt": "2026-12-15T01:29:36+00:00",
+      "pushedAt": "2026-12-15T20:24:08+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 3932,
-        "JavaScript": 14430
+        "JavaScript": 14508
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -3174,23 +3287,26 @@
       "description": "Original brass-and-slate measuring tools for tolerance checks, exact unit conversion, and a dimension register.",
       "homepage": "https://brajesh31-dev.github.io/caliper-study-ui/",
       "createdAt": "2026-12-15T01:29:11+00:00",
-      "updatedAt": "2026-12-15T01:31:53+00:00",
-      "pushedAt": "2026-12-15T02:00:17+00:00",
+      "updatedAt": "2026-12-15T14:53:31+00:00",
+      "pushedAt": "2026-12-15T14:53:17+00:00",
       "language": "JavaScript",
       "languages": {
         "CSS": 1476,
         "HTML": 5968,
-        "JavaScript": 73852
+        "JavaScript": 76529
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
         "accessibility",
         "brajesh31",
         "brajesh31-dev",
+        "custom-elements",
+        "dimensional-analysis",
         "metrology",
         "motion-design",
+        "reduced-motion",
         "svg",
         "ui-library",
         "web-components"
@@ -3210,13 +3326,13 @@
       "homepage": "https://brajesh31-dev.github.io/lantern-market-ui/",
       "createdAt": "2026-12-15T01:30:13+00:00",
       "updatedAt": "2026-12-15T01:33:10+00:00",
-      "pushedAt": "2026-12-15T02:00:54+00:00",
+      "pushedAt": "2026-12-15T18:41:13+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 5505,
-        "JavaScript": 18517
+        "JavaScript": 19994
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -3243,22 +3359,26 @@
       "description": "A coastal stockkeeping cabinet for count corrections, reorder thresholds, and dated reconciliations.",
       "homepage": "https://brajesh31-dev.github.io/kelp-ledger-ui/",
       "createdAt": "2026-12-15T01:32:47+00:00",
-      "updatedAt": "2026-12-15T01:40:48+00:00",
-      "pushedAt": "2026-12-15T02:02:05+00:00",
+      "updatedAt": "2026-12-15T17:08:33+00:00",
+      "pushedAt": "2026-12-15T17:08:41+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 10381,
-        "JavaScript": 46927
+        "JavaScript": 50288
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
         "accessibility",
         "brajesh31",
         "brajesh31-dev",
+        "custom-elements",
+        "interactive-demo",
         "inventory-management",
         "motion-design",
+        "reduced-motion",
+        "stockkeeping",
         "svg",
         "ui-library",
         "web-components"
@@ -3311,23 +3431,27 @@
       "description": "Ten original optical Web Components: tactile iris, lens geometry, exposure, color and optical planning.",
       "homepage": "https://brajesh31-dev.github.io/iris-cabinet-ui/",
       "createdAt": "2026-12-15T01:57:44+00:00",
-      "updatedAt": "2026-12-15T02:04:10+00:00",
-      "pushedAt": "2026-12-15T02:07:26+00:00",
+      "updatedAt": "2026-12-15T16:56:35+00:00",
+      "pushedAt": "2026-12-15T16:56:24+00:00",
       "language": "JavaScript",
       "languages": {
         "CSS": 1076,
         "HTML": 5618,
-        "JavaScript": 15017
+        "JavaScript": 18260
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
         "accessibility",
         "brajesh31",
         "brajesh31-dev",
+        "custom-elements",
+        "interactive-demo",
         "motion-design",
         "optics",
+        "photography",
+        "reduced-motion",
         "svg",
         "ui-library",
         "web-components"
@@ -3426,13 +3550,13 @@
       "homepage": "https://brajesh31-dev.github.io/lacquer-score-ui/",
       "createdAt": "2026-12-15T02:05:06+00:00",
       "updatedAt": "2026-12-15T02:13:14+00:00",
-      "pushedAt": "2026-12-15T02:15:11+00:00",
+      "pushedAt": "2026-12-15T18:20:48+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 5512,
-        "JavaScript": 80076
+        "JavaScript": 81354
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -3459,21 +3583,25 @@
       "description": "Ten travel instruments centered on a tactile etched atlas and a movable glass viewfinder.",
       "homepage": "https://brajesh31-dev.github.io/kite-atlas-ui/",
       "createdAt": "2026-12-15T02:05:22+00:00",
-      "updatedAt": "2026-12-15T02:17:52+00:00",
-      "pushedAt": "2026-12-15T02:24:19+00:00",
+      "updatedAt": "2026-12-15T17:15:24+00:00",
+      "pushedAt": "2026-12-15T17:15:24+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 5357,
-        "JavaScript": 16517
+        "JavaScript": 19679
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
         "accessibility",
         "brajesh31",
         "brajesh31-dev",
+        "cartography",
+        "custom-elements",
+        "interactive-demo",
         "motion-design",
+        "reduced-motion",
         "svg",
         "travel-planning",
         "ui-library",
@@ -3528,7 +3656,7 @@
       "homepage": "https://brajesh31-dev.github.io/timbergrid-studio/",
       "createdAt": "2026-12-15T02:11:20+00:00",
       "updatedAt": "2026-12-15T02:13:17+00:00",
-      "pushedAt": "2026-12-15T02:52:29+00:00",
+      "pushedAt": "2026-12-15T18:15:05+00:00",
       "language": "TypeScript",
       "languages": {
         "CSS": 7377,
@@ -3536,7 +3664,7 @@
         "JavaScript": 1870,
         "TypeScript": 276155
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [],
@@ -3661,12 +3789,375 @@
       "disabled": false,
       "visibility": "public",
       "defaultBranch": "main"
+    },
+    {
+      "id": 1498361769,
+      "name": "celadon-detent-ui",
+      "fullName": "brajesh31-dev/celadon-detent-ui",
+      "url": "https://github.com/brajesh31-dev/celadon-detent-ui",
+      "description": "Ten tactile Web Components for time and attention, with an original ceramic-and-brass interval dial.",
+      "homepage": "https://brajesh31-dev.github.io/celadon-detent-ui/",
+      "createdAt": "2026-12-15T21:05:22+00:00",
+      "updatedAt": "2026-12-15T23:25:37+00:00",
+      "pushedAt": "2026-12-15T22:30:23+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 787984,
+        "JavaScript": 92477,
+        "Python": 50498
+      },
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "animation",
+        "brajesh31",
+        "brajesh31-dev",
+        "design-system",
+        "javascript",
+        "timer",
+        "ui-components",
+        "web-components"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1498457918,
+      "name": "kitewright-ui",
+      "fullName": "brajesh31-dev/kitewright-ui",
+      "url": "https://github.com/brajesh31-dev/kitewright-ui",
+      "description": "Ten original illustrated Web Components with input-driven motion, accessible controls, and zero runtime dependencies.",
+      "homepage": "https://brajesh31-dev.github.io/kitewright-ui/",
+      "createdAt": "2026-12-15T22:57:11+00:00",
+      "updatedAt": "2026-12-15T23:01:55+00:00",
+      "pushedAt": "2026-12-15T23:04:30+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 11153,
+        "JavaScript": 110050
+      },
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "animation",
+        "brajesh31",
+        "brajesh31-dev",
+        "illustration",
+        "kitewright-ui",
+        "motion-design",
+        "ui-components",
+        "web-components"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1498481387,
+      "name": "foliodepth-ui",
+      "fullName": "brajesh31-dev/foliodepth-ui",
+      "url": "https://github.com/brajesh31-dev/foliodepth-ui",
+      "description": "Original, individually packaged Web Components for layered editorial interfaces. First release: Scroll Card Stack.",
+      "homepage": "https://brajesh31-dev.github.io/foliodepth-ui/",
+      "createdAt": "2026-12-15T23:28:36+00:00",
+      "updatedAt": "2026-12-15T23:39:36+00:00",
+      "pushedAt": "2026-12-16T02:31:46+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "CSS": 1772,
+        "HTML": 56785,
+        "JavaScript": 167820,
+        "Python": 10297
+      },
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "brajesh31",
+        "brajesh31-dev",
+        "foliodepth-ui",
+        "motion-design",
+        "scroll-animation",
+        "ui-components",
+        "web-components"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1498542730,
+      "name": "macrolens-ai",
+      "fullName": "brajesh31-dev/macrolens-ai",
+      "url": "https://github.com/brajesh31-dev/macrolens-ai",
+      "description": "MacroLens AI — English and Bangla nutrition tracker built with Streamlit",
+      "homepage": null,
+      "createdAt": "2026-12-16T00:50:57+00:00",
+      "updatedAt": "2026-12-16T00:51:17+00:00",
+      "pushedAt": "2026-12-16T00:53:12+00:00",
+      "language": "Python",
+      "languages": {
+        "Python": 335050
+      },
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1498544684,
+      "name": "convvit-vision",
+      "fullName": "brajesh31-dev/convvit-vision",
+      "url": "https://github.com/brajesh31-dev/convvit-vision",
+      "description": "ConvViT Vision compares EfficientNet-B0 and ViT-Small on HAM10000.",
+      "homepage": null,
+      "createdAt": "2026-12-16T00:53:22+00:00",
+      "updatedAt": "2026-12-16T00:53:44+00:00",
+      "pushedAt": "2026-12-16T00:53:44+00:00",
+      "language": "Jupyter Notebook",
+      "languages": {
+        "Jupyter Notebook": 1150779
+      },
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1498548555,
+      "name": "eigenspace-pca",
+      "fullName": "brajesh31-dev/eigenspace-pca",
+      "url": "https://github.com/brajesh31-dev/eigenspace-pca",
+      "description": "Jupyter notebook exploring feature selection and principal component analysis",
+      "homepage": null,
+      "createdAt": "2026-12-16T00:58:22+00:00",
+      "updatedAt": "2026-12-16T00:59:02+00:00",
+      "pushedAt": "2026-12-16T00:59:09+00:00",
+      "language": "Jupyter Notebook",
+      "languages": {
+        "Jupyter Notebook": 11557552
+      },
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1498549116,
+      "name": "skillforge-ai",
+      "fullName": "brajesh31-dev/skillforge-ai",
+      "url": "https://github.com/brajesh31-dev/skillforge-ai",
+      "description": "SkillForge AI by Brajesh Kumar | CV skill gap analysis and personalized learning guidance with Streamlit, Chroma and Groq",
+      "homepage": null,
+      "createdAt": "2026-12-16T00:59:02+00:00",
+      "updatedAt": "2026-12-16T00:59:27+00:00",
+      "pushedAt": "2026-12-16T01:00:57+00:00",
+      "language": "Python",
+      "languages": {
+        "Python": 24303
+      },
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1498556458,
+      "name": "arenapass-3d",
+      "fullName": "brajesh31-dev/arenapass-3d",
+      "url": "https://github.com/brajesh31-dev/arenapass-3d",
+      "description": "ArenaPass 3D – Interactive stadium seating, match simulation and demo ticket checkout",
+      "homepage": "https://brajesh31-dev.github.io/arenapass-3d/",
+      "createdAt": "2026-12-16T01:09:07+00:00",
+      "updatedAt": "2026-12-16T01:10:01+00:00",
+      "pushedAt": "2026-12-16T01:18:00+00:00",
+      "language": "TypeScript",
+      "languages": {
+        "CSS": 4032,
+        "JavaScript": 1902,
+        "TypeScript": 876917
+      },
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1498643979,
+      "name": "indexwell-ui",
+      "fullName": "brajesh31-dev/indexwell-ui",
+      "url": "https://github.com/brajesh31-dev/indexwell-ui",
+      "description": "Browser-native archive controls for finding and reviewing working files.",
+      "homepage": "https://brajesh31-dev.github.io/indexwell-ui/",
+      "createdAt": "2026-12-16T03:00:23+00:00",
+      "updatedAt": "2026-12-16T04:24:16+00:00",
+      "pushedAt": "2026-12-16T04:29:15+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 48684,
+        "JavaScript": 218839
+      },
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "brajesh31",
+        "brajesh31-dev",
+        "document-navigation",
+        "indexwell",
+        "ui-components",
+        "web-components"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1498743311,
+      "name": "peelward-ui",
+      "fullName": "brajesh31-dev/peelward-ui",
+      "url": "https://github.com/brajesh31-dev/peelward-ui",
+      "description": "Print-room Web Components for tactile proofing and deliberate handoffs.",
+      "homepage": "https://brajesh31-dev.github.io/peelward-ui/",
+      "createdAt": "2026-12-16T05:00:46+00:00",
+      "updatedAt": "2026-12-16T06:16:31+00:00",
+      "pushedAt": "2026-12-16T06:19:46+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "CSS": 8467,
+        "HTML": 47607,
+        "JavaScript": 157466
+      },
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "brajesh31",
+        "brajesh31-dev",
+        "drag-and-drop",
+        "peelward",
+        "ui-components",
+        "web-components"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1498822143,
+      "name": "specimen-meridian-ui",
+      "fullName": "brajesh31-dev/specimen-meridian-ui",
+      "url": "https://github.com/brajesh31-dev/specimen-meridian-ui",
+      "description": "Curved, keyboard-accessible ceramic specimen galleries and independent browser-native components.",
+      "homepage": "https://brajesh31-dev.github.io/specimen-meridian-ui/",
+      "createdAt": "2026-12-16T06:30:09+00:00",
+      "updatedAt": "2026-12-16T07:44:23+00:00",
+      "pushedAt": "2026-12-16T07:48:59+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "CSS": 9617,
+        "HTML": 48842,
+        "JavaScript": 164828
+      },
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "brajesh31",
+        "brajesh31-dev",
+        "image-gallery",
+        "motion-design",
+        "specimen-meridian",
+        "web-components"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1498911721,
+      "name": "lantern-ledger-ui",
+      "fullName": "brajesh31-dev/lantern-ledger-ui",
+      "url": "https://github.com/brajesh31-dev/lantern-ledger-ui",
+      "description": "An illustrated paper-lantern gallery and accessible Web Components for browsing, inspecting, and comparing small collections.",
+      "homepage": "https://brajesh31-dev.github.io/lantern-ledger-ui/",
+      "createdAt": "2026-12-16T08:00:32+00:00",
+      "updatedAt": "2026-12-16T08:10:11+00:00",
+      "pushedAt": "2026-12-16T08:33:04+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "CSS": 6703,
+        "HTML": 9253,
+        "JavaScript": 27595
+      },
+      "languageCheckedAt": "2026-12-16T08:36:32+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "brajesh31",
+        "brajesh31-dev",
+        "image-gallery",
+        "lantern-ledger",
+        "motion-design",
+        "web-components"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
     }
   ],
-  "generatedAt": "2026-12-15T13:59:01+00:00",
-  "lastSuccessfulRefresh": "2026-12-15T13:59:01+00:00",
+  "generatedAt": "2026-12-16T08:36:32+00:00",
+  "lastSuccessfulRefresh": "2026-12-16T08:36:32+00:00",
   "cached": false,
-  "eligibleRepositoryCount": 102,
+  "eligibleRepositoryCount": 114,
   "eligibleRepositoryStars": 0,
-  "artworkSha256": "3f6eddf6f9490cfba4c83e2c462761c1d4437a5e9b3c92440b7dbd6caabf3a78"
+  "artworkSha256": "28e13e922625a0564f86d87875caa89f9f5fd6d619ffc133e7c7e0e07cdaefc3"
 }
