@@ -2,17 +2,17 @@
   "version": 1,
   "username": "brajesh31-dev",
   "source": "project-universe.json",
-  "generatedAt": "2026-12-15T13:59:01+00:00",
+  "generatedAt": "2026-12-16T08:36:32+00:00",
   "cached": false,
-  "repositoryCount": 102,
-  "totalBytes": 34668989,
+  "repositoryCount": 114,
+  "totalBytes": 50761890,
   "languages": {
-    "JavaScript": 22260224,
-    "Python": 4895513,
-    "HTML": 4124465,
-    "TypeScript": 2886591,
-    "CSS": 340348,
-    "Jupyter Notebook": 51264,
+    "JavaScript": 23296074,
+    "Jupyter Notebook": 12759595,
+    "Python": 5315661,
+    "HTML": 5145529,
+    "TypeScript": 3763508,
+    "CSS": 370939,
     "PowerShell": 30219,
     "Shell": 29925,
     "Dockerfile": 12920,
@@ -24,13 +24,13 @@
     "Batchfile": 951
   },
   "primaryLanguages": {
-    "JavaScript": 75,
-    "Python": 15,
-    "TypeScript": 5,
-    "HTML": 3,
-    "Unclassified": 2,
-    "Jupyter Notebook": 1,
-    "PowerShell": 1
+    "JavaScript": 82,
+    "Python": 17,
+    "TypeScript": 6,
+    "HTML": 4,
+    "Jupyter Notebook": 3,
+    "PowerShell": 1,
+    "Unclassified": 1
   },
   "cohortUnit": "month",
   "cohorts": [
@@ -48,16 +48,16 @@
     },
     {
       "period": "2026-12",
-      "repositories": 101,
+      "repositories": 113,
       "languages": {
-        "HTML": 98,
-        "JavaScript": 96,
-        "CSS": 33,
-        "Python": 27,
-        "TypeScript": 9,
+        "HTML": 106,
+        "JavaScript": 105,
+        "CSS": 38,
+        "Python": 31,
+        "TypeScript": 10,
         "Shell": 8,
         "Dockerfile": 6,
-        "Jupyter Notebook": 4,
+        "Jupyter Notebook": 6,
         "PowerShell": 4,
         "SCSS": 2,
         "Batchfile": 1,
@@ -80,7 +80,7 @@
         "Vue",
         "Svelte"
       ],
-      "repositories": 99
+      "repositories": 108
     },
     {
       "group": "JS / TS",
@@ -88,14 +88,14 @@
         "JavaScript",
         "TypeScript"
       ],
-      "repositories": 97
+      "repositories": 106
     },
     {
       "group": "Python",
       "languages": [
         "Python"
       ],
-      "repositories": 28
+      "repositories": 32
     },
     {
       "group": "Automation",
@@ -135,23 +135,170 @@
         "Jupyter Notebook",
         "MATLAB"
       ],
-      "repositories": 6
+      "repositories": 8
     }
   ],
   "matrixLimit": 10,
   "latestRepositoryIds": [
-    1497340691,
-    1497339530,
-    1497334561,
-    1497198238,
-    1497148601,
-    1497144254,
-    1497143727,
-    1497143485,
-    1497142387,
-    1497140252
+    1498911721,
+    1498822143,
+    1498743311,
+    1498643979,
+    1498556458,
+    1498549116,
+    1498548555,
+    1498544684,
+    1498542730,
+    1498481387
   ],
   "repositories": [
+    {
+      "id": 1498911721,
+      "name": "lantern-ledger-ui",
+      "url": "https://github.com/brajesh31-dev/lantern-ledger-ui",
+      "lang": "JavaScript",
+      "created": "2026-12-16T08:00:32+00:00",
+      "pushed": "2026-12-16T08:33:04+00:00",
+      "bytes": {
+        "CSS": 6703,
+        "HTML": 9253,
+        "JavaScript": 27595
+      }
+    },
+    {
+      "id": 1498822143,
+      "name": "specimen-meridian-ui",
+      "url": "https://github.com/brajesh31-dev/specimen-meridian-ui",
+      "lang": "JavaScript",
+      "created": "2026-12-16T06:30:09+00:00",
+      "pushed": "2026-12-16T07:48:59+00:00",
+      "bytes": {
+        "CSS": 9617,
+        "HTML": 48842,
+        "JavaScript": 164828
+      }
+    },
+    {
+      "id": 1498743311,
+      "name": "peelward-ui",
+      "url": "https://github.com/brajesh31-dev/peelward-ui",
+      "lang": "JavaScript",
+      "created": "2026-12-16T05:00:46+00:00",
+      "pushed": "2026-12-16T06:19:46+00:00",
+      "bytes": {
+        "CSS": 8467,
+        "HTML": 47607,
+        "JavaScript": 157466
+      }
+    },
+    {
+      "id": 1498643979,
+      "name": "indexwell-ui",
+      "url": "https://github.com/brajesh31-dev/indexwell-ui",
+      "lang": "JavaScript",
+      "created": "2026-12-16T03:00:23+00:00",
+      "pushed": "2026-12-16T04:29:15+00:00",
+      "bytes": {
+        "HTML": 48684,
+        "JavaScript": 218839
+      }
+    },
+    {
+      "id": 1498556458,
+      "name": "arenapass-3d",
+      "url": "https://github.com/brajesh31-dev/arenapass-3d",
+      "lang": "TypeScript",
+      "created": "2026-12-16T01:09:07+00:00",
+      "pushed": "2026-12-16T01:18:00+00:00",
+      "bytes": {
+        "CSS": 4032,
+        "JavaScript": 1902,
+        "TypeScript": 876917
+      }
+    },
+    {
+      "id": 1498549116,
+      "name": "skillforge-ai",
+      "url": "https://github.com/brajesh31-dev/skillforge-ai",
+      "lang": "Python",
+      "created": "2026-12-16T00:59:02+00:00",
+      "pushed": "2026-12-16T01:00:57+00:00",
+      "bytes": {
+        "Python": 24303
+      }
+    },
+    {
+      "id": 1498548555,
+      "name": "eigenspace-pca",
+      "url": "https://github.com/brajesh31-dev/eigenspace-pca",
+      "lang": "Jupyter Notebook",
+      "created": "2026-12-16T00:58:22+00:00",
+      "pushed": "2026-12-16T00:59:09+00:00",
+      "bytes": {
+        "Jupyter Notebook": 11557552
+      }
+    },
+    {
+      "id": 1498544684,
+      "name": "convvit-vision",
+      "url": "https://github.com/brajesh31-dev/convvit-vision",
+      "lang": "Jupyter Notebook",
+      "created": "2026-12-16T00:53:22+00:00",
+      "pushed": "2026-12-16T00:53:44+00:00",
+      "bytes": {
+        "Jupyter Notebook": 1150779
+      }
+    },
+    {
+      "id": 1498542730,
+      "name": "macrolens-ai",
+      "url": "https://github.com/brajesh31-dev/macrolens-ai",
+      "lang": "Python",
+      "created": "2026-12-16T00:50:57+00:00",
+      "pushed": "2026-12-16T00:53:12+00:00",
+      "bytes": {
+        "Python": 335050
+      }
+    },
+    {
+      "id": 1498481387,
+      "name": "foliodepth-ui",
+      "url": "https://github.com/brajesh31-dev/foliodepth-ui",
+      "lang": "JavaScript",
+      "created": "2026-12-15T23:28:36+00:00",
+      "pushed": "2026-12-16T02:31:46+00:00",
+      "bytes": {
+        "CSS": 1772,
+        "HTML": 56785,
+        "JavaScript": 167820,
+        "Python": 10297
+      }
+    },
+    {
+      "id": 1498457918,
+      "name": "kitewright-ui",
+      "url": "https://github.com/brajesh31-dev/kitewright-ui",
+      "lang": "JavaScript",
+      "created": "2026-12-15T22:57:11+00:00",
+      "pushed": "2026-12-15T23:04:30+00:00",
+      "bytes": {
+        "HTML": 11153,
+        "JavaScript": 110050
+      }
+    },
+    {
+      "id": 1498361769,
+      "name": "celadon-detent-ui",
+      "url": "https://github.com/brajesh31-dev/celadon-detent-ui",
+      "lang": "HTML",
+      "created": "2026-12-15T21:05:22+00:00",
+      "pushed": "2026-12-15T22:30:23+00:00",
+      "bytes": {
+        "HTML": 787984,
+        "JavaScript": 92477,
+        "Python": 50498
+      }
+    },
     {
       "id": 1497340691,
       "name": "shotreel-3d",
@@ -207,7 +354,7 @@
       "url": "https://github.com/brajesh31-dev/timbergrid-studio",
       "lang": "TypeScript",
       "created": "2026-12-15T02:11:20+00:00",
-      "pushed": "2026-12-15T02:52:29+00:00",
+      "pushed": "2026-12-15T18:15:05+00:00",
       "bytes": {
         "CSS": 7377,
         "HTML": 104370,
@@ -233,10 +380,10 @@
       "url": "https://github.com/brajesh31-dev/kite-atlas-ui",
       "lang": "JavaScript",
       "created": "2026-12-15T02:05:22+00:00",
-      "pushed": "2026-12-15T02:24:19+00:00",
+      "pushed": "2026-12-15T17:15:24+00:00",
       "bytes": {
         "HTML": 5357,
-        "JavaScript": 16517
+        "JavaScript": 19679
       }
     },
     {
@@ -245,10 +392,10 @@
       "url": "https://github.com/brajesh31-dev/lacquer-score-ui",
       "lang": "JavaScript",
       "created": "2026-12-15T02:05:06+00:00",
-      "pushed": "2026-12-15T02:15:11+00:00",
+      "pushed": "2026-12-15T18:20:48+00:00",
       "bytes": {
         "HTML": 5512,
-        "JavaScript": 80076
+        "JavaScript": 81354
       }
     },
     {
@@ -282,11 +429,11 @@
       "url": "https://github.com/brajesh31-dev/iris-cabinet-ui",
       "lang": "JavaScript",
       "created": "2026-12-15T01:57:44+00:00",
-      "pushed": "2026-12-15T02:07:26+00:00",
+      "pushed": "2026-12-15T16:56:24+00:00",
       "bytes": {
         "CSS": 1076,
         "HTML": 5618,
-        "JavaScript": 15017
+        "JavaScript": 18260
       }
     },
     {
@@ -307,10 +454,10 @@
       "url": "https://github.com/brajesh31-dev/kelp-ledger-ui",
       "lang": "JavaScript",
       "created": "2026-12-15T01:32:47+00:00",
-      "pushed": "2026-12-15T02:02:05+00:00",
+      "pushed": "2026-12-15T17:08:41+00:00",
       "bytes": {
         "HTML": 10381,
-        "JavaScript": 46927
+        "JavaScript": 50288
       }
     },
     {
@@ -319,10 +466,10 @@
       "url": "https://github.com/brajesh31-dev/lantern-market-ui",
       "lang": "JavaScript",
       "created": "2026-12-15T01:30:13+00:00",
-      "pushed": "2026-12-15T02:00:54+00:00",
+      "pushed": "2026-12-15T18:41:13+00:00",
       "bytes": {
         "HTML": 5505,
-        "JavaScript": 18517
+        "JavaScript": 19994
       }
     },
     {
@@ -331,11 +478,11 @@
       "url": "https://github.com/brajesh31-dev/caliper-study-ui",
       "lang": "JavaScript",
       "created": "2026-12-15T01:29:11+00:00",
-      "pushed": "2026-12-15T02:00:17+00:00",
+      "pushed": "2026-12-15T14:53:17+00:00",
       "bytes": {
         "CSS": 1476,
         "HTML": 5968,
-        "JavaScript": 73852
+        "JavaScript": 76529
       }
     },
     {
@@ -357,10 +504,10 @@
       "url": "https://github.com/brajesh31-dev/porcelain-parcel-ui",
       "lang": "JavaScript",
       "created": "2026-12-15T01:23:02+00:00",
-      "pushed": "2026-12-15T01:29:36+00:00",
+      "pushed": "2026-12-15T20:24:08+00:00",
       "bytes": {
         "HTML": 3932,
-        "JavaScript": 14430
+        "JavaScript": 14508
       }
     },
     {
@@ -369,10 +516,10 @@
       "url": "https://github.com/brajesh31-dev/glasshouse-index-ui",
       "lang": "JavaScript",
       "created": "2026-12-15T01:16:44+00:00",
-      "pushed": "2026-12-15T01:21:24+00:00",
+      "pushed": "2026-12-15T16:09:55+00:00",
       "bytes": {
         "HTML": 2074,
-        "JavaScript": 10065
+        "JavaScript": 12922
       }
     },
     {
@@ -393,10 +540,10 @@
       "url": "https://github.com/brajesh31-dev/juniper-abacus-ui",
       "lang": "JavaScript",
       "created": "2026-12-15T01:10:27+00:00",
-      "pushed": "2026-12-15T01:17:55+00:00",
+      "pushed": "2026-12-15T17:02:37+00:00",
       "bytes": {
         "HTML": 1944,
-        "JavaScript": 10037
+        "JavaScript": 13124
       }
     },
     {
@@ -405,11 +552,11 @@
       "url": "https://github.com/brajesh31-dev/rainprint-press-ui",
       "lang": "JavaScript",
       "created": "2026-12-15T00:33:29+00:00",
-      "pushed": "2026-12-15T01:08:15+00:00",
+      "pushed": "2026-12-15T20:42:01+00:00",
       "bytes": {
         "CSS": 990,
         "HTML": 2303,
-        "JavaScript": 16064
+        "JavaScript": 16119
       }
     },
     {
@@ -418,11 +565,11 @@
       "url": "https://github.com/brajesh31-dev/feldspar-lab-ui",
       "lang": "JavaScript",
       "created": "2026-12-15T00:31:11+00:00",
-      "pushed": "2026-12-15T01:07:00+00:00",
+      "pushed": "2026-12-15T15:40:34+00:00",
       "bytes": {
         "CSS": 1530,
         "HTML": 4519,
-        "JavaScript": 50348
+        "JavaScript": 53227
       }
     },
     {
@@ -431,10 +578,10 @@
       "url": "https://github.com/brajesh31-dev/amber-causeway-ui",
       "lang": "JavaScript",
       "created": "2026-12-15T00:29:17+00:00",
-      "pushed": "2026-12-15T13:47:00+00:00",
+      "pushed": "2026-12-15T14:08:30+00:00",
       "bytes": {
-        "HTML": 1957,
-        "JavaScript": 10007
+        "HTML": 2772,
+        "JavaScript": 13654
       }
     },
     {
@@ -443,10 +590,10 @@
       "url": "https://github.com/brajesh31-dev/basalt-dispatch-ui",
       "lang": "JavaScript",
       "created": "2026-12-15T00:26:37+00:00",
-      "pushed": "2026-12-15T00:33:06+00:00",
+      "pushed": "2026-12-15T14:40:18+00:00",
       "bytes": {
-        "HTML": 2290,
-        "JavaScript": 20760
+        "HTML": 2842,
+        "JavaScript": 24861
       }
     },
     {
@@ -455,10 +602,10 @@
       "url": "https://github.com/brajesh31-dev/lapis-orrery-ui",
       "lang": "JavaScript",
       "created": "2026-12-15T00:19:57+00:00",
-      "pushed": "2026-12-15T00:26:57+00:00",
+      "pushed": "2026-12-15T18:46:21+00:00",
       "bytes": {
         "HTML": 3870,
-        "JavaScript": 25528
+        "JavaScript": 27038
       }
     },
     {
@@ -479,7 +626,7 @@
       "url": "https://github.com/brajesh31-dev/linseed-foundry-ui",
       "lang": "JavaScript",
       "created": "2026-12-15T00:06:27+00:00",
-      "pushed": "2026-12-15T00:12:53+00:00",
+      "pushed": "2026-12-15T19:30:54+00:00",
       "bytes": {
         "CSS": 1528,
         "HTML": 4543,
@@ -504,10 +651,10 @@
       "url": "https://github.com/brajesh31-dev/opal-archive-ui",
       "lang": "JavaScript",
       "created": "2026-12-14T23:56:39+00:00",
-      "pushed": "2026-12-15T00:02:33+00:00",
+      "pushed": "2026-12-15T20:08:01+00:00",
       "bytes": {
         "HTML": 2227,
-        "JavaScript": 9761
+        "JavaScript": 9816
       }
     },
     {
@@ -516,10 +663,10 @@
       "url": "https://github.com/brajesh31-dev/monsoon-terminal-ui",
       "lang": "JavaScript",
       "created": "2026-12-14T23:46:13+00:00",
-      "pushed": "2026-12-14T23:54:42+00:00",
+      "pushed": "2026-12-15T19:49:14+00:00",
       "bytes": {
         "HTML": 3867,
-        "JavaScript": 29688
+        "JavaScript": 29738
       }
     },
     {
@@ -528,11 +675,11 @@
       "url": "https://github.com/brajesh31-dev/garnet-console-ui",
       "lang": "JavaScript",
       "created": "2026-12-14T23:40:22+00:00",
-      "pushed": "2026-12-14T23:45:15+00:00",
+      "pushed": "2026-12-15T16:03:29+00:00",
       "bytes": {
         "CSS": 1558,
         "HTML": 4606,
-        "JavaScript": 48067
+        "JavaScript": 51155
       }
     },
     {
@@ -553,7 +700,7 @@
       "url": "https://github.com/brajesh31-dev/mezzotint-rail-ui",
       "lang": "JavaScript",
       "created": "2026-12-14T23:27:40+00:00",
-      "pushed": "2026-12-14T23:37:37+00:00",
+      "pushed": "2026-12-15T19:18:03+00:00",
       "bytes": {
         "CSS": 1557,
         "HTML": 4487,
@@ -578,10 +725,10 @@
       "url": "https://github.com/brajesh31-dev/halation-bench-ui",
       "lang": "JavaScript",
       "created": "2026-12-14T23:12:59+00:00",
-      "pushed": "2026-12-14T23:21:06+00:00",
+      "pushed": "2026-12-15T16:19:52+00:00",
       "bytes": {
         "HTML": 2356,
-        "JavaScript": 13386
+        "JavaScript": 17347
       }
     },
     {
@@ -615,10 +762,10 @@
       "url": "https://github.com/brajesh31-dev/kiteglass-ui",
       "lang": "JavaScript",
       "created": "2026-12-14T22:51:40+00:00",
-      "pushed": "2026-12-14T22:56:33+00:00",
+      "pushed": "2026-12-15T17:49:05+00:00",
       "bytes": {
         "HTML": 3671,
-        "JavaScript": 26925
+        "JavaScript": 30209
       }
     },
     {
@@ -627,11 +774,11 @@
       "url": "https://github.com/brajesh31-dev/cinnabar-inlay-ui",
       "lang": "JavaScript",
       "created": "2026-12-14T22:40:44+00:00",
-      "pushed": "2026-12-14T22:45:17+00:00",
+      "pushed": "2026-12-15T15:23:09+00:00",
       "bytes": {
         "CSS": 1846,
         "HTML": 5162,
-        "JavaScript": 41528
+        "JavaScript": 44744
       }
     },
     {
@@ -640,10 +787,10 @@
       "url": "https://github.com/brajesh31-dev/mica-rain-ui",
       "lang": "JavaScript",
       "created": "2026-12-14T22:32:17+00:00",
-      "pushed": "2026-12-14T22:37:45+00:00",
+      "pushed": "2026-12-15T19:29:51+00:00",
       "bytes": {
         "HTML": 5108,
-        "JavaScript": 26203
+        "JavaScript": 26236
       }
     },
     {
@@ -652,10 +799,10 @@
       "url": "https://github.com/brajesh31-dev/marrowtide-ui",
       "lang": "JavaScript",
       "created": "2026-12-14T22:22:54+00:00",
-      "pushed": "2026-12-14T22:29:14+00:00",
+      "pushed": "2026-12-15T19:30:56+00:00",
       "bytes": {
         "HTML": 4277,
-        "JavaScript": 49702
+        "JavaScript": 49715
       }
     },
     {
@@ -664,10 +811,10 @@
       "url": "https://github.com/brajesh31-dev/moonkiln-ui",
       "lang": "JavaScript",
       "created": "2026-12-14T21:56:43+00:00",
-      "pushed": "2026-12-14T22:02:36+00:00",
+      "pushed": "2026-12-15T19:53:51+00:00",
       "bytes": {
         "HTML": 7497,
-        "JavaScript": 21573
+        "JavaScript": 21644
       }
     },
     {
@@ -676,11 +823,11 @@
       "url": "https://github.com/brajesh31-dev/cinderfolio-ui",
       "lang": "JavaScript",
       "created": "2026-12-14T20:57:20+00:00",
-      "pushed": "2026-12-14T21:54:21+00:00",
+      "pushed": "2026-12-15T15:12:38+00:00",
       "bytes": {
         "CSS": 1414,
         "HTML": 3913,
-        "JavaScript": 50494
+        "JavaScript": 53977
       }
     },
     {
@@ -689,7 +836,7 @@
       "url": "https://github.com/brajesh31-dev/mineral-relay-ui",
       "lang": "JavaScript",
       "created": "2026-12-14T17:22:31+00:00",
-      "pushed": "2026-12-14T17:29:10+00:00",
+      "pushed": "2026-12-15T19:41:33+00:00",
       "bytes": {
         "HTML": 5890,
         "JavaScript": 14934
@@ -701,7 +848,7 @@
       "url": "https://github.com/brajesh31-dev/moss-circuit-ui",
       "lang": "JavaScript",
       "created": "2026-12-14T15:37:57+00:00",
-      "pushed": "2026-12-14T15:52:33+00:00",
+      "pushed": "2026-12-15T20:03:33+00:00",
       "bytes": {
         "HTML": 13866,
         "JavaScript": 14979
@@ -713,10 +860,10 @@
       "url": "https://github.com/brajesh31-dev/enamel-orbit-ui",
       "lang": "JavaScript",
       "created": "2026-12-14T14:19:26+00:00",
-      "pushed": "2026-12-14T15:23:02+00:00",
+      "pushed": "2026-12-15T15:31:35+00:00",
       "bytes": {
         "HTML": 9610,
-        "JavaScript": 87828
+        "JavaScript": 90838
       }
     },
     {
@@ -737,10 +884,10 @@
       "url": "https://github.com/brajesh31-dev/frost-signal-ui",
       "lang": "JavaScript",
       "created": "2026-12-14T14:08:10+00:00",
-      "pushed": "2026-12-14T14:19:39+00:00",
+      "pushed": "2026-12-15T15:55:47+00:00",
       "bytes": {
         "HTML": 5734,
-        "JavaScript": 14812
+        "JavaScript": 17958
       }
     },
     {
@@ -749,10 +896,10 @@
       "url": "https://github.com/brajesh31-dev/bamboo-weave-ui",
       "lang": "JavaScript",
       "created": "2026-12-14T14:07:59+00:00",
-      "pushed": "2026-12-14T14:19:27+00:00",
+      "pushed": "2026-12-15T14:30:11+00:00",
       "bytes": {
-        "HTML": 9584,
-        "JavaScript": 87168
+        "HTML": 10237,
+        "JavaScript": 91077
       }
     },
     {
@@ -761,10 +908,10 @@
       "url": "https://github.com/brajesh31-dev/lantern-current-ui",
       "lang": "JavaScript",
       "created": "2026-12-14T13:52:59+00:00",
-      "pushed": "2026-12-14T14:01:43+00:00",
+      "pushed": "2026-12-15T18:26:16+00:00",
       "bytes": {
         "HTML": 5841,
-        "JavaScript": 13406
+        "JavaScript": 15556
       }
     },
     {
@@ -773,10 +920,10 @@
       "url": "https://github.com/brajesh31-dev/ink-meridian-ui",
       "lang": "JavaScript",
       "created": "2026-12-14T13:52:49+00:00",
-      "pushed": "2026-12-14T15:38:15+00:00",
+      "pushed": "2026-12-15T16:28:22+00:00",
       "bytes": {
         "HTML": 13866,
-        "JavaScript": 14692
+        "JavaScript": 17698
       }
     },
     {
@@ -785,10 +932,10 @@
       "url": "https://github.com/brajesh31-dev/porcelain-traverse-ui",
       "lang": "JavaScript",
       "created": "2026-12-14T13:49:45+00:00",
-      "pushed": "2026-12-14T14:02:35+00:00",
+      "pushed": "2026-12-15T20:29:30+00:00",
       "bytes": {
         "HTML": 9724,
-        "JavaScript": 86232
+        "JavaScript": 86520
       }
     },
     {
@@ -797,10 +944,10 @@
       "url": "https://github.com/brajesh31-dev/chromaforge-transit-ui",
       "lang": "JavaScript",
       "created": "2026-12-14T13:36:26+00:00",
-      "pushed": "2026-12-14T13:43:48+00:00",
+      "pushed": "2026-12-15T15:03:50+00:00",
       "bytes": {
         "HTML": 13822,
-        "JavaScript": 14917
+        "JavaScript": 17557
       }
     },
     {
@@ -833,7 +980,7 @@
       "url": "https://github.com/brajesh31-dev/lumen-weir-ui",
       "lang": "JavaScript",
       "created": "2026-12-14T12:29:01+00:00",
-      "pushed": "2026-12-14T13:15:57+00:00",
+      "pushed": "2026-12-15T19:34:14+00:00",
       "bytes": {
         "HTML": 5723,
         "JavaScript": 42833
@@ -845,10 +992,10 @@
       "url": "https://github.com/brajesh31-dev/foldwater-ui",
       "lang": "JavaScript",
       "created": "2026-12-14T12:28:53+00:00",
-      "pushed": "2026-12-14T13:26:19+00:00",
+      "pushed": "2026-12-15T15:48:20+00:00",
       "bytes": {
         "HTML": 9289,
-        "JavaScript": 30234
+        "JavaScript": 33172
       }
     },
     {
@@ -876,10 +1023,13 @@
       "id": 1495854143,
       "name": "ion-canticle-ui",
       "url": "https://github.com/brajesh31-dev/ion-canticle-ui",
-      "lang": "Unclassified",
+      "lang": "JavaScript",
       "created": "2026-12-14T05:21:50+00:00",
-      "pushed": "2026-12-14T05:21:52+00:00",
-      "bytes": {}
+      "pushed": "2026-12-15T16:35:37+00:00",
+      "bytes": {
+        "HTML": 8736,
+        "JavaScript": 23227
+      }
     },
     {
       "id": 1495851315,
@@ -1133,7 +1283,7 @@
       "url": "https://github.com/brajesh31-dev/Pneumonia-Classification-Using-VGG16-Transfer-Learning",
       "lang": "Python",
       "created": "2026-12-11T17:13:20+00:00",
-      "pushed": "2026-12-15T13:26:28+00:00",
+      "pushed": "2026-12-15T17:28:26+00:00",
       "bytes": {
         "HTML": 5641,
         "JavaScript": 3161,
@@ -1332,11 +1482,11 @@
       "url": "https://github.com/brajesh31-dev/Portfolio-Evolution",
       "lang": "JavaScript",
       "created": "2026-12-05T11:02:48+00:00",
-      "pushed": "2026-12-15T12:09:00+00:00",
+      "pushed": "2026-12-15T23:41:30+00:00",
       "bytes": {
         "CSS": 4018,
         "HTML": 5760,
-        "JavaScript": 63916
+        "JavaScript": 63809
       }
     },
     {
@@ -1401,7 +1551,7 @@
       "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
       "lang": "HTML",
       "created": "2026-12-04T19:06:59+00:00",
-      "pushed": "2026-12-15T12:09:02+00:00",
+      "pushed": "2026-12-16T07:26:12+00:00",
       "bytes": {
         "CSS": 2751,
         "HTML": 21269,
@@ -1458,7 +1608,7 @@
       "url": "https://github.com/brajesh31-dev/brajesh31-dev",
       "lang": "TypeScript",
       "created": "2026-11-25T02:17:28+00:00",
-      "pushed": "2026-12-15T08:37:27+00:00",
+      "pushed": "2026-12-16T08:09:43+00:00",
       "bytes": {
         "CSS": 78715,
         "HTML": 3449,
