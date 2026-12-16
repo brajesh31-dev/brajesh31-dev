@@ -2,10 +2,402 @@
   "releases": {
     "source": "GitHub public releases",
     "status": "current",
-    "lastAttemptedAt": "2026-12-15T13:58:18+00:00",
-    "lastSuccessfulAt": "2026-12-15T13:58:18+00:00",
+    "lastAttemptedAt": "2026-12-16T08:35:51+00:00",
+    "lastSuccessfulAt": "2026-12-16T08:35:51+00:00",
     "errorCategory": null,
     "data": [
+      {
+        "repository": "lantern-ledger-ui",
+        "tag": "light-table-compare-v1.0.0",
+        "name": "Light Table Compare v1.0.0",
+        "url": "https://github.com/brajesh31-dev/lantern-ledger-ui/releases/tag/light-table-compare-v1.0.0",
+        "publishedAt": "2026-12-16T08:33:04Z",
+        "prerelease": false
+      },
+      {
+        "repository": "lantern-ledger-ui",
+        "tag": "lantern-contact-sheet-v1.0.0",
+        "name": "Lantern Contact Sheet v1.0.0",
+        "url": "https://github.com/brajesh31-dev/lantern-ledger-ui/releases/tag/lantern-contact-sheet-v1.0.0",
+        "publishedAt": "2026-12-16T08:09:51Z",
+        "prerelease": false
+      },
+      {
+        "repository": "specimen-meridian-ui",
+        "tag": "template-v1.0.0",
+        "name": "Specimen Meridian UI Starter Template v1.0.0",
+        "url": "https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/template-v1.0.0",
+        "publishedAt": "2026-12-16T07:48:59Z",
+        "prerelease": false
+      },
+      {
+        "repository": "specimen-meridian-ui",
+        "tag": "collection-bookmark-tray-v1.0.0",
+        "name": "Collection Bookmark Tray v1.0.0",
+        "url": "https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/collection-bookmark-tray-v1.0.0",
+        "publishedAt": "2026-12-16T07:43:15Z",
+        "prerelease": false
+      },
+      {
+        "repository": "specimen-meridian-ui",
+        "tag": "shelf-pagination-v1.0.0",
+        "name": "Shelf Pagination v1.0.0",
+        "url": "https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/shelf-pagination-v1.0.0",
+        "publishedAt": "2026-12-16T07:36:16Z",
+        "prerelease": false
+      },
+      {
+        "repository": "specimen-meridian-ui",
+        "tag": "archive-drawer-list-v1.0.0",
+        "name": "Archive Drawer List v1.0.0",
+        "url": "https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/archive-drawer-list-v1.0.0",
+        "publishedAt": "2026-12-16T07:28:37Z",
+        "prerelease": false
+      },
+      {
+        "repository": "specimen-meridian-ui",
+        "tag": "specimen-compare-v1.0.0",
+        "name": "Specimen Compare v1.0.0",
+        "url": "https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/specimen-compare-v1.0.0",
+        "publishedAt": "2026-12-16T07:21:53Z",
+        "prerelease": false
+      },
+      {
+        "repository": "specimen-meridian-ui",
+        "tag": "loan-window-v1.0.0",
+        "name": "Loan Window v1.0.0",
+        "url": "https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/loan-window-v1.0.0",
+        "publishedAt": "2026-12-16T07:15:06Z",
+        "prerelease": false
+      },
+      {
+        "repository": "specimen-meridian-ui",
+        "tag": "object-detail-map-v1.0.0",
+        "name": "Object Detail Map v1.0.0",
+        "url": "https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/object-detail-map-v1.0.0",
+        "publishedAt": "2026-12-16T07:07:35Z",
+        "prerelease": false
+      },
+      {
+        "repository": "specimen-meridian-ui",
+        "tag": "accession-timeline-v1.0.0",
+        "name": "Accession Timeline v1.0.0",
+        "url": "https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/accession-timeline-v1.0.0",
+        "publishedAt": "2026-12-16T07:00:25Z",
+        "prerelease": false
+      },
+      {
+        "repository": "specimen-meridian-ui",
+        "tag": "display-fit-gauge-v1.0.0",
+        "name": "Display Fit Gauge v1.0.0",
+        "url": "https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/display-fit-gauge-v1.0.0",
+        "publishedAt": "2026-12-16T06:54:15Z",
+        "prerelease": false
+      },
+      {
+        "repository": "specimen-meridian-ui",
+        "tag": "exhibit-filter-v1.0.0",
+        "name": "Exhibit Filter v1.0.0",
+        "url": "https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/exhibit-filter-v1.0.0",
+        "publishedAt": "2026-12-16T06:47:50Z",
+        "prerelease": false
+      },
+      {
+        "repository": "specimen-meridian-ui",
+        "tag": "specimen-arc-v1.0.0",
+        "name": "Specimen Arc v1.0.0",
+        "url": "https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/specimen-arc-v1.0.0",
+        "publishedAt": "2026-12-16T06:39:28Z",
+        "prerelease": false
+      },
+      {
+        "repository": "peelward-ui",
+        "tag": "template-v1.0.0",
+        "name": "Peelward UI Starter Template v1.0.0",
+        "url": "https://github.com/brajesh31-dev/peelward-ui/releases/tag/template-v1.0.0",
+        "publishedAt": "2026-12-16T06:19:46Z",
+        "prerelease": false
+      },
+      {
+        "repository": "peelward-ui",
+        "tag": "job-ticket-v1.0.0",
+        "name": "Job Ticket v1.0.0",
+        "url": "https://github.com/brajesh31-dev/peelward-ui/releases/tag/job-ticket-v1.0.0",
+        "publishedAt": "2026-12-16T06:15:39Z",
+        "prerelease": false
+      },
+      {
+        "repository": "peelward-ui",
+        "tag": "proof-flip-v1.0.0",
+        "name": "Proof Flip v1.0.0",
+        "url": "https://github.com/brajesh31-dev/peelward-ui/releases/tag/proof-flip-v1.0.0",
+        "publishedAt": "2026-12-16T06:08:52Z",
+        "prerelease": false
+      },
+      {
+        "repository": "peelward-ui",
+        "tag": "ink-pass-order-v1.0.0",
+        "name": "Ink Pass Order v1.0.0",
+        "url": "https://github.com/brajesh31-dev/peelward-ui/releases/tag/ink-pass-order-v1.0.0",
+        "publishedAt": "2026-12-16T06:01:20Z",
+        "prerelease": false
+      },
+      {
+        "repository": "peelward-ui",
+        "tag": "signature-map-v1.0.0",
+        "name": "Signature Map v1.0.0",
+        "url": "https://github.com/brajesh31-dev/peelward-ui/releases/tag/signature-map-v1.0.0",
+        "publishedAt": "2026-12-16T05:55:15Z",
+        "prerelease": false
+      },
+      {
+        "repository": "peelward-ui",
+        "tag": "paper-stock-folio-v1.0.0",
+        "name": "Paper Stock Folio v1.0.0",
+        "url": "https://github.com/brajesh31-dev/peelward-ui/releases/tag/paper-stock-folio-v1.0.0",
+        "publishedAt": "2026-12-16T05:48:10Z",
+        "prerelease": false
+      },
+      {
+        "repository": "peelward-ui",
+        "tag": "proof-signoff-v1.0.0",
+        "name": "Proof Signoff v1.0.0",
+        "url": "https://github.com/brajesh31-dev/peelward-ui/releases/tag/proof-signoff-v1.0.0",
+        "publishedAt": "2026-12-16T05:41:44Z",
+        "prerelease": false
+      },
+      {
+        "repository": "peelward-ui",
+        "tag": "ink-limit-card-v1.0.0",
+        "name": "Ink Limit Card v1.0.0",
+        "url": "https://github.com/brajesh31-dev/peelward-ui/releases/tag/ink-limit-card-v1.0.0",
+        "publishedAt": "2026-12-16T05:33:59Z",
+        "prerelease": false
+      },
+      {
+        "repository": "peelward-ui",
+        "tag": "trim-gauge-v1.0.0",
+        "name": "Trim Gauge v1.0.0",
+        "url": "https://github.com/brajesh31-dev/peelward-ui/releases/tag/trim-gauge-v1.0.0",
+        "publishedAt": "2026-12-16T05:22:36Z",
+        "prerelease": false
+      },
+      {
+        "repository": "peelward-ui",
+        "tag": "registration-dial-v1.0.0",
+        "name": "Registration Dial v1.0.0",
+        "url": "https://github.com/brajesh31-dev/peelward-ui/releases/tag/registration-dial-v1.0.0",
+        "publishedAt": "2026-12-16T05:15:58Z",
+        "prerelease": false
+      },
+      {
+        "repository": "peelward-ui",
+        "tag": "lift-register-v1.0.0",
+        "name": "Lift Register v1.0.0",
+        "url": "https://github.com/brajesh31-dev/peelward-ui/releases/tag/lift-register-v1.0.0",
+        "publishedAt": "2026-12-16T05:08:17Z",
+        "prerelease": false
+      },
+      {
+        "repository": "indexwell-ui",
+        "tag": "template-v1.0.0",
+        "name": "Indexwell UI Starter Template v1.0.0",
+        "url": "https://github.com/brajesh31-dev/indexwell-ui/releases/tag/template-v1.0.0",
+        "publishedAt": "2026-12-16T04:28:26Z",
+        "prerelease": false
+      },
+      {
+        "repository": "indexwell-ui",
+        "tag": "finding-aid-search-v1.0.0",
+        "name": "Finding Aid Search v1.0.0",
+        "url": "https://github.com/brajesh31-dev/indexwell-ui/releases/tag/finding-aid-search-v1.0.0",
+        "publishedAt": "2026-12-16T04:23:06Z",
+        "prerelease": false
+      },
+      {
+        "repository": "indexwell-ui",
+        "tag": "edition-proof-v1.0.0",
+        "name": "Edition Proof v1.0.0",
+        "url": "https://github.com/brajesh31-dev/indexwell-ui/releases/tag/edition-proof-v1.0.0",
+        "publishedAt": "2026-12-16T04:17:07Z",
+        "prerelease": false
+      },
+      {
+        "repository": "indexwell-ui",
+        "tag": "shelf-date-span-v1.0.0",
+        "name": "Shelf Date Span v1.0.0",
+        "url": "https://github.com/brajesh31-dev/indexwell-ui/releases/tag/shelf-date-span-v1.0.0",
+        "publishedAt": "2026-12-16T04:10:21Z",
+        "prerelease": false
+      },
+      {
+        "repository": "indexwell-ui",
+        "tag": "citation-slip-v1.0.0",
+        "name": "Citation Slip v1.0.0",
+        "url": "https://github.com/brajesh31-dev/indexwell-ui/releases/tag/citation-slip-v1.0.0",
+        "publishedAt": "2026-12-16T04:02:19Z",
+        "prerelease": false
+      },
+      {
+        "repository": "indexwell-ui",
+        "tag": "archive-selection-basket-v1.0.0",
+        "name": "Archive Selection Basket v1.0.0",
+        "url": "https://github.com/brajesh31-dev/indexwell-ui/releases/tag/archive-selection-basket-v1.0.0",
+        "publishedAt": "2026-12-16T03:52:53Z",
+        "prerelease": false
+      },
+      {
+        "repository": "indexwell-ui",
+        "tag": "reference-ledger-v1.0.0",
+        "name": "Reference Ledger v1.0.0",
+        "url": "https://github.com/brajesh31-dev/indexwell-ui/releases/tag/reference-ledger-v1.0.0",
+        "publishedAt": "2026-12-16T03:44:57Z",
+        "prerelease": false
+      },
+      {
+        "repository": "indexwell-ui",
+        "tag": "label-press-v1.0.0",
+        "name": "Label Press v1.0.0",
+        "url": "https://github.com/brajesh31-dev/indexwell-ui/releases/tag/label-press-v1.0.0",
+        "publishedAt": "2026-12-16T03:35:37Z",
+        "prerelease": false
+      },
+      {
+        "repository": "indexwell-ui",
+        "tag": "revision-spine-v1.0.0",
+        "name": "Revision Spine v1.0.0",
+        "url": "https://github.com/brajesh31-dev/indexwell-ui/releases/tag/revision-spine-v1.0.0",
+        "publishedAt": "2026-12-16T03:26:10Z",
+        "prerelease": false
+      },
+      {
+        "repository": "indexwell-ui",
+        "tag": "review-triage-tray-v1.0.0",
+        "name": "Review Triage Tray v1.0.0",
+        "url": "https://github.com/brajesh31-dev/indexwell-ui/releases/tag/review-triage-tray-v1.0.0",
+        "publishedAt": "2026-12-16T03:19:28Z",
+        "prerelease": false
+      },
+      {
+        "repository": "indexwell-ui",
+        "tag": "folder-index-rail-v1.0.0",
+        "name": "Folder Index Rail v1.0.0",
+        "url": "https://github.com/brajesh31-dev/indexwell-ui/releases/tag/folder-index-rail-v1.0.0",
+        "publishedAt": "2026-12-16T03:08:38Z",
+        "prerelease": false
+      },
+      {
+        "repository": "foliodepth-ui",
+        "tag": "template-v1.1.0",
+        "name": "FolioDepth UI Starter Template v1.1.0",
+        "url": "https://github.com/brajesh31-dev/foliodepth-ui/releases/tag/template-v1.1.0",
+        "publishedAt": "2026-12-16T02:30:29Z",
+        "prerelease": false
+      },
+      {
+        "repository": "foliodepth-ui",
+        "tag": "caption-fit-gauge-v1.0.0",
+        "name": "Caption Fit Gauge v1.0.0",
+        "url": "https://github.com/brajesh31-dev/foliodepth-ui/releases/tag/caption-fit-gauge-v1.0.0",
+        "publishedAt": "2026-12-16T02:25:57Z",
+        "prerelease": false
+      },
+      {
+        "repository": "foliodepth-ui",
+        "tag": "booklet-imposition-v1.0.0",
+        "name": "Booklet Imposition v1.0.0",
+        "url": "https://github.com/brajesh31-dev/foliodepth-ui/releases/tag/booklet-imposition-v1.0.0",
+        "publishedAt": "2026-12-16T02:18:21Z",
+        "prerelease": false
+      },
+      {
+        "repository": "foliodepth-ui",
+        "tag": "folio-markup-pins-v1.0.0",
+        "name": "Folio Markup Pins v1.0.0",
+        "url": "https://github.com/brajesh31-dev/foliodepth-ui/releases/tag/folio-markup-pins-v1.0.0",
+        "publishedAt": "2026-12-16T02:09:33Z",
+        "prerelease": false
+      },
+      {
+        "repository": "foliodepth-ui",
+        "tag": "plate-alignment-grid-v1.0.0",
+        "name": "Plate Alignment Grid v1.0.0",
+        "url": "https://github.com/brajesh31-dev/foliodepth-ui/releases/tag/plate-alignment-grid-v1.0.0",
+        "publishedAt": "2026-12-16T01:19:42Z",
+        "prerelease": false
+      },
+      {
+        "repository": "foliodepth-ui",
+        "tag": "contact-sheet-sorter-v1.0.0",
+        "name": "Contact Sheet Sorter v1.0.0",
+        "url": "https://github.com/brajesh31-dev/foliodepth-ui/releases/tag/contact-sheet-sorter-v1.0.0",
+        "publishedAt": "2026-12-16T01:03:31Z",
+        "prerelease": false
+      },
+      {
+        "repository": "foliodepth-ui",
+        "tag": "crop-frame-v1.0.0",
+        "name": "Crop Frame v1.0.0",
+        "url": "https://github.com/brajesh31-dev/foliodepth-ui/releases/tag/crop-frame-v1.0.0",
+        "publishedAt": "2026-12-16T00:37:51Z",
+        "prerelease": false
+      },
+      {
+        "repository": "foliodepth-ui",
+        "tag": "proof-loupe-v1.0.0",
+        "name": "Proof Loupe v1.0.0",
+        "url": "https://github.com/brajesh31-dev/foliodepth-ui/releases/tag/proof-loupe-v1.0.0",
+        "publishedAt": "2026-12-16T00:17:01Z",
+        "prerelease": false
+      },
+      {
+        "repository": "foliodepth-ui",
+        "tag": "template-v1.0.0",
+        "name": "FolioDepth UI Starter Template v1.0.0",
+        "url": "https://github.com/brajesh31-dev/foliodepth-ui/releases/tag/template-v1.0.0",
+        "publishedAt": "2026-12-15T23:48:03Z",
+        "prerelease": false
+      },
+      {
+        "repository": "foliodepth-ui",
+        "tag": "print-fan-v1.0.0",
+        "name": "Print Fan v1.0.0",
+        "url": "https://github.com/brajesh31-dev/foliodepth-ui/releases/tag/print-fan-v1.0.0",
+        "publishedAt": "2026-12-15T23:47:17Z",
+        "prerelease": false
+      },
+      {
+        "repository": "foliodepth-ui",
+        "tag": "aperture-compare-v1.0.0",
+        "name": "Aperture Compare v1.0.0",
+        "url": "https://github.com/brajesh31-dev/foliodepth-ui/releases/tag/aperture-compare-v1.0.0",
+        "publishedAt": "2026-12-15T23:46:25Z",
+        "prerelease": false
+      },
+      {
+        "repository": "foliodepth-ui",
+        "tag": "scroll-card-stack-v1.0.0",
+        "name": "Scroll Card Stack v1.0.0",
+        "url": "https://github.com/brajesh31-dev/foliodepth-ui/releases/tag/scroll-card-stack-v1.0.0",
+        "publishedAt": "2026-12-15T23:33:52Z",
+        "prerelease": false
+      },
+      {
+        "repository": "kitewright-ui",
+        "tag": "v1.0.0",
+        "name": "Kitewright UI v1.0.0",
+        "url": "https://github.com/brajesh31-dev/kitewright-ui/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-15T23:04:30Z",
+        "prerelease": false
+      },
+      {
+        "repository": "celadon-detent-ui",
+        "tag": "v1.0.0",
+        "name": "Celadon Detent UI v1.0.0",
+        "url": "https://github.com/brajesh31-dev/celadon-detent-ui/releases/tag/v1.0.0",
+        "publishedAt": "2026-12-15T22:29:05Z",
+        "prerelease": false
+      },
       {
         "repository": "kite-atlas-ui",
         "tag": "v1.0.0",
@@ -883,39 +1275,39 @@
   "workflows": {
     "source": "GitHub public workflow results",
     "status": "current",
-    "lastAttemptedAt": "2026-12-15T13:58:18+00:00",
-    "lastSuccessfulAt": "2026-12-15T13:58:18+00:00",
+    "lastAttemptedAt": "2026-12-16T08:35:51+00:00",
+    "lastSuccessfulAt": "2026-12-16T08:35:51+00:00",
     "errorCategory": null,
     "data": [
       {
-        "name": "Deploy Developer Universe",
-        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/49499200653",
+        "name": "npm_and_yarn in /world for @vitejs/plugin-react, @types/react, typescript, vite, @types/node - Updat",
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/49750243186",
         "conclusion": "success",
-        "updatedAt": "2026-12-15T08:38:15Z"
+        "updatedAt": "2026-12-16T08:09:43Z"
       },
       {
-        "name": "Space Shooter Contribution Game",
-        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/49499109112",
+        "name": "npm_and_yarn in /world - Update #1794447910",
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/49750243190",
         "conclusion": "success",
-        "updatedAt": "2026-12-15T08:37:31Z"
-      },
-      {
-        "name": "Deploy Developer Universe",
-        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/49493515390",
-        "conclusion": "success",
-        "updatedAt": "2026-12-15T08:03:31Z"
-      },
-      {
-        "name": "GitHub Breakout Contribution Game",
-        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/49493482720",
-        "conclusion": "success",
-        "updatedAt": "2026-12-15T08:02:40Z"
+        "updatedAt": "2026-12-16T08:08:57Z"
       },
       {
         "name": "Deploy Developer Universe",
-        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/49491697894",
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/49748132150",
         "conclusion": "success",
-        "updatedAt": "2026-12-15T07:51:48Z"
+        "updatedAt": "2026-12-16T07:55:19Z"
+      },
+      {
+        "name": "Engineering Journal — Medium Refresh",
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/49748078426",
+        "conclusion": "success",
+        "updatedAt": "2026-12-16T07:55:03Z"
+      },
+      {
+        "name": "Deploy Developer Universe",
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/49722826118",
+        "conclusion": "success",
+        "updatedAt": "2026-12-16T05:01:24Z"
       }
     ]
   }
