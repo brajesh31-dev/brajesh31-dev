@@ -4,41 +4,77 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-16T08:35:47+00:00",
-      "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
+      "lastAttemptedAt": "2026-12-16T21:05:12+00:00",
+      "lastSuccessfulAt": "2026-12-16T21:05:12+00:00",
       "errorCategory": null,
       "data": {
         "followers": 4,
-        "repositories": 114,
+        "repositories": 118,
         "stars": 0,
         "createdAt": "2025-01-27",
         "recent": [
           {
-            "name": "specimen-meridian-ui",
-            "url": "https://github.com/brajesh31-dev/specimen-meridian-ui",
-            "description": "Curved, keyboard-accessible ceramic specimen galleries and independent browser-native components.",
+            "name": "afterlight-book-flip",
+            "url": "https://github.com/brajesh31-dev/afterlight-book-flip",
+            "description": "Browser-native 3D page turning with real paper curl, local PDF import, and a 22-page interactive magazine.",
             "language": "JavaScript",
-            "pushedAt": "2026-12-16T07:48:59+00:00",
+            "pushedAt": "2026-12-16T21:04:02+00:00",
             "stars": 0
           },
           {
-            "name": "Portfolio-Genesis",
-            "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
-            "description": "BrajeshFolio developer portfolio and selected projects by Brajesh Kumar",
-            "language": "HTML",
-            "pushedAt": "2026-12-16T07:26:12+00:00",
+            "name": "fieldplate-gallery-grid",
+            "url": "https://github.com/brajesh31-dev/fieldplate-gallery-grid",
+            "description": "20 lightweight Web Components and live previews for photography, image grids, and media galleries.",
+            "language": "JavaScript",
+            "pushedAt": "2026-12-16T19:23:45+00:00",
             "stars": 0
           },
           {
-            "name": "peelward-ui",
-            "url": "https://github.com/brajesh31-dev/peelward-ui",
-            "description": "Print-room Web Components for tactile proofing and deliberate handoffs.",
+            "name": "arcflow-media-gallery",
+            "url": "https://github.com/brajesh31-dev/arcflow-media-gallery",
+            "description": "19 browser-native image and video galleries with live demos, motion controls, and individual npm and shadcn installs.",
             "language": "JavaScript",
-            "pushedAt": "2026-12-16T06:19:46+00:00",
+            "pushedAt": "2026-12-16T18:33:55+00:00",
             "stars": 0
           }
         ],
         "latestCreated": [
+          {
+            "id": 1499719554,
+            "name": "afterlight-book-flip",
+            "url": "https://github.com/brajesh31-dev/afterlight-book-flip",
+            "description": "Browser-native 3D page turning with real paper curl, local PDF import, and a 22-page interactive magazine.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-16T19:39:21+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1499679385,
+            "name": "fieldplate-gallery-grid",
+            "url": "https://github.com/brajesh31-dev/fieldplate-gallery-grid",
+            "description": "20 lightweight Web Components and live previews for photography, image grids, and media galleries.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-16T19:00:33+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1499610360,
+            "name": "arcflow-media-gallery",
+            "url": "https://github.com/brajesh31-dev/arcflow-media-gallery",
+            "description": "19 browser-native image and video galleries with live demos, motion controls, and individual npm and shadcn installs.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-16T17:55:38+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1499204968,
+            "name": "pocketfold-ui",
+            "url": "https://github.com/brajesh31-dev/pocketfold-ui",
+            "description": "Seven tactile paper interactions by Brajesh Kumar, with live demos, Web Components, optional sound, and 3D instruments.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-16T12:26:37+00:00",
+            "stars": 0
+          },
           {
             "id": 1498911721,
             "name": "lantern-ledger-ui",
@@ -92,42 +128,6 @@
             "language": "Python",
             "createdAt": "2026-12-16T00:59:02+00:00",
             "stars": 0
-          },
-          {
-            "id": 1498548555,
-            "name": "eigenspace-pca",
-            "url": "https://github.com/brajesh31-dev/eigenspace-pca",
-            "description": "Jupyter notebook exploring feature selection and principal component analysis",
-            "language": "Jupyter Notebook",
-            "createdAt": "2026-12-16T00:58:22+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1498544684,
-            "name": "convvit-vision",
-            "url": "https://github.com/brajesh31-dev/convvit-vision",
-            "description": "ConvViT Vision compares EfficientNet-B0 and ViT-Small on HAM10000.",
-            "language": "Jupyter Notebook",
-            "createdAt": "2026-12-16T00:53:22+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1498542730,
-            "name": "macrolens-ai",
-            "url": "https://github.com/brajesh31-dev/macrolens-ai",
-            "description": "MacroLens AI — English and Bangla nutrition tracker built with Streamlit",
-            "language": "Python",
-            "createdAt": "2026-12-16T00:50:57+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1498481387,
-            "name": "foliodepth-ui",
-            "url": "https://github.com/brajesh31-dev/foliodepth-ui",
-            "description": "Original, individually packaged Web Components for layered editorial interfaces. First release: Scroll Card Stack.",
-            "language": "JavaScript",
-            "createdAt": "2026-12-15T23:28:36+00:00",
-            "stars": 0
           }
         ],
         "releaseRepositories": [
@@ -161,8 +161,10 @@
           "Student-Awareness-and-Acceptance-of-Blockchain-Authentication-in-IoT",
           "Taskora",
           "VerityCore",
+          "afterlight-book-flip",
           "amber-causeway-ui",
           "arcatlas",
+          "arcflow-media-gallery",
           "arenapass-3d",
           "bamboo-weave-ui",
           "basalt-dispatch-ui",
@@ -179,6 +181,7 @@
           "enamel-orbit-ui",
           "feldspar-lab-ui",
           "fencecraft-3d",
+          "fieldplate-gallery-grid",
           "floramesh-js",
           "foldwater-ui",
           "foliodepth-ui",
@@ -218,6 +221,7 @@
           "orbit-loom-ui",
           "papersignal-ui",
           "peelward-ui",
+          "pocketfold-ui",
           "porcelain-parcel-ui",
           "porcelain-traverse-ui",
           "pulpkit-ui",
@@ -249,7 +253,7 @@
         "languages": [
           {
             "name": "JavaScript",
-            "repositories": 82
+            "repositories": 86
           },
           {
             "name": "Python",
@@ -278,8 +282,8 @@
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-16T08:35:47+00:00",
-      "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
+      "lastAttemptedAt": "2026-12-16T21:05:12+00:00",
+      "lastSuccessfulAt": "2026-12-16T21:05:12+00:00",
       "errorCategory": null,
       "data": {
         "total": 6,
@@ -289,10 +293,10 @@
     },
     "graphql": {
       "source": "GitHub GraphQL",
-      "status": "current",
-      "lastAttemptedAt": "2026-12-16T08:35:47+00:00",
+      "status": "failed",
+      "lastAttemptedAt": "2026-12-16T21:05:12+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
-      "errorCategory": null,
+      "errorCategory": "restricted_calendar",
       "data": {
         "total": 19429,
         "from": "2025-12-17",
@@ -640,8 +644,8 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-16T08:35:47+00:00",
-      "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
+      "lastAttemptedAt": "2026-12-16T21:05:12+00:00",
+      "lastSuccessfulAt": "2026-12-16T21:05:12+00:00",
       "errorCategory": null,
       "data": {
         "packages": [
@@ -655,8 +659,8 @@
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-16T08:35:47+00:00",
-      "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
+      "lastAttemptedAt": "2026-12-16T21:05:12+00:00",
+      "lastSuccessfulAt": "2026-12-16T21:05:12+00:00",
       "errorCategory": null,
       "data": {
         "from": "2026-09-17",
@@ -754,12 +758,12 @@
           0,
           1,
           11,
-          0
+          2
         ],
         "totals": {
-          "7": 30,
-          "30": 445,
-          "90": 445
+          "7": 32,
+          "30": 447,
+          "90": 447
         }
       }
     }
