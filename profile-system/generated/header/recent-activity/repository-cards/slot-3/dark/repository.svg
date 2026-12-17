@@ -1,18 +1,18 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="145" viewBox="0 0 380 145" role="img" aria-labelledby="title description">
-  <title id="title">SignalForge-AI</title>
-  <desc id="description">SignalForge-AI. SignalForge AI — An asynchronous AI ecosystem intelligence engine with intelligent data ingestion, entity resolution, LLM orchestration and structured exports. Built by Brajesh Kumar.. Python, 0 stars, pushed 2026-12-17.</desc>
-  <metadata>{"description":"SignalForge AI — An asynchronous AI ecosystem intelligence engine with intelligent data ingestion, entity resolution, LLM orchestration and structured exports. Built by Brajesh Kumar.","language":"Python","name":"SignalForge-AI","pushedAt":"2026-12-17T02:55:10+00:00","stars":0,"url":"https://github.com/brajesh31-dev/SignalForge-AI"}</metadata>
+  <title id="title">night-arc-carousel</title>
+  <desc id="description">night-arc-carousel. Curved momentum carousel with original cobalt editorial imagery and accessible controls.. HTML, 0 stars, pushed 2026-12-17.</desc>
+  <metadata>{"description":"Curved momentum carousel with original cobalt editorial imagery and accessible controls.","language":"HTML","name":"night-arc-carousel","pushedAt":"2026-12-17T02:55:13+00:00","stars":0,"url":"https://github.com/brajesh31-dev/night-arc-carousel"}</metadata>
   <rect x="0.5" y="0.5" width="379" height="144" rx="8" fill="#161B22" stroke="#30363D" />
   <g transform="translate(17 16) scale(1)">
-    <path d="M3 4h7l2 3h9v13H3Z" fill="none" stroke="#58A6FF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M3 4h7l2 3h9v13H3Z" fill="none" stroke="#F0883E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
   </g>
-  <text x="49" y="34" font-size="19" fill="#F0F6FC" font-weight="770" font-family="system-ui, Helvetica, Arial, sans-serif">SignalForge-AI</text>
-  <path d="M344 31l14-14m-8 0h8v8" fill="none" stroke="#58A6FF" stroke-width="2" />
-  <text x="18" y="61" font-size="14" fill="#8B949E" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">SignalForge AI — An asynchronous AI</text>
-  <text x="18" y="78" font-size="14" fill="#8B949E" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">ecosystem intelligence engine with</text>
-  <text x="18" y="95" font-size="14" fill="#8B949E" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">intelligent data ingestion, entity…</text>
-  <circle cx="21" cy="124" r="4" fill="#58A6FF" />
-  <text x="32" y="128" font-size="12" fill="#F0F6FC" font-weight="500" font-family="ui-monospace, Consolas, monospace">Python · ★ 0 · 2026-12-17</text>
-  <path d="M9 143H371" fill="none" stroke="#58A6FF" stroke-width="2" />
+  <text x="49" y="34" font-size="19" fill="#F0F6FC" font-weight="770" font-family="system-ui, Helvetica, Arial, sans-serif">night-arc-carousel</text>
+  <path d="M344 31l14-14m-8 0h8v8" fill="none" stroke="#F0883E" stroke-width="2" />
+  <text x="18" y="61" font-size="14" fill="#8B949E" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">Curved momentum carousel with original</text>
+  <text x="18" y="78" font-size="14" fill="#8B949E" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">cobalt editorial imagery and accessible</text>
+  <text x="18" y="95" font-size="14" fill="#8B949E" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">controls.</text>
+  <circle cx="21" cy="124" r="4" fill="#F0883E" />
+  <text x="32" y="128" font-size="12" fill="#F0F6FC" font-weight="500" font-family="ui-monospace, Consolas, monospace">HTML · ★ 0 · 2026-12-17</text>
+  <path d="M9 143H371" fill="none" stroke="#F0883E" stroke-width="2" />
 </svg>
