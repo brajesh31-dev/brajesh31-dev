@@ -2,7 +2,7 @@
 
 Brajesh Kumar · [brajesh31-dev](https://github.com/brajesh31-dev) · previous username brajesh31 · [Portfolio](https://brajesh31.com/)
 
-123 eligible public repositories; 15 detected classifications; 52,114,788 detected bytes. Snapshot: 2026-12-17T17:02:46+00:00. Cached: False.
+123 eligible public repositories; 15 detected classifications; 52,133,280 detected bytes. Snapshot: 2026-12-17T22:09:12+00:00. Cached: False.
 
 Source: shared E07 repository inventory. Archived, disabled and forked repositories excluded. GitHub language bytes are not coding duration or skill. Primary languages count each repository once (unclassified separately).
 
@@ -11,7 +11,7 @@ Source: shared E07 repository inventory. Archived, disabled and forked repositor
 <a id="language-spectrum"></a>
 ## Top Programming Languages
 
-JavaScript: 24,227,653 bytes, Jupyter Notebook: 12,759,595 bytes, Python: 5,416,314 bytes, HTML: 5,384,472 bytes, TypeScript: 3,763,508 bytes, CSS: 446,341 bytes, Shell: 36,246 bytes, PowerShell: 30,219 bytes, Dockerfile: 12,920 bytes, MATLAB: 12,312 bytes, HCL: 10,983 bytes, SCSS: 7,828 bytes, C++: 4,058 bytes, CMake: 1,388 bytes, Batchfile: 951 bytes
+JavaScript: 24,227,653 bytes, Jupyter Notebook: 12,759,595 bytes, Python: 5,434,806 bytes, HTML: 5,384,472 bytes, TypeScript: 3,763,508 bytes, CSS: 446,341 bytes, Shell: 36,246 bytes, PowerShell: 30,219 bytes, Dockerfile: 12,920 bytes, MATLAB: 12,312 bytes, HCL: 10,983 bytes, SCSS: 7,828 bytes, C++: 4,058 bytes, CMake: 1,388 bytes, Batchfile: 951 bytes
 
 <a id="repository-distribution"></a>
 ## Repository Language Distribution
@@ -36,7 +36,7 @@ Newest eligible repositories by UTC creation date, each cell a share of reposito
 <a id="language-territory"></a>
 ## The shape of my codebase
 
-Proportional territory areas represent GitHub language bytes, with a complete legend. JavaScript: 24227653, Jupyter Notebook: 12759595, Python: 5416314, HTML: 5384472, TypeScript: 3763508, CSS: 446341, Shell: 36246, PowerShell: 30219, Dockerfile: 12920, MATLAB: 12312, HCL: 10983, SCSS: 7828, C++: 4058, CMake: 1388, Batchfile: 951
+Proportional territory areas represent GitHub language bytes, with a complete legend. JavaScript: 24227653, Jupyter Notebook: 12759595, Python: 5434806, HTML: 5384472, TypeScript: 3763508, CSS: 446341, Shell: 36246, PowerShell: 30219, Dockerfile: 12920, MATLAB: 12312, HCL: 10983, SCSS: 7828, C++: 4058, CMake: 1388, Batchfile: 951
 
 ## Latest projects
 
@@ -47,7 +47,7 @@ Ordered by UTC creation timestamp descending, stable repository ID tie-break. La
 - [vela-nav](https://github.com/brajesh31-dev/vela-nav) — created 2026-12-17T01:14:20+00:00, pushed 2026-12-17T01:50:42+00:00; JavaScript: 26,085 bytes, HTML: 23,708 bytes, Python: 14,885 bytes, CSS: 1,890 bytes
 - [strata-roll](https://github.com/brajesh31-dev/strata-roll) — created 2026-12-17T00:29:02+00:00, pushed 2026-12-17T01:09:00+00:00; JavaScript: 45,761 bytes, HTML: 27,818 bytes, CSS: 24,114 bytes, Python: 13,493 bytes
 - [headland-cards](https://github.com/brajesh31-dev/headland-cards) — created 2026-12-16T23:45:42+00:00, pushed 2026-12-17T00:04:40+00:00; JavaScript: 30,307 bytes, HTML: 25,602 bytes, Python: 11,776 bytes, CSS: 9,663 bytes
-- [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) — created 2026-12-16T19:39:21+00:00, pushed 2026-12-17T16:54:14+00:00; JavaScript: 126,095 bytes, CSS: 23,864 bytes, HTML: 22,403 bytes, Python: 9,324 bytes
+- [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) — created 2026-12-16T19:39:21+00:00, pushed 2026-12-17T17:57:37+00:00; JavaScript: 126,095 bytes, CSS: 23,864 bytes, HTML: 22,403 bytes, Python: 20,214 bytes
 - [fieldplate-gallery-grid](https://github.com/brajesh31-dev/fieldplate-gallery-grid) — created 2026-12-16T19:00:33+00:00, pushed 2026-12-16T19:23:45+00:00; JavaScript: 103,401 bytes, CSS: 11,646 bytes, Python: 10,022 bytes, HTML: 4,450 bytes, Shell: 1,460 bytes
 - [arcflow-media-gallery](https://github.com/brajesh31-dev/arcflow-media-gallery) — created 2026-12-16T17:55:38+00:00, pushed 2026-12-16T18:33:55+00:00; JavaScript: 302,063 bytes, Python: 10,664 bytes, HTML: 1,485 bytes, CSS: 240 bytes
 - [pocketfold-ui](https://github.com/brajesh31-dev/pocketfold-ui) — created 2026-12-16T12:26:37+00:00, pushed 2026-12-16T16:52:16+00:00; JavaScript: 97,053 bytes, HTML: 16,000 bytes, Shell: 4,861 bytes
@@ -72,7 +72,7 @@ Groups overlap. Unmapped languages are shown in Other; no skill scores. Cohorts 
 - [vela-nav](https://github.com/brajesh31-dev/vela-nav) — JavaScript; JavaScript: 26,085 bytes, HTML: 23,708 bytes, Python: 14,885 bytes, CSS: 1,890 bytes
 - [strata-roll](https://github.com/brajesh31-dev/strata-roll) — JavaScript; JavaScript: 45,761 bytes, HTML: 27,818 bytes, CSS: 24,114 bytes, Python: 13,493 bytes
 - [headland-cards](https://github.com/brajesh31-dev/headland-cards) — JavaScript; JavaScript: 30,307 bytes, HTML: 25,602 bytes, Python: 11,776 bytes, CSS: 9,663 bytes
-- [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) — JavaScript; JavaScript: 126,095 bytes, CSS: 23,864 bytes, HTML: 22,403 bytes, Python: 9,324 bytes
+- [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) — JavaScript; JavaScript: 126,095 bytes, CSS: 23,864 bytes, HTML: 22,403 bytes, Python: 20,214 bytes
 - [fieldplate-gallery-grid](https://github.com/brajesh31-dev/fieldplate-gallery-grid) — JavaScript; JavaScript: 103,401 bytes, CSS: 11,646 bytes, Python: 10,022 bytes, HTML: 4,450 bytes, Shell: 1,460 bytes
 - [arcflow-media-gallery](https://github.com/brajesh31-dev/arcflow-media-gallery) — JavaScript; JavaScript: 302,063 bytes, Python: 10,664 bytes, HTML: 1,485 bytes, CSS: 240 bytes
 - [pocketfold-ui](https://github.com/brajesh31-dev/pocketfold-ui) — JavaScript; JavaScript: 97,053 bytes, HTML: 16,000 bytes, Shell: 4,861 bytes
@@ -189,6 +189,6 @@ Groups overlap. Unmapped languages are shown in Other; no skill scores. Cohorts 
 - [SkyCast](https://github.com/brajesh31-dev/SkyCast) — JavaScript; JavaScript: 75,839 bytes, CSS: 3,302 bytes, HTML: 3,215 bytes
 - [Taskora](https://github.com/brajesh31-dev/Taskora) — PowerShell; PowerShell: 8,750 bytes, JavaScript: 7,199 bytes, HTML: 3,183 bytes, CSS: 2,989 bytes
 - [EduNexus](https://github.com/brajesh31-dev/EduNexus) — JavaScript; JavaScript: 12,185 bytes, HTML: 6,580 bytes, CSS: 5,050 bytes, C++: 4,058 bytes, Python: 1,926 bytes, CMake: 1,388 bytes, Dockerfile: 593 bytes
-- [brajesh31-dev](https://github.com/brajesh31-dev/brajesh31-dev) — TypeScript; TypeScript: 814,292 bytes, Python: 525,975 bytes, JavaScript: 175,674 bytes, CSS: 78,715 bytes, Shell: 11,710 bytes, HTML: 3,449 bytes
+- [brajesh31-dev](https://github.com/brajesh31-dev/brajesh31-dev) — TypeScript; TypeScript: 814,292 bytes, Python: 533,577 bytes, JavaScript: 175,674 bytes, CSS: 78,715 bytes, Shell: 11,710 bytes, HTML: 3,449 bytes
 
 The existing profile workflow refreshes this dataset every six hours. The images animate independently and respect reduced motion. Known reference colors are maintained; other colors use the existing attributed Linguist data or a deterministic fallback.
