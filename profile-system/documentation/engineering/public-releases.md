@@ -2,6 +2,11 @@
 
 Public releases verified.
 
+- [night-arc-carousel v1.0.0](<https://github.com/brajesh31-dev/night-arc-carousel/releases/tag/v1.0.0>) · 2026-12-17
+- [vela-nav v1.0.0](<https://github.com/brajesh31-dev/vela-nav/releases/tag/v1.0.0>) · 2026-12-17
+- [strata-roll v1.0.0](<https://github.com/brajesh31-dev/strata-roll/releases/tag/v1.0.0>) · 2026-12-17
+- [headland-cards v1.0.0](<https://github.com/brajesh31-dev/headland-cards/releases/tag/v1.0.0>) · 2026-12-17
+- [afterlight-book-flip v1.0.0](<https://github.com/brajesh31-dev/afterlight-book-flip/releases/tag/v1.0.0>) · 2026-12-16
 - [fieldplate-gallery-grid v0.2.1](<https://github.com/brajesh31-dev/fieldplate-gallery-grid/releases/tag/v0.2.1>) · 2026-12-16
 - [arcflow-media-gallery v1.1.0](<https://github.com/brajesh31-dev/arcflow-media-gallery/releases/tag/v1.1.0>) · 2026-12-16
 - [pocketfold-ui v1.0.0](<https://github.com/brajesh31-dev/pocketfold-ui/releases/tag/v1.0.0>) · 2026-12-16
