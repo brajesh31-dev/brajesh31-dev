@@ -2,107 +2,112 @@
 
 Animated repository visualizations for [Brajesh Kumar](https://github.com/brajesh31-dev) (brajesh31-dev, previously brajesh31).
 
-118 public repositories on GitHub. The visualization inventory covers 118 eligible repositories with 0 stars.
+123 public repositories on GitHub. The visualization inventory covers 123 eligible repositories with 0 stars.
 
 The inventory includes the profile repository when eligible. Recent views exclude forks, archived and disabled repositories. Newness follows repository creation time. Language totals sum GitHub language bytes across eligible repositories.
 
-Published snapshot verified 2026-12-16T21:06:14+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
+Published snapshot verified 2026-12-17T05:54:42+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
 The graphics respect reduced-motion preferences. The links and repository details below are available independently of the animations.
 
 [Interactive profile on GitHub](https://github.com/brajesh31-dev) · [Portfolio](https://brajesh31.com/) · [Developer Universe archive](https://brajesh31-dev.github.io/brajesh31-dev/project-universe/)
 
 ## Project Constellation
 
-The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: afterlight-book-flip, fieldplate-gallery-grid, arcflow-media-gallery, pocketfold-ui
+The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: type-reveal-studio, night-arc-carousel, vela-nav, strata-roll
 
-- [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) · 2026-12-16 · JavaScript · 0 stars
-- [fieldplate-gallery-grid](https://github.com/brajesh31-dev/fieldplate-gallery-grid) · 2026-12-16 · JavaScript · 0 stars
-- [arcflow-media-gallery](https://github.com/brajesh31-dev/arcflow-media-gallery) · 2026-12-16 · JavaScript · 0 stars
-- [pocketfold-ui](https://github.com/brajesh31-dev/pocketfold-ui) · 2026-12-16 · JavaScript · 0 stars
+- [type-reveal-studio](https://github.com/brajesh31-dev/type-reveal-studio) · 2026-12-17 · HTML · 0 stars
+- [night-arc-carousel](https://github.com/brajesh31-dev/night-arc-carousel) · 2026-12-17 · HTML · 0 stars
+- [vela-nav](https://github.com/brajesh31-dev/vela-nav) · 2026-12-17 · JavaScript · 0 stars
+- [strata-roll](https://github.com/brajesh31-dev/strata-roll) · 2026-12-17 · JavaScript · 0 stars
 
 ## Project Launch Sequence
 
-An animated timeline shows the selected repositories in creation order, oldest first. Repositories: specimen-meridian-ui, lantern-ledger-ui, pocketfold-ui, arcflow-media-gallery, fieldplate-gallery-grid, afterlight-book-flip
+An animated timeline shows the selected repositories in creation order, oldest first. Repositories: afterlight-book-flip, headland-cards, strata-roll, vela-nav, night-arc-carousel, type-reveal-studio
 
-- [specimen-meridian-ui](https://github.com/brajesh31-dev/specimen-meridian-ui) · 2026-12-16 · JavaScript · 0 stars
-  Curved, keyboard-accessible ceramic specimen galleries and independent browser-native components.
-- [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) · 2026-12-16 · JavaScript · 0 stars
-  An illustrated paper-lantern gallery and accessible Web Components for browsing, inspecting, and comparing small collections.
-- [pocketfold-ui](https://github.com/brajesh31-dev/pocketfold-ui) · 2026-12-16 · JavaScript · 0 stars
-  Seven tactile paper interactions by Brajesh Kumar, with live demos, Web Components, optional sound, and 3D instruments.
-- [arcflow-media-gallery](https://github.com/brajesh31-dev/arcflow-media-gallery) · 2026-12-16 · JavaScript · 0 stars
-  19 browser-native image and video galleries with live demos, motion controls, and individual npm and shadcn installs.
-- [fieldplate-gallery-grid](https://github.com/brajesh31-dev/fieldplate-gallery-grid) · 2026-12-16 · JavaScript · 0 stars
-  20 lightweight Web Components and live previews for photography, image grids, and media galleries.
 - [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) · 2026-12-16 · JavaScript · 0 stars
-  Browser-native 3D page turning with real paper curl, local PDF import, and a 22-page interactive magazine.
+  Nine browser-native UI components with live demos: a 3D book reader, photo reveals, drawing canvas, clocks, and motion galleries.
+- [headland-cards](https://github.com/brajesh31-dev/headland-cards) · 2026-12-16 · JavaScript · 0 stars
+  Browser-native image reveals and disclosures, with interactive demos and standalone component installs.
+- [strata-roll](https://github.com/brajesh31-dev/strata-roll) · 2026-12-17 · JavaScript · 0 stars
+  Browser-native galleries for visual archives, with live previews and standalone components.
+- [vela-nav](https://github.com/brajesh31-dev/vela-nav) · 2026-12-17 · JavaScript · 0 stars
+  Interactive navigation components with original artwork, responsive menus, and live demos.
+- [night-arc-carousel](https://github.com/brajesh31-dev/night-arc-carousel) · 2026-12-17 · HTML · 0 stars
+  Curved momentum carousel with original cobalt editorial imagery and accessible controls.
+- [type-reveal-studio](https://github.com/brajesh31-dev/type-reveal-studio) · 2026-12-17 · HTML · 0 stars
+  Interactive, browser-native typographic motion studies and accessible text reveals.
 
 ## Developer Repo Galaxy
 
-Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: afterlight-book-flip, fieldplate-gallery-grid, arcflow-media-gallery, pocketfold-ui, lantern-ledger-ui, specimen-meridian-ui, peelward-ui, indexwell-ui, arenapass-3d, skillforge-ai
+Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: type-reveal-studio, night-arc-carousel, vela-nav, strata-roll, headland-cards, afterlight-book-flip, fieldplate-gallery-grid, arcflow-media-gallery, pocketfold-ui, lantern-ledger-ui
 
+- [type-reveal-studio](https://github.com/brajesh31-dev/type-reveal-studio) · 2026-12-17 · HTML · 0 stars
+- [night-arc-carousel](https://github.com/brajesh31-dev/night-arc-carousel) · 2026-12-17 · HTML · 0 stars
+- [vela-nav](https://github.com/brajesh31-dev/vela-nav) · 2026-12-17 · JavaScript · 0 stars
+- [strata-roll](https://github.com/brajesh31-dev/strata-roll) · 2026-12-17 · JavaScript · 0 stars
+- [headland-cards](https://github.com/brajesh31-dev/headland-cards) · 2026-12-16 · JavaScript · 0 stars
 - [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) · 2026-12-16 · JavaScript · 0 stars
 - [fieldplate-gallery-grid](https://github.com/brajesh31-dev/fieldplate-gallery-grid) · 2026-12-16 · JavaScript · 0 stars
 - [arcflow-media-gallery](https://github.com/brajesh31-dev/arcflow-media-gallery) · 2026-12-16 · JavaScript · 0 stars
 - [pocketfold-ui](https://github.com/brajesh31-dev/pocketfold-ui) · 2026-12-16 · JavaScript · 0 stars
 - [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) · 2026-12-16 · JavaScript · 0 stars
-- [specimen-meridian-ui](https://github.com/brajesh31-dev/specimen-meridian-ui) · 2026-12-16 · JavaScript · 0 stars
-- [peelward-ui](https://github.com/brajesh31-dev/peelward-ui) · 2026-12-16 · JavaScript · 0 stars
-- [indexwell-ui](https://github.com/brajesh31-dev/indexwell-ui) · 2026-12-16 · JavaScript · 0 stars
-- [arenapass-3d](https://github.com/brajesh31-dev/arenapass-3d) · 2026-12-16 · TypeScript · 0 stars
-- [skillforge-ai](https://github.com/brajesh31-dev/skillforge-ai) · 2026-12-16 · Python · 0 stars
 
 ## Developer Solar System
 
-Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (23,952,310 bytes), Jupyter Notebook (12,759,595 bytes), Python (5,341,257 bytes), HTML (5,208,945 bytes), TypeScript (3,763,508 bytes), CSS (388,926 bytes), Shell (36,246 bytes), PowerShell (30,219 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes)
+Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (24,227,653 bytes), Jupyter Notebook (12,759,595 bytes), Python (5,416,314 bytes), HTML (5,384,472 bytes), TypeScript (3,763,508 bytes), CSS (446,341 bytes), Shell (36,246 bytes), PowerShell (30,219 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes)
 
+- [type-reveal-studio](https://github.com/brajesh31-dev/type-reveal-studio) · 2026-12-17 · HTML · 0 stars
+- [night-arc-carousel](https://github.com/brajesh31-dev/night-arc-carousel) · 2026-12-17 · HTML · 0 stars
+- [vela-nav](https://github.com/brajesh31-dev/vela-nav) · 2026-12-17 · JavaScript · 0 stars
+- [strata-roll](https://github.com/brajesh31-dev/strata-roll) · 2026-12-17 · JavaScript · 0 stars
+- [headland-cards](https://github.com/brajesh31-dev/headland-cards) · 2026-12-16 · JavaScript · 0 stars
 - [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) · 2026-12-16 · JavaScript · 0 stars
 - [fieldplate-gallery-grid](https://github.com/brajesh31-dev/fieldplate-gallery-grid) · 2026-12-16 · JavaScript · 0 stars
 - [arcflow-media-gallery](https://github.com/brajesh31-dev/arcflow-media-gallery) · 2026-12-16 · JavaScript · 0 stars
 - [pocketfold-ui](https://github.com/brajesh31-dev/pocketfold-ui) · 2026-12-16 · JavaScript · 0 stars
 - [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) · 2026-12-16 · JavaScript · 0 stars
-- [specimen-meridian-ui](https://github.com/brajesh31-dev/specimen-meridian-ui) · 2026-12-16 · JavaScript · 0 stars
-- [peelward-ui](https://github.com/brajesh31-dev/peelward-ui) · 2026-12-16 · JavaScript · 0 stars
-- [indexwell-ui](https://github.com/brajesh31-dev/indexwell-ui) · 2026-12-16 · JavaScript · 0 stars
-- [arenapass-3d](https://github.com/brajesh31-dev/arenapass-3d) · 2026-12-16 · TypeScript · 0 stars
-- [skillforge-ai](https://github.com/brajesh31-dev/skillforge-ai) · 2026-12-16 · Python · 0 stars
 - [brajesh31-dev](https://github.com/brajesh31-dev/brajesh31-dev) · 2026-11-25 · TypeScript · 0 stars
 
 ## Commit Metro
 
-Trains travel along primary-language routes with repository stations and a shared profile interchange. Repositories: afterlight-book-flip, fieldplate-gallery-grid, arcflow-media-gallery, pocketfold-ui, lantern-ledger-ui, specimen-meridian-ui, peelward-ui, indexwell-ui, arenapass-3d, skillforge-ai
+Trains travel along primary-language routes with repository stations and a shared profile interchange. Repositories: type-reveal-studio, night-arc-carousel, vela-nav, strata-roll, headland-cards, afterlight-book-flip, fieldplate-gallery-grid, arcflow-media-gallery, pocketfold-ui, lantern-ledger-ui
 
+- [type-reveal-studio](https://github.com/brajesh31-dev/type-reveal-studio) · 2026-12-17 · HTML · 0 stars
+- [night-arc-carousel](https://github.com/brajesh31-dev/night-arc-carousel) · 2026-12-17 · HTML · 0 stars
+- [vela-nav](https://github.com/brajesh31-dev/vela-nav) · 2026-12-17 · JavaScript · 0 stars
+- [strata-roll](https://github.com/brajesh31-dev/strata-roll) · 2026-12-17 · JavaScript · 0 stars
+- [headland-cards](https://github.com/brajesh31-dev/headland-cards) · 2026-12-16 · JavaScript · 0 stars
 - [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) · 2026-12-16 · JavaScript · 0 stars
 - [fieldplate-gallery-grid](https://github.com/brajesh31-dev/fieldplate-gallery-grid) · 2026-12-16 · JavaScript · 0 stars
 - [arcflow-media-gallery](https://github.com/brajesh31-dev/arcflow-media-gallery) · 2026-12-16 · JavaScript · 0 stars
 - [pocketfold-ui](https://github.com/brajesh31-dev/pocketfold-ui) · 2026-12-16 · JavaScript · 0 stars
 - [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) · 2026-12-16 · JavaScript · 0 stars
-- [specimen-meridian-ui](https://github.com/brajesh31-dev/specimen-meridian-ui) · 2026-12-16 · JavaScript · 0 stars
-- [peelward-ui](https://github.com/brajesh31-dev/peelward-ui) · 2026-12-16 · JavaScript · 0 stars
-- [indexwell-ui](https://github.com/brajesh31-dev/indexwell-ui) · 2026-12-16 · JavaScript · 0 stars
-- [arenapass-3d](https://github.com/brajesh31-dev/arenapass-3d) · 2026-12-16 · TypeScript · 0 stars
-- [skillforge-ai](https://github.com/brajesh31-dev/skillforge-ai) · 2026-12-16 · Python · 0 stars
 
 ## Project Map
 
-Repository nodes drift while connections follow them. Faint edges indicate common ownership, solid edges indicate shared technical topics, and dashed edges indicate a shared primary language. These edges describe relationships between public metadata. Repositories: afterlight-book-flip, fieldplate-gallery-grid, arcflow-media-gallery, pocketfold-ui, lantern-ledger-ui, specimen-meridian-ui, peelward-ui, indexwell-ui, arenapass-3d, skillforge-ai
+Repository nodes drift while connections follow them. Faint edges indicate common ownership, solid edges indicate shared technical topics, and dashed edges indicate a shared primary language. These edges describe relationships between public metadata. Repositories: type-reveal-studio, night-arc-carousel, vela-nav, strata-roll, headland-cards, afterlight-book-flip, fieldplate-gallery-grid, arcflow-media-gallery, pocketfold-ui, lantern-ledger-ui
 
+- [type-reveal-studio](https://github.com/brajesh31-dev/type-reveal-studio) · 2026-12-17 · HTML · 0 stars
+- [night-arc-carousel](https://github.com/brajesh31-dev/night-arc-carousel) · 2026-12-17 · HTML · 0 stars
+- [vela-nav](https://github.com/brajesh31-dev/vela-nav) · 2026-12-17 · JavaScript · 0 stars
+- [strata-roll](https://github.com/brajesh31-dev/strata-roll) · 2026-12-17 · JavaScript · 0 stars
+- [headland-cards](https://github.com/brajesh31-dev/headland-cards) · 2026-12-16 · JavaScript · 0 stars
 - [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) · 2026-12-16 · JavaScript · 0 stars
 - [fieldplate-gallery-grid](https://github.com/brajesh31-dev/fieldplate-gallery-grid) · 2026-12-16 · JavaScript · 0 stars
 - [arcflow-media-gallery](https://github.com/brajesh31-dev/arcflow-media-gallery) · 2026-12-16 · JavaScript · 0 stars
 - [pocketfold-ui](https://github.com/brajesh31-dev/pocketfold-ui) · 2026-12-16 · JavaScript · 0 stars
 - [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) · 2026-12-16 · JavaScript · 0 stars
-- [specimen-meridian-ui](https://github.com/brajesh31-dev/specimen-meridian-ui) · 2026-12-16 · JavaScript · 0 stars
-- [peelward-ui](https://github.com/brajesh31-dev/peelward-ui) · 2026-12-16 · JavaScript · 0 stars
-- [indexwell-ui](https://github.com/brajesh31-dev/indexwell-ui) · 2026-12-16 · JavaScript · 0 stars
-- [arenapass-3d](https://github.com/brajesh31-dev/arenapass-3d) · 2026-12-16 · TypeScript · 0 stars
-- [skillforge-ai](https://github.com/brajesh31-dev/skillforge-ai) · 2026-12-16 · Python · 0 stars
 
 ## Public inventory
 
 [Machine-readable repository snapshot](../../data/public/project-universe.json)
 
-- [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) · 2026-12-16 · CSS, HTML, JavaScript, Python — Browser-native 3D page turning with real paper curl, local PDF import, and a 22-page interactive magazine.
+- [type-reveal-studio](https://github.com/brajesh31-dev/type-reveal-studio) · 2026-12-17 · HTML, JavaScript, Python — Interactive, browser-native typographic motion studies and accessible text reveals.
+- [night-arc-carousel](https://github.com/brajesh31-dev/night-arc-carousel) · 2026-12-17 · CSS, HTML, JavaScript, Python — Curved momentum carousel with original cobalt editorial imagery and accessible controls.
+- [vela-nav](https://github.com/brajesh31-dev/vela-nav) · 2026-12-17 · CSS, HTML, JavaScript, Python — Interactive navigation components with original artwork, responsive menus, and live demos.
+- [strata-roll](https://github.com/brajesh31-dev/strata-roll) · 2026-12-17 · CSS, HTML, JavaScript, Python — Browser-native galleries for visual archives, with live previews and standalone components.
+- [headland-cards](https://github.com/brajesh31-dev/headland-cards) · 2026-12-16 · CSS, HTML, JavaScript, Python — Browser-native image reveals and disclosures, with interactive demos and standalone component installs.
+- [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) · 2026-12-16 · CSS, HTML, JavaScript, Python — Nine browser-native UI components with live demos: a 3D book reader, photo reveals, drawing canvas, clocks, and motion galleries.
 - [fieldplate-gallery-grid](https://github.com/brajesh31-dev/fieldplate-gallery-grid) · 2026-12-16 · CSS, HTML, JavaScript, Python, Shell — 20 lightweight Web Components and live previews for photography, image grids, and media galleries.
 - [arcflow-media-gallery](https://github.com/brajesh31-dev/arcflow-media-gallery) · 2026-12-16 · CSS, HTML, JavaScript, Python — 19 browser-native image and video galleries with live demos, motion controls, and individual npm and shadcn installs.
 - [pocketfold-ui](https://github.com/brajesh31-dev/pocketfold-ui) · 2026-12-16 · HTML, JavaScript, Shell — Seven tactile paper interactions by Brajesh Kumar, with live demos, Web Components, optional sound, and 3D instruments.
