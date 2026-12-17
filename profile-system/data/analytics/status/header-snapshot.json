@@ -4,46 +4,91 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-16T21:05:12+00:00",
-      "lastSuccessfulAt": "2026-12-16T21:05:12+00:00",
+      "lastAttemptedAt": "2026-12-17T05:54:03+00:00",
+      "lastSuccessfulAt": "2026-12-17T05:54:03+00:00",
       "errorCategory": null,
       "data": {
-        "followers": 4,
-        "repositories": 118,
+        "followers": 9,
+        "repositories": 123,
         "stars": 0,
         "createdAt": "2025-01-27",
         "recent": [
           {
-            "name": "afterlight-book-flip",
-            "url": "https://github.com/brajesh31-dev/afterlight-book-flip",
-            "description": "Browser-native 3D page turning with real paper curl, local PDF import, and a 22-page interactive magazine.",
-            "language": "JavaScript",
-            "pushedAt": "2026-12-16T21:04:02+00:00",
+            "name": "type-reveal-studio",
+            "url": "https://github.com/brajesh31-dev/type-reveal-studio",
+            "description": "Interactive, browser-native typographic motion studies and accessible text reveals.",
+            "language": "HTML",
+            "pushedAt": "2026-12-17T03:04:04+00:00",
             "stars": 0
           },
           {
-            "name": "fieldplate-gallery-grid",
-            "url": "https://github.com/brajesh31-dev/fieldplate-gallery-grid",
-            "description": "20 lightweight Web Components and live previews for photography, image grids, and media galleries.",
-            "language": "JavaScript",
-            "pushedAt": "2026-12-16T19:23:45+00:00",
+            "name": "night-arc-carousel",
+            "url": "https://github.com/brajesh31-dev/night-arc-carousel",
+            "description": "Curved momentum carousel with original cobalt editorial imagery and accessible controls.",
+            "language": "HTML",
+            "pushedAt": "2026-12-17T02:55:13+00:00",
             "stars": 0
           },
           {
-            "name": "arcflow-media-gallery",
-            "url": "https://github.com/brajesh31-dev/arcflow-media-gallery",
-            "description": "19 browser-native image and video galleries with live demos, motion controls, and individual npm and shadcn installs.",
-            "language": "JavaScript",
-            "pushedAt": "2026-12-16T18:33:55+00:00",
+            "name": "SignalForge-AI",
+            "url": "https://github.com/brajesh31-dev/SignalForge-AI",
+            "description": "SignalForge AI — An asynchronous AI ecosystem intelligence engine with intelligent data ingestion, entity resolution, LLM orchestration and structured exports. Built by Brajesh Kumar.",
+            "language": "Python",
+            "pushedAt": "2026-12-17T02:55:10+00:00",
             "stars": 0
           }
         ],
         "latestCreated": [
           {
+            "id": 1500082742,
+            "name": "type-reveal-studio",
+            "url": "https://github.com/brajesh31-dev/type-reveal-studio",
+            "description": "Interactive, browser-native typographic motion studies and accessible text reveals.",
+            "language": "HTML",
+            "createdAt": "2026-12-17T03:03:01+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1500029974,
+            "name": "night-arc-carousel",
+            "url": "https://github.com/brajesh31-dev/night-arc-carousel",
+            "description": "Curved momentum carousel with original cobalt editorial imagery and accessible controls.",
+            "language": "HTML",
+            "createdAt": "2026-12-17T01:55:45+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1499997557,
+            "name": "vela-nav",
+            "url": "https://github.com/brajesh31-dev/vela-nav",
+            "description": "Interactive navigation components with original artwork, responsive menus, and live demos.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-17T01:14:20+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1499963904,
+            "name": "strata-roll",
+            "url": "https://github.com/brajesh31-dev/strata-roll",
+            "description": "Browser-native galleries for visual archives, with live previews and standalone components.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-17T00:29:02+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1499933101,
+            "name": "headland-cards",
+            "url": "https://github.com/brajesh31-dev/headland-cards",
+            "description": "Browser-native image reveals and disclosures, with interactive demos and standalone component installs.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-16T23:45:42+00:00",
+            "stars": 0
+          },
+          {
             "id": 1499719554,
             "name": "afterlight-book-flip",
             "url": "https://github.com/brajesh31-dev/afterlight-book-flip",
-            "description": "Browser-native 3D page turning with real paper curl, local PDF import, and a 22-page interactive magazine.",
+            "description": "Nine browser-native UI components with live demos: a 3D book reader, photo reveals, drawing canvas, clocks, and motion galleries.",
             "language": "JavaScript",
             "createdAt": "2026-12-16T19:39:21+00:00",
             "stars": 0
@@ -82,51 +127,6 @@
             "description": "An illustrated paper-lantern gallery and accessible Web Components for browsing, inspecting, and comparing small collections.",
             "language": "JavaScript",
             "createdAt": "2026-12-16T08:00:32+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1498822143,
-            "name": "specimen-meridian-ui",
-            "url": "https://github.com/brajesh31-dev/specimen-meridian-ui",
-            "description": "Curved, keyboard-accessible ceramic specimen galleries and independent browser-native components.",
-            "language": "JavaScript",
-            "createdAt": "2026-12-16T06:30:09+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1498743311,
-            "name": "peelward-ui",
-            "url": "https://github.com/brajesh31-dev/peelward-ui",
-            "description": "Print-room Web Components for tactile proofing and deliberate handoffs.",
-            "language": "JavaScript",
-            "createdAt": "2026-12-16T05:00:46+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1498643979,
-            "name": "indexwell-ui",
-            "url": "https://github.com/brajesh31-dev/indexwell-ui",
-            "description": "Browser-native archive controls for finding and reviewing working files.",
-            "language": "JavaScript",
-            "createdAt": "2026-12-16T03:00:23+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1498556458,
-            "name": "arenapass-3d",
-            "url": "https://github.com/brajesh31-dev/arenapass-3d",
-            "description": "ArenaPass 3D – Interactive stadium seating, match simulation and demo ticket checkout",
-            "language": "TypeScript",
-            "createdAt": "2026-12-16T01:09:07+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1498549116,
-            "name": "skillforge-ai",
-            "url": "https://github.com/brajesh31-dev/skillforge-ai",
-            "description": "SkillForge AI by Brajesh Kumar | CV skill gap analysis and personalized learning guidance with Streamlit, Chroma and Groq",
-            "language": "Python",
-            "createdAt": "2026-12-16T00:59:02+00:00",
             "stars": 0
           }
         ],
@@ -191,6 +191,7 @@
           "glasshouse-index-ui",
           "halation-bench-ui",
           "halftone-relay-ui",
+          "headland-cards",
           "indexwell-ui",
           "ink-meridian-ui",
           "ion-canticle-ui",
@@ -216,6 +217,7 @@
           "monsoon-terminal-ui",
           "moonkiln-ui",
           "moss-circuit-ui",
+          "night-arc-carousel",
           "opal-archive-ui",
           "oralvision-ai",
           "orbit-loom-ui",
@@ -238,6 +240,7 @@
           "slate-causeway-ui",
           "soot-binding-ui",
           "specimen-meridian-ui",
+          "strata-roll",
           "swatch-relief-ui",
           "swatch-wave-ui",
           "taskforge-ai",
@@ -246,26 +249,28 @@
           "tideglass-ui",
           "tidepost-gazette-ui",
           "timbergrid-studio",
+          "type-reveal-studio",
           "vapordeck-ui",
+          "vela-nav",
           "verdigris-index-ui",
           "vermilion-switchboard-ui"
         ],
         "languages": [
           {
             "name": "JavaScript",
-            "repositories": 86
+            "repositories": 89
           },
           {
             "name": "Python",
             "repositories": 17
           },
           {
-            "name": "TypeScript",
+            "name": "HTML",
             "repositories": 6
           },
           {
-            "name": "HTML",
-            "repositories": 4
+            "name": "TypeScript",
+            "repositories": 6
           },
           {
             "name": "Jupyter Notebook",
@@ -282,19 +287,19 @@
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-16T21:05:12+00:00",
-      "lastSuccessfulAt": "2026-12-16T21:05:12+00:00",
+      "lastAttemptedAt": "2026-12-17T05:54:03+00:00",
+      "lastSuccessfulAt": "2026-12-17T05:54:03+00:00",
       "errorCategory": null,
       "data": {
         "total": 6,
-        "from": "2025-12-17",
-        "to": "2026-12-16"
+        "from": "2025-12-18",
+        "to": "2026-12-17"
       }
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-16T21:05:12+00:00",
+      "lastAttemptedAt": "2026-12-17T05:54:03+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar",
       "data": {
@@ -644,8 +649,8 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-16T21:05:12+00:00",
-      "lastSuccessfulAt": "2026-12-16T21:05:12+00:00",
+      "lastAttemptedAt": "2026-12-17T05:54:03+00:00",
+      "lastSuccessfulAt": "2026-12-17T05:54:03+00:00",
       "errorCategory": null,
       "data": {
         "packages": [
@@ -659,17 +664,16 @@
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-16T21:05:12+00:00",
-      "lastSuccessfulAt": "2026-12-16T21:05:12+00:00",
+      "lastAttemptedAt": "2026-12-17T05:54:03+00:00",
+      "lastSuccessfulAt": "2026-12-17T05:54:03+00:00",
       "errorCategory": null,
       "data": {
-        "from": "2026-09-17",
-        "to": "2026-12-15",
+        "from": "2026-09-18",
+        "to": "2026-12-16",
         "packages": [
           "vfx-ui-anime"
         ],
         "daily": [
-          0,
           0,
           0,
           0,
@@ -758,10 +762,11 @@
           0,
           1,
           11,
-          2
+          2,
+          0
         ],
         "totals": {
-          "7": 32,
+          "7": 29,
           "30": 447,
           "90": 447
         }
