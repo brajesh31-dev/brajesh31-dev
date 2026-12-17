@@ -2,7 +2,7 @@
 
 Brajesh Kumar · [brajesh31-dev](https://github.com/brajesh31-dev) · previous username brajesh31 · [Portfolio](https://brajesh31.com/)
 
-123 eligible public repositories; 15 detected classifications; 52,114,788 detected bytes. Snapshot: 2026-12-17T13:08:20+00:00. Cached: False.
+123 eligible public repositories; 15 detected classifications; 52,114,788 detected bytes. Snapshot: 2026-12-17T17:02:46+00:00. Cached: False.
 
 Source: shared E07 repository inventory. Archived, disabled and forked repositories excluded. GitHub language bytes are not coding duration or skill. Primary languages count each repository once (unclassified separately).
 
@@ -47,7 +47,7 @@ Ordered by UTC creation timestamp descending, stable repository ID tie-break. La
 - [vela-nav](https://github.com/brajesh31-dev/vela-nav) — created 2026-12-17T01:14:20+00:00, pushed 2026-12-17T01:50:42+00:00; JavaScript: 26,085 bytes, HTML: 23,708 bytes, Python: 14,885 bytes, CSS: 1,890 bytes
 - [strata-roll](https://github.com/brajesh31-dev/strata-roll) — created 2026-12-17T00:29:02+00:00, pushed 2026-12-17T01:09:00+00:00; JavaScript: 45,761 bytes, HTML: 27,818 bytes, CSS: 24,114 bytes, Python: 13,493 bytes
 - [headland-cards](https://github.com/brajesh31-dev/headland-cards) — created 2026-12-16T23:45:42+00:00, pushed 2026-12-17T00:04:40+00:00; JavaScript: 30,307 bytes, HTML: 25,602 bytes, Python: 11,776 bytes, CSS: 9,663 bytes
-- [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) — created 2026-12-16T19:39:21+00:00, pushed 2026-12-16T22:12:53+00:00; JavaScript: 126,095 bytes, CSS: 23,864 bytes, HTML: 22,403 bytes, Python: 9,324 bytes
+- [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) — created 2026-12-16T19:39:21+00:00, pushed 2026-12-17T16:54:14+00:00; JavaScript: 126,095 bytes, CSS: 23,864 bytes, HTML: 22,403 bytes, Python: 9,324 bytes
 - [fieldplate-gallery-grid](https://github.com/brajesh31-dev/fieldplate-gallery-grid) — created 2026-12-16T19:00:33+00:00, pushed 2026-12-16T19:23:45+00:00; JavaScript: 103,401 bytes, CSS: 11,646 bytes, Python: 10,022 bytes, HTML: 4,450 bytes, Shell: 1,460 bytes
 - [arcflow-media-gallery](https://github.com/brajesh31-dev/arcflow-media-gallery) — created 2026-12-16T17:55:38+00:00, pushed 2026-12-16T18:33:55+00:00; JavaScript: 302,063 bytes, Python: 10,664 bytes, HTML: 1,485 bytes, CSS: 240 bytes
 - [pocketfold-ui](https://github.com/brajesh31-dev/pocketfold-ui) — created 2026-12-16T12:26:37+00:00, pushed 2026-12-16T16:52:16+00:00; JavaScript: 97,053 bytes, HTML: 16,000 bytes, Shell: 4,861 bytes
