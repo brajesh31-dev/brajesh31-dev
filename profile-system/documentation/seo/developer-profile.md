@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
+- [afterlight-book-flip](<https://github.com/brajesh31-dev/afterlight-book-flip>) · Nine browser-native UI components with live demos: a 3D book reader, photo reveals, drawing canvas, clocks, and motion galleries.
 - [Portfolio-Genesis](<https://github.com/brajesh31-dev/Portfolio-Genesis>) · BrajeshFolio developer portfolio and selected projects by Brajesh Kumar
 - [type-reveal-studio](<https://github.com/brajesh31-dev/type-reveal-studio>) · Interactive, browser-native typographic motion studies and accessible text reveals.
-- [night-arc-carousel](<https://github.com/brajesh31-dev/night-arc-carousel>) · Curved momentum carousel with original cobalt editorial imagery and accessible controls.
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
