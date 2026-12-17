@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
+- [Portfolio-Genesis](<https://github.com/brajesh31-dev/Portfolio-Genesis>) · BrajeshFolio developer portfolio and selected projects by Brajesh Kumar
 - [type-reveal-studio](<https://github.com/brajesh31-dev/type-reveal-studio>) · Interactive, browser-native typographic motion studies and accessible text reveals.
 - [night-arc-carousel](<https://github.com/brajesh31-dev/night-arc-carousel>) · Curved momentum carousel with original cobalt editorial imagery and accessible controls.
-- [SignalForge-AI](<https://github.com/brajesh31-dev/SignalForge-AI>) · SignalForge AI — An asynchronous AI ecosystem intelligence engine with intelligent data ingestion, entity resolution, LLM orchestration and structured exports. Built by Brajesh Kumar.
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
