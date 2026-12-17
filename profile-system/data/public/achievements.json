@@ -37,14 +37,14 @@
     {
       "metricId": "npm-packages",
       "label": "Published npm packages",
-      "value": 23,
-      "displayValue": "23",
+      "value": 208,
+      "displayValue": "208",
       "unit": "count",
       "source": "npm Registry",
-      "scope": "1 personal · 22 organization",
+      "scope": "1 personal · 207 organization",
       "measurementPeriod": null,
-      "lastSuccessfulAt": "2026-12-17T17:01:54+00:00",
-      "lastAttemptedAt": "2026-12-17T17:01:54+00:00",
+      "lastSuccessfulAt": "2026-12-17T22:07:26+00:00",
+      "lastAttemptedAt": "2026-12-17T22:07:26+00:00",
       "verificationStatus": "verified",
       "status": "current",
       "evidenceUrl": "https://registry.npmjs.org/-/v1/search?text=maintainer%3Abrajesh31"
@@ -61,8 +61,8 @@
         "from": "2026-11-17",
         "through": "2026-12-16"
       },
-      "lastSuccessfulAt": "2026-12-17T17:01:54+00:00",
-      "lastAttemptedAt": "2026-12-17T17:01:54+00:00",
+      "lastSuccessfulAt": "2026-12-17T22:07:26+00:00",
+      "lastAttemptedAt": "2026-12-17T22:07:26+00:00",
       "verificationStatus": "verified",
       "status": "current",
       "evidenceUrl": "https://docs.npmjs.com/about-the-public-npm-registry"
