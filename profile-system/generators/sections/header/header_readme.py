@@ -172,8 +172,11 @@ def present(config, snapshot, achievements, project, production):
         descriptions["wakatime"] = "All-time · tracking since " + config["waka"]["trackingStart"]
     if active:
         descriptions["github-time"] = f'Active github.com time · {active["from"]} to {active["through"]}'
+    if packages is not None:
+        org_count = sum(package.get("ownership") == "organization" for package in packages)
+        descriptions["npm-packages"] = f"{len(packages) - org_count} personal · {org_count} organization"
     if downloads:
-        descriptions["npm-downloads"] = f'{window} days through {downloads["to"]}'
+        descriptions["npm-downloads"] = f'Both · {window} days through {downloads["to"]}'
     if not graph:
         descriptions["contributions"] = "Public 365-day calendar · collection pending"
     for key, source in {"followers": "github", "repositories": "github", "total-stars": "github",
@@ -191,9 +194,10 @@ def present(config, snapshot, achievements, project, production):
         "event-distribution": {"value": len(events), "samples": [len(awards), participation],
                                "description": f"Awards & participation · {len(awards)} / {participation}"},
         "package-activity": {"value": values["npm-packages"], "samples": [len(packages)] if packages else [],
+                             "description": descriptions.get("npm-packages", "Personal + organization"),
                              "evidenceUrl": packages[0]["evidence"] if packages and len(packages) == 1 else None},
         "download-trend": {"value": npm_total, "samples": downloads.get("daily", [])[-window:],
-                           "description": f"Package adoption · {window} days" +
+                           "description": f"Both accounts · {window} days" +
                            (f' through {downloads["to"]}' if downloads else "")},
     }
     selected = project["projects"][project["activeProject"]]

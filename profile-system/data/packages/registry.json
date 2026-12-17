@@ -8,10 +8,12 @@
       "evidence": "https://registry.npmjs.org/vfx-ui-anime/latest"
     }
   ],
-  "candidates": [
-    "mechmotion-ui",
-    "grainmotion-ui",
-    "pinmotion-ui",
-    "prismora-ui"
-  ]
+  "discovery": {
+    "maintainer": "brajesh31",
+    "scope": "brajesh31-dev",
+    "repositoryOwners": [
+      "brajesh31",
+      "brajesh31-dev"
+    ]
+  }
 }

@@ -2,6 +2,7 @@
 
 import base64
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 import json
 import math
 import os
@@ -237,21 +238,101 @@ def github_time(config, token, fetch=request):
             "through": result["through"], "domain": config["domain"]}
 
 
+def npm_packument(name, fetch):
+    return fetch(f"https://registry.npmjs.org/{quote(name, safe='')}")
+
+
+def npm_real_versions(document):
+    return {version: package for version, package in document["versions"].items()
+            if version != "0.0.0-stage"}
+
+
+def npm_first_release(document, real):
+    if not real:
+        return None
+    published = [document["time"][version] for version in real]
+    return min(date.fromisoformat(value[:10]) for value in published).isoformat()
+
+
+def npm_discover(config, fetch):
+    # npm's scope text search is fuzzy; the maintainer filter supplies candidates,
+    # not ownership evidence. Verify each candidate against its full packument.
+    maintainer, scope = config["maintainer"], config["scope"]
+    if not all(re.fullmatch(r"[a-z0-9][a-z0-9-]*", x) for x in (maintainer, scope)):
+        raise SourceError("invalid_npm_discovery")
+    size = 250
+    names = set()
+    for offset in range(0, 1000, size):
+        query = urlencode({"text": f"maintainer:{maintainer}", "size": size, "from": offset})
+        result = fetch(f"https://registry.npmjs.org/-/v1/search?{query}")
+        rows = result["objects"]
+        for row in rows:
+            package = row["package"]
+            name = package["name"]
+            if re.fullmatch(rf"@{re.escape(scope)}/[a-z0-9][a-z0-9._-]*", name) or (
+                    re.fullmatch(r"[a-z0-9][a-z0-9._-]*", name)
+                    and package.get("publisher", {}).get("username") == maintainer):
+                names.add(name)
+        if offset + len(rows) >= integer(result["total"]):
+            return sorted(names)
+        if not rows:
+            raise SourceError("incomplete_npm_search")
+    raise SourceError("npm_inventory_limit")
+
+
 def package_registry(config, fetch=request):
-    verified = []
-    seen = set()
+    verified = {}
+    settings = config.get("discovery")
     for package in config["packages"]:
         name = package["name"]
-        if name in seen:
+        if name in verified:
             continue
-        seen.add(name)
-        result = fetch(f"https://registry.npmjs.org/{quote(name, safe='')}/latest")
+        path = f"https://registry.npmjs.org/{quote(name, safe='')}"
+        result = fetch(path + "/latest")
         repository = result["repository"]["url"].removeprefix("git+https://").removesuffix(".git").rstrip("/")
         if (result["name"] != name or repository.casefold() != package["repository"].casefold()
                 or package["maintainer"] not in {maintainer["name"] for maintainer in result["maintainers"]}):
             raise SourceError("package_ownership_mismatch")
-        verified.append({"name": name, "evidence": package["evidence"]})
-    return {"packages": sorted(verified, key=lambda item: item["name"])}
+        if result.get("version") != "0.0.0-stage":
+            verified[name] = {"name": name, "evidence": package["evidence"], "ownership": "personal"}
+            if settings:
+                document = npm_packument(name, fetch)
+                verified[name]["firstPublicDate"] = npm_first_release(document, npm_real_versions(document))
+
+    if settings:
+        scope = settings["scope"]
+        account = settings["maintainer"]
+        owners = {owner.casefold() for owner in settings["repositoryOwners"]}
+
+        def confirm(name):
+            try:
+                document = npm_packument(name, fetch)
+            except SourceError as error:
+                if str(error) == "http_404":
+                    return None  # Search can temporarily index an unpublished package.
+                raise
+            if document["name"] != name or account not in {
+                    person["name"] for person in document["maintainers"]}:
+                raise SourceError("package_ownership_mismatch")
+            real = npm_real_versions(document)
+            if not real:
+                return None
+            is_org = name.startswith(f"@{scope}/")
+            if not is_org:
+                latest = real.get(document.get("dist-tags", {}).get("latest")) or next(iter(real.values()))
+                remote = latest.get("repository") or document.get("repository") or {}
+                url = remote if isinstance(remote, str) else remote.get("url", "")
+                parsed = urlsplit(url.removeprefix("git+"))
+                if parsed.hostname != "github.com" or parsed.path.lstrip("/").split("/", 1)[0].casefold() not in owners:
+                    return None  # A maintainer may also contribute to someone else's package.
+            return {"name": name, "ownership": "organization" if is_org else "personal",
+                    "evidence": f"https://registry.npmjs.org/{quote(name, safe='')}",
+                    "firstPublicDate": npm_first_release(document, real)}
+
+        names = [name for name in npm_discover(settings, fetch) if name not in verified]
+        with ThreadPoolExecutor(max_workers=5) as pool:
+            verified.update({item["name"]: item for item in pool.map(confirm, names) if item})
+    return {"packages": sorted(verified.values(), key=lambda item: item["name"])}
 
 
 def npm_downloads(registry, windows, today, fetch=request):
@@ -259,16 +340,26 @@ def npm_downloads(registry, windows, today, fetch=request):
     start = end - timedelta(days=max(windows) - 1)
     ticks = [(start + timedelta(days=i)).isoformat() for i in range(max(windows))]
     totals = dict.fromkeys(ticks, 0)
-    packages = sorted({item["name"] for item in registry["packages"]})
-    for name in packages:
-        result = fetch(f"https://api.npmjs.org/downloads/range/{start}:{end}/{quote(name, safe='')}")
+    packages = {item["name"]: item for item in registry["packages"]}
+
+    def read(item):
+        first = item.get("firstPublicDate")
+        eligible = [day for day in ticks if first is None or day >= first]
+        if not eligible:
+            return {}  # First real release is newer than the closed reporting window.
+        name = item["name"]
+        result = fetch(f"https://api.npmjs.org/downloads/range/{eligible[0]}:{end}/{quote(name, safe='')}")
         rows = result["downloads"]
         days = {row["day"]: integer(row["downloads"]) for row in rows}
-        if (result["package"] != name or len(rows) != len(days) or set(days) != set(totals)):
+        if (result["package"] != name or len(rows) != len(days) or set(days) != set(eligible)):
             raise SourceError("incomplete_download_history")
-        for day, count in days.items():
-            totals[day] += count
-    return {"from": str(start), "to": str(end), "packages": packages, "daily": list(totals.values()),
+        return days
+
+    with ThreadPoolExecutor(max_workers=5) as pool:
+        for series in pool.map(read, packages.values()):
+            for day, count in series.items():
+                totals[day] += count
+    return {"from": str(start), "to": str(end), "packages": sorted(packages), "daily": list(totals.values()),
             "totals": {str(days): sum(list(totals.values())[-days:]) for days in windows}}
 
 

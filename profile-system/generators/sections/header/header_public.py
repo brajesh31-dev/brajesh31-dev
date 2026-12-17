@@ -16,8 +16,8 @@ SOURCES = {
 URLS = {
     "graphql": "https://docs.github.com/en/graphql/reference/objects#contributionscollection",
     "pullRequests": "https://github.com/search?q=author%3Abrajesh31-dev+is%3Apr+is%3Apublic&type=pullrequests",
-    "registry": "https://registry.npmjs.org/vfx-ui-anime/latest",
-    "downloads": "https://api.npmjs.org/downloads/point/last-month/vfx-ui-anime",
+    "registry": "https://registry.npmjs.org/-/v1/search?text=maintainer%3Abrajesh31",
+    "downloads": "https://docs.npmjs.com/about-the-public-npm-registry",
 }
 PAGES = {"github": "github-statistics", "developer-activity": "developer-activity", "achievements": "achievements"}
 
@@ -183,8 +183,16 @@ def markdown(page):
             lines.append(f'- **{cell(event["event"])}** · {cell(event["result"])} ({cell(event["verificationStatus"])})')
     if "packages" in page:
         lines.extend(("", "## Published packages", ""))
-        for package in page["packages"]:
-            lines.append(f'- [{cell(package["name"])}](https://www.npmjs.com/package/{package["name"]})')
+        for owner, heading in (("personal", "Personal (brajesh31)"),
+                               ("organization", "Organization (@brajesh31-dev)")):
+            catalog = [package for package in page["packages"] if package.get("ownership", "personal") == owner]
+            if catalog:
+                lines.extend((f"### {heading}", ""))
+            for package in catalog:
+                lines.append(f'- [{cell(package["name"])}](https://www.npmjs.com/package/{package["name"]})')
+            if catalog:
+                lines.append("")
+        lines.append("Download totals cover both lists through the date shown. A package’s first real release must fall inside or before the window to contribute; staged placeholders are not releases.")
     if any(metric["metricId"] == "contributions" for metric in page.get("metrics", [])):
         lines.extend(("", "## Contributions", "",
                       "See the contribution calendar on the GitHub profile for day-by-day activity. "

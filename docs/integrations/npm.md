@@ -1,7 +1,21 @@
 # npm registry and downloads
 
-[Registry inventory](../../profile-system/data/packages/registry.json), [integration config](../../profile-system/config/integrations/npm.json) and [header collector](../../profile-system/generators/analytics/header_sources.py) govern the public package metrics.
+The public profile combines personal packages maintained by `brajesh31` and
+public releases from the `@brajesh31-dev` organization after inspecting npm registry metadata.
+The [registry configuration](../../profile-system/data/packages/registry.json)
+pins the personal reference and defines the maintainer and allowed scope. The
+[header collector](../../profile-system/generators/analytics/header_sources.py)
+deduplicates names and checks exact package name, maintainer, and scope against
+npm registry records. Additional unscoped packages must also point to one of the
+developer’s GitHub accounts. A package with only the `0.0.0-stage` placeholder has
+no public release and is not counted.
 
-The collector deduplicates configured names, requests registry.npmjs.org/<name>/latest, and verifies package name, normalized repository URL and configured maintainer against returned metadata. A mismatch fails collection rather than attributing another package to this profile. Downloads use api.npmjs.org/downloads/range, ending yesterday, with configured 7-, 30- and 90-day windows (30 primary). Every expected day must be present exactly once for each package; totals aggregate the validated series. This is download activity, not unique users or installed copies.
+The npm downloads API provides 7-, 30-, and 90-day windows ending yesterday
+(30 days primary). Totals combine every eligible package in the same validated
+inventory. Days before a package’s first public release do not contribute.
+Each eligible day must be present exactly once; unavailable series are not
+treated as zero. These are download events, not unique users or installed copies.
 
-The downloads operation requires current verified registry data and a nonempty package set. Otherwise it is unavailable. On error, previous data may remain attached to a failed source status. Check package ownership evidence, exact dates and coverage; do not silently substitute zero for incomplete series. No npm publishing token is used by these workflows, and this integration is not an npm release pipeline.
+See [Engineering Impact](../../profile-system/documentation/seo/engineering-impact.md#published-packages)
+for the verified personal and organization package list. This collection uses
+public endpoints only and does not use publishing credentials.

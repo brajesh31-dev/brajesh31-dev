@@ -220,6 +220,44 @@ class SourceTests(unittest.TestCase):
             api.npm_downloads(registry, [1, 2], date(2026, 12, 6),
                               lambda *_: {"package": "test", "downloads": dates[:1]})
 
+    def test_npm_discovery_combines_accounts_and_excludes_staged_placeholders(self):
+        org = "@brajesh31-dev"
+        stable = org + "/public"
+        placeholder = org + "/awaiting-review"
+        personal = "second-personal"
+        first = "2026-12-06T12:00:00Z"
+        def record(name, real=True):
+            versions = {"0.0.0-stage": {}}
+            if real:
+                versions["1.0.0"] = {"repository": {"url": "git+https://github.com/Brajesh31/project.git"}}
+            return {"name": name, "maintainers": [{"name": "brajesh31"}], "versions": versions,
+                    "time": {"0.0.0-stage": "2026-12-05T12:00:00Z", "1.0.0": first}}
+        records = {name.replace("@", "%40").replace("/", "%2F"): record(name, name != placeholder)
+                   for name in (stable, placeholder, personal)}
+
+        def fetch(url, *_):
+            if "/-/v1/search?" in url:
+                names = (stable, placeholder, personal, "@other-org/unrelated", stable)
+                return {"total": len(names), "objects": [
+                    {"package": {"name": name, "publisher": {"username": "brajesh31"}}} for name in names]}
+            return records[url.rsplit("/", 1)[1]]
+
+        registry = api.package_registry({"packages": [], "discovery": {
+            "maintainer": "brajesh31", "scope": "brajesh31-dev", "repositoryOwners": ["brajesh31"]}}, fetch)
+        self.assertEqual([(x["name"], x["ownership"], x["firstPublicDate"]) for x in registry["packages"]],
+                         [(stable, "organization", "2026-12-06"), (personal, "personal", "2026-12-06")])
+
+        def download_fetch(url, *_):
+            self.assertIn("/2026-12-06:2026-12-06/", url)
+            name = stable if "%2F" in url else personal
+            return {"package": name, "downloads": [{"day": "2026-12-06", "downloads": 3 if name == stable else 2}]}
+        data = api.npm_downloads(registry, [2], date(2026, 12, 7), download_fetch)
+        self.assertEqual(data["daily"], [0, 5])
+        self.assertEqual(data["totals"], {"2": 5})
+        before = api.npm_downloads(registry, [1], date(2026, 12, 6),
+                                   lambda *_: self.fail("New releases are outside the closed window"))
+        self.assertEqual(before["totals"], {"1": 0})
+
     def test_workflow_publication_is_scoped(self):
         workflow = (SYSTEM.parent / ".github/workflows/update-profile-header.yml").read_text(encoding="utf-8")
         publish = (SYSTEM / "generators/utilities/publish-header.sh").read_text(encoding="utf-8")
