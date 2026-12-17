@@ -20,27 +20,27 @@
   ],
   "recentRepositories": [
     {
-      "name": "afterlight-book-flip",
-      "url": "https://github.com/brajesh31-dev/afterlight-book-flip",
-      "description": "Browser-native 3D page turning with real paper curl, local PDF import, and a 22-page interactive magazine.",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-16T21:04:02+00:00",
+      "name": "type-reveal-studio",
+      "url": "https://github.com/brajesh31-dev/type-reveal-studio",
+      "description": "Interactive, browser-native typographic motion studies and accessible text reveals.",
+      "language": "HTML",
+      "pushedAt": "2026-12-17T03:04:04+00:00",
       "stars": 0
     },
     {
-      "name": "fieldplate-gallery-grid",
-      "url": "https://github.com/brajesh31-dev/fieldplate-gallery-grid",
-      "description": "20 lightweight Web Components and live previews for photography, image grids, and media galleries.",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-16T19:23:45+00:00",
+      "name": "night-arc-carousel",
+      "url": "https://github.com/brajesh31-dev/night-arc-carousel",
+      "description": "Curved momentum carousel with original cobalt editorial imagery and accessible controls.",
+      "language": "HTML",
+      "pushedAt": "2026-12-17T02:55:13+00:00",
       "stars": 0
     },
     {
-      "name": "arcflow-media-gallery",
-      "url": "https://github.com/brajesh31-dev/arcflow-media-gallery",
-      "description": "19 browser-native image and video galleries with live demos, motion controls, and individual npm and shadcn installs.",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-16T18:33:55+00:00",
+      "name": "SignalForge-AI",
+      "url": "https://github.com/brajesh31-dev/SignalForge-AI",
+      "description": "SignalForge AI — An asynchronous AI ecosystem intelligence engine with intelligent data ingestion, entity resolution, LLM orchestration and structured exports. Built by Brajesh Kumar.",
+      "language": "Python",
+      "pushedAt": "2026-12-17T02:55:10+00:00",
       "stars": 0
     }
   ],
@@ -95,19 +95,19 @@
   "languages": [
     {
       "name": "JavaScript",
-      "repositories": 86
+      "repositories": 89
     },
     {
       "name": "Python",
       "repositories": 17
     },
     {
-      "name": "TypeScript",
+      "name": "HTML",
       "repositories": 6
     },
     {
-      "name": "HTML",
-      "repositories": 4
+      "name": "TypeScript",
+      "repositories": 6
     },
     {
       "name": "Jupyter Notebook",
@@ -123,21 +123,21 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-16T21:05:12+00:00",
-      "lastSuccessfulAt": "2026-12-16T21:05:12+00:00",
+      "lastAttemptedAt": "2026-12-17T05:54:03+00:00",
+      "lastSuccessfulAt": "2026-12-17T05:54:03+00:00",
       "errorCategory": null
     },
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-16T21:05:12+00:00",
-      "lastSuccessfulAt": "2026-12-16T21:05:12+00:00",
+      "lastAttemptedAt": "2026-12-17T05:54:03+00:00",
+      "lastSuccessfulAt": "2026-12-17T05:54:03+00:00",
       "errorCategory": null
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-16T21:05:12+00:00",
+      "lastAttemptedAt": "2026-12-17T05:54:03+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar"
     },
@@ -165,15 +165,15 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-16T21:05:12+00:00",
-      "lastSuccessfulAt": "2026-12-16T21:05:12+00:00",
+      "lastAttemptedAt": "2026-12-17T05:54:03+00:00",
+      "lastSuccessfulAt": "2026-12-17T05:54:03+00:00",
       "errorCategory": null
     },
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-16T21:05:12+00:00",
-      "lastSuccessfulAt": "2026-12-16T21:05:12+00:00",
+      "lastAttemptedAt": "2026-12-17T05:54:03+00:00",
+      "lastSuccessfulAt": "2026-12-17T05:54:03+00:00",
       "errorCategory": null
     },
     "achievements": {
