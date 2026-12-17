@@ -1,21 +1,93 @@
 {
-  "generatedAt": "2026-12-16T15:57:15.236Z",
+  "generatedAt": "2026-12-17T11:39:42.213Z",
   "source": "GitHub REST API public profile and repositories",
   "profile": {
     "login": "brajesh31-dev",
-    "publicRepos": 115,
-    "followers": 4,
-    "following": 57
+    "publicRepos": 123,
+    "followers": 13,
+    "following": 100
   },
   "repositories": [
     {
-      "name": "pocketfold-ui",
-      "url": "https://github.com/brajesh31-dev/pocketfold-ui",
-      "description": "Light editorial Web Components by Brajesh Kumar, starting with an interactive folder reveal and a standalone motion engine.",
+      "name": "type-reveal-studio",
+      "url": "https://github.com/brajesh31-dev/type-reveal-studio",
+      "description": "Interactive, browser-native typographic motion studies and accessible text reveals.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-17T03:04:09Z"
+    },
+    {
+      "name": "night-arc-carousel",
+      "url": "https://github.com/brajesh31-dev/night-arc-carousel",
+      "description": "Curved momentum carousel with original cobalt editorial imagery and accessible controls.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-17T02:52:25Z"
+    },
+    {
+      "name": "vela-nav",
+      "url": "https://github.com/brajesh31-dev/vela-nav",
+      "description": "Interactive navigation components with original artwork, responsive menus, and live demos.",
       "stars": 0,
       "forks": 0,
       "language": "JavaScript",
-      "updatedAt": "2026-12-16T12:30:53Z"
+      "updatedAt": "2026-12-17T02:32:54Z"
+    },
+    {
+      "name": "strata-roll",
+      "url": "https://github.com/brajesh31-dev/strata-roll",
+      "description": "Browser-native galleries for visual archives, with live previews and standalone components.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-17T00:40:01Z"
+    },
+    {
+      "name": "headland-cards",
+      "url": "https://github.com/brajesh31-dev/headland-cards",
+      "description": "Browser-native image reveals and disclosures, with interactive demos and standalone component installs.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-16T23:57:09Z"
+    },
+    {
+      "name": "afterlight-book-flip",
+      "url": "https://github.com/brajesh31-dev/afterlight-book-flip",
+      "description": "Nine browser-native UI components with live demos: a 3D book reader, photo reveals, drawing canvas, clocks, and motion galleries.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-16T22:10:43Z"
+    },
+    {
+      "name": "fieldplate-gallery-grid",
+      "url": "https://github.com/brajesh31-dev/fieldplate-gallery-grid",
+      "description": "20 lightweight Web Components and live previews for photography, image grids, and media galleries.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-16T19:06:57Z"
+    },
+    {
+      "name": "arcflow-media-gallery",
+      "url": "https://github.com/brajesh31-dev/arcflow-media-gallery",
+      "description": "19 browser-native image and video galleries with live demos, motion controls, and individual npm and shadcn installs.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-16T18:29:35Z"
+    },
+    {
+      "name": "pocketfold-ui",
+      "url": "https://github.com/brajesh31-dev/pocketfold-ui",
+      "description": "Seven tactile paper interactions by Brajesh Kumar, with live demos, Web Components, optional sound, and 3D instruments.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-16T16:44:04Z"
     },
     {
       "name": "lantern-ledger-ui",
@@ -1045,15 +1117,15 @@
     }
   ],
   "languages": {
-    "JavaScript": 23484633,
-    "HTML": 5192893,
-    "TypeScript": 3763687,
-    "CSS": 373344,
-    "Python": 5315661,
+    "HTML": 5386284,
+    "JavaScript": 24230169,
+    "Python": 5416314,
+    "CSS": 446874,
+    "Shell": 36246,
+    "TypeScript": 3763508,
     "Jupyter Notebook": 12759595,
     "PowerShell": 30219,
     "MATLAB": 12312,
-    "Shell": 29925,
     "HCL": 10983,
     "Dockerfile": 12920,
     "SCSS": 7828,
