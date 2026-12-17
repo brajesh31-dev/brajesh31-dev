@@ -37,17 +37,17 @@
     {
       "metricId": "npm-packages",
       "label": "Published npm packages",
-      "value": 1,
-      "displayValue": "1",
+      "value": 23,
+      "displayValue": "23",
       "unit": "count",
       "source": "npm Registry",
-      "scope": "Registry-verified packages",
+      "scope": "1 personal · 22 organization",
       "measurementPeriod": null,
-      "lastSuccessfulAt": "2026-12-17T13:07:38+00:00",
-      "lastAttemptedAt": "2026-12-17T13:07:38+00:00",
+      "lastSuccessfulAt": "2026-12-17T17:01:54+00:00",
+      "lastAttemptedAt": "2026-12-17T17:01:54+00:00",
       "verificationStatus": "verified",
       "status": "current",
-      "evidenceUrl": "https://registry.npmjs.org/vfx-ui-anime/latest"
+      "evidenceUrl": "https://registry.npmjs.org/-/v1/search?text=maintainer%3Abrajesh31"
     },
     {
       "metricId": "npm-downloads",
@@ -56,16 +56,16 @@
       "displayValue": "451",
       "unit": "count",
       "source": "npm Downloads",
-      "scope": "30 days through 2026-12-16",
+      "scope": "Both · 30 days through 2026-12-16",
       "measurementPeriod": {
         "from": "2026-11-17",
         "through": "2026-12-16"
       },
-      "lastSuccessfulAt": "2026-12-17T13:07:38+00:00",
-      "lastAttemptedAt": "2026-12-17T13:07:38+00:00",
+      "lastSuccessfulAt": "2026-12-17T17:01:54+00:00",
+      "lastAttemptedAt": "2026-12-17T17:01:54+00:00",
       "verificationStatus": "verified",
       "status": "current",
-      "evidenceUrl": "https://api.npmjs.org/downloads/point/last-month/vfx-ui-anime"
+      "evidenceUrl": "https://docs.npmjs.com/about-the-public-npm-registry"
     }
   ],
   "events": [
