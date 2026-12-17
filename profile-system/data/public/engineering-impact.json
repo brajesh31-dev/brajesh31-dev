@@ -46,19 +46,19 @@
     {
       "metricId": "package-activity",
       "label": "npm packages",
-      "value": 1,
-      "displayValue": "1",
+      "value": 23,
+      "displayValue": "23",
       "unit": "count",
       "source": "npm Registry",
-      "scope": "Published libraries",
+      "scope": "1 personal · 22 organization",
       "measurementPeriod": null,
-      "lastSuccessfulAt": "2026-12-17T13:07:38+00:00",
-      "lastAttemptedAt": "2026-12-17T13:07:38+00:00",
+      "lastSuccessfulAt": "2026-12-17T17:01:54+00:00",
+      "lastAttemptedAt": "2026-12-17T17:01:54+00:00",
       "verificationStatus": "verified",
       "status": "current",
-      "evidenceUrl": "https://registry.npmjs.org/vfx-ui-anime/latest",
+      "evidenceUrl": "https://registry.npmjs.org/-/v1/search?text=maintainer%3Abrajesh31",
       "samples": [
-        1
+        23
       ]
     },
     {
@@ -68,16 +68,16 @@
       "displayValue": "451",
       "unit": "count",
       "source": "npm Downloads",
-      "scope": "Package adoption · 30 days through 2026-12-16",
+      "scope": "Both accounts · 30 days through 2026-12-16",
       "measurementPeriod": {
         "from": "2026-11-17",
         "through": "2026-12-16"
       },
-      "lastSuccessfulAt": "2026-12-17T13:07:38+00:00",
-      "lastAttemptedAt": "2026-12-17T13:07:38+00:00",
+      "lastSuccessfulAt": "2026-12-17T17:01:54+00:00",
+      "lastAttemptedAt": "2026-12-17T17:01:54+00:00",
       "verificationStatus": "verified",
       "status": "current",
-      "evidenceUrl": "https://api.npmjs.org/downloads/point/last-month/vfx-ui-anime",
+      "evidenceUrl": "https://docs.npmjs.com/about-the-public-npm-registry",
       "samples": [
         0,
         0,
@@ -115,8 +115,142 @@
   "visualStatus": "Profile metrics",
   "packages": [
     {
+      "name": "@brajesh31-dev/counter",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcounter",
+      "firstPublicDate": "2026-12-17"
+    },
+    {
+      "name": "@brajesh31-dev/crate-layout",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcrate-layout",
+      "firstPublicDate": "2026-12-17"
+    },
+    {
+      "name": "@brajesh31-dev/crop-frame",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcrop-frame",
+      "firstPublicDate": "2026-12-17"
+    },
+    {
+      "name": "@brajesh31-dev/curved-carousel",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcurved-carousel",
+      "firstPublicDate": "2026-12-17"
+    },
+    {
+      "name": "@brajesh31-dev/custody-trail",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcustody-trail",
+      "firstPublicDate": "2026-12-17"
+    },
+    {
+      "name": "@brajesh31-dev/display-fit-gauge",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fdisplay-fit-gauge",
+      "firstPublicDate": "2026-12-17"
+    },
+    {
+      "name": "@brajesh31-dev/drawing-canvas",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fdrawing-canvas",
+      "firstPublicDate": "2026-12-17"
+    },
+    {
+      "name": "@brajesh31-dev/drift-atlas",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fdrift-atlas",
+      "firstPublicDate": "2026-12-17"
+    },
+    {
+      "name": "@brajesh31-dev/edition-proof",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fedition-proof",
+      "firstPublicDate": "2026-12-17"
+    },
+    {
+      "name": "@brajesh31-dev/enamel-orbit-ui",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fenamel-orbit-ui",
+      "firstPublicDate": "2026-12-17"
+    },
+    {
+      "name": "@brajesh31-dev/enamel-orbit-ui-bloom-glint",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fenamel-orbit-ui-bloom-glint",
+      "firstPublicDate": "2026-12-17"
+    },
+    {
+      "name": "@brajesh31-dev/enamel-orbit-ui-cool-halo",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fenamel-orbit-ui-cool-halo",
+      "firstPublicDate": "2026-12-17"
+    },
+    {
+      "name": "@brajesh31-dev/enamel-orbit-ui-furnace-aperture",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fenamel-orbit-ui-furnace-aperture",
+      "firstPublicDate": "2026-12-17"
+    },
+    {
+      "name": "@brajesh31-dev/enamel-orbit-ui-glass-clarity",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fenamel-orbit-ui-glass-clarity",
+      "firstPublicDate": "2026-12-17"
+    },
+    {
+      "name": "@brajesh31-dev/enamel-orbit-ui-sector-gauge",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fenamel-orbit-ui-sector-gauge",
+      "firstPublicDate": "2026-12-17"
+    },
+    {
+      "name": "@brajesh31-dev/enamel-orbit-ui-wire-loop",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fenamel-orbit-ui-wire-loop",
+      "firstPublicDate": "2026-12-17"
+    },
+    {
+      "name": "@brajesh31-dev/exhibit-filter",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fexhibit-filter",
+      "firstPublicDate": "2026-12-17"
+    },
+    {
+      "name": "@brajesh31-dev/exhibition-sequence",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fexhibition-sequence",
+      "firstPublicDate": "2026-12-17"
+    },
+    {
+      "name": "@brajesh31-dev/expand-image-cards",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fexpand-image-cards",
+      "firstPublicDate": "2026-12-17"
+    },
+    {
+      "name": "@brajesh31-dev/exposure-ledger",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fexposure-ledger",
+      "firstPublicDate": "2026-12-17"
+    },
+    {
+      "name": "@brajesh31-dev/feldspar-lab-ui",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffeldspar-lab-ui",
+      "firstPublicDate": "2026-12-17"
+    },
+    {
+      "name": "@brajesh31-dev/fieldplate-asymmetrical-grid",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffieldplate-asymmetrical-grid",
+      "firstPublicDate": "2026-12-17"
+    },
+    {
       "name": "vfx-ui-anime",
-      "evidence": "https://registry.npmjs.org/vfx-ui-anime/latest"
+      "evidence": "https://registry.npmjs.org/vfx-ui-anime/latest",
+      "ownership": "personal",
+      "firstPublicDate": "2026-11-20"
     }
   ],
   "events": [
