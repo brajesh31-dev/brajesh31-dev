@@ -4,15 +4,23 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-17T13:07:38+00:00",
-      "lastSuccessfulAt": "2026-12-17T13:07:38+00:00",
+      "lastAttemptedAt": "2026-12-17T17:01:54+00:00",
+      "lastSuccessfulAt": "2026-12-17T17:01:54+00:00",
       "errorCategory": null,
       "data": {
-        "followers": 13,
+        "followers": 17,
         "repositories": 123,
         "stars": 0,
         "createdAt": "2025-01-27",
         "recent": [
+          {
+            "name": "afterlight-book-flip",
+            "url": "https://github.com/brajesh31-dev/afterlight-book-flip",
+            "description": "Nine browser-native UI components with live demos: a 3D book reader, photo reveals, drawing canvas, clocks, and motion galleries.",
+            "language": "JavaScript",
+            "pushedAt": "2026-12-17T16:54:14+00:00",
+            "stars": 0
+          },
           {
             "name": "Portfolio-Genesis",
             "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
@@ -27,14 +35,6 @@
             "description": "Interactive, browser-native typographic motion studies and accessible text reveals.",
             "language": "HTML",
             "pushedAt": "2026-12-17T03:04:04+00:00",
-            "stars": 0
-          },
-          {
-            "name": "night-arc-carousel",
-            "url": "https://github.com/brajesh31-dev/night-arc-carousel",
-            "description": "Curved momentum carousel with original cobalt editorial imagery and accessible controls.",
-            "language": "HTML",
-            "pushedAt": "2026-12-17T02:55:13+00:00",
             "stars": 0
           }
         ],
@@ -287,8 +287,8 @@
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-17T13:07:38+00:00",
-      "lastSuccessfulAt": "2026-12-17T13:07:38+00:00",
+      "lastAttemptedAt": "2026-12-17T17:01:54+00:00",
+      "lastSuccessfulAt": "2026-12-17T17:01:54+00:00",
       "errorCategory": null,
       "data": {
         "total": 6,
@@ -299,7 +299,7 @@
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-17T13:07:38+00:00",
+      "lastAttemptedAt": "2026-12-17T17:01:54+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar",
       "data": {
@@ -649,14 +649,148 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-17T13:07:38+00:00",
-      "lastSuccessfulAt": "2026-12-17T13:07:38+00:00",
+      "lastAttemptedAt": "2026-12-17T17:01:54+00:00",
+      "lastSuccessfulAt": "2026-12-17T17:01:54+00:00",
       "errorCategory": null,
       "data": {
         "packages": [
           {
+            "name": "@brajesh31-dev/counter",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcounter",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/crate-layout",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcrate-layout",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/crop-frame",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcrop-frame",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/curved-carousel",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcurved-carousel",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/custody-trail",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcustody-trail",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/display-fit-gauge",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fdisplay-fit-gauge",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/drawing-canvas",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fdrawing-canvas",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/drift-atlas",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fdrift-atlas",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/edition-proof",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fedition-proof",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/enamel-orbit-ui",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fenamel-orbit-ui",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/enamel-orbit-ui-bloom-glint",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fenamel-orbit-ui-bloom-glint",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/enamel-orbit-ui-cool-halo",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fenamel-orbit-ui-cool-halo",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/enamel-orbit-ui-furnace-aperture",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fenamel-orbit-ui-furnace-aperture",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/enamel-orbit-ui-glass-clarity",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fenamel-orbit-ui-glass-clarity",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/enamel-orbit-ui-sector-gauge",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fenamel-orbit-ui-sector-gauge",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/enamel-orbit-ui-wire-loop",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fenamel-orbit-ui-wire-loop",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/exhibit-filter",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fexhibit-filter",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/exhibition-sequence",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fexhibition-sequence",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/expand-image-cards",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fexpand-image-cards",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/exposure-ledger",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fexposure-ledger",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/feldspar-lab-ui",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffeldspar-lab-ui",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/fieldplate-asymmetrical-grid",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffieldplate-asymmetrical-grid",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
             "name": "vfx-ui-anime",
-            "evidence": "https://registry.npmjs.org/vfx-ui-anime/latest"
+            "evidence": "https://registry.npmjs.org/vfx-ui-anime/latest",
+            "ownership": "personal",
+            "firstPublicDate": "2026-11-20"
           }
         ]
       }
@@ -664,13 +798,35 @@
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-17T13:07:38+00:00",
-      "lastSuccessfulAt": "2026-12-17T13:07:38+00:00",
+      "lastAttemptedAt": "2026-12-17T17:01:54+00:00",
+      "lastSuccessfulAt": "2026-12-17T17:01:54+00:00",
       "errorCategory": null,
       "data": {
         "from": "2026-09-18",
         "to": "2026-12-16",
         "packages": [
+          "@brajesh31-dev/counter",
+          "@brajesh31-dev/crate-layout",
+          "@brajesh31-dev/crop-frame",
+          "@brajesh31-dev/curved-carousel",
+          "@brajesh31-dev/custody-trail",
+          "@brajesh31-dev/display-fit-gauge",
+          "@brajesh31-dev/drawing-canvas",
+          "@brajesh31-dev/drift-atlas",
+          "@brajesh31-dev/edition-proof",
+          "@brajesh31-dev/enamel-orbit-ui",
+          "@brajesh31-dev/enamel-orbit-ui-bloom-glint",
+          "@brajesh31-dev/enamel-orbit-ui-cool-halo",
+          "@brajesh31-dev/enamel-orbit-ui-furnace-aperture",
+          "@brajesh31-dev/enamel-orbit-ui-glass-clarity",
+          "@brajesh31-dev/enamel-orbit-ui-sector-gauge",
+          "@brajesh31-dev/enamel-orbit-ui-wire-loop",
+          "@brajesh31-dev/exhibit-filter",
+          "@brajesh31-dev/exhibition-sequence",
+          "@brajesh31-dev/expand-image-cards",
+          "@brajesh31-dev/exposure-ledger",
+          "@brajesh31-dev/feldspar-lab-ui",
+          "@brajesh31-dev/fieldplate-asymmetrical-grid",
           "vfx-ui-anime"
         ],
         "daily": [
