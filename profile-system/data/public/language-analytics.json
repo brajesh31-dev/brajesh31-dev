@@ -2,17 +2,17 @@
   "version": 1,
   "username": "brajesh31-dev",
   "source": "project-universe.json",
-  "generatedAt": "2026-12-16T21:06:14+00:00",
+  "generatedAt": "2026-12-17T05:54:42+00:00",
   "cached": false,
-  "repositoryCount": 118,
-  "totalBytes": 51531446,
+  "repositoryCount": 123,
+  "totalBytes": 52114788,
   "languages": {
-    "JavaScript": 23952310,
+    "JavaScript": 24227653,
     "Jupyter Notebook": 12759595,
-    "Python": 5341257,
-    "HTML": 5208945,
+    "Python": 5416314,
+    "HTML": 5384472,
     "TypeScript": 3763508,
-    "CSS": 388926,
+    "CSS": 446341,
     "Shell": 36246,
     "PowerShell": 30219,
     "Dockerfile": 12920,
@@ -24,10 +24,10 @@
     "Batchfile": 951
   },
   "primaryLanguages": {
-    "JavaScript": 86,
+    "JavaScript": 89,
     "Python": 17,
+    "HTML": 6,
     "TypeScript": 6,
-    "HTML": 4,
     "Jupyter Notebook": 3,
     "PowerShell": 1,
     "Unclassified": 1
@@ -48,12 +48,12 @@
     },
     {
       "period": "2026-12",
-      "repositories": 117,
+      "repositories": 122,
       "languages": {
-        "HTML": 110,
-        "JavaScript": 109,
-        "CSS": 41,
-        "Python": 34,
+        "HTML": 115,
+        "JavaScript": 114,
+        "CSS": 45,
+        "Python": 39,
         "Shell": 10,
         "TypeScript": 10,
         "Dockerfile": 6,
@@ -80,7 +80,7 @@
         "Vue",
         "Svelte"
       ],
-      "repositories": 112
+      "repositories": 117
     },
     {
       "group": "JS / TS",
@@ -88,14 +88,14 @@
         "JavaScript",
         "TypeScript"
       ],
-      "repositories": 110
+      "repositories": 115
     },
     {
       "group": "Python",
       "languages": [
         "Python"
       ],
-      "repositories": 35
+      "repositories": 40
     },
     {
       "group": "Automation",
@@ -140,30 +140,99 @@
   ],
   "matrixLimit": 10,
   "latestRepositoryIds": [
+    1500082742,
+    1500029974,
+    1499997557,
+    1499963904,
+    1499933101,
     1499719554,
     1499679385,
     1499610360,
     1499204968,
-    1498911721,
-    1498822143,
-    1498743311,
-    1498643979,
-    1498556458,
-    1498549116
+    1498911721
   ],
   "repositories": [
+    {
+      "id": 1500082742,
+      "name": "type-reveal-studio",
+      "url": "https://github.com/brajesh31-dev/type-reveal-studio",
+      "lang": "HTML",
+      "created": "2026-12-17T03:03:01+00:00",
+      "pushed": "2026-12-17T03:04:04+00:00",
+      "bytes": {
+        "HTML": 8578,
+        "JavaScript": 4768,
+        "Python": 2293
+      }
+    },
+    {
+      "id": 1500029974,
+      "name": "night-arc-carousel",
+      "url": "https://github.com/brajesh31-dev/night-arc-carousel",
+      "lang": "HTML",
+      "created": "2026-12-17T01:55:45+00:00",
+      "pushed": "2026-12-17T02:55:13+00:00",
+      "bytes": {
+        "CSS": 2113,
+        "HTML": 70633,
+        "JavaScript": 67476,
+        "Python": 28196
+      }
+    },
+    {
+      "id": 1499997557,
+      "name": "vela-nav",
+      "url": "https://github.com/brajesh31-dev/vela-nav",
+      "lang": "JavaScript",
+      "created": "2026-12-17T01:14:20+00:00",
+      "pushed": "2026-12-17T01:50:42+00:00",
+      "bytes": {
+        "CSS": 1890,
+        "HTML": 23708,
+        "JavaScript": 26085,
+        "Python": 14885
+      }
+    },
+    {
+      "id": 1499963904,
+      "name": "strata-roll",
+      "url": "https://github.com/brajesh31-dev/strata-roll",
+      "lang": "JavaScript",
+      "created": "2026-12-17T00:29:02+00:00",
+      "pushed": "2026-12-17T01:09:00+00:00",
+      "bytes": {
+        "CSS": 24114,
+        "HTML": 27818,
+        "JavaScript": 45761,
+        "Python": 13493
+      }
+    },
+    {
+      "id": 1499933101,
+      "name": "headland-cards",
+      "url": "https://github.com/brajesh31-dev/headland-cards",
+      "lang": "JavaScript",
+      "created": "2026-12-16T23:45:42+00:00",
+      "pushed": "2026-12-17T00:04:40+00:00",
+      "bytes": {
+        "CSS": 9663,
+        "HTML": 25602,
+        "JavaScript": 30307,
+        "Python": 11776
+      }
+    },
     {
       "id": 1499719554,
       "name": "afterlight-book-flip",
       "url": "https://github.com/brajesh31-dev/afterlight-book-flip",
       "lang": "JavaScript",
       "created": "2026-12-16T19:39:21+00:00",
-      "pushed": "2026-12-16T21:04:02+00:00",
+      "pushed": "2026-12-16T22:12:53+00:00",
       "bytes": {
-        "CSS": 4229,
-        "HTML": 3215,
-        "JavaScript": 25149,
-        "Python": 4910
+        "CSS": 23864,
+        "HTML": 22403,
+        "JavaScript": 126095,
+        "Python": 9324
       }
     },
     {
@@ -1452,7 +1521,7 @@
       "url": "https://github.com/brajesh31-dev/SignalForge-AI",
       "lang": "Python",
       "created": "2026-12-10T10:41:35+00:00",
-      "pushed": "2026-12-15T05:20:15+00:00",
+      "pushed": "2026-12-17T02:55:10+00:00",
       "bytes": {
         "HTML": 6537,
         "Python": 230529
@@ -1607,7 +1676,7 @@
       "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
       "lang": "HTML",
       "created": "2026-12-04T19:06:59+00:00",
-      "pushed": "2026-12-16T14:46:29+00:00",
+      "pushed": "2026-12-16T22:43:24+00:00",
       "bytes": {
         "CSS": 2751,
         "HTML": 21269,
@@ -1664,7 +1733,7 @@
       "url": "https://github.com/brajesh31-dev/brajesh31-dev",
       "lang": "TypeScript",
       "created": "2026-11-25T02:17:28+00:00",
-      "pushed": "2026-12-16T19:59:24+00:00",
+      "pushed": "2026-12-17T04:47:38+00:00",
       "bytes": {
         "CSS": 78715,
         "HTML": 3449,
