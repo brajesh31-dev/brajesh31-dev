@@ -4,11 +4,11 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-17T17:01:54+00:00",
-      "lastSuccessfulAt": "2026-12-17T17:01:54+00:00",
+      "lastAttemptedAt": "2026-12-17T22:07:26+00:00",
+      "lastSuccessfulAt": "2026-12-17T22:07:26+00:00",
       "errorCategory": null,
       "data": {
-        "followers": 17,
+        "followers": 21,
         "repositories": 123,
         "stars": 0,
         "createdAt": "2025-01-27",
@@ -18,7 +18,7 @@
             "url": "https://github.com/brajesh31-dev/afterlight-book-flip",
             "description": "Nine browser-native UI components with live demos: a 3D book reader, photo reveals, drawing canvas, clocks, and motion galleries.",
             "language": "JavaScript",
-            "pushedAt": "2026-12-17T16:54:14+00:00",
+            "pushedAt": "2026-12-17T17:57:37+00:00",
             "stars": 0
           },
           {
@@ -287,8 +287,8 @@
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-17T17:01:54+00:00",
-      "lastSuccessfulAt": "2026-12-17T17:01:54+00:00",
+      "lastAttemptedAt": "2026-12-17T22:07:26+00:00",
+      "lastSuccessfulAt": "2026-12-17T22:07:26+00:00",
       "errorCategory": null,
       "data": {
         "total": 6,
@@ -299,7 +299,7 @@
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-17T17:01:54+00:00",
+      "lastAttemptedAt": "2026-12-17T22:07:26+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar",
       "data": {
@@ -649,11 +649,521 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-17T17:01:54+00:00",
-      "lastSuccessfulAt": "2026-12-17T17:01:54+00:00",
+      "lastAttemptedAt": "2026-12-17T22:07:26+00:00",
+      "lastSuccessfulAt": "2026-12-17T22:07:26+00:00",
       "errorCategory": null,
       "data": {
         "packages": [
+          {
+            "name": "@brajesh31-dev/accession-label-composer",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Faccession-label-composer",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/accession-timeline",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Faccession-timeline",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/afterlight",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fafterlight",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/amber-causeway-ui",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Famber-causeway-ui",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/amber-causeway-ui-light-budget",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Famber-causeway-ui-light-budget",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/amber-causeway-ui-pulse-window",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Famber-causeway-ui-pulse-window",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/amber-causeway-ui-route-plates",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Famber-causeway-ui-route-plates",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/aperture-compare",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Faperture-compare",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/arc-carousel-gallery",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Farc-carousel-gallery",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/arcflow-arc-flow-carousel",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Farcflow-arc-flow-carousel",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/arcflow-coverflow-slideshow",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Farcflow-coverflow-slideshow",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/arcflow-flowing-gallery",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Farcflow-flowing-gallery",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/arcflow-focus-slideshow",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Farcflow-focus-slideshow",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/arcflow-folio-slider",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Farcflow-folio-slider",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/arcflow-gallery",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Farcflow-gallery",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/arcflow-glass-carousel",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Farcflow-glass-carousel",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/arcflow-image-corridor",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Farcflow-image-corridor",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/arcflow-liquid-carousel",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Farcflow-liquid-carousel",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/arcflow-lumina-parallax",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Farcflow-lumina-parallax",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/arcflow-media-carousel",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Farcflow-media-carousel",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/arcflow-motion-carousel",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Farcflow-motion-carousel",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/arcflow-orbit-carousel",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Farcflow-orbit-carousel",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/arcflow-orbit-gallery",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Farcflow-orbit-gallery",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/arcflow-scale-carousel",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Farcflow-scale-carousel",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/arcflow-slider-studio",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Farcflow-slider-studio",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/arcflow-stack-flow-carousel",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Farcflow-stack-flow-carousel",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/arcflow-stamp-scrapbook",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Farcflow-stamp-scrapbook",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/arcflow-waveflow-carousel",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Farcflow-waveflow-carousel",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/archive-drawer-list",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Farchive-drawer-list",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/archive-selection-basket",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Farchive-selection-basket",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/bamboo-weave-ui",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fbamboo-weave-ui",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/bamboo-weave-ui-braid-routing",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fbamboo-weave-ui-braid-routing",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/bamboo-weave-ui-edge-turn",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fbamboo-weave-ui-edge-turn",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/bamboo-weave-ui-frame-lock",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fbamboo-weave-ui-frame-lock",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/bamboo-weave-ui-lacquer-cure",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fbamboo-weave-ui-lacquer-cure",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/bamboo-weave-ui-reed-beat",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fbamboo-weave-ui-reed-beat",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/bamboo-weave-ui-shuttle-pass",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fbamboo-weave-ui-shuttle-pass",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/bamboo-weave-ui-strand-bundle",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fbamboo-weave-ui-strand-bundle",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/bamboo-weave-ui-warp-tension",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fbamboo-weave-ui-warp-tension",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/basalt-dispatch-ui",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fbasalt-dispatch-ui",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/basalt-dispatch-ui-batch-divider",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fbasalt-dispatch-ui-batch-divider",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/basalt-dispatch-ui-code-check",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fbasalt-dispatch-ui-code-check",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/basalt-dispatch-ui-dispatch-routes",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fbasalt-dispatch-ui-dispatch-routes",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/book-flip",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fbook-flip",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/booklet-imposition",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fbooklet-imposition",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/caliper-study-ui",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcaliper-study-ui",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/caliper-study-ui-batch-gauge",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcaliper-study-ui-batch-gauge",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/caliper-study-ui-comparator",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcaliper-study-ui-comparator",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/caliper-study-ui-conversion",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcaliper-study-ui-conversion",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/caliper-study-ui-pattern-spacing",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcaliper-study-ui-pattern-spacing",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/caliper-study-ui-pin-gauge",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcaliper-study-ui-pin-gauge",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/caliper-study-ui-register",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcaliper-study-ui-register",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/caliper-study-ui-repeatability",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcaliper-study-ui-repeatability",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/caliper-study-ui-shim-stack",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcaliper-study-ui-shim-stack",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/caliper-study-ui-stack-limits",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcaliper-study-ui-stack-limits",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/caliper-study-ui-zero-correction",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcaliper-study-ui-zero-correction",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/caption-fit-gauge",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcaption-fit-gauge",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/carbon-duplex",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcarbon-duplex",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/celadon-detent-ui",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fceladon-detent-ui",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/chromaforge-transit-ui",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fchromaforge-transit-ui",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/chromaforge-transit-ui-arrival-repeater",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fchromaforge-transit-ui-arrival-repeater",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/chromaforge-transit-ui-brake-dial",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fchromaforge-transit-ui-brake-dial",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/chromaforge-transit-ui-door-cycle",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fchromaforge-transit-ui-door-cycle",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/chromaforge-transit-ui-platform-selector",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fchromaforge-transit-ui-platform-selector",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/chromaforge-transit-ui-route-diverter",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fchromaforge-transit-ui-route-diverter",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/chromaforge-transit-ui-signal-interlock",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fchromaforge-transit-ui-signal-interlock",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/chromaforge-transit-ui-traction-meter",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fchromaforge-transit-ui-traction-meter",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/cinderfolio-ui",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcinderfolio-ui",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/cinderfolio-ui-lantern",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcinderfolio-ui-lantern",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/cinderfolio-ui-matte-wipe",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcinderfolio-ui-matte-wipe",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/cinderfolio-ui-registration",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcinderfolio-ui-registration",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/cinderfolio-ui-shutter",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcinderfolio-ui-shutter",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/cinderfolio-ui-storyboard",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcinderfolio-ui-storyboard",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/cinnabar-inlay-ui",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcinnabar-inlay-ui",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/cinnabar-inlay-ui-pearl-fold",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcinnabar-inlay-ui-pearl-fold",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/cinnabar-inlay-ui-seal-selector",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcinnabar-inlay-ui-seal-selector",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/cinnabar-inlay-ui-tea-timer",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcinnabar-inlay-ui-tea-timer",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/citation-slip",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcitation-slip",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/cms-editorial-video",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcms-editorial-video",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/collection-bookmark-tray",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcollection-bookmark-tray",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/compact-dropdown-nav",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcompact-dropdown-nav",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/condition-map",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcondition-map",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/contact-grid",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcontact-grid",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/contact-sheet-sorter",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcontact-sheet-sorter",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/core-orbit",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcore-orbit",
+            "firstPublicDate": "2026-12-17"
+          },
           {
             "name": "@brajesh31-dev/counter",
             "ownership": "organization",
@@ -781,9 +1291,609 @@
             "firstPublicDate": "2026-12-17"
           },
           {
+            "name": "@brajesh31-dev/feldspar-lab-ui-mass-ledger",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffeldspar-lab-ui-mass-ledger",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/feldspar-lab-ui-sample-catalogue",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffeldspar-lab-ui-sample-catalogue",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/feldspar-lab-ui-strata-section",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffeldspar-lab-ui-strata-section",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/fiber-bend",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffiber-bend",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
             "name": "@brajesh31-dev/fieldplate-asymmetrical-grid",
             "ownership": "organization",
             "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffieldplate-asymmetrical-grid",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/fieldplate-glass-folder",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffieldplate-glass-folder",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/fieldplate-image-tunnel",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffieldplate-image-tunnel",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/fieldplate-index-viewer",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffieldplate-index-viewer",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/fieldplate-motion-contact-cards",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffieldplate-motion-contact-cards",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/fieldplate-page-turn-album",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffieldplate-page-turn-album",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/fieldplate-photo-dispatch",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffieldplate-photo-dispatch",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/fieldplate-spatial-gallery",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffieldplate-spatial-gallery",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/finding-aid-search",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffinding-aid-search",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/flowstack-gallery",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fflowstack-gallery",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/folder-index-rail",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffolder-index-rail",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/folder-stack",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffolder-stack",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/foldout-stack",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffoldout-stack",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/foldwater-ui-ferrule-wind",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffoldwater-ui-ferrule-wind",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/foldwater-ui-glaze-selector",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffoldwater-ui-glaze-selector",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/foldwater-ui-size-bath",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffoldwater-ui-size-bath",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/folio-balance",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffolio-balance",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/folio-markup-pins",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffolio-markup-pins",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/frost-signal-ui",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffrost-signal-ui",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/frost-signal-ui-band",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffrost-signal-ui-band",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/frost-signal-ui-clock",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffrost-signal-ui-clock",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/frost-signal-ui-dial",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffrost-signal-ui-dial",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/frost-signal-ui-flap",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffrost-signal-ui-flap",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/frost-signal-ui-marker",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffrost-signal-ui-marker",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/frost-signal-ui-tally",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffrost-signal-ui-tally",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/frost-signal-ui-trim",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffrost-signal-ui-trim",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/frost-signal-ui-window",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ffrost-signal-ui-window",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/garnet-console-ui",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fgarnet-console-ui",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/garnet-console-ui-azimuth-offset",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fgarnet-console-ui-azimuth-offset",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/garnet-console-ui-exposure-ledger",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fgarnet-console-ui-exposure-ledger",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/garnet-console-ui-target-reel",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fgarnet-console-ui-target-reel",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/gatefold-proof",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fgatefold-proof",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/glasshouse-index-ui",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fglasshouse-index-ui",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/glasshouse-index-ui-bench-ledger",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fglasshouse-index-ui-bench-ledger",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/glasshouse-index-ui-day-window",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fglasshouse-index-ui-day-window",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/glasshouse-index-ui-light-integral",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fglasshouse-index-ui-light-integral",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/halation-bench-ui-registration-compare",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fhalation-bench-ui-registration-compare",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/headland-cards",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fheadland-cards",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/hover-hero",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fhover-hero",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/infinite-image-spin",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Finfinite-image-spin",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/ink-limit-card",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fink-limit-card",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/ink-meridian-ui",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fink-meridian-ui",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/ink-meridian-ui-atlas-hinge",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fink-meridian-ui-atlas-hinge",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/ink-meridian-ui-contour-scale",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fink-meridian-ui-contour-scale",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/ink-meridian-ui-legend-lens",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fink-meridian-ui-legend-lens",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/ink-meridian-ui-longitude-resolver",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fink-meridian-ui-longitude-resolver",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/ink-meridian-ui-paper-compass",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fink-meridian-ui-paper-compass",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/ink-meridian-ui-terrain-rating",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fink-meridian-ui-terrain-rating",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/ink-meridian-ui-tide-gate",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fink-meridian-ui-tide-gate",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/ink-meridian-ui-waypoint-thread",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fink-meridian-ui-waypoint-thread",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/ink-pass-order",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fink-pass-order",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/inset-push-menu",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Finset-push-menu",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/iridesce-ui",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Firidesce-ui",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/job-ticket",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fjob-ticket",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/juniper-abacus-ui",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fjuniper-abacus-ui",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/juniper-abacus-ui-piece-ledger",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fjuniper-abacus-ui-piece-ledger",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/juniper-abacus-ui-restock-span",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fjuniper-abacus-ui-restock-span",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/juniper-abacus-ui-tier-quote",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fjuniper-abacus-ui-tier-quote",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/kelp-ledger-ui",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fkelp-ledger-ui",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/kelp-ledger-ui-cycle-count",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fkelp-ledger-ui-cycle-count",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/kelp-ledger-ui-dated-reconcile",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fkelp-ledger-ui-dated-reconcile",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/kelp-ledger-ui-lead-time-spread",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fkelp-ledger-ui-lead-time-spread",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/kelp-ledger-ui-lot-expiry",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fkelp-ledger-ui-lot-expiry",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/kelp-ledger-ui-receipt-inspection",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fkelp-ledger-ui-receipt-inspection",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/kelp-ledger-ui-reorder-threshold",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fkelp-ledger-ui-reorder-threshold",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/kelp-ledger-ui-shelf-capacity",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fkelp-ledger-ui-shelf-capacity",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/kelp-ledger-ui-shrinkage-trend",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fkelp-ledger-ui-shrinkage-trend",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/kelp-ledger-ui-stock-correction",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fkelp-ledger-ui-stock-correction",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/kelp-ledger-ui-transfer-planner",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fkelp-ledger-ui-transfer-planner",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/kite-atlas-ui",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fkite-atlas-ui",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/kite-atlas-ui-daylight-fit",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fkite-atlas-ui-daylight-fit",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/kite-atlas-ui-fare-compare",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fkite-atlas-ui-fare-compare",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/kite-atlas-ui-map-scale",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fkite-atlas-ui-map-scale",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/kite-atlas-ui-note-queue",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fkite-atlas-ui-note-queue",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/kite-atlas-ui-packing-mass",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fkite-atlas-ui-packing-mass",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/kite-atlas-ui-seat-tally",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fkite-atlas-ui-seat-tally",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/kite-atlas-ui-trip-montage",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fkite-atlas-ui-trip-montage",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/kite-atlas-ui-walking-estimate",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fkite-atlas-ui-walking-estimate",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/kite-atlas-ui-waypoint-bearing",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fkite-atlas-ui-waypoint-bearing",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/kite-atlas-ui-zone-offset",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fkite-atlas-ui-zone-offset",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/kiteglass-ui",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fkiteglass-ui",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/kiteglass-ui-bridle-pad",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fkiteglass-ui-bridle-pad",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/kiteglass-ui-gust-limit",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fkiteglass-ui-gust-limit",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/kiteglass-ui-line-reel",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fkiteglass-ui-line-reel",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/kitewright-ui",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fkitewright-ui",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/label-press",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Flabel-press",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/lacquer-score-ui",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Flacquer-score-ui",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/lacquer-score-ui-accent",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Flacquer-score-ui-accent",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/lacquer-score-ui-beat",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Flacquer-score-ui-beat",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/lacquer-score-ui-count-in",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Flacquer-score-ui-count-in",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/lacquer-score-ui-grouping",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Flacquer-score-ui-grouping",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/lacquer-score-ui-offset",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Flacquer-score-ui-offset",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/lacquer-score-ui-repetitions",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Flacquer-score-ui-repetitions",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/lacquer-score-ui-rests",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Flacquer-score-ui-rests",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/lacquer-score-ui-signature",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Flacquer-score-ui-signature",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/lacquer-score-ui-tempo",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Flacquer-score-ui-tempo",
+            "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/lantern-contact-sheet",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Flantern-contact-sheet",
             "firstPublicDate": "2026-12-17"
           },
           {
@@ -798,13 +1908,98 @@
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-17T17:01:54+00:00",
-      "lastSuccessfulAt": "2026-12-17T17:01:54+00:00",
+      "lastAttemptedAt": "2026-12-17T22:07:26+00:00",
+      "lastSuccessfulAt": "2026-12-17T22:07:26+00:00",
       "errorCategory": null,
       "data": {
         "from": "2026-09-18",
         "to": "2026-12-16",
         "packages": [
+          "@brajesh31-dev/accession-label-composer",
+          "@brajesh31-dev/accession-timeline",
+          "@brajesh31-dev/afterlight",
+          "@brajesh31-dev/amber-causeway-ui",
+          "@brajesh31-dev/amber-causeway-ui-light-budget",
+          "@brajesh31-dev/amber-causeway-ui-pulse-window",
+          "@brajesh31-dev/amber-causeway-ui-route-plates",
+          "@brajesh31-dev/aperture-compare",
+          "@brajesh31-dev/arc-carousel-gallery",
+          "@brajesh31-dev/arcflow-arc-flow-carousel",
+          "@brajesh31-dev/arcflow-coverflow-slideshow",
+          "@brajesh31-dev/arcflow-flowing-gallery",
+          "@brajesh31-dev/arcflow-focus-slideshow",
+          "@brajesh31-dev/arcflow-folio-slider",
+          "@brajesh31-dev/arcflow-gallery",
+          "@brajesh31-dev/arcflow-glass-carousel",
+          "@brajesh31-dev/arcflow-image-corridor",
+          "@brajesh31-dev/arcflow-liquid-carousel",
+          "@brajesh31-dev/arcflow-lumina-parallax",
+          "@brajesh31-dev/arcflow-media-carousel",
+          "@brajesh31-dev/arcflow-motion-carousel",
+          "@brajesh31-dev/arcflow-orbit-carousel",
+          "@brajesh31-dev/arcflow-orbit-gallery",
+          "@brajesh31-dev/arcflow-scale-carousel",
+          "@brajesh31-dev/arcflow-slider-studio",
+          "@brajesh31-dev/arcflow-stack-flow-carousel",
+          "@brajesh31-dev/arcflow-stamp-scrapbook",
+          "@brajesh31-dev/arcflow-waveflow-carousel",
+          "@brajesh31-dev/archive-drawer-list",
+          "@brajesh31-dev/archive-selection-basket",
+          "@brajesh31-dev/bamboo-weave-ui",
+          "@brajesh31-dev/bamboo-weave-ui-braid-routing",
+          "@brajesh31-dev/bamboo-weave-ui-edge-turn",
+          "@brajesh31-dev/bamboo-weave-ui-frame-lock",
+          "@brajesh31-dev/bamboo-weave-ui-lacquer-cure",
+          "@brajesh31-dev/bamboo-weave-ui-reed-beat",
+          "@brajesh31-dev/bamboo-weave-ui-shuttle-pass",
+          "@brajesh31-dev/bamboo-weave-ui-strand-bundle",
+          "@brajesh31-dev/bamboo-weave-ui-warp-tension",
+          "@brajesh31-dev/basalt-dispatch-ui",
+          "@brajesh31-dev/basalt-dispatch-ui-batch-divider",
+          "@brajesh31-dev/basalt-dispatch-ui-code-check",
+          "@brajesh31-dev/basalt-dispatch-ui-dispatch-routes",
+          "@brajesh31-dev/book-flip",
+          "@brajesh31-dev/booklet-imposition",
+          "@brajesh31-dev/caliper-study-ui",
+          "@brajesh31-dev/caliper-study-ui-batch-gauge",
+          "@brajesh31-dev/caliper-study-ui-comparator",
+          "@brajesh31-dev/caliper-study-ui-conversion",
+          "@brajesh31-dev/caliper-study-ui-pattern-spacing",
+          "@brajesh31-dev/caliper-study-ui-pin-gauge",
+          "@brajesh31-dev/caliper-study-ui-register",
+          "@brajesh31-dev/caliper-study-ui-repeatability",
+          "@brajesh31-dev/caliper-study-ui-shim-stack",
+          "@brajesh31-dev/caliper-study-ui-stack-limits",
+          "@brajesh31-dev/caliper-study-ui-zero-correction",
+          "@brajesh31-dev/caption-fit-gauge",
+          "@brajesh31-dev/carbon-duplex",
+          "@brajesh31-dev/celadon-detent-ui",
+          "@brajesh31-dev/chromaforge-transit-ui",
+          "@brajesh31-dev/chromaforge-transit-ui-arrival-repeater",
+          "@brajesh31-dev/chromaforge-transit-ui-brake-dial",
+          "@brajesh31-dev/chromaforge-transit-ui-door-cycle",
+          "@brajesh31-dev/chromaforge-transit-ui-platform-selector",
+          "@brajesh31-dev/chromaforge-transit-ui-route-diverter",
+          "@brajesh31-dev/chromaforge-transit-ui-signal-interlock",
+          "@brajesh31-dev/chromaforge-transit-ui-traction-meter",
+          "@brajesh31-dev/cinderfolio-ui",
+          "@brajesh31-dev/cinderfolio-ui-lantern",
+          "@brajesh31-dev/cinderfolio-ui-matte-wipe",
+          "@brajesh31-dev/cinderfolio-ui-registration",
+          "@brajesh31-dev/cinderfolio-ui-shutter",
+          "@brajesh31-dev/cinderfolio-ui-storyboard",
+          "@brajesh31-dev/cinnabar-inlay-ui",
+          "@brajesh31-dev/cinnabar-inlay-ui-pearl-fold",
+          "@brajesh31-dev/cinnabar-inlay-ui-seal-selector",
+          "@brajesh31-dev/cinnabar-inlay-ui-tea-timer",
+          "@brajesh31-dev/citation-slip",
+          "@brajesh31-dev/cms-editorial-video",
+          "@brajesh31-dev/collection-bookmark-tray",
+          "@brajesh31-dev/compact-dropdown-nav",
+          "@brajesh31-dev/condition-map",
+          "@brajesh31-dev/contact-grid",
+          "@brajesh31-dev/contact-sheet-sorter",
+          "@brajesh31-dev/core-orbit",
           "@brajesh31-dev/counter",
           "@brajesh31-dev/crate-layout",
           "@brajesh31-dev/crop-frame",
@@ -826,7 +2021,107 @@
           "@brajesh31-dev/expand-image-cards",
           "@brajesh31-dev/exposure-ledger",
           "@brajesh31-dev/feldspar-lab-ui",
+          "@brajesh31-dev/feldspar-lab-ui-mass-ledger",
+          "@brajesh31-dev/feldspar-lab-ui-sample-catalogue",
+          "@brajesh31-dev/feldspar-lab-ui-strata-section",
+          "@brajesh31-dev/fiber-bend",
           "@brajesh31-dev/fieldplate-asymmetrical-grid",
+          "@brajesh31-dev/fieldplate-glass-folder",
+          "@brajesh31-dev/fieldplate-image-tunnel",
+          "@brajesh31-dev/fieldplate-index-viewer",
+          "@brajesh31-dev/fieldplate-motion-contact-cards",
+          "@brajesh31-dev/fieldplate-page-turn-album",
+          "@brajesh31-dev/fieldplate-photo-dispatch",
+          "@brajesh31-dev/fieldplate-spatial-gallery",
+          "@brajesh31-dev/finding-aid-search",
+          "@brajesh31-dev/flowstack-gallery",
+          "@brajesh31-dev/folder-index-rail",
+          "@brajesh31-dev/folder-stack",
+          "@brajesh31-dev/foldout-stack",
+          "@brajesh31-dev/foldwater-ui-ferrule-wind",
+          "@brajesh31-dev/foldwater-ui-glaze-selector",
+          "@brajesh31-dev/foldwater-ui-size-bath",
+          "@brajesh31-dev/folio-balance",
+          "@brajesh31-dev/folio-markup-pins",
+          "@brajesh31-dev/frost-signal-ui",
+          "@brajesh31-dev/frost-signal-ui-band",
+          "@brajesh31-dev/frost-signal-ui-clock",
+          "@brajesh31-dev/frost-signal-ui-dial",
+          "@brajesh31-dev/frost-signal-ui-flap",
+          "@brajesh31-dev/frost-signal-ui-marker",
+          "@brajesh31-dev/frost-signal-ui-tally",
+          "@brajesh31-dev/frost-signal-ui-trim",
+          "@brajesh31-dev/frost-signal-ui-window",
+          "@brajesh31-dev/garnet-console-ui",
+          "@brajesh31-dev/garnet-console-ui-azimuth-offset",
+          "@brajesh31-dev/garnet-console-ui-exposure-ledger",
+          "@brajesh31-dev/garnet-console-ui-target-reel",
+          "@brajesh31-dev/gatefold-proof",
+          "@brajesh31-dev/glasshouse-index-ui",
+          "@brajesh31-dev/glasshouse-index-ui-bench-ledger",
+          "@brajesh31-dev/glasshouse-index-ui-day-window",
+          "@brajesh31-dev/glasshouse-index-ui-light-integral",
+          "@brajesh31-dev/halation-bench-ui-registration-compare",
+          "@brajesh31-dev/headland-cards",
+          "@brajesh31-dev/hover-hero",
+          "@brajesh31-dev/infinite-image-spin",
+          "@brajesh31-dev/ink-limit-card",
+          "@brajesh31-dev/ink-meridian-ui",
+          "@brajesh31-dev/ink-meridian-ui-atlas-hinge",
+          "@brajesh31-dev/ink-meridian-ui-contour-scale",
+          "@brajesh31-dev/ink-meridian-ui-legend-lens",
+          "@brajesh31-dev/ink-meridian-ui-longitude-resolver",
+          "@brajesh31-dev/ink-meridian-ui-paper-compass",
+          "@brajesh31-dev/ink-meridian-ui-terrain-rating",
+          "@brajesh31-dev/ink-meridian-ui-tide-gate",
+          "@brajesh31-dev/ink-meridian-ui-waypoint-thread",
+          "@brajesh31-dev/ink-pass-order",
+          "@brajesh31-dev/inset-push-menu",
+          "@brajesh31-dev/iridesce-ui",
+          "@brajesh31-dev/job-ticket",
+          "@brajesh31-dev/juniper-abacus-ui",
+          "@brajesh31-dev/juniper-abacus-ui-piece-ledger",
+          "@brajesh31-dev/juniper-abacus-ui-restock-span",
+          "@brajesh31-dev/juniper-abacus-ui-tier-quote",
+          "@brajesh31-dev/kelp-ledger-ui",
+          "@brajesh31-dev/kelp-ledger-ui-cycle-count",
+          "@brajesh31-dev/kelp-ledger-ui-dated-reconcile",
+          "@brajesh31-dev/kelp-ledger-ui-lead-time-spread",
+          "@brajesh31-dev/kelp-ledger-ui-lot-expiry",
+          "@brajesh31-dev/kelp-ledger-ui-receipt-inspection",
+          "@brajesh31-dev/kelp-ledger-ui-reorder-threshold",
+          "@brajesh31-dev/kelp-ledger-ui-shelf-capacity",
+          "@brajesh31-dev/kelp-ledger-ui-shrinkage-trend",
+          "@brajesh31-dev/kelp-ledger-ui-stock-correction",
+          "@brajesh31-dev/kelp-ledger-ui-transfer-planner",
+          "@brajesh31-dev/kite-atlas-ui",
+          "@brajesh31-dev/kite-atlas-ui-daylight-fit",
+          "@brajesh31-dev/kite-atlas-ui-fare-compare",
+          "@brajesh31-dev/kite-atlas-ui-map-scale",
+          "@brajesh31-dev/kite-atlas-ui-note-queue",
+          "@brajesh31-dev/kite-atlas-ui-packing-mass",
+          "@brajesh31-dev/kite-atlas-ui-seat-tally",
+          "@brajesh31-dev/kite-atlas-ui-trip-montage",
+          "@brajesh31-dev/kite-atlas-ui-walking-estimate",
+          "@brajesh31-dev/kite-atlas-ui-waypoint-bearing",
+          "@brajesh31-dev/kite-atlas-ui-zone-offset",
+          "@brajesh31-dev/kiteglass-ui",
+          "@brajesh31-dev/kiteglass-ui-bridle-pad",
+          "@brajesh31-dev/kiteglass-ui-gust-limit",
+          "@brajesh31-dev/kiteglass-ui-line-reel",
+          "@brajesh31-dev/kitewright-ui",
+          "@brajesh31-dev/label-press",
+          "@brajesh31-dev/lacquer-score-ui",
+          "@brajesh31-dev/lacquer-score-ui-accent",
+          "@brajesh31-dev/lacquer-score-ui-beat",
+          "@brajesh31-dev/lacquer-score-ui-count-in",
+          "@brajesh31-dev/lacquer-score-ui-grouping",
+          "@brajesh31-dev/lacquer-score-ui-offset",
+          "@brajesh31-dev/lacquer-score-ui-repetitions",
+          "@brajesh31-dev/lacquer-score-ui-rests",
+          "@brajesh31-dev/lacquer-score-ui-signature",
+          "@brajesh31-dev/lacquer-score-ui-tempo",
+          "@brajesh31-dev/lantern-contact-sheet",
           "vfx-ui-anime"
         ],
         "daily": [
