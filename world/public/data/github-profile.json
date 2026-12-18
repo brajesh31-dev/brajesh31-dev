@@ -1,13 +1,22 @@
 {
-  "generatedAt": "2026-12-17T11:39:42.213Z",
+  "generatedAt": "2026-12-18T11:16:17.744Z",
   "source": "GitHub REST API public profile and repositories",
   "profile": {
     "login": "brajesh31-dev",
     "publicRepos": 123,
-    "followers": 13,
-    "following": 100
+    "followers": 26,
+    "following": 102
   },
   "repositories": [
+    {
+      "name": "Blogora",
+      "url": "https://github.com/brajesh31-dev/Blogora",
+      "description": "Blogora is a responsive fashion-agency layout study built with HTML, CSS, and SCSS, maintained by Brajesh Kumar.",
+      "stars": 1,
+      "forks": 1,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-18T06:41:48Z"
+    },
     {
       "name": "type-reveal-studio",
       "url": "https://github.com/brajesh31-dev/type-reveal-studio",
@@ -1089,15 +1098,6 @@
       "updatedAt": "2026-12-05T10:01:35Z"
     },
     {
-      "name": "Blogora",
-      "url": "https://github.com/brajesh31-dev/Blogora",
-      "description": "Blogora is a responsive fashion-agency layout study built with HTML, CSS, and SCSS, maintained by Brajesh Kumar.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-04T22:59:56Z"
-    },
-    {
       "name": "SkyCast",
       "url": "https://github.com/brajesh31-dev/SkyCast",
       "description": "SkyCast is a React app for current city weather using OpenWeather.",
@@ -1117,18 +1117,18 @@
     }
   ],
   "languages": {
-    "HTML": 5386284,
     "JavaScript": 24230169,
-    "Python": 5416314,
+    "HTML": 5386284,
+    "PowerShell": 30219,
+    "SCSS": 7828,
     "CSS": 446874,
+    "Python": 5434806,
     "Shell": 36246,
     "TypeScript": 3763508,
     "Jupyter Notebook": 12759595,
-    "PowerShell": 30219,
     "MATLAB": 12312,
     "HCL": 10983,
     "Dockerfile": 12920,
-    "SCSS": 7828,
     "C++": 4058,
     "CMake": 1388,
     "Batchfile": 951
