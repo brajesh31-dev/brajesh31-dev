@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [PixelSpectrum-Lab](<https://github.com/brajesh31-dev/PixelSpectrum-Lab>) · MATLAB-first digital image processing lab covering enhancement, segmentation, morphology and frequency analysis, with a browser showcase using original procedural images.
-- [HoloPull-UI](<https://github.com/brajesh31-dev/HoloPull-UI>) · Fourteen mechanical Web Components by Brajesh Kumar, combining six interactive WebGL scenes with eight CSS controls for browser interfaces.
-- [Blogora](<https://github.com/brajesh31-dev/Blogora>) · Blogora is a responsive fashion-agency layout study built with HTML, CSS, and SCSS, maintained by Brajesh Kumar.
+- [HeartAttack-Prediction-Lab](<https://github.com/brajesh31-dev/HeartAttack-Prediction-Lab>) · Heart attack risk classification research using Python, Jupyter Notebook, comparative machine learning, cross-validation, biomarker ablation and explainable ML. Maintained by Brajesh Kumar.
+- [Fashion-MNIST-CNN-Classification-and-Feature-Extraction](<https://github.com/brajesh31-dev/Fashion-MNIST-CNN-Classification-and-Feature-Extraction>) · FashionVision AI: Fashion-MNIST CNN classification, feature extraction, and Grad-CAM research tools, with a browser demo that runs inference locally.
+- [SkyCast](<https://github.com/brajesh31-dev/SkyCast>) · SkyCast is a React app for current city weather using OpenWeather.
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
