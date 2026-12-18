@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="280" height="150" viewBox="0 0 280 150" role="img" aria-labelledby="title description">
   <title id="title">npm downloads</title>
   <desc id="description">npm downloads: 451. Both · 30 days through 2026-12-16 · cached.</desc>
-  <metadata>{"displayValue":"451","evidenceUrl":"https://docs.npmjs.com/about-the-public-npm-registry","label":"npm downloads","lastAttemptedAt":"2026-12-18T05:25:31+00:00","lastSuccessfulAt":"2026-12-17T22:07:26+00:00","measurementPeriod":{"from":"2026-11-17","through":"2026-12-16"},"metricId":"npm-downloads","scope":"Both · 30 days through 2026-12-16 · cached","source":"npm Downloads","status":"stale","unit":"count","value":451,"verificationStatus":"verified"}</metadata>
+  <metadata>{"displayValue":"451","evidenceUrl":"https://docs.npmjs.com/about-the-public-npm-registry","label":"npm downloads","lastAttemptedAt":"2026-12-18T12:48:14+00:00","lastSuccessfulAt":"2026-12-17T22:07:26+00:00","measurementPeriod":{"from":"2026-11-17","through":"2026-12-16"},"metricId":"npm-downloads","scope":"Both · 30 days through 2026-12-16 · cached","source":"npm Downloads","status":"stale","unit":"count","value":451,"verificationStatus":"verified"}</metadata>
   <rect x="0.5" y="0.5" width="279" height="149" rx="8" fill="#F6F8FA" stroke="#C5CDD8" />
   <path d="M9 148H271" fill="none" stroke="#6941A5" stroke-width="3" />
   <g transform="translate(128.0 14) scale(1)">
