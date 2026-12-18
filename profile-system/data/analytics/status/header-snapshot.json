@@ -4,37 +4,37 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-17T22:07:26+00:00",
-      "lastSuccessfulAt": "2026-12-17T22:07:26+00:00",
+      "lastAttemptedAt": "2026-12-18T05:25:31+00:00",
+      "lastSuccessfulAt": "2026-12-18T05:25:31+00:00",
       "errorCategory": null,
       "data": {
-        "followers": 21,
+        "followers": 24,
         "repositories": 123,
         "stars": 0,
         "createdAt": "2025-01-27",
         "recent": [
           {
-            "name": "afterlight-book-flip",
-            "url": "https://github.com/brajesh31-dev/afterlight-book-flip",
-            "description": "Nine browser-native UI components with live demos: a 3D book reader, photo reveals, drawing canvas, clocks, and motion galleries.",
+            "name": "EduNexus",
+            "url": "https://github.com/brajesh31-dev/EduNexus",
+            "description": "EduNexus student management system with a portable C++17 console and browser roster demo.",
             "language": "JavaScript",
-            "pushedAt": "2026-12-17T17:57:37+00:00",
+            "pushedAt": "2026-12-18T05:15:35+00:00",
             "stars": 0
           },
           {
-            "name": "Portfolio-Genesis",
-            "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
-            "description": "BrajeshFolio developer portfolio and selected projects by Brajesh Kumar",
-            "language": "HTML",
-            "pushedAt": "2026-12-17T10:23:11+00:00",
+            "name": "Blogora",
+            "url": "https://github.com/brajesh31-dev/Blogora",
+            "description": "Blogora is a responsive fashion-agency layout study built with HTML, CSS, and SCSS, maintained by Brajesh Kumar.",
+            "language": "JavaScript",
+            "pushedAt": "2026-12-18T03:54:29+00:00",
             "stars": 0
           },
           {
-            "name": "type-reveal-studio",
-            "url": "https://github.com/brajesh31-dev/type-reveal-studio",
-            "description": "Interactive, browser-native typographic motion studies and accessible text reveals.",
-            "language": "HTML",
-            "pushedAt": "2026-12-17T03:04:04+00:00",
+            "name": "GestureCanvas",
+            "url": "https://github.com/brajesh31-dev/GestureCanvas",
+            "description": "Camera-free browser drawing studio with pointer, touch, keyboard, simulated pinch, undo/redo, and transparent PNG export.",
+            "language": "Python",
+            "pushedAt": "2026-12-18T02:44:38+00:00",
             "stars": 0
           }
         ],
@@ -287,19 +287,19 @@
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-17T22:07:26+00:00",
-      "lastSuccessfulAt": "2026-12-17T22:07:26+00:00",
+      "lastAttemptedAt": "2026-12-18T05:25:31+00:00",
+      "lastSuccessfulAt": "2026-12-18T05:25:31+00:00",
       "errorCategory": null,
       "data": {
         "total": 6,
-        "from": "2025-12-18",
-        "to": "2026-12-17"
+        "from": "2025-12-19",
+        "to": "2026-12-18"
       }
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-17T22:07:26+00:00",
+      "lastAttemptedAt": "2026-12-18T05:25:31+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar",
       "data": {
@@ -649,8 +649,8 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-17T22:07:26+00:00",
-      "lastSuccessfulAt": "2026-12-17T22:07:26+00:00",
+      "lastAttemptedAt": "2026-12-18T05:25:31+00:00",
+      "lastSuccessfulAt": "2026-12-18T05:25:31+00:00",
       "errorCategory": null,
       "data": {
         "packages": [
@@ -1907,10 +1907,10 @@
     },
     "downloads": {
       "source": "npm Downloads",
-      "status": "current",
-      "lastAttemptedAt": "2026-12-17T22:07:26+00:00",
+      "status": "failed",
+      "lastAttemptedAt": "2026-12-18T05:25:31+00:00",
       "lastSuccessfulAt": "2026-12-17T22:07:26+00:00",
-      "errorCategory": null,
+      "errorCategory": "http_404",
       "data": {
         "from": "2026-09-18",
         "to": "2026-12-16",
