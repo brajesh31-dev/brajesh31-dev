@@ -1,18 +1,18 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="145" viewBox="0 0 380 145" role="img" aria-labelledby="title description">
-  <title id="title">Blogora</title>
-  <desc id="description">Blogora. Blogora is a responsive fashion-agency layout study built with HTML, CSS, and SCSS, maintained by Brajesh Kumar.. JavaScript, 0 stars, pushed 2026-12-18.</desc>
-  <metadata>{"description":"Blogora is a responsive fashion-agency layout study built with HTML, CSS, and SCSS, maintained by Brajesh Kumar.","language":"JavaScript","name":"Blogora","pushedAt":"2026-12-18T03:54:29+00:00","stars":0,"url":"https://github.com/brajesh31-dev/Blogora"}</metadata>
+  <title id="title">HoloPull-UI</title>
+  <desc id="description">HoloPull-UI. Fourteen mechanical Web Components by Brajesh Kumar, combining six interactive WebGL scenes with eight CSS controls for browser interfaces.. HTML, 0 stars, pushed 2026-12-18.</desc>
+  <metadata>{"description":"Fourteen mechanical Web Components by Brajesh Kumar, combining six interactive WebGL scenes with eight CSS controls for browser interfaces.","language":"HTML","name":"HoloPull-UI","pushedAt":"2026-12-18T10:24:50+00:00","stars":0,"url":"https://github.com/brajesh31-dev/HoloPull-UI"}</metadata>
   <rect x="0.5" y="0.5" width="379" height="144" rx="8" fill="#161B22" stroke="#30363D" />
   <g transform="translate(17 16) scale(1)">
-    <path d="M3 4h7l2 3h9v13H3Z" fill="none" stroke="#E3B341" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M3 4h7l2 3h9v13H3Z" fill="none" stroke="#F0883E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
   </g>
-  <text x="49" y="34" font-size="19" fill="#F0F6FC" font-weight="770" font-family="system-ui, Helvetica, Arial, sans-serif">Blogora</text>
-  <path d="M344 31l14-14m-8 0h8v8" fill="none" stroke="#E3B341" stroke-width="2" />
-  <text x="18" y="61" font-size="14" fill="#8B949E" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">Blogora is a responsive fashion-agency</text>
-  <text x="18" y="78" font-size="14" fill="#8B949E" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">layout study built with HTML, CSS, and</text>
-  <text x="18" y="95" font-size="14" fill="#8B949E" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">SCSS, maintained by Brajesh Kumar.</text>
-  <circle cx="21" cy="124" r="4" fill="#E3B341" />
-  <text x="32" y="128" font-size="12" fill="#F0F6FC" font-weight="500" font-family="ui-monospace, Consolas, monospace">JavaScript · ★ 0 · 2026-12-18</text>
-  <path d="M9 143H371" fill="none" stroke="#E3B341" stroke-width="2" />
+  <text x="49" y="34" font-size="19" fill="#F0F6FC" font-weight="770" font-family="system-ui, Helvetica, Arial, sans-serif">HoloPull-UI</text>
+  <path d="M344 31l14-14m-8 0h8v8" fill="none" stroke="#F0883E" stroke-width="2" />
+  <text x="18" y="61" font-size="14" fill="#8B949E" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">Fourteen mechanical Web Components by</text>
+  <text x="18" y="78" font-size="14" fill="#8B949E" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">Brajesh Kumar, combining six interactive</text>
+  <text x="18" y="95" font-size="14" fill="#8B949E" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">WebGL scenes with eight CSS controls for…</text>
+  <circle cx="21" cy="124" r="4" fill="#F0883E" />
+  <text x="32" y="128" font-size="12" fill="#F0F6FC" font-weight="500" font-family="ui-monospace, Consolas, monospace">HTML · ★ 0 · 2026-12-18</text>
+  <path d="M9 143H371" fill="none" stroke="#F0883E" stroke-width="2" />
 </svg>
