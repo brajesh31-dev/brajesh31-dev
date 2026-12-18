@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [EduNexus](<https://github.com/brajesh31-dev/EduNexus>) · EduNexus student management system with a portable C++17 console and browser roster demo.
+- [PixelSpectrum-Lab](<https://github.com/brajesh31-dev/PixelSpectrum-Lab>) · MATLAB-first digital image processing lab covering enhancement, segmentation, morphology and frequency analysis, with a browser showcase using original procedural images.
+- [HoloPull-UI](<https://github.com/brajesh31-dev/HoloPull-UI>) · Fourteen mechanical Web Components by Brajesh Kumar, combining six interactive WebGL scenes with eight CSS controls for browser interfaces.
 - [Blogora](<https://github.com/brajesh31-dev/Blogora>) · Blogora is a responsive fashion-agency layout study built with HTML, CSS, and SCSS, maintained by Brajesh Kumar.
-- [GestureCanvas](<https://github.com/brajesh31-dev/GestureCanvas>) · Camera-free browser drawing studio with pointer, touch, keyboard, simulated pinch, undo/redo, and transparent PNG export.
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
