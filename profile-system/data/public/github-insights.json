@@ -1,7 +1,7 @@
 {
   "version": 1,
   "username": "brajesh31-dev",
-  "inventoryAt": "2026-12-18T12:49:28+00:00",
+  "inventoryAt": "2026-12-18T22:02:08+00:00",
   "inventoryCached": false,
   "repositories": [
     {
@@ -12,8 +12,8 @@
       "description": "",
       "homepage": null,
       "createdAt": "2026-11-25T02:17:28+00:00",
-      "updatedAt": "2026-12-09T13:35:43+00:00",
-      "pushedAt": "2026-12-18T11:16:19+00:00",
+      "updatedAt": "2026-12-18T21:55:51+00:00",
+      "pushedAt": "2026-12-18T21:07:39+00:00",
       "language": "TypeScript",
       "languages": {
         "CSS": 78715,
@@ -23,8 +23,8 @@
         "Shell": 11710,
         "TypeScript": 814292
       },
-      "languageCheckedAt": "2026-12-18T12:49:28+00:00",
-      "stars": 0,
+      "languageCheckedAt": "2026-12-18T22:02:08+00:00",
+      "stars": 2,
       "forks": 0,
       "topics": [],
       "archived": false,
@@ -41,7 +41,7 @@
       "description": "EduNexus student management system with a portable C++17 console and browser roster demo.",
       "homepage": "https://brajesh31-dev.github.io/EduNexus/",
       "createdAt": "2026-12-04T17:29:39+00:00",
-      "updatedAt": "2026-12-15T08:15:58+00:00",
+      "updatedAt": "2026-12-18T21:55:55+00:00",
       "pushedAt": "2026-12-18T05:15:35+00:00",
       "language": "JavaScript",
       "languages": {
@@ -54,7 +54,7 @@
         "Python": 1926
       },
       "languageCheckedAt": "2026-12-18T05:26:24+00:00",
-      "stars": 0,
+      "stars": 2,
       "forks": 0,
       "topics": [
         "accessibility",
@@ -85,7 +85,7 @@
       "description": "Taskora is a browser-based to-do list with local storage, maintained by Brajesh Kumar.",
       "homepage": "https://brajesh31-dev.github.io/Taskora/",
       "createdAt": "2026-12-04T17:59:16+00:00",
-      "updatedAt": "2026-12-04T18:09:49+00:00",
+      "updatedAt": "2026-12-18T21:56:02+00:00",
       "pushedAt": "2026-12-15T03:24:10+00:00",
       "language": "PowerShell",
       "languages": {
@@ -95,7 +95,7 @@
         "PowerShell": 8750
       },
       "languageCheckedAt": "2026-12-15T13:59:01+00:00",
-      "stars": 0,
+      "stars": 2,
       "forks": 0,
       "topics": [
         "github-pages",
@@ -120,14 +120,14 @@
       "homepage": "https://brajesh31-dev.github.io/SkyCast/",
       "createdAt": "2026-12-04T18:23:07+00:00",
       "updatedAt": "2026-12-04T18:42:40+00:00",
-      "pushedAt": "2026-12-15T12:07:38+00:00",
+      "pushedAt": "2026-12-18T15:24:14+00:00",
       "language": "JavaScript",
       "languages": {
         "CSS": 3302,
         "HTML": 3215,
         "JavaScript": 75839
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-18T22:02:08+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -184,7 +184,7 @@
       "description": "Mobile-first responsive web design study in HTML, CSS and SCSS",
       "homepage": "https://brajesh31-dev.github.io/Flexora/",
       "createdAt": "2026-12-04T19:47:40+00:00",
-      "updatedAt": "2026-12-15T08:28:08+00:00",
+      "updatedAt": "2026-12-18T21:55:57+00:00",
       "pushedAt": "2026-12-15T12:08:55+00:00",
       "language": "Python",
       "languages": {
@@ -195,7 +195,7 @@
         "SCSS": 2948
       },
       "languageCheckedAt": "2026-12-15T13:59:01+00:00",
-      "stars": 0,
+      "stars": 2,
       "forks": 0,
       "topics": [
         "accessibility",
@@ -230,7 +230,7 @@
       "description": "Blogora is a responsive fashion-agency layout study built with HTML, CSS, and SCSS, maintained by Brajesh Kumar.",
       "homepage": "https://brajesh31-dev.github.io/Blogora/",
       "createdAt": "2026-12-04T20:45:55+00:00",
-      "updatedAt": "2026-12-18T06:41:48+00:00",
+      "updatedAt": "2026-12-18T21:55:49+00:00",
       "pushedAt": "2026-12-18T09:55:07+00:00",
       "language": "JavaScript",
       "languages": {
@@ -241,7 +241,7 @@
         "SCSS": 4880
       },
       "languageCheckedAt": "2026-12-18T12:49:28+00:00",
-      "stars": 1,
+      "stars": 3,
       "forks": 1,
       "topics": [
         "blogora",
@@ -270,7 +270,7 @@
       "description": "VerityCore is a Next.js demo for timed online exams with webcam-based proctoring, score reports, and an invigilator dashboard.",
       "homepage": "https://brajesh31-dev.github.io/VerityCore/",
       "createdAt": "2026-12-04T21:05:47+00:00",
-      "updatedAt": "2026-12-05T10:01:35+00:00",
+      "updatedAt": "2026-12-18T21:56:04+00:00",
       "pushedAt": "2026-12-05T09:42:57+00:00",
       "language": "TypeScript",
       "languages": {
@@ -280,7 +280,7 @@
         "TypeScript": 172368
       },
       "languageCheckedAt": "2026-12-14T16:59:38+00:00",
-      "stars": 0,
+      "stars": 2,
       "forks": 0,
       "topics": [
         "brajesh31",
@@ -747,7 +747,7 @@
       "homepage": "https://brajesh31-dev.github.io/HeartAttack-Prediction-Lab/",
       "createdAt": "2026-12-11T10:58:18+00:00",
       "updatedAt": "2026-12-15T09:17:49+00:00",
-      "pushedAt": "2026-12-15T09:18:19+00:00",
+      "pushedAt": "2026-12-18T16:27:42+00:00",
       "language": "Jupyter Notebook",
       "languages": {
         "HTML": 10314,
@@ -755,7 +755,7 @@
         "Jupyter Notebook": 28600,
         "Python": 6420
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-18T22:02:08+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -1068,7 +1068,7 @@
       "homepage": "https://brajesh31-dev.github.io/Fashion-MNIST-CNN-Classification-and-Feature-Extraction/",
       "createdAt": "2026-12-11T18:17:03+00:00",
       "updatedAt": "2026-12-15T08:23:09+00:00",
-      "pushedAt": "2026-12-15T08:24:22+00:00",
+      "pushedAt": "2026-12-18T16:14:48+00:00",
       "language": "Python",
       "languages": {
         "HTML": 8728,
@@ -1076,7 +1076,7 @@
         "Jupyter Notebook": 7380,
         "Python": 41424
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-18T22:02:08+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -4476,38 +4476,38 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-18T12:48:14+00:00",
-      "lastSuccessfulAt": "2026-12-18T12:48:14+00:00",
+      "lastAttemptedAt": "2026-12-18T22:00:10+00:00",
+      "lastSuccessfulAt": "2026-12-18T22:00:10+00:00",
       "errorCategory": null,
       "data": {
-        "followers": 27,
+        "followers": 36,
         "repositories": 123,
-        "stars": 1,
+        "stars": 13,
         "createdAt": "2025-01-27",
         "recent": [
           {
-            "name": "PixelSpectrum-Lab",
-            "url": "https://github.com/brajesh31-dev/PixelSpectrum-Lab",
-            "description": "MATLAB-first digital image processing lab covering enhancement, segmentation, morphology and frequency analysis, with a browser showcase using original procedural images.",
+            "name": "HeartAttack-Prediction-Lab",
+            "url": "https://github.com/brajesh31-dev/HeartAttack-Prediction-Lab",
+            "description": "Heart attack risk classification research using Python, Jupyter Notebook, comparative machine learning, cross-validation, biomarker ablation and explainable ML. Maintained by Brajesh Kumar.",
+            "language": "Jupyter Notebook",
+            "pushedAt": "2026-12-18T16:27:42+00:00",
+            "stars": 0
+          },
+          {
+            "name": "Fashion-MNIST-CNN-Classification-and-Feature-Extraction",
+            "url": "https://github.com/brajesh31-dev/Fashion-MNIST-CNN-Classification-and-Feature-Extraction",
+            "description": "FashionVision AI: Fashion-MNIST CNN classification, feature extraction, and Grad-CAM research tools, with a browser demo that runs inference locally.",
             "language": "Python",
-            "pushedAt": "2026-12-18T11:09:00+00:00",
+            "pushedAt": "2026-12-18T16:14:48+00:00",
             "stars": 0
           },
           {
-            "name": "HoloPull-UI",
-            "url": "https://github.com/brajesh31-dev/HoloPull-UI",
-            "description": "Fourteen mechanical Web Components by Brajesh Kumar, combining six interactive WebGL scenes with eight CSS controls for browser interfaces.",
-            "language": "HTML",
-            "pushedAt": "2026-12-18T10:24:50+00:00",
-            "stars": 0
-          },
-          {
-            "name": "Blogora",
-            "url": "https://github.com/brajesh31-dev/Blogora",
-            "description": "Blogora is a responsive fashion-agency layout study built with HTML, CSS, and SCSS, maintained by Brajesh Kumar.",
+            "name": "SkyCast",
+            "url": "https://github.com/brajesh31-dev/SkyCast",
+            "description": "SkyCast is a React app for current city weather using OpenWeather.",
             "language": "JavaScript",
-            "pushedAt": "2026-12-18T09:55:07+00:00",
-            "stars": 1
+            "pushedAt": "2026-12-18T15:24:14+00:00",
+            "stars": 0
           }
         ],
         "latestCreated": [
@@ -4759,8 +4759,8 @@
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-18T12:48:14+00:00",
-      "lastSuccessfulAt": "2026-12-18T12:48:14+00:00",
+      "lastAttemptedAt": "2026-12-18T22:00:10+00:00",
+      "lastSuccessfulAt": "2026-12-18T22:00:10+00:00",
       "errorCategory": null,
       "data": {
         "total": 6,
@@ -4771,7 +4771,7 @@
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-18T12:48:14+00:00",
+      "lastAttemptedAt": "2026-12-18T22:00:10+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar",
       "data": {
@@ -5121,8 +5121,8 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-18T12:48:14+00:00",
-      "lastSuccessfulAt": "2026-12-18T12:48:14+00:00",
+      "lastAttemptedAt": "2026-12-18T22:00:10+00:00",
+      "lastSuccessfulAt": "2026-12-18T22:00:10+00:00",
       "errorCategory": null,
       "data": {
         "packages": [
@@ -6380,7 +6380,7 @@
     "downloads": {
       "source": "npm Downloads",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-18T12:48:14+00:00",
+      "lastAttemptedAt": "2026-12-18T22:00:10+00:00",
       "lastSuccessfulAt": "2026-12-17T22:07:26+00:00",
       "errorCategory": "rate_limited",
       "data": {
@@ -6700,8 +6700,8 @@
     "releases": {
       "source": "GitHub public releases",
       "status": "current",
-      "lastAttemptedAt": "2026-12-18T12:48:42+00:00",
-      "lastSuccessfulAt": "2026-12-18T12:48:42+00:00",
+      "lastAttemptedAt": "2026-12-18T22:00:44+00:00",
+      "lastSuccessfulAt": "2026-12-18T22:00:44+00:00",
       "errorCategory": null,
       "data": [
         {
@@ -8165,39 +8165,39 @@
     "workflows": {
       "source": "GitHub public workflow results",
       "status": "current",
-      "lastAttemptedAt": "2026-12-18T12:48:42+00:00",
-      "lastSuccessfulAt": "2026-12-18T12:48:42+00:00",
+      "lastAttemptedAt": "2026-12-18T22:00:44+00:00",
+      "lastSuccessfulAt": "2026-12-18T22:00:44+00:00",
       "errorCategory": null,
       "data": [
         {
           "name": "Deploy Developer Universe",
-          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/50291130833",
+          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/50394475120",
           "conclusion": "success",
-          "updatedAt": "2026-12-18T12:02:29Z"
+          "updatedAt": "2026-12-18T21:43:24Z"
+        },
+        {
+          "name": "Engineering Journal — Medium Refresh",
+          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/50394419582",
+          "conclusion": "success",
+          "updatedAt": "2026-12-18T21:43:06Z"
+        },
+        {
+          "name": "Deploy Developer Universe",
+          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/50393717204",
+          "conclusion": "success",
+          "updatedAt": "2026-12-18T21:38:38Z"
         },
         {
           "name": "Contribution Snake",
-          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/50291068352",
+          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/50393653777",
           "conclusion": "success",
-          "updatedAt": "2026-12-18T12:02:15Z"
+          "updatedAt": "2026-12-18T21:38:23Z"
         },
         {
           "name": "Deploy Developer Universe",
-          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/50283957449",
+          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/50388625442",
           "conclusion": "success",
-          "updatedAt": "2026-12-18T11:17:13Z"
-        },
-        {
-          "name": "Update Developer Universe Data",
-          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/50283840933",
-          "conclusion": "success",
-          "updatedAt": "2026-12-18T11:16:23Z"
-        },
-        {
-          "name": "Deploy Developer Universe",
-          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/50283803465",
-          "conclusion": "success",
-          "updatedAt": "2026-12-18T11:16:24Z"
+          "updatedAt": "2026-12-18T21:08:32Z"
         }
       ]
     }
@@ -8242,7 +8242,7 @@
     "daily": {
       "source": "GitHub GraphQL contribution detail",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-18T12:50:42+00:00",
+      "lastAttemptedAt": "2026-12-18T22:03:05+00:00",
       "lastSuccessfulAt": "2026-12-16T08:37:53+00:00",
       "errorCategory": "restricted_calendar",
       "data": {
@@ -10037,8 +10037,8 @@
     "external": {
       "source": "GitHub public issue/PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-18T12:50:42+00:00",
-      "lastSuccessfulAt": "2026-12-18T12:50:42+00:00",
+      "lastAttemptedAt": "2026-12-18T22:03:05+00:00",
+      "lastSuccessfulAt": "2026-12-18T22:03:05+00:00",
       "errorCategory": null,
       "data": {
         "counts": {
@@ -10057,15 +10057,15 @@
     "health": {
       "source": "GitHub default-branch tree checks",
       "status": "current",
-      "lastAttemptedAt": "2026-12-18T12:50:42+00:00",
-      "lastSuccessfulAt": "2026-12-18T12:50:42+00:00",
+      "lastAttemptedAt": "2026-12-18T22:03:05+00:00",
+      "lastSuccessfulAt": "2026-12-18T22:03:05+00:00",
       "errorCategory": null,
       "data": [
         {
           "id": 1471106616,
           "name": "brajesh31-dev",
           "signature": [
-            "2026-12-18T11:16:19+00:00",
+            "2026-12-18T21:07:39+00:00",
             "main",
             "brajesh31-dev/brajesh31-dev"
           ],
@@ -10113,7 +10113,7 @@
           "id": 1483864278,
           "name": "SkyCast",
           "signature": [
-            "2026-12-15T12:07:38+00:00",
+            "2026-12-18T15:24:14+00:00",
             "main",
             "brajesh31-dev/SkyCast"
           ],
@@ -10353,7 +10353,7 @@
           "id": 1492544751,
           "name": "HeartAttack-Prediction-Lab",
           "signature": [
-            "2026-12-15T09:18:19+00:00",
+            "2026-12-18T16:27:42+00:00",
             "main",
             "brajesh31-dev/HeartAttack-Prediction-Lab"
           ],
@@ -10465,7 +10465,7 @@
           "id": 1493029792,
           "name": "Fashion-MNIST-CNN-Classification-and-Feature-Extraction",
           "signature": [
-            "2026-12-15T08:24:22+00:00",
+            "2026-12-18T16:14:48+00:00",
             "main",
             "brajesh31-dev/Fashion-MNIST-CNN-Classification-and-Feature-Extraction"
           ],
@@ -12034,8 +12034,8 @@
     "awesome": {
       "source": "Existing Awesome GitHub Stats provider",
       "status": "current",
-      "lastAttemptedAt": "2026-12-18T12:50:42+00:00",
-      "lastSuccessfulAt": "2026-12-18T12:50:42+00:00",
+      "lastAttemptedAt": "2026-12-18T22:03:05+00:00",
+      "lastSuccessfulAt": "2026-12-18T22:03:05+00:00",
       "errorCategory": null,
       "data": true
     }
