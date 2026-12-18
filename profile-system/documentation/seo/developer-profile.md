@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [afterlight-book-flip](<https://github.com/brajesh31-dev/afterlight-book-flip>) · Nine browser-native UI components with live demos: a 3D book reader, photo reveals, drawing canvas, clocks, and motion galleries.
-- [Portfolio-Genesis](<https://github.com/brajesh31-dev/Portfolio-Genesis>) · BrajeshFolio developer portfolio and selected projects by Brajesh Kumar
-- [type-reveal-studio](<https://github.com/brajesh31-dev/type-reveal-studio>) · Interactive, browser-native typographic motion studies and accessible text reveals.
+- [EduNexus](<https://github.com/brajesh31-dev/EduNexus>) · EduNexus student management system with a portable C++17 console and browser roster demo.
+- [Blogora](<https://github.com/brajesh31-dev/Blogora>) · Blogora is a responsive fashion-agency layout study built with HTML, CSS, and SCSS, maintained by Brajesh Kumar.
+- [GestureCanvas](<https://github.com/brajesh31-dev/GestureCanvas>) · Camera-free browser drawing studio with pointer, touch, keyboard, simulated pinch, undo/redo, and transparent PNG export.
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
