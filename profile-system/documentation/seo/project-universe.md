@@ -2,11 +2,11 @@
 
 Animated repository visualizations for [Brajesh Kumar](https://github.com/brajesh31-dev) (brajesh31-dev, previously brajesh31).
 
-123 public repositories on GitHub. The visualization inventory covers 123 eligible repositories with 0 stars.
+123 public repositories on GitHub. The visualization inventory covers 123 eligible repositories with 1 stars.
 
 The inventory includes the profile repository when eligible. Recent views exclude forks, archived and disabled repositories. Newness follows repository creation time. Language totals sum GitHub language bytes across eligible repositories.
 
-Published snapshot verified 2026-12-18T05:26:24+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
+Published snapshot verified 2026-12-18T12:49:28+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
 The graphics respect reduced-motion preferences. The links and repository details below are available independently of the animations.
 
 [Interactive profile on GitHub](https://github.com/brajesh31-dev) · [Portfolio](https://brajesh31.com/) · [Developer Universe archive](https://brajesh31-dev.github.io/brajesh31-dev/project-universe/)
@@ -66,9 +66,9 @@ Language planets orbit the avatar, recent repositories appear as moons, and come
 - [arcflow-media-gallery](https://github.com/brajesh31-dev/arcflow-media-gallery) · 2026-12-16 · JavaScript · 0 stars
 - [pocketfold-ui](https://github.com/brajesh31-dev/pocketfold-ui) · 2026-12-16 · JavaScript · 0 stars
 - [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) · 2026-12-16 · JavaScript · 0 stars
-- [EduNexus](https://github.com/brajesh31-dev/EduNexus) · 2026-12-04 · JavaScript · 0 stars
 - [brajesh31-dev](https://github.com/brajesh31-dev/brajesh31-dev) · 2026-11-25 · TypeScript · 0 stars
-- [Blogora](https://github.com/brajesh31-dev/Blogora) · 2026-12-04 · JavaScript · 0 stars
+- [PixelSpectrum-Lab](https://github.com/brajesh31-dev/PixelSpectrum-Lab) · 2026-12-11 · Python · 0 stars
+- [HoloPull-UI](https://github.com/brajesh31-dev/HoloPull-UI) · 2026-12-13 · HTML · 0 stars
 
 ## Commit Metro
 
