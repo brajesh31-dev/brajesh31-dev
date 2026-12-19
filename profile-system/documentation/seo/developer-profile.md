@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [HeartAttack-Prediction-Lab](<https://github.com/brajesh31-dev/HeartAttack-Prediction-Lab>) · Heart attack risk classification research using Python, Jupyter Notebook, comparative machine learning, cross-validation, biomarker ablation and explainable ML. Maintained by Brajesh Kumar.
-- [Fashion-MNIST-CNN-Classification-and-Feature-Extraction](<https://github.com/brajesh31-dev/Fashion-MNIST-CNN-Classification-and-Feature-Extraction>) · FashionVision AI: Fashion-MNIST CNN classification, feature extraction, and Grad-CAM research tools, with a browser demo that runs inference locally.
-- [SkyCast](<https://github.com/brajesh31-dev/SkyCast>) · SkyCast is a React app for current city weather using OpenWeather.
+- [ChatterSphere](<https://github.com/brajesh31-dev/ChatterSphere>) · ChatterSphere is a full-stack real-time communication application built with React, JavaScript, Express, Socket.IO and PeerJS, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).
+- [GitScope](<https://github.com/brajesh31-dev/GitScope>) · Browser-based GitHub user finder and public profile explorer built with HTML, Tailwind CSS and vanilla JavaScript.
+- [Pneumonia-Classification-Using-VGG16-Transfer-Learning](<https://github.com/brajesh31-dev/Pneumonia-Classification-Using-VGG16-Transfer-Learning>) · Research-only VGG16 transfer-learning project for chest X-ray classification, with reproducible evaluation tools and a showcase of historical results. No live diagnosis or image uploads.
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
