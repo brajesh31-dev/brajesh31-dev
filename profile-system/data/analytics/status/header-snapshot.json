@@ -4,13 +4,13 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-19T12:11:18+00:00",
-      "lastSuccessfulAt": "2026-12-19T12:11:18+00:00",
+      "lastAttemptedAt": "2026-12-19T17:07:18+00:00",
+      "lastSuccessfulAt": "2026-12-19T17:07:18+00:00",
       "errorCategory": null,
       "data": {
-        "followers": 35,
+        "followers": 36,
         "repositories": 123,
-        "stars": 7,
+        "stars": 1,
         "createdAt": "2025-01-27",
         "recent": [
           {
@@ -19,7 +19,7 @@
             "description": "Taskora is a browser-based to-do list with local storage, maintained by Brajesh Kumar.",
             "language": "PowerShell",
             "pushedAt": "2026-12-19T09:33:28+00:00",
-            "stars": 1
+            "stars": 0
           },
           {
             "name": "Flexora",
@@ -27,7 +27,7 @@
             "description": "Mobile-first responsive web design study in HTML, CSS and SCSS",
             "language": "Python",
             "pushedAt": "2026-12-19T09:30:07+00:00",
-            "stars": 1
+            "stars": 0
           },
           {
             "name": "Blogora",
@@ -35,7 +35,7 @@
             "description": "Blogora is a responsive fashion-agency layout study built with HTML, CSS, and SCSS, maintained by Brajesh Kumar.",
             "language": "JavaScript",
             "pushedAt": "2026-12-19T09:30:02+00:00",
-            "stars": 2
+            "stars": 1
           }
         ],
         "latestCreated": [
@@ -287,8 +287,8 @@
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-19T12:11:18+00:00",
-      "lastSuccessfulAt": "2026-12-19T12:11:18+00:00",
+      "lastAttemptedAt": "2026-12-19T17:07:18+00:00",
+      "lastSuccessfulAt": "2026-12-19T17:07:18+00:00",
       "errorCategory": null,
       "data": {
         "total": 8,
@@ -299,7 +299,7 @@
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-19T12:11:18+00:00",
+      "lastAttemptedAt": "2026-12-19T17:07:18+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar",
       "data": {
@@ -649,8 +649,8 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-19T12:11:18+00:00",
-      "lastSuccessfulAt": "2026-12-19T12:11:18+00:00",
+      "lastAttemptedAt": "2026-12-19T17:07:18+00:00",
+      "lastSuccessfulAt": "2026-12-19T17:07:18+00:00",
       "errorCategory": null,
       "data": {
         "packages": [
@@ -2508,8 +2508,8 @@
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-19T12:11:18+00:00",
-      "lastSuccessfulAt": "2026-12-19T12:11:18+00:00",
+      "lastAttemptedAt": "2026-12-19T17:07:18+00:00",
+      "lastSuccessfulAt": "2026-12-19T17:07:18+00:00",
       "errorCategory": null,
       "data": {
         "from": "2026-09-20",
