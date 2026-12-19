@@ -1,21 +1,66 @@
 {
-  "generatedAt": "2026-12-18T11:16:17.744Z",
+  "generatedAt": "2026-12-19T10:44:44.914Z",
   "source": "GitHub REST API public profile and repositories",
   "profile": {
     "login": "brajesh31-dev",
     "publicRepos": 123,
-    "followers": 26,
-    "following": 102
+    "followers": 38,
+    "following": 89
   },
   "repositories": [
+    {
+      "name": "VerityCore",
+      "url": "https://github.com/brajesh31-dev/VerityCore",
+      "description": "VerityCore is a Next.js demo for timed online exams with webcam-based proctoring, score reports, and an invigilator dashboard.",
+      "stars": 3,
+      "forks": 0,
+      "language": "TypeScript",
+      "updatedAt": "2026-12-18T22:07:18Z"
+    },
+    {
+      "name": "Taskora",
+      "url": "https://github.com/brajesh31-dev/Taskora",
+      "description": "Taskora is a browser-based to-do list with local storage, maintained by Brajesh Kumar.",
+      "stars": 3,
+      "forks": 0,
+      "language": "PowerShell",
+      "updatedAt": "2026-12-18T22:07:15Z"
+    },
+    {
+      "name": "Flexora",
+      "url": "https://github.com/brajesh31-dev/Flexora",
+      "description": "Mobile-first responsive web design study in HTML, CSS and SCSS",
+      "stars": 3,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-18T22:07:12Z"
+    },
+    {
+      "name": "EduNexus",
+      "url": "https://github.com/brajesh31-dev/EduNexus",
+      "description": "EduNexus student management system with a portable C++17 console and browser roster demo.",
+      "stars": 3,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-18T22:07:10Z"
+    },
+    {
+      "name": "brajesh31-dev",
+      "url": "https://github.com/brajesh31-dev/brajesh31-dev",
+      "description": null,
+      "stars": 3,
+      "forks": 0,
+      "language": "TypeScript",
+      "updatedAt": "2026-12-18T22:07:06Z"
+    },
     {
       "name": "Blogora",
       "url": "https://github.com/brajesh31-dev/Blogora",
       "description": "Blogora is a responsive fashion-agency layout study built with HTML, CSS, and SCSS, maintained by Brajesh Kumar.",
-      "stars": 1,
+      "stars": 4,
       "forks": 1,
       "language": "JavaScript",
-      "updatedAt": "2026-12-18T06:41:48Z"
+      "updatedAt": "2026-12-18T22:07:04Z"
     },
     {
       "name": "type-reveal-studio",
@@ -594,15 +639,6 @@
       "updatedAt": "2026-12-15T08:32:01Z"
     },
     {
-      "name": "Flexora",
-      "url": "https://github.com/brajesh31-dev/Flexora",
-      "description": "Mobile-first responsive web design study in HTML, CSS and SCSS",
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "updatedAt": "2026-12-15T08:28:08Z"
-    },
-    {
       "name": "Fashion-MNIST-CNN-Classification-and-Feature-Extraction",
       "url": "https://github.com/brajesh31-dev/Fashion-MNIST-CNN-Classification-and-Feature-Extraction",
       "description": "FashionVision AI: Fashion-MNIST CNN classification, feature extraction, and Grad-CAM research tools, with a browser demo that runs inference locally.",
@@ -610,15 +646,6 @@
       "forks": 0,
       "language": "Python",
       "updatedAt": "2026-12-15T08:23:09Z"
-    },
-    {
-      "name": "EduNexus",
-      "url": "https://github.com/brajesh31-dev/EduNexus",
-      "description": "EduNexus student management system with a portable C++17 console and browser roster demo.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-15T08:15:58Z"
     },
     {
       "name": "Diabetes-Prediction",
@@ -1053,15 +1080,6 @@
       "updatedAt": "2026-12-10T11:22:39Z"
     },
     {
-      "name": "brajesh31-dev",
-      "url": "https://github.com/brajesh31-dev/brajesh31-dev",
-      "description": null,
-      "stars": 0,
-      "forks": 0,
-      "language": "TypeScript",
-      "updatedAt": "2026-12-09T13:35:43Z"
-    },
-    {
       "name": "taskforge-ai",
       "url": "https://github.com/brajesh31-dev/taskforge-ai",
       "description": "Reproducible AI coding-task generation, Docker and Harbor evaluation, and mutation testing.",
@@ -1089,15 +1107,6 @@
       "updatedAt": "2026-12-05T11:35:27Z"
     },
     {
-      "name": "VerityCore",
-      "url": "https://github.com/brajesh31-dev/VerityCore",
-      "description": "VerityCore is a Next.js demo for timed online exams with webcam-based proctoring, score reports, and an invigilator dashboard.",
-      "stars": 0,
-      "forks": 0,
-      "language": "TypeScript",
-      "updatedAt": "2026-12-05T10:01:35Z"
-    },
-    {
       "name": "SkyCast",
       "url": "https://github.com/brajesh31-dev/SkyCast",
       "description": "SkyCast is a React app for current city weather using OpenWeather.",
@@ -1105,32 +1114,23 @@
       "forks": 0,
       "language": "JavaScript",
       "updatedAt": "2026-12-04T18:42:40Z"
-    },
-    {
-      "name": "Taskora",
-      "url": "https://github.com/brajesh31-dev/Taskora",
-      "description": "Taskora is a browser-based to-do list with local storage, maintained by Brajesh Kumar.",
-      "stars": 0,
-      "forks": 0,
-      "language": "PowerShell",
-      "updatedAt": "2026-12-04T18:09:49Z"
     }
   ],
   "languages": {
+    "TypeScript": 3763508,
     "JavaScript": 24230169,
     "HTML": 5386284,
-    "PowerShell": 30219,
-    "SCSS": 7828,
     "CSS": 446874,
-    "Python": 5434806,
+    "PowerShell": 30219,
+    "Python": 5436346,
+    "SCSS": 7828,
+    "C++": 4058,
+    "CMake": 1388,
+    "Dockerfile": 12920,
     "Shell": 36246,
-    "TypeScript": 3763508,
     "Jupyter Notebook": 12759595,
     "MATLAB": 12312,
     "HCL": 10983,
-    "Dockerfile": 12920,
-    "C++": 4058,
-    "CMake": 1388,
     "Batchfile": 951
   }
 }
