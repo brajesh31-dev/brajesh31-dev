@@ -28,7 +28,9 @@ jobs:
   refresh:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    # A paced npm refresh took about 13 minutes. Allow three safe attempts
+    # if another workflow updates main before the generated files can be pushed.
+    timeout-minutes: 50
     steps:
       - name: Check out main
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
