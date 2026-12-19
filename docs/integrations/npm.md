@@ -14,7 +14,8 @@ The npm downloads API provides 7-, 30-, and 90-day windows ending yesterday
 (30 days primary). Totals combine every eligible package in the same validated
 inventory. Days before a package’s first public release do not contribute.
 Each eligible day must be present exactly once; unavailable series are not
-treated as zero. These are download events, not unique users or installed copies.
+treated as zero. Scoped histories are requested one package at a time, with
+paced requests and a bounded retry delay for rate-limit responses. These are download events, not unique users or installed copies.
 
 See [Engineering Impact](../../profile-system/documentation/seo/engineering-impact.md#published-packages)
 for the verified personal and organization package list. This collection uses

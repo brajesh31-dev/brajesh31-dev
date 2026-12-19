@@ -25,7 +25,7 @@ class NoRedirect(HTTPRedirectHandler):
         return None
 
 
-def request(url, headers=None, payload=None):
+def request(url, headers=None, payload=None, *, rate_limit_wait=8):
     if urlsplit(url).scheme != "https":
         raise SourceError("invalid_endpoint")
     opener = build_opener(NoRedirect)
@@ -57,14 +57,15 @@ def request(url, headers=None, payload=None):
             else:
                 raise SourceError(f"http_{error.code}") from None
             retry = error.headers.get("Retry-After", "")
-            if retry.isdecimal() and int(retry) > 8:
+            if retry.isdecimal() and int(retry) > rate_limit_wait:
                 raise SourceError(category) from None
         except (URLError, TimeoutError, OSError):
             category, retry = "network", ""
         except (UnicodeError, json.JSONDecodeError):
             raise SourceError("invalid_json") from None
         if attempt < 2:
-            time.sleep(max(2 ** attempt, int(retry) if retry.isdecimal() else 0))
+            cooldown = 15 if category == "rate_limited" and rate_limit_wait > 8 else 0
+            time.sleep(max(2 ** attempt, cooldown, int(retry) if retry.isdecimal() else 0))
     raise SourceError(category)
 
 
@@ -335,30 +336,42 @@ def package_registry(config, fetch=request):
     return {"packages": sorted(verified.values(), key=lambda item: item["name"])}
 
 
-def npm_downloads(registry, windows, today, fetch=request):
+def npm_downloads(registry, windows, today, fetch=None):
     end = today - timedelta(days=1)
     start = end - timedelta(days=max(windows) - 1)
     ticks = [(start + timedelta(days=i)).isoformat() for i in range(max(windows))]
     totals = dict.fromkeys(ticks, 0)
     packages = {item["name"]: item for item in registry["packages"]}
 
+    next_request_at = 0.0
+
     def read(item):
+        nonlocal next_request_at
         first = item.get("firstPublicDate")
         eligible = [day for day in ticks if first is None or day >= first]
         if not eligible:
             return {}  # First real release is newer than the closed reporting window.
         name = item["name"]
-        result = fetch(f"https://api.npmjs.org/downloads/range/{eligible[0]}:{end}/{quote(name, safe='')}")
+        url = f"https://api.npmjs.org/downloads/range/{eligible[0]}:{end}/{quote(name, safe='')}"
+        if fetch is None:
+            # Scoped packages must be queried individually. Pace the live API,
+            # and allow it to signal a longer cooldown without spinning.
+            wait = next_request_at - time.monotonic()
+            if wait > 0:
+                time.sleep(wait)
+            next_request_at = time.monotonic() + 2.5
+            result = request(url, rate_limit_wait=120)
+        else:
+            result = fetch(url)
         rows = result["downloads"]
         days = {row["day"]: integer(row["downloads"]) for row in rows}
         if (result["package"] != name or len(rows) != len(days) or set(days) != set(eligible)):
             raise SourceError("incomplete_download_history")
         return days
 
-    with ThreadPoolExecutor(max_workers=5) as pool:
-        for series in pool.map(read, packages.values()):
-            for day, count in series.items():
-                totals[day] += count
+    for item in packages.values():
+        for day, count in read(item).items():
+            totals[day] += count
     return {"from": str(start), "to": str(end), "packages": sorted(packages), "daily": list(totals.values()),
             "totals": {str(days): sum(list(totals.values())[-days:]) for days in windows}}
 
