@@ -2,7 +2,7 @@
 
 Brajesh Kumar · [brajesh31-dev](https://github.com/brajesh31-dev) · previous username brajesh31 · [Portfolio](https://brajesh31.com/)
 
-123 eligible public repositories; 15 detected classifications; 52,133,280 detected bytes. Snapshot: 2026-12-19T05:15:50+00:00. Cached: False.
+123 eligible public repositories; 15 detected classifications; 52,134,820 detected bytes. Snapshot: 2026-12-19T09:33:09+00:00. Cached: False.
 
 Source: shared E07 repository inventory. Archived, disabled and forked repositories excluded. GitHub language bytes are not coding duration or skill. Primary languages count each repository once (unclassified separately).
 
@@ -11,7 +11,7 @@ Source: shared E07 repository inventory. Archived, disabled and forked repositor
 <a id="language-spectrum"></a>
 ## Top Programming Languages
 
-JavaScript: 24,227,653 bytes, Jupyter Notebook: 12,759,595 bytes, Python: 5,434,806 bytes, HTML: 5,384,472 bytes, TypeScript: 3,763,508 bytes, CSS: 446,341 bytes, Shell: 36,246 bytes, PowerShell: 30,219 bytes, Dockerfile: 12,920 bytes, MATLAB: 12,312 bytes, HCL: 10,983 bytes, SCSS: 7,828 bytes, C++: 4,058 bytes, CMake: 1,388 bytes, Batchfile: 951 bytes
+JavaScript: 24,227,653 bytes, Jupyter Notebook: 12,759,595 bytes, Python: 5,436,346 bytes, HTML: 5,384,472 bytes, TypeScript: 3,763,508 bytes, CSS: 446,341 bytes, Shell: 36,246 bytes, PowerShell: 30,219 bytes, Dockerfile: 12,920 bytes, MATLAB: 12,312 bytes, HCL: 10,983 bytes, SCSS: 7,828 bytes, C++: 4,058 bytes, CMake: 1,388 bytes, Batchfile: 951 bytes
 
 <a id="repository-distribution"></a>
 ## Repository Language Distribution
@@ -36,7 +36,7 @@ Newest eligible repositories by UTC creation date, each cell a share of reposito
 <a id="language-territory"></a>
 ## The shape of my codebase
 
-Proportional territory areas represent GitHub language bytes, with a complete legend. JavaScript: 24227653, Jupyter Notebook: 12759595, Python: 5434806, HTML: 5384472, TypeScript: 3763508, CSS: 446341, Shell: 36246, PowerShell: 30219, Dockerfile: 12920, MATLAB: 12312, HCL: 10983, SCSS: 7828, C++: 4058, CMake: 1388, Batchfile: 951
+Proportional territory areas represent GitHub language bytes, with a complete legend. JavaScript: 24227653, Jupyter Notebook: 12759595, Python: 5436346, HTML: 5384472, TypeScript: 3763508, CSS: 446341, Shell: 36246, PowerShell: 30219, Dockerfile: 12920, MATLAB: 12312, HCL: 10983, SCSS: 7828, C++: 4058, CMake: 1388, Batchfile: 951
 
 ## Latest projects
 
@@ -189,6 +189,6 @@ Groups overlap. Unmapped languages are shown in Other; no skill scores. Cohorts 
 - [SkyCast](https://github.com/brajesh31-dev/SkyCast) — JavaScript; JavaScript: 75,839 bytes, CSS: 3,302 bytes, HTML: 3,215 bytes
 - [Taskora](https://github.com/brajesh31-dev/Taskora) — PowerShell; PowerShell: 8,750 bytes, JavaScript: 7,199 bytes, HTML: 3,183 bytes, CSS: 2,989 bytes
 - [EduNexus](https://github.com/brajesh31-dev/EduNexus) — JavaScript; JavaScript: 12,185 bytes, HTML: 6,580 bytes, CSS: 5,050 bytes, C++: 4,058 bytes, Python: 1,926 bytes, CMake: 1,388 bytes, Dockerfile: 593 bytes
-- [brajesh31-dev](https://github.com/brajesh31-dev/brajesh31-dev) — TypeScript; TypeScript: 814,292 bytes, Python: 533,577 bytes, JavaScript: 175,674 bytes, CSS: 78,715 bytes, Shell: 11,710 bytes, HTML: 3,449 bytes
+- [brajesh31-dev](https://github.com/brajesh31-dev/brajesh31-dev) — TypeScript; TypeScript: 814,292 bytes, Python: 535,117 bytes, JavaScript: 175,674 bytes, CSS: 78,715 bytes, Shell: 11,710 bytes, HTML: 3,449 bytes
 
 The existing profile workflow refreshes this dataset every six hours. The images animate independently and respect reduced motion. Known reference colors are maintained; other colors use the existing attributed Linguist data or a deterministic fallback.
