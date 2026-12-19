@@ -52,8 +52,8 @@
       "source": "npm Registry",
       "scope": "1 personal · 207 organization",
       "measurementPeriod": null,
-      "lastSuccessfulAt": "2026-12-19T05:14:50+00:00",
-      "lastAttemptedAt": "2026-12-19T05:14:50+00:00",
+      "lastSuccessfulAt": "2026-12-19T09:21:16+00:00",
+      "lastAttemptedAt": "2026-12-19T09:21:16+00:00",
       "verificationStatus": "verified",
       "status": "current",
       "evidenceUrl": "https://registry.npmjs.org/-/v1/search?text=maintainer%3Abrajesh31",
@@ -64,23 +64,21 @@
     {
       "metricId": "download-trend",
       "label": "npm downloads",
-      "value": 451,
-      "displayValue": "451",
+      "value": 55574,
+      "displayValue": "55,574",
       "unit": "count",
       "source": "npm Downloads",
-      "scope": "Both accounts · 30 days through 2026-12-16",
+      "scope": "Both accounts · 30 days through 2026-12-18",
       "measurementPeriod": {
-        "from": "2026-11-17",
-        "through": "2026-12-16"
+        "from": "2026-11-19",
+        "through": "2026-12-18"
       },
-      "lastSuccessfulAt": "2026-12-17T22:07:26+00:00",
-      "lastAttemptedAt": "2026-12-19T05:14:50+00:00",
+      "lastSuccessfulAt": "2026-12-19T09:21:16+00:00",
+      "lastAttemptedAt": "2026-12-19T09:21:16+00:00",
       "verificationStatus": "verified",
-      "status": "stale",
+      "status": "current",
       "evidenceUrl": "https://docs.npmjs.com/about-the-public-npm-registry",
       "samples": [
-        0,
-        0,
         0,
         315,
         19,
@@ -108,11 +106,13 @@
         1,
         11,
         2,
-        4
+        4,
+        55123,
+        0
       ]
     }
   ],
-  "visualStatus": "Partial data",
+  "visualStatus": "Profile metrics",
   "packages": [
     {
       "name": "@brajesh31-dev/accession-label-composer",
