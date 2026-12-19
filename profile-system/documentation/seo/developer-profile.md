@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
+- [AirKey-Vision](<https://github.com/brajesh31-dev/AirKey-Vision>) · AirKey Vision is a Python-based gesture-controlled virtual keyboard using OpenCV, MediaPipe and real-time hand tracking for touchless human-computer interaction, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).
+- [Portfolio-Evolution](<https://github.com/brajesh31-dev/Portfolio-Evolution>) · Portfolio Evolution is the second-generation personal developer portfolio of Brajesh Kumar (brajesh31, brajesh31-dev), showcasing technical expertise, projects and professional growth.
 - [ChatterSphere](<https://github.com/brajesh31-dev/ChatterSphere>) · ChatterSphere is a full-stack real-time communication application built with React, JavaScript, Express, Socket.IO and PeerJS, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).
-- [GitScope](<https://github.com/brajesh31-dev/GitScope>) · Browser-based GitHub user finder and public profile explorer built with HTML, Tailwind CSS and vanilla JavaScript.
-- [Pneumonia-Classification-Using-VGG16-Transfer-Learning](<https://github.com/brajesh31-dev/Pneumonia-Classification-Using-VGG16-Transfer-Learning>) · Research-only VGG16 transfer-learning project for chest X-ray classification, with reproducible evaluation tools and a showcase of historical results. No live diagnosis or image uploads.
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
