@@ -1,18 +1,18 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="145" viewBox="0 0 380 145" role="img" aria-labelledby="title description">
-  <title id="title">Fashion-MNIST-CNN-Classification-and-Feature-Extraction</title>
-  <desc id="description">Fashion-MNIST-CNN-Classification-and-Feature-Extraction. FashionVision AI: Fashion-MNIST CNN classification, feature extraction, and Grad-CAM research tools, with a browser demo that runs inference locally.. Python, 0 stars, pushed 2026-12-18.</desc>
-  <metadata>{"description":"FashionVision AI: Fashion-MNIST CNN classification, feature extraction, and Grad-CAM research tools, with a browser demo that runs inference locally.","language":"Python","name":"Fashion-MNIST-CNN-Classification-and-Feature-Extraction","pushedAt":"2026-12-18T16:14:48+00:00","stars":0,"url":"https://github.com/brajesh31-dev/Fashion-MNIST-CNN-Classification-and-Feature-Extraction"}</metadata>
+  <title id="title">GitScope</title>
+  <desc id="description">GitScope. Browser-based GitHub user finder and public profile explorer built with HTML, Tailwind CSS and vanilla JavaScript.. JavaScript, 0 stars, pushed 2026-12-19.</desc>
+  <metadata>{"description":"Browser-based GitHub user finder and public profile explorer built with HTML, Tailwind CSS and vanilla JavaScript.","language":"JavaScript","name":"GitScope","pushedAt":"2026-12-19T00:42:37+00:00","stars":0,"url":"https://github.com/brajesh31-dev/GitScope"}</metadata>
   <rect x="0.5" y="0.5" width="379" height="144" rx="8" fill="#F6F8FA" stroke="#C5CDD8" />
   <g transform="translate(17 16) scale(1)">
-    <path d="M3 4h7l2 3h9v13H3Z" fill="none" stroke="#135BA3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M3 4h7l2 3h9v13H3Z" fill="none" stroke="#785100" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
   </g>
-  <text x="49" y="34" font-size="15" fill="#1F2328" font-weight="770" font-family="system-ui, Helvetica, Arial, sans-serif">Fashion-MNIST-CNN-Classification-and-Feature-Extraction</text>
-  <path d="M344 31l14-14m-8 0h8v8" fill="none" stroke="#135BA3" stroke-width="2" />
-  <text x="18" y="61" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">FashionVision AI: Fashion-MNIST CNN</text>
-  <text x="18" y="78" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">classification, feature extraction, and</text>
-  <text x="18" y="95" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">Grad-CAM research tools, with a browser…</text>
-  <circle cx="21" cy="124" r="4" fill="#135BA3" />
-  <text x="32" y="128" font-size="12" fill="#1F2328" font-weight="500" font-family="ui-monospace, Consolas, monospace">Python · ★ 0 · 2026-12-18</text>
-  <path d="M9 143H371" fill="none" stroke="#135BA3" stroke-width="2" />
+  <text x="49" y="34" font-size="19" fill="#1F2328" font-weight="770" font-family="system-ui, Helvetica, Arial, sans-serif">GitScope</text>
+  <path d="M344 31l14-14m-8 0h8v8" fill="none" stroke="#785100" stroke-width="2" />
+  <text x="18" y="61" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">Browser-based GitHub user finder and public</text>
+  <text x="18" y="78" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">profile explorer built with HTML, Tailwind</text>
+  <text x="18" y="95" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">CSS and vanilla JavaScript.</text>
+  <circle cx="21" cy="124" r="4" fill="#785100" />
+  <text x="32" y="128" font-size="12" fill="#1F2328" font-weight="500" font-family="ui-monospace, Consolas, monospace">JavaScript · ★ 0 · 2026-12-19</text>
+  <path d="M9 143H371" fill="none" stroke="#785100" stroke-width="2" />
 </svg>
