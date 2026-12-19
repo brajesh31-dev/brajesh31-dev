@@ -16,8 +16,8 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [Taskora](<https://github.com/brajesh31-dev/Taskora>) · Taskora is a browser-based to-do list with local storage, maintained by Brajesh Kumar.
-- [Flexora](<https://github.com/brajesh31-dev/Flexora>) · Mobile-first responsive web design study in HTML, CSS and SCSS
+- [afterlight-book-flip](<https://github.com/brajesh31-dev/afterlight-book-flip>) · Nine browser-native UI components with live demos: a 3D book reader, photo reveals, drawing canvas, clocks, and motion galleries.
+- [EduNexus](<https://github.com/brajesh31-dev/EduNexus>) · EduNexus student management system with a portable C++17 console and browser roster demo.
 - [Blogora](<https://github.com/brajesh31-dev/Blogora>) · Blogora is a responsive fashion-agency layout study built with HTML, CSS, and SCSS, maintained by Brajesh Kumar.
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
