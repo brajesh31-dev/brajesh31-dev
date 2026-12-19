@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [AirKey-Vision](<https://github.com/brajesh31-dev/AirKey-Vision>) · AirKey Vision is a Python-based gesture-controlled virtual keyboard using OpenCV, MediaPipe and real-time hand tracking for touchless human-computer interaction, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).
-- [Portfolio-Evolution](<https://github.com/brajesh31-dev/Portfolio-Evolution>) · Portfolio Evolution is the second-generation personal developer portfolio of Brajesh Kumar (brajesh31, brajesh31-dev), showcasing technical expertise, projects and professional growth.
-- [ChatterSphere](<https://github.com/brajesh31-dev/ChatterSphere>) · ChatterSphere is a full-stack real-time communication application built with React, JavaScript, Express, Socket.IO and PeerJS, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).
+- [Taskora](<https://github.com/brajesh31-dev/Taskora>) · Taskora is a browser-based to-do list with local storage, maintained by Brajesh Kumar.
+- [Flexora](<https://github.com/brajesh31-dev/Flexora>) · Mobile-first responsive web design study in HTML, CSS and SCSS
+- [Blogora](<https://github.com/brajesh31-dev/Blogora>) · Blogora is a responsive fashion-agency layout study built with HTML, CSS, and SCSS, maintained by Brajesh Kumar.
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
