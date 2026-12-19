@@ -4,37 +4,37 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-18T22:00:10+00:00",
-      "lastSuccessfulAt": "2026-12-18T22:00:10+00:00",
+      "lastAttemptedAt": "2026-12-19T05:14:50+00:00",
+      "lastSuccessfulAt": "2026-12-19T05:14:50+00:00",
       "errorCategory": null,
       "data": {
-        "followers": 36,
+        "followers": 37,
         "repositories": 123,
-        "stars": 13,
+        "stars": 19,
         "createdAt": "2025-01-27",
         "recent": [
           {
-            "name": "HeartAttack-Prediction-Lab",
-            "url": "https://github.com/brajesh31-dev/HeartAttack-Prediction-Lab",
-            "description": "Heart attack risk classification research using Python, Jupyter Notebook, comparative machine learning, cross-validation, biomarker ablation and explainable ML. Maintained by Brajesh Kumar.",
-            "language": "Jupyter Notebook",
-            "pushedAt": "2026-12-18T16:27:42+00:00",
-            "stars": 0
-          },
-          {
-            "name": "Fashion-MNIST-CNN-Classification-and-Feature-Extraction",
-            "url": "https://github.com/brajesh31-dev/Fashion-MNIST-CNN-Classification-and-Feature-Extraction",
-            "description": "FashionVision AI: Fashion-MNIST CNN classification, feature extraction, and Grad-CAM research tools, with a browser demo that runs inference locally.",
-            "language": "Python",
-            "pushedAt": "2026-12-18T16:14:48+00:00",
-            "stars": 0
-          },
-          {
-            "name": "SkyCast",
-            "url": "https://github.com/brajesh31-dev/SkyCast",
-            "description": "SkyCast is a React app for current city weather using OpenWeather.",
+            "name": "ChatterSphere",
+            "url": "https://github.com/brajesh31-dev/ChatterSphere",
+            "description": "ChatterSphere is a full-stack real-time communication application built with React, JavaScript, Express, Socket.IO and PeerJS, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).",
             "language": "JavaScript",
-            "pushedAt": "2026-12-18T15:24:14+00:00",
+            "pushedAt": "2026-12-19T04:53:01+00:00",
+            "stars": 0
+          },
+          {
+            "name": "GitScope",
+            "url": "https://github.com/brajesh31-dev/GitScope",
+            "description": "Browser-based GitHub user finder and public profile explorer built with HTML, Tailwind CSS and vanilla JavaScript.",
+            "language": "JavaScript",
+            "pushedAt": "2026-12-19T00:42:37+00:00",
+            "stars": 0
+          },
+          {
+            "name": "Pneumonia-Classification-Using-VGG16-Transfer-Learning",
+            "url": "https://github.com/brajesh31-dev/Pneumonia-Classification-Using-VGG16-Transfer-Learning",
+            "description": "Research-only VGG16 transfer-learning project for chest X-ray classification, with reproducible evaluation tools and a showcase of historical results. No live diagnosis or image uploads.",
+            "language": "Python",
+            "pushedAt": "2026-12-18T23:18:41+00:00",
             "stars": 0
           }
         ],
@@ -287,19 +287,19 @@
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-18T22:00:10+00:00",
-      "lastSuccessfulAt": "2026-12-18T22:00:10+00:00",
+      "lastAttemptedAt": "2026-12-19T05:14:50+00:00",
+      "lastSuccessfulAt": "2026-12-19T05:14:50+00:00",
       "errorCategory": null,
       "data": {
         "total": 6,
-        "from": "2025-12-19",
-        "to": "2026-12-18"
+        "from": "2025-12-20",
+        "to": "2026-12-19"
       }
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-18T22:00:10+00:00",
+      "lastAttemptedAt": "2026-12-19T05:14:50+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar",
       "data": {
@@ -649,8 +649,8 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-18T22:00:10+00:00",
-      "lastSuccessfulAt": "2026-12-18T22:00:10+00:00",
+      "lastAttemptedAt": "2026-12-19T05:14:50+00:00",
+      "lastSuccessfulAt": "2026-12-19T05:14:50+00:00",
       "errorCategory": null,
       "data": {
         "packages": [
@@ -1908,7 +1908,7 @@
     "downloads": {
       "source": "npm Downloads",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-18T22:00:10+00:00",
+      "lastAttemptedAt": "2026-12-19T05:14:50+00:00",
       "lastSuccessfulAt": "2026-12-17T22:07:26+00:00",
       "errorCategory": "rate_limited",
       "data": {
