@@ -258,6 +258,25 @@ class SourceTests(unittest.TestCase):
                                    lambda *_: self.fail("New releases are outside the closed window"))
         self.assertEqual(before["totals"], {"1": 0})
 
+    def test_live_npm_downloads_are_paced_and_combined(self):
+        scope = "@brajesh31-dev/example"
+        registry = {"packages": [{"name": "personal"}, {"name": scope}, {"name": scope},
+                                 {"name": "future", "firstPublicDate": "2026-12-07"}]}
+
+        def result(url, rate_limit_wait):
+            self.assertEqual(rate_limit_wait, 120)
+            name = scope if "%2F" in url else "personal"
+            return {"package": name, "downloads": [
+                {"day": "2026-12-06", "downloads": 12 if name == scope else 4}]}
+
+        with (patch.object(api, "request", side_effect=result) as request,
+              patch.object(api.time, "monotonic", side_effect=[10, 10, 10, 12.5]),
+              patch.object(api.time, "sleep") as sleep):
+            data = api.npm_downloads(registry, [1], date(2026, 12, 7))
+        self.assertEqual(request.call_count, 2)
+        sleep.assert_called_once_with(2.5)
+        self.assertEqual(data["totals"], {"1": 16})
+
     def test_workflow_publication_is_scoped(self):
         workflow = (SYSTEM.parent / ".github/workflows/update-profile-header.yml").read_text(encoding="utf-8")
         publish = (SYSTEM / "generators/utilities/publish-header.sh").read_text(encoding="utf-8")
