@@ -20,27 +20,27 @@
   ],
   "recentRepositories": [
     {
-      "name": "pulpkit-ui",
-      "url": "https://github.com/brajesh31-dev/pulpkit-ui",
-      "description": "Four fruit-inspired Web Components by Brajesh Kumar, with tactile gestures, WebGL juice effects, and synthesized audio. No runtime framework required.",
+      "name": "afterlight-book-flip",
+      "url": "https://github.com/brajesh31-dev/afterlight-book-flip",
+      "description": "Nine browser-native UI components with live demos: a 3D book reader, photo reveals, drawing canvas, clocks, and motion galleries.",
       "language": "JavaScript",
-      "pushedAt": "2026-12-20T04:12:33+00:00",
+      "pushedAt": "2026-12-20T11:40:54+00:00",
       "stars": 0
     },
     {
-      "name": "stencilkit-ui",
-      "url": "https://github.com/brajesh31-dev/stencilkit-ui",
-      "description": "StencilKit UI · Twelve interactive Dead Air FM web controls with embedded artwork and sound",
+      "name": "tideglass-observatory-ui",
+      "url": "https://github.com/brajesh31-dev/tideglass-observatory-ui",
+      "description": "Tactile web components from a fictional coastal observatory: original instrument artwork, real controls, and accessible interaction.",
       "language": "JavaScript",
-      "pushedAt": "2026-12-20T03:38:40+00:00",
+      "pushedAt": "2026-12-20T11:18:26+00:00",
       "stars": 0
     },
     {
-      "name": "PopForge-3D",
-      "url": "https://github.com/brajesh31-dev/PopForge-3D",
-      "description": "A tactile first-person bubble-popping playground by Brajesh Kumar, built with TypeScript, Three.js, and Rapier. Play in your browser on desktop or touch.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-20T01:42:59+00:00",
+      "name": "colossuskit-ui",
+      "url": "https://github.com/brajesh31-dev/colossuskit-ui",
+      "description": "ColossusKit UI — 16 interactive web components with miniature monster scenes and sound effects",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-20T10:26:17+00:00",
       "stars": 0
     }
   ],
@@ -95,7 +95,7 @@
   "languages": [
     {
       "name": "JavaScript",
-      "repositories": 92
+      "repositories": 95
     },
     {
       "name": "Python",
@@ -123,21 +123,21 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-20T05:03:14+00:00",
-      "lastSuccessfulAt": "2026-12-20T05:03:14+00:00",
+      "lastAttemptedAt": "2026-12-20T12:19:47+00:00",
+      "lastSuccessfulAt": "2026-12-20T12:19:47+00:00",
       "errorCategory": null
     },
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-20T05:03:14+00:00",
-      "lastSuccessfulAt": "2026-12-20T05:03:14+00:00",
+      "lastAttemptedAt": "2026-12-20T12:19:47+00:00",
+      "lastSuccessfulAt": "2026-12-20T12:19:47+00:00",
       "errorCategory": null
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-20T05:03:14+00:00",
+      "lastAttemptedAt": "2026-12-20T12:19:47+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar"
     },
@@ -165,16 +165,16 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-20T05:03:14+00:00",
-      "lastSuccessfulAt": "2026-12-20T05:03:14+00:00",
+      "lastAttemptedAt": "2026-12-20T12:19:47+00:00",
+      "lastSuccessfulAt": "2026-12-20T12:19:47+00:00",
       "errorCategory": null
     },
     "downloads": {
       "source": "npm Downloads",
-      "status": "failed",
-      "lastAttemptedAt": "2026-12-20T05:03:14+00:00",
-      "lastSuccessfulAt": "2026-12-19T21:20:34+00:00",
-      "errorCategory": "http_404"
+      "status": "current",
+      "lastAttemptedAt": "2026-12-20T12:19:47+00:00",
+      "lastSuccessfulAt": "2026-12-20T12:19:47+00:00",
+      "errorCategory": null
     },
     "achievements": {
       "source": "Achievement records",
