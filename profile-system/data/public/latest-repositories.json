@@ -2,9 +2,36 @@
   "schemaVersion": 1,
   "developer": "Brajesh Kumar",
   "github": "brajesh31-dev",
-  "lastSuccessfulAt": "2026-12-20T05:03:14+00:00",
+  "lastSuccessfulAt": "2026-12-20T12:19:47+00:00",
   "selection": "Public owned non-forks, newest created first",
   "repositories": [
+    {
+      "id": 1504319605,
+      "name": "kiln-ledger-ui",
+      "url": "https://github.com/brajesh31-dev/kiln-ledger-ui",
+      "description": "Original porcelain-workbench UI instruments: tactile, interactive web components with standalone demos.",
+      "language": "JavaScript",
+      "createdAt": "2026-12-20T12:06:34+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1504289945,
+      "name": "chase-quoin-ui",
+      "url": "https://github.com/brajesh31-dev/chase-quoin-ui",
+      "description": "Tactile letterpress controls with original artwork, independent form values, and full keyboard and touch previews.",
+      "language": "JavaScript",
+      "createdAt": "2026-12-20T11:32:33+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1504266864,
+      "name": "tideglass-observatory-ui",
+      "url": "https://github.com/brajesh31-dev/tideglass-observatory-ui",
+      "description": "Tactile web components from a fictional coastal observatory: original instrument artwork, real controls, and accessible interaction.",
+      "language": "JavaScript",
+      "createdAt": "2026-12-20T11:05:20+00:00",
+      "stars": 0
+    },
     {
       "id": 1503743072,
       "name": "colossuskit-ui",
@@ -66,33 +93,6 @@
       "description": "Browser-native galleries for visual archives, with live previews and standalone components.",
       "language": "JavaScript",
       "createdAt": "2026-12-17T00:29:02+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1499933101,
-      "name": "headland-cards",
-      "url": "https://github.com/brajesh31-dev/headland-cards",
-      "description": "Browser-native image reveals and disclosures, with interactive demos and standalone component installs.",
-      "language": "JavaScript",
-      "createdAt": "2026-12-16T23:45:42+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1499719554,
-      "name": "afterlight-book-flip",
-      "url": "https://github.com/brajesh31-dev/afterlight-book-flip",
-      "description": "Nine browser-native UI components with live demos: a 3D book reader, photo reveals, drawing canvas, clocks, and motion galleries.",
-      "language": "JavaScript",
-      "createdAt": "2026-12-16T19:39:21+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1499679385,
-      "name": "fieldplate-gallery-grid",
-      "url": "https://github.com/brajesh31-dev/fieldplate-gallery-grid",
-      "description": "20 lightweight Web Components and live previews for photography, image grids, and media galleries.",
-      "language": "JavaScript",
-      "createdAt": "2026-12-16T19:00:33+00:00",
       "stars": 0
     }
   ]
