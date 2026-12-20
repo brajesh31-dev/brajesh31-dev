@@ -2,6 +2,11 @@
 
 Public releases verified.
 
+- [chase-quoin-ui v1.0.0](<https://github.com/brajesh31-dev/chase-quoin-ui/releases/tag/v1.0.0>) · 2026-12-20
+- [tideglass-observatory-ui v1.0.0](<https://github.com/brajesh31-dev/tideglass-observatory-ui/releases/tag/v1.0.0>) · 2026-12-20
+- [colossuskit-ui v1.0.0](<https://github.com/brajesh31-dev/colossuskit-ui/releases/tag/v1.0.0>) · 2026-12-20
+- [relickit-ui v1.0.0](<https://github.com/brajesh31-dev/relickit-ui/releases/tag/v1.0.0>) · 2026-12-20
+- [stencilkit-ui v1.1.0](<https://github.com/brajesh31-dev/stencilkit-ui/releases/tag/v1.1.0>) · 2026-12-20
 - [stencilkit-ui media-free-v1.0.0](<https://github.com/brajesh31-dev/stencilkit-ui/releases/tag/media-free-v1.0.0>) · 2026-12-20
 - [night-arc-carousel v1.0.0](<https://github.com/brajesh31-dev/night-arc-carousel/releases/tag/v1.0.0>) · 2026-12-17
 - [vela-nav v1.0.0](<https://github.com/brajesh31-dev/vela-nav/releases/tag/v1.0.0>) · 2026-12-17
