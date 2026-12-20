@@ -4,41 +4,68 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-20T05:03:14+00:00",
-      "lastSuccessfulAt": "2026-12-20T05:03:14+00:00",
+      "lastAttemptedAt": "2026-12-20T12:19:47+00:00",
+      "lastSuccessfulAt": "2026-12-20T12:19:47+00:00",
       "errorCategory": null,
       "data": {
-        "followers": 45,
-        "repositories": 126,
+        "followers": 49,
+        "repositories": 129,
         "stars": 1,
         "createdAt": "2025-01-27",
         "recent": [
           {
-            "name": "pulpkit-ui",
-            "url": "https://github.com/brajesh31-dev/pulpkit-ui",
-            "description": "Four fruit-inspired Web Components by Brajesh Kumar, with tactile gestures, WebGL juice effects, and synthesized audio. No runtime framework required.",
+            "name": "afterlight-book-flip",
+            "url": "https://github.com/brajesh31-dev/afterlight-book-flip",
+            "description": "Nine browser-native UI components with live demos: a 3D book reader, photo reveals, drawing canvas, clocks, and motion galleries.",
             "language": "JavaScript",
-            "pushedAt": "2026-12-20T04:12:33+00:00",
+            "pushedAt": "2026-12-20T11:40:54+00:00",
             "stars": 0
           },
           {
-            "name": "stencilkit-ui",
-            "url": "https://github.com/brajesh31-dev/stencilkit-ui",
-            "description": "StencilKit UI · Twelve interactive Dead Air FM web controls with embedded artwork and sound",
+            "name": "tideglass-observatory-ui",
+            "url": "https://github.com/brajesh31-dev/tideglass-observatory-ui",
+            "description": "Tactile web components from a fictional coastal observatory: original instrument artwork, real controls, and accessible interaction.",
             "language": "JavaScript",
-            "pushedAt": "2026-12-20T03:38:40+00:00",
+            "pushedAt": "2026-12-20T11:18:26+00:00",
             "stars": 0
           },
           {
-            "name": "PopForge-3D",
-            "url": "https://github.com/brajesh31-dev/PopForge-3D",
-            "description": "A tactile first-person bubble-popping playground by Brajesh Kumar, built with TypeScript, Three.js, and Rapier. Play in your browser on desktop or touch.",
-            "language": "TypeScript",
-            "pushedAt": "2026-12-20T01:42:59+00:00",
+            "name": "colossuskit-ui",
+            "url": "https://github.com/brajesh31-dev/colossuskit-ui",
+            "description": "ColossusKit UI — 16 interactive web components with miniature monster scenes and sound effects",
+            "language": "JavaScript",
+            "pushedAt": "2026-12-20T10:26:17+00:00",
             "stars": 0
           }
         ],
         "latestCreated": [
+          {
+            "id": 1504319605,
+            "name": "kiln-ledger-ui",
+            "url": "https://github.com/brajesh31-dev/kiln-ledger-ui",
+            "description": "Original porcelain-workbench UI instruments: tactile, interactive web components with standalone demos.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-20T12:06:34+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1504289945,
+            "name": "chase-quoin-ui",
+            "url": "https://github.com/brajesh31-dev/chase-quoin-ui",
+            "description": "Tactile letterpress controls with original artwork, independent form values, and full keyboard and touch previews.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-20T11:32:33+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1504266864,
+            "name": "tideglass-observatory-ui",
+            "url": "https://github.com/brajesh31-dev/tideglass-observatory-ui",
+            "description": "Tactile web components from a fictional coastal observatory: original instrument artwork, real controls, and accessible interaction.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-20T11:05:20+00:00",
+            "stars": 0
+          },
           {
             "id": 1503743072,
             "name": "colossuskit-ui",
@@ -101,33 +128,6 @@
             "language": "JavaScript",
             "createdAt": "2026-12-17T00:29:02+00:00",
             "stars": 0
-          },
-          {
-            "id": 1499933101,
-            "name": "headland-cards",
-            "url": "https://github.com/brajesh31-dev/headland-cards",
-            "description": "Browser-native image reveals and disclosures, with interactive demos and standalone component installs.",
-            "language": "JavaScript",
-            "createdAt": "2026-12-16T23:45:42+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1499719554,
-            "name": "afterlight-book-flip",
-            "url": "https://github.com/brajesh31-dev/afterlight-book-flip",
-            "description": "Nine browser-native UI components with live demos: a 3D book reader, photo reveals, drawing canvas, clocks, and motion galleries.",
-            "language": "JavaScript",
-            "createdAt": "2026-12-16T19:39:21+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1499679385,
-            "name": "fieldplate-gallery-grid",
-            "url": "https://github.com/brajesh31-dev/fieldplate-gallery-grid",
-            "description": "20 lightweight Web Components and live previews for photography, image grids, and media galleries.",
-            "language": "JavaScript",
-            "createdAt": "2026-12-16T19:00:33+00:00",
-            "stars": 0
           }
         ],
         "releaseRepositories": [
@@ -171,6 +171,7 @@
           "brajesh31-dev",
           "caliper-study-ui",
           "celadon-detent-ui",
+          "chase-quoin-ui",
           "chroma-crucible-ui",
           "chromaforge-transit-ui",
           "cinderfolio-ui",
@@ -200,6 +201,7 @@
           "juniper-abacus-ui",
           "kelp-ledger-ui",
           "kiln-atlas-ui",
+          "kiln-ledger-ui",
           "kite-atlas-ui",
           "kiteglass-ui",
           "kitewright-ui",
@@ -249,6 +251,7 @@
           "taskforge-ai",
           "terracotta-spindle-ui",
           "thermal-loom-ui",
+          "tideglass-observatory-ui",
           "tideglass-ui",
           "tidepost-gazette-ui",
           "timbergrid-studio",
@@ -261,7 +264,7 @@
         "languages": [
           {
             "name": "JavaScript",
-            "repositories": 92
+            "repositories": 95
           },
           {
             "name": "Python",
@@ -290,11 +293,11 @@
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-20T05:03:14+00:00",
-      "lastSuccessfulAt": "2026-12-20T05:03:14+00:00",
+      "lastAttemptedAt": "2026-12-20T12:19:47+00:00",
+      "lastSuccessfulAt": "2026-12-20T12:19:47+00:00",
       "errorCategory": null,
       "data": {
-        "total": 24,
+        "total": 48,
         "from": "2025-12-21",
         "to": "2026-12-20"
       }
@@ -302,7 +305,7 @@
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-20T05:03:14+00:00",
+      "lastAttemptedAt": "2026-12-20T12:19:47+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar",
       "data": {
@@ -652,8 +655,8 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-20T05:03:14+00:00",
-      "lastSuccessfulAt": "2026-12-20T05:03:14+00:00",
+      "lastAttemptedAt": "2026-12-20T12:19:47+00:00",
+      "lastSuccessfulAt": "2026-12-20T12:19:47+00:00",
       "errorCategory": null,
       "data": {
         "packages": [
@@ -3010,6 +3013,186 @@
             "firstPublicDate": "2026-12-19"
           },
           {
+            "name": "@brajesh31-dev/stencilkit-assignee",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-assignee",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-avatar",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-avatar",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-booth-latch",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-booth-latch",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-broadcast-slate",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-broadcast-slate",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-cartridge-cradle",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-cartridge-cradle",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-channel-strip",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-channel-strip",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-copy",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-copy",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-cue-light",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-cue-light",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-dead-air-timer",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-dead-air-timer",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-dubbing-pair",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-dubbing-pair",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-line-check",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-line-check",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-monitor-mix",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-monitor-mix",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-mute",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-mute",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-needle-gauge",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-needle-gauge",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-on-air",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-on-air",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-password",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-password",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-patch-bay",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-patch-bay",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-queue",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-queue",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-rating",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-rating",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-recording-armer",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-recording-armer",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-save",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-save",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-scratch",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-scratch",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-signal-sweep",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-signal-sweep",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-splice-mark",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-splice-mark",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-take-slate",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-take-slate",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-tape-speed",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-tape-speed",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-theme",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-theme",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-ui",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-ui",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-undo",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-undo",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
+            "name": "@brajesh31-dev/stencilkit-voice",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fstencilkit-voice",
+            "firstPublicDate": "2026-12-20"
+          },
+          {
             "name": "@brajesh31-dev/survey-steps",
             "ownership": "organization",
             "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fsurvey-steps",
@@ -3290,13 +3473,13 @@
     },
     "downloads": {
       "source": "npm Downloads",
-      "status": "failed",
-      "lastAttemptedAt": "2026-12-20T05:03:14+00:00",
-      "lastSuccessfulAt": "2026-12-19T21:20:34+00:00",
-      "errorCategory": "http_404",
+      "status": "current",
+      "lastAttemptedAt": "2026-12-20T12:19:47+00:00",
+      "lastSuccessfulAt": "2026-12-20T12:19:47+00:00",
+      "errorCategory": null,
       "data": {
-        "from": "2026-09-20",
-        "to": "2026-12-18",
+        "from": "2026-09-21",
+        "to": "2026-12-19",
         "packages": [
           "@brajesh31-dev/accession-label-composer",
           "@brajesh31-dev/accession-timeline",
@@ -3690,6 +3873,36 @@
           "@brajesh31-dev/specimen-arc",
           "@brajesh31-dev/specimen-compare",
           "@brajesh31-dev/specimen-desk",
+          "@brajesh31-dev/stencilkit-assignee",
+          "@brajesh31-dev/stencilkit-avatar",
+          "@brajesh31-dev/stencilkit-booth-latch",
+          "@brajesh31-dev/stencilkit-broadcast-slate",
+          "@brajesh31-dev/stencilkit-cartridge-cradle",
+          "@brajesh31-dev/stencilkit-channel-strip",
+          "@brajesh31-dev/stencilkit-copy",
+          "@brajesh31-dev/stencilkit-cue-light",
+          "@brajesh31-dev/stencilkit-dead-air-timer",
+          "@brajesh31-dev/stencilkit-dubbing-pair",
+          "@brajesh31-dev/stencilkit-line-check",
+          "@brajesh31-dev/stencilkit-monitor-mix",
+          "@brajesh31-dev/stencilkit-mute",
+          "@brajesh31-dev/stencilkit-needle-gauge",
+          "@brajesh31-dev/stencilkit-on-air",
+          "@brajesh31-dev/stencilkit-password",
+          "@brajesh31-dev/stencilkit-patch-bay",
+          "@brajesh31-dev/stencilkit-queue",
+          "@brajesh31-dev/stencilkit-rating",
+          "@brajesh31-dev/stencilkit-recording-armer",
+          "@brajesh31-dev/stencilkit-save",
+          "@brajesh31-dev/stencilkit-scratch",
+          "@brajesh31-dev/stencilkit-signal-sweep",
+          "@brajesh31-dev/stencilkit-splice-mark",
+          "@brajesh31-dev/stencilkit-take-slate",
+          "@brajesh31-dev/stencilkit-tape-speed",
+          "@brajesh31-dev/stencilkit-theme",
+          "@brajesh31-dev/stencilkit-ui",
+          "@brajesh31-dev/stencilkit-undo",
+          "@brajesh31-dev/stencilkit-voice",
           "@brajesh31-dev/survey-steps",
           "@brajesh31-dev/swatch-wave-ui",
           "@brajesh31-dev/swatch-wave-ui-color-orb",
@@ -3798,7 +4011,6 @@
           0,
           0,
           0,
-          0,
           315,
           19,
           11,
@@ -3827,12 +4039,13 @@
           2,
           4,
           55123,
-          5763
+          5763,
+          61592
         ],
         "totals": {
-          "7": 60904,
-          "30": 61337,
-          "90": 61337
+          "7": 122496,
+          "30": 122929,
+          "90": 122929
         }
       }
     }
