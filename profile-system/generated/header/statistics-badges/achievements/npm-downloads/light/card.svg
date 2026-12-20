@@ -1,14 +1,14 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="280" height="150" viewBox="0 0 280 150" role="img" aria-labelledby="title description">
   <title id="title">npm downloads</title>
-  <desc id="description">npm downloads: 61,337. Both · 30 days through 2026-12-18 · cached.</desc>
-  <metadata>{"displayValue":"61,337","evidenceUrl":"https://docs.npmjs.com/about-the-public-npm-registry","label":"npm downloads","lastAttemptedAt":"2026-12-20T05:03:14+00:00","lastSuccessfulAt":"2026-12-19T21:20:34+00:00","measurementPeriod":{"from":"2026-11-19","through":"2026-12-18"},"metricId":"npm-downloads","scope":"Both · 30 days through 2026-12-18 · cached","source":"npm Downloads","status":"stale","unit":"count","value":61337,"verificationStatus":"verified"}</metadata>
+  <desc id="description">npm downloads: 122,929. Both · 30 days through 2026-12-19.</desc>
+  <metadata>{"displayValue":"122,929","evidenceUrl":"https://docs.npmjs.com/about-the-public-npm-registry","label":"npm downloads","lastAttemptedAt":"2026-12-20T12:19:47+00:00","lastSuccessfulAt":"2026-12-20T12:19:47+00:00","measurementPeriod":{"from":"2026-11-20","through":"2026-12-19"},"metricId":"npm-downloads","scope":"Both · 30 days through 2026-12-19","source":"npm Downloads","status":"current","unit":"count","value":122929,"verificationStatus":"verified"}</metadata>
   <rect x="0.5" y="0.5" width="279" height="149" rx="8" fill="#F6F8FA" stroke="#C5CDD8" />
   <path d="M9 148H271" fill="none" stroke="#6941A5" stroke-width="3" />
   <g transform="translate(128.0 14) scale(1)">
     <path d="M12 2v13m-5-5 5 5 5-5M3 16v5h18v-5" fill="none" stroke="#6941A5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
   </g>
-  <text x="140.0" y="86" font-size="43" fill="#6941A5" font-weight="780" font-family="system-ui, Helvetica, Arial, sans-serif" text-anchor="middle">61,337</text>
+  <text x="140.0" y="86" font-size="43" fill="#6941A5" font-weight="780" font-family="system-ui, Helvetica, Arial, sans-serif" text-anchor="middle">122,929</text>
   <text x="140.0" y="111" font-size="14" fill="#1F2328" font-weight="740" font-family="system-ui, Helvetica, Arial, sans-serif" text-anchor="middle">NPM DOWNLOADS</text>
-  <text x="140.0" y="133" font-size="11" fill="#57606A" font-weight="500" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">Both · 30 days through 2026-12-18 · cached</text>
+  <text x="140.0" y="133" font-size="11" fill="#57606A" font-weight="500" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">Both · 30 days through 2026-12-19</text>
 </svg>
