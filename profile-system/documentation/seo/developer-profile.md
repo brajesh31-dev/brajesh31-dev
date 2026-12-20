@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [afterlight-book-flip](<https://github.com/brajesh31-dev/afterlight-book-flip>) · Nine browser-native UI components with live demos: a 3D book reader, photo reveals, drawing canvas, clocks, and motion galleries.
-- [EduNexus](<https://github.com/brajesh31-dev/EduNexus>) · EduNexus student management system with a portable C++17 console and browser roster demo.
-- [Blogora](<https://github.com/brajesh31-dev/Blogora>) · Blogora is a responsive fashion-agency layout study built with HTML, CSS, and SCSS, maintained by Brajesh Kumar.
+- [pulpkit-ui](<https://github.com/brajesh31-dev/pulpkit-ui>) · Four fruit-inspired Web Components by Brajesh Kumar, with tactile gestures, WebGL juice effects, and synthesized audio. No runtime framework required.
+- [stencilkit-ui](<https://github.com/brajesh31-dev/stencilkit-ui>) · StencilKit UI · Twelve interactive Dead Air FM web controls with embedded artwork and sound
+- [PopForge-3D](<https://github.com/brajesh31-dev/PopForge-3D>) · A tactile first-person bubble-popping playground by Brajesh Kumar, built with TypeScript, Three.js, and Rapier. Play in your browser on desktop or touch.
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
