@@ -4,41 +4,68 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-19T21:20:34+00:00",
-      "lastSuccessfulAt": "2026-12-19T21:20:34+00:00",
+      "lastAttemptedAt": "2026-12-20T05:03:14+00:00",
+      "lastSuccessfulAt": "2026-12-20T05:03:14+00:00",
       "errorCategory": null,
       "data": {
-        "followers": 39,
-        "repositories": 123,
+        "followers": 45,
+        "repositories": 126,
         "stars": 1,
         "createdAt": "2025-01-27",
         "recent": [
           {
-            "name": "afterlight-book-flip",
-            "url": "https://github.com/brajesh31-dev/afterlight-book-flip",
-            "description": "Nine browser-native UI components with live demos: a 3D book reader, photo reveals, drawing canvas, clocks, and motion galleries.",
+            "name": "pulpkit-ui",
+            "url": "https://github.com/brajesh31-dev/pulpkit-ui",
+            "description": "Four fruit-inspired Web Components by Brajesh Kumar, with tactile gestures, WebGL juice effects, and synthesized audio. No runtime framework required.",
             "language": "JavaScript",
-            "pushedAt": "2026-12-19T20:32:52+00:00",
+            "pushedAt": "2026-12-20T04:12:33+00:00",
             "stars": 0
           },
           {
-            "name": "EduNexus",
-            "url": "https://github.com/brajesh31-dev/EduNexus",
-            "description": "EduNexus student management system with a portable C++17 console and browser roster demo.",
+            "name": "stencilkit-ui",
+            "url": "https://github.com/brajesh31-dev/stencilkit-ui",
+            "description": "StencilKit UI · Twelve interactive Dead Air FM web controls with embedded artwork and sound",
             "language": "JavaScript",
-            "pushedAt": "2026-12-19T19:14:55+00:00",
+            "pushedAt": "2026-12-20T03:38:40+00:00",
             "stars": 0
           },
           {
-            "name": "Blogora",
-            "url": "https://github.com/brajesh31-dev/Blogora",
-            "description": "Blogora is a responsive fashion-agency layout study built with HTML, CSS, and SCSS, maintained by Brajesh Kumar.",
-            "language": "JavaScript",
-            "pushedAt": "2026-12-19T19:14:37+00:00",
-            "stars": 1
+            "name": "PopForge-3D",
+            "url": "https://github.com/brajesh31-dev/PopForge-3D",
+            "description": "A tactile first-person bubble-popping playground by Brajesh Kumar, built with TypeScript, Three.js, and Rapier. Play in your browser on desktop or touch.",
+            "language": "TypeScript",
+            "pushedAt": "2026-12-20T01:42:59+00:00",
+            "stars": 0
           }
         ],
         "latestCreated": [
+          {
+            "id": 1503743072,
+            "name": "colossuskit-ui",
+            "url": "https://github.com/brajesh31-dev/colossuskit-ui",
+            "description": "ColossusKit UI — 16 interactive web components with miniature monster scenes and sound effects",
+            "language": "JavaScript",
+            "createdAt": "2026-12-19T22:12:39+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1503743023,
+            "name": "stencilkit-ui",
+            "url": "https://github.com/brajesh31-dev/stencilkit-ui",
+            "description": "StencilKit UI · Twelve interactive Dead Air FM web controls with embedded artwork and sound",
+            "language": "JavaScript",
+            "createdAt": "2026-12-19T22:12:35+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1503742410,
+            "name": "relickit-ui",
+            "url": "https://github.com/brajesh31-dev/relickit-ui",
+            "description": "RelicKit UI — 27 interactive fantasy controls with embedded art and sound",
+            "language": "JavaScript",
+            "createdAt": "2026-12-19T22:11:43+00:00",
+            "stars": 0
+          },
           {
             "id": 1500082742,
             "name": "type-reveal-studio",
@@ -101,33 +128,6 @@
             "language": "JavaScript",
             "createdAt": "2026-12-16T19:00:33+00:00",
             "stars": 0
-          },
-          {
-            "id": 1499610360,
-            "name": "arcflow-media-gallery",
-            "url": "https://github.com/brajesh31-dev/arcflow-media-gallery",
-            "description": "19 browser-native image and video galleries with live demos, motion controls, and individual npm and shadcn installs.",
-            "language": "JavaScript",
-            "createdAt": "2026-12-16T17:55:38+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1499204968,
-            "name": "pocketfold-ui",
-            "url": "https://github.com/brajesh31-dev/pocketfold-ui",
-            "description": "Seven tactile paper interactions by Brajesh Kumar, with live demos, Web Components, optional sound, and 3D instruments.",
-            "language": "JavaScript",
-            "createdAt": "2026-12-16T12:26:37+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1498911721,
-            "name": "lantern-ledger-ui",
-            "url": "https://github.com/brajesh31-dev/lantern-ledger-ui",
-            "description": "An illustrated paper-lantern gallery and accessible Web Components for browsing, inspecting, and comparing small collections.",
-            "language": "JavaScript",
-            "createdAt": "2026-12-16T08:00:32+00:00",
-            "stars": 0
           }
         ],
         "releaseRepositories": [
@@ -175,6 +175,7 @@
           "chromaforge-transit-ui",
           "cinderfolio-ui",
           "cinnabar-inlay-ui",
+          "colossuskit-ui",
           "convvit-vision",
           "cragforge-3d",
           "eigenspace-pca",
@@ -229,6 +230,7 @@
           "pulpkit-ui",
           "rainprint-press-ui",
           "relay-canopy-ui",
+          "relickit-ui",
           "rime-atrium-ui",
           "rivet-aspect-ui",
           "sable-observatory-ui",
@@ -240,6 +242,7 @@
           "slate-causeway-ui",
           "soot-binding-ui",
           "specimen-meridian-ui",
+          "stencilkit-ui",
           "strata-roll",
           "swatch-relief-ui",
           "swatch-wave-ui",
@@ -258,7 +261,7 @@
         "languages": [
           {
             "name": "JavaScript",
-            "repositories": 89
+            "repositories": 92
           },
           {
             "name": "Python",
@@ -287,19 +290,19 @@
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-19T21:20:34+00:00",
-      "lastSuccessfulAt": "2026-12-19T21:20:34+00:00",
+      "lastAttemptedAt": "2026-12-20T05:03:14+00:00",
+      "lastSuccessfulAt": "2026-12-20T05:03:14+00:00",
       "errorCategory": null,
       "data": {
-        "total": 8,
-        "from": "2025-12-20",
-        "to": "2026-12-19"
+        "total": 24,
+        "from": "2025-12-21",
+        "to": "2026-12-20"
       }
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-19T21:20:34+00:00",
+      "lastAttemptedAt": "2026-12-20T05:03:14+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar",
       "data": {
@@ -649,8 +652,8 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-19T21:20:34+00:00",
-      "lastSuccessfulAt": "2026-12-19T21:20:34+00:00",
+      "lastAttemptedAt": "2026-12-20T05:03:14+00:00",
+      "lastSuccessfulAt": "2026-12-20T05:03:14+00:00",
       "errorCategory": null,
       "data": {
         "packages": [
@@ -3287,10 +3290,10 @@
     },
     "downloads": {
       "source": "npm Downloads",
-      "status": "current",
-      "lastAttemptedAt": "2026-12-19T21:20:34+00:00",
+      "status": "failed",
+      "lastAttemptedAt": "2026-12-20T05:03:14+00:00",
       "lastSuccessfulAt": "2026-12-19T21:20:34+00:00",
-      "errorCategory": null,
+      "errorCategory": "http_404",
       "data": {
         "from": "2026-09-20",
         "to": "2026-12-18",
