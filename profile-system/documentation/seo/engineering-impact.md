@@ -6,8 +6,8 @@ Public profile information for Brajesh Kumar (`brajesh31-dev`).
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hackathon awards | 6 | count | Wins · Runner-ups · Third: 3 / 2 / 1 | — | Achievement records | developer-supplied · developer_supplied | — |
 | Hackathons | 8 | count | Awards &amp; participation · 6 / 2 | — | Achievement records | developer-supplied · developer_supplied | — |
-| npm packages | 438 | count | 1 personal · 437 organization | — | [npm Registry](<https://registry.npmjs.org/-/v1/search?text=maintainer%3Abrajesh31>) | verified · current | 2026-12-20T05:03:14+00:00 |
-| npm downloads | 61,337 | count | Both accounts · 30 days through 2026-12-18 | 2026-11-19 through 2026-12-18 | [npm Downloads](<https://docs.npmjs.com/about-the-public-npm-registry>) | verified · stale | 2026-12-19T21:20:34+00:00 |
+| npm packages | 468 | count | 1 personal · 467 organization | — | [npm Registry](<https://registry.npmjs.org/-/v1/search?text=maintainer%3Abrajesh31>) | verified · current | 2026-12-20T12:19:47+00:00 |
+| npm downloads | 122,929 | count | Both accounts · 30 days through 2026-12-19 | 2026-11-20 through 2026-12-19 | [npm Downloads](<https://docs.npmjs.com/about-the-public-npm-registry>) | verified · current | 2026-12-20T12:19:47+00:00 |
 
 The companion JSON preserves raw normalized values, chart samples when available, and source fields. A live badge is delivered independently. A missing observation has a null raw value.
 
@@ -422,6 +422,36 @@ The companion JSON preserves raw normalized values, chart samples when available
 - [@brajesh31-dev/specimen-arc](https://www.npmjs.com/package/@brajesh31-dev/specimen-arc)
 - [@brajesh31-dev/specimen-compare](https://www.npmjs.com/package/@brajesh31-dev/specimen-compare)
 - [@brajesh31-dev/specimen-desk](https://www.npmjs.com/package/@brajesh31-dev/specimen-desk)
+- [@brajesh31-dev/stencilkit-assignee](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-assignee)
+- [@brajesh31-dev/stencilkit-avatar](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-avatar)
+- [@brajesh31-dev/stencilkit-booth-latch](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-booth-latch)
+- [@brajesh31-dev/stencilkit-broadcast-slate](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-broadcast-slate)
+- [@brajesh31-dev/stencilkit-cartridge-cradle](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-cartridge-cradle)
+- [@brajesh31-dev/stencilkit-channel-strip](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-channel-strip)
+- [@brajesh31-dev/stencilkit-copy](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-copy)
+- [@brajesh31-dev/stencilkit-cue-light](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-cue-light)
+- [@brajesh31-dev/stencilkit-dead-air-timer](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-dead-air-timer)
+- [@brajesh31-dev/stencilkit-dubbing-pair](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-dubbing-pair)
+- [@brajesh31-dev/stencilkit-line-check](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-line-check)
+- [@brajesh31-dev/stencilkit-monitor-mix](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-monitor-mix)
+- [@brajesh31-dev/stencilkit-mute](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-mute)
+- [@brajesh31-dev/stencilkit-needle-gauge](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-needle-gauge)
+- [@brajesh31-dev/stencilkit-on-air](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-on-air)
+- [@brajesh31-dev/stencilkit-password](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-password)
+- [@brajesh31-dev/stencilkit-patch-bay](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-patch-bay)
+- [@brajesh31-dev/stencilkit-queue](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-queue)
+- [@brajesh31-dev/stencilkit-rating](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-rating)
+- [@brajesh31-dev/stencilkit-recording-armer](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-recording-armer)
+- [@brajesh31-dev/stencilkit-save](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-save)
+- [@brajesh31-dev/stencilkit-scratch](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-scratch)
+- [@brajesh31-dev/stencilkit-signal-sweep](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-signal-sweep)
+- [@brajesh31-dev/stencilkit-splice-mark](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-splice-mark)
+- [@brajesh31-dev/stencilkit-take-slate](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-take-slate)
+- [@brajesh31-dev/stencilkit-tape-speed](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-tape-speed)
+- [@brajesh31-dev/stencilkit-theme](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-theme)
+- [@brajesh31-dev/stencilkit-ui](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-ui)
+- [@brajesh31-dev/stencilkit-undo](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-undo)
+- [@brajesh31-dev/stencilkit-voice](https://www.npmjs.com/package/@brajesh31-dev/stencilkit-voice)
 - [@brajesh31-dev/survey-steps](https://www.npmjs.com/package/@brajesh31-dev/survey-steps)
 - [@brajesh31-dev/swatch-wave-ui](https://www.npmjs.com/package/@brajesh31-dev/swatch-wave-ui)
 - [@brajesh31-dev/swatch-wave-ui-color-orb](https://www.npmjs.com/package/@brajesh31-dev/swatch-wave-ui-color-orb)
