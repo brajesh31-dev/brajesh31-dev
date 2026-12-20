@@ -2,9 +2,18 @@
   "schemaVersion": 1,
   "developer": "Brajesh Kumar",
   "github": "brajesh31-dev",
-  "lastSuccessfulAt": "2026-12-20T12:19:47+00:00",
+  "lastSuccessfulAt": "2026-12-20T21:38:10+00:00",
   "selection": "Public owned non-forks, newest created first",
   "repositories": [
+    {
+      "id": 1504529268,
+      "name": "signal-atlas-ui",
+      "url": "https://github.com/brajesh31-dev/signal-atlas-ui",
+      "description": "Three interactive Metro-style web components: a reversible branch stepper, a service notice, and a location finder.",
+      "language": "JavaScript",
+      "createdAt": "2026-12-20T15:35:56+00:00",
+      "stars": 0
+    },
     {
       "id": 1504319605,
       "name": "kiln-ledger-ui",
@@ -84,15 +93,6 @@
       "description": "Interactive navigation components with original artwork, responsive menus, and live demos.",
       "language": "JavaScript",
       "createdAt": "2026-12-17T01:14:20+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1499963904,
-      "name": "strata-roll",
-      "url": "https://github.com/brajesh31-dev/strata-roll",
-      "description": "Browser-native galleries for visual archives, with live previews and standalone components.",
-      "language": "JavaScript",
-      "createdAt": "2026-12-17T00:29:02+00:00",
       "stars": 0
     }
   ]
