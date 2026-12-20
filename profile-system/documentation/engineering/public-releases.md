@@ -2,6 +2,7 @@
 
 Public releases verified.
 
+- [stencilkit-ui media-free-v1.0.0](<https://github.com/brajesh31-dev/stencilkit-ui/releases/tag/media-free-v1.0.0>) · 2026-12-20
 - [night-arc-carousel v1.0.0](<https://github.com/brajesh31-dev/night-arc-carousel/releases/tag/v1.0.0>) · 2026-12-17
 - [vela-nav v1.0.0](<https://github.com/brajesh31-dev/vela-nav/releases/tag/v1.0.0>) · 2026-12-17
 - [strata-roll v1.0.0](<https://github.com/brajesh31-dev/strata-roll/releases/tag/v1.0.0>) · 2026-12-17
