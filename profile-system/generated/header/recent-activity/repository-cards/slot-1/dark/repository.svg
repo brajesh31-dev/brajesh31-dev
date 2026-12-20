@@ -1,17 +1,17 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="145" viewBox="0 0 380 145" role="img" aria-labelledby="title description">
-  <title id="title">pulpkit-ui</title>
-  <desc id="description">pulpkit-ui. Four fruit-inspired Web Components by Brajesh Kumar, with tactile gestures, WebGL juice effects, and synthesized audio. No runtime framework required.. JavaScript, 0 stars, pushed 2026-12-20.</desc>
-  <metadata>{"description":"Four fruit-inspired Web Components by Brajesh Kumar, with tactile gestures, WebGL juice effects, and synthesized audio. No runtime framework required.","language":"JavaScript","name":"pulpkit-ui","pushedAt":"2026-12-20T04:12:33+00:00","stars":0,"url":"https://github.com/brajesh31-dev/pulpkit-ui"}</metadata>
+  <title id="title">afterlight-book-flip</title>
+  <desc id="description">afterlight-book-flip. Nine browser-native UI components with live demos: a 3D book reader, photo reveals, drawing canvas, clocks, and motion galleries.. JavaScript, 0 stars, pushed 2026-12-20.</desc>
+  <metadata>{"description":"Nine browser-native UI components with live demos: a 3D book reader, photo reveals, drawing canvas, clocks, and motion galleries.","language":"JavaScript","name":"afterlight-book-flip","pushedAt":"2026-12-20T11:40:54+00:00","stars":0,"url":"https://github.com/brajesh31-dev/afterlight-book-flip"}</metadata>
   <rect x="0.5" y="0.5" width="379" height="144" rx="8" fill="#161B22" stroke="#30363D" />
   <g transform="translate(17 16) scale(1)">
     <path d="M3 4h7l2 3h9v13H3Z" fill="none" stroke="#E3B341" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
   </g>
-  <text x="49" y="34" font-size="19" fill="#F0F6FC" font-weight="770" font-family="system-ui, Helvetica, Arial, sans-serif">pulpkit-ui</text>
+  <text x="49" y="34" font-size="19" fill="#F0F6FC" font-weight="770" font-family="system-ui, Helvetica, Arial, sans-serif">afterlight-book-flip</text>
   <path d="M344 31l14-14m-8 0h8v8" fill="none" stroke="#E3B341" stroke-width="2" />
-  <text x="18" y="61" font-size="14" fill="#8B949E" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">Four fruit-inspired Web Components by</text>
-  <text x="18" y="78" font-size="14" fill="#8B949E" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">Brajesh Kumar, with tactile gestures, WebGL</text>
-  <text x="18" y="95" font-size="14" fill="#8B949E" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">juice effects, and synthesized audio. No…</text>
+  <text x="18" y="61" font-size="14" fill="#8B949E" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">Nine browser-native UI components with live</text>
+  <text x="18" y="78" font-size="14" fill="#8B949E" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">demos: a 3D book reader, photo reveals,</text>
+  <text x="18" y="95" font-size="14" fill="#8B949E" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">drawing canvas, clocks, and motion…</text>
   <circle cx="21" cy="124" r="4" fill="#E3B341" />
   <text x="32" y="128" font-size="12" fill="#F0F6FC" font-weight="500" font-family="ui-monospace, Consolas, monospace">JavaScript · ★ 0 · 2026-12-20</text>
   <path d="M9 143H371" fill="none" stroke="#E3B341" stroke-width="2" />
