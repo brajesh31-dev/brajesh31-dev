@@ -20,28 +20,28 @@
   ],
   "recentRepositories": [
     {
-      "name": "afterlight-book-flip",
-      "url": "https://github.com/brajesh31-dev/afterlight-book-flip",
-      "description": "Nine browser-native UI components with live demos: a 3D book reader, photo reveals, drawing canvas, clocks, and motion galleries.",
+      "name": "pulpkit-ui",
+      "url": "https://github.com/brajesh31-dev/pulpkit-ui",
+      "description": "Four fruit-inspired Web Components by Brajesh Kumar, with tactile gestures, WebGL juice effects, and synthesized audio. No runtime framework required.",
       "language": "JavaScript",
-      "pushedAt": "2026-12-19T20:32:52+00:00",
+      "pushedAt": "2026-12-20T04:12:33+00:00",
       "stars": 0
     },
     {
-      "name": "EduNexus",
-      "url": "https://github.com/brajesh31-dev/EduNexus",
-      "description": "EduNexus student management system with a portable C++17 console and browser roster demo.",
+      "name": "stencilkit-ui",
+      "url": "https://github.com/brajesh31-dev/stencilkit-ui",
+      "description": "StencilKit UI · Twelve interactive Dead Air FM web controls with embedded artwork and sound",
       "language": "JavaScript",
-      "pushedAt": "2026-12-19T19:14:55+00:00",
+      "pushedAt": "2026-12-20T03:38:40+00:00",
       "stars": 0
     },
     {
-      "name": "Blogora",
-      "url": "https://github.com/brajesh31-dev/Blogora",
-      "description": "Blogora is a responsive fashion-agency layout study built with HTML, CSS, and SCSS, maintained by Brajesh Kumar.",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-19T19:14:37+00:00",
-      "stars": 1
+      "name": "PopForge-3D",
+      "url": "https://github.com/brajesh31-dev/PopForge-3D",
+      "description": "A tactile first-person bubble-popping playground by Brajesh Kumar, built with TypeScript, Three.js, and Rapier. Play in your browser on desktop or touch.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-20T01:42:59+00:00",
+      "stars": 0
     }
   ],
   "professionalLinks": [
@@ -95,7 +95,7 @@
   "languages": [
     {
       "name": "JavaScript",
-      "repositories": 89
+      "repositories": 92
     },
     {
       "name": "Python",
@@ -123,21 +123,21 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-19T21:20:34+00:00",
-      "lastSuccessfulAt": "2026-12-19T21:20:34+00:00",
+      "lastAttemptedAt": "2026-12-20T05:03:14+00:00",
+      "lastSuccessfulAt": "2026-12-20T05:03:14+00:00",
       "errorCategory": null
     },
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-19T21:20:34+00:00",
-      "lastSuccessfulAt": "2026-12-19T21:20:34+00:00",
+      "lastAttemptedAt": "2026-12-20T05:03:14+00:00",
+      "lastSuccessfulAt": "2026-12-20T05:03:14+00:00",
       "errorCategory": null
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-19T21:20:34+00:00",
+      "lastAttemptedAt": "2026-12-20T05:03:14+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar"
     },
@@ -165,16 +165,16 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-19T21:20:34+00:00",
-      "lastSuccessfulAt": "2026-12-19T21:20:34+00:00",
+      "lastAttemptedAt": "2026-12-20T05:03:14+00:00",
+      "lastSuccessfulAt": "2026-12-20T05:03:14+00:00",
       "errorCategory": null
     },
     "downloads": {
       "source": "npm Downloads",
-      "status": "current",
-      "lastAttemptedAt": "2026-12-19T21:20:34+00:00",
+      "status": "failed",
+      "lastAttemptedAt": "2026-12-20T05:03:14+00:00",
       "lastSuccessfulAt": "2026-12-19T21:20:34+00:00",
-      "errorCategory": null
+      "errorCategory": "http_404"
     },
     "achievements": {
       "source": "Achievement records",
