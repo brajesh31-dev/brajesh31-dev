@@ -1,66 +1,93 @@
 {
-  "generatedAt": "2026-12-19T10:44:44.914Z",
+  "generatedAt": "2026-12-20T10:47:50.056Z",
   "source": "GitHub REST API public profile and repositories",
   "profile": {
     "login": "brajesh31-dev",
-    "publicRepos": 123,
-    "followers": 38,
-    "following": 89
+    "publicRepos": 126,
+    "followers": 48,
+    "following": 119
   },
   "repositories": [
+    {
+      "name": "stencilkit-ui",
+      "url": "https://github.com/brajesh31-dev/stencilkit-ui",
+      "description": "StencilKit UI · Twelve interactive Dead Air FM web controls with embedded artwork and sound",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-19T23:13:51Z"
+    },
+    {
+      "name": "colossuskit-ui",
+      "url": "https://github.com/brajesh31-dev/colossuskit-ui",
+      "description": "ColossusKit UI — 16 interactive web components with miniature monster scenes and sound effects",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-19T23:13:12Z"
+    },
+    {
+      "name": "relickit-ui",
+      "url": "https://github.com/brajesh31-dev/relickit-ui",
+      "description": "RelicKit UI — 27 interactive fantasy controls with embedded art and sound",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-19T23:12:21Z"
+    },
     {
       "name": "VerityCore",
       "url": "https://github.com/brajesh31-dev/VerityCore",
       "description": "VerityCore is a Next.js demo for timed online exams with webcam-based proctoring, score reports, and an invigilator dashboard.",
-      "stars": 3,
+      "stars": 0,
       "forks": 0,
       "language": "TypeScript",
-      "updatedAt": "2026-12-18T22:07:18Z"
+      "updatedAt": "2026-12-19T12:24:10Z"
     },
     {
       "name": "Taskora",
       "url": "https://github.com/brajesh31-dev/Taskora",
       "description": "Taskora is a browser-based to-do list with local storage, maintained by Brajesh Kumar.",
-      "stars": 3,
+      "stars": 0,
       "forks": 0,
       "language": "PowerShell",
-      "updatedAt": "2026-12-18T22:07:15Z"
+      "updatedAt": "2026-12-19T12:24:08Z"
     },
     {
       "name": "Flexora",
       "url": "https://github.com/brajesh31-dev/Flexora",
       "description": "Mobile-first responsive web design study in HTML, CSS and SCSS",
-      "stars": 3,
+      "stars": 0,
       "forks": 0,
       "language": "Python",
-      "updatedAt": "2026-12-18T22:07:12Z"
+      "updatedAt": "2026-12-19T12:24:03Z"
     },
     {
       "name": "EduNexus",
       "url": "https://github.com/brajesh31-dev/EduNexus",
       "description": "EduNexus student management system with a portable C++17 console and browser roster demo.",
-      "stars": 3,
+      "stars": 0,
       "forks": 0,
       "language": "JavaScript",
-      "updatedAt": "2026-12-18T22:07:10Z"
+      "updatedAt": "2026-12-19T12:23:59Z"
     },
     {
       "name": "brajesh31-dev",
       "url": "https://github.com/brajesh31-dev/brajesh31-dev",
       "description": null,
-      "stars": 3,
+      "stars": 0,
       "forks": 0,
       "language": "TypeScript",
-      "updatedAt": "2026-12-18T22:07:06Z"
+      "updatedAt": "2026-12-19T12:23:57Z"
     },
     {
       "name": "Blogora",
       "url": "https://github.com/brajesh31-dev/Blogora",
       "description": "Blogora is a responsive fashion-agency layout study built with HTML, CSS, and SCSS, maintained by Brajesh Kumar.",
-      "stars": 4,
+      "stars": 1,
       "forks": 1,
       "language": "JavaScript",
-      "updatedAt": "2026-12-18T22:07:04Z"
+      "updatedAt": "2026-12-19T12:23:55Z"
     },
     {
       "name": "type-reveal-studio",
@@ -1117,17 +1144,17 @@
     }
   ],
   "languages": {
+    "JavaScript": 25838521,
+    "HTML": 5652733,
+    "Python": 5726141,
+    "CSS": 530693,
+    "Shell": 44799,
     "TypeScript": 3763508,
-    "JavaScript": 24230169,
-    "HTML": 5386284,
-    "CSS": 446874,
     "PowerShell": 30219,
-    "Python": 5436346,
     "SCSS": 7828,
     "C++": 4058,
     "CMake": 1388,
     "Dockerfile": 12920,
-    "Shell": 36246,
     "Jupyter Notebook": 12759595,
     "MATLAB": 12312,
     "HCL": 10983,
