@@ -2,45 +2,48 @@
 
 Animated repository visualizations for [Brajesh Kumar](https://github.com/brajesh31-dev) (brajesh31-dev, previously brajesh31).
 
-126 public repositories on GitHub. The visualization inventory covers 126 eligible repositories with 1 stars.
+129 public repositories on GitHub. The visualization inventory covers 129 eligible repositories with 1 stars.
 
 The inventory includes the profile repository when eligible. Recent views exclude forks, archived and disabled repositories. Newness follows repository creation time. Language totals sum GitHub language bytes across eligible repositories.
 
-Published snapshot verified 2026-12-20T05:20:20+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
+Published snapshot verified 2026-12-20T12:44:33+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
 The graphics respect reduced-motion preferences. The links and repository details below are available independently of the animations.
 
 [Interactive profile on GitHub](https://github.com/brajesh31-dev) · [Portfolio](https://brajesh31.com/) · [Developer Universe archive](https://brajesh31-dev.github.io/brajesh31-dev/project-universe/)
 
 ## Project Constellation
 
-The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: colossuskit-ui, stencilkit-ui, relickit-ui, type-reveal-studio
+The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: kiln-ledger-ui, chase-quoin-ui, tideglass-observatory-ui, colossuskit-ui
 
+- [kiln-ledger-ui](https://github.com/brajesh31-dev/kiln-ledger-ui) · 2026-12-20 · JavaScript · 0 stars
+- [chase-quoin-ui](https://github.com/brajesh31-dev/chase-quoin-ui) · 2026-12-20 · JavaScript · 0 stars
+- [tideglass-observatory-ui](https://github.com/brajesh31-dev/tideglass-observatory-ui) · 2026-12-20 · JavaScript · 0 stars
 - [colossuskit-ui](https://github.com/brajesh31-dev/colossuskit-ui) · 2026-12-19 · JavaScript · 0 stars
-- [stencilkit-ui](https://github.com/brajesh31-dev/stencilkit-ui) · 2026-12-19 · JavaScript · 0 stars
-- [relickit-ui](https://github.com/brajesh31-dev/relickit-ui) · 2026-12-19 · JavaScript · 0 stars
-- [type-reveal-studio](https://github.com/brajesh31-dev/type-reveal-studio) · 2026-12-17 · HTML · 0 stars
 
 ## Project Launch Sequence
 
-An animated timeline shows the selected repositories in creation order, oldest first. Repositories: vela-nav, night-arc-carousel, type-reveal-studio, relickit-ui, stencilkit-ui, colossuskit-ui
+An animated timeline shows the selected repositories in creation order, oldest first. Repositories: relickit-ui, stencilkit-ui, colossuskit-ui, tideglass-observatory-ui, chase-quoin-ui, kiln-ledger-ui
 
-- [vela-nav](https://github.com/brajesh31-dev/vela-nav) · 2026-12-17 · JavaScript · 0 stars
-  Interactive navigation components with original artwork, responsive menus, and live demos.
-- [night-arc-carousel](https://github.com/brajesh31-dev/night-arc-carousel) · 2026-12-17 · HTML · 0 stars
-  Curved momentum carousel with original cobalt editorial imagery and accessible controls.
-- [type-reveal-studio](https://github.com/brajesh31-dev/type-reveal-studio) · 2026-12-17 · HTML · 0 stars
-  Interactive, browser-native typographic motion studies and accessible text reveals.
 - [relickit-ui](https://github.com/brajesh31-dev/relickit-ui) · 2026-12-19 · JavaScript · 0 stars
   RelicKit UI — 27 interactive fantasy controls with embedded art and sound
 - [stencilkit-ui](https://github.com/brajesh31-dev/stencilkit-ui) · 2026-12-19 · JavaScript · 0 stars
   StencilKit UI · Twelve interactive Dead Air FM web controls with embedded artwork and sound
 - [colossuskit-ui](https://github.com/brajesh31-dev/colossuskit-ui) · 2026-12-19 · JavaScript · 0 stars
   ColossusKit UI — 16 interactive web components with miniature monster scenes and sound effects
+- [tideglass-observatory-ui](https://github.com/brajesh31-dev/tideglass-observatory-ui) · 2026-12-20 · JavaScript · 0 stars
+  Tactile web components from a fictional coastal observatory: original instrument artwork, real controls, and accessible interaction.
+- [chase-quoin-ui](https://github.com/brajesh31-dev/chase-quoin-ui) · 2026-12-20 · JavaScript · 0 stars
+  Tactile letterpress controls with original artwork, independent form values, and full keyboard and touch previews.
+- [kiln-ledger-ui](https://github.com/brajesh31-dev/kiln-ledger-ui) · 2026-12-20 · JavaScript · 0 stars
+  Original porcelain-workbench UI instruments: tactile, interactive web components with standalone demos.
 
 ## Developer Repo Galaxy
 
-Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: colossuskit-ui, stencilkit-ui, relickit-ui, type-reveal-studio, night-arc-carousel, vela-nav, strata-roll, headland-cards, afterlight-book-flip, fieldplate-gallery-grid
+Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: kiln-ledger-ui, chase-quoin-ui, tideglass-observatory-ui, colossuskit-ui, stencilkit-ui, relickit-ui, type-reveal-studio, night-arc-carousel, vela-nav, strata-roll
 
+- [kiln-ledger-ui](https://github.com/brajesh31-dev/kiln-ledger-ui) · 2026-12-20 · JavaScript · 0 stars
+- [chase-quoin-ui](https://github.com/brajesh31-dev/chase-quoin-ui) · 2026-12-20 · JavaScript · 0 stars
+- [tideglass-observatory-ui](https://github.com/brajesh31-dev/tideglass-observatory-ui) · 2026-12-20 · JavaScript · 0 stars
 - [colossuskit-ui](https://github.com/brajesh31-dev/colossuskit-ui) · 2026-12-19 · JavaScript · 0 stars
 - [stencilkit-ui](https://github.com/brajesh31-dev/stencilkit-ui) · 2026-12-19 · JavaScript · 0 stars
 - [relickit-ui](https://github.com/brajesh31-dev/relickit-ui) · 2026-12-19 · JavaScript · 0 stars
@@ -48,14 +51,14 @@ Repository stars rotate with colored language arms, and star size reflects GitHu
 - [night-arc-carousel](https://github.com/brajesh31-dev/night-arc-carousel) · 2026-12-17 · HTML · 0 stars
 - [vela-nav](https://github.com/brajesh31-dev/vela-nav) · 2026-12-17 · JavaScript · 0 stars
 - [strata-roll](https://github.com/brajesh31-dev/strata-roll) · 2026-12-17 · JavaScript · 0 stars
-- [headland-cards](https://github.com/brajesh31-dev/headland-cards) · 2026-12-16 · JavaScript · 0 stars
-- [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) · 2026-12-16 · JavaScript · 0 stars
-- [fieldplate-gallery-grid](https://github.com/brajesh31-dev/fieldplate-gallery-grid) · 2026-12-16 · JavaScript · 0 stars
 
 ## Developer Solar System
 
-Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (25,199,575 bytes), Jupyter Notebook (12,759,595 bytes), HTML (5,599,473 bytes), Python (5,446,945 bytes), TypeScript (3,763,508 bytes), CSS (530,120 bytes), Shell (39,257 bytes), PowerShell (30,219 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes)
+Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (25,934,816 bytes), Jupyter Notebook (12,759,595 bytes), Python (5,726,141 bytes), HTML (5,683,609 bytes), TypeScript (3,763,508 bytes), CSS (531,431 bytes), Shell (44,799 bytes), PowerShell (30,219 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes)
 
+- [kiln-ledger-ui](https://github.com/brajesh31-dev/kiln-ledger-ui) · 2026-12-20 · JavaScript · 0 stars
+- [chase-quoin-ui](https://github.com/brajesh31-dev/chase-quoin-ui) · 2026-12-20 · JavaScript · 0 stars
+- [tideglass-observatory-ui](https://github.com/brajesh31-dev/tideglass-observatory-ui) · 2026-12-20 · JavaScript · 0 stars
 - [colossuskit-ui](https://github.com/brajesh31-dev/colossuskit-ui) · 2026-12-19 · JavaScript · 0 stars
 - [stencilkit-ui](https://github.com/brajesh31-dev/stencilkit-ui) · 2026-12-19 · JavaScript · 0 stars
 - [relickit-ui](https://github.com/brajesh31-dev/relickit-ui) · 2026-12-19 · JavaScript · 0 stars
@@ -63,16 +66,16 @@ Language planets orbit the avatar, recent repositories appear as moons, and come
 - [night-arc-carousel](https://github.com/brajesh31-dev/night-arc-carousel) · 2026-12-17 · HTML · 0 stars
 - [vela-nav](https://github.com/brajesh31-dev/vela-nav) · 2026-12-17 · JavaScript · 0 stars
 - [strata-roll](https://github.com/brajesh31-dev/strata-roll) · 2026-12-17 · JavaScript · 0 stars
-- [headland-cards](https://github.com/brajesh31-dev/headland-cards) · 2026-12-16 · JavaScript · 0 stars
-- [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) · 2026-12-16 · JavaScript · 0 stars
-- [fieldplate-gallery-grid](https://github.com/brajesh31-dev/fieldplate-gallery-grid) · 2026-12-16 · JavaScript · 0 stars
-- [pulpkit-ui](https://github.com/brajesh31-dev/pulpkit-ui) · 2026-12-13 · JavaScript · 0 stars
 - [brajesh31-dev](https://github.com/brajesh31-dev/brajesh31-dev) · 2026-11-25 · TypeScript · 0 stars
+- [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) · 2026-12-16 · JavaScript · 0 stars
 
 ## Commit Metro
 
-Trains travel along primary-language routes with repository stations and a shared profile interchange. Repositories: colossuskit-ui, stencilkit-ui, relickit-ui, type-reveal-studio, night-arc-carousel, vela-nav, strata-roll, headland-cards, afterlight-book-flip, fieldplate-gallery-grid
+Trains travel along primary-language routes with repository stations and a shared profile interchange. Repositories: kiln-ledger-ui, chase-quoin-ui, tideglass-observatory-ui, colossuskit-ui, stencilkit-ui, relickit-ui, type-reveal-studio, night-arc-carousel, vela-nav, strata-roll
 
+- [kiln-ledger-ui](https://github.com/brajesh31-dev/kiln-ledger-ui) · 2026-12-20 · JavaScript · 0 stars
+- [chase-quoin-ui](https://github.com/brajesh31-dev/chase-quoin-ui) · 2026-12-20 · JavaScript · 0 stars
+- [tideglass-observatory-ui](https://github.com/brajesh31-dev/tideglass-observatory-ui) · 2026-12-20 · JavaScript · 0 stars
 - [colossuskit-ui](https://github.com/brajesh31-dev/colossuskit-ui) · 2026-12-19 · JavaScript · 0 stars
 - [stencilkit-ui](https://github.com/brajesh31-dev/stencilkit-ui) · 2026-12-19 · JavaScript · 0 stars
 - [relickit-ui](https://github.com/brajesh31-dev/relickit-ui) · 2026-12-19 · JavaScript · 0 stars
@@ -80,14 +83,14 @@ Trains travel along primary-language routes with repository stations and a share
 - [night-arc-carousel](https://github.com/brajesh31-dev/night-arc-carousel) · 2026-12-17 · HTML · 0 stars
 - [vela-nav](https://github.com/brajesh31-dev/vela-nav) · 2026-12-17 · JavaScript · 0 stars
 - [strata-roll](https://github.com/brajesh31-dev/strata-roll) · 2026-12-17 · JavaScript · 0 stars
-- [headland-cards](https://github.com/brajesh31-dev/headland-cards) · 2026-12-16 · JavaScript · 0 stars
-- [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) · 2026-12-16 · JavaScript · 0 stars
-- [fieldplate-gallery-grid](https://github.com/brajesh31-dev/fieldplate-gallery-grid) · 2026-12-16 · JavaScript · 0 stars
 
 ## Project Map
 
-Repository nodes drift while connections follow them. Faint edges indicate common ownership, solid edges indicate shared technical topics, and dashed edges indicate a shared primary language. These edges describe relationships between public metadata. Repositories: colossuskit-ui, stencilkit-ui, relickit-ui, type-reveal-studio, night-arc-carousel, vela-nav, strata-roll, headland-cards, afterlight-book-flip, fieldplate-gallery-grid
+Repository nodes drift while connections follow them. Faint edges indicate common ownership, solid edges indicate shared technical topics, and dashed edges indicate a shared primary language. These edges describe relationships between public metadata. Repositories: kiln-ledger-ui, chase-quoin-ui, tideglass-observatory-ui, colossuskit-ui, stencilkit-ui, relickit-ui, type-reveal-studio, night-arc-carousel, vela-nav, strata-roll
 
+- [kiln-ledger-ui](https://github.com/brajesh31-dev/kiln-ledger-ui) · 2026-12-20 · JavaScript · 0 stars
+- [chase-quoin-ui](https://github.com/brajesh31-dev/chase-quoin-ui) · 2026-12-20 · JavaScript · 0 stars
+- [tideglass-observatory-ui](https://github.com/brajesh31-dev/tideglass-observatory-ui) · 2026-12-20 · JavaScript · 0 stars
 - [colossuskit-ui](https://github.com/brajesh31-dev/colossuskit-ui) · 2026-12-19 · JavaScript · 0 stars
 - [stencilkit-ui](https://github.com/brajesh31-dev/stencilkit-ui) · 2026-12-19 · JavaScript · 0 stars
 - [relickit-ui](https://github.com/brajesh31-dev/relickit-ui) · 2026-12-19 · JavaScript · 0 stars
@@ -95,17 +98,17 @@ Repository nodes drift while connections follow them. Faint edges indicate commo
 - [night-arc-carousel](https://github.com/brajesh31-dev/night-arc-carousel) · 2026-12-17 · HTML · 0 stars
 - [vela-nav](https://github.com/brajesh31-dev/vela-nav) · 2026-12-17 · JavaScript · 0 stars
 - [strata-roll](https://github.com/brajesh31-dev/strata-roll) · 2026-12-17 · JavaScript · 0 stars
-- [headland-cards](https://github.com/brajesh31-dev/headland-cards) · 2026-12-16 · JavaScript · 0 stars
-- [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) · 2026-12-16 · JavaScript · 0 stars
-- [fieldplate-gallery-grid](https://github.com/brajesh31-dev/fieldplate-gallery-grid) · 2026-12-16 · JavaScript · 0 stars
 
 ## Public inventory
 
 [Machine-readable repository snapshot](../../data/public/project-universe.json)
 
-- [colossuskit-ui](https://github.com/brajesh31-dev/colossuskit-ui) · 2026-12-19 · CSS, HTML, JavaScript, Shell — ColossusKit UI — 16 interactive web components with miniature monster scenes and sound effects
+- [kiln-ledger-ui](https://github.com/brajesh31-dev/kiln-ledger-ui) · 2026-12-20 · CSS, HTML, JavaScript — Original porcelain-workbench UI instruments: tactile, interactive web components with standalone demos.
+- [chase-quoin-ui](https://github.com/brajesh31-dev/chase-quoin-ui) · 2026-12-20 · HTML, JavaScript — Tactile letterpress controls with original artwork, independent form values, and full keyboard and touch previews.
+- [tideglass-observatory-ui](https://github.com/brajesh31-dev/tideglass-observatory-ui) · 2026-12-20 · HTML, JavaScript — Tactile web components from a fictional coastal observatory: original instrument artwork, real controls, and accessible interaction.
+- [colossuskit-ui](https://github.com/brajesh31-dev/colossuskit-ui) · 2026-12-19 · CSS, HTML, JavaScript, Python, Shell — ColossusKit UI — 16 interactive web components with miniature monster scenes and sound effects
 - [stencilkit-ui](https://github.com/brajesh31-dev/stencilkit-ui) · 2026-12-19 · CSS, HTML, JavaScript, Python, Shell — StencilKit UI · Twelve interactive Dead Air FM web controls with embedded artwork and sound
-- [relickit-ui](https://github.com/brajesh31-dev/relickit-ui) · 2026-12-19 · CSS, HTML, JavaScript — RelicKit UI — 27 interactive fantasy controls with embedded art and sound
+- [relickit-ui](https://github.com/brajesh31-dev/relickit-ui) · 2026-12-19 · CSS, HTML, JavaScript, Python, Shell — RelicKit UI — 27 interactive fantasy controls with embedded art and sound
 - [type-reveal-studio](https://github.com/brajesh31-dev/type-reveal-studio) · 2026-12-17 · HTML, JavaScript, Python — Interactive, browser-native typographic motion studies and accessible text reveals.
 - [night-arc-carousel](https://github.com/brajesh31-dev/night-arc-carousel) · 2026-12-17 · CSS, HTML, JavaScript, Python — Curved momentum carousel with original cobalt editorial imagery and accessible controls.
 - [vela-nav](https://github.com/brajesh31-dev/vela-nav) · 2026-12-17 · CSS, HTML, JavaScript, Python — Interactive navigation components with original artwork, responsive menus, and live demos.
