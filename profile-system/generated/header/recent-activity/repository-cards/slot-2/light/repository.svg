@@ -1,18 +1,18 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="145" viewBox="0 0 380 145" role="img" aria-labelledby="title description">
-  <title id="title">EduNexus</title>
-  <desc id="description">EduNexus. EduNexus student management system with a portable C++17 console and browser roster demo.. JavaScript, 0 stars, pushed 2026-12-19.</desc>
-  <metadata>{"description":"EduNexus student management system with a portable C++17 console and browser roster demo.","language":"JavaScript","name":"EduNexus","pushedAt":"2026-12-19T19:14:55+00:00","stars":0,"url":"https://github.com/brajesh31-dev/EduNexus"}</metadata>
+  <title id="title">stencilkit-ui</title>
+  <desc id="description">stencilkit-ui. StencilKit UI · Twelve interactive Dead Air FM web controls with embedded artwork and sound. JavaScript, 0 stars, pushed 2026-12-20.</desc>
+  <metadata>{"description":"StencilKit UI · Twelve interactive Dead Air FM web controls with embedded artwork and sound","language":"JavaScript","name":"stencilkit-ui","pushedAt":"2026-12-20T03:38:40+00:00","stars":0,"url":"https://github.com/brajesh31-dev/stencilkit-ui"}</metadata>
   <rect x="0.5" y="0.5" width="379" height="144" rx="8" fill="#F6F8FA" stroke="#C5CDD8" />
   <g transform="translate(17 16) scale(1)">
     <path d="M3 4h7l2 3h9v13H3Z" fill="none" stroke="#785100" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
   </g>
-  <text x="49" y="34" font-size="19" fill="#1F2328" font-weight="770" font-family="system-ui, Helvetica, Arial, sans-serif">EduNexus</text>
+  <text x="49" y="34" font-size="19" fill="#1F2328" font-weight="770" font-family="system-ui, Helvetica, Arial, sans-serif">stencilkit-ui</text>
   <path d="M344 31l14-14m-8 0h8v8" fill="none" stroke="#785100" stroke-width="2" />
-  <text x="18" y="61" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">EduNexus student management system with a</text>
-  <text x="18" y="78" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">portable C++17 console and browser roster</text>
-  <text x="18" y="95" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">demo.</text>
+  <text x="18" y="61" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">StencilKit UI · Twelve interactive Dead Air</text>
+  <text x="18" y="78" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">FM web controls with embedded artwork and</text>
+  <text x="18" y="95" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">sound</text>
   <circle cx="21" cy="124" r="4" fill="#785100" />
-  <text x="32" y="128" font-size="12" fill="#1F2328" font-weight="500" font-family="ui-monospace, Consolas, monospace">JavaScript · ★ 0 · 2026-12-19</text>
+  <text x="32" y="128" font-size="12" fill="#1F2328" font-weight="500" font-family="ui-monospace, Consolas, monospace">JavaScript · ★ 0 · 2026-12-20</text>
   <path d="M9 143H371" fill="none" stroke="#785100" stroke-width="2" />
 </svg>
