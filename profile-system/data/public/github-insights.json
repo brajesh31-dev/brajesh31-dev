@@ -1,7 +1,7 @@
 {
   "version": 1,
   "username": "brajesh31-dev",
-  "inventoryAt": "2026-12-19T21:32:38+00:00",
+  "inventoryAt": "2026-12-20T05:20:20+00:00",
   "inventoryCached": false,
   "repositories": [
     {
@@ -13,7 +13,7 @@
       "homepage": null,
       "createdAt": "2026-11-25T02:17:28+00:00",
       "updatedAt": "2026-12-19T12:23:57+00:00",
-      "pushedAt": "2026-12-19T20:14:30+00:00",
+      "pushedAt": "2026-12-20T03:48:34+00:00",
       "language": "TypeScript",
       "languages": {
         "CSS": 78715,
@@ -23,7 +23,7 @@
         "Shell": 11710,
         "TypeScript": 814292
       },
-      "languageCheckedAt": "2026-12-19T21:32:38+00:00",
+      "languageCheckedAt": "2026-12-20T05:20:20+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [],
@@ -1323,7 +1323,7 @@
       "homepage": "https://brajesh31-dev.github.io/PopForge-3D/",
       "createdAt": "2026-12-13T23:18:38+00:00",
       "updatedAt": "2026-12-15T13:29:34+00:00",
-      "pushedAt": "2026-12-15T13:28:41+00:00",
+      "pushedAt": "2026-12-20T01:42:59+00:00",
       "language": "TypeScript",
       "languages": {
         "CSS": 35071,
@@ -1332,7 +1332,7 @@
         "Python": 90377,
         "TypeScript": 443457
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-20T05:20:20+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -1364,7 +1364,7 @@
       "homepage": "https://brajesh31-dev.github.io/pulpkit-ui/",
       "createdAt": "2026-12-13T23:50:12+00:00",
       "updatedAt": "2026-12-14T19:49:26+00:00",
-      "pushedAt": "2026-12-14T20:02:16+00:00",
+      "pushedAt": "2026-12-20T04:12:33+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 73273,
@@ -1372,7 +1372,7 @@
         "Python": 25353,
         "Shell": 2243
       },
-      "languageCheckedAt": "2026-12-15T13:59:01+00:00",
+      "languageCheckedAt": "2026-12-20T05:20:20+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -4268,7 +4268,7 @@
       "homepage": "https://brajesh31-dev.github.io/afterlight-book-flip/",
       "createdAt": "2026-12-16T19:39:21+00:00",
       "updatedAt": "2026-12-16T22:10:43+00:00",
-      "pushedAt": "2026-12-19T20:32:52+00:00",
+      "pushedAt": "2026-12-20T01:13:41+00:00",
       "language": "JavaScript",
       "languages": {
         "CSS": 23864,
@@ -4276,7 +4276,7 @@
         "JavaScript": 126095,
         "Python": 20214
       },
-      "languageCheckedAt": "2026-12-19T21:32:38+00:00",
+      "languageCheckedAt": "2026-12-20T05:20:20+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -4470,47 +4470,155 @@
       "disabled": false,
       "visibility": "public",
       "defaultBranch": "main"
+    },
+    {
+      "id": 1503742410,
+      "name": "relickit-ui",
+      "fullName": "brajesh31-dev/relickit-ui",
+      "url": "https://github.com/brajesh31-dev/relickit-ui",
+      "description": "RelicKit UI — 27 interactive fantasy controls with embedded art and sound",
+      "homepage": "https://brajesh31-dev.github.io/relickit-ui/",
+      "createdAt": "2026-12-19T22:11:43+00:00",
+      "updatedAt": "2026-12-19T23:12:21+00:00",
+      "pushedAt": "2026-12-19T22:34:16+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "CSS": 6511,
+        "HTML": 68120,
+        "JavaScript": 325623
+      },
+      "languageCheckedAt": "2026-12-20T05:20:20+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1503743023,
+      "name": "stencilkit-ui",
+      "fullName": "brajesh31-dev/stencilkit-ui",
+      "url": "https://github.com/brajesh31-dev/stencilkit-ui",
+      "description": "StencilKit UI · Twelve interactive Dead Air FM web controls with embedded artwork and sound",
+      "homepage": "https://brajesh31-dev.github.io/stencilkit-ui/",
+      "createdAt": "2026-12-19T22:12:35+00:00",
+      "updatedAt": "2026-12-19T23:13:51+00:00",
+      "pushedAt": "2026-12-20T03:38:40+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "CSS": 11027,
+        "HTML": 71241,
+        "JavaScript": 336883,
+        "Python": 10599,
+        "Shell": 2061
+      },
+      "languageCheckedAt": "2026-12-20T05:20:20+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1503743072,
+      "name": "colossuskit-ui",
+      "fullName": "brajesh31-dev/colossuskit-ui",
+      "url": "https://github.com/brajesh31-dev/colossuskit-ui",
+      "description": "ColossusKit UI — 16 interactive web components with miniature monster scenes and sound effects",
+      "homepage": "https://brajesh31-dev.github.io/colossuskit-ui/",
+      "createdAt": "2026-12-19T22:12:39+00:00",
+      "updatedAt": "2026-12-19T23:13:12+00:00",
+      "pushedAt": "2026-12-19T22:30:48+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "CSS": 66241,
+        "HTML": 75640,
+        "JavaScript": 309416,
+        "Shell": 950
+      },
+      "languageCheckedAt": "2026-12-20T05:20:20+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
     }
   ],
   "header": {
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-19T21:20:34+00:00",
-      "lastSuccessfulAt": "2026-12-19T21:20:34+00:00",
+      "lastAttemptedAt": "2026-12-20T05:03:14+00:00",
+      "lastSuccessfulAt": "2026-12-20T05:03:14+00:00",
       "errorCategory": null,
       "data": {
-        "followers": 39,
-        "repositories": 123,
+        "followers": 45,
+        "repositories": 126,
         "stars": 1,
         "createdAt": "2025-01-27",
         "recent": [
           {
-            "name": "afterlight-book-flip",
-            "url": "https://github.com/brajesh31-dev/afterlight-book-flip",
-            "description": "Nine browser-native UI components with live demos: a 3D book reader, photo reveals, drawing canvas, clocks, and motion galleries.",
+            "name": "pulpkit-ui",
+            "url": "https://github.com/brajesh31-dev/pulpkit-ui",
+            "description": "Four fruit-inspired Web Components by Brajesh Kumar, with tactile gestures, WebGL juice effects, and synthesized audio. No runtime framework required.",
             "language": "JavaScript",
-            "pushedAt": "2026-12-19T20:32:52+00:00",
+            "pushedAt": "2026-12-20T04:12:33+00:00",
             "stars": 0
           },
           {
-            "name": "EduNexus",
-            "url": "https://github.com/brajesh31-dev/EduNexus",
-            "description": "EduNexus student management system with a portable C++17 console and browser roster demo.",
+            "name": "stencilkit-ui",
+            "url": "https://github.com/brajesh31-dev/stencilkit-ui",
+            "description": "StencilKit UI · Twelve interactive Dead Air FM web controls with embedded artwork and sound",
             "language": "JavaScript",
-            "pushedAt": "2026-12-19T19:14:55+00:00",
+            "pushedAt": "2026-12-20T03:38:40+00:00",
             "stars": 0
           },
           {
-            "name": "Blogora",
-            "url": "https://github.com/brajesh31-dev/Blogora",
-            "description": "Blogora is a responsive fashion-agency layout study built with HTML, CSS, and SCSS, maintained by Brajesh Kumar.",
-            "language": "JavaScript",
-            "pushedAt": "2026-12-19T19:14:37+00:00",
-            "stars": 1
+            "name": "PopForge-3D",
+            "url": "https://github.com/brajesh31-dev/PopForge-3D",
+            "description": "A tactile first-person bubble-popping playground by Brajesh Kumar, built with TypeScript, Three.js, and Rapier. Play in your browser on desktop or touch.",
+            "language": "TypeScript",
+            "pushedAt": "2026-12-20T01:42:59+00:00",
+            "stars": 0
           }
         ],
         "latestCreated": [
+          {
+            "id": 1503743072,
+            "name": "colossuskit-ui",
+            "url": "https://github.com/brajesh31-dev/colossuskit-ui",
+            "description": "ColossusKit UI — 16 interactive web components with miniature monster scenes and sound effects",
+            "language": "JavaScript",
+            "createdAt": "2026-12-19T22:12:39+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1503743023,
+            "name": "stencilkit-ui",
+            "url": "https://github.com/brajesh31-dev/stencilkit-ui",
+            "description": "StencilKit UI · Twelve interactive Dead Air FM web controls with embedded artwork and sound",
+            "language": "JavaScript",
+            "createdAt": "2026-12-19T22:12:35+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1503742410,
+            "name": "relickit-ui",
+            "url": "https://github.com/brajesh31-dev/relickit-ui",
+            "description": "RelicKit UI — 27 interactive fantasy controls with embedded art and sound",
+            "language": "JavaScript",
+            "createdAt": "2026-12-19T22:11:43+00:00",
+            "stars": 0
+          },
           {
             "id": 1500082742,
             "name": "type-reveal-studio",
@@ -4573,33 +4681,6 @@
             "language": "JavaScript",
             "createdAt": "2026-12-16T19:00:33+00:00",
             "stars": 0
-          },
-          {
-            "id": 1499610360,
-            "name": "arcflow-media-gallery",
-            "url": "https://github.com/brajesh31-dev/arcflow-media-gallery",
-            "description": "19 browser-native image and video galleries with live demos, motion controls, and individual npm and shadcn installs.",
-            "language": "JavaScript",
-            "createdAt": "2026-12-16T17:55:38+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1499204968,
-            "name": "pocketfold-ui",
-            "url": "https://github.com/brajesh31-dev/pocketfold-ui",
-            "description": "Seven tactile paper interactions by Brajesh Kumar, with live demos, Web Components, optional sound, and 3D instruments.",
-            "language": "JavaScript",
-            "createdAt": "2026-12-16T12:26:37+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1498911721,
-            "name": "lantern-ledger-ui",
-            "url": "https://github.com/brajesh31-dev/lantern-ledger-ui",
-            "description": "An illustrated paper-lantern gallery and accessible Web Components for browsing, inspecting, and comparing small collections.",
-            "language": "JavaScript",
-            "createdAt": "2026-12-16T08:00:32+00:00",
-            "stars": 0
           }
         ],
         "releaseRepositories": [
@@ -4647,6 +4728,7 @@
           "chromaforge-transit-ui",
           "cinderfolio-ui",
           "cinnabar-inlay-ui",
+          "colossuskit-ui",
           "convvit-vision",
           "cragforge-3d",
           "eigenspace-pca",
@@ -4701,6 +4783,7 @@
           "pulpkit-ui",
           "rainprint-press-ui",
           "relay-canopy-ui",
+          "relickit-ui",
           "rime-atrium-ui",
           "rivet-aspect-ui",
           "sable-observatory-ui",
@@ -4712,6 +4795,7 @@
           "slate-causeway-ui",
           "soot-binding-ui",
           "specimen-meridian-ui",
+          "stencilkit-ui",
           "strata-roll",
           "swatch-relief-ui",
           "swatch-wave-ui",
@@ -4730,7 +4814,7 @@
         "languages": [
           {
             "name": "JavaScript",
-            "repositories": 89
+            "repositories": 92
           },
           {
             "name": "Python",
@@ -4759,19 +4843,19 @@
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-19T21:20:34+00:00",
-      "lastSuccessfulAt": "2026-12-19T21:20:34+00:00",
+      "lastAttemptedAt": "2026-12-20T05:03:14+00:00",
+      "lastSuccessfulAt": "2026-12-20T05:03:14+00:00",
       "errorCategory": null,
       "data": {
-        "total": 8,
-        "from": "2025-12-20",
-        "to": "2026-12-19"
+        "total": 24,
+        "from": "2025-12-21",
+        "to": "2026-12-20"
       }
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-19T21:20:34+00:00",
+      "lastAttemptedAt": "2026-12-20T05:03:14+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar",
       "data": {
@@ -5121,8 +5205,8 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-19T21:20:34+00:00",
-      "lastSuccessfulAt": "2026-12-19T21:20:34+00:00",
+      "lastAttemptedAt": "2026-12-20T05:03:14+00:00",
+      "lastSuccessfulAt": "2026-12-20T05:03:14+00:00",
       "errorCategory": null,
       "data": {
         "packages": [
@@ -7759,10 +7843,10 @@
     },
     "downloads": {
       "source": "npm Downloads",
-      "status": "current",
-      "lastAttemptedAt": "2026-12-19T21:20:34+00:00",
+      "status": "failed",
+      "lastAttemptedAt": "2026-12-20T05:03:14+00:00",
       "lastSuccessfulAt": "2026-12-19T21:20:34+00:00",
-      "errorCategory": null,
+      "errorCategory": "http_404",
       "data": {
         "from": "2026-09-20",
         "to": "2026-12-18",
@@ -8310,10 +8394,18 @@
     "releases": {
       "source": "GitHub public releases",
       "status": "current",
-      "lastAttemptedAt": "2026-12-19T21:31:57+00:00",
-      "lastSuccessfulAt": "2026-12-19T21:31:57+00:00",
+      "lastAttemptedAt": "2026-12-20T05:19:44+00:00",
+      "lastSuccessfulAt": "2026-12-20T05:19:44+00:00",
       "errorCategory": null,
       "data": [
+        {
+          "repository": "stencilkit-ui",
+          "tag": "media-free-v1.0.0",
+          "name": "StencilKit UI: media-free v1.0.0",
+          "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/tag/media-free-v1.0.0",
+          "publishedAt": "2026-12-20T01:11:35Z",
+          "prerelease": false
+        },
         {
           "repository": "night-arc-carousel",
           "tag": "v1.0.0",
@@ -9775,39 +9867,39 @@
     "workflows": {
       "source": "GitHub public workflow results",
       "status": "current",
-      "lastAttemptedAt": "2026-12-19T21:31:57+00:00",
-      "lastSuccessfulAt": "2026-12-19T21:31:57+00:00",
+      "lastAttemptedAt": "2026-12-20T05:19:44+00:00",
+      "lastSuccessfulAt": "2026-12-20T05:19:44+00:00",
       "errorCategory": null,
       "data": [
         {
           "name": "Deploy Developer Universe",
-          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/50538612003",
+          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/50577505023",
           "conclusion": "success",
-          "updatedAt": "2026-12-19T20:55:30Z"
+          "updatedAt": "2026-12-20T03:49:24Z"
         },
         {
           "name": "Contribution Snake",
-          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/50538568857",
+          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/50577462526",
           "conclusion": "success",
-          "updatedAt": "2026-12-19T20:55:13Z"
+          "updatedAt": "2026-12-20T03:48:37Z"
         },
         {
           "name": "Deploy Developer Universe",
-          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/50534538263",
+          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/50567304772",
           "conclusion": "success",
-          "updatedAt": "2026-12-19T20:15:40Z"
+          "updatedAt": "2026-12-20T01:54:16Z"
         },
         {
           "name": "Space Shooter Contribution Game",
-          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/50534481793",
+          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/50567234224",
           "conclusion": "success",
-          "updatedAt": "2026-12-19T20:14:33Z"
+          "updatedAt": "2026-12-20T01:53:14Z"
         },
         {
           "name": "Deploy Developer Universe",
-          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/50532879883",
+          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/50565155431",
           "conclusion": "success",
-          "updatedAt": "2026-12-19T19:58:51Z"
+          "updatedAt": "2026-12-20T01:30:28Z"
         }
       ]
     }
@@ -9852,7 +9944,7 @@
     "daily": {
       "source": "GitHub GraphQL contribution detail",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-19T21:33:48+00:00",
+      "lastAttemptedAt": "2026-12-20T05:21:18+00:00",
       "lastSuccessfulAt": "2026-12-16T08:37:53+00:00",
       "errorCategory": "restricted_calendar",
       "data": {
@@ -11647,8 +11739,8 @@
     "external": {
       "source": "GitHub public issue/PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-19T21:33:48+00:00",
-      "lastSuccessfulAt": "2026-12-19T21:33:48+00:00",
+      "lastAttemptedAt": "2026-12-20T05:21:18+00:00",
+      "lastSuccessfulAt": "2026-12-20T05:21:18+00:00",
       "errorCategory": null,
       "data": {
         "counts": {
@@ -11667,15 +11759,15 @@
     "health": {
       "source": "GitHub default-branch tree checks",
       "status": "current",
-      "lastAttemptedAt": "2026-12-19T21:33:48+00:00",
-      "lastSuccessfulAt": "2026-12-19T21:33:48+00:00",
+      "lastAttemptedAt": "2026-12-20T05:21:18+00:00",
+      "lastSuccessfulAt": "2026-12-20T05:21:18+00:00",
       "errorCategory": null,
       "data": [
         {
           "id": 1471106616,
           "name": "brajesh31-dev",
           "signature": [
-            "2026-12-19T20:14:30+00:00",
+            "2026-12-20T03:48:34+00:00",
             "main",
             "brajesh31-dev/brajesh31-dev"
           ],
@@ -12171,7 +12263,7 @@
           "id": 1495591872,
           "name": "PopForge-3D",
           "signature": [
-            "2026-12-15T13:28:41+00:00",
+            "2026-12-20T01:42:59+00:00",
             "main",
             "brajesh31-dev/PopForge-3D"
           ],
@@ -12187,7 +12279,7 @@
           "id": 1495611713,
           "name": "pulpkit-ui",
           "signature": [
-            "2026-12-14T20:02:16+00:00",
+            "2026-12-20T04:12:33+00:00",
             "main",
             "brajesh31-dev/pulpkit-ui"
           ],
@@ -13547,7 +13639,7 @@
           "id": 1499719554,
           "name": "afterlight-book-flip",
           "signature": [
-            "2026-12-19T20:32:52+00:00",
+            "2026-12-20T01:13:41+00:00",
             "main",
             "brajesh31-dev/afterlight-book-flip"
           ],
@@ -13638,14 +13730,62 @@
             true,
             false
           ]
+        },
+        {
+          "id": 1503742410,
+          "name": "relickit-ui",
+          "signature": [
+            "2026-12-19T22:34:16+00:00",
+            "main",
+            "brajesh31-dev/relickit-ui"
+          ],
+          "checks": [
+            true,
+            true,
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "id": 1503743023,
+          "name": "stencilkit-ui",
+          "signature": [
+            "2026-12-20T03:38:40+00:00",
+            "main",
+            "brajesh31-dev/stencilkit-ui"
+          ],
+          "checks": [
+            true,
+            true,
+            true,
+            false,
+            true
+          ]
+        },
+        {
+          "id": 1503743072,
+          "name": "colossuskit-ui",
+          "signature": [
+            "2026-12-19T22:30:48+00:00",
+            "main",
+            "brajesh31-dev/colossuskit-ui"
+          ],
+          "checks": [
+            true,
+            true,
+            true,
+            false,
+            false
+          ]
         }
       ]
     },
     "awesome": {
       "source": "Existing Awesome GitHub Stats provider",
       "status": "current",
-      "lastAttemptedAt": "2026-12-19T21:33:48+00:00",
-      "lastSuccessfulAt": "2026-12-19T21:33:48+00:00",
+      "lastAttemptedAt": "2026-12-20T05:21:18+00:00",
+      "lastSuccessfulAt": "2026-12-20T05:21:18+00:00",
       "errorCategory": null,
       "data": true
     }
