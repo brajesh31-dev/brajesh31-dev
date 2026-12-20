@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [afterlight-book-flip](<https://github.com/brajesh31-dev/afterlight-book-flip>) · Nine browser-native UI components with live demos: a 3D book reader, photo reveals, drawing canvas, clocks, and motion galleries.
-- [tideglass-observatory-ui](<https://github.com/brajesh31-dev/tideglass-observatory-ui>) · Tactile web components from a fictional coastal observatory: original instrument artwork, real controls, and accessible interaction.
-- [colossuskit-ui](<https://github.com/brajesh31-dev/colossuskit-ui>) · ColossusKit UI — 16 interactive web components with miniature monster scenes and sound effects
+- [signal-atlas-ui](<https://github.com/brajesh31-dev/signal-atlas-ui>) · Three interactive Metro-style web components: a reversible branch stepper, a service notice, and a location finder.
+- [Portfolio-Genesis](<https://github.com/brajesh31-dev/Portfolio-Genesis>) · BrajeshFolio developer portfolio and selected projects by Brajesh Kumar
+- [kiln-ledger-ui](<https://github.com/brajesh31-dev/kiln-ledger-ui>) · Original porcelain-workbench UI instruments: tactile, interactive web components with standalone demos.
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
