@@ -2,32 +2,28 @@
 
 Animated repository visualizations for [Brajesh Kumar](https://github.com/brajesh31-dev) (brajesh31-dev, previously brajesh31).
 
-130 public repositories on GitHub. The visualization inventory covers 130 eligible repositories with 1 stars.
+132 public repositories on GitHub. The visualization inventory covers 132 eligible repositories with 1 stars.
 
 The inventory includes the profile repository when eligible. Recent views exclude forks, archived and disabled repositories. Newness follows repository creation time. Language totals sum GitHub language bytes across eligible repositories.
 
-Published snapshot verified 2026-12-20T22:03:17+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
+Published snapshot verified 2026-12-21T06:04:31+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
 The graphics respect reduced-motion preferences. The links and repository details below are available independently of the animations.
 
 [Interactive profile on GitHub](https://github.com/brajesh31-dev) · [Portfolio](https://brajesh31.com/) · [Developer Universe archive](https://brajesh31-dev.github.io/brajesh31-dev/project-universe/)
 
 ## Project Constellation
 
-The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: signal-atlas-ui, kiln-ledger-ui, chase-quoin-ui, tideglass-observatory-ui
+The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: keyaudit-web, recurledger, signal-atlas-ui, kiln-ledger-ui
 
+- [keyaudit-web](https://github.com/brajesh31-dev/keyaudit-web) · 2026-12-21 · CSS · 0 stars
+- [recurledger](https://github.com/brajesh31-dev/recurledger) · 2026-12-21 · JavaScript · 0 stars
 - [signal-atlas-ui](https://github.com/brajesh31-dev/signal-atlas-ui) · 2026-12-20 · JavaScript · 0 stars
 - [kiln-ledger-ui](https://github.com/brajesh31-dev/kiln-ledger-ui) · 2026-12-20 · JavaScript · 0 stars
-- [chase-quoin-ui](https://github.com/brajesh31-dev/chase-quoin-ui) · 2026-12-20 · JavaScript · 0 stars
-- [tideglass-observatory-ui](https://github.com/brajesh31-dev/tideglass-observatory-ui) · 2026-12-20 · JavaScript · 0 stars
 
 ## Project Launch Sequence
 
-An animated timeline shows the selected repositories in creation order, oldest first. Repositories: stencilkit-ui, colossuskit-ui, tideglass-observatory-ui, chase-quoin-ui, kiln-ledger-ui, signal-atlas-ui
+An animated timeline shows the selected repositories in creation order, oldest first. Repositories: tideglass-observatory-ui, chase-quoin-ui, kiln-ledger-ui, signal-atlas-ui, recurledger, keyaudit-web
 
-- [stencilkit-ui](https://github.com/brajesh31-dev/stencilkit-ui) · 2026-12-19 · JavaScript · 0 stars
-  StencilKit UI · Twelve interactive Dead Air FM web controls with embedded artwork and sound
-- [colossuskit-ui](https://github.com/brajesh31-dev/colossuskit-ui) · 2026-12-19 · JavaScript · 0 stars
-  ColossusKit UI — 16 interactive web components with miniature monster scenes and sound effects
 - [tideglass-observatory-ui](https://github.com/brajesh31-dev/tideglass-observatory-ui) · 2026-12-20 · JavaScript · 0 stars
   Tactile web components from a fictional coastal observatory: original instrument artwork, real controls, and accessible interaction.
 - [chase-quoin-ui](https://github.com/brajesh31-dev/chase-quoin-ui) · 2026-12-20 · JavaScript · 0 stars
@@ -36,11 +32,17 @@ An animated timeline shows the selected repositories in creation order, oldest f
   Original porcelain-workbench UI instruments: tactile, interactive web components with standalone demos.
 - [signal-atlas-ui](https://github.com/brajesh31-dev/signal-atlas-ui) · 2026-12-20 · JavaScript · 0 stars
   Three interactive Metro-style web components: a reversible branch stepper, a service notice, and a location finder.
+- [recurledger](https://github.com/brajesh31-dev/recurledger) · 2026-12-21 · JavaScript · 0 stars
+  RecurLedger | Local-first USD subscription tracking in EGP
+- [keyaudit-web](https://github.com/brajesh31-dev/keyaudit-web) · 2026-12-21 · CSS · 0 stars
+  KeyAudit Web — Browser-based password strength checker, generator and breach scanner
 
 ## Developer Repo Galaxy
 
-Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: signal-atlas-ui, kiln-ledger-ui, chase-quoin-ui, tideglass-observatory-ui, colossuskit-ui, stencilkit-ui, relickit-ui, type-reveal-studio, night-arc-carousel, vela-nav
+Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: keyaudit-web, recurledger, signal-atlas-ui, kiln-ledger-ui, chase-quoin-ui, tideglass-observatory-ui, colossuskit-ui, stencilkit-ui, relickit-ui, type-reveal-studio
 
+- [keyaudit-web](https://github.com/brajesh31-dev/keyaudit-web) · 2026-12-21 · CSS · 0 stars
+- [recurledger](https://github.com/brajesh31-dev/recurledger) · 2026-12-21 · JavaScript · 0 stars
 - [signal-atlas-ui](https://github.com/brajesh31-dev/signal-atlas-ui) · 2026-12-20 · JavaScript · 0 stars
 - [kiln-ledger-ui](https://github.com/brajesh31-dev/kiln-ledger-ui) · 2026-12-20 · JavaScript · 0 stars
 - [chase-quoin-ui](https://github.com/brajesh31-dev/chase-quoin-ui) · 2026-12-20 · JavaScript · 0 stars
@@ -49,13 +51,13 @@ Repository stars rotate with colored language arms, and star size reflects GitHu
 - [stencilkit-ui](https://github.com/brajesh31-dev/stencilkit-ui) · 2026-12-19 · JavaScript · 0 stars
 - [relickit-ui](https://github.com/brajesh31-dev/relickit-ui) · 2026-12-19 · JavaScript · 0 stars
 - [type-reveal-studio](https://github.com/brajesh31-dev/type-reveal-studio) · 2026-12-17 · HTML · 0 stars
-- [night-arc-carousel](https://github.com/brajesh31-dev/night-arc-carousel) · 2026-12-17 · HTML · 0 stars
-- [vela-nav](https://github.com/brajesh31-dev/vela-nav) · 2026-12-17 · JavaScript · 0 stars
 
 ## Developer Solar System
 
-Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (26,092,708 bytes), Jupyter Notebook (12,759,595 bytes), Python (5,744,233 bytes), HTML (5,728,266 bytes), TypeScript (3,763,508 bytes), CSS (531,555 bytes), Shell (44,799 bytes), PowerShell (30,219 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes)
+Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (26,309,155 bytes), Jupyter Notebook (12,759,595 bytes), Python (5,813,178 bytes), HTML (5,765,240 bytes), TypeScript (3,763,508 bytes), CSS (596,065 bytes), Shell (44,799 bytes), PowerShell (30,219 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes)
 
+- [keyaudit-web](https://github.com/brajesh31-dev/keyaudit-web) · 2026-12-21 · CSS · 0 stars
+- [recurledger](https://github.com/brajesh31-dev/recurledger) · 2026-12-21 · JavaScript · 0 stars
 - [signal-atlas-ui](https://github.com/brajesh31-dev/signal-atlas-ui) · 2026-12-20 · JavaScript · 0 stars
 - [kiln-ledger-ui](https://github.com/brajesh31-dev/kiln-ledger-ui) · 2026-12-20 · JavaScript · 0 stars
 - [chase-quoin-ui](https://github.com/brajesh31-dev/chase-quoin-ui) · 2026-12-20 · JavaScript · 0 stars
@@ -64,15 +66,15 @@ Language planets orbit the avatar, recent repositories appear as moons, and come
 - [stencilkit-ui](https://github.com/brajesh31-dev/stencilkit-ui) · 2026-12-19 · JavaScript · 0 stars
 - [relickit-ui](https://github.com/brajesh31-dev/relickit-ui) · 2026-12-19 · JavaScript · 0 stars
 - [type-reveal-studio](https://github.com/brajesh31-dev/type-reveal-studio) · 2026-12-17 · HTML · 0 stars
-- [night-arc-carousel](https://github.com/brajesh31-dev/night-arc-carousel) · 2026-12-17 · HTML · 0 stars
-- [vela-nav](https://github.com/brajesh31-dev/vela-nav) · 2026-12-17 · JavaScript · 0 stars
-- [brajesh31-dev](https://github.com/brajesh31-dev/brajesh31-dev) · 2026-11-25 · TypeScript · 0 stars
-- [Portfolio-Genesis](https://github.com/brajesh31-dev/Portfolio-Genesis) · 2026-12-04 · HTML · 0 stars
+- [ion-canticle-ui](https://github.com/brajesh31-dev/ion-canticle-ui) · 2026-12-14 · JavaScript · 0 stars
+- [cinderfolio-ui](https://github.com/brajesh31-dev/cinderfolio-ui) · 2026-12-14 · JavaScript · 0 stars
 
 ## Commit Metro
 
-Trains travel along primary-language routes with repository stations and a shared profile interchange. Repositories: signal-atlas-ui, kiln-ledger-ui, chase-quoin-ui, tideglass-observatory-ui, colossuskit-ui, stencilkit-ui, relickit-ui, type-reveal-studio, night-arc-carousel, vela-nav
+Trains travel along primary-language routes with repository stations and a shared profile interchange. Repositories: keyaudit-web, recurledger, signal-atlas-ui, kiln-ledger-ui, chase-quoin-ui, tideglass-observatory-ui, colossuskit-ui, stencilkit-ui, relickit-ui, type-reveal-studio
 
+- [keyaudit-web](https://github.com/brajesh31-dev/keyaudit-web) · 2026-12-21 · CSS · 0 stars
+- [recurledger](https://github.com/brajesh31-dev/recurledger) · 2026-12-21 · JavaScript · 0 stars
 - [signal-atlas-ui](https://github.com/brajesh31-dev/signal-atlas-ui) · 2026-12-20 · JavaScript · 0 stars
 - [kiln-ledger-ui](https://github.com/brajesh31-dev/kiln-ledger-ui) · 2026-12-20 · JavaScript · 0 stars
 - [chase-quoin-ui](https://github.com/brajesh31-dev/chase-quoin-ui) · 2026-12-20 · JavaScript · 0 stars
@@ -81,13 +83,13 @@ Trains travel along primary-language routes with repository stations and a share
 - [stencilkit-ui](https://github.com/brajesh31-dev/stencilkit-ui) · 2026-12-19 · JavaScript · 0 stars
 - [relickit-ui](https://github.com/brajesh31-dev/relickit-ui) · 2026-12-19 · JavaScript · 0 stars
 - [type-reveal-studio](https://github.com/brajesh31-dev/type-reveal-studio) · 2026-12-17 · HTML · 0 stars
-- [night-arc-carousel](https://github.com/brajesh31-dev/night-arc-carousel) · 2026-12-17 · HTML · 0 stars
-- [vela-nav](https://github.com/brajesh31-dev/vela-nav) · 2026-12-17 · JavaScript · 0 stars
 
 ## Project Map
 
-Repository nodes drift while connections follow them. Faint edges indicate common ownership, solid edges indicate shared technical topics, and dashed edges indicate a shared primary language. These edges describe relationships between public metadata. Repositories: signal-atlas-ui, kiln-ledger-ui, chase-quoin-ui, tideglass-observatory-ui, colossuskit-ui, stencilkit-ui, relickit-ui, type-reveal-studio, night-arc-carousel, vela-nav
+Repository nodes drift while connections follow them. Faint edges indicate common ownership, solid edges indicate shared technical topics, and dashed edges indicate a shared primary language. These edges describe relationships between public metadata. Repositories: keyaudit-web, recurledger, signal-atlas-ui, kiln-ledger-ui, chase-quoin-ui, tideglass-observatory-ui, colossuskit-ui, stencilkit-ui, relickit-ui, type-reveal-studio
 
+- [keyaudit-web](https://github.com/brajesh31-dev/keyaudit-web) · 2026-12-21 · CSS · 0 stars
+- [recurledger](https://github.com/brajesh31-dev/recurledger) · 2026-12-21 · JavaScript · 0 stars
 - [signal-atlas-ui](https://github.com/brajesh31-dev/signal-atlas-ui) · 2026-12-20 · JavaScript · 0 stars
 - [kiln-ledger-ui](https://github.com/brajesh31-dev/kiln-ledger-ui) · 2026-12-20 · JavaScript · 0 stars
 - [chase-quoin-ui](https://github.com/brajesh31-dev/chase-quoin-ui) · 2026-12-20 · JavaScript · 0 stars
@@ -96,13 +98,13 @@ Repository nodes drift while connections follow them. Faint edges indicate commo
 - [stencilkit-ui](https://github.com/brajesh31-dev/stencilkit-ui) · 2026-12-19 · JavaScript · 0 stars
 - [relickit-ui](https://github.com/brajesh31-dev/relickit-ui) · 2026-12-19 · JavaScript · 0 stars
 - [type-reveal-studio](https://github.com/brajesh31-dev/type-reveal-studio) · 2026-12-17 · HTML · 0 stars
-- [night-arc-carousel](https://github.com/brajesh31-dev/night-arc-carousel) · 2026-12-17 · HTML · 0 stars
-- [vela-nav](https://github.com/brajesh31-dev/vela-nav) · 2026-12-17 · JavaScript · 0 stars
 
 ## Public inventory
 
 [Machine-readable repository snapshot](../../data/public/project-universe.json)
 
+- [keyaudit-web](https://github.com/brajesh31-dev/keyaudit-web) · 2026-12-21 · CSS, HTML, JavaScript — KeyAudit Web — Browser-based password strength checker, generator and breach scanner
+- [recurledger](https://github.com/brajesh31-dev/recurledger) · 2026-12-21 · CSS, HTML, JavaScript — RecurLedger | Local-first USD subscription tracking in EGP
 - [signal-atlas-ui](https://github.com/brajesh31-dev/signal-atlas-ui) · 2026-12-20 · HTML, JavaScript, Python — Three interactive Metro-style web components: a reversible branch stepper, a service notice, and a location finder.
 - [kiln-ledger-ui](https://github.com/brajesh31-dev/kiln-ledger-ui) · 2026-12-20 · CSS, HTML, JavaScript — Original porcelain-workbench UI instruments: tactile, interactive web components with standalone demos.
 - [chase-quoin-ui](https://github.com/brajesh31-dev/chase-quoin-ui) · 2026-12-20 · HTML, JavaScript — Tactile letterpress controls with original artwork, independent form values, and full keyboard and touch previews.
