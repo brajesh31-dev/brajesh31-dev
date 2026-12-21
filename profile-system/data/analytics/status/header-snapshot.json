@@ -4,12 +4,12 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-20T21:38:10+00:00",
-      "lastSuccessfulAt": "2026-12-20T21:38:10+00:00",
+      "lastAttemptedAt": "2026-12-21T05:42:37+00:00",
+      "lastSuccessfulAt": "2026-12-21T05:42:37+00:00",
       "errorCategory": null,
       "data": {
-        "followers": 49,
-        "repositories": 130,
+        "followers": 50,
+        "repositories": 132,
         "stars": 1,
         "createdAt": "2025-01-27",
         "recent": [
@@ -18,27 +18,45 @@
             "url": "https://github.com/brajesh31-dev/signal-atlas-ui",
             "description": "Three interactive Metro-style web components: a reversible branch stepper, a service notice, and a location finder.",
             "language": "JavaScript",
-            "pushedAt": "2026-12-20T20:45:20+00:00",
+            "pushedAt": "2026-12-21T05:41:25+00:00",
             "stars": 0
           },
           {
-            "name": "Portfolio-Genesis",
-            "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
-            "description": "BrajeshFolio developer portfolio and selected projects by Brajesh Kumar",
-            "language": "HTML",
-            "pushedAt": "2026-12-20T19:28:04+00:00",
-            "stars": 0
-          },
-          {
-            "name": "kiln-ledger-ui",
-            "url": "https://github.com/brajesh31-dev/kiln-ledger-ui",
-            "description": "Original porcelain-workbench UI instruments: tactile, interactive web components with standalone demos.",
+            "name": "cinderfolio-ui",
+            "url": "https://github.com/brajesh31-dev/cinderfolio-ui",
+            "description": "Five browser-native animation-cel controls with original ink-and-ember artwork, accessible inputs, and no runtime dependencies.",
             "language": "JavaScript",
-            "pushedAt": "2026-12-20T13:33:20+00:00",
+            "pushedAt": "2026-12-21T04:39:15+00:00",
+            "stars": 0
+          },
+          {
+            "name": "ink-meridian-ui",
+            "url": "https://github.com/brajesh31-dev/ink-meridian-ui",
+            "description": "Eight tactile, browser-native mapmaking controls with original paper and brass artwork and standalone packages.",
+            "language": "JavaScript",
+            "pushedAt": "2026-12-21T04:39:05+00:00",
             "stars": 0
           }
         ],
         "latestCreated": [
+          {
+            "id": 1504958131,
+            "name": "keyaudit-web",
+            "url": "https://github.com/brajesh31-dev/keyaudit-web",
+            "description": "KeyAudit Web — Browser-based password strength checker, generator and breach scanner",
+            "language": "CSS",
+            "createdAt": "2026-12-21T00:16:37+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1504957446,
+            "name": "recurledger",
+            "url": "https://github.com/brajesh31-dev/recurledger",
+            "description": "RecurLedger | Local-first USD subscription tracking in EGP",
+            "language": "JavaScript",
+            "createdAt": "2026-12-21T00:15:38+00:00",
+            "stars": 0
+          },
           {
             "id": 1504529268,
             "name": "signal-atlas-ui",
@@ -109,24 +127,6 @@
             "description": "Interactive, browser-native typographic motion studies and accessible text reveals.",
             "language": "HTML",
             "createdAt": "2026-12-17T03:03:01+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1500029974,
-            "name": "night-arc-carousel",
-            "url": "https://github.com/brajesh31-dev/night-arc-carousel",
-            "description": "Curved momentum carousel with original cobalt editorial imagery and accessible controls.",
-            "language": "HTML",
-            "createdAt": "2026-12-17T01:55:45+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1499997557,
-            "name": "vela-nav",
-            "url": "https://github.com/brajesh31-dev/vela-nav",
-            "description": "Interactive navigation components with original artwork, responsive menus, and live demos.",
-            "language": "JavaScript",
-            "createdAt": "2026-12-17T01:14:20+00:00",
             "stars": 0
           }
         ],
@@ -200,6 +200,7 @@
           "iris-cabinet-ui",
           "juniper-abacus-ui",
           "kelp-ledger-ui",
+          "keyaudit-web",
           "kiln-atlas-ui",
           "kiln-ledger-ui",
           "kite-atlas-ui",
@@ -231,6 +232,7 @@
           "porcelain-traverse-ui",
           "pulpkit-ui",
           "rainprint-press-ui",
+          "recurledger",
           "relay-canopy-ui",
           "relickit-ui",
           "rime-atrium-ui",
@@ -265,7 +267,7 @@
         "languages": [
           {
             "name": "JavaScript",
-            "repositories": 96
+            "repositories": 97
           },
           {
             "name": "Python",
@@ -284,6 +286,10 @@
             "repositories": 3
           },
           {
+            "name": "CSS",
+            "repositories": 1
+          },
+          {
             "name": "PowerShell",
             "repositories": 1
           }
@@ -294,19 +300,19 @@
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-20T21:38:10+00:00",
-      "lastSuccessfulAt": "2026-12-20T21:38:10+00:00",
+      "lastAttemptedAt": "2026-12-21T05:42:37+00:00",
+      "lastSuccessfulAt": "2026-12-21T05:42:37+00:00",
       "errorCategory": null,
       "data": {
         "total": 49,
-        "from": "2025-12-21",
-        "to": "2026-12-20"
+        "from": "2025-12-22",
+        "to": "2026-12-21"
       }
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-20T21:38:10+00:00",
+      "lastAttemptedAt": "2026-12-21T05:42:37+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar",
       "data": {
@@ -656,8 +662,8 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-20T21:38:10+00:00",
-      "lastSuccessfulAt": "2026-12-20T21:38:10+00:00",
+      "lastAttemptedAt": "2026-12-21T05:42:37+00:00",
+      "lastSuccessfulAt": "2026-12-21T05:42:37+00:00",
       "errorCategory": null,
       "data": {
         "packages": [
@@ -3474,10 +3480,10 @@
     },
     "downloads": {
       "source": "npm Downloads",
-      "status": "current",
-      "lastAttemptedAt": "2026-12-20T21:38:10+00:00",
+      "status": "failed",
+      "lastAttemptedAt": "2026-12-21T05:42:37+00:00",
       "lastSuccessfulAt": "2026-12-20T21:38:10+00:00",
-      "errorCategory": null,
+      "errorCategory": "http_404",
       "data": {
         "from": "2026-09-21",
         "to": "2026-12-19",
