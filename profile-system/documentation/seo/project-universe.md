@@ -6,7 +6,7 @@ Animated repository visualizations for [Brajesh Kumar](https://github.com/brajes
 
 The inventory includes the profile repository when eligible. Recent views exclude forks, archived and disabled repositories. Newness follows repository creation time. Language totals sum GitHub language bytes across eligible repositories.
 
-Published snapshot verified 2026-12-21T06:04:31+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
+Published snapshot verified 2026-12-21T15:51:00+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
 The graphics respect reduced-motion preferences. The links and repository details below are available independently of the animations.
 
 [Interactive profile on GitHub](https://github.com/brajesh31-dev) · [Portfolio](https://brajesh31.com/) · [Developer Universe archive](https://brajesh31-dev.github.io/brajesh31-dev/project-universe/)
@@ -54,7 +54,7 @@ Repository stars rotate with colored language arms, and star size reflects GitHu
 
 ## Developer Solar System
 
-Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (26,309,155 bytes), Jupyter Notebook (12,759,595 bytes), Python (5,813,178 bytes), HTML (5,765,240 bytes), TypeScript (3,763,508 bytes), CSS (596,065 bytes), Shell (44,799 bytes), PowerShell (30,219 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes)
+Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (26,520,370 bytes), Jupyter Notebook (12,759,595 bytes), Python (5,926,505 bytes), HTML (5,786,033 bytes), TypeScript (3,763,508 bytes), CSS (596,065 bytes), Shell (44,799 bytes), PowerShell (30,219 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes)
 
 - [keyaudit-web](https://github.com/brajesh31-dev/keyaudit-web) · 2026-12-21 · CSS · 0 stars
 - [recurledger](https://github.com/brajesh31-dev/recurledger) · 2026-12-21 · JavaScript · 0 stars
@@ -66,8 +66,8 @@ Language planets orbit the avatar, recent repositories appear as moons, and come
 - [stencilkit-ui](https://github.com/brajesh31-dev/stencilkit-ui) · 2026-12-19 · JavaScript · 0 stars
 - [relickit-ui](https://github.com/brajesh31-dev/relickit-ui) · 2026-12-19 · JavaScript · 0 stars
 - [type-reveal-studio](https://github.com/brajesh31-dev/type-reveal-studio) · 2026-12-17 · HTML · 0 stars
-- [ion-canticle-ui](https://github.com/brajesh31-dev/ion-canticle-ui) · 2026-12-14 · JavaScript · 0 stars
-- [cinderfolio-ui](https://github.com/brajesh31-dev/cinderfolio-ui) · 2026-12-14 · JavaScript · 0 stars
+- [brajesh31-dev](https://github.com/brajesh31-dev/brajesh31-dev) · 2026-11-25 · TypeScript · 0 stars
+- [sealcurrent-ui](https://github.com/brajesh31-dev/sealcurrent-ui) · 2026-12-14 · JavaScript · 0 stars
 
 ## Commit Metro
 
