@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="280" height="150" viewBox="0 0 280 150" role="img" aria-labelledby="title description">
   <title id="title">Published npm packages</title>
   <desc id="description">Published npm packages: 468. 1 personal · 467 organization.</desc>
-  <metadata>{"displayValue":"468","evidenceUrl":"https://registry.npmjs.org/-/v1/search?text=maintainer%3Abrajesh31","label":"Published npm packages","lastAttemptedAt":"2026-12-20T21:38:10+00:00","lastSuccessfulAt":"2026-12-20T21:38:10+00:00","measurementPeriod":null,"metricId":"npm-packages","scope":"1 personal · 467 organization","source":"npm Registry","status":"current","unit":"count","value":468,"verificationStatus":"verified"}</metadata>
+  <metadata>{"displayValue":"468","evidenceUrl":"https://registry.npmjs.org/-/v1/search?text=maintainer%3Abrajesh31","label":"Published npm packages","lastAttemptedAt":"2026-12-21T05:42:37+00:00","lastSuccessfulAt":"2026-12-21T05:42:37+00:00","measurementPeriod":null,"metricId":"npm-packages","scope":"1 personal · 467 organization","source":"npm Registry","status":"current","unit":"count","value":468,"verificationStatus":"verified"}</metadata>
   <rect x="0.5" y="0.5" width="279" height="149" rx="8" fill="#161B22" stroke="#30363D" />
   <path d="M9 148H271" fill="none" stroke="#56D364" stroke-width="3" />
   <g transform="translate(128.0 14) scale(1)">
