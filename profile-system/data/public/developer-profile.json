@@ -24,23 +24,23 @@
       "url": "https://github.com/brajesh31-dev/signal-atlas-ui",
       "description": "Three interactive Metro-style web components: a reversible branch stepper, a service notice, and a location finder.",
       "language": "JavaScript",
-      "pushedAt": "2026-12-21T05:41:25+00:00",
+      "pushedAt": "2026-12-21T15:01:01+00:00",
       "stars": 0
     },
     {
-      "name": "cinderfolio-ui",
-      "url": "https://github.com/brajesh31-dev/cinderfolio-ui",
-      "description": "Five browser-native animation-cel controls with original ink-and-ember artwork, accessible inputs, and no runtime dependencies.",
+      "name": "sealcurrent-ui",
+      "url": "https://github.com/brajesh31-dev/sealcurrent-ui",
+      "description": "Eight tactile browser controls inspired by carved seals, ink, and woven silk, with original artwork and staged motion.",
       "language": "JavaScript",
-      "pushedAt": "2026-12-21T04:39:15+00:00",
+      "pushedAt": "2026-12-21T12:46:47+00:00",
       "stars": 0
     },
     {
-      "name": "ink-meridian-ui",
-      "url": "https://github.com/brajesh31-dev/ink-meridian-ui",
-      "description": "Eight tactile, browser-native mapmaking controls with original paper and brass artwork and standalone packages.",
+      "name": "frost-signal-ui",
+      "url": "https://github.com/brajesh31-dev/frost-signal-ui",
+      "description": "Eight original winter-shelter instruments and practical browser controls with staged motion and standalone packages.",
       "language": "JavaScript",
-      "pushedAt": "2026-12-21T04:39:05+00:00",
+      "pushedAt": "2026-12-21T12:46:42+00:00",
       "stars": 0
     }
   ],
@@ -127,21 +127,21 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-21T05:42:37+00:00",
-      "lastSuccessfulAt": "2026-12-21T05:42:37+00:00",
+      "lastAttemptedAt": "2026-12-21T15:25:34+00:00",
+      "lastSuccessfulAt": "2026-12-21T15:25:34+00:00",
       "errorCategory": null
     },
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-21T05:42:37+00:00",
-      "lastSuccessfulAt": "2026-12-21T05:42:37+00:00",
+      "lastAttemptedAt": "2026-12-21T15:25:34+00:00",
+      "lastSuccessfulAt": "2026-12-21T15:25:34+00:00",
       "errorCategory": null
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-21T05:42:37+00:00",
+      "lastAttemptedAt": "2026-12-21T15:25:34+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar"
     },
@@ -169,16 +169,16 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-21T05:42:37+00:00",
-      "lastSuccessfulAt": "2026-12-21T05:42:37+00:00",
+      "lastAttemptedAt": "2026-12-21T15:25:34+00:00",
+      "lastSuccessfulAt": "2026-12-21T15:25:34+00:00",
       "errorCategory": null
     },
     "downloads": {
       "source": "npm Downloads",
-      "status": "failed",
-      "lastAttemptedAt": "2026-12-21T05:42:37+00:00",
-      "lastSuccessfulAt": "2026-12-20T21:38:10+00:00",
-      "errorCategory": "http_404"
+      "status": "current",
+      "lastAttemptedAt": "2026-12-21T15:25:34+00:00",
+      "lastSuccessfulAt": "2026-12-21T15:25:34+00:00",
+      "errorCategory": null
     },
     "achievements": {
       "source": "Achievement records",
