@@ -1,13 +1,67 @@
 {
-  "generatedAt": "2026-12-20T10:47:50.056Z",
+  "generatedAt": "2026-12-21T12:56:39.719Z",
   "source": "GitHub REST API public profile and repositories",
   "profile": {
     "login": "brajesh31-dev",
-    "publicRepos": 126,
-    "followers": 48,
+    "publicRepos": 132,
+    "followers": 52,
     "following": 119
   },
   "repositories": [
+    {
+      "name": "keyaudit-web",
+      "url": "https://github.com/brajesh31-dev/keyaudit-web",
+      "description": "KeyAudit Web — Browser-based password strength checker, generator and breach scanner",
+      "stars": 0,
+      "forks": 0,
+      "language": "CSS",
+      "updatedAt": "2026-12-21T01:17:22Z"
+    },
+    {
+      "name": "recurledger",
+      "url": "https://github.com/brajesh31-dev/recurledger",
+      "description": "RecurLedger | Local-first USD subscription tracking in EGP",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-21T01:16:41Z"
+    },
+    {
+      "name": "signal-atlas-ui",
+      "url": "https://github.com/brajesh31-dev/signal-atlas-ui",
+      "description": "Three interactive Metro-style web components: a reversible branch stepper, a service notice, and a location finder.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-20T15:42:23Z"
+    },
+    {
+      "name": "kiln-ledger-ui",
+      "url": "https://github.com/brajesh31-dev/kiln-ledger-ui",
+      "description": "Original porcelain-workbench UI instruments: tactile, interactive web components with standalone demos.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-20T12:09:29Z"
+    },
+    {
+      "name": "chase-quoin-ui",
+      "url": "https://github.com/brajesh31-dev/chase-quoin-ui",
+      "description": "Tactile letterpress controls with original artwork, independent form values, and full keyboard and touch previews.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-20T11:38:08Z"
+    },
+    {
+      "name": "tideglass-observatory-ui",
+      "url": "https://github.com/brajesh31-dev/tideglass-observatory-ui",
+      "description": "Tactile web components from a fictional coastal observatory: original instrument artwork, real controls, and accessible interaction.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-20T11:06:30Z"
+    },
     {
       "name": "stencilkit-ui",
       "url": "https://github.com/brajesh31-dev/stencilkit-ui",
@@ -1144,10 +1198,10 @@
     }
   ],
   "languages": {
-    "JavaScript": 25838521,
-    "HTML": 5652733,
-    "Python": 5726141,
-    "CSS": 530693,
+    "CSS": 596598,
+    "JavaScript": 26474843,
+    "HTML": 5782820,
+    "Python": 5897336,
     "Shell": 44799,
     "TypeScript": 3763508,
     "PowerShell": 30219,
