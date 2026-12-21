@@ -24,23 +24,23 @@
       "url": "https://github.com/brajesh31-dev/signal-atlas-ui",
       "description": "Three interactive Metro-style web components: a reversible branch stepper, a service notice, and a location finder.",
       "language": "JavaScript",
-      "pushedAt": "2026-12-20T20:45:20+00:00",
+      "pushedAt": "2026-12-21T05:41:25+00:00",
       "stars": 0
     },
     {
-      "name": "Portfolio-Genesis",
-      "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
-      "description": "BrajeshFolio developer portfolio and selected projects by Brajesh Kumar",
-      "language": "HTML",
-      "pushedAt": "2026-12-20T19:28:04+00:00",
-      "stars": 0
-    },
-    {
-      "name": "kiln-ledger-ui",
-      "url": "https://github.com/brajesh31-dev/kiln-ledger-ui",
-      "description": "Original porcelain-workbench UI instruments: tactile, interactive web components with standalone demos.",
+      "name": "cinderfolio-ui",
+      "url": "https://github.com/brajesh31-dev/cinderfolio-ui",
+      "description": "Five browser-native animation-cel controls with original ink-and-ember artwork, accessible inputs, and no runtime dependencies.",
       "language": "JavaScript",
-      "pushedAt": "2026-12-20T13:33:20+00:00",
+      "pushedAt": "2026-12-21T04:39:15+00:00",
+      "stars": 0
+    },
+    {
+      "name": "ink-meridian-ui",
+      "url": "https://github.com/brajesh31-dev/ink-meridian-ui",
+      "description": "Eight tactile, browser-native mapmaking controls with original paper and brass artwork and standalone packages.",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-21T04:39:05+00:00",
       "stars": 0
     }
   ],
@@ -95,7 +95,7 @@
   "languages": [
     {
       "name": "JavaScript",
-      "repositories": 96
+      "repositories": 97
     },
     {
       "name": "Python",
@@ -114,6 +114,10 @@
       "repositories": 3
     },
     {
+      "name": "CSS",
+      "repositories": 1
+    },
+    {
       "name": "PowerShell",
       "repositories": 1
     }
@@ -123,21 +127,21 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-20T21:38:10+00:00",
-      "lastSuccessfulAt": "2026-12-20T21:38:10+00:00",
+      "lastAttemptedAt": "2026-12-21T05:42:37+00:00",
+      "lastSuccessfulAt": "2026-12-21T05:42:37+00:00",
       "errorCategory": null
     },
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-20T21:38:10+00:00",
-      "lastSuccessfulAt": "2026-12-20T21:38:10+00:00",
+      "lastAttemptedAt": "2026-12-21T05:42:37+00:00",
+      "lastSuccessfulAt": "2026-12-21T05:42:37+00:00",
       "errorCategory": null
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-20T21:38:10+00:00",
+      "lastAttemptedAt": "2026-12-21T05:42:37+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar"
     },
@@ -165,16 +169,16 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-20T21:38:10+00:00",
-      "lastSuccessfulAt": "2026-12-20T21:38:10+00:00",
+      "lastAttemptedAt": "2026-12-21T05:42:37+00:00",
+      "lastSuccessfulAt": "2026-12-21T05:42:37+00:00",
       "errorCategory": null
     },
     "downloads": {
       "source": "npm Downloads",
-      "status": "current",
-      "lastAttemptedAt": "2026-12-20T21:38:10+00:00",
+      "status": "failed",
+      "lastAttemptedAt": "2026-12-21T05:42:37+00:00",
       "lastSuccessfulAt": "2026-12-20T21:38:10+00:00",
-      "errorCategory": null
+      "errorCategory": "http_404"
     },
     "achievements": {
       "source": "Achievement records",
