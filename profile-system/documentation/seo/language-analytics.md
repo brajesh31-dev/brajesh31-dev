@@ -2,7 +2,7 @@
 
 Brajesh Kumar · [brajesh31-dev](https://github.com/brajesh31-dev) · previous username brajesh31 · [Portfolio](https://brajesh31.com/)
 
-132 eligible public repositories; 15 detected classifications; 55,132,199 detected bytes. Snapshot: 2026-12-21T06:04:31+00:00. Cached: False.
+132 eligible public repositories; 15 detected classifications; 55,477,534 detected bytes. Snapshot: 2026-12-21T15:51:00+00:00. Cached: False.
 
 Source: shared E07 repository inventory. Archived, disabled and forked repositories excluded. GitHub language bytes are not coding duration or skill. Primary languages count each repository once (unclassified separately).
 
@@ -11,7 +11,7 @@ Source: shared E07 repository inventory. Archived, disabled and forked repositor
 <a id="language-spectrum"></a>
 ## Top Programming Languages
 
-JavaScript: 26,309,155 bytes, Jupyter Notebook: 12,759,595 bytes, Python: 5,813,178 bytes, HTML: 5,765,240 bytes, TypeScript: 3,763,508 bytes, CSS: 596,065 bytes, Shell: 44,799 bytes, PowerShell: 30,219 bytes, Dockerfile: 12,920 bytes, MATLAB: 12,312 bytes, HCL: 10,983 bytes, SCSS: 7,828 bytes, C++: 4,058 bytes, CMake: 1,388 bytes, Batchfile: 951 bytes
+JavaScript: 26,520,370 bytes, Jupyter Notebook: 12,759,595 bytes, Python: 5,926,505 bytes, HTML: 5,786,033 bytes, TypeScript: 3,763,508 bytes, CSS: 596,065 bytes, Shell: 44,799 bytes, PowerShell: 30,219 bytes, Dockerfile: 12,920 bytes, MATLAB: 12,312 bytes, HCL: 10,983 bytes, SCSS: 7,828 bytes, C++: 4,058 bytes, CMake: 1,388 bytes, Batchfile: 951 bytes
 
 <a id="repository-distribution"></a>
 ## Repository Language Distribution
@@ -36,7 +36,7 @@ Newest eligible repositories by UTC creation date, each cell a share of reposito
 <a id="language-territory"></a>
 ## The shape of my codebase
 
-Proportional territory areas represent GitHub language bytes, with a complete legend. JavaScript: 26309155, Jupyter Notebook: 12759595, Python: 5813178, HTML: 5765240, TypeScript: 3763508, CSS: 596065, Shell: 44799, PowerShell: 30219, Dockerfile: 12920, MATLAB: 12312, HCL: 10983, SCSS: 7828, C++: 4058, CMake: 1388, Batchfile: 951
+Proportional territory areas represent GitHub language bytes, with a complete legend. JavaScript: 26520370, Jupyter Notebook: 12759595, Python: 5926505, HTML: 5786033, TypeScript: 3763508, CSS: 596065, Shell: 44799, PowerShell: 30219, Dockerfile: 12920, MATLAB: 12312, HCL: 10983, SCSS: 7828, C++: 4058, CMake: 1388, Batchfile: 951
 
 ## Latest projects
 
@@ -44,7 +44,7 @@ Ordered by UTC creation timestamp descending, stable repository ID tie-break. La
 
 - [keyaudit-web](https://github.com/brajesh31-dev/keyaudit-web) — created 2026-12-21T00:16:37+00:00, pushed 2026-12-21T00:17:38+00:00; CSS: 17,854 bytes, JavaScript: 16,246 bytes, HTML: 13,759 bytes
 - [recurledger](https://github.com/brajesh31-dev/recurledger) — created 2026-12-21T00:15:38+00:00, pushed 2026-12-21T00:17:17+00:00; JavaScript: 62,175 bytes, CSS: 46,656 bytes, HTML: 15,027 bytes
-- [signal-atlas-ui](https://github.com/brajesh31-dev/signal-atlas-ui) — created 2026-12-20T15:35:56+00:00, pushed 2026-12-21T06:01:51+00:00; JavaScript: 214,547 bytes, Python: 87,037 bytes, HTML: 10,908 bytes
+- [signal-atlas-ui](https://github.com/brajesh31-dev/signal-atlas-ui) — created 2026-12-20T15:35:56+00:00, pushed 2026-12-21T15:29:42+00:00; JavaScript: 425,762 bytes, Python: 200,364 bytes, HTML: 31,701 bytes
 - [kiln-ledger-ui](https://github.com/brajesh31-dev/kiln-ledger-ui) — created 2026-12-20T12:06:34+00:00, pushed 2026-12-20T13:33:20+00:00; JavaScript: 125,950 bytes, HTML: 55,693 bytes, CSS: 1,395 bytes
 - [chase-quoin-ui](https://github.com/brajesh31-dev/chase-quoin-ui) — created 2026-12-20T11:32:33+00:00, pushed 2026-12-20T11:40:16+00:00; JavaScript: 11,865 bytes, HTML: 7,663 bytes
 - [tideglass-observatory-ui](https://github.com/brajesh31-dev/tideglass-observatory-ui) — created 2026-12-20T11:05:20+00:00, pushed 2026-12-20T11:18:26+00:00; JavaScript: 42,367 bytes, HTML: 11,269 bytes
@@ -69,7 +69,7 @@ Groups overlap. Unmapped languages are shown in Other; no skill scores. Cohorts 
 
 - [keyaudit-web](https://github.com/brajesh31-dev/keyaudit-web) — CSS; CSS: 17,854 bytes, JavaScript: 16,246 bytes, HTML: 13,759 bytes
 - [recurledger](https://github.com/brajesh31-dev/recurledger) — JavaScript; JavaScript: 62,175 bytes, CSS: 46,656 bytes, HTML: 15,027 bytes
-- [signal-atlas-ui](https://github.com/brajesh31-dev/signal-atlas-ui) — JavaScript; JavaScript: 214,547 bytes, Python: 87,037 bytes, HTML: 10,908 bytes
+- [signal-atlas-ui](https://github.com/brajesh31-dev/signal-atlas-ui) — JavaScript; JavaScript: 425,762 bytes, Python: 200,364 bytes, HTML: 31,701 bytes
 - [kiln-ledger-ui](https://github.com/brajesh31-dev/kiln-ledger-ui) — JavaScript; JavaScript: 125,950 bytes, HTML: 55,693 bytes, CSS: 1,395 bytes
 - [chase-quoin-ui](https://github.com/brajesh31-dev/chase-quoin-ui) — JavaScript; JavaScript: 11,865 bytes, HTML: 7,663 bytes
 - [tideglass-observatory-ui](https://github.com/brajesh31-dev/tideglass-observatory-ui) — JavaScript; JavaScript: 42,367 bytes, HTML: 11,269 bytes
