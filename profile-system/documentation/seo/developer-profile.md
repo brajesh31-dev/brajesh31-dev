@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [signal-atlas-ui](<https://github.com/brajesh31-dev/signal-atlas-ui>) · Three interactive Metro-style web components: a reversible branch stepper, a service notice, and a location finder.
-- [sealcurrent-ui](<https://github.com/brajesh31-dev/sealcurrent-ui>) · Eight tactile browser controls inspired by carved seals, ink, and woven silk, with original artwork and staged motion.
-- [frost-signal-ui](<https://github.com/brajesh31-dev/frost-signal-ui>) · Eight original winter-shelter instruments and practical browser controls with staged motion and standalone packages.
+- [arcatlas](<https://github.com/brajesh31-dev/arcatlas>) · An offline-capable story-map editor for plotting routes, sequencing scenes, and exporting reader or presentation views.
+- [tideglass-ui](<https://github.com/brajesh31-dev/tideglass-ui>) · Animation-led bathymetric Web Components for responsive interfaces.
+- [Portfolio-Genesis](<https://github.com/brajesh31-dev/Portfolio-Genesis>) · BrajeshFolio developer portfolio and selected projects by Brajesh Kumar
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
