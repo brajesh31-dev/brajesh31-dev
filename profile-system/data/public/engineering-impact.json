@@ -46,26 +46,26 @@
     {
       "metricId": "package-activity",
       "label": "npm packages",
-      "value": 468,
-      "displayValue": "468",
+      "value": 557,
+      "displayValue": "557",
       "unit": "count",
       "source": "npm Registry",
-      "scope": "1 personal · 467 organization",
+      "scope": "1 personal · 556 organization",
       "measurementPeriod": null,
-      "lastSuccessfulAt": "2026-12-22T00:37:50+00:00",
-      "lastAttemptedAt": "2026-12-22T00:37:50+00:00",
+      "lastSuccessfulAt": "2026-12-22T14:03:31+00:00",
+      "lastAttemptedAt": "2026-12-22T14:03:31+00:00",
       "verificationStatus": "verified",
       "status": "current",
       "evidenceUrl": "https://registry.npmjs.org/-/v1/search?text=maintainer%3Abrajesh31",
       "samples": [
-        468
+        557
       ]
     },
     {
       "metricId": "download-trend",
       "label": "npm downloads",
-      "value": 141184,
-      "displayValue": "141,184",
+      "value": 145897,
+      "displayValue": "145,897",
       "unit": "count",
       "source": "npm Downloads",
       "scope": "Both accounts · 30 days through 2026-12-21",
@@ -73,8 +73,8 @@
         "from": "2026-11-22",
         "through": "2026-12-21"
       },
-      "lastSuccessfulAt": "2026-12-22T00:37:50+00:00",
-      "lastAttemptedAt": "2026-12-22T00:37:50+00:00",
+      "lastSuccessfulAt": "2026-12-22T14:03:31+00:00",
+      "lastAttemptedAt": "2026-12-22T14:03:31+00:00",
       "verificationStatus": "verified",
       "status": "current",
       "evidenceUrl": "https://docs.npmjs.com/about-the-public-npm-registry",
@@ -108,7 +108,7 @@
         5763,
         61592,
         18589,
-        0
+        4713
       ]
     }
   ],
@@ -469,6 +469,42 @@
       "firstPublicDate": "2026-12-17"
     },
     {
+      "name": "@brajesh31-dev/chase-feed-gauge",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fchase-feed-gauge",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/chase-frisket-fold",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fchase-frisket-fold",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/chase-ink-knife",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fchase-ink-knife",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/chase-proof-flip",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fchase-proof-flip",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/chase-quoin-ui",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fchase-quoin-ui",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/chase-register-chase",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fchase-register-chase",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
       "name": "@brajesh31-dev/chromaforge-transit-ui",
       "ownership": "organization",
       "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fchromaforge-transit-ui",
@@ -593,6 +629,198 @@
       "ownership": "organization",
       "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcollection-bookmark-tray",
       "firstPublicDate": "2026-12-17"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-accordion",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-accordion",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-agent",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-agent",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-aperture",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-aperture",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-billboard-calendar",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-billboard-calendar",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-checklist",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-checklist",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-cue-points",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-cue-points",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-drop",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-drop",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-frame-compare",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-frame-compare",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-intermission-clock",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-intermission-clock",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-lens-loupe",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-lens-loupe",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-marquee-index",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-marquee-index",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-night",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-night",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-password",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-password",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-patch-bay",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-patch-bay",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-poster-rack",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-poster-rack",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-program-pocket",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-program-pocket",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-progress",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-progress",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-radio",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-radio",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-rating",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-rating",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-reel-label-press",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-reel-label-press",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-scrub",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-scrub",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-seat-map",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-seat-map",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-send",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-send",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-soundstage-marker",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-soundstage-marker",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-splice-tray",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-splice-tray",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-subtitle-frame",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-subtitle-frame",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-takes",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-takes",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-ticket-punch",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-ticket-punch",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-trim",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-trim",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-volume",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-volume",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossus-weather",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossus-weather",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/colossuskit-ui",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcolossuskit-ui",
+      "firstPublicDate": "2026-12-22"
     },
     {
       "name": "@brajesh31-dev/compact-dropdown-nav",
@@ -2143,6 +2371,264 @@
       "firstPublicDate": "2026-12-19"
     },
     {
+      "name": "@brajesh31-dev/relickit-archive",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-archive",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-archivists-index",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-archivists-index",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-bell",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-bell",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-bread",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-bread",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-council",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-council",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-courier-inlay",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-courier-inlay",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-dam",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-dam",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-door",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-door",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-eye",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-eye",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-field-seal",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-field-seal",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-focus",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-focus",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-furnace",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-furnace",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-gallop",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-gallop",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-gate",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-gate",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-glass",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-glass",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-glasswright-mosaic",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-glasswright-mosaic",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-kiln-watch",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-kiln-watch",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-lamplighter-collar",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-lamplighter-collar",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-lock",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-lock",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-market-balance",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-market-balance",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-moth",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-moth",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-music",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-music",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-pool",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-pool",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-portage-pins",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-portage-pins",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-quillline",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-quillline",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-rain",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-rain",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-rally",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-rally",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-refresh",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-refresh",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-reveal",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-reveal",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-ring",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-ring",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-scribes-folio",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-scribes-folio",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-send",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-send",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-signal-pennant",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-signal-pennant",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-stereo",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-stereo",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-sundial-register",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-sundial-register",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-sword",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-sword",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-tally-stones",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-tally-stones",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-timer",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-timer",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-travel-loom",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-travel-loom",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-type",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-type",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-ui",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-ui",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-ward",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-ward",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/relickit-wayfinder",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frelickit-wayfinder",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
       "name": "@brajesh31-dev/review-triage-tray",
       "ownership": "organization",
       "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Freview-triage-tray",
@@ -2737,10 +3223,58 @@
       "firstPublicDate": "2026-12-19"
     },
     {
+      "name": "@brajesh31-dev/tideglass-beacon-shutter",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ftideglass-beacon-shutter",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/tideglass-chart-fold",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ftideglass-chart-fold",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/tideglass-observation-stamp",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ftideglass-observation-stamp",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/tideglass-observatory-ui",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ftideglass-observatory-ui",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/tideglass-sample-carousel",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ftideglass-sample-carousel",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/tideglass-sounding-rule",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ftideglass-sounding-rule",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
+      "name": "@brajesh31-dev/tideglass-tide-wheel",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ftideglass-tide-wheel",
+      "firstPublicDate": "2026-12-22"
+    },
+    {
       "name": "@brajesh31-dev/tideglass-ui",
       "ownership": "organization",
       "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ftideglass-ui",
       "firstPublicDate": "2026-12-19"
+    },
+    {
+      "name": "@brajesh31-dev/tideglass-wind-vane",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Ftideglass-wind-vane",
+      "firstPublicDate": "2026-12-22"
     },
     {
       "name": "@brajesh31-dev/tidepost-gazette-ui",
