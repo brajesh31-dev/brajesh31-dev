@@ -2,7 +2,7 @@
 
 Brajesh Kumar · [brajesh31-dev](https://github.com/brajesh31-dev) · previous username brajesh31 · [Portfolio](https://brajesh31.com/)
 
-132 eligible public repositories; 15 detected classifications; 55,477,534 detected bytes. Snapshot: 2026-12-21T15:51:00+00:00. Cached: False.
+137 eligible public repositories; 16 detected classifications; 64,644,184 detected bytes. Snapshot: 2026-12-22T01:03:50+00:00. Cached: False.
 
 Source: shared E07 repository inventory. Archived, disabled and forked repositories excluded. GitHub language bytes are not coding duration or skill. Primary languages count each repository once (unclassified separately).
 
@@ -11,65 +11,70 @@ Source: shared E07 repository inventory. Archived, disabled and forked repositor
 <a id="language-spectrum"></a>
 ## Top Programming Languages
 
-JavaScript: 26,520,370 bytes, Jupyter Notebook: 12,759,595 bytes, Python: 5,926,505 bytes, HTML: 5,786,033 bytes, TypeScript: 3,763,508 bytes, CSS: 596,065 bytes, Shell: 44,799 bytes, PowerShell: 30,219 bytes, Dockerfile: 12,920 bytes, MATLAB: 12,312 bytes, HCL: 10,983 bytes, SCSS: 7,828 bytes, C++: 4,058 bytes, CMake: 1,388 bytes, Batchfile: 951 bytes
+JavaScript: 28,930,593 bytes, Jupyter Notebook: 12,759,595 bytes, TypeScript: 10,391,576 bytes, Python: 5,959,991 bytes, HTML: 5,820,907 bytes, CSS: 654,548 bytes, Shell: 46,211 bytes, PowerShell: 30,219 bytes, Dockerfile: 12,920 bytes, MATLAB: 12,312 bytes, HCL: 10,983 bytes, SCSS: 7,828 bytes, C++: 4,058 bytes, CMake: 1,388 bytes, Batchfile: 951 bytes, Just: 104 bytes
 
 <a id="repository-distribution"></a>
 ## Repository Language Distribution
 
-JavaScript: 97 repositories, Python: 17 repositories, HTML: 6 repositories, TypeScript: 6 repositories, Jupyter Notebook: 3 repositories, CSS: 1 repositories, PowerShell: 1 repositories, Unclassified: 1 repositories
+JavaScript: 99 repositories, Python: 17 repositories, TypeScript: 8 repositories, HTML: 7 repositories, Jupyter Notebook: 3 repositories, CSS: 1 repositories, PowerShell: 1 repositories, Unclassified: 1 repositories
 
 <a id="language-timeline"></a>
 ## Programming Language Timeline
 
-Current language presence by actual repository creation cohorts; not historical learning dates. [{"period": "2026-11", "repositories": 1, "languages": {"CSS": 1, "HTML": 1, "JavaScript": 1, "Python": 1, "Shell": 1, "TypeScript": 1}}, {"period": "2026-12", "repositories": 131, "languages": {"HTML": 124, "JavaScript": 123, "CSS": 51, "Python": 43, "Shell": 13, "TypeScript": 10, "Dockerfile": 6, "Jupyter Notebook": 6, "PowerShell": 4, "SCSS": 2, "Batchfile": 1, "C++": 1, "CMake": 1, "HCL": 1, "MATLAB": 1}}]
+Current language presence by actual repository creation cohorts; not historical learning dates. [{"period": "2026-11", "repositories": 1, "languages": {"CSS": 1, "HTML": 1, "JavaScript": 1, "Python": 1, "Shell": 1, "TypeScript": 1}}, {"period": "2026-12", "repositories": 136, "languages": {"HTML": 129, "JavaScript": 127, "CSS": 55, "Python": 43, "Shell": 14, "TypeScript": 14, "Dockerfile": 6, "Jupyter Notebook": 6, "PowerShell": 4, "SCSS": 2, "Batchfile": 1, "C++": 1, "CMake": 1, "HCL": 1, "Just": 1, "MATLAB": 1}}]
 
 <a id="activity-radar"></a>
 ## Developer Activity Radar
 
-Web: 126/132, JS / TS: 124/132, Python: 44/132, Automation: 19/132, Systems: 1/132, Containers: 6/132, Other: 8/132; overlapping technology groups, not proficiency.
+Web: 131/137, JS / TS: 129/137, Python: 44/137, Automation: 20/137, Systems: 1/137, Containers: 6/137, Other: 9/137; overlapping technology groups, not proficiency.
 
 <a id="latest-projects-matrix"></a>
 ## Latest projects. Every language.
 
-Newest eligible repositories by UTC creation date, each cell a share of repository detected bytes. keyaudit-web, recurledger, signal-atlas-ui, kiln-ledger-ui, chase-quoin-ui, tideglass-observatory-ui, colossuskit-ui, stencilkit-ui, relickit-ui, type-reveal-studio
+Newest eligible repositories by UTC creation date, each cell a share of repository detected bytes. windowlight-ui, schemforge, masonkit-ui, sketchdeck-studio, baregrid-ui, keyaudit-web, recurledger, signal-atlas-ui, kiln-ledger-ui, chase-quoin-ui
 
 <a id="language-territory"></a>
 ## The shape of my codebase
 
-Proportional territory areas represent GitHub language bytes, with a complete legend. JavaScript: 26520370, Jupyter Notebook: 12759595, Python: 5926505, HTML: 5786033, TypeScript: 3763508, CSS: 596065, Shell: 44799, PowerShell: 30219, Dockerfile: 12920, MATLAB: 12312, HCL: 10983, SCSS: 7828, C++: 4058, CMake: 1388, Batchfile: 951
+Proportional territory areas represent GitHub language bytes, with a complete legend. JavaScript: 28930593, Jupyter Notebook: 12759595, TypeScript: 10391576, Python: 5959991, HTML: 5820907, CSS: 654548, Shell: 46211, PowerShell: 30219, Dockerfile: 12920, MATLAB: 12312, HCL: 10983, SCSS: 7828, C++: 4058, CMake: 1388, Batchfile: 951, Just: 104
 
 ## Latest projects
 
 Ordered by UTC creation timestamp descending, stable repository ID tie-break. Last push does not change selection. All selected language columns are retained; large inventories split into panels.
 
+- [windowlight-ui](https://github.com/brajesh31-dev/windowlight-ui) — created 2026-12-21T21:04:08+00:00, pushed 2026-12-21T21:33:02+00:00; HTML: 27,583 bytes, JavaScript: 12,746 bytes, Shell: 1,412 bytes
+- [schemforge](https://github.com/brajesh31-dev/schemforge) — created 2026-12-21T20:32:48+00:00, pushed 2026-12-21T20:41:55+00:00; JavaScript: 746,907 bytes, TypeScript: 264,961 bytes, HTML: 281 bytes, CSS: 187 bytes
+- [masonkit-ui](https://github.com/brajesh31-dev/masonkit-ui) — created 2026-12-21T20:19:22+00:00, pushed 2026-12-21T21:16:56+00:00; TypeScript: 2,988,339 bytes, JavaScript: 823,791 bytes, CSS: 29,430 bytes, HTML: 389 bytes
+- [sketchdeck-studio](https://github.com/brajesh31-dev/sketchdeck-studio) — created 2026-12-21T20:17:34+00:00, pushed 2026-12-21T20:53:27+00:00; JavaScript: 770,800 bytes, TypeScript: 185,795 bytes, HTML: 270 bytes, CSS: 197 bytes
+- [baregrid-ui](https://github.com/brajesh31-dev/baregrid-ui) — created 2026-12-21T20:12:44+00:00, pushed 2026-12-21T21:25:53+00:00; TypeScript: 3,188,973 bytes, CSS: 28,669 bytes, HTML: 624 bytes, Just: 104 bytes
 - [keyaudit-web](https://github.com/brajesh31-dev/keyaudit-web) — created 2026-12-21T00:16:37+00:00, pushed 2026-12-21T00:17:38+00:00; CSS: 17,854 bytes, JavaScript: 16,246 bytes, HTML: 13,759 bytes
 - [recurledger](https://github.com/brajesh31-dev/recurledger) — created 2026-12-21T00:15:38+00:00, pushed 2026-12-21T00:17:17+00:00; JavaScript: 62,175 bytes, CSS: 46,656 bytes, HTML: 15,027 bytes
-- [signal-atlas-ui](https://github.com/brajesh31-dev/signal-atlas-ui) — created 2026-12-20T15:35:56+00:00, pushed 2026-12-21T15:29:42+00:00; JavaScript: 425,762 bytes, Python: 200,364 bytes, HTML: 31,701 bytes
+- [signal-atlas-ui](https://github.com/brajesh31-dev/signal-atlas-ui) — created 2026-12-20T15:35:56+00:00, pushed 2026-12-21T20:00:36+00:00; JavaScript: 481,741 bytes, Python: 233,850 bytes, HTML: 37,428 bytes
 - [kiln-ledger-ui](https://github.com/brajesh31-dev/kiln-ledger-ui) — created 2026-12-20T12:06:34+00:00, pushed 2026-12-20T13:33:20+00:00; JavaScript: 125,950 bytes, HTML: 55,693 bytes, CSS: 1,395 bytes
 - [chase-quoin-ui](https://github.com/brajesh31-dev/chase-quoin-ui) — created 2026-12-20T11:32:33+00:00, pushed 2026-12-20T11:40:16+00:00; JavaScript: 11,865 bytes, HTML: 7,663 bytes
-- [tideglass-observatory-ui](https://github.com/brajesh31-dev/tideglass-observatory-ui) — created 2026-12-20T11:05:20+00:00, pushed 2026-12-20T11:18:26+00:00; JavaScript: 42,367 bytes, HTML: 11,269 bytes
-- [colossuskit-ui](https://github.com/brajesh31-dev/colossuskit-ui) — created 2026-12-19T22:12:39+00:00, pushed 2026-12-20T10:26:17+00:00; JavaScript: 636,267 bytes, Python: 134,279 bytes, HTML: 102,245 bytes, CSS: 66,241 bytes, Shell: 4,914 bytes
-- [stencilkit-ui](https://github.com/brajesh31-dev/stencilkit-ui) — created 2026-12-19T22:12:35+00:00, pushed 2026-12-20T07:41:37+00:00; JavaScript: 348,968 bytes, HTML: 71,241 bytes, Python: 15,616 bytes, CSS: 11,027 bytes, Shell: 2,061 bytes
-- [relickit-ui](https://github.com/brajesh31-dev/relickit-ui) — created 2026-12-19T22:11:43+00:00, pushed 2026-12-20T09:21:03+00:00; JavaScript: 623,117 bytes, Python: 139,900 bytes, HTML: 92,963 bytes, CSS: 6,551 bytes, Shell: 1,578 bytes
-- [type-reveal-studio](https://github.com/brajesh31-dev/type-reveal-studio) — created 2026-12-17T03:03:01+00:00, pushed 2026-12-17T03:04:04+00:00; HTML: 8,578 bytes, JavaScript: 4,768 bytes, Python: 2,293 bytes
 
 ## Technology coverage
 
 Groups overlap. Unmapped languages are shown in Other; no skill scores. Cohorts group current language presence by creation date, not historical adoption.
 
-- Web: 126 repositories; HTML, CSS, SCSS, Sass, Less, Vue, Svelte
-- JS / TS: 124 repositories; JavaScript, TypeScript
+- Web: 131 repositories; HTML, CSS, SCSS, Sass, Less, Vue, Svelte
+- JS / TS: 129 repositories; JavaScript, TypeScript
 - Python: 44 repositories; Python
-- Automation: 19 repositories; Shell, PowerShell, Batchfile, Makefile
+- Automation: 20 repositories; Shell, PowerShell, Batchfile, Makefile
 - Systems: 1 repositories; C++, C, CMake, Rust, Go, Assembly, Zig
 - Containers: 6 repositories; Dockerfile, Containerfile
-- Other: 8 repositories; HCL, Jupyter Notebook, MATLAB
+- Other: 9 repositories; HCL, Jupyter Notebook, Just, MATLAB
 
 ## Complete inventory
 
+- [windowlight-ui](https://github.com/brajesh31-dev/windowlight-ui) — HTML; HTML: 27,583 bytes, JavaScript: 12,746 bytes, Shell: 1,412 bytes
+- [schemforge](https://github.com/brajesh31-dev/schemforge) — JavaScript; JavaScript: 746,907 bytes, TypeScript: 264,961 bytes, HTML: 281 bytes, CSS: 187 bytes
+- [masonkit-ui](https://github.com/brajesh31-dev/masonkit-ui) — TypeScript; TypeScript: 2,988,339 bytes, JavaScript: 823,791 bytes, CSS: 29,430 bytes, HTML: 389 bytes
+- [sketchdeck-studio](https://github.com/brajesh31-dev/sketchdeck-studio) — JavaScript; JavaScript: 770,800 bytes, TypeScript: 185,795 bytes, HTML: 270 bytes, CSS: 197 bytes
+- [baregrid-ui](https://github.com/brajesh31-dev/baregrid-ui) — TypeScript; TypeScript: 3,188,973 bytes, CSS: 28,669 bytes, HTML: 624 bytes, Just: 104 bytes
 - [keyaudit-web](https://github.com/brajesh31-dev/keyaudit-web) — CSS; CSS: 17,854 bytes, JavaScript: 16,246 bytes, HTML: 13,759 bytes
 - [recurledger](https://github.com/brajesh31-dev/recurledger) — JavaScript; JavaScript: 62,175 bytes, CSS: 46,656 bytes, HTML: 15,027 bytes
-- [signal-atlas-ui](https://github.com/brajesh31-dev/signal-atlas-ui) — JavaScript; JavaScript: 425,762 bytes, Python: 200,364 bytes, HTML: 31,701 bytes
+- [signal-atlas-ui](https://github.com/brajesh31-dev/signal-atlas-ui) — JavaScript; JavaScript: 481,741 bytes, Python: 233,850 bytes, HTML: 37,428 bytes
 - [kiln-ledger-ui](https://github.com/brajesh31-dev/kiln-ledger-ui) — JavaScript; JavaScript: 125,950 bytes, HTML: 55,693 bytes, CSS: 1,395 bytes
 - [chase-quoin-ui](https://github.com/brajesh31-dev/chase-quoin-ui) — JavaScript; JavaScript: 11,865 bytes, HTML: 7,663 bytes
 - [tideglass-observatory-ui](https://github.com/brajesh31-dev/tideglass-observatory-ui) — JavaScript; JavaScript: 42,367 bytes, HTML: 11,269 bytes
