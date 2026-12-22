@@ -2,9 +2,54 @@
   "schemaVersion": 1,
   "developer": "Brajesh Kumar",
   "github": "brajesh31-dev",
-  "lastSuccessfulAt": "2026-12-21T15:25:34+00:00",
+  "lastSuccessfulAt": "2026-12-22T00:37:50+00:00",
   "selection": "Public owned non-forks, newest created first",
   "repositories": [
+    {
+      "id": 1506198849,
+      "name": "windowlight-ui",
+      "url": "https://github.com/brajesh31-dev/windowlight-ui",
+      "description": "Windowlight UI: street-scene web components with registered artwork, reversible motion, and optional sound.",
+      "language": "HTML",
+      "createdAt": "2026-12-21T21:04:08+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1506168488,
+      "name": "schemforge",
+      "url": "https://github.com/brajesh31-dev/schemforge",
+      "description": "SchemForge — versioned designs, parts lists, wiring and print profiles",
+      "language": "JavaScript",
+      "createdAt": "2026-12-21T20:32:48+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1506155353,
+      "name": "masonkit-ui",
+      "url": "https://github.com/brajesh31-dev/masonkit-ui",
+      "description": "MasonKit UI by Brajesh Kumar — Angular components, themes and interactive catalogue",
+      "language": "TypeScript",
+      "createdAt": "2026-12-21T20:19:22+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1506153650,
+      "name": "sketchdeck-studio",
+      "url": "https://github.com/brajesh31-dev/sketchdeck-studio",
+      "description": "SketchDeck Studio by Brajesh Kumar — mock pages and boards with Angular and Bricks",
+      "language": "JavaScript",
+      "createdAt": "2026-12-21T20:17:34+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1506149013,
+      "name": "baregrid-ui",
+      "url": "https://github.com/brajesh31-dev/baregrid-ui",
+      "description": "BareGrid UI — accessible React components styled with UnoCSS",
+      "language": "TypeScript",
+      "createdAt": "2026-12-21T20:12:44+00:00",
+      "stars": 0
+    },
     {
       "id": 1504958131,
       "name": "keyaudit-web",
@@ -48,51 +93,6 @@
       "description": "Tactile letterpress controls with original artwork, independent form values, and full keyboard and touch previews.",
       "language": "JavaScript",
       "createdAt": "2026-12-20T11:32:33+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1504266864,
-      "name": "tideglass-observatory-ui",
-      "url": "https://github.com/brajesh31-dev/tideglass-observatory-ui",
-      "description": "Tactile web components from a fictional coastal observatory: original instrument artwork, real controls, and accessible interaction.",
-      "language": "JavaScript",
-      "createdAt": "2026-12-20T11:05:20+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1503743072,
-      "name": "colossuskit-ui",
-      "url": "https://github.com/brajesh31-dev/colossuskit-ui",
-      "description": "ColossusKit UI — 16 interactive web components with miniature monster scenes and sound effects",
-      "language": "JavaScript",
-      "createdAt": "2026-12-19T22:12:39+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1503743023,
-      "name": "stencilkit-ui",
-      "url": "https://github.com/brajesh31-dev/stencilkit-ui",
-      "description": "StencilKit UI · Twelve interactive Dead Air FM web controls with embedded artwork and sound",
-      "language": "JavaScript",
-      "createdAt": "2026-12-19T22:12:35+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1503742410,
-      "name": "relickit-ui",
-      "url": "https://github.com/brajesh31-dev/relickit-ui",
-      "description": "RelicKit UI — 27 interactive fantasy controls with embedded art and sound",
-      "language": "JavaScript",
-      "createdAt": "2026-12-19T22:11:43+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1500082742,
-      "name": "type-reveal-studio",
-      "url": "https://github.com/brajesh31-dev/type-reveal-studio",
-      "description": "Interactive, browser-native typographic motion studies and accessible text reveals.",
-      "language": "HTML",
-      "createdAt": "2026-12-17T03:03:01+00:00",
       "stars": 0
     }
   ]
