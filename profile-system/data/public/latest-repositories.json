@@ -2,9 +2,27 @@
   "schemaVersion": 1,
   "developer": "Brajesh Kumar",
   "github": "brajesh31-dev",
-  "lastSuccessfulAt": "2026-12-22T00:37:50+00:00",
+  "lastSuccessfulAt": "2026-12-22T14:03:31+00:00",
   "selection": "Public owned non-forks, newest created first",
   "repositories": [
+    {
+      "id": 1507130447,
+      "name": "koma-press-ui",
+      "url": "https://github.com/brajesh31-dev/koma-press-ui",
+      "description": "Original manga-inspired interactive web components with ink choreography and custom artwork",
+      "language": "JavaScript",
+      "createdAt": "2026-12-22T12:53:56+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1506766920,
+      "name": "aquatank-ui",
+      "url": "https://github.com/brajesh31-dev/aquatank-ui",
+      "description": "",
+      "language": "JavaScript",
+      "createdAt": "2026-12-22T07:47:33+00:00",
+      "stars": 0
+    },
     {
       "id": 1506198849,
       "name": "windowlight-ui",
@@ -75,24 +93,6 @@
       "description": "Three interactive Metro-style web components: a reversible branch stepper, a service notice, and a location finder.",
       "language": "JavaScript",
       "createdAt": "2026-12-20T15:35:56+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1504319605,
-      "name": "kiln-ledger-ui",
-      "url": "https://github.com/brajesh31-dev/kiln-ledger-ui",
-      "description": "Original porcelain-workbench UI instruments: tactile, interactive web components with standalone demos.",
-      "language": "JavaScript",
-      "createdAt": "2026-12-20T12:06:34+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1504289945,
-      "name": "chase-quoin-ui",
-      "url": "https://github.com/brajesh31-dev/chase-quoin-ui",
-      "description": "Tactile letterpress controls with original artwork, independent form values, and full keyboard and touch previews.",
-      "language": "JavaScript",
-      "createdAt": "2026-12-20T11:32:33+00:00",
       "stars": 0
     }
   ]
