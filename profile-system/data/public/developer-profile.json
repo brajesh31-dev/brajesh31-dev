@@ -20,27 +20,27 @@
   ],
   "recentRepositories": [
     {
-      "name": "signal-atlas-ui",
-      "url": "https://github.com/brajesh31-dev/signal-atlas-ui",
-      "description": "Three interactive Metro-style web components: a reversible branch stepper, a service notice, and a location finder.",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-21T15:01:01+00:00",
+      "name": "arcatlas",
+      "url": "https://github.com/brajesh31-dev/arcatlas",
+      "description": "An offline-capable story-map editor for plotting routes, sequencing scenes, and exporting reader or presentation views.",
+      "language": "HTML",
+      "pushedAt": "2026-12-22T00:34:44+00:00",
       "stars": 0
     },
     {
-      "name": "sealcurrent-ui",
-      "url": "https://github.com/brajesh31-dev/sealcurrent-ui",
-      "description": "Eight tactile browser controls inspired by carved seals, ink, and woven silk, with original artwork and staged motion.",
+      "name": "tideglass-ui",
+      "url": "https://github.com/brajesh31-dev/tideglass-ui",
+      "description": "Animation-led bathymetric Web Components for responsive interfaces.",
       "language": "JavaScript",
-      "pushedAt": "2026-12-21T12:46:47+00:00",
+      "pushedAt": "2026-12-21T23:16:25+00:00",
       "stars": 0
     },
     {
-      "name": "frost-signal-ui",
-      "url": "https://github.com/brajesh31-dev/frost-signal-ui",
-      "description": "Eight original winter-shelter instruments and practical browser controls with staged motion and standalone packages.",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-21T12:46:42+00:00",
+      "name": "Portfolio-Genesis",
+      "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
+      "description": "BrajeshFolio developer portfolio and selected projects by Brajesh Kumar",
+      "language": "HTML",
+      "pushedAt": "2026-12-21T22:41:54+00:00",
       "stars": 0
     }
   ],
@@ -95,19 +95,19 @@
   "languages": [
     {
       "name": "JavaScript",
-      "repositories": 97
+      "repositories": 99
     },
     {
       "name": "Python",
       "repositories": 17
     },
     {
-      "name": "HTML",
-      "repositories": 6
+      "name": "TypeScript",
+      "repositories": 8
     },
     {
-      "name": "TypeScript",
-      "repositories": 6
+      "name": "HTML",
+      "repositories": 7
     },
     {
       "name": "Jupyter Notebook",
@@ -127,21 +127,21 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-21T15:25:34+00:00",
-      "lastSuccessfulAt": "2026-12-21T15:25:34+00:00",
+      "lastAttemptedAt": "2026-12-22T00:37:50+00:00",
+      "lastSuccessfulAt": "2026-12-22T00:37:50+00:00",
       "errorCategory": null
     },
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-21T15:25:34+00:00",
-      "lastSuccessfulAt": "2026-12-21T15:25:34+00:00",
+      "lastAttemptedAt": "2026-12-22T00:37:50+00:00",
+      "lastSuccessfulAt": "2026-12-22T00:37:50+00:00",
       "errorCategory": null
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-21T15:25:34+00:00",
+      "lastAttemptedAt": "2026-12-22T00:37:50+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar"
     },
@@ -169,15 +169,15 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-21T15:25:34+00:00",
-      "lastSuccessfulAt": "2026-12-21T15:25:34+00:00",
+      "lastAttemptedAt": "2026-12-22T00:37:50+00:00",
+      "lastSuccessfulAt": "2026-12-22T00:37:50+00:00",
       "errorCategory": null
     },
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-21T15:25:34+00:00",
-      "lastSuccessfulAt": "2026-12-21T15:25:34+00:00",
+      "lastAttemptedAt": "2026-12-22T00:37:50+00:00",
+      "lastSuccessfulAt": "2026-12-22T00:37:50+00:00",
       "errorCategory": null
     },
     "achievements": {
