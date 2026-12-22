@@ -4,41 +4,50 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-22T14:03:31+00:00",
-      "lastSuccessfulAt": "2026-12-22T14:03:31+00:00",
+      "lastAttemptedAt": "2026-12-22T23:08:57+00:00",
+      "lastSuccessfulAt": "2026-12-22T23:08:57+00:00",
       "errorCategory": null,
       "data": {
-        "followers": 57,
-        "repositories": 139,
+        "followers": 60,
+        "repositories": 140,
         "stars": 1,
         "createdAt": "2025-01-27",
         "recent": [
+          {
+            "name": "rally-panel-ui",
+            "url": "https://github.com/brajesh31-dev/rally-panel-ui",
+            "description": "Original sports-manga UI controls: responsive, kinetic, accessible web components with purpose-built artwork and real interaction.",
+            "language": "",
+            "pushedAt": "2026-12-22T22:54:29+00:00",
+            "stars": 0
+          },
           {
             "name": "koma-press-ui",
             "url": "https://github.com/brajesh31-dev/koma-press-ui",
             "description": "Original manga-inspired interactive web components with ink choreography and custom artwork",
             "language": "JavaScript",
-            "pushedAt": "2026-12-22T14:02:30+00:00",
+            "pushedAt": "2026-12-22T22:15:40+00:00",
             "stars": 0
           },
           {
-            "name": "floramesh-js",
-            "url": "https://github.com/brajesh31-dev/floramesh-js",
-            "description": "FloraMesh JS · Procedural vegetation for Three.js and WebGPU",
-            "language": "JavaScript",
-            "pushedAt": "2026-12-22T13:54:54+00:00",
-            "stars": 0
-          },
-          {
-            "name": "kitewright-ui",
-            "url": "https://github.com/brajesh31-dev/kitewright-ui",
-            "description": "Ten original illustrated Web Components with input-driven motion, accessible controls, and zero runtime dependencies.",
-            "language": "JavaScript",
-            "pushedAt": "2026-12-22T13:54:45+00:00",
+            "name": "celadon-detent-ui",
+            "url": "https://github.com/brajesh31-dev/celadon-detent-ui",
+            "description": "Ten tactile Web Components for time and attention, with an original ceramic-and-brass interval dial.",
+            "language": "HTML",
+            "pushedAt": "2026-12-22T21:24:42+00:00",
             "stars": 0
           }
         ],
         "latestCreated": [
+          {
+            "id": 1507444682,
+            "name": "rally-panel-ui",
+            "url": "https://github.com/brajesh31-dev/rally-panel-ui",
+            "description": "Original sports-manga UI controls: responsive, kinetic, accessible web components with purpose-built artwork and real interaction.",
+            "language": "",
+            "createdAt": "2026-12-22T16:47:23+00:00",
+            "stars": 0
+          },
           {
             "id": 1507130447,
             "name": "koma-press-ui",
@@ -118,15 +127,6 @@
             "description": "RecurLedger | Local-first USD subscription tracking in EGP",
             "language": "JavaScript",
             "createdAt": "2026-12-21T00:15:38+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1504529268,
-            "name": "signal-atlas-ui",
-            "url": "https://github.com/brajesh31-dev/signal-atlas-ui",
-            "description": "Three interactive Metro-style web components: a reversible branch stepper, a service notice, and a location finder.",
-            "language": "JavaScript",
-            "createdAt": "2026-12-20T15:35:56+00:00",
             "stars": 0
           }
         ],
@@ -236,6 +236,7 @@
           "porcelain-traverse-ui",
           "pulpkit-ui",
           "rainprint-press-ui",
+          "rally-panel-ui",
           "recurledger",
           "relay-canopy-ui",
           "relickit-ui",
@@ -307,11 +308,11 @@
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-22T14:03:31+00:00",
-      "lastSuccessfulAt": "2026-12-22T14:03:31+00:00",
+      "lastAttemptedAt": "2026-12-22T23:08:57+00:00",
+      "lastSuccessfulAt": "2026-12-22T23:08:57+00:00",
       "errorCategory": null,
       "data": {
-        "total": 57,
+        "total": 63,
         "from": "2025-12-23",
         "to": "2026-12-22"
       }
@@ -319,7 +320,7 @@
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-22T14:03:31+00:00",
+      "lastAttemptedAt": "2026-12-22T23:08:57+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar",
       "data": {
@@ -669,8 +670,8 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-22T14:03:31+00:00",
-      "lastSuccessfulAt": "2026-12-22T14:03:31+00:00",
+      "lastAttemptedAt": "2026-12-22T23:08:57+00:00",
+      "lastSuccessfulAt": "2026-12-22T23:08:57+00:00",
       "errorCategory": null,
       "data": {
         "packages": [
@@ -4022,8 +4023,8 @@
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-22T14:03:31+00:00",
-      "lastSuccessfulAt": "2026-12-22T14:03:31+00:00",
+      "lastAttemptedAt": "2026-12-22T23:08:57+00:00",
+      "lastSuccessfulAt": "2026-12-22T23:08:57+00:00",
       "errorCategory": null,
       "data": {
         "from": "2026-09-23",
