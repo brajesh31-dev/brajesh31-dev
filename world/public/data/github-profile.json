@@ -1,13 +1,67 @@
 {
-  "generatedAt": "2026-12-21T12:56:39.719Z",
+  "generatedAt": "2026-12-22T12:40:15.898Z",
   "source": "GitHub REST API public profile and repositories",
   "profile": {
     "login": "brajesh31-dev",
-    "publicRepos": 132,
-    "followers": 52,
-    "following": 119
+    "publicRepos": 138,
+    "followers": 56,
+    "following": 118
   },
   "repositories": [
+    {
+      "name": "aquatank-ui",
+      "url": "https://github.com/brajesh31-dev/aquatank-ui",
+      "description": null,
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-22T07:48:31Z"
+    },
+    {
+      "name": "sketchdeck-studio",
+      "url": "https://github.com/brajesh31-dev/sketchdeck-studio",
+      "description": "SketchDeck Studio by Brajesh Kumar — mock pages and boards with Angular and Bricks",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-21T21:26:47Z"
+    },
+    {
+      "name": "baregrid-ui",
+      "url": "https://github.com/brajesh31-dev/baregrid-ui",
+      "description": "BareGrid UI — accessible React components styled with UnoCSS",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "updatedAt": "2026-12-21T21:13:50Z"
+    },
+    {
+      "name": "windowlight-ui",
+      "url": "https://github.com/brajesh31-dev/windowlight-ui",
+      "description": "Windowlight UI: street-scene web components with registered artwork, reversible motion, and optional sound.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-21T21:08:01Z"
+    },
+    {
+      "name": "masonkit-ui",
+      "url": "https://github.com/brajesh31-dev/masonkit-ui",
+      "description": "MasonKit UI by Brajesh Kumar — Angular components, themes and interactive catalogue",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "updatedAt": "2026-12-21T20:56:18Z"
+    },
+    {
+      "name": "schemforge",
+      "url": "https://github.com/brajesh31-dev/schemforge",
+      "description": "SchemForge — versioned designs, parts lists, wiring and print profiles",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-21T20:33:18Z"
+    },
     {
       "name": "keyaudit-web",
       "url": "https://github.com/brajesh31-dev/keyaudit-web",
@@ -1198,12 +1252,13 @@
     }
   ],
   "languages": {
-    "CSS": 596598,
-    "JavaScript": 26474843,
-    "HTML": 5782820,
-    "Python": 5897336,
-    "Shell": 44799,
-    "TypeScript": 3763508,
+    "JavaScript": 35854822,
+    "HTML": 5847326,
+    "CSS": 664213,
+    "TypeScript": 10391576,
+    "Just": 104,
+    "Shell": 46211,
+    "Python": 5959991,
     "PowerShell": 30219,
     "SCSS": 7828,
     "C++": 4058,
