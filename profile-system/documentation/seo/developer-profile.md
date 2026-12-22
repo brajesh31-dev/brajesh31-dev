@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
+- [rally-panel-ui](<https://github.com/brajesh31-dev/rally-panel-ui>) · Original sports-manga UI controls: responsive, kinetic, accessible web components with purpose-built artwork and real interaction.
 - [koma-press-ui](<https://github.com/brajesh31-dev/koma-press-ui>) · Original manga-inspired interactive web components with ink choreography and custom artwork
-- [floramesh-js](<https://github.com/brajesh31-dev/floramesh-js>) · FloraMesh JS · Procedural vegetation for Three.js and WebGPU
-- [kitewright-ui](<https://github.com/brajesh31-dev/kitewright-ui>) · Ten original illustrated Web Components with input-driven motion, accessible controls, and zero runtime dependencies.
+- [celadon-detent-ui](<https://github.com/brajesh31-dev/celadon-detent-ui>) · Ten tactile Web Components for time and attention, with an original ceramic-and-brass interval dial.
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
