@@ -2,32 +2,28 @@
 
 Animated repository visualizations for [Brajesh Kumar](https://github.com/brajesh31-dev) (brajesh31-dev, previously brajesh31).
 
-137 public repositories on GitHub. The visualization inventory covers 137 eligible repositories with 1 stars.
+139 public repositories on GitHub. The visualization inventory covers 139 eligible repositories with 1 stars.
 
 The inventory includes the profile repository when eligible. Recent views exclude forks, archived and disabled repositories. Newness follows repository creation time. Language totals sum GitHub language bytes across eligible repositories.
 
-Published snapshot verified 2026-12-22T01:03:50+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
+Published snapshot verified 2026-12-22T14:29:31+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
 The graphics respect reduced-motion preferences. The links and repository details below are available independently of the animations.
 
 [Interactive profile on GitHub](https://github.com/brajesh31-dev) · [Portfolio](https://brajesh31.com/) · [Developer Universe archive](https://brajesh31-dev.github.io/brajesh31-dev/project-universe/)
 
 ## Project Constellation
 
-The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: windowlight-ui, schemforge, masonkit-ui, sketchdeck-studio
+The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: koma-press-ui, aquatank-ui, windowlight-ui, schemforge
 
+- [koma-press-ui](https://github.com/brajesh31-dev/koma-press-ui) · 2026-12-22 · JavaScript · 0 stars
+- [aquatank-ui](https://github.com/brajesh31-dev/aquatank-ui) · 2026-12-22 · JavaScript · 0 stars
 - [windowlight-ui](https://github.com/brajesh31-dev/windowlight-ui) · 2026-12-21 · HTML · 0 stars
 - [schemforge](https://github.com/brajesh31-dev/schemforge) · 2026-12-21 · JavaScript · 0 stars
-- [masonkit-ui](https://github.com/brajesh31-dev/masonkit-ui) · 2026-12-21 · TypeScript · 0 stars
-- [sketchdeck-studio](https://github.com/brajesh31-dev/sketchdeck-studio) · 2026-12-21 · JavaScript · 0 stars
 
 ## Project Launch Sequence
 
-An animated timeline shows the selected repositories in creation order, oldest first. Repositories: keyaudit-web, baregrid-ui, sketchdeck-studio, masonkit-ui, schemforge, windowlight-ui
+An animated timeline shows the selected repositories in creation order, oldest first. Repositories: sketchdeck-studio, masonkit-ui, schemforge, windowlight-ui, aquatank-ui, koma-press-ui
 
-- [keyaudit-web](https://github.com/brajesh31-dev/keyaudit-web) · 2026-12-21 · CSS · 0 stars
-  KeyAudit Web — Browser-based password strength checker, generator and breach scanner
-- [baregrid-ui](https://github.com/brajesh31-dev/baregrid-ui) · 2026-12-21 · TypeScript · 0 stars
-  BareGrid UI — accessible React components styled with UnoCSS
 - [sketchdeck-studio](https://github.com/brajesh31-dev/sketchdeck-studio) · 2026-12-21 · JavaScript · 0 stars
   SketchDeck Studio by Brajesh Kumar — mock pages and boards with Angular and Bricks
 - [masonkit-ui](https://github.com/brajesh31-dev/masonkit-ui) · 2026-12-21 · TypeScript · 0 stars
@@ -36,11 +32,16 @@ An animated timeline shows the selected repositories in creation order, oldest f
   SchemForge — versioned designs, parts lists, wiring and print profiles
 - [windowlight-ui](https://github.com/brajesh31-dev/windowlight-ui) · 2026-12-21 · HTML · 0 stars
   Windowlight UI: street-scene web components with registered artwork, reversible motion, and optional sound.
+- [aquatank-ui](https://github.com/brajesh31-dev/aquatank-ui) · 2026-12-22 · JavaScript · 0 stars
+- [koma-press-ui](https://github.com/brajesh31-dev/koma-press-ui) · 2026-12-22 · JavaScript · 0 stars
+  Original manga-inspired interactive web components with ink choreography and custom artwork
 
 ## Developer Repo Galaxy
 
-Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: windowlight-ui, schemforge, masonkit-ui, sketchdeck-studio, baregrid-ui, keyaudit-web, recurledger, signal-atlas-ui, kiln-ledger-ui, chase-quoin-ui
+Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: koma-press-ui, aquatank-ui, windowlight-ui, schemforge, masonkit-ui, sketchdeck-studio, baregrid-ui, keyaudit-web, recurledger, signal-atlas-ui
 
+- [koma-press-ui](https://github.com/brajesh31-dev/koma-press-ui) · 2026-12-22 · JavaScript · 0 stars
+- [aquatank-ui](https://github.com/brajesh31-dev/aquatank-ui) · 2026-12-22 · JavaScript · 0 stars
 - [windowlight-ui](https://github.com/brajesh31-dev/windowlight-ui) · 2026-12-21 · HTML · 0 stars
 - [schemforge](https://github.com/brajesh31-dev/schemforge) · 2026-12-21 · JavaScript · 0 stars
 - [masonkit-ui](https://github.com/brajesh31-dev/masonkit-ui) · 2026-12-21 · TypeScript · 0 stars
@@ -49,13 +50,13 @@ Repository stars rotate with colored language arms, and star size reflects GitHu
 - [keyaudit-web](https://github.com/brajesh31-dev/keyaudit-web) · 2026-12-21 · CSS · 0 stars
 - [recurledger](https://github.com/brajesh31-dev/recurledger) · 2026-12-21 · JavaScript · 0 stars
 - [signal-atlas-ui](https://github.com/brajesh31-dev/signal-atlas-ui) · 2026-12-20 · JavaScript · 0 stars
-- [kiln-ledger-ui](https://github.com/brajesh31-dev/kiln-ledger-ui) · 2026-12-20 · JavaScript · 0 stars
-- [chase-quoin-ui](https://github.com/brajesh31-dev/chase-quoin-ui) · 2026-12-20 · JavaScript · 0 stars
 
 ## Developer Solar System
 
-Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (28,930,593 bytes), Jupyter Notebook (12,759,595 bytes), TypeScript (10,391,576 bytes), Python (5,959,991 bytes), HTML (5,820,907 bytes), CSS (654,548 bytes), Shell (46,211 bytes), PowerShell (30,219 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes), Just (104 bytes)
+Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (36,307,328 bytes), Jupyter Notebook (12,759,595 bytes), TypeScript (10,391,576 bytes), HTML (6,033,034 bytes), Python (5,959,991 bytes), CSS (800,150 bytes), Shell (48,311 bytes), PowerShell (30,219 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes), Just (104 bytes)
 
+- [koma-press-ui](https://github.com/brajesh31-dev/koma-press-ui) · 2026-12-22 · JavaScript · 0 stars
+- [aquatank-ui](https://github.com/brajesh31-dev/aquatank-ui) · 2026-12-22 · JavaScript · 0 stars
 - [windowlight-ui](https://github.com/brajesh31-dev/windowlight-ui) · 2026-12-21 · HTML · 0 stars
 - [schemforge](https://github.com/brajesh31-dev/schemforge) · 2026-12-21 · JavaScript · 0 stars
 - [masonkit-ui](https://github.com/brajesh31-dev/masonkit-ui) · 2026-12-21 · TypeScript · 0 stars
@@ -64,16 +65,15 @@ Language planets orbit the avatar, recent repositories appear as moons, and come
 - [keyaudit-web](https://github.com/brajesh31-dev/keyaudit-web) · 2026-12-21 · CSS · 0 stars
 - [recurledger](https://github.com/brajesh31-dev/recurledger) · 2026-12-21 · JavaScript · 0 stars
 - [signal-atlas-ui](https://github.com/brajesh31-dev/signal-atlas-ui) · 2026-12-20 · JavaScript · 0 stars
-- [kiln-ledger-ui](https://github.com/brajesh31-dev/kiln-ledger-ui) · 2026-12-20 · JavaScript · 0 stars
-- [chase-quoin-ui](https://github.com/brajesh31-dev/chase-quoin-ui) · 2026-12-20 · JavaScript · 0 stars
-- [arcatlas](https://github.com/brajesh31-dev/arcatlas) · 2026-12-15 · HTML · 0 stars
-- [brajesh31-dev](https://github.com/brajesh31-dev/brajesh31-dev) · 2026-11-25 · TypeScript · 0 stars
-- [tideglass-ui](https://github.com/brajesh31-dev/tideglass-ui) · 2026-12-14 · JavaScript · 0 stars
+- [floramesh-js](https://github.com/brajesh31-dev/floramesh-js) · 2026-12-15 · JavaScript · 0 stars
+- [kitewright-ui](https://github.com/brajesh31-dev/kitewright-ui) · 2026-12-15 · JavaScript · 0 stars
 
 ## Commit Metro
 
-Trains travel along primary-language routes with repository stations and a shared profile interchange. Repositories: windowlight-ui, schemforge, masonkit-ui, sketchdeck-studio, baregrid-ui, keyaudit-web, recurledger, signal-atlas-ui, kiln-ledger-ui, chase-quoin-ui
+Trains travel along primary-language routes with repository stations and a shared profile interchange. Repositories: koma-press-ui, aquatank-ui, windowlight-ui, schemforge, masonkit-ui, sketchdeck-studio, baregrid-ui, keyaudit-web, recurledger, signal-atlas-ui
 
+- [koma-press-ui](https://github.com/brajesh31-dev/koma-press-ui) · 2026-12-22 · JavaScript · 0 stars
+- [aquatank-ui](https://github.com/brajesh31-dev/aquatank-ui) · 2026-12-22 · JavaScript · 0 stars
 - [windowlight-ui](https://github.com/brajesh31-dev/windowlight-ui) · 2026-12-21 · HTML · 0 stars
 - [schemforge](https://github.com/brajesh31-dev/schemforge) · 2026-12-21 · JavaScript · 0 stars
 - [masonkit-ui](https://github.com/brajesh31-dev/masonkit-ui) · 2026-12-21 · TypeScript · 0 stars
@@ -82,13 +82,13 @@ Trains travel along primary-language routes with repository stations and a share
 - [keyaudit-web](https://github.com/brajesh31-dev/keyaudit-web) · 2026-12-21 · CSS · 0 stars
 - [recurledger](https://github.com/brajesh31-dev/recurledger) · 2026-12-21 · JavaScript · 0 stars
 - [signal-atlas-ui](https://github.com/brajesh31-dev/signal-atlas-ui) · 2026-12-20 · JavaScript · 0 stars
-- [kiln-ledger-ui](https://github.com/brajesh31-dev/kiln-ledger-ui) · 2026-12-20 · JavaScript · 0 stars
-- [chase-quoin-ui](https://github.com/brajesh31-dev/chase-quoin-ui) · 2026-12-20 · JavaScript · 0 stars
 
 ## Project Map
 
-Repository nodes drift while connections follow them. Faint edges indicate common ownership, solid edges indicate shared technical topics, and dashed edges indicate a shared primary language. These edges describe relationships between public metadata. Repositories: windowlight-ui, schemforge, masonkit-ui, sketchdeck-studio, baregrid-ui, keyaudit-web, recurledger, signal-atlas-ui, kiln-ledger-ui, chase-quoin-ui
+Repository nodes drift while connections follow them. Faint edges indicate common ownership, solid edges indicate shared technical topics, and dashed edges indicate a shared primary language. These edges describe relationships between public metadata. Repositories: koma-press-ui, aquatank-ui, windowlight-ui, schemforge, masonkit-ui, sketchdeck-studio, baregrid-ui, keyaudit-web, recurledger, signal-atlas-ui
 
+- [koma-press-ui](https://github.com/brajesh31-dev/koma-press-ui) · 2026-12-22 · JavaScript · 0 stars
+- [aquatank-ui](https://github.com/brajesh31-dev/aquatank-ui) · 2026-12-22 · JavaScript · 0 stars
 - [windowlight-ui](https://github.com/brajesh31-dev/windowlight-ui) · 2026-12-21 · HTML · 0 stars
 - [schemforge](https://github.com/brajesh31-dev/schemforge) · 2026-12-21 · JavaScript · 0 stars
 - [masonkit-ui](https://github.com/brajesh31-dev/masonkit-ui) · 2026-12-21 · TypeScript · 0 stars
@@ -97,13 +97,13 @@ Repository nodes drift while connections follow them. Faint edges indicate commo
 - [keyaudit-web](https://github.com/brajesh31-dev/keyaudit-web) · 2026-12-21 · CSS · 0 stars
 - [recurledger](https://github.com/brajesh31-dev/recurledger) · 2026-12-21 · JavaScript · 0 stars
 - [signal-atlas-ui](https://github.com/brajesh31-dev/signal-atlas-ui) · 2026-12-20 · JavaScript · 0 stars
-- [kiln-ledger-ui](https://github.com/brajesh31-dev/kiln-ledger-ui) · 2026-12-20 · JavaScript · 0 stars
-- [chase-quoin-ui](https://github.com/brajesh31-dev/chase-quoin-ui) · 2026-12-20 · JavaScript · 0 stars
 
 ## Public inventory
 
 [Machine-readable repository snapshot](../../data/public/project-universe.json)
 
+- [koma-press-ui](https://github.com/brajesh31-dev/koma-press-ui) · 2026-12-22 · CSS, HTML, JavaScript, Shell — Original manga-inspired interactive web components with ink choreography and custom artwork
+- [aquatank-ui](https://github.com/brajesh31-dev/aquatank-ui) · 2026-12-22 · CSS, HTML, JavaScript
 - [windowlight-ui](https://github.com/brajesh31-dev/windowlight-ui) · 2026-12-21 · HTML, JavaScript, Shell — Windowlight UI: street-scene web components with registered artwork, reversible motion, and optional sound.
 - [schemforge](https://github.com/brajesh31-dev/schemforge) · 2026-12-21 · CSS, HTML, JavaScript, TypeScript — SchemForge — versioned designs, parts lists, wiring and print profiles
 - [masonkit-ui](https://github.com/brajesh31-dev/masonkit-ui) · 2026-12-21 · CSS, HTML, JavaScript, TypeScript — MasonKit UI by Brajesh Kumar — Angular components, themes and interactive catalogue
