@@ -4,41 +4,86 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-21T15:25:34+00:00",
-      "lastSuccessfulAt": "2026-12-21T15:25:34+00:00",
+      "lastAttemptedAt": "2026-12-22T00:37:50+00:00",
+      "lastSuccessfulAt": "2026-12-22T00:37:50+00:00",
       "errorCategory": null,
       "data": {
-        "followers": 51,
-        "repositories": 132,
+        "followers": 57,
+        "repositories": 137,
         "stars": 1,
         "createdAt": "2025-01-27",
         "recent": [
           {
-            "name": "signal-atlas-ui",
-            "url": "https://github.com/brajesh31-dev/signal-atlas-ui",
-            "description": "Three interactive Metro-style web components: a reversible branch stepper, a service notice, and a location finder.",
-            "language": "JavaScript",
-            "pushedAt": "2026-12-21T15:01:01+00:00",
+            "name": "arcatlas",
+            "url": "https://github.com/brajesh31-dev/arcatlas",
+            "description": "An offline-capable story-map editor for plotting routes, sequencing scenes, and exporting reader or presentation views.",
+            "language": "HTML",
+            "pushedAt": "2026-12-22T00:34:44+00:00",
             "stars": 0
           },
           {
-            "name": "sealcurrent-ui",
-            "url": "https://github.com/brajesh31-dev/sealcurrent-ui",
-            "description": "Eight tactile browser controls inspired by carved seals, ink, and woven silk, with original artwork and staged motion.",
+            "name": "tideglass-ui",
+            "url": "https://github.com/brajesh31-dev/tideglass-ui",
+            "description": "Animation-led bathymetric Web Components for responsive interfaces.",
             "language": "JavaScript",
-            "pushedAt": "2026-12-21T12:46:47+00:00",
+            "pushedAt": "2026-12-21T23:16:25+00:00",
             "stars": 0
           },
           {
-            "name": "frost-signal-ui",
-            "url": "https://github.com/brajesh31-dev/frost-signal-ui",
-            "description": "Eight original winter-shelter instruments and practical browser controls with staged motion and standalone packages.",
-            "language": "JavaScript",
-            "pushedAt": "2026-12-21T12:46:42+00:00",
+            "name": "Portfolio-Genesis",
+            "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
+            "description": "BrajeshFolio developer portfolio and selected projects by Brajesh Kumar",
+            "language": "HTML",
+            "pushedAt": "2026-12-21T22:41:54+00:00",
             "stars": 0
           }
         ],
         "latestCreated": [
+          {
+            "id": 1506198849,
+            "name": "windowlight-ui",
+            "url": "https://github.com/brajesh31-dev/windowlight-ui",
+            "description": "Windowlight UI: street-scene web components with registered artwork, reversible motion, and optional sound.",
+            "language": "HTML",
+            "createdAt": "2026-12-21T21:04:08+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1506168488,
+            "name": "schemforge",
+            "url": "https://github.com/brajesh31-dev/schemforge",
+            "description": "SchemForge — versioned designs, parts lists, wiring and print profiles",
+            "language": "JavaScript",
+            "createdAt": "2026-12-21T20:32:48+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1506155353,
+            "name": "masonkit-ui",
+            "url": "https://github.com/brajesh31-dev/masonkit-ui",
+            "description": "MasonKit UI by Brajesh Kumar — Angular components, themes and interactive catalogue",
+            "language": "TypeScript",
+            "createdAt": "2026-12-21T20:19:22+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1506153650,
+            "name": "sketchdeck-studio",
+            "url": "https://github.com/brajesh31-dev/sketchdeck-studio",
+            "description": "SketchDeck Studio by Brajesh Kumar — mock pages and boards with Angular and Bricks",
+            "language": "JavaScript",
+            "createdAt": "2026-12-21T20:17:34+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1506149013,
+            "name": "baregrid-ui",
+            "url": "https://github.com/brajesh31-dev/baregrid-ui",
+            "description": "BareGrid UI — accessible React components styled with UnoCSS",
+            "language": "TypeScript",
+            "createdAt": "2026-12-21T20:12:44+00:00",
+            "stars": 0
+          },
           {
             "id": 1504958131,
             "name": "keyaudit-web",
@@ -83,51 +128,6 @@
             "language": "JavaScript",
             "createdAt": "2026-12-20T11:32:33+00:00",
             "stars": 0
-          },
-          {
-            "id": 1504266864,
-            "name": "tideglass-observatory-ui",
-            "url": "https://github.com/brajesh31-dev/tideglass-observatory-ui",
-            "description": "Tactile web components from a fictional coastal observatory: original instrument artwork, real controls, and accessible interaction.",
-            "language": "JavaScript",
-            "createdAt": "2026-12-20T11:05:20+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1503743072,
-            "name": "colossuskit-ui",
-            "url": "https://github.com/brajesh31-dev/colossuskit-ui",
-            "description": "ColossusKit UI — 16 interactive web components with miniature monster scenes and sound effects",
-            "language": "JavaScript",
-            "createdAt": "2026-12-19T22:12:39+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1503743023,
-            "name": "stencilkit-ui",
-            "url": "https://github.com/brajesh31-dev/stencilkit-ui",
-            "description": "StencilKit UI · Twelve interactive Dead Air FM web controls with embedded artwork and sound",
-            "language": "JavaScript",
-            "createdAt": "2026-12-19T22:12:35+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1503742410,
-            "name": "relickit-ui",
-            "url": "https://github.com/brajesh31-dev/relickit-ui",
-            "description": "RelicKit UI — 27 interactive fantasy controls with embedded art and sound",
-            "language": "JavaScript",
-            "createdAt": "2026-12-19T22:11:43+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1500082742,
-            "name": "type-reveal-studio",
-            "url": "https://github.com/brajesh31-dev/type-reveal-studio",
-            "description": "Interactive, browser-native typographic motion studies and accessible text reveals.",
-            "language": "HTML",
-            "createdAt": "2026-12-17T03:03:01+00:00",
-            "stars": 0
           }
         ],
         "releaseRepositories": [
@@ -167,6 +167,7 @@
           "arcflow-media-gallery",
           "arenapass-3d",
           "bamboo-weave-ui",
+          "baregrid-ui",
           "basalt-dispatch-ui",
           "brajesh31-dev",
           "caliper-study-ui",
@@ -215,6 +216,7 @@
           "lumen-weir-ui",
           "macrolens-ai",
           "marrowtide-ui",
+          "masonkit-ui",
           "mezzotint-rail-ui",
           "mica-rain-ui",
           "mineral-relay-ui",
@@ -238,11 +240,13 @@
           "rime-atrium-ui",
           "rivet-aspect-ui",
           "sable-observatory-ui",
+          "schemforge",
           "screenprint-relay-ui",
           "sealcurrent-ui",
           "shoji-reservoir-ui",
           "shotreel-3d",
           "signal-atlas-ui",
+          "sketchdeck-studio",
           "skillforge-ai",
           "slate-causeway-ui",
           "soot-binding-ui",
@@ -262,24 +266,25 @@
           "vapordeck-ui",
           "vela-nav",
           "verdigris-index-ui",
-          "vermilion-switchboard-ui"
+          "vermilion-switchboard-ui",
+          "windowlight-ui"
         ],
         "languages": [
           {
             "name": "JavaScript",
-            "repositories": 97
+            "repositories": 99
           },
           {
             "name": "Python",
             "repositories": 17
           },
           {
-            "name": "HTML",
-            "repositories": 6
+            "name": "TypeScript",
+            "repositories": 8
           },
           {
-            "name": "TypeScript",
-            "repositories": 6
+            "name": "HTML",
+            "repositories": 7
           },
           {
             "name": "Jupyter Notebook",
@@ -300,19 +305,19 @@
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-21T15:25:34+00:00",
-      "lastSuccessfulAt": "2026-12-21T15:25:34+00:00",
+      "lastAttemptedAt": "2026-12-22T00:37:50+00:00",
+      "lastSuccessfulAt": "2026-12-22T00:37:50+00:00",
       "errorCategory": null,
       "data": {
-        "total": 49,
-        "from": "2025-12-22",
-        "to": "2026-12-21"
+        "total": 50,
+        "from": "2025-12-23",
+        "to": "2026-12-22"
       }
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-21T15:25:34+00:00",
+      "lastAttemptedAt": "2026-12-22T00:37:50+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar",
       "data": {
@@ -662,8 +667,8 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-21T15:25:34+00:00",
-      "lastSuccessfulAt": "2026-12-21T15:25:34+00:00",
+      "lastAttemptedAt": "2026-12-22T00:37:50+00:00",
+      "lastSuccessfulAt": "2026-12-22T00:37:50+00:00",
       "errorCategory": null,
       "data": {
         "packages": [
@@ -3481,12 +3486,12 @@
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-21T15:25:34+00:00",
-      "lastSuccessfulAt": "2026-12-21T15:25:34+00:00",
+      "lastAttemptedAt": "2026-12-22T00:37:50+00:00",
+      "lastSuccessfulAt": "2026-12-22T00:37:50+00:00",
       "errorCategory": null,
       "data": {
-        "from": "2026-09-22",
-        "to": "2026-12-20",
+        "from": "2026-09-23",
+        "to": "2026-12-21",
         "packages": [
           "@brajesh31-dev/accession-label-composer",
           "@brajesh31-dev/accession-timeline",
@@ -4016,7 +4021,6 @@
           0,
           0,
           0,
-          0,
           315,
           19,
           11,
@@ -4047,11 +4051,12 @@
           55123,
           5763,
           61592,
-          18589
+          18589,
+          0
         ],
         "totals": {
-          "7": 141084,
-          "30": 141203,
+          "7": 141073,
+          "30": 141184,
           "90": 141518
         }
       }
