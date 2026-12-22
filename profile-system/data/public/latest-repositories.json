@@ -2,9 +2,18 @@
   "schemaVersion": 1,
   "developer": "Brajesh Kumar",
   "github": "brajesh31-dev",
-  "lastSuccessfulAt": "2026-12-22T14:03:31+00:00",
+  "lastSuccessfulAt": "2026-12-22T23:08:57+00:00",
   "selection": "Public owned non-forks, newest created first",
   "repositories": [
+    {
+      "id": 1507444682,
+      "name": "rally-panel-ui",
+      "url": "https://github.com/brajesh31-dev/rally-panel-ui",
+      "description": "Original sports-manga UI controls: responsive, kinetic, accessible web components with purpose-built artwork and real interaction.",
+      "language": "",
+      "createdAt": "2026-12-22T16:47:23+00:00",
+      "stars": 0
+    },
     {
       "id": 1507130447,
       "name": "koma-press-ui",
@@ -84,15 +93,6 @@
       "description": "RecurLedger | Local-first USD subscription tracking in EGP",
       "language": "JavaScript",
       "createdAt": "2026-12-21T00:15:38+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1504529268,
-      "name": "signal-atlas-ui",
-      "url": "https://github.com/brajesh31-dev/signal-atlas-ui",
-      "description": "Three interactive Metro-style web components: a reversible branch stepper, a service notice, and a location finder.",
-      "language": "JavaScript",
-      "createdAt": "2026-12-20T15:35:56+00:00",
       "stars": 0
     }
   ]
