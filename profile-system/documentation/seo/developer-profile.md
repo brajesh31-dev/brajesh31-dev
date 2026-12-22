@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [arcatlas](<https://github.com/brajesh31-dev/arcatlas>) · An offline-capable story-map editor for plotting routes, sequencing scenes, and exporting reader or presentation views.
-- [tideglass-ui](<https://github.com/brajesh31-dev/tideglass-ui>) · Animation-led bathymetric Web Components for responsive interfaces.
-- [Portfolio-Genesis](<https://github.com/brajesh31-dev/Portfolio-Genesis>) · BrajeshFolio developer portfolio and selected projects by Brajesh Kumar
+- [koma-press-ui](<https://github.com/brajesh31-dev/koma-press-ui>) · Original manga-inspired interactive web components with ink choreography and custom artwork
+- [floramesh-js](<https://github.com/brajesh31-dev/floramesh-js>) · FloraMesh JS · Procedural vegetation for Three.js and WebGPU
+- [kitewright-ui](<https://github.com/brajesh31-dev/kitewright-ui>) · Ten original illustrated Web Components with input-driven motion, accessible controls, and zero runtime dependencies.
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
