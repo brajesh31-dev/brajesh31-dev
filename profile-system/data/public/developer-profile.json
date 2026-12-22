@@ -20,27 +20,27 @@
   ],
   "recentRepositories": [
     {
-      "name": "arcatlas",
-      "url": "https://github.com/brajesh31-dev/arcatlas",
-      "description": "An offline-capable story-map editor for plotting routes, sequencing scenes, and exporting reader or presentation views.",
-      "language": "HTML",
-      "pushedAt": "2026-12-22T00:34:44+00:00",
-      "stars": 0
-    },
-    {
-      "name": "tideglass-ui",
-      "url": "https://github.com/brajesh31-dev/tideglass-ui",
-      "description": "Animation-led bathymetric Web Components for responsive interfaces.",
+      "name": "koma-press-ui",
+      "url": "https://github.com/brajesh31-dev/koma-press-ui",
+      "description": "Original manga-inspired interactive web components with ink choreography and custom artwork",
       "language": "JavaScript",
-      "pushedAt": "2026-12-21T23:16:25+00:00",
+      "pushedAt": "2026-12-22T14:02:30+00:00",
       "stars": 0
     },
     {
-      "name": "Portfolio-Genesis",
-      "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
-      "description": "BrajeshFolio developer portfolio and selected projects by Brajesh Kumar",
-      "language": "HTML",
-      "pushedAt": "2026-12-21T22:41:54+00:00",
+      "name": "floramesh-js",
+      "url": "https://github.com/brajesh31-dev/floramesh-js",
+      "description": "FloraMesh JS · Procedural vegetation for Three.js and WebGPU",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-22T13:54:54+00:00",
+      "stars": 0
+    },
+    {
+      "name": "kitewright-ui",
+      "url": "https://github.com/brajesh31-dev/kitewright-ui",
+      "description": "Ten original illustrated Web Components with input-driven motion, accessible controls, and zero runtime dependencies.",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-22T13:54:45+00:00",
       "stars": 0
     }
   ],
@@ -95,7 +95,7 @@
   "languages": [
     {
       "name": "JavaScript",
-      "repositories": 99
+      "repositories": 101
     },
     {
       "name": "Python",
@@ -127,21 +127,21 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-22T00:37:50+00:00",
-      "lastSuccessfulAt": "2026-12-22T00:37:50+00:00",
+      "lastAttemptedAt": "2026-12-22T14:03:31+00:00",
+      "lastSuccessfulAt": "2026-12-22T14:03:31+00:00",
       "errorCategory": null
     },
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-22T00:37:50+00:00",
-      "lastSuccessfulAt": "2026-12-22T00:37:50+00:00",
+      "lastAttemptedAt": "2026-12-22T14:03:31+00:00",
+      "lastSuccessfulAt": "2026-12-22T14:03:31+00:00",
       "errorCategory": null
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-22T00:37:50+00:00",
+      "lastAttemptedAt": "2026-12-22T14:03:31+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar"
     },
@@ -169,15 +169,15 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-22T00:37:50+00:00",
-      "lastSuccessfulAt": "2026-12-22T00:37:50+00:00",
+      "lastAttemptedAt": "2026-12-22T14:03:31+00:00",
+      "lastSuccessfulAt": "2026-12-22T14:03:31+00:00",
       "errorCategory": null
     },
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-22T00:37:50+00:00",
-      "lastSuccessfulAt": "2026-12-22T00:37:50+00:00",
+      "lastAttemptedAt": "2026-12-22T14:03:31+00:00",
+      "lastSuccessfulAt": "2026-12-22T14:03:31+00:00",
       "errorCategory": null
     },
     "achievements": {
