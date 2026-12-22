@@ -2,6 +2,8 @@
 
 Public releases verified.
 
+- [masonkit-ui next-3d55be1](<https://github.com/brajesh31-dev/masonkit-ui/releases/tag/next-3d55be1>) · 2026-12-21
+- [masonkit-ui next-2ff10a6](<https://github.com/brajesh31-dev/masonkit-ui/releases/tag/next-2ff10a6>) · 2026-12-21
 - [chase-quoin-ui v1.0.0](<https://github.com/brajesh31-dev/chase-quoin-ui/releases/tag/v1.0.0>) · 2026-12-20
 - [tideglass-observatory-ui v1.0.0](<https://github.com/brajesh31-dev/tideglass-observatory-ui/releases/tag/v1.0.0>) · 2026-12-20
 - [colossuskit-ui v1.0.0](<https://github.com/brajesh31-dev/colossuskit-ui/releases/tag/v1.0.0>) · 2026-12-20
