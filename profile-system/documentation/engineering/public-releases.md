@@ -2,6 +2,7 @@
 
 Public releases verified.
 
+- [rally-panel-ui v0.1.0](<https://github.com/brajesh31-dev/rally-panel-ui/releases/tag/v0.1.0>) · 2026-12-23
 - [masonkit-ui next-3d55be1](<https://github.com/brajesh31-dev/masonkit-ui/releases/tag/next-3d55be1>) · 2026-12-21
 - [masonkit-ui next-2ff10a6](<https://github.com/brajesh31-dev/masonkit-ui/releases/tag/next-2ff10a6>) · 2026-12-21
 - [chase-quoin-ui v1.0.0](<https://github.com/brajesh31-dev/chase-quoin-ui/releases/tag/v1.0.0>) · 2026-12-20
