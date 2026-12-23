@@ -2,106 +2,129 @@
 
 Animated repository visualizations for [Brajesh Kumar](https://github.com/brajesh31-dev) (brajesh31-dev, previously brajesh31).
 
-154 public repositories on GitHub. The visualization inventory covers 154 eligible repositories with 3 stars.
+177 public repositories on GitHub. The visualization inventory covers 177 eligible repositories with 3 stars.
 
 The inventory includes the profile repository when eligible. Recent views exclude forks, archived and disabled repositories. Newness follows repository creation time. Language totals sum GitHub language bytes across eligible repositories.
 
-Published snapshot verified 2026-12-23T06:32:56+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
+Published snapshot verified 2026-12-23T23:28:50+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
 The graphics respect reduced-motion preferences. The links and repository details below are available independently of the animations.
 
 [Interactive profile on GitHub](https://github.com/brajesh31-dev) · [Portfolio](https://brajesh31.com/) · [Developer Universe archive](https://brajesh31-dev.github.io/brajesh31-dev/project-universe/)
 
 ## Project Constellation
 
-The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: frieren-fan-ui, ranma-half-fan-ui, blue-box-fan-ui, apothecary-diaries-fan-ui
+The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: bleach-fan-ui, one-piece-fan-ui, aoashi-fan-ui, chitose-ramune-fan-ui
 
-- [frieren-fan-ui](https://github.com/brajesh31-dev/frieren-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [ranma-half-fan-ui](https://github.com/brajesh31-dev/ranma-half-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [blue-box-fan-ui](https://github.com/brajesh31-dev/blue-box-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [apothecary-diaries-fan-ui](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui) · 2026-12-23 · HTML · 1 stars
+- [bleach-fan-ui](https://github.com/brajesh31-dev/bleach-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [one-piece-fan-ui](https://github.com/brajesh31-dev/one-piece-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [aoashi-fan-ui](https://github.com/brajesh31-dev/aoashi-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [chitose-ramune-fan-ui](https://github.com/brajesh31-dev/chitose-ramune-fan-ui) · 2026-12-23 · HTML · 0 stars
 
 ## Project Launch Sequence
 
-An animated timeline shows the selected repositories in creation order, oldest first. Repositories: mori-neko-cafe-ui, yume-library-ui, apothecary-diaries-fan-ui, blue-box-fan-ui, ranma-half-fan-ui, frieren-fan-ui
+An animated timeline shows the selected repositories in creation order, oldest first. Repositories: akane-banashi-fan-ui, ascendance-of-a-bookworm-fan-ui, chitose-ramune-fan-ui, aoashi-fan-ui, one-piece-fan-ui, bleach-fan-ui
 
-- [mori-neko-cafe-ui](https://github.com/brajesh31-dev/mori-neko-cafe-ui) · 2026-12-23 · JavaScript · 0 stars
-  Six original manga fictional cafe UI components: functional receipt, liquid ratios, portion math, seating plan, inventory and elapsed timer.
-- [yume-library-ui](https://github.com/brajesh31-dev/yume-library-ui) · 2026-12-23 · HTML · 1 stars
-  Six original manga library UI components: functional fictional catalog, reading bookmark, loan dates, typography, bookplates and reflections.
-- [apothecary-diaries-fan-ui](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui) · 2026-12-23 · HTML · 1 stars
-  Unofficial Apothecary Diaries fan UI: 25 independently working court-mystery, puzzle, design and palace-record components with original fan-inspired art.
-- [blue-box-fan-ui](https://github.com/brajesh31-dev/blue-box-fan-ui) · 2026-12-23 · HTML · 0 stars
-  Unofficial Blue Box fan UI: 25 genuinely functional school sports, match records, court diagrams, club scheduling and design controls with original fan-inspired illustrations.
-- [ranma-half-fan-ui](https://github.com/brajesh31-dev/ranma-half-fan-ui) · 2026-12-23 · HTML · 0 stars
-  Unofficial Ranma ½ fan UI: 25 genuinely functional dojo, household, design, school-life and puzzle components with original fan-inspired illustrations.
-- [frieren-fan-ui](https://github.com/brajesh31-dev/frieren-fan-ui) · 2026-12-23 · HTML · 0 stars
-  Unofficial Frieren fan UI: 25 genuinely functional journey, expedition, decorative magical geometry, puzzles and records components with original fan-inspired art.
+- [akane-banashi-fan-ui](https://github.com/brajesh31-dev/akane-banashi-fan-ui) · 2026-12-23 · HTML · 0 stars
+  Unofficial Akane-banashi-inspired UI collection: 25 illustrated rakugo storytelling, performance and rehearsal controls, responsive gallery and tests.
+- [ascendance-of-a-bookworm-fan-ui](https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui) · 2026-12-23 · HTML · 0 stars
+  Unofficial Ascendance of a Bookworm-inspired UI collection: 25 illustrated library, reading and bookbinding controls, responsive gallery and tests.
+- [chitose-ramune-fan-ui](https://github.com/brajesh31-dev/chitose-ramune-fan-ui) · 2026-12-23 · HTML · 0 stars
+  Unofficial Chitose Is in the Ramune Bottle-inspired UI collection: 25 illustrated school festival, friendship and photo collage controls, responsive gallery and tests.
+- [aoashi-fan-ui](https://github.com/brajesh31-dev/aoashi-fan-ui) · 2026-12-23 · HTML · 0 stars
+  Unofficial Aoashi-inspired UI collection: 25 illustrated soccer, teamwork and club controls, responsive gallery and tests.
+- [one-piece-fan-ui](https://github.com/brajesh31-dev/one-piece-fan-ui) · 2026-12-23 · HTML · 0 stars
+  Unofficial One Piece-inspired UI collection: 25 illustrated voyage scrapbook, galley, crew and craft controls, responsive gallery and tests.
+- [bleach-fan-ui](https://github.com/brajesh31-dev/bleach-fan-ui) · 2026-12-23 · HTML · 0 stars
+  Unofficial Bleach-inspired UI collection: 25 illustrated spirit archive, lantern courtyard, school and craft controls, responsive gallery and tests.
 
 ## Developer Repo Galaxy
 
-Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: frieren-fan-ui, ranma-half-fan-ui, blue-box-fan-ui, apothecary-diaries-fan-ui, yume-library-ui, mori-neko-cafe-ui, kintsugi-atelier-ui, sora-observatory-ui, yoru-lantern-ui, hibiki-studio-ui
+Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: bleach-fan-ui, one-piece-fan-ui, aoashi-fan-ui, chitose-ramune-fan-ui, ascendance-of-a-bookworm-fan-ui, akane-banashi-fan-ui, jaadugar-fan-ui, inept-villainess-fan-ui, polar-opposites-fan-ui, agents-of-four-seasons-fan-ui
 
-- [frieren-fan-ui](https://github.com/brajesh31-dev/frieren-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [ranma-half-fan-ui](https://github.com/brajesh31-dev/ranma-half-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [blue-box-fan-ui](https://github.com/brajesh31-dev/blue-box-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [apothecary-diaries-fan-ui](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui) · 2026-12-23 · HTML · 1 stars
-- [yume-library-ui](https://github.com/brajesh31-dev/yume-library-ui) · 2026-12-23 · HTML · 1 stars
-- [mori-neko-cafe-ui](https://github.com/brajesh31-dev/mori-neko-cafe-ui) · 2026-12-23 · JavaScript · 0 stars
-- [kintsugi-atelier-ui](https://github.com/brajesh31-dev/kintsugi-atelier-ui) · 2026-12-23 · JavaScript · 0 stars
-- [sora-observatory-ui](https://github.com/brajesh31-dev/sora-observatory-ui) · 2026-12-23 · HTML · 0 stars
-- [yoru-lantern-ui](https://github.com/brajesh31-dev/yoru-lantern-ui) · 2026-12-23 · HTML · 0 stars
-- [hibiki-studio-ui](https://github.com/brajesh31-dev/hibiki-studio-ui) · 2026-12-23 · JavaScript · 0 stars
+- [bleach-fan-ui](https://github.com/brajesh31-dev/bleach-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [one-piece-fan-ui](https://github.com/brajesh31-dev/one-piece-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [aoashi-fan-ui](https://github.com/brajesh31-dev/aoashi-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [chitose-ramune-fan-ui](https://github.com/brajesh31-dev/chitose-ramune-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [ascendance-of-a-bookworm-fan-ui](https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [akane-banashi-fan-ui](https://github.com/brajesh31-dev/akane-banashi-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [jaadugar-fan-ui](https://github.com/brajesh31-dev/jaadugar-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [inept-villainess-fan-ui](https://github.com/brajesh31-dev/inept-villainess-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [polar-opposites-fan-ui](https://github.com/brajesh31-dev/polar-opposites-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [agents-of-four-seasons-fan-ui](https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui) · 2026-12-23 · HTML · 0 stars
 
 ## Developer Solar System
 
-Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (37,649,220 bytes), Jupyter Notebook (12,759,595 bytes), TypeScript (10,391,576 bytes), HTML (6,759,770 bytes), Python (5,959,991 bytes), CSS (971,566 bytes), Shell (64,961 bytes), PowerShell (30,219 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes), Just (104 bytes)
+Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (37,942,070 bytes), Jupyter Notebook (12,759,595 bytes), TypeScript (10,391,576 bytes), HTML (7,755,911 bytes), Python (5,959,991 bytes), CSS (972,099 bytes), Shell (96,011 bytes), PowerShell (30,219 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes), Just (104 bytes)
 
-- [frieren-fan-ui](https://github.com/brajesh31-dev/frieren-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [ranma-half-fan-ui](https://github.com/brajesh31-dev/ranma-half-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [blue-box-fan-ui](https://github.com/brajesh31-dev/blue-box-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [apothecary-diaries-fan-ui](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui) · 2026-12-23 · HTML · 1 stars
-- [yume-library-ui](https://github.com/brajesh31-dev/yume-library-ui) · 2026-12-23 · HTML · 1 stars
-- [mori-neko-cafe-ui](https://github.com/brajesh31-dev/mori-neko-cafe-ui) · 2026-12-23 · JavaScript · 0 stars
-- [kintsugi-atelier-ui](https://github.com/brajesh31-dev/kintsugi-atelier-ui) · 2026-12-23 · JavaScript · 0 stars
-- [sora-observatory-ui](https://github.com/brajesh31-dev/sora-observatory-ui) · 2026-12-23 · HTML · 0 stars
-- [yoru-lantern-ui](https://github.com/brajesh31-dev/yoru-lantern-ui) · 2026-12-23 · HTML · 0 stars
-- [hibiki-studio-ui](https://github.com/brajesh31-dev/hibiki-studio-ui) · 2026-12-23 · JavaScript · 0 stars
-- [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) · 2026-12-16 · JavaScript · 0 stars
+- [bleach-fan-ui](https://github.com/brajesh31-dev/bleach-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [one-piece-fan-ui](https://github.com/brajesh31-dev/one-piece-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [aoashi-fan-ui](https://github.com/brajesh31-dev/aoashi-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [chitose-ramune-fan-ui](https://github.com/brajesh31-dev/chitose-ramune-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [ascendance-of-a-bookworm-fan-ui](https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [akane-banashi-fan-ui](https://github.com/brajesh31-dev/akane-banashi-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [jaadugar-fan-ui](https://github.com/brajesh31-dev/jaadugar-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [inept-villainess-fan-ui](https://github.com/brajesh31-dev/inept-villainess-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [polar-opposites-fan-ui](https://github.com/brajesh31-dev/polar-opposites-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [agents-of-four-seasons-fan-ui](https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [brajesh31-dev](https://github.com/brajesh31-dev/brajesh31-dev) · 2026-11-25 · TypeScript · 0 stars
 
 ## Commit Metro
 
-Trains travel along primary-language routes with repository stations and a shared profile interchange. Repositories: frieren-fan-ui, ranma-half-fan-ui, blue-box-fan-ui, apothecary-diaries-fan-ui, yume-library-ui, mori-neko-cafe-ui, kintsugi-atelier-ui, sora-observatory-ui, yoru-lantern-ui, hibiki-studio-ui
+Trains travel along primary-language routes with repository stations and a shared profile interchange. Repositories: bleach-fan-ui, one-piece-fan-ui, aoashi-fan-ui, chitose-ramune-fan-ui, ascendance-of-a-bookworm-fan-ui, akane-banashi-fan-ui, jaadugar-fan-ui, inept-villainess-fan-ui, polar-opposites-fan-ui, agents-of-four-seasons-fan-ui
 
-- [frieren-fan-ui](https://github.com/brajesh31-dev/frieren-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [ranma-half-fan-ui](https://github.com/brajesh31-dev/ranma-half-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [blue-box-fan-ui](https://github.com/brajesh31-dev/blue-box-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [apothecary-diaries-fan-ui](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui) · 2026-12-23 · HTML · 1 stars
-- [yume-library-ui](https://github.com/brajesh31-dev/yume-library-ui) · 2026-12-23 · HTML · 1 stars
-- [mori-neko-cafe-ui](https://github.com/brajesh31-dev/mori-neko-cafe-ui) · 2026-12-23 · JavaScript · 0 stars
-- [kintsugi-atelier-ui](https://github.com/brajesh31-dev/kintsugi-atelier-ui) · 2026-12-23 · JavaScript · 0 stars
-- [sora-observatory-ui](https://github.com/brajesh31-dev/sora-observatory-ui) · 2026-12-23 · HTML · 0 stars
-- [yoru-lantern-ui](https://github.com/brajesh31-dev/yoru-lantern-ui) · 2026-12-23 · HTML · 0 stars
-- [hibiki-studio-ui](https://github.com/brajesh31-dev/hibiki-studio-ui) · 2026-12-23 · JavaScript · 0 stars
+- [bleach-fan-ui](https://github.com/brajesh31-dev/bleach-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [one-piece-fan-ui](https://github.com/brajesh31-dev/one-piece-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [aoashi-fan-ui](https://github.com/brajesh31-dev/aoashi-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [chitose-ramune-fan-ui](https://github.com/brajesh31-dev/chitose-ramune-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [ascendance-of-a-bookworm-fan-ui](https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [akane-banashi-fan-ui](https://github.com/brajesh31-dev/akane-banashi-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [jaadugar-fan-ui](https://github.com/brajesh31-dev/jaadugar-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [inept-villainess-fan-ui](https://github.com/brajesh31-dev/inept-villainess-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [polar-opposites-fan-ui](https://github.com/brajesh31-dev/polar-opposites-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [agents-of-four-seasons-fan-ui](https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui) · 2026-12-23 · HTML · 0 stars
 
 ## Project Map
 
-Repository nodes drift while connections follow them. Faint edges indicate common ownership, solid edges indicate shared technical topics, and dashed edges indicate a shared primary language. These edges describe relationships between public metadata. Repositories: frieren-fan-ui, ranma-half-fan-ui, blue-box-fan-ui, apothecary-diaries-fan-ui, yume-library-ui, mori-neko-cafe-ui, kintsugi-atelier-ui, sora-observatory-ui, yoru-lantern-ui, hibiki-studio-ui
+Repository nodes drift while connections follow them. Faint edges indicate common ownership, solid edges indicate shared technical topics, and dashed edges indicate a shared primary language. These edges describe relationships between public metadata. Repositories: bleach-fan-ui, one-piece-fan-ui, aoashi-fan-ui, chitose-ramune-fan-ui, ascendance-of-a-bookworm-fan-ui, akane-banashi-fan-ui, jaadugar-fan-ui, inept-villainess-fan-ui, polar-opposites-fan-ui, agents-of-four-seasons-fan-ui
 
-- [frieren-fan-ui](https://github.com/brajesh31-dev/frieren-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [ranma-half-fan-ui](https://github.com/brajesh31-dev/ranma-half-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [blue-box-fan-ui](https://github.com/brajesh31-dev/blue-box-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [apothecary-diaries-fan-ui](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui) · 2026-12-23 · HTML · 1 stars
-- [yume-library-ui](https://github.com/brajesh31-dev/yume-library-ui) · 2026-12-23 · HTML · 1 stars
-- [mori-neko-cafe-ui](https://github.com/brajesh31-dev/mori-neko-cafe-ui) · 2026-12-23 · JavaScript · 0 stars
-- [kintsugi-atelier-ui](https://github.com/brajesh31-dev/kintsugi-atelier-ui) · 2026-12-23 · JavaScript · 0 stars
-- [sora-observatory-ui](https://github.com/brajesh31-dev/sora-observatory-ui) · 2026-12-23 · HTML · 0 stars
-- [yoru-lantern-ui](https://github.com/brajesh31-dev/yoru-lantern-ui) · 2026-12-23 · HTML · 0 stars
-- [hibiki-studio-ui](https://github.com/brajesh31-dev/hibiki-studio-ui) · 2026-12-23 · JavaScript · 0 stars
+- [bleach-fan-ui](https://github.com/brajesh31-dev/bleach-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [one-piece-fan-ui](https://github.com/brajesh31-dev/one-piece-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [aoashi-fan-ui](https://github.com/brajesh31-dev/aoashi-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [chitose-ramune-fan-ui](https://github.com/brajesh31-dev/chitose-ramune-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [ascendance-of-a-bookworm-fan-ui](https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [akane-banashi-fan-ui](https://github.com/brajesh31-dev/akane-banashi-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [jaadugar-fan-ui](https://github.com/brajesh31-dev/jaadugar-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [inept-villainess-fan-ui](https://github.com/brajesh31-dev/inept-villainess-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [polar-opposites-fan-ui](https://github.com/brajesh31-dev/polar-opposites-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [agents-of-four-seasons-fan-ui](https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui) · 2026-12-23 · HTML · 0 stars
 
 ## Public inventory
 
 [Machine-readable repository snapshot](../../data/public/project-universe.json)
 
+- [bleach-fan-ui](https://github.com/brajesh31-dev/bleach-fan-ui) · 2026-12-23 · HTML — Unofficial Bleach-inspired UI collection: 25 illustrated spirit archive, lantern courtyard, school and craft controls, responsive gallery and tests.
+- [one-piece-fan-ui](https://github.com/brajesh31-dev/one-piece-fan-ui) · 2026-12-23 · HTML — Unofficial One Piece-inspired UI collection: 25 illustrated voyage scrapbook, galley, crew and craft controls, responsive gallery and tests.
+- [aoashi-fan-ui](https://github.com/brajesh31-dev/aoashi-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Aoashi-inspired UI collection: 25 illustrated soccer, teamwork and club controls, responsive gallery and tests.
+- [chitose-ramune-fan-ui](https://github.com/brajesh31-dev/chitose-ramune-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Chitose Is in the Ramune Bottle-inspired UI collection: 25 illustrated school festival, friendship and photo collage controls, responsive gallery and tests.
+- [ascendance-of-a-bookworm-fan-ui](https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Ascendance of a Bookworm-inspired UI collection: 25 illustrated library, reading and bookbinding controls, responsive gallery and tests.
+- [akane-banashi-fan-ui](https://github.com/brajesh31-dev/akane-banashi-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Akane-banashi-inspired UI collection: 25 illustrated rakugo storytelling, performance and rehearsal controls, responsive gallery and tests.
+- [jaadugar-fan-ui](https://github.com/brajesh31-dev/jaadugar-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Jaadugar: A Witch in Mongolia-inspired UI collection: 25 illustrated manuscript, textile and scholarship controls, responsive gallery and tests.
+- [inept-villainess-fan-ui](https://github.com/brajesh31-dev/inept-villainess-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Though I Am an Inept Villainess-inspired UI collection: 25 illustrated palace stationery and craft controls, responsive gallery and tests.
+- [polar-opposites-fan-ui](https://github.com/brajesh31-dev/polar-opposites-fan-ui) · 2026-12-23 · HTML — Unofficial You and I Are Polar Opposites-inspired UI collection: 25 illustrated friendship and everyday campus controls, responsive gallery and tests.
+- [agents-of-four-seasons-fan-ui](https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Agents of the Four Seasons-inspired UI collection: 25 illustrated seasonal almanac and garden controls, responsive gallery and tests.
+- [classroom-of-the-elite-fan-ui](https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Classroom of the Elite-inspired UI collection: 25 illustrated academic and campus controls, responsive gallery and tests.
+- [love-unseen-fan-ui](https://github.com/brajesh31-dev/love-unseen-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Love Unseen Beneath the Clear Night Sky-inspired UI collection: 25 illustrated twilight journal and correspondence components, responsive gallery and tests.
+- [dr-stone-fan-ui](https://github.com/brajesh31-dev/dr-stone-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Dr. Stone-inspired UI collection: 25 illustrated observation, measurement and field notebook controls with responsive gallery and tests.
+- [slime-fan-ui](https://github.com/brajesh31-dev/slime-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial That Time I Got Reincarnated as a Slime-inspired UI collection: 25 interactive illustrated market and civic components, responsive gallery and tests.
+- [wistoria-fan-ui](https://github.com/brajesh31-dev/wistoria-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — An unofficial Wistoria-inspired academy UI collection: 25 interactive illustrated study and library components, responsive gallery and tests. Original code; no official assets.
+- [witch-hat-atelier-fan-ui](https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — An unofficial Witch Hat Atelier-inspired UI collection with 25 interactive illustrated components and a responsive gallery. Original code; no official assets.
+- [rezero-fan-ui](https://github.com/brajesh31-dev/rezero-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Re:ZERO fan UI: 25 functional illustrated versioned journals, estate archive, garden, tea, travel and decorative puzzle controls with original fan-inspired art.
+- [student-council-fan-ui](https://github.com/brajesh31-dev/student-council-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Even the Student Council Has Its Holes! fan UI: 25 functional school bulletin, agenda, committee, festival and library controls with original fan-inspired art.
+- [magical-girl-raising-project-restart-fan-ui](https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Magical Girl Raising Project Restart fan UI: 25 functional illustrated character roster, craft, festival and decorative puzzle controls with original fan-inspired art.
+- [ramparts-of-ice-fan-ui](https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial The Ramparts of Ice fan UI: 25 independent functional school diary, study, library and winter craft components with original fan-inspired illustrations.
+- [firefly-wedding-fan-ui](https://github.com/brajesh31-dev/firefly-wedding-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Firefly Wedding fan UI: 25 independent functional correspondence, paper crafts, festival, garden and event-planning components with original fan-inspired illustrations.
+- [dragon-ball-super-fan-ui](https://github.com/brajesh31-dev/dragon-ball-super-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Dragon Ball Super fan UI: 25 independent functional capsule travel, cosmic festival, household and puzzle components with original fan-inspired art.
+- [black-clover-fan-ui](https://github.com/brajesh31-dev/black-clover-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Black Clover fan UI: 25 independent functional grimoire, guild records, decorative geometry and puzzle components with original fan-inspired art.
 - [frieren-fan-ui](https://github.com/brajesh31-dev/frieren-fan-ui) · 2026-12-23 · HTML — Unofficial Frieren fan UI: 25 genuinely functional journey, expedition, decorative magical geometry, puzzles and records components with original fan-inspired art.
 - [ranma-half-fan-ui](https://github.com/brajesh31-dev/ranma-half-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Ranma ½ fan UI: 25 genuinely functional dojo, household, design, school-life and puzzle components with original fan-inspired illustrations.
 - [blue-box-fan-ui](https://github.com/brajesh31-dev/blue-box-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Blue Box fan UI: 25 genuinely functional school sports, match records, court diagrams, club scheduling and design controls with original fan-inspired illustrations.
