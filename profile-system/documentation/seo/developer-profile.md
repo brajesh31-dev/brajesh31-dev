@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [rally-panel-ui](<https://github.com/brajesh31-dev/rally-panel-ui>) · Original sports-manga UI controls: responsive, kinetic, accessible web components with purpose-built artwork and real interaction.
-- [koma-press-ui](<https://github.com/brajesh31-dev/koma-press-ui>) · Original manga-inspired interactive web components with ink choreography and custom artwork
-- [celadon-detent-ui](<https://github.com/brajesh31-dev/celadon-detent-ui>) · Ten tactile Web Components for time and attention, with an original ceramic-and-brass interval dial.
+- [peelward-ui](<https://github.com/brajesh31-dev/peelward-ui>) · Print-room Web Components for tactile proofing and deliberate handoffs.
+- [blue-box-fan-ui](<https://github.com/brajesh31-dev/blue-box-fan-ui>) · Unofficial Blue Box fan UI: 25 genuinely functional school sports, match records, court diagrams, club scheduling and design controls with original fan-inspired illustrations.
+- [apothecary-diaries-fan-ui](<https://github.com/brajesh31-dev/apothecary-diaries-fan-ui>) · Unofficial Apothecary Diaries fan UI: 25 independently working court-mystery, puzzle, design and palace-record components with original fan-inspired art.
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
