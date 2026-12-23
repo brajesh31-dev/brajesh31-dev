@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [peelward-ui](<https://github.com/brajesh31-dev/peelward-ui>) · Print-room Web Components for tactile proofing and deliberate handoffs.
-- [blue-box-fan-ui](<https://github.com/brajesh31-dev/blue-box-fan-ui>) · Unofficial Blue Box fan UI: 25 genuinely functional school sports, match records, court diagrams, club scheduling and design controls with original fan-inspired illustrations.
-- [apothecary-diaries-fan-ui](<https://github.com/brajesh31-dev/apothecary-diaries-fan-ui>) · Unofficial Apothecary Diaries fan UI: 25 independently working court-mystery, puzzle, design and palace-record components with original fan-inspired art.
+- [chitose-ramune-fan-ui](<https://github.com/brajesh31-dev/chitose-ramune-fan-ui>) · Unofficial Chitose Is in the Ramune Bottle-inspired UI collection: 25 illustrated school festival, friendship and photo collage controls, responsive gallery and tests.
+- [ascendance-of-a-bookworm-fan-ui](<https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui>) · Unofficial Ascendance of a Bookworm-inspired UI collection: 25 illustrated library, reading and bookbinding controls, responsive gallery and tests.
+- [Portfolio-Genesis](<https://github.com/brajesh31-dev/Portfolio-Genesis>) · BrajeshFolio developer portfolio and selected projects by Brajesh Kumar
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
