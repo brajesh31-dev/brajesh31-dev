@@ -2,7 +2,7 @@
 
 Brajesh Kumar · [brajesh31-dev](https://github.com/brajesh31-dev) · previous username brajesh31 · [Portfolio](https://brajesh31.com/)
 
-141 eligible public repositories; 16 detected classifications; 73,630,382 detected bytes. Snapshot: 2026-12-22T23:35:21+00:00. Cached: False.
+154 eligible public repositories; 16 detected classifications; 74,637,442 detected bytes. Snapshot: 2026-12-23T06:32:56+00:00. Cached: False.
 
 Source: shared E07 repository inventory. Archived, disabled and forked repositories excluded. GitHub language bytes are not coding duration or skill. Primary languages count each repository once (unclassified separately).
 
@@ -11,64 +11,77 @@ Source: shared E07 repository inventory. Archived, disabled and forked repositor
 <a id="language-spectrum"></a>
 ## Top Programming Languages
 
-JavaScript: 37,120,407 bytes, Jupyter Notebook: 12,759,595 bytes, TypeScript: 10,391,576 bytes, HTML: 6,365,478 bytes, Python: 5,959,991 bytes, CSS: 904,242 bytes, Shell: 48,330 bytes, PowerShell: 30,219 bytes, Dockerfile: 12,920 bytes, MATLAB: 12,312 bytes, HCL: 10,983 bytes, SCSS: 7,828 bytes, C++: 4,058 bytes, CMake: 1,388 bytes, Batchfile: 951 bytes, Just: 104 bytes
+JavaScript: 37,649,220 bytes, Jupyter Notebook: 12,759,595 bytes, TypeScript: 10,391,576 bytes, HTML: 6,759,770 bytes, Python: 5,959,991 bytes, CSS: 971,566 bytes, Shell: 64,961 bytes, PowerShell: 30,219 bytes, Dockerfile: 12,920 bytes, MATLAB: 12,312 bytes, HCL: 10,983 bytes, SCSS: 7,828 bytes, C++: 4,058 bytes, CMake: 1,388 bytes, Batchfile: 951 bytes, Just: 104 bytes
 
 <a id="repository-distribution"></a>
 ## Repository Language Distribution
 
-JavaScript: 101 repositories, Python: 17 repositories, TypeScript: 8 repositories, HTML: 7 repositories, Jupyter Notebook: 3 repositories, Unclassified: 3 repositories, CSS: 1 repositories, PowerShell: 1 repositories
+JavaScript: 107 repositories, Python: 17 repositories, HTML: 16 repositories, TypeScript: 8 repositories, Jupyter Notebook: 3 repositories, CSS: 1 repositories, PowerShell: 1 repositories, Unclassified: 1 repositories
 
 <a id="language-timeline"></a>
 ## Programming Language Timeline
 
-Current language presence by actual repository creation cohorts; not historical learning dates. [{"period": "2026-11", "repositories": 1, "languages": {"CSS": 1, "HTML": 1, "JavaScript": 1, "Python": 1, "Shell": 1, "TypeScript": 1}}, {"period": "2026-12", "repositories": 140, "languages": {"HTML": 131, "JavaScript": 129, "CSS": 57, "Python": 43, "Shell": 15, "TypeScript": 14, "Dockerfile": 6, "Jupyter Notebook": 6, "PowerShell": 4, "SCSS": 2, "Batchfile": 1, "C++": 1, "CMake": 1, "HCL": 1, "Just": 1, "MATLAB": 1}}]
+Current language presence by actual repository creation cohorts; not historical learning dates. [{"period": "2026-11", "repositories": 1, "languages": {"CSS": 1, "HTML": 1, "JavaScript": 1, "Python": 1, "Shell": 1, "TypeScript": 1}}, {"period": "2026-12", "repositories": 153, "languages": {"HTML": 146, "JavaScript": 142, "CSS": 58, "Python": 43, "Shell": 27, "TypeScript": 14, "Dockerfile": 6, "Jupyter Notebook": 6, "PowerShell": 4, "SCSS": 2, "Batchfile": 1, "C++": 1, "CMake": 1, "HCL": 1, "Just": 1, "MATLAB": 1}}]
 
 <a id="activity-radar"></a>
 ## Developer Activity Radar
 
-Web: 133/141, JS / TS: 131/141, Python: 44/141, Automation: 21/141, Systems: 1/141, Containers: 6/141, Other: 9/141; overlapping technology groups, not proficiency.
+Web: 148/154, JS / TS: 144/154, Python: 44/154, Automation: 33/154, Systems: 1/154, Containers: 6/154, Other: 9/154; overlapping technology groups, not proficiency.
 
 <a id="latest-projects-matrix"></a>
 ## Latest projects. Every language.
 
-Newest eligible repositories by UTC creation date, each cell a share of repository detected bytes. hushgrid-ui, rally-panel-ui, koma-press-ui, aquatank-ui, windowlight-ui, schemforge, masonkit-ui, sketchdeck-studio, baregrid-ui, keyaudit-web
+Newest eligible repositories by UTC creation date, each cell a share of repository detected bytes. frieren-fan-ui, ranma-half-fan-ui, blue-box-fan-ui, apothecary-diaries-fan-ui, yume-library-ui, mori-neko-cafe-ui, kintsugi-atelier-ui, sora-observatory-ui, yoru-lantern-ui, hibiki-studio-ui
 
 <a id="language-territory"></a>
 ## The shape of my codebase
 
-Proportional territory areas represent GitHub language bytes, with a complete legend. JavaScript: 37120407, Jupyter Notebook: 12759595, TypeScript: 10391576, HTML: 6365478, Python: 5959991, CSS: 904242, Shell: 48330, PowerShell: 30219, Dockerfile: 12920, MATLAB: 12312, HCL: 10983, SCSS: 7828, C++: 4058, CMake: 1388, Batchfile: 951, Just: 104
+Proportional territory areas represent GitHub language bytes, with a complete legend. JavaScript: 37649220, Jupyter Notebook: 12759595, TypeScript: 10391576, HTML: 6759770, Python: 5959991, CSS: 971566, Shell: 64961, PowerShell: 30219, Dockerfile: 12920, MATLAB: 12312, HCL: 10983, SCSS: 7828, C++: 4058, CMake: 1388, Batchfile: 951, Just: 104
 
 ## Latest projects
 
 Ordered by UTC creation timestamp descending, stable repository ID tie-break. Last push does not change selection. All selected language columns are retained; large inventories split into panels.
 
-- [hushgrid-ui](https://github.com/brajesh31-dev/hushgrid-ui) — created 2026-12-22T23:30:50+00:00, pushed 2026-12-22T23:31:22+00:00
-- [rally-panel-ui](https://github.com/brajesh31-dev/rally-panel-ui) — created 2026-12-22T16:47:23+00:00, pushed 2026-12-22T22:54:29+00:00
-- [koma-press-ui](https://github.com/brajesh31-dev/koma-press-ui) — created 2026-12-22T12:53:56+00:00, pushed 2026-12-22T22:15:40+00:00; JavaScript: 1,255,613 bytes, HTML: 477,659 bytes, CSS: 240,562 bytes, Shell: 2,265 bytes
-- [aquatank-ui](https://github.com/brajesh31-dev/aquatank-ui) — created 2026-12-22T07:47:33+00:00, pushed 2026-12-22T07:54:49+00:00; JavaScript: 6,921,713 bytes, HTML: 24,607 bytes, CSS: 9,132 bytes
-- [windowlight-ui](https://github.com/brajesh31-dev/windowlight-ui) — created 2026-12-21T21:04:08+00:00, pushed 2026-12-22T11:47:09+00:00; HTML: 69,888 bytes, JavaScript: 25,234 bytes, Shell: 1,266 bytes
-- [schemforge](https://github.com/brajesh31-dev/schemforge) — created 2026-12-21T20:32:48+00:00, pushed 2026-12-21T20:41:55+00:00; JavaScript: 746,907 bytes, TypeScript: 264,961 bytes, HTML: 281 bytes, CSS: 187 bytes
-- [masonkit-ui](https://github.com/brajesh31-dev/masonkit-ui) — created 2026-12-21T20:19:22+00:00, pushed 2026-12-21T21:16:56+00:00; TypeScript: 2,988,339 bytes, JavaScript: 823,791 bytes, CSS: 29,430 bytes, HTML: 389 bytes
-- [sketchdeck-studio](https://github.com/brajesh31-dev/sketchdeck-studio) — created 2026-12-21T20:17:34+00:00, pushed 2026-12-21T20:53:27+00:00; JavaScript: 770,800 bytes, TypeScript: 185,795 bytes, HTML: 270 bytes, CSS: 197 bytes
-- [baregrid-ui](https://github.com/brajesh31-dev/baregrid-ui) — created 2026-12-21T20:12:44+00:00, pushed 2026-12-22T08:58:39+00:00; TypeScript: 3,188,973 bytes, CSS: 28,669 bytes, HTML: 624 bytes, Just: 104 bytes
-- [keyaudit-web](https://github.com/brajesh31-dev/keyaudit-web) — created 2026-12-21T00:16:37+00:00, pushed 2026-12-21T00:17:38+00:00; CSS: 17,854 bytes, JavaScript: 16,246 bytes, HTML: 13,759 bytes
+- [frieren-fan-ui](https://github.com/brajesh31-dev/frieren-fan-ui) — created 2026-12-23T06:01:43+00:00, pushed 2026-12-23T06:22:00+00:00; HTML: 2,167 bytes
+- [ranma-half-fan-ui](https://github.com/brajesh31-dev/ranma-half-fan-ui) — created 2026-12-23T05:23:42+00:00, pushed 2026-12-23T05:47:46+00:00; HTML: 49,750 bytes, JavaScript: 15,549 bytes, Shell: 1,438 bytes
+- [blue-box-fan-ui](https://github.com/brajesh31-dev/blue-box-fan-ui) — created 2026-12-23T04:45:41+00:00, pushed 2026-12-23T05:09:52+00:00; HTML: 48,953 bytes, JavaScript: 14,573 bytes, Shell: 1,438 bytes
+- [apothecary-diaries-fan-ui](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui) — created 2026-12-23T04:13:12+00:00, pushed 2026-12-23T04:30:35+00:00; HTML: 53,855 bytes, JavaScript: 17,058 bytes, Shell: 1,438 bytes
+- [yume-library-ui](https://github.com/brajesh31-dev/yume-library-ui) — created 2026-12-23T03:19:25+00:00, pushed 2026-12-23T03:25:39+00:00; HTML: 18,082 bytes, JavaScript: 16,274 bytes, Shell: 1,438 bytes
+- [mori-neko-cafe-ui](https://github.com/brajesh31-dev/mori-neko-cafe-ui) — created 2026-12-23T03:05:37+00:00, pushed 2026-12-23T03:12:50+00:00; JavaScript: 16,217 bytes, HTML: 14,076 bytes, Shell: 1,438 bytes
+- [kintsugi-atelier-ui](https://github.com/brajesh31-dev/kintsugi-atelier-ui) — created 2026-12-23T02:53:10+00:00, pushed 2026-12-23T02:59:44+00:00; JavaScript: 15,751 bytes, HTML: 15,530 bytes, Shell: 1,438 bytes
+- [sora-observatory-ui](https://github.com/brajesh31-dev/sora-observatory-ui) — created 2026-12-23T02:40:23+00:00, pushed 2026-12-23T02:46:59+00:00; HTML: 18,461 bytes, JavaScript: 15,893 bytes, Shell: 1,438 bytes
+- [yoru-lantern-ui](https://github.com/brajesh31-dev/yoru-lantern-ui) — created 2026-12-23T02:27:35+00:00, pushed 2026-12-23T02:33:12+00:00; HTML: 17,585 bytes, JavaScript: 17,127 bytes, Shell: 1,438 bytes
+- [hibiki-studio-ui](https://github.com/brajesh31-dev/hibiki-studio-ui) — created 2026-12-23T01:59:50+00:00, pushed 2026-12-23T02:07:25+00:00; JavaScript: 24,704 bytes, HTML: 20,441 bytes, Shell: 1,438 bytes
 
 ## Technology coverage
 
 Groups overlap. Unmapped languages are shown in Other; no skill scores. Cohorts group current language presence by creation date, not historical adoption.
 
-- Web: 133 repositories; HTML, CSS, SCSS, Sass, Less, Vue, Svelte
-- JS / TS: 131 repositories; JavaScript, TypeScript
+- Web: 148 repositories; HTML, CSS, SCSS, Sass, Less, Vue, Svelte
+- JS / TS: 144 repositories; JavaScript, TypeScript
 - Python: 44 repositories; Python
-- Automation: 21 repositories; Shell, PowerShell, Batchfile, Makefile
+- Automation: 33 repositories; Shell, PowerShell, Batchfile, Makefile
 - Systems: 1 repositories; C++, C, CMake, Rust, Go, Assembly, Zig
 - Containers: 6 repositories; Dockerfile, Containerfile
 - Other: 9 repositories; HCL, Jupyter Notebook, Just, MATLAB
 
 ## Complete inventory
 
-- [hushgrid-ui](https://github.com/brajesh31-dev/hushgrid-ui) — Unclassified
-- [rally-panel-ui](https://github.com/brajesh31-dev/rally-panel-ui) — Unclassified
+- [frieren-fan-ui](https://github.com/brajesh31-dev/frieren-fan-ui) — HTML; HTML: 2,167 bytes
+- [ranma-half-fan-ui](https://github.com/brajesh31-dev/ranma-half-fan-ui) — HTML; HTML: 49,750 bytes, JavaScript: 15,549 bytes, Shell: 1,438 bytes
+- [blue-box-fan-ui](https://github.com/brajesh31-dev/blue-box-fan-ui) — HTML; HTML: 48,953 bytes, JavaScript: 14,573 bytes, Shell: 1,438 bytes
+- [apothecary-diaries-fan-ui](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui) — HTML; HTML: 53,855 bytes, JavaScript: 17,058 bytes, Shell: 1,438 bytes
+- [yume-library-ui](https://github.com/brajesh31-dev/yume-library-ui) — HTML; HTML: 18,082 bytes, JavaScript: 16,274 bytes, Shell: 1,438 bytes
+- [mori-neko-cafe-ui](https://github.com/brajesh31-dev/mori-neko-cafe-ui) — JavaScript; JavaScript: 16,217 bytes, HTML: 14,076 bytes, Shell: 1,438 bytes
+- [kintsugi-atelier-ui](https://github.com/brajesh31-dev/kintsugi-atelier-ui) — JavaScript; JavaScript: 15,751 bytes, HTML: 15,530 bytes, Shell: 1,438 bytes
+- [sora-observatory-ui](https://github.com/brajesh31-dev/sora-observatory-ui) — HTML; HTML: 18,461 bytes, JavaScript: 15,893 bytes, Shell: 1,438 bytes
+- [yoru-lantern-ui](https://github.com/brajesh31-dev/yoru-lantern-ui) — HTML; HTML: 17,585 bytes, JavaScript: 17,127 bytes, Shell: 1,438 bytes
+- [hibiki-studio-ui](https://github.com/brajesh31-dev/hibiki-studio-ui) — JavaScript; JavaScript: 24,704 bytes, HTML: 20,441 bytes, Shell: 1,438 bytes
+- [aozora-station-ui](https://github.com/brajesh31-dev/aozora-station-ui) — HTML; HTML: 2,261 bytes
+- [bento-chapter-ui](https://github.com/brajesh31-dev/bento-chapter-ui) — JavaScript; JavaScript: 24,743 bytes, HTML: 17,531 bytes
+- [komorebi-field-ui](https://github.com/brajesh31-dev/komorebi-field-ui) — HTML; HTML: 32,291 bytes, JavaScript: 30,870 bytes, Shell: 1,438 bytes
+- [hushgrid-ui](https://github.com/brajesh31-dev/hushgrid-ui) — JavaScript; JavaScript: 61,378 bytes, HTML: 20,796 bytes, Shell: 1,438 bytes
+- [rally-panel-ui](https://github.com/brajesh31-dev/rally-panel-ui) — JavaScript; JavaScript: 258,676 bytes, CSS: 67,324 bytes, HTML: 62,513 bytes, Shell: 813 bytes
 - [koma-press-ui](https://github.com/brajesh31-dev/koma-press-ui) — JavaScript; JavaScript: 1,255,613 bytes, HTML: 477,659 bytes, CSS: 240,562 bytes, Shell: 2,265 bytes
 - [aquatank-ui](https://github.com/brajesh31-dev/aquatank-ui) — JavaScript; JavaScript: 6,921,713 bytes, HTML: 24,607 bytes, CSS: 9,132 bytes
 - [windowlight-ui](https://github.com/brajesh31-dev/windowlight-ui) — HTML; HTML: 69,888 bytes, JavaScript: 25,234 bytes, Shell: 1,266 bytes
