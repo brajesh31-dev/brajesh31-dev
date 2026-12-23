@@ -2,25 +2,25 @@
 
 10 eligible repositories. Newest creation date first. Private, archived, disabled, forked and configured exclusions are omitted.
 
-Last successful GitHub refresh 2026-12-23T06:02:05+00:00.
+Last successful GitHub refresh 2026-12-23T22:57:52+00:00.
 
-1. [frieren-fan-ui](https://github.com/brajesh31-dev/frieren-fan-ui) · 2026-12-23 · Language unlisted · 0 stars
-   Unofficial Frieren fan UI: 25 genuinely functional journey, expedition, decorative magical geometry, puzzles and records components with original fan-inspired art.
-2. [ranma-half-fan-ui](https://github.com/brajesh31-dev/ranma-half-fan-ui) · 2026-12-23 · HTML · 0 stars
-   Unofficial Ranma ½ fan UI: 25 genuinely functional dojo, household, design, school-life and puzzle components with original fan-inspired illustrations.
-3. [blue-box-fan-ui](https://github.com/brajesh31-dev/blue-box-fan-ui) · 2026-12-23 · HTML · 0 stars
-   Unofficial Blue Box fan UI: 25 genuinely functional school sports, match records, court diagrams, club scheduling and design controls with original fan-inspired illustrations.
-4. [apothecary-diaries-fan-ui](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui) · 2026-12-23 · HTML · 1 stars
-   Unofficial Apothecary Diaries fan UI: 25 independently working court-mystery, puzzle, design and palace-record components with original fan-inspired art.
-5. [yume-library-ui](https://github.com/brajesh31-dev/yume-library-ui) · 2026-12-23 · HTML · 1 stars
-   Six original manga library UI components: functional fictional catalog, reading bookmark, loan dates, typography, bookplates and reflections.
-6. [mori-neko-cafe-ui](https://github.com/brajesh31-dev/mori-neko-cafe-ui) · 2026-12-23 · JavaScript · 0 stars
-   Six original manga fictional cafe UI components: functional receipt, liquid ratios, portion math, seating plan, inventory and elapsed timer.
-7. [kintsugi-atelier-ui](https://github.com/brajesh31-dev/kintsugi-atelier-ui) · 2026-12-23 · JavaScript · 0 stars
-   Six original manga digital craft controls with functional palette mixing, decorative seams, paper symmetry, weaving, block print and material lists.
-8. [sora-observatory-ui](https://github.com/brajesh31-dev/sora-observatory-ui) · 2026-12-23 · HTML · 0 stars
-   Six original anime observatory UI chapters with functional fictional star charts, geometry models, relative light and local notes.
-9. [yoru-lantern-ui](https://github.com/brajesh31-dev/yoru-lantern-ui) · 2026-12-23 · HTML · 0 stars
-   Six original midnight festival manga UI chapters: functional craft, local planning, editable notes and vector souvenirs.
-10. [hibiki-studio-ui](https://github.com/brajesh31-dev/hibiki-studio-ui) · 2026-12-23 · JavaScript · 0 stars
-   Eight original late-night music studio manga UI components with real local synthesis, MIDI export and standalone packages.
+1. [one-piece-fan-ui](https://github.com/brajesh31-dev/one-piece-fan-ui) · 2026-12-23 · HTML · 0 stars
+   Unofficial One Piece-inspired UI collection: 25 illustrated voyage scrapbook, galley, crew and craft controls, responsive gallery and tests.
+2. [aoashi-fan-ui](https://github.com/brajesh31-dev/aoashi-fan-ui) · 2026-12-23 · HTML · 0 stars
+   Unofficial Aoashi-inspired UI collection: 25 illustrated soccer, teamwork and club controls, responsive gallery and tests.
+3. [chitose-ramune-fan-ui](https://github.com/brajesh31-dev/chitose-ramune-fan-ui) · 2026-12-23 · HTML · 0 stars
+   Unofficial Chitose Is in the Ramune Bottle-inspired UI collection: 25 illustrated school festival, friendship and photo collage controls, responsive gallery and tests.
+4. [ascendance-of-a-bookworm-fan-ui](https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui) · 2026-12-23 · HTML · 0 stars
+   Unofficial Ascendance of a Bookworm-inspired UI collection: 25 illustrated library, reading and bookbinding controls, responsive gallery and tests.
+5. [akane-banashi-fan-ui](https://github.com/brajesh31-dev/akane-banashi-fan-ui) · 2026-12-23 · HTML · 0 stars
+   Unofficial Akane-banashi-inspired UI collection: 25 illustrated rakugo storytelling, performance and rehearsal controls, responsive gallery and tests.
+6. [jaadugar-fan-ui](https://github.com/brajesh31-dev/jaadugar-fan-ui) · 2026-12-23 · HTML · 0 stars
+   Unofficial Jaadugar: A Witch in Mongolia-inspired UI collection: 25 illustrated manuscript, textile and scholarship controls, responsive gallery and tests.
+7. [inept-villainess-fan-ui](https://github.com/brajesh31-dev/inept-villainess-fan-ui) · 2026-12-23 · HTML · 0 stars
+   Unofficial Though I Am an Inept Villainess-inspired UI collection: 25 illustrated palace stationery and craft controls, responsive gallery and tests.
+8. [polar-opposites-fan-ui](https://github.com/brajesh31-dev/polar-opposites-fan-ui) · 2026-12-23 · HTML · 0 stars
+   Unofficial You and I Are Polar Opposites-inspired UI collection: 25 illustrated friendship and everyday campus controls, responsive gallery and tests.
+9. [agents-of-four-seasons-fan-ui](https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui) · 2026-12-23 · HTML · 0 stars
+   Unofficial Agents of the Four Seasons-inspired UI collection: 25 illustrated seasonal almanac and garden controls, responsive gallery and tests.
+10. [classroom-of-the-elite-fan-ui](https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui) · 2026-12-23 · HTML · 0 stars
+   Unofficial Classroom of the Elite-inspired UI collection: 25 illustrated academic and campus controls, responsive gallery and tests.
