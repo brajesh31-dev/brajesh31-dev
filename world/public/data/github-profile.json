@@ -1,13 +1,220 @@
 {
-  "generatedAt": "2026-12-22T12:40:15.898Z",
+  "generatedAt": "2026-12-23T12:16:43.703Z",
   "source": "GitHub REST API public profile and repositories",
   "profile": {
     "login": "brajesh31-dev",
-    "publicRepos": 138,
-    "followers": 56,
-    "following": 118
+    "publicRepos": 161,
+    "followers": 61,
+    "following": 119
   },
   "repositories": [
+    {
+      "name": "rezero-fan-ui",
+      "url": "https://github.com/brajesh31-dev/rezero-fan-ui",
+      "description": "Unofficial Re:ZERO fan UI: 25 functional illustrated versioned journals, estate archive, garden, tea, travel and decorative puzzle controls with original fan-inspired art.",
+      "stars": 0,
+      "forks": 0,
+      "language": null,
+      "updatedAt": "2026-12-23T10:04:56Z"
+    },
+    {
+      "name": "student-council-fan-ui",
+      "url": "https://github.com/brajesh31-dev/student-council-fan-ui",
+      "description": "Unofficial Even the Student Council Has Its Holes! fan UI: 25 functional school bulletin, agenda, committee, festival and library controls with original fan-inspired art.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-23T09:33:50Z"
+    },
+    {
+      "name": "magical-girl-raising-project-restart-fan-ui",
+      "url": "https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui",
+      "description": "Unofficial Magical Girl Raising Project Restart fan UI: 25 functional illustrated character roster, craft, festival and decorative puzzle controls with original fan-inspired art.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-23T08:57:25Z"
+    },
+    {
+      "name": "ramparts-of-ice-fan-ui",
+      "url": "https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui",
+      "description": "Unofficial The Ramparts of Ice fan UI: 25 independent functional school diary, study, library and winter craft components with original fan-inspired illustrations.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-23T08:25:26Z"
+    },
+    {
+      "name": "firefly-wedding-fan-ui",
+      "url": "https://github.com/brajesh31-dev/firefly-wedding-fan-ui",
+      "description": "Unofficial Firefly Wedding fan UI: 25 independent functional correspondence, paper crafts, festival, garden and event-planning components with original fan-inspired illustrations.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-23T07:49:00Z"
+    },
+    {
+      "name": "dragon-ball-super-fan-ui",
+      "url": "https://github.com/brajesh31-dev/dragon-ball-super-fan-ui",
+      "description": "Unofficial Dragon Ball Super fan UI: 25 independent functional capsule travel, cosmic festival, household and puzzle components with original fan-inspired art.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-23T07:11:09Z"
+    },
+    {
+      "name": "black-clover-fan-ui",
+      "url": "https://github.com/brajesh31-dev/black-clover-fan-ui",
+      "description": "Unofficial Black Clover fan UI: 25 independent functional grimoire, guild records, decorative geometry and puzzle components with original fan-inspired art.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-23T06:37:37Z"
+    },
+    {
+      "name": "frieren-fan-ui",
+      "url": "https://github.com/brajesh31-dev/frieren-fan-ui",
+      "description": "Unofficial Frieren fan UI: 25 genuinely functional journey, expedition, decorative magical geometry, puzzles and records components with original fan-inspired art.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-23T06:02:38Z"
+    },
+    {
+      "name": "ranma-half-fan-ui",
+      "url": "https://github.com/brajesh31-dev/ranma-half-fan-ui",
+      "description": "Unofficial Ranma ½ fan UI: 25 genuinely functional dojo, household, design, school-life and puzzle components with original fan-inspired illustrations.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-23T05:25:04Z"
+    },
+    {
+      "name": "blue-box-fan-ui",
+      "url": "https://github.com/brajesh31-dev/blue-box-fan-ui",
+      "description": "Unofficial Blue Box fan UI: 25 genuinely functional school sports, match records, court diagrams, club scheduling and design controls with original fan-inspired illustrations.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-23T04:46:59Z"
+    },
+    {
+      "name": "yume-library-ui",
+      "url": "https://github.com/brajesh31-dev/yume-library-ui",
+      "description": "Six original manga library UI components: functional fictional catalog, reading bookmark, loan dates, typography, bookplates and reflections.",
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-23T04:42:16Z"
+    },
+    {
+      "name": "apothecary-diaries-fan-ui",
+      "url": "https://github.com/brajesh31-dev/apothecary-diaries-fan-ui",
+      "description": "Unofficial Apothecary Diaries fan UI: 25 independently working court-mystery, puzzle, design and palace-record components with original fan-inspired art.",
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-23T04:42:16Z"
+    },
+    {
+      "name": "mori-neko-cafe-ui",
+      "url": "https://github.com/brajesh31-dev/mori-neko-cafe-ui",
+      "description": "Six original manga fictional cafe UI components: functional receipt, liquid ratios, portion math, seating plan, inventory and elapsed timer.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-23T04:06:55Z"
+    },
+    {
+      "name": "kintsugi-atelier-ui",
+      "url": "https://github.com/brajesh31-dev/kintsugi-atelier-ui",
+      "description": "Six original manga digital craft controls with functional palette mixing, decorative seams, paper symmetry, weaving, block print and material lists.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-23T03:54:36Z"
+    },
+    {
+      "name": "hibiki-studio-ui",
+      "url": "https://github.com/brajesh31-dev/hibiki-studio-ui",
+      "description": "Eight original late-night music studio manga UI components with real local synthesis, MIDI export and standalone packages.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-23T03:01:29Z"
+    },
+    {
+      "name": "sora-observatory-ui",
+      "url": "https://github.com/brajesh31-dev/sora-observatory-ui",
+      "description": "Six original anime observatory UI chapters with functional fictional star charts, geometry models, relative light and local notes.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-23T02:41:32Z"
+    },
+    {
+      "name": "yoru-lantern-ui",
+      "url": "https://github.com/brajesh31-dev/yoru-lantern-ui",
+      "description": "Six original midnight festival manga UI chapters: functional craft, local planning, editable notes and vector souvenirs.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-23T02:28:57Z"
+    },
+    {
+      "name": "aozora-station-ui",
+      "url": "https://github.com/brajesh31-dev/aozora-station-ui",
+      "description": "Eight original nostalgic railway-travel manga UI components with meaningful local interactions and standalone packages.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-23T01:34:35Z"
+    },
+    {
+      "name": "bento-chapter-ui",
+      "url": "https://github.com/brajesh31-dev/bento-chapter-ui",
+      "description": "Original cooking-manga UI components: expressive, accessible controls with state-driven motion, artwork and standalone JavaScript.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-23T01:07:38Z"
+    },
+    {
+      "name": "komorebi-field-ui",
+      "url": "https://github.com/brajesh31-dev/komorebi-field-ui",
+      "description": "Twelve original woodland manga field-journal UI components with meaningful local interactions and standalone packages.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-23T01:00:58Z"
+    },
+    {
+      "name": "rally-panel-ui",
+      "url": "https://github.com/brajesh31-dev/rally-panel-ui",
+      "description": "Original sports-manga UI controls: responsive, kinetic, accessible web components with purpose-built artwork and real interaction.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-23T00:30:04Z"
+    },
+    {
+      "name": "hushgrid-ui",
+      "url": "https://github.com/brajesh31-dev/hushgrid-ui",
+      "description": "Original cyberpunk anime UI kit with eight interactive, accessible, independently packaged components.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-22T23:41:32Z"
+    },
+    {
+      "name": "koma-press-ui",
+      "url": "https://github.com/brajesh31-dev/koma-press-ui",
+      "description": "Original manga-inspired interactive web components with ink choreography and custom artwork",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-22T12:54:29Z"
+    },
     {
       "name": "aquatank-ui",
       "url": "https://github.com/brajesh31-dev/aquatank-ui",
@@ -1252,12 +1459,12 @@
     }
   ],
   "languages": {
-    "JavaScript": 35854822,
-    "HTML": 5847326,
-    "CSS": 664213,
+    "HTML": 7118682,
+    "JavaScript": 37757661,
+    "Shell": 75027,
+    "CSS": 972099,
     "TypeScript": 10391576,
     "Just": 104,
-    "Shell": 46211,
     "Python": 5959991,
     "PowerShell": 30219,
     "SCSS": 7828,
