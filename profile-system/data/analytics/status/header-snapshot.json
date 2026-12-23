@@ -4,129 +4,129 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-22T23:08:57+00:00",
-      "lastSuccessfulAt": "2026-12-22T23:08:57+00:00",
+      "lastAttemptedAt": "2026-12-23T06:02:05+00:00",
+      "lastSuccessfulAt": "2026-12-23T06:02:05+00:00",
       "errorCategory": null,
       "data": {
         "followers": 60,
-        "repositories": 140,
-        "stars": 1,
+        "repositories": 154,
+        "stars": 3,
         "createdAt": "2025-01-27",
         "recent": [
           {
-            "name": "rally-panel-ui",
-            "url": "https://github.com/brajesh31-dev/rally-panel-ui",
-            "description": "Original sports-manga UI controls: responsive, kinetic, accessible web components with purpose-built artwork and real interaction.",
-            "language": "",
-            "pushedAt": "2026-12-22T22:54:29+00:00",
-            "stars": 0
-          },
-          {
-            "name": "koma-press-ui",
-            "url": "https://github.com/brajesh31-dev/koma-press-ui",
-            "description": "Original manga-inspired interactive web components with ink choreography and custom artwork",
+            "name": "peelward-ui",
+            "url": "https://github.com/brajesh31-dev/peelward-ui",
+            "description": "Print-room Web Components for tactile proofing and deliberate handoffs.",
             "language": "JavaScript",
-            "pushedAt": "2026-12-22T22:15:40+00:00",
+            "pushedAt": "2026-12-23T05:35:18+00:00",
             "stars": 0
           },
           {
-            "name": "celadon-detent-ui",
-            "url": "https://github.com/brajesh31-dev/celadon-detent-ui",
-            "description": "Ten tactile Web Components for time and attention, with an original ceramic-and-brass interval dial.",
+            "name": "blue-box-fan-ui",
+            "url": "https://github.com/brajesh31-dev/blue-box-fan-ui",
+            "description": "Unofficial Blue Box fan UI: 25 genuinely functional school sports, match records, court diagrams, club scheduling and design controls with original fan-inspired illustrations.",
             "language": "HTML",
-            "pushedAt": "2026-12-22T21:24:42+00:00",
+            "pushedAt": "2026-12-23T05:09:52+00:00",
             "stars": 0
+          },
+          {
+            "name": "apothecary-diaries-fan-ui",
+            "url": "https://github.com/brajesh31-dev/apothecary-diaries-fan-ui",
+            "description": "Unofficial Apothecary Diaries fan UI: 25 independently working court-mystery, puzzle, design and palace-record components with original fan-inspired art.",
+            "language": "HTML",
+            "pushedAt": "2026-12-23T04:30:35+00:00",
+            "stars": 1
           }
         ],
         "latestCreated": [
           {
-            "id": 1507444682,
-            "name": "rally-panel-ui",
-            "url": "https://github.com/brajesh31-dev/rally-panel-ui",
-            "description": "Original sports-manga UI controls: responsive, kinetic, accessible web components with purpose-built artwork and real interaction.",
+            "id": 1508196759,
+            "name": "frieren-fan-ui",
+            "url": "https://github.com/brajesh31-dev/frieren-fan-ui",
+            "description": "Unofficial Frieren fan UI: 25 genuinely functional journey, expedition, decorative magical geometry, puzzles and records components with original fan-inspired art.",
             "language": "",
-            "createdAt": "2026-12-22T16:47:23+00:00",
+            "createdAt": "2026-12-23T06:01:43+00:00",
             "stars": 0
           },
           {
-            "id": 1507130447,
-            "name": "koma-press-ui",
-            "url": "https://github.com/brajesh31-dev/koma-press-ui",
-            "description": "Original manga-inspired interactive web components with ink choreography and custom artwork",
-            "language": "JavaScript",
-            "createdAt": "2026-12-22T12:53:56+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1506766920,
-            "name": "aquatank-ui",
-            "url": "https://github.com/brajesh31-dev/aquatank-ui",
-            "description": "",
-            "language": "JavaScript",
-            "createdAt": "2026-12-22T07:47:33+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1506198849,
-            "name": "windowlight-ui",
-            "url": "https://github.com/brajesh31-dev/windowlight-ui",
-            "description": "Windowlight UI: street-scene web components with registered artwork, reversible motion, and optional sound.",
+            "id": 1508160683,
+            "name": "ranma-half-fan-ui",
+            "url": "https://github.com/brajesh31-dev/ranma-half-fan-ui",
+            "description": "Unofficial Ranma ½ fan UI: 25 genuinely functional dojo, household, design, school-life and puzzle components with original fan-inspired illustrations.",
             "language": "HTML",
-            "createdAt": "2026-12-21T21:04:08+00:00",
+            "createdAt": "2026-12-23T05:23:42+00:00",
             "stars": 0
           },
           {
-            "id": 1506168488,
-            "name": "schemforge",
-            "url": "https://github.com/brajesh31-dev/schemforge",
-            "description": "SchemForge — versioned designs, parts lists, wiring and print profiles",
+            "id": 1508126346,
+            "name": "blue-box-fan-ui",
+            "url": "https://github.com/brajesh31-dev/blue-box-fan-ui",
+            "description": "Unofficial Blue Box fan UI: 25 genuinely functional school sports, match records, court diagrams, club scheduling and design controls with original fan-inspired illustrations.",
+            "language": "HTML",
+            "createdAt": "2026-12-23T04:45:41+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1508098287,
+            "name": "apothecary-diaries-fan-ui",
+            "url": "https://github.com/brajesh31-dev/apothecary-diaries-fan-ui",
+            "description": "Unofficial Apothecary Diaries fan UI: 25 independently working court-mystery, puzzle, design and palace-record components with original fan-inspired art.",
+            "language": "HTML",
+            "createdAt": "2026-12-23T04:13:12+00:00",
+            "stars": 1
+          },
+          {
+            "id": 1508052948,
+            "name": "yume-library-ui",
+            "url": "https://github.com/brajesh31-dev/yume-library-ui",
+            "description": "Six original manga library UI components: functional fictional catalog, reading bookmark, loan dates, typography, bookplates and reflections.",
+            "language": "HTML",
+            "createdAt": "2026-12-23T03:19:25+00:00",
+            "stars": 1
+          },
+          {
+            "id": 1508041191,
+            "name": "mori-neko-cafe-ui",
+            "url": "https://github.com/brajesh31-dev/mori-neko-cafe-ui",
+            "description": "Six original manga fictional cafe UI components: functional receipt, liquid ratios, portion math, seating plan, inventory and elapsed timer.",
             "language": "JavaScript",
-            "createdAt": "2026-12-21T20:32:48+00:00",
+            "createdAt": "2026-12-23T03:05:37+00:00",
             "stars": 0
           },
           {
-            "id": 1506155353,
-            "name": "masonkit-ui",
-            "url": "https://github.com/brajesh31-dev/masonkit-ui",
-            "description": "MasonKit UI by Brajesh Kumar — Angular components, themes and interactive catalogue",
-            "language": "TypeScript",
-            "createdAt": "2026-12-21T20:19:22+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1506153650,
-            "name": "sketchdeck-studio",
-            "url": "https://github.com/brajesh31-dev/sketchdeck-studio",
-            "description": "SketchDeck Studio by Brajesh Kumar — mock pages and boards with Angular and Bricks",
+            "id": 1508030564,
+            "name": "kintsugi-atelier-ui",
+            "url": "https://github.com/brajesh31-dev/kintsugi-atelier-ui",
+            "description": "Six original manga digital craft controls with functional palette mixing, decorative seams, paper symmetry, weaving, block print and material lists.",
             "language": "JavaScript",
-            "createdAt": "2026-12-21T20:17:34+00:00",
+            "createdAt": "2026-12-23T02:53:10+00:00",
             "stars": 0
           },
           {
-            "id": 1506149013,
-            "name": "baregrid-ui",
-            "url": "https://github.com/brajesh31-dev/baregrid-ui",
-            "description": "BareGrid UI — accessible React components styled with UnoCSS",
-            "language": "TypeScript",
-            "createdAt": "2026-12-21T20:12:44+00:00",
+            "id": 1508019358,
+            "name": "sora-observatory-ui",
+            "url": "https://github.com/brajesh31-dev/sora-observatory-ui",
+            "description": "Six original anime observatory UI chapters with functional fictional star charts, geometry models, relative light and local notes.",
+            "language": "HTML",
+            "createdAt": "2026-12-23T02:40:23+00:00",
             "stars": 0
           },
           {
-            "id": 1504958131,
-            "name": "keyaudit-web",
-            "url": "https://github.com/brajesh31-dev/keyaudit-web",
-            "description": "KeyAudit Web — Browser-based password strength checker, generator and breach scanner",
-            "language": "CSS",
-            "createdAt": "2026-12-21T00:16:37+00:00",
+            "id": 1508008860,
+            "name": "yoru-lantern-ui",
+            "url": "https://github.com/brajesh31-dev/yoru-lantern-ui",
+            "description": "Six original midnight festival manga UI chapters: functional craft, local planning, editable notes and vector souvenirs.",
+            "language": "HTML",
+            "createdAt": "2026-12-23T02:27:35+00:00",
             "stars": 0
           },
           {
-            "id": 1504957446,
-            "name": "recurledger",
-            "url": "https://github.com/brajesh31-dev/recurledger",
-            "description": "RecurLedger | Local-first USD subscription tracking in EGP",
+            "id": 1507985867,
+            "name": "hibiki-studio-ui",
+            "url": "https://github.com/brajesh31-dev/hibiki-studio-ui",
+            "description": "Eight original late-night music studio manga UI components with real local synthesis, MIDI export and standalone packages.",
             "language": "JavaScript",
-            "createdAt": "2026-12-21T00:15:38+00:00",
+            "createdAt": "2026-12-23T01:59:50+00:00",
             "stars": 0
           }
         ],
@@ -163,6 +163,8 @@
           "VerityCore",
           "afterlight-book-flip",
           "amber-causeway-ui",
+          "aozora-station-ui",
+          "apothecary-diaries-fan-ui",
           "aquatank-ui",
           "arcatlas",
           "arcflow-media-gallery",
@@ -170,6 +172,8 @@
           "bamboo-weave-ui",
           "baregrid-ui",
           "basalt-dispatch-ui",
+          "bento-chapter-ui",
+          "blue-box-fan-ui",
           "brajesh31-dev",
           "caliper-study-ui",
           "celadon-detent-ui",
@@ -190,12 +194,15 @@
           "foldwater-ui",
           "foliodepth-ui",
           "framepulse-3d",
+          "frieren-fan-ui",
           "frost-signal-ui",
           "garnet-console-ui",
           "glasshouse-index-ui",
           "halation-bench-ui",
           "halftone-relay-ui",
           "headland-cards",
+          "hibiki-studio-ui",
+          "hushgrid-ui",
           "indexwell-ui",
           "ink-meridian-ui",
           "ion-canticle-ui",
@@ -205,10 +212,12 @@
           "keyaudit-web",
           "kiln-atlas-ui",
           "kiln-ledger-ui",
+          "kintsugi-atelier-ui",
           "kite-atlas-ui",
           "kiteglass-ui",
           "kitewright-ui",
           "koma-press-ui",
+          "komorebi-field-ui",
           "lacquer-score-ui",
           "lantern-current-ui",
           "lantern-ledger-ui",
@@ -224,6 +233,7 @@
           "mineral-relay-ui",
           "monsoon-terminal-ui",
           "moonkiln-ui",
+          "mori-neko-cafe-ui",
           "moss-circuit-ui",
           "night-arc-carousel",
           "opal-archive-ui",
@@ -237,6 +247,7 @@
           "pulpkit-ui",
           "rainprint-press-ui",
           "rally-panel-ui",
+          "ranma-half-fan-ui",
           "recurledger",
           "relay-canopy-ui",
           "relickit-ui",
@@ -253,6 +264,7 @@
           "skillforge-ai",
           "slate-causeway-ui",
           "soot-binding-ui",
+          "sora-observatory-ui",
           "specimen-meridian-ui",
           "stencilkit-ui",
           "strata-roll",
@@ -270,24 +282,26 @@
           "vela-nav",
           "verdigris-index-ui",
           "vermilion-switchboard-ui",
-          "windowlight-ui"
+          "windowlight-ui",
+          "yoru-lantern-ui",
+          "yume-library-ui"
         ],
         "languages": [
           {
             "name": "JavaScript",
-            "repositories": 101
+            "repositories": 107
           },
           {
             "name": "Python",
             "repositories": 17
           },
           {
-            "name": "TypeScript",
-            "repositories": 8
+            "name": "HTML",
+            "repositories": 15
           },
           {
-            "name": "HTML",
-            "repositories": 7
+            "name": "TypeScript",
+            "repositories": 8
           },
           {
             "name": "Jupyter Notebook",
@@ -308,19 +322,19 @@
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-22T23:08:57+00:00",
-      "lastSuccessfulAt": "2026-12-22T23:08:57+00:00",
+      "lastAttemptedAt": "2026-12-23T06:02:05+00:00",
+      "lastSuccessfulAt": "2026-12-23T06:02:05+00:00",
       "errorCategory": null,
       "data": {
-        "total": 63,
-        "from": "2025-12-23",
-        "to": "2026-12-22"
+        "total": 68,
+        "from": "2025-12-24",
+        "to": "2026-12-23"
       }
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-22T23:08:57+00:00",
+      "lastAttemptedAt": "2026-12-23T06:02:05+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar",
       "data": {
@@ -670,8 +684,8 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-22T23:08:57+00:00",
-      "lastSuccessfulAt": "2026-12-22T23:08:57+00:00",
+      "lastAttemptedAt": "2026-12-23T06:02:05+00:00",
+      "lastSuccessfulAt": "2026-12-23T06:02:05+00:00",
       "errorCategory": null,
       "data": {
         "packages": [
@@ -4023,12 +4037,12 @@
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-22T23:08:57+00:00",
-      "lastSuccessfulAt": "2026-12-22T23:08:57+00:00",
+      "lastAttemptedAt": "2026-12-23T06:02:05+00:00",
+      "lastSuccessfulAt": "2026-12-23T06:02:05+00:00",
       "errorCategory": null,
       "data": {
-        "from": "2026-09-23",
-        "to": "2026-12-21",
+        "from": "2026-09-24",
+        "to": "2026-12-22",
         "packages": [
           "@brajesh31-dev/accession-label-composer",
           "@brajesh31-dev/accession-timeline",
@@ -4646,7 +4660,6 @@
           0,
           0,
           0,
-          0,
           315,
           19,
           11,
@@ -4678,11 +4691,12 @@
           5763,
           61592,
           18589,
-          4713
+          4713,
+          0
         ],
         "totals": {
-          "7": 145786,
-          "30": 145897,
+          "7": 145784,
+          "30": 145886,
           "90": 146231
         }
       }
