@@ -2,18 +2,18 @@
   "version": 1,
   "username": "brajesh31-dev",
   "source": "project-universe.json",
-  "generatedAt": "2026-12-23T06:32:56+00:00",
+  "generatedAt": "2026-12-23T23:28:50+00:00",
   "cached": false,
-  "repositoryCount": 154,
-  "totalBytes": 74637442,
+  "repositoryCount": 177,
+  "totalBytes": 75958016,
   "languages": {
-    "JavaScript": 37649220,
+    "JavaScript": 37942070,
     "Jupyter Notebook": 12759595,
     "TypeScript": 10391576,
-    "HTML": 6759770,
+    "HTML": 7755911,
     "Python": 5959991,
-    "CSS": 971566,
-    "Shell": 64961,
+    "CSS": 972099,
+    "Shell": 96011,
     "PowerShell": 30219,
     "Dockerfile": 12920,
     "MATLAB": 12312,
@@ -26,8 +26,8 @@
   },
   "primaryLanguages": {
     "JavaScript": 107,
+    "HTML": 39,
     "Python": 17,
-    "HTML": 16,
     "TypeScript": 8,
     "Jupyter Notebook": 3,
     "CSS": 1,
@@ -50,13 +50,13 @@
     },
     {
       "period": "2026-12",
-      "repositories": 153,
+      "repositories": 176,
       "languages": {
-        "HTML": 146,
-        "JavaScript": 142,
+        "HTML": 169,
+        "JavaScript": 162,
         "CSS": 58,
+        "Shell": 47,
         "Python": 43,
-        "Shell": 27,
         "TypeScript": 14,
         "Dockerfile": 6,
         "Jupyter Notebook": 6,
@@ -83,7 +83,7 @@
         "Vue",
         "Svelte"
       ],
-      "repositories": 148
+      "repositories": 171
     },
     {
       "group": "JS / TS",
@@ -91,7 +91,7 @@
         "JavaScript",
         "TypeScript"
       ],
-      "repositories": 144
+      "repositories": 164
     },
     {
       "group": "Python",
@@ -108,7 +108,7 @@
         "Batchfile",
         "Makefile"
       ],
-      "repositories": 33
+      "repositories": 53
     },
     {
       "group": "Systems",
@@ -144,18 +144,311 @@
   ],
   "matrixLimit": 10,
   "latestRepositoryIds": [
-    1508196759,
-    1508160683,
-    1508126346,
-    1508098287,
-    1508052948,
-    1508041191,
-    1508030564,
-    1508019358,
-    1508008860,
-    1507985867
+    1509350763,
+    1509320100,
+    1509290672,
+    1509261364,
+    1509229369,
+    1509193137,
+    1509151442,
+    1509094492,
+    1509047294,
+    1509001712
   ],
   "repositories": [
+    {
+      "id": 1509350763,
+      "name": "bleach-fan-ui",
+      "url": "https://github.com/brajesh31-dev/bleach-fan-ui",
+      "lang": "HTML",
+      "created": "2026-12-23T23:10:31+00:00",
+      "pushed": "2026-12-23T23:28:47+00:00",
+      "bytes": {
+        "HTML": 2397
+      }
+    },
+    {
+      "id": 1509320100,
+      "name": "one-piece-fan-ui",
+      "url": "https://github.com/brajesh31-dev/one-piece-fan-ui",
+      "lang": "HTML",
+      "created": "2026-12-23T22:34:35+00:00",
+      "pushed": "2026-12-23T23:07:48+00:00",
+      "bytes": {
+        "HTML": 2441
+      }
+    },
+    {
+      "id": 1509290672,
+      "name": "aoashi-fan-ui",
+      "url": "https://github.com/brajesh31-dev/aoashi-fan-ui",
+      "lang": "HTML",
+      "created": "2026-12-23T22:00:59+00:00",
+      "pushed": "2026-12-23T22:31:37+00:00",
+      "bytes": {
+        "HTML": 45852,
+        "JavaScript": 14545,
+        "Shell": 1667
+      }
+    },
+    {
+      "id": 1509261364,
+      "name": "chitose-ramune-fan-ui",
+      "url": "https://github.com/brajesh31-dev/chitose-ramune-fan-ui",
+      "lang": "HTML",
+      "created": "2026-12-23T21:29:03+00:00",
+      "pushed": "2026-12-23T21:54:06+00:00",
+      "bytes": {
+        "HTML": 47237,
+        "JavaScript": 13315,
+        "Shell": 1667
+      }
+    },
+    {
+      "id": 1509229369,
+      "name": "ascendance-of-a-bookworm-fan-ui",
+      "url": "https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui",
+      "lang": "HTML",
+      "created": "2026-12-23T20:55:46+00:00",
+      "pushed": "2026-12-23T21:17:49+00:00",
+      "bytes": {
+        "HTML": 48221,
+        "JavaScript": 13769,
+        "Shell": 1667
+      }
+    },
+    {
+      "id": 1509193137,
+      "name": "akane-banashi-fan-ui",
+      "url": "https://github.com/brajesh31-dev/akane-banashi-fan-ui",
+      "lang": "HTML",
+      "created": "2026-12-23T20:18:38+00:00",
+      "pushed": "2026-12-23T20:45:37+00:00",
+      "bytes": {
+        "HTML": 47266,
+        "JavaScript": 13426,
+        "Shell": 1667
+      }
+    },
+    {
+      "id": 1509151442,
+      "name": "jaadugar-fan-ui",
+      "url": "https://github.com/brajesh31-dev/jaadugar-fan-ui",
+      "lang": "HTML",
+      "created": "2026-12-23T19:38:02+00:00",
+      "pushed": "2026-12-23T20:03:28+00:00",
+      "bytes": {
+        "HTML": 50403,
+        "JavaScript": 14236,
+        "Shell": 1667
+      }
+    },
+    {
+      "id": 1509094492,
+      "name": "inept-villainess-fan-ui",
+      "url": "https://github.com/brajesh31-dev/inept-villainess-fan-ui",
+      "lang": "HTML",
+      "created": "2026-12-23T18:45:47+00:00",
+      "pushed": "2026-12-23T19:12:01+00:00",
+      "bytes": {
+        "HTML": 48934,
+        "JavaScript": 14175,
+        "Shell": 1667
+      }
+    },
+    {
+      "id": 1509047294,
+      "name": "polar-opposites-fan-ui",
+      "url": "https://github.com/brajesh31-dev/polar-opposites-fan-ui",
+      "lang": "HTML",
+      "created": "2026-12-23T18:04:10+00:00",
+      "pushed": "2026-12-23T18:30:29+00:00",
+      "bytes": {
+        "HTML": 2309
+      }
+    },
+    {
+      "id": 1509001712,
+      "name": "agents-of-four-seasons-fan-ui",
+      "url": "https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui",
+      "lang": "HTML",
+      "created": "2026-12-23T17:25:54+00:00",
+      "pushed": "2026-12-23T17:51:44+00:00",
+      "bytes": {
+        "HTML": 50389,
+        "JavaScript": 14142,
+        "Shell": 1667
+      }
+    },
+    {
+      "id": 1508948994,
+      "name": "classroom-of-the-elite-fan-ui",
+      "url": "https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui",
+      "lang": "HTML",
+      "created": "2026-12-23T16:43:04+00:00",
+      "pushed": "2026-12-23T17:09:21+00:00",
+      "bytes": {
+        "HTML": 48623,
+        "JavaScript": 13795,
+        "Shell": 1667
+      }
+    },
+    {
+      "id": 1508898697,
+      "name": "love-unseen-fan-ui",
+      "url": "https://github.com/brajesh31-dev/love-unseen-fan-ui",
+      "lang": "HTML",
+      "created": "2026-12-23T16:03:26+00:00",
+      "pushed": "2026-12-23T16:29:26+00:00",
+      "bytes": {
+        "HTML": 49128,
+        "JavaScript": 14132,
+        "Shell": 1667
+      }
+    },
+    {
+      "id": 1508850223,
+      "name": "dr-stone-fan-ui",
+      "url": "https://github.com/brajesh31-dev/dr-stone-fan-ui",
+      "lang": "HTML",
+      "created": "2026-12-23T15:25:26+00:00",
+      "pushed": "2026-12-23T15:52:00+00:00",
+      "bytes": {
+        "HTML": 50548,
+        "JavaScript": 14582,
+        "Shell": 1667
+      }
+    },
+    {
+      "id": 1508799121,
+      "name": "slime-fan-ui",
+      "url": "https://github.com/brajesh31-dev/slime-fan-ui",
+      "lang": "HTML",
+      "created": "2026-12-23T14:45:45+00:00",
+      "pushed": "2026-12-23T15:11:57+00:00",
+      "bytes": {
+        "HTML": 47941,
+        "JavaScript": 15282,
+        "Shell": 1438
+      }
+    },
+    {
+      "id": 1508748171,
+      "name": "wistoria-fan-ui",
+      "url": "https://github.com/brajesh31-dev/wistoria-fan-ui",
+      "lang": "HTML",
+      "created": "2026-12-23T14:06:28+00:00",
+      "pushed": "2026-12-23T14:32:34+00:00",
+      "bytes": {
+        "HTML": 48149,
+        "JavaScript": 14793,
+        "Shell": 1438
+      }
+    },
+    {
+      "id": 1508688006,
+      "name": "witch-hat-atelier-fan-ui",
+      "url": "https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui",
+      "lang": "HTML",
+      "created": "2026-12-23T13:18:55+00:00",
+      "pushed": "2026-12-23T13:54:50+00:00",
+      "bytes": {
+        "HTML": 48274,
+        "JavaScript": 14418,
+        "Shell": 1438
+      }
+    },
+    {
+      "id": 1508465015,
+      "name": "rezero-fan-ui",
+      "url": "https://github.com/brajesh31-dev/rezero-fan-ui",
+      "lang": "HTML",
+      "created": "2026-12-23T10:04:54+00:00",
+      "pushed": "2026-12-23T13:15:39+00:00",
+      "bytes": {
+        "HTML": 48828,
+        "JavaScript": 14662,
+        "Shell": 1438
+      }
+    },
+    {
+      "id": 1508426826,
+      "name": "student-council-fan-ui",
+      "url": "https://github.com/brajesh31-dev/student-council-fan-ui",
+      "lang": "HTML",
+      "created": "2026-12-23T09:32:54+00:00",
+      "pushed": "2026-12-23T09:51:46+00:00",
+      "bytes": {
+        "HTML": 48924,
+        "JavaScript": 14396,
+        "Shell": 1438
+      }
+    },
+    {
+      "id": 1508384307,
+      "name": "magical-girl-raising-project-restart-fan-ui",
+      "url": "https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui",
+      "lang": "HTML",
+      "created": "2026-12-23T08:56:39+00:00",
+      "pushed": "2026-12-23T09:19:19+00:00",
+      "bytes": {
+        "HTML": 47310,
+        "JavaScript": 13490,
+        "Shell": 1438
+      }
+    },
+    {
+      "id": 1508347428,
+      "name": "ramparts-of-ice-fan-ui",
+      "url": "https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui",
+      "lang": "HTML",
+      "created": "2026-12-23T08:24:35+00:00",
+      "pushed": "2026-12-23T08:44:56+00:00",
+      "bytes": {
+        "HTML": 52978,
+        "JavaScript": 16169,
+        "Shell": 1438
+      }
+    },
+    {
+      "id": 1508306192,
+      "name": "firefly-wedding-fan-ui",
+      "url": "https://github.com/brajesh31-dev/firefly-wedding-fan-ui",
+      "lang": "HTML",
+      "created": "2026-12-23T07:48:08+00:00",
+      "pushed": "2026-12-23T08:08:06+00:00",
+      "bytes": {
+        "HTML": 54267,
+        "JavaScript": 15348,
+        "Shell": 1438
+      }
+    },
+    {
+      "id": 1508265628,
+      "name": "dragon-ball-super-fan-ui",
+      "url": "https://github.com/brajesh31-dev/dragon-ball-super-fan-ui",
+      "lang": "HTML",
+      "created": "2026-12-23T07:10:16+00:00",
+      "pushed": "2026-12-23T07:31:04+00:00",
+      "bytes": {
+        "HTML": 52496,
+        "JavaScript": 15915,
+        "Shell": 1438
+      }
+    },
+    {
+      "id": 1508230709,
+      "name": "black-clover-fan-ui",
+      "url": "https://github.com/brajesh31-dev/black-clover-fan-ui",
+      "lang": "HTML",
+      "created": "2026-12-23T06:36:52+00:00",
+      "pushed": "2026-12-23T06:55:59+00:00",
+      "bytes": {
+        "HTML": 51414,
+        "JavaScript": 15744,
+        "Shell": 1438
+      }
+    },
     {
       "id": 1508196759,
       "name": "frieren-fan-ui",
@@ -682,7 +975,7 @@
       "url": "https://github.com/brajesh31-dev/pocketfold-ui",
       "lang": "JavaScript",
       "created": "2026-12-16T12:26:37+00:00",
-      "pushed": "2026-12-16T16:52:16+00:00",
+      "pushed": "2026-12-23T11:09:32+00:00",
       "bytes": {
         "HTML": 16000,
         "JavaScript": 97053,
@@ -695,7 +988,7 @@
       "url": "https://github.com/brajesh31-dev/lantern-ledger-ui",
       "lang": "JavaScript",
       "created": "2026-12-16T08:00:32+00:00",
-      "pushed": "2026-12-16T12:07:12+00:00",
+      "pushed": "2026-12-23T12:44:37+00:00",
       "bytes": {
         "CSS": 8575,
         "HTML": 47519,
@@ -708,11 +1001,11 @@
       "url": "https://github.com/brajesh31-dev/specimen-meridian-ui",
       "lang": "JavaScript",
       "created": "2026-12-16T06:30:09+00:00",
-      "pushed": "2026-12-16T07:48:59+00:00",
+      "pushed": "2026-12-23T17:14:52+00:00",
       "bytes": {
-        "CSS": 9617,
-        "HTML": 48842,
-        "JavaScript": 164828
+        "CSS": 10150,
+        "HTML": 50654,
+        "JavaScript": 167344
       }
     },
     {
@@ -734,7 +1027,7 @@
       "url": "https://github.com/brajesh31-dev/indexwell-ui",
       "lang": "JavaScript",
       "created": "2026-12-16T03:00:23+00:00",
-      "pushed": "2026-12-16T04:29:15+00:00",
+      "pushed": "2026-12-23T15:44:32+00:00",
       "bytes": {
         "HTML": 48684,
         "JavaScript": 218839
@@ -2088,7 +2381,7 @@
       "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
       "lang": "HTML",
       "created": "2026-12-04T19:06:59+00:00",
-      "pushed": "2026-12-22T20:58:06+00:00",
+      "pushed": "2026-12-23T20:51:05+00:00",
       "bytes": {
         "CSS": 2751,
         "HTML": 21269,
@@ -2145,7 +2438,7 @@
       "url": "https://github.com/brajesh31-dev/brajesh31-dev",
       "lang": "TypeScript",
       "created": "2026-11-25T02:17:28+00:00",
-      "pushed": "2026-12-23T04:55:25+00:00",
+      "pushed": "2026-12-23T22:36:58+00:00",
       "bytes": {
         "CSS": 78715,
         "HTML": 3449,
