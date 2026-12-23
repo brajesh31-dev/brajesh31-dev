@@ -2,7 +2,7 @@
 
 Brajesh Kumar · [brajesh31-dev](https://github.com/brajesh31-dev) · previous username brajesh31 · [Portfolio](https://brajesh31.com/)
 
-154 eligible public repositories; 16 detected classifications; 74,637,442 detected bytes. Snapshot: 2026-12-23T06:32:56+00:00. Cached: False.
+177 eligible public repositories; 16 detected classifications; 75,958,016 detected bytes. Snapshot: 2026-12-23T23:28:50+00:00. Cached: False.
 
 Source: shared E07 repository inventory. Archived, disabled and forked repositories excluded. GitHub language bytes are not coding duration or skill. Primary languages count each repository once (unclassified separately).
 
@@ -11,62 +11,85 @@ Source: shared E07 repository inventory. Archived, disabled and forked repositor
 <a id="language-spectrum"></a>
 ## Top Programming Languages
 
-JavaScript: 37,649,220 bytes, Jupyter Notebook: 12,759,595 bytes, TypeScript: 10,391,576 bytes, HTML: 6,759,770 bytes, Python: 5,959,991 bytes, CSS: 971,566 bytes, Shell: 64,961 bytes, PowerShell: 30,219 bytes, Dockerfile: 12,920 bytes, MATLAB: 12,312 bytes, HCL: 10,983 bytes, SCSS: 7,828 bytes, C++: 4,058 bytes, CMake: 1,388 bytes, Batchfile: 951 bytes, Just: 104 bytes
+JavaScript: 37,942,070 bytes, Jupyter Notebook: 12,759,595 bytes, TypeScript: 10,391,576 bytes, HTML: 7,755,911 bytes, Python: 5,959,991 bytes, CSS: 972,099 bytes, Shell: 96,011 bytes, PowerShell: 30,219 bytes, Dockerfile: 12,920 bytes, MATLAB: 12,312 bytes, HCL: 10,983 bytes, SCSS: 7,828 bytes, C++: 4,058 bytes, CMake: 1,388 bytes, Batchfile: 951 bytes, Just: 104 bytes
 
 <a id="repository-distribution"></a>
 ## Repository Language Distribution
 
-JavaScript: 107 repositories, Python: 17 repositories, HTML: 16 repositories, TypeScript: 8 repositories, Jupyter Notebook: 3 repositories, CSS: 1 repositories, PowerShell: 1 repositories, Unclassified: 1 repositories
+JavaScript: 107 repositories, HTML: 39 repositories, Python: 17 repositories, TypeScript: 8 repositories, Jupyter Notebook: 3 repositories, CSS: 1 repositories, PowerShell: 1 repositories, Unclassified: 1 repositories
 
 <a id="language-timeline"></a>
 ## Programming Language Timeline
 
-Current language presence by actual repository creation cohorts; not historical learning dates. [{"period": "2026-11", "repositories": 1, "languages": {"CSS": 1, "HTML": 1, "JavaScript": 1, "Python": 1, "Shell": 1, "TypeScript": 1}}, {"period": "2026-12", "repositories": 153, "languages": {"HTML": 146, "JavaScript": 142, "CSS": 58, "Python": 43, "Shell": 27, "TypeScript": 14, "Dockerfile": 6, "Jupyter Notebook": 6, "PowerShell": 4, "SCSS": 2, "Batchfile": 1, "C++": 1, "CMake": 1, "HCL": 1, "Just": 1, "MATLAB": 1}}]
+Current language presence by actual repository creation cohorts; not historical learning dates. [{"period": "2026-11", "repositories": 1, "languages": {"CSS": 1, "HTML": 1, "JavaScript": 1, "Python": 1, "Shell": 1, "TypeScript": 1}}, {"period": "2026-12", "repositories": 176, "languages": {"HTML": 169, "JavaScript": 162, "CSS": 58, "Shell": 47, "Python": 43, "TypeScript": 14, "Dockerfile": 6, "Jupyter Notebook": 6, "PowerShell": 4, "SCSS": 2, "Batchfile": 1, "C++": 1, "CMake": 1, "HCL": 1, "Just": 1, "MATLAB": 1}}]
 
 <a id="activity-radar"></a>
 ## Developer Activity Radar
 
-Web: 148/154, JS / TS: 144/154, Python: 44/154, Automation: 33/154, Systems: 1/154, Containers: 6/154, Other: 9/154; overlapping technology groups, not proficiency.
+Web: 171/177, JS / TS: 164/177, Python: 44/177, Automation: 53/177, Systems: 1/177, Containers: 6/177, Other: 9/177; overlapping technology groups, not proficiency.
 
 <a id="latest-projects-matrix"></a>
 ## Latest projects. Every language.
 
-Newest eligible repositories by UTC creation date, each cell a share of repository detected bytes. frieren-fan-ui, ranma-half-fan-ui, blue-box-fan-ui, apothecary-diaries-fan-ui, yume-library-ui, mori-neko-cafe-ui, kintsugi-atelier-ui, sora-observatory-ui, yoru-lantern-ui, hibiki-studio-ui
+Newest eligible repositories by UTC creation date, each cell a share of repository detected bytes. bleach-fan-ui, one-piece-fan-ui, aoashi-fan-ui, chitose-ramune-fan-ui, ascendance-of-a-bookworm-fan-ui, akane-banashi-fan-ui, jaadugar-fan-ui, inept-villainess-fan-ui, polar-opposites-fan-ui, agents-of-four-seasons-fan-ui
 
 <a id="language-territory"></a>
 ## The shape of my codebase
 
-Proportional territory areas represent GitHub language bytes, with a complete legend. JavaScript: 37649220, Jupyter Notebook: 12759595, TypeScript: 10391576, HTML: 6759770, Python: 5959991, CSS: 971566, Shell: 64961, PowerShell: 30219, Dockerfile: 12920, MATLAB: 12312, HCL: 10983, SCSS: 7828, C++: 4058, CMake: 1388, Batchfile: 951, Just: 104
+Proportional territory areas represent GitHub language bytes, with a complete legend. JavaScript: 37942070, Jupyter Notebook: 12759595, TypeScript: 10391576, HTML: 7755911, Python: 5959991, CSS: 972099, Shell: 96011, PowerShell: 30219, Dockerfile: 12920, MATLAB: 12312, HCL: 10983, SCSS: 7828, C++: 4058, CMake: 1388, Batchfile: 951, Just: 104
 
 ## Latest projects
 
 Ordered by UTC creation timestamp descending, stable repository ID tie-break. Last push does not change selection. All selected language columns are retained; large inventories split into panels.
 
-- [frieren-fan-ui](https://github.com/brajesh31-dev/frieren-fan-ui) — created 2026-12-23T06:01:43+00:00, pushed 2026-12-23T06:22:00+00:00; HTML: 2,167 bytes
-- [ranma-half-fan-ui](https://github.com/brajesh31-dev/ranma-half-fan-ui) — created 2026-12-23T05:23:42+00:00, pushed 2026-12-23T05:47:46+00:00; HTML: 49,750 bytes, JavaScript: 15,549 bytes, Shell: 1,438 bytes
-- [blue-box-fan-ui](https://github.com/brajesh31-dev/blue-box-fan-ui) — created 2026-12-23T04:45:41+00:00, pushed 2026-12-23T05:09:52+00:00; HTML: 48,953 bytes, JavaScript: 14,573 bytes, Shell: 1,438 bytes
-- [apothecary-diaries-fan-ui](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui) — created 2026-12-23T04:13:12+00:00, pushed 2026-12-23T04:30:35+00:00; HTML: 53,855 bytes, JavaScript: 17,058 bytes, Shell: 1,438 bytes
-- [yume-library-ui](https://github.com/brajesh31-dev/yume-library-ui) — created 2026-12-23T03:19:25+00:00, pushed 2026-12-23T03:25:39+00:00; HTML: 18,082 bytes, JavaScript: 16,274 bytes, Shell: 1,438 bytes
-- [mori-neko-cafe-ui](https://github.com/brajesh31-dev/mori-neko-cafe-ui) — created 2026-12-23T03:05:37+00:00, pushed 2026-12-23T03:12:50+00:00; JavaScript: 16,217 bytes, HTML: 14,076 bytes, Shell: 1,438 bytes
-- [kintsugi-atelier-ui](https://github.com/brajesh31-dev/kintsugi-atelier-ui) — created 2026-12-23T02:53:10+00:00, pushed 2026-12-23T02:59:44+00:00; JavaScript: 15,751 bytes, HTML: 15,530 bytes, Shell: 1,438 bytes
-- [sora-observatory-ui](https://github.com/brajesh31-dev/sora-observatory-ui) — created 2026-12-23T02:40:23+00:00, pushed 2026-12-23T02:46:59+00:00; HTML: 18,461 bytes, JavaScript: 15,893 bytes, Shell: 1,438 bytes
-- [yoru-lantern-ui](https://github.com/brajesh31-dev/yoru-lantern-ui) — created 2026-12-23T02:27:35+00:00, pushed 2026-12-23T02:33:12+00:00; HTML: 17,585 bytes, JavaScript: 17,127 bytes, Shell: 1,438 bytes
-- [hibiki-studio-ui](https://github.com/brajesh31-dev/hibiki-studio-ui) — created 2026-12-23T01:59:50+00:00, pushed 2026-12-23T02:07:25+00:00; JavaScript: 24,704 bytes, HTML: 20,441 bytes, Shell: 1,438 bytes
+- [bleach-fan-ui](https://github.com/brajesh31-dev/bleach-fan-ui) — created 2026-12-23T23:10:31+00:00, pushed 2026-12-23T23:28:47+00:00; HTML: 2,397 bytes
+- [one-piece-fan-ui](https://github.com/brajesh31-dev/one-piece-fan-ui) — created 2026-12-23T22:34:35+00:00, pushed 2026-12-23T23:07:48+00:00; HTML: 2,441 bytes
+- [aoashi-fan-ui](https://github.com/brajesh31-dev/aoashi-fan-ui) — created 2026-12-23T22:00:59+00:00, pushed 2026-12-23T22:31:37+00:00; HTML: 45,852 bytes, JavaScript: 14,545 bytes, Shell: 1,667 bytes
+- [chitose-ramune-fan-ui](https://github.com/brajesh31-dev/chitose-ramune-fan-ui) — created 2026-12-23T21:29:03+00:00, pushed 2026-12-23T21:54:06+00:00; HTML: 47,237 bytes, JavaScript: 13,315 bytes, Shell: 1,667 bytes
+- [ascendance-of-a-bookworm-fan-ui](https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui) — created 2026-12-23T20:55:46+00:00, pushed 2026-12-23T21:17:49+00:00; HTML: 48,221 bytes, JavaScript: 13,769 bytes, Shell: 1,667 bytes
+- [akane-banashi-fan-ui](https://github.com/brajesh31-dev/akane-banashi-fan-ui) — created 2026-12-23T20:18:38+00:00, pushed 2026-12-23T20:45:37+00:00; HTML: 47,266 bytes, JavaScript: 13,426 bytes, Shell: 1,667 bytes
+- [jaadugar-fan-ui](https://github.com/brajesh31-dev/jaadugar-fan-ui) — created 2026-12-23T19:38:02+00:00, pushed 2026-12-23T20:03:28+00:00; HTML: 50,403 bytes, JavaScript: 14,236 bytes, Shell: 1,667 bytes
+- [inept-villainess-fan-ui](https://github.com/brajesh31-dev/inept-villainess-fan-ui) — created 2026-12-23T18:45:47+00:00, pushed 2026-12-23T19:12:01+00:00; HTML: 48,934 bytes, JavaScript: 14,175 bytes, Shell: 1,667 bytes
+- [polar-opposites-fan-ui](https://github.com/brajesh31-dev/polar-opposites-fan-ui) — created 2026-12-23T18:04:10+00:00, pushed 2026-12-23T18:30:29+00:00; HTML: 2,309 bytes
+- [agents-of-four-seasons-fan-ui](https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui) — created 2026-12-23T17:25:54+00:00, pushed 2026-12-23T17:51:44+00:00; HTML: 50,389 bytes, JavaScript: 14,142 bytes, Shell: 1,667 bytes
 
 ## Technology coverage
 
 Groups overlap. Unmapped languages are shown in Other; no skill scores. Cohorts group current language presence by creation date, not historical adoption.
 
-- Web: 148 repositories; HTML, CSS, SCSS, Sass, Less, Vue, Svelte
-- JS / TS: 144 repositories; JavaScript, TypeScript
+- Web: 171 repositories; HTML, CSS, SCSS, Sass, Less, Vue, Svelte
+- JS / TS: 164 repositories; JavaScript, TypeScript
 - Python: 44 repositories; Python
-- Automation: 33 repositories; Shell, PowerShell, Batchfile, Makefile
+- Automation: 53 repositories; Shell, PowerShell, Batchfile, Makefile
 - Systems: 1 repositories; C++, C, CMake, Rust, Go, Assembly, Zig
 - Containers: 6 repositories; Dockerfile, Containerfile
 - Other: 9 repositories; HCL, Jupyter Notebook, Just, MATLAB
 
 ## Complete inventory
 
+- [bleach-fan-ui](https://github.com/brajesh31-dev/bleach-fan-ui) — HTML; HTML: 2,397 bytes
+- [one-piece-fan-ui](https://github.com/brajesh31-dev/one-piece-fan-ui) — HTML; HTML: 2,441 bytes
+- [aoashi-fan-ui](https://github.com/brajesh31-dev/aoashi-fan-ui) — HTML; HTML: 45,852 bytes, JavaScript: 14,545 bytes, Shell: 1,667 bytes
+- [chitose-ramune-fan-ui](https://github.com/brajesh31-dev/chitose-ramune-fan-ui) — HTML; HTML: 47,237 bytes, JavaScript: 13,315 bytes, Shell: 1,667 bytes
+- [ascendance-of-a-bookworm-fan-ui](https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui) — HTML; HTML: 48,221 bytes, JavaScript: 13,769 bytes, Shell: 1,667 bytes
+- [akane-banashi-fan-ui](https://github.com/brajesh31-dev/akane-banashi-fan-ui) — HTML; HTML: 47,266 bytes, JavaScript: 13,426 bytes, Shell: 1,667 bytes
+- [jaadugar-fan-ui](https://github.com/brajesh31-dev/jaadugar-fan-ui) — HTML; HTML: 50,403 bytes, JavaScript: 14,236 bytes, Shell: 1,667 bytes
+- [inept-villainess-fan-ui](https://github.com/brajesh31-dev/inept-villainess-fan-ui) — HTML; HTML: 48,934 bytes, JavaScript: 14,175 bytes, Shell: 1,667 bytes
+- [polar-opposites-fan-ui](https://github.com/brajesh31-dev/polar-opposites-fan-ui) — HTML; HTML: 2,309 bytes
+- [agents-of-four-seasons-fan-ui](https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui) — HTML; HTML: 50,389 bytes, JavaScript: 14,142 bytes, Shell: 1,667 bytes
+- [classroom-of-the-elite-fan-ui](https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui) — HTML; HTML: 48,623 bytes, JavaScript: 13,795 bytes, Shell: 1,667 bytes
+- [love-unseen-fan-ui](https://github.com/brajesh31-dev/love-unseen-fan-ui) — HTML; HTML: 49,128 bytes, JavaScript: 14,132 bytes, Shell: 1,667 bytes
+- [dr-stone-fan-ui](https://github.com/brajesh31-dev/dr-stone-fan-ui) — HTML; HTML: 50,548 bytes, JavaScript: 14,582 bytes, Shell: 1,667 bytes
+- [slime-fan-ui](https://github.com/brajesh31-dev/slime-fan-ui) — HTML; HTML: 47,941 bytes, JavaScript: 15,282 bytes, Shell: 1,438 bytes
+- [wistoria-fan-ui](https://github.com/brajesh31-dev/wistoria-fan-ui) — HTML; HTML: 48,149 bytes, JavaScript: 14,793 bytes, Shell: 1,438 bytes
+- [witch-hat-atelier-fan-ui](https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui) — HTML; HTML: 48,274 bytes, JavaScript: 14,418 bytes, Shell: 1,438 bytes
+- [rezero-fan-ui](https://github.com/brajesh31-dev/rezero-fan-ui) — HTML; HTML: 48,828 bytes, JavaScript: 14,662 bytes, Shell: 1,438 bytes
+- [student-council-fan-ui](https://github.com/brajesh31-dev/student-council-fan-ui) — HTML; HTML: 48,924 bytes, JavaScript: 14,396 bytes, Shell: 1,438 bytes
+- [magical-girl-raising-project-restart-fan-ui](https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui) — HTML; HTML: 47,310 bytes, JavaScript: 13,490 bytes, Shell: 1,438 bytes
+- [ramparts-of-ice-fan-ui](https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui) — HTML; HTML: 52,978 bytes, JavaScript: 16,169 bytes, Shell: 1,438 bytes
+- [firefly-wedding-fan-ui](https://github.com/brajesh31-dev/firefly-wedding-fan-ui) — HTML; HTML: 54,267 bytes, JavaScript: 15,348 bytes, Shell: 1,438 bytes
+- [dragon-ball-super-fan-ui](https://github.com/brajesh31-dev/dragon-ball-super-fan-ui) — HTML; HTML: 52,496 bytes, JavaScript: 15,915 bytes, Shell: 1,438 bytes
+- [black-clover-fan-ui](https://github.com/brajesh31-dev/black-clover-fan-ui) — HTML; HTML: 51,414 bytes, JavaScript: 15,744 bytes, Shell: 1,438 bytes
 - [frieren-fan-ui](https://github.com/brajesh31-dev/frieren-fan-ui) — HTML; HTML: 2,167 bytes
 - [ranma-half-fan-ui](https://github.com/brajesh31-dev/ranma-half-fan-ui) — HTML; HTML: 49,750 bytes, JavaScript: 15,549 bytes, Shell: 1,438 bytes
 - [blue-box-fan-ui](https://github.com/brajesh31-dev/blue-box-fan-ui) — HTML; HTML: 48,953 bytes, JavaScript: 14,573 bytes, Shell: 1,438 bytes
@@ -108,7 +131,7 @@ Groups overlap. Unmapped languages are shown in Other; no skill scores. Cohorts 
 - [arcflow-media-gallery](https://github.com/brajesh31-dev/arcflow-media-gallery) — JavaScript; JavaScript: 302,063 bytes, Python: 10,664 bytes, HTML: 1,485 bytes, CSS: 240 bytes
 - [pocketfold-ui](https://github.com/brajesh31-dev/pocketfold-ui) — JavaScript; JavaScript: 97,053 bytes, HTML: 16,000 bytes, Shell: 4,861 bytes
 - [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) — JavaScript; JavaScript: 156,165 bytes, HTML: 47,519 bytes, CSS: 8,575 bytes
-- [specimen-meridian-ui](https://github.com/brajesh31-dev/specimen-meridian-ui) — JavaScript; JavaScript: 164,828 bytes, HTML: 48,842 bytes, CSS: 9,617 bytes
+- [specimen-meridian-ui](https://github.com/brajesh31-dev/specimen-meridian-ui) — JavaScript; JavaScript: 167,344 bytes, HTML: 50,654 bytes, CSS: 10,150 bytes
 - [peelward-ui](https://github.com/brajesh31-dev/peelward-ui) — JavaScript; JavaScript: 157,466 bytes, HTML: 47,607 bytes, CSS: 8,467 bytes
 - [indexwell-ui](https://github.com/brajesh31-dev/indexwell-ui) — JavaScript; JavaScript: 218,839 bytes, HTML: 48,684 bytes
 - [arenapass-3d](https://github.com/brajesh31-dev/arenapass-3d) — TypeScript; TypeScript: 876,917 bytes, CSS: 4,032 bytes, JavaScript: 1,902 bytes
