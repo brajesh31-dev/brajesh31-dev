@@ -20,28 +20,28 @@
   ],
   "recentRepositories": [
     {
-      "name": "peelward-ui",
-      "url": "https://github.com/brajesh31-dev/peelward-ui",
-      "description": "Print-room Web Components for tactile proofing and deliberate handoffs.",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-23T05:35:18+00:00",
+      "name": "chitose-ramune-fan-ui",
+      "url": "https://github.com/brajesh31-dev/chitose-ramune-fan-ui",
+      "description": "Unofficial Chitose Is in the Ramune Bottle-inspired UI collection: 25 illustrated school festival, friendship and photo collage controls, responsive gallery and tests.",
+      "language": "HTML",
+      "pushedAt": "2026-12-23T21:54:06+00:00",
       "stars": 0
     },
     {
-      "name": "blue-box-fan-ui",
-      "url": "https://github.com/brajesh31-dev/blue-box-fan-ui",
-      "description": "Unofficial Blue Box fan UI: 25 genuinely functional school sports, match records, court diagrams, club scheduling and design controls with original fan-inspired illustrations.",
+      "name": "ascendance-of-a-bookworm-fan-ui",
+      "url": "https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui",
+      "description": "Unofficial Ascendance of a Bookworm-inspired UI collection: 25 illustrated library, reading and bookbinding controls, responsive gallery and tests.",
       "language": "HTML",
-      "pushedAt": "2026-12-23T05:09:52+00:00",
+      "pushedAt": "2026-12-23T21:17:49+00:00",
       "stars": 0
     },
     {
-      "name": "apothecary-diaries-fan-ui",
-      "url": "https://github.com/brajesh31-dev/apothecary-diaries-fan-ui",
-      "description": "Unofficial Apothecary Diaries fan UI: 25 independently working court-mystery, puzzle, design and palace-record components with original fan-inspired art.",
+      "name": "Portfolio-Genesis",
+      "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
+      "description": "BrajeshFolio developer portfolio and selected projects by Brajesh Kumar",
       "language": "HTML",
-      "pushedAt": "2026-12-23T04:30:35+00:00",
-      "stars": 1
+      "pushedAt": "2026-12-23T20:51:05+00:00",
+      "stars": 0
     }
   ],
   "professionalLinks": [
@@ -98,12 +98,12 @@
       "repositories": 107
     },
     {
-      "name": "Python",
-      "repositories": 17
+      "name": "HTML",
+      "repositories": 38
     },
     {
-      "name": "HTML",
-      "repositories": 15
+      "name": "Python",
+      "repositories": 17
     },
     {
       "name": "TypeScript",
@@ -127,21 +127,21 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-23T06:02:05+00:00",
-      "lastSuccessfulAt": "2026-12-23T06:02:05+00:00",
+      "lastAttemptedAt": "2026-12-23T22:57:52+00:00",
+      "lastSuccessfulAt": "2026-12-23T22:57:52+00:00",
       "errorCategory": null
     },
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-23T06:02:05+00:00",
-      "lastSuccessfulAt": "2026-12-23T06:02:05+00:00",
+      "lastAttemptedAt": "2026-12-23T22:57:52+00:00",
+      "lastSuccessfulAt": "2026-12-23T22:57:52+00:00",
       "errorCategory": null
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-23T06:02:05+00:00",
+      "lastAttemptedAt": "2026-12-23T22:57:52+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar"
     },
@@ -169,15 +169,15 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-23T06:02:05+00:00",
-      "lastSuccessfulAt": "2026-12-23T06:02:05+00:00",
+      "lastAttemptedAt": "2026-12-23T22:57:52+00:00",
+      "lastSuccessfulAt": "2026-12-23T22:57:52+00:00",
       "errorCategory": null
     },
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-23T06:02:05+00:00",
-      "lastSuccessfulAt": "2026-12-23T06:02:05+00:00",
+      "lastAttemptedAt": "2026-12-23T22:57:52+00:00",
+      "lastSuccessfulAt": "2026-12-23T22:57:52+00:00",
       "errorCategory": null
     },
     "achievements": {
