@@ -1,13 +1,103 @@
 {
-  "generatedAt": "2026-12-24T12:24:47.456Z",
+  "generatedAt": "2026-12-25T12:10:18.504Z",
   "source": "GitHub REST API public profile and repositories",
   "profile": {
     "login": "brajesh31-dev",
-    "publicRepos": 181,
-    "followers": 63,
+    "publicRepos": 184,
+    "followers": 65,
     "following": 119
   },
   "repositories": [
+    {
+      "name": "black-clover-fan-ui",
+      "url": "https://github.com/brajesh31-dev/black-clover-fan-ui",
+      "description": "Unofficial Black Clover-inspired UI kit: 25 standalone interactive guild-grimoire components, original manga-inspired illustrations, responsive demos, detailed API and usage docs, executable examples, accessibility checks, and verified code-only archives.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-25T12:03:18Z"
+    },
+    {
+      "name": "dragon-ball-super-fan-ui",
+      "url": "https://github.com/brajesh31-dev/dragon-ball-super-fan-ui",
+      "description": "Unofficial Dragon Ball Super-inspired UI collection: 25 standalone HTML/CSS/JavaScript demos, original fan-inspired illustrations, responsive festival, cosmic geometry, puzzle and design controls. Verified local archives.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-25T11:46:34Z"
+    },
+    {
+      "name": "frieren-fan-ui",
+      "url": "https://github.com/brajesh31-dev/frieren-fan-ui",
+      "description": "Unofficial Frieren-inspired UI library: 27 standalone dependency-free HTML/CSS/JavaScript panels, original manga-style art, responsive demos, fictional journey maps, calendars, memories and decorative interactive puzzles.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-25T10:50:38Z"
+    },
+    {
+      "name": "yume-library-ui",
+      "url": "https://github.com/brajesh31-dev/yume-library-ui",
+      "description": "Twenty-five original manga library UI components: functional fictional catalog, reading bookmark, loan dates, typography, bookplates and reflections. Original illustrated responsive demos.",
+      "stars": 1,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-25T10:50:17Z"
+    },
+    {
+      "name": "witch-letter-atelier-fan-ui",
+      "url": "https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui",
+      "description": "Original, unofficial manga-inspired web components for botanical correspondence, stationery and a fictional atelier. 97-component roadmap.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-25T07:44:47Z"
+    },
+    {
+      "name": "rumble-press-ui",
+      "url": "https://github.com/brajesh31-dev/rumble-press-ui",
+      "description": "Rumble Press — a standalone interactive print-inspired UI kit from Braj Studio, with bold halftone controls, kinetic effects and independent component packages.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-25T07:32:55Z"
+    },
+    {
+      "name": "apothecary-diaries-fan-ui",
+      "url": "https://github.com/brajesh31-dev/apothecary-diaries-fan-ui",
+      "description": "Unofficial Apothecary Diaries-inspired UI library: 25 dependency-free HTML/CSS/JavaScript panels with original manga-style art, responsive demos, court puzzles, evidence records, decorative SVG design and reusable package tooling.",
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-25T07:16:00Z"
+    },
+    {
+      "name": "blue-box-fan-ui",
+      "url": "https://github.com/brajesh31-dev/blue-box-fan-ui",
+      "description": "Unofficial Blue Box-inspired UI library: 25 standalone, dependency-free HTML/CSS/JavaScript components with original manga-style art, responsive demos, badminton and basketball scoring, club planning, examples and code-only packaging tools.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-25T06:48:54Z"
+    },
+    {
+      "name": "braj-studio-ui",
+      "url": "https://github.com/brajesh31-dev/braj-studio-ui",
+      "description": "Brajesh Kumar’s creative technology portfolio and 253-control, 21-kit interactive UI catalog. Original artwork, attributed visual implementations, local npm packages and GitHub Pages demos.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-25T01:58:15Z"
+    },
+    {
+      "name": "polar-opposites-fan-ui",
+      "url": "https://github.com/brajesh31-dev/polar-opposites-fan-ui",
+      "description": "Unofficial You and I Are Polar Opposites-inspired UI kit with 29 standalone interactive components, original manga illustrations, responsive demos and verified local packages. School friendship and everyday creative controls.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-24T18:34:37Z"
+    },
     {
       "name": "ascendance-of-a-bookworm-fan-ui",
       "url": "https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui",
@@ -34,15 +124,6 @@
       "forks": 0,
       "language": "JavaScript",
       "updatedAt": "2026-12-24T06:00:29Z"
-    },
-    {
-      "name": "yume-library-ui",
-      "url": "https://github.com/brajesh31-dev/yume-library-ui",
-      "description": "Six original manga library UI components: functional fictional catalog, reading bookmark, loan dates, typography, bookplates and reflections. Original illustrated responsive demos.",
-      "stars": 1,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-24T05:51:34Z"
     },
     {
       "name": "chitose-ramune-fan-ui",
@@ -234,15 +315,6 @@
       "updatedAt": "2026-12-24T00:54:30Z"
     },
     {
-      "name": "polar-opposites-fan-ui",
-      "url": "https://github.com/brajesh31-dev/polar-opposites-fan-ui",
-      "description": "Unofficial You and I Are Polar Opposites-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. School friendship and everyday creative controls.",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "updatedAt": "2026-12-24T00:54:06Z"
-    },
-    {
       "name": "agents-of-four-seasons-fan-ui",
       "url": "https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui",
       "description": "Unofficial Agents of the Four Seasons-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. Seasonal illustration and creative everyday controls.",
@@ -342,33 +414,6 @@
       "updatedAt": "2026-12-24T00:49:32Z"
     },
     {
-      "name": "dragon-ball-super-fan-ui",
-      "url": "https://github.com/brajesh31-dev/dragon-ball-super-fan-ui",
-      "description": "Unofficial Dragon Ball Super-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. Capsule travel, cosmic festival and household controls.",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "updatedAt": "2026-12-24T00:49:07Z"
-    },
-    {
-      "name": "black-clover-fan-ui",
-      "url": "https://github.com/brajesh31-dev/black-clover-fan-ui",
-      "description": "Unofficial Black Clover-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. Grimoire, guild records and decorative puzzle controls.",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "updatedAt": "2026-12-24T00:48:20Z"
-    },
-    {
-      "name": "frieren-fan-ui",
-      "url": "https://github.com/brajesh31-dev/frieren-fan-ui",
-      "description": "Unofficial Frieren-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. Journey records, expedition planning and decorative puzzles.",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "updatedAt": "2026-12-24T00:47:46Z"
-    },
-    {
       "name": "ranma-half-fan-ui",
       "url": "https://github.com/brajesh31-dev/ranma-half-fan-ui",
       "description": "Unofficial Ranma ½-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. Dojo, household and school-life controls.",
@@ -376,24 +421,6 @@
       "forks": 0,
       "language": "HTML",
       "updatedAt": "2026-12-24T00:47:13Z"
-    },
-    {
-      "name": "blue-box-fan-ui",
-      "url": "https://github.com/brajesh31-dev/blue-box-fan-ui",
-      "description": "Unofficial Blue Box-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. School sports, practice schedules and everyday team controls.",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "updatedAt": "2026-12-24T00:46:38Z"
-    },
-    {
-      "name": "apothecary-diaries-fan-ui",
-      "url": "https://github.com/brajesh31-dev/apothecary-diaries-fan-ui",
-      "description": "Unofficial The Apothecary Diaries-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. Court puzzles, palace records and decorative controls.",
-      "stars": 1,
-      "forks": 0,
-      "language": "HTML",
-      "updatedAt": "2026-12-24T00:45:19Z"
     },
     {
       "name": "bento-chapter-ui",
@@ -1639,11 +1666,11 @@
     }
   ],
   "languages": {
-    "JavaScript": 39503812,
-    "HTML": 8402952,
-    "Shell": 113848,
-    "CSS": 979488,
-    "Python": 5959991,
+    "JavaScript": 48689577,
+    "HTML": 9283750,
+    "Shell": 115783,
+    "CSS": 982240,
+    "Python": 5974012,
     "MATLAB": 12312,
     "TypeScript": 10391576,
     "Just": 104,
