@@ -1,13 +1,211 @@
 {
-  "generatedAt": "2026-12-25T12:10:18.504Z",
+  "generatedAt": "2026-12-26T11:39:37.953Z",
   "source": "GitHub REST API public profile and repositories",
   "profile": {
     "login": "brajesh31-dev",
-    "publicRepos": 184,
-    "followers": 65,
-    "following": 119
+    "publicRepos": 201,
+    "followers": 63,
+    "following": 120
   },
   "repositories": [
+    {
+      "name": "velvet-stage-controls",
+      "url": "https://github.com/brajesh31-dev/velvet-stage-controls",
+      "description": "A library of original theatre-inspired UI controls: curtains, spotlight shutters, fly ropes and stage cues respond to real form state. Single-file web components, zero runtime dependencies.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-26T11:36:36Z"
+    },
+    {
+      "name": "cinder-forge-controls",
+      "url": "https://github.com/brajesh31-dev/cinder-forge-controls",
+      "description": "53 original forge-inspired UI controls: hammer, tongs, bellows and ember mechanisms respond to real form state. Single-file web components with zero runtime dependencies.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-26T11:30:57Z"
+    },
+    {
+      "name": "bloom-chamber-controls",
+      "url": "https://github.com/brajesh31-dev/bloom-chamber-controls",
+      "description": "71 original botanical UI controls: leaves, petals, roots and seeds move with genuine form state. Single-file web components with zero runtime dependencies.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-26T10:21:13Z"
+    },
+    {
+      "name": "marble-flux-controls",
+      "url": "https://github.com/brajesh31-dev/marble-flux-controls",
+      "description": "Original kinetic glass-marble UI controls. Each single-file web component turns genuine state into tactile rolling, detent, latch or orbit motion, with zero runtime dependencies.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-26T09:21:14Z"
+    },
+    {
+      "name": "ink-impact-ui",
+      "url": "https://github.com/brajesh31-dev/ink-impact-ui",
+      "description": "14 original manga-inspired kinetic lettering controls with real native form state, keyboard interaction, reduced-motion support and TypeScript declarations. Dependency-free single-module web components, live demos and original-code previews.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-26T08:54:05Z"
+    },
+    {
+      "name": "pixel-verb-ui",
+      "url": "https://github.com/brajesh31-dev/pixel-verb-ui",
+      "description": "12 original, dependency-free pixel-art UI controls: native custom elements, form state, keyboard interaction, motion choreography and TypeScript declarations. Standalone modules, live gallery and code-only preview distribution.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-26T08:26:32Z"
+    },
+    {
+      "name": "rumble-press-ui",
+      "url": "https://github.com/brajesh31-dev/rumble-press-ui",
+      "description": "102 print-inspired interactive web controls from Braj Studio: expressive halftone, typography and kinetic mechanisms. 78 original reusable code-only components plus attributed reference demos.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-26T05:36:48Z"
+    },
+    {
+      "name": "sprite-surge-controls",
+      "url": "https://github.com/brajesh31-dev/sprite-surge-controls",
+      "description": "Original single-file pixel-art UI controls. Native interactions perform distinctive arcade-style special moves, with zero runtime dependencies.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-26T05:35:17Z"
+    },
+    {
+      "name": "servo-foundry-ui",
+      "url": "https://github.com/brajesh31-dev/servo-foundry-ui",
+      "description": "54 original robot-workshop Web Components: tactile mechanical controls with real state, accessible input, reusable zero-dependency browser modules, developer APIs and interactive demos.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-26T04:09:40Z"
+    },
+    {
+      "name": "glint-relay-controls",
+      "url": "https://github.com/brajesh31-dev/glint-relay-controls",
+      "description": "Original single-file cel-animation UI controls: moving light, optical arcs, and precise native interaction. Zero runtime dependencies.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-26T03:05:49Z"
+    },
+    {
+      "name": "crown-gauge-ui",
+      "url": "https://github.com/brajesh31-dev/crown-gauge-ui",
+      "description": "Dependency-free tactile watchmaker and precision-workshop UI controls. Original layered artwork, real mechanical interactions, reusable native custom elements, typed APIs and accessible state.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-26T02:15:03Z"
+    },
+    {
+      "name": "ink-impact-controls",
+      "url": "https://github.com/brajesh31-dev/ink-impact-controls",
+      "description": "84 original single-file manga-inspired UI controls where expressive sound-effect lettering is the moving mechanism. Zero runtime dependencies.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-26T01:42:45Z"
+    },
+    {
+      "name": "estuary-archive-ui",
+      "url": "https://github.com/brajesh31-dev/estuary-archive-ui",
+      "description": "Dependency-free, form-associated coastal instrument UI controls. Independent native ES modules with typed APIs, accessible keyboard/pointer interactions and actual local state.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-26T01:39:42Z"
+    },
+    {
+      "name": "freewheel-studio-ui",
+      "url": "https://github.com/brajesh31-dev/freewheel-studio-ui",
+      "description": "Original bicycle-workshop UI components: useful ride, gear, planning and archive controls with tactile state-driven motion and original artwork.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-25T23:49:39Z"
+    },
+    {
+      "name": "silvergrain-lab-ui",
+      "url": "https://github.com/brajesh31-dev/silvergrain-lab-ui",
+      "description": "Original photographic darkroom UI components: tactile image-editing controls, print workflows, and accessible state-driven interactions.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-25T23:47:26Z"
+    },
+    {
+      "name": "nimbus-field-ui",
+      "url": "https://github.com/brajesh31-dev/nimbus-field-ui",
+      "description": "Original alpine weather field UI components with tactile instruments, local observations, and accessible state-driven interactions.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-25T21:38:32Z"
+    },
+    {
+      "name": "bias-atelier-ui",
+      "url": "https://github.com/brajesh31-dev/bias-atelier-ui",
+      "description": "Original couture-inspired interactive web components with tactile textile artwork, native form state, precise motion and standalone JavaScript.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-25T18:31:12Z"
+    },
+    {
+      "name": "mica-assembly-ui",
+      "url": "https://github.com/brajesh31-dev/mica-assembly-ui",
+      "description": "Original interactive robotics-workshop web components: physical mechanisms, expressive motion, layered WebP artwork, and native accessibility.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-25T18:17:17Z"
+    },
+    {
+      "name": "rezero-fan-ui",
+      "url": "https://github.com/brajesh31-dev/rezero-fan-ui",
+      "description": "Unofficial Re:ZERO-inspired UI kit with 25 standalone interactive estate journal, library, garden, travel and puzzle controls. Original fan-inspired illustrations, detailed guides and responsive browser demos; local packages only.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-25T15:33:43Z"
+    },
+    {
+      "name": "love-unseen-fan-ui",
+      "url": "https://github.com/brajesh31-dev/love-unseen-fan-ui",
+      "description": "Unofficial Love Unseen-inspired UI kit: 25 standalone interactive HTML/CSS/JavaScript controls for twilight correspondence, campus records, decorative sky studies and paper craft. Verified local illustrated archives.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-25T13:53:44Z"
+    },
+    {
+      "name": "witch-letter-atelier-fan-ui",
+      "url": "https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui",
+      "description": "Original, unofficial manga-inspired web components for botanical correspondence, stationery and a fictional atelier. 97 verified interactive components, 98 public code-only packages, v1.0.0.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-25T13:29:26Z"
+    },
+    {
+      "name": "dragon-ball-super-fan-ui",
+      "url": "https://github.com/brajesh31-dev/dragon-ball-super-fan-ui",
+      "description": "Unofficial Dragon Ball Super-inspired UI collection: 25 standalone HTML/CSS/JavaScript demos, original fan-inspired illustrations, responsive festival, cosmic geometry, puzzle and design controls. Verified local archives.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-25T12:27:14Z"
+    },
     {
       "name": "black-clover-fan-ui",
       "url": "https://github.com/brajesh31-dev/black-clover-fan-ui",
@@ -16,15 +214,6 @@
       "forks": 0,
       "language": "JavaScript",
       "updatedAt": "2026-12-25T12:03:18Z"
-    },
-    {
-      "name": "dragon-ball-super-fan-ui",
-      "url": "https://github.com/brajesh31-dev/dragon-ball-super-fan-ui",
-      "description": "Unofficial Dragon Ball Super-inspired UI collection: 25 standalone HTML/CSS/JavaScript demos, original fan-inspired illustrations, responsive festival, cosmic geometry, puzzle and design controls. Verified local archives.",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "updatedAt": "2026-12-25T11:46:34Z"
     },
     {
       "name": "frieren-fan-ui",
@@ -43,24 +232,6 @@
       "forks": 0,
       "language": "JavaScript",
       "updatedAt": "2026-12-25T10:50:17Z"
-    },
-    {
-      "name": "witch-letter-atelier-fan-ui",
-      "url": "https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui",
-      "description": "Original, unofficial manga-inspired web components for botanical correspondence, stationery and a fictional atelier. 97-component roadmap.",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "updatedAt": "2026-12-25T07:44:47Z"
-    },
-    {
-      "name": "rumble-press-ui",
-      "url": "https://github.com/brajesh31-dev/rumble-press-ui",
-      "description": "Rumble Press — a standalone interactive print-inspired UI kit from Braj Studio, with bold halftone controls, kinetic effects and independent component packages.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-25T07:32:55Z"
     },
     {
       "name": "apothecary-diaries-fan-ui",
@@ -333,15 +504,6 @@
       "updatedAt": "2026-12-24T00:53:18Z"
     },
     {
-      "name": "love-unseen-fan-ui",
-      "url": "https://github.com/brajesh31-dev/love-unseen-fan-ui",
-      "description": "Unofficial Love Unseen-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. Illustrated story, everyday-life and creative controls.",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "updatedAt": "2026-12-24T00:52:58Z"
-    },
-    {
       "name": "dr-stone-fan-ui",
       "url": "https://github.com/brajesh31-dev/dr-stone-fan-ui",
       "description": "Unofficial Dr. Stone-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. Illustrated creative workshop and catalog controls.",
@@ -376,15 +538,6 @@
       "forks": 0,
       "language": "HTML",
       "updatedAt": "2026-12-24T00:51:24Z"
-    },
-    {
-      "name": "rezero-fan-ui",
-      "url": "https://github.com/brajesh31-dev/rezero-fan-ui",
-      "description": "Unofficial Re:ZERO – Starting Life in Another World-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. Illustrated schedule journal, snapshots and timeline controls.",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "updatedAt": "2026-12-24T00:51:05Z"
     },
     {
       "name": "magical-girl-raising-project-restart-fan-ui",
@@ -1666,13 +1819,13 @@
     }
   ],
   "languages": {
-    "JavaScript": 48689577,
-    "HTML": 9283750,
+    "JavaScript": 49821577,
+    "HTML": 9998325,
+    "TypeScript": 10414477,
+    "CSS": 987524,
     "Shell": 115783,
-    "CSS": 982240,
-    "Python": 5974012,
+    "Python": 5977866,
     "MATLAB": 12312,
-    "TypeScript": 10391576,
     "Just": 104,
     "PowerShell": 30219,
     "SCSS": 7828,
