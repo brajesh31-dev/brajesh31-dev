@@ -6,7 +6,7 @@ Animated repository visualizations for [Brajesh Kumar](https://github.com/brajes
 
 The inventory includes the profile repository when eligible. Recent views exclude forks, archived and disabled repositories. Newness follows repository creation time. Language totals sum GitHub language bytes across eligible repositories.
 
-Published snapshot verified 2026-12-27T13:58:28+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
+Published snapshot verified 2026-12-27T22:55:02+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
 The graphics respect reduced-motion preferences. The links and repository details below are available independently of the animations.
 
 [Interactive profile on GitHub](https://github.com/brajesh31-dev) · [Portfolio](https://brajesh31.com/) · [Developer Universe archive](https://brajesh31-dev.github.io/brajesh31-dev/project-universe/)
@@ -54,7 +54,7 @@ Repository stars rotate with colored language arms, and star size reflects GitHu
 
 ## Developer Solar System
 
-Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (52,046,696 bytes), Jupyter Notebook (12,759,595 bytes), TypeScript (10,414,477 bytes), HTML (10,032,056 bytes), Python (6,033,908 bytes), CSS (987,524 bytes), Shell (117,215 bytes), PowerShell (30,219 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes), Just (104 bytes)
+Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (52,690,211 bytes), Jupyter Notebook (12,759,595 bytes), TypeScript (10,414,653 bytes), HTML (10,032,056 bytes), Python (6,040,296 bytes), CSS (987,524 bytes), Shell (117,215 bytes), PowerShell (30,219 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes), Just (104 bytes)
 
 - [mintcoil-arcade-controls](https://github.com/brajesh31-dev/mintcoil-arcade-controls) · 2026-12-27 · JavaScript · 0 stars
 - [jubilee-toon-controls](https://github.com/brajesh31-dev/jubilee-toon-controls) · 2026-12-27 · JavaScript · 0 stars
@@ -66,8 +66,9 @@ Language planets orbit the avatar, recent repositories appear as moons, and come
 - [velvet-stage-controls](https://github.com/brajesh31-dev/velvet-stage-controls) · 2026-12-26 · JavaScript · 0 stars
 - [cinder-forge-controls](https://github.com/brajesh31-dev/cinder-forge-controls) · 2026-12-26 · JavaScript · 0 stars
 - [bloom-chamber-controls](https://github.com/brajesh31-dev/bloom-chamber-controls) · 2026-12-26 · JavaScript · 0 stars
-- [one-piece-fan-ui](https://github.com/brajesh31-dev/one-piece-fan-ui) · 2026-12-23 · JavaScript · 0 stars
-- [magical-girl-raising-project-restart-fan-ui](https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [wistoria-fan-ui](https://github.com/brajesh31-dev/wistoria-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [wild-last-boss-fan-ui](https://github.com/brajesh31-dev/wild-last-boss-fan-ui) · 2026-12-24 · JavaScript · 0 stars
+- [brajesh31-dev](https://github.com/brajesh31-dev/brajesh31-dev) · 2026-11-25 · TypeScript · 0 stars
 
 ## Commit Metro
 
@@ -117,13 +118,13 @@ Trains travel along primary-language routes with repository stations and a share
 - [classroom-of-the-elite-fan-ui](https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui) · 2026-12-23 · JavaScript · 0 stars
 - [love-unseen-fan-ui](https://github.com/brajesh31-dev/love-unseen-fan-ui) · 2026-12-23 · JavaScript · 0 stars
 - [dr-stone-fan-ui](https://github.com/brajesh31-dev/dr-stone-fan-ui) · 2026-12-23 · JavaScript · 0 stars
-- [slime-fan-ui](https://github.com/brajesh31-dev/slime-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [slime-fan-ui](https://github.com/brajesh31-dev/slime-fan-ui) · 2026-12-23 · JavaScript · 0 stars
 - [wistoria-fan-ui](https://github.com/brajesh31-dev/wistoria-fan-ui) · 2026-12-23 · HTML · 0 stars
 - [witch-hat-atelier-fan-ui](https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [rezero-fan-ui](https://github.com/brajesh31-dev/rezero-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [rezero-fan-ui](https://github.com/brajesh31-dev/rezero-fan-ui) · 2026-12-23 · JavaScript · 0 stars
 - [student-council-fan-ui](https://github.com/brajesh31-dev/student-council-fan-ui) · 2026-12-23 · JavaScript · 0 stars
 - [magical-girl-raising-project-restart-fan-ui](https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui) · 2026-12-23 · JavaScript · 0 stars
-- [ramparts-of-ice-fan-ui](https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [ramparts-of-ice-fan-ui](https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui) · 2026-12-23 · JavaScript · 0 stars
 - [firefly-wedding-fan-ui](https://github.com/brajesh31-dev/firefly-wedding-fan-ui) · 2026-12-23 · JavaScript · 0 stars
 - [dragon-ball-super-fan-ui](https://github.com/brajesh31-dev/dragon-ball-super-fan-ui) · 2026-12-23 · JavaScript · 0 stars
 - [black-clover-fan-ui](https://github.com/brajesh31-dev/black-clover-fan-ui) · 2026-12-23 · JavaScript · 0 stars
@@ -202,13 +203,13 @@ Every eligible public repository is shown. Language clusters share routes and a 
 - [classroom-of-the-elite-fan-ui](https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui) · 2026-12-23 · JavaScript · 0 stars
 - [love-unseen-fan-ui](https://github.com/brajesh31-dev/love-unseen-fan-ui) · 2026-12-23 · JavaScript · 0 stars
 - [dr-stone-fan-ui](https://github.com/brajesh31-dev/dr-stone-fan-ui) · 2026-12-23 · JavaScript · 0 stars
-- [slime-fan-ui](https://github.com/brajesh31-dev/slime-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [slime-fan-ui](https://github.com/brajesh31-dev/slime-fan-ui) · 2026-12-23 · JavaScript · 0 stars
 - [wistoria-fan-ui](https://github.com/brajesh31-dev/wistoria-fan-ui) · 2026-12-23 · HTML · 0 stars
 - [witch-hat-atelier-fan-ui](https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [rezero-fan-ui](https://github.com/brajesh31-dev/rezero-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [rezero-fan-ui](https://github.com/brajesh31-dev/rezero-fan-ui) · 2026-12-23 · JavaScript · 0 stars
 - [student-council-fan-ui](https://github.com/brajesh31-dev/student-council-fan-ui) · 2026-12-23 · JavaScript · 0 stars
 - [magical-girl-raising-project-restart-fan-ui](https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui) · 2026-12-23 · JavaScript · 0 stars
-- [ramparts-of-ice-fan-ui](https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [ramparts-of-ice-fan-ui](https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui) · 2026-12-23 · JavaScript · 0 stars
 - [firefly-wedding-fan-ui](https://github.com/brajesh31-dev/firefly-wedding-fan-ui) · 2026-12-23 · JavaScript · 0 stars
 - [dragon-ball-super-fan-ui](https://github.com/brajesh31-dev/dragon-ball-super-fan-ui) · 2026-12-23 · JavaScript · 0 stars
 - [black-clover-fan-ui](https://github.com/brajesh31-dev/black-clover-fan-ui) · 2026-12-23 · JavaScript · 0 stars
@@ -399,7 +400,7 @@ Every eligible public repository is shown. Language clusters share routes and a 
 - [witch-letter-atelier-fan-ui](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui) · 2026-12-25 · HTML, JavaScript, Python, TypeScript — Original, unofficial manga-inspired web components for botanical correspondence, stationery and a fictional atelier. 97 verified interactive components, 98 public code-only packages, v1.0.0.
 - [braj-studio-ui](https://github.com/brajesh31-dev/braj-studio-ui) · 2026-12-25 · CSS, HTML, JavaScript, Python — Creative technology portfolio and interactive Web Component catalog: 253 entries across 21 kits, 137 complete standalone source packages, native motion, local demos and attributed visual studies.
 - [laid-off-mage-fan-ui](https://github.com/brajesh31-dev/laid-off-mage-fan-ui) · 2026-12-24 · No detected language bytes — Unofficial Laid-Off Mage-inspired Second Chance Guild Hall UI: 101 interactive manga-style controls, 102 original illustrations, detailed guides and tested code-only packages.
-- [wild-last-boss-fan-ui](https://github.com/brajesh31-dev/wild-last-boss-fan-ui) · 2026-12-24 · HTML, JavaScript, Shell — Unofficial A Wild Last Boss Appeared! fan UI: 31 interactive, illustrated celestial atlas, observatory and paper-craft controls; 823 maintained files with detailed API docs, examples, accessibility and tested offline cod
+- [wild-last-boss-fan-ui](https://github.com/brajesh31-dev/wild-last-boss-fan-ui) · 2026-12-24 · HTML, JavaScript, Shell — Unofficial celestial atlas of 31 standalone interactive paper-craft, observatory and constellation puzzle controls. Original dependency-free JS/CSS, responsive illustrated demos, developer guides, typed selector contract
 - [detective-is-already-dead-fan-ui](https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui) · 2026-12-24 · HTML, JavaScript, Python, Shell — Unofficial anime-inspired illustrated archive and editorial UI collection: 58 dependency-free native controls for fictional library, café, craft and logic puzzles. Responsive gallery, runnable examples, developer contrac
 - [cold-sato-san-fan-ui](https://github.com/brajesh31-dev/cold-sato-san-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial anime-inspired café and school folio with 25 functional dependency-free HTML/CSS/JS controls for fictional tokens, photo editing, craft, study and decorative design. Illustrated examples, native DOM contracts,
 - [bleach-fan-ui](https://github.com/brajesh31-dev/bleach-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial Bleach-inspired UI controls: 25 standalone interactive browser models for peaceful archive, paper craft, classroom and decorative gallery tasks; native DOM contracts, developer examples, responsive design and
@@ -410,23 +411,23 @@ Every eligible public repository is shown. Language clusters share routes and a 
 - [akane-banashi-fan-ui](https://github.com/brajesh31-dev/akane-banashi-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial Akane-banashi-inspired UI: 25 interactive rakugo, storytelling, rehearsal, theater and paper-design controls; native HTML/CSS/JS, responsive illustrated demos and code-only package previews.
 - [jaadugar-fan-ui](https://github.com/brajesh31-dev/jaadugar-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial manuscript and textile UI: 25 dependency-free native controls for fictional book catalogs, decorative print studies, mock sky displays and storybook models. Responsive demos, typed source contracts and origina
 - [inept-villainess-fan-ui](https://github.com/brajesh31-dev/inept-villainess-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial court stationery and textile UI: 25 dependency-free native controls for fictional correspondence, ornamental crafts, print studies, poetry text and puzzles. Responsive demos, typed source contracts and audited
-- [polar-opposites-fan-ui](https://github.com/brajesh31-dev/polar-opposites-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial You and I Are Polar Opposites-inspired UI kit with 29 standalone interactive components, original manga illustrations, responsive demos and verified local packages. School friendship and everyday creative cont
+- [polar-opposites-fan-ui](https://github.com/brajesh31-dev/polar-opposites-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial You and I Are Polar Opposites-inspired scrapbook: 29 dependency-free interactive UI controls for fictional school friendships and creative paper tools, illustrated native DOM demos, typed contracts, accessibil
 - [agents-of-four-seasons-fan-ui](https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial Four Seasons-inspired UI: 25 interactive calendar, paper-craft, botanical and festival controls; native HTML/CSS/JS, responsive illustrated gallery, accessibility and original-code package previews.
 - [classroom-of-the-elite-fan-ui](https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial anime-inspired academic folio: 25 functional dependency-free HTML/CSS/JS controls for fictional club budgeting, library study, scheduling, print and visual design. Illustrated demos, native DOM contracts and o
 - [love-unseen-fan-ui](https://github.com/brajesh31-dev/love-unseen-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial twilight journal UI: 25 dependency-free native controls for fictional correspondence, campus models, decorative sky studies and paper craft. Responsive demos, typed source contracts, isolation tests and audite
 - [dr-stone-fan-ui](https://github.com/brajesh31-dev/dr-stone-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial anime-inspired field notebook: 25 dependency-free HTML/CSS/JS controls for fictional nature observations, arithmetic, paper art and decorative puzzles. Native DOM contracts, responsive demos and original-code
-- [slime-fan-ui](https://github.com/brajesh31-dev/slime-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial That Time I Got Reincarnated as a Slime-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. Illustrated fantasy community and
-- [wistoria-fan-ui](https://github.com/brajesh31-dev/wistoria-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Wistoria-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. Illustrated academy and fantasy design controls.
+- [slime-fan-ui](https://github.com/brajesh31-dev/slime-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial Slime-inspired collection of 25 independent market token, decorative design, hospitality model and puzzle controls. Dependency-free native browser demos, documented interactions and original-code distribution.
+- [wistoria-fan-ui](https://github.com/brajesh31-dev/wistoria-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — 25 standalone interactive academy, paper puzzle and decorative geometry controls. Unofficial Wistoria-inspired gallery with dependency-free original JS/CSS, responsive demos, developer guides and tested local interaction
 - [witch-hat-atelier-fan-ui](https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Witch Hat Atelier-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. Illustrated craft and fantasy workshop controls.
-- [rezero-fan-ui](https://github.com/brajesh31-dev/rezero-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Re:ZERO-inspired UI kit with 25 standalone interactive estate journal, library, garden, travel and puzzle controls. Original fan-inspired illustrations, detailed guides and responsive browser demos; local pack
-- [student-council-fan-ui](https://github.com/brajesh31-dev/student-council-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Even the Student Council Has Its Holes!-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. School bulletin, agenda and commit
+- [rezero-fan-ui](https://github.com/brajesh31-dev/rezero-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial Re:ZERO-inspired collection of 25 independent estate archive, library, botanical design and decorative puzzle controls. Dependency-free native demos, documented interactions, accessible browser models and orig
+- [student-council-fan-ui](https://github.com/brajesh31-dev/student-council-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — 25 standalone interactive paper and school-council demo controls: bulletin layouts, stationery, library models and puzzles. Unofficial fan gallery, dependency-free original JS/CSS, responsive demos and developer guides.
 - [magical-girl-raising-project-restart-fan-ui](https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial pastel craft storybook UI: 25 dependency-free native controls for decorative paper, bead and textile models, fictional festival planning and toy puzzles. Responsive demos, typed source contracts and audited or
-- [ramparts-of-ice-fan-ui](https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial The Ramparts of Ice-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. Winter-school diary, study and friendship controls.
+- [ramparts-of-ice-fan-ui](https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial Ramparts of Ice-inspired winter-school diary: 25 dependency-free interactive UI controls for fictional study, school stationery and decorative puzzles; illustrated responsive native DOM demos, accessible contr
 - [firefly-wedding-fan-ui](https://github.com/brajesh31-dev/firefly-wedding-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial anime-inspired stationery and garden interface: 25 dependency-free HTML/CSS/JS controls for fictional correspondence, decorative crafts, puzzles, and event models. Responsive demos, typed native contracts, aud
 - [dragon-ball-super-fan-ui](https://github.com/brajesh31-dev/dragon-ball-super-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial cosmic festival UI with 25 dependency-free native controls for fictional festival planning, decorative geometry, color, paper puzzles and household models. Responsive demos, typed source contracts and audited
 - [black-clover-fan-ui](https://github.com/brajesh31-dev/black-clover-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial Black Clover-inspired UI controls: 25 standalone interactive browser models for fictional guild workflows, reading, decorative geometry and records; responsive gallery, source-specific developer documentation,
 - [frieren-fan-ui](https://github.com/brajesh31-dev/frieren-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial quiet journey journal: 27 dependency-free controls, including two native Web Components, for fictional journey records, decorative geometry, memo cards and puzzles. Responsive gallery, typed contracts and audi
-- [ranma-half-fan-ui](https://github.com/brajesh31-dev/ranma-half-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Ranma ½-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. Dojo, household and school-life controls.
+- [ranma-half-fan-ui](https://github.com/brajesh31-dev/ranma-half-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Ranma ½-inspired UI collection: 25 independent dojo scheduling, household, stationery, puzzle and decorative design controls. Dependency-free browser demos, documented native interactions and original-code dis
 - [blue-box-fan-ui](https://github.com/brajesh31-dev/blue-box-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial Blue Box-inspired UI controls: 25 standalone browser models for fictional badminton, basketball scoring, school club planning, and creative stationery; responsive gallery, native DOM contracts, accessible exam
 - [apothecary-diaries-fan-ui](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial Apothecary Diaries-inspired UI: 25 interactive fictional palace mystery, evidence, archive and decorative design controls; dependency-free HTML/CSS/JS, responsive demos and original-code package previews.
 - [yume-library-ui](https://github.com/brajesh31-dev/yume-library-ui) · 2026-12-23 · CSS, HTML, JavaScript, Shell — 25 original manga library and paper-model controls: fictional catalog, bookmarks, loan dates, typography, notes, bookplates, archival layout and geometry. Native HTML/CSS/JS, accessible illustrated demos and standalone e
