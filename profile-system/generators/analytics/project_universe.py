@@ -102,7 +102,7 @@ def selections(snapshot, limits):
     for repo in eligible:
         totals.update(repo["languages"])
     return {
-        **{key: newest[:limits[key]] for key in ("constellation", "launch", "galaxy", "moons", "metro", "map")},
+        **{key: (newest if limits[key] == "all" else newest[:limits[key]]) for key in ("constellation", "launch", "galaxy", "moons", "metro", "map")},
         "comets": pushes[:limits["comets"]],
         "languages": sorted(totals.items(), key=lambda pair: (-pair[1], pair[0].casefold())),
         "stars": sum(r["stars"] for r in eligible), "count": len(eligible),
