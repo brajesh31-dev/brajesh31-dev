@@ -37,14 +37,14 @@
     {
       "metricId": "npm-packages",
       "label": "Published npm packages",
-      "value": 557,
-      "displayValue": "557",
+      "value": 662,
+      "displayValue": "662",
       "unit": "count",
       "source": "npm Registry",
-      "scope": "1 personal · 556 organization",
+      "scope": "1 personal · 661 organization",
       "measurementPeriod": null,
-      "lastSuccessfulAt": "2026-12-23T22:57:52+00:00",
-      "lastAttemptedAt": "2026-12-23T22:57:52+00:00",
+      "lastSuccessfulAt": "2026-12-27T12:17:39+00:00",
+      "lastAttemptedAt": "2026-12-27T12:17:39+00:00",
       "verificationStatus": "verified",
       "status": "current",
       "evidenceUrl": "https://registry.npmjs.org/-/v1/search?text=maintainer%3Abrajesh31"
@@ -52,17 +52,17 @@
     {
       "metricId": "npm-downloads",
       "label": "npm downloads",
-      "value": 167826,
-      "displayValue": "167,826",
+      "value": 213424,
+      "displayValue": "213,424",
       "unit": "count",
       "source": "npm Downloads",
-      "scope": "Both · 30 days through 2026-12-22",
+      "scope": "Both · 30 days through 2026-12-26",
       "measurementPeriod": {
-        "from": "2026-11-23",
-        "through": "2026-12-22"
+        "from": "2026-11-27",
+        "through": "2026-12-26"
       },
-      "lastSuccessfulAt": "2026-12-23T22:57:52+00:00",
-      "lastAttemptedAt": "2026-12-23T22:57:52+00:00",
+      "lastSuccessfulAt": "2026-12-27T12:17:39+00:00",
+      "lastAttemptedAt": "2026-12-27T12:17:39+00:00",
       "verificationStatus": "verified",
       "status": "current",
       "evidenceUrl": "https://docs.npmjs.com/about-the-public-npm-registry"
