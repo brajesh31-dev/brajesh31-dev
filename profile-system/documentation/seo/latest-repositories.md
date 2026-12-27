@@ -2,25 +2,25 @@
 
 10 eligible repositories. Newest creation date first. Private, archived, disabled, forked and configured exclusions are omitted.
 
-Last successful GitHub refresh 2026-12-23T22:57:52+00:00.
+Last successful GitHub refresh 2026-12-27T12:17:39+00:00.
 
-1. [one-piece-fan-ui](https://github.com/brajesh31-dev/one-piece-fan-ui) · 2026-12-23 · HTML · 0 stars
-   Unofficial One Piece-inspired UI collection: 25 illustrated voyage scrapbook, galley, crew and craft controls, responsive gallery and tests.
-2. [aoashi-fan-ui](https://github.com/brajesh31-dev/aoashi-fan-ui) · 2026-12-23 · HTML · 0 stars
-   Unofficial Aoashi-inspired UI collection: 25 illustrated soccer, teamwork and club controls, responsive gallery and tests.
-3. [chitose-ramune-fan-ui](https://github.com/brajesh31-dev/chitose-ramune-fan-ui) · 2026-12-23 · HTML · 0 stars
-   Unofficial Chitose Is in the Ramune Bottle-inspired UI collection: 25 illustrated school festival, friendship and photo collage controls, responsive gallery and tests.
-4. [ascendance-of-a-bookworm-fan-ui](https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui) · 2026-12-23 · HTML · 0 stars
-   Unofficial Ascendance of a Bookworm-inspired UI collection: 25 illustrated library, reading and bookbinding controls, responsive gallery and tests.
-5. [akane-banashi-fan-ui](https://github.com/brajesh31-dev/akane-banashi-fan-ui) · 2026-12-23 · HTML · 0 stars
-   Unofficial Akane-banashi-inspired UI collection: 25 illustrated rakugo storytelling, performance and rehearsal controls, responsive gallery and tests.
-6. [jaadugar-fan-ui](https://github.com/brajesh31-dev/jaadugar-fan-ui) · 2026-12-23 · HTML · 0 stars
-   Unofficial Jaadugar: A Witch in Mongolia-inspired UI collection: 25 illustrated manuscript, textile and scholarship controls, responsive gallery and tests.
-7. [inept-villainess-fan-ui](https://github.com/brajesh31-dev/inept-villainess-fan-ui) · 2026-12-23 · HTML · 0 stars
-   Unofficial Though I Am an Inept Villainess-inspired UI collection: 25 illustrated palace stationery and craft controls, responsive gallery and tests.
-8. [polar-opposites-fan-ui](https://github.com/brajesh31-dev/polar-opposites-fan-ui) · 2026-12-23 · HTML · 0 stars
-   Unofficial You and I Are Polar Opposites-inspired UI collection: 25 illustrated friendship and everyday campus controls, responsive gallery and tests.
-9. [agents-of-four-seasons-fan-ui](https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui) · 2026-12-23 · HTML · 0 stars
-   Unofficial Agents of the Four Seasons-inspired UI collection: 25 illustrated seasonal almanac and garden controls, responsive gallery and tests.
-10. [classroom-of-the-elite-fan-ui](https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui) · 2026-12-23 · HTML · 0 stars
-   Unofficial Classroom of the Elite-inspired UI collection: 25 illustrated academic and campus controls, responsive gallery and tests.
+1. [mintcoil-arcade-controls](https://github.com/brajesh31-dev/mintcoil-arcade-controls) · 2026-12-27 · JavaScript · 0 stars
+   Original capsule-arcade UI controls with layered toy artwork, physically choreographed mechanisms and genuine native state. Zero runtime dependencies.
+2. [jubilee-toon-controls](https://github.com/brajesh31-dev/jubilee-toon-controls) · 2026-12-27 · JavaScript · 0 stars
+   Original living-cartoon interface controls with elastic character motion, illustrated assets and real native state. Zero runtime dependencies.
+3. [recoil-frame-controls](https://github.com/brajesh31-dev/recoil-frame-controls) · 2026-12-27 · JavaScript · 0 stars
+   Original anime-action UI controls with hand-keyed recoil, impact frames and zero runtime dependencies.
+4. [focal-drift-controls](https://github.com/brajesh31-dev/focal-drift-controls) · 2026-12-27 · JavaScript · 0 stars
+   36 original single-file optical-focus UI controls with native interaction, reversible close-up choreography and zero dependencies.
+5. [grit-type-controls](https://github.com/brajesh31-dev/grit-type-controls) · 2026-12-26 · JavaScript · 0 stars
+   99 original kinetic-lettering UI controls: illustrated ink motion, native interaction, single-file JavaScript and zero dependencies.
+6. [glasswater-habitat-ui](https://github.com/brajesh31-dev/glasswater-habitat-ui) · 2026-12-26 · JavaScript · 0 stars
+   63 original, single-file aquatic UI controls — realistic glass, living specimens, reversible choreography, native semantics and zero runtime dependencies.
+7. [coral-reef-controls](https://github.com/brajesh31-dev/coral-reef-controls) · 2026-12-26 · JavaScript · 0 stars
+   Original marine-inspired UI controls whose coral, shells, jellyfish and shoals move with genuine local form values. Single-file web components with zero runtime dependencies.
+8. [velvet-stage-controls](https://github.com/brajesh31-dev/velvet-stage-controls) · 2026-12-26 · JavaScript · 0 stars
+   71 original theatre-inspired UI controls: curtains, spotlight shutters, fly ropes and real stage cues. Single-file web components, zero runtime dependencies.
+9. [cinder-forge-controls](https://github.com/brajesh31-dev/cinder-forge-controls) · 2026-12-26 · JavaScript · 0 stars
+   53 original forge-inspired UI controls: hammer, tongs, bellows and ember mechanisms respond to real form state. Single-file web components with zero runtime dependencies.
+10. [bloom-chamber-controls](https://github.com/brajesh31-dev/bloom-chamber-controls) · 2026-12-26 · JavaScript · 0 stars
+   71 original botanical UI controls: leaves, petals, roots and seeds move with genuine form state. Single-file web components with zero runtime dependencies.
