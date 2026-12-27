@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [chitose-ramune-fan-ui](<https://github.com/brajesh31-dev/chitose-ramune-fan-ui>) · Unofficial Chitose Is in the Ramune Bottle-inspired UI collection: 25 illustrated school festival, friendship and photo collage controls, responsive gallery and tests.
-- [ascendance-of-a-bookworm-fan-ui](<https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui>) · Unofficial Ascendance of a Bookworm-inspired UI collection: 25 illustrated library, reading and bookbinding controls, responsive gallery and tests.
+- [magical-girl-raising-project-restart-fan-ui](<https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui>) · Unofficial pastel craft storybook UI: 25 dependency-free native controls for decorative paper, bead and textile models, fictional festival planning and toy puzzles. Responsive demos, typed source contracts and audited or
 - [Portfolio-Genesis](<https://github.com/brajesh31-dev/Portfolio-Genesis>) · BrajeshFolio developer portfolio and selected projects by Brajesh Kumar
+- [mintcoil-arcade-controls](<https://github.com/brajesh31-dev/mintcoil-arcade-controls>) · Original capsule-arcade UI controls with layered toy artwork, physically choreographed mechanisms and genuine native state. Zero runtime dependencies.
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
