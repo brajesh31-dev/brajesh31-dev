@@ -73,9 +73,9 @@ for attempt in 1 2 3; do
     while IFS= read -r identity; do
         [[ "$identity" == 'Brajesh Kumar|brajesh31.work@gmail.com|Brajesh Kumar|brajesh31.work@gmail.com' ]] || exit 1
     done < <(git log --format='%an|%ae|%cn|%ce' "$base"..HEAD)
-    # Fast-forward-only publication. Reuse validated output only when concurrent
-    # changes are confined to website implementation files, never profile inputs,
-    # README, generated assets, or collector/validation code.
+    # Fast-forward-only publication. Reuse validated output only for independent
+    # website code or known externally-owned generated files modified in place.
+    # Never rebase onto changed profile inputs, README, or our own outputs.
     publish_base="$base"
     for push_attempt in 1 2 3 4 5; do
         if git push origin HEAD:main; then
@@ -92,18 +92,26 @@ for attempt in 1 2 3; do
             echo "main history changed; refusing to overwrite it." >&2
             exit 1
         fi
-        website_only=true
-        while IFS= read -r -d '' changed; do
+        independent_only=true
+        # Independent generated outputs are declared in output-ownership.json.
+        # A deletion, addition, type change, or rename requires regeneration.
+        while IFS= read -r -d '' change_status && IFS= read -r -d '' changed; do
             case "$changed" in
                 world/src/*|world/project-case-studies/*|world/site-information/*|world/flagship-pages.ts) ;;
-                *) website_only=false ;;
+                world/public/data/github-profile.json|profile-system/generated/contribution-universe/city/contribution-city.svg|profile-system/generated/contribution-universe/3d-map/*.svg|profile-system/generated/contribution-universe/koi/koi.gif|profile-system/generated/contribution-universe/snake/github-contribution-grid-snake*.svg|profile-system/generated/contribution-universe/space-shooter/game.gif|profile-system/generated/contribution-universe/skyline/skyline.svg|profile-system/generated/contribution-universe/breakout/custom.svg|profile-system/generated/contribution-universe/pacman/pacman-contribution-graph*.svg|profile-system/generated/contribution-universe/minesweeper/minesweeper-contribution-graph*.svg|profile-system/generated/achievement-milestones/metrics/metrics-achievements.svg)
+                    [[ "$change_status" == M ]] || independent_only=false ;;
+                *) independent_only=false ;;
             esac
-        done < <(git diff --name-only -z "$publish_base" "$next_base")
-        if [[ "$website_only" != true ]]; then
+            # Avoid conflicts even if a future generator's ownership changes.
+            for file in "${files[@]}"; do
+                [[ "$file" != "$changed" ]] || independent_only=false
+            done
+        done < <(git diff --name-status --no-renames -z "$publish_base" "$next_base")
+        if [[ "$independent_only" != true ]]; then
             echo "Profile inputs or other files changed; regenerate from current main."
             break
         fi
-        echo "Only website source changed; replaying validated generated commits."
+        echo "Only independent website or artwork outputs changed; replaying validated generated commits."
         if ! git rebase --onto "$next_base" "$publish_base" HEAD; then
             git rebase --abort
             break
