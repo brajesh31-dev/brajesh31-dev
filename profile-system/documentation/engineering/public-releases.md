@@ -2,6 +2,31 @@
 
 Public releases verified.
 
+- [one-piece-fan-ui v0.2.0](<https://github.com/brajesh31-dev/one-piece-fan-ui/releases/tag/v0.2.0>) · 2026-12-27
+- [one-piece-fan-ui souvenir-islands-v0.2.0](<https://github.com/brajesh31-dev/one-piece-fan-ui/releases/tag/souvenir-islands-v0.2.0>) · 2026-12-27
+- [one-piece-fan-ui photo-journal-v0.2.0](<https://github.com/brajesh31-dev/one-piece-fan-ui/releases/tag/photo-journal-v0.2.0>) · 2026-12-27
+- [one-piece-fan-ui nautical-memory-v0.2.0](<https://github.com/brajesh31-dev/one-piece-fan-ui/releases/tag/nautical-memory-v0.2.0>) · 2026-12-27
+- [one-piece-fan-ui harbor-festival-poster-v0.2.0](<https://github.com/brajesh31-dev/one-piece-fan-ui/releases/tag/harbor-festival-poster-v0.2.0>) · 2026-12-27
+- [one-piece-fan-ui seashell-mosaic-v0.2.0](<https://github.com/brajesh31-dev/one-piece-fan-ui/releases/tag/seashell-mosaic-v0.2.0>) · 2026-12-27
+- [one-piece-fan-ui sail-swatch-v0.2.0](<https://github.com/brajesh31-dev/one-piece-fan-ui/releases/tag/sail-swatch-v0.2.0>) · 2026-12-27
+- [one-piece-fan-ui book-lending-v0.2.0](<https://github.com/brajesh31-dev/one-piece-fan-ui/releases/tag/book-lending-v0.2.0>) · 2026-12-27
+- [one-piece-fan-ui songbook-playlist-v0.2.0](<https://github.com/brajesh31-dev/one-piece-fan-ui/releases/tag/songbook-playlist-v0.2.0>) · 2026-12-27
+- [one-piece-fan-ui scrapbook-packing-v0.2.0](<https://github.com/brajesh31-dev/one-piece-fan-ui/releases/tag/scrapbook-packing-v0.2.0>) · 2026-12-27
+- [one-piece-fan-ui deck-bunting-v0.2.0](<https://github.com/brajesh31-dev/one-piece-fan-ui/releases/tag/deck-bunting-v0.2.0>) · 2026-12-27
+- [one-piece-fan-ui crew-roles-v0.2.0](<https://github.com/brajesh31-dev/one-piece-fan-ui/releases/tag/crew-roles-v0.2.0>) · 2026-12-27
+- [one-piece-fan-ui chore-rota-v0.2.0](<https://github.com/brajesh31-dev/one-piece-fan-ui/releases/tag/chore-rota-v0.2.0>) · 2026-12-27
+- [one-piece-fan-ui recipe-card-tokens-v0.2.0](<https://github.com/brajesh31-dev/one-piece-fan-ui/releases/tag/recipe-card-tokens-v0.2.0>) · 2026-12-27
+- [one-piece-fan-ui galley-tickets-v0.2.0](<https://github.com/brajesh31-dev/one-piece-fan-ui/releases/tag/galley-tickets-v0.2.0>) · 2026-12-27
+- [one-piece-fan-ui pantry-shelf-v0.2.0](<https://github.com/brajesh31-dev/one-piece-fan-ui/releases/tag/pantry-shelf-v0.2.0>) · 2026-12-27
+- [one-piece-fan-ui tea-tray-v0.2.0](<https://github.com/brajesh31-dev/one-piece-fan-ui/releases/tag/tea-tray-v0.2.0>) · 2026-12-27
+- [one-piece-fan-ui coastal-palette-v0.2.0](<https://github.com/brajesh31-dev/one-piece-fan-ui/releases/tag/coastal-palette-v0.2.0>) · 2026-12-27
+- [one-piece-fan-ui galley-menu-v0.2.0](<https://github.com/brajesh31-dev/one-piece-fan-ui/releases/tag/galley-menu-v0.2.0>) · 2026-12-27
+- [one-piece-fan-ui citrus-crates-v0.2.0](<https://github.com/brajesh31-dev/one-piece-fan-ui/releases/tag/citrus-crates-v0.2.0>) · 2026-12-27
+- [one-piece-fan-ui shell-catalog-v0.2.0](<https://github.com/brajesh31-dev/one-piece-fan-ui/releases/tag/shell-catalog-v0.2.0>) · 2026-12-27
+- [one-piece-fan-ui souvenir-tally-v0.2.0](<https://github.com/brajesh31-dev/one-piece-fan-ui/releases/tag/souvenir-tally-v0.2.0>) · 2026-12-27
+- [one-piece-fan-ui wax-seal-v0.2.0](<https://github.com/brajesh31-dev/one-piece-fan-ui/releases/tag/wax-seal-v0.2.0>) · 2026-12-27
+- [one-piece-fan-ui island-index-v0.2.0](<https://github.com/brajesh31-dev/one-piece-fan-ui/releases/tag/island-index-v0.2.0>) · 2026-12-27
+- [one-piece-fan-ui postcard-rack-v0.2.0](<https://github.com/brajesh31-dev/one-piece-fan-ui/releases/tag/postcard-rack-v0.2.0>) · 2026-12-27
 - [magical-girl-raising-project-restart-fan-ui v0.1.0](<https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui/releases/tag/v0.1.0>) · 2026-12-27
 - [magical-girl-raising-project-restart-fan-ui symbol-match-v0.1.0](<https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui/releases/tag/symbol-match-v0.1.0>) · 2026-12-27
 - [magical-girl-raising-project-restart-fan-ui star-mobile-v0.1.0](<https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui/releases/tag/star-mobile-v0.1.0>) · 2026-12-27
