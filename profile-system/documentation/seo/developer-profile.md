@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [magical-girl-raising-project-restart-fan-ui](<https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui>) · Unofficial pastel craft storybook UI: 25 dependency-free native controls for decorative paper, bead and textile models, fictional festival planning and toy puzzles. Responsive demos, typed source contracts and audited or
-- [Portfolio-Genesis](<https://github.com/brajesh31-dev/Portfolio-Genesis>) · BrajeshFolio developer portfolio and selected projects by Brajesh Kumar
+- [one-piece-fan-ui](<https://github.com/brajesh31-dev/one-piece-fan-ui>) · Unofficial One Piece-inspired nautical scrapbook: 25 dependency-free interactive UI controls with original illustrations, responsive native DOM demos, accessible patterns, typed contracts, tested code-only distribution a
 - [mintcoil-arcade-controls](<https://github.com/brajesh31-dev/mintcoil-arcade-controls>) · Original capsule-arcade UI controls with layered toy artwork, physically choreographed mechanisms and genuine native state. Zero runtime dependencies.
+- [magical-girl-raising-project-restart-fan-ui](<https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui>) · Unofficial pastel craft storybook UI: 25 dependency-free native controls for decorative paper, bead and textile models, fictional festival planning and toy puzzles. Responsive demos, typed source contracts and audited or
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
