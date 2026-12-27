@@ -122,6 +122,27 @@ class HeaderTests(unittest.TestCase):
                 record = json.loads(root.find(SVG + "metadata").text)
                 self.assertIn(record["displayValue"], [node.text for node in root.iter(SVG + "text")])
 
+    def test_changed_registry_preserves_last_verified_download_scope(self):
+        from copy import deepcopy
+        from header_public import build
+        snapshot=deepcopy(self.snapshot)
+        old=snapshot["sources"]["downloads"]["data"]
+        if not old:
+            self.skipTest("No prior verified download observation")
+        snapshot["sources"]["registry"]["data"]["packages"].append({
+            "name":"@brajesh31-dev/fixture-new-package","ownership":"organization",
+            "evidence":"https://registry.npmjs.org/@brajesh31-dev/fixture-new-package"})
+        snapshot["sources"]["downloads"]["status"]="failed"
+        view=present(self.config,header["local_records"](self.config,snapshot),
+                     self.config["achievements"],self.config["project"],self.config["production"])
+        pages,_,_=build(self.config,header["local_records"](self.config,snapshot),view)
+        for name in ("achievements","engineering-impact"):
+            metric=pages[name]["metrics"][3]
+            self.assertEqual(metric["value"],old["totals"]["30"])
+            self.assertEqual(metric["status"],"stale")
+            self.assertIn("cached",metric["scope"])
+            self.assertIn(str(len(old["packages"])),metric["scope"])
+
     def test_typing_sequence_and_reduced_motion(self):
         svg = ET.parse(SYSTEM / "generated/header/typing-animation/dark/typing.svg").getroot()
         phrases = [node.text for node in svg.iter(SVG + "text")][2:]
