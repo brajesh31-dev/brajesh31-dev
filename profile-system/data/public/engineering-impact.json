@@ -46,43 +46,39 @@
     {
       "metricId": "package-activity",
       "label": "npm packages",
-      "value": 557,
-      "displayValue": "557",
+      "value": 662,
+      "displayValue": "662",
       "unit": "count",
       "source": "npm Registry",
-      "scope": "1 personal · 556 organization",
+      "scope": "1 personal · 661 organization",
       "measurementPeriod": null,
-      "lastSuccessfulAt": "2026-12-23T22:57:52+00:00",
-      "lastAttemptedAt": "2026-12-23T22:57:52+00:00",
+      "lastSuccessfulAt": "2026-12-27T12:17:39+00:00",
+      "lastAttemptedAt": "2026-12-27T12:17:39+00:00",
       "verificationStatus": "verified",
       "status": "current",
       "evidenceUrl": "https://registry.npmjs.org/-/v1/search?text=maintainer%3Abrajesh31",
       "samples": [
-        557
+        662
       ]
     },
     {
       "metricId": "download-trend",
       "label": "npm downloads",
-      "value": 167826,
-      "displayValue": "167,826",
+      "value": 213424,
+      "displayValue": "213,424",
       "unit": "count",
       "source": "npm Downloads",
-      "scope": "Both accounts · 30 days through 2026-12-22",
+      "scope": "Both · 30 days through 2026-12-26",
       "measurementPeriod": {
-        "from": "2026-11-23",
-        "through": "2026-12-22"
+        "from": "2026-11-27",
+        "through": "2026-12-26"
       },
-      "lastSuccessfulAt": "2026-12-23T22:57:52+00:00",
-      "lastAttemptedAt": "2026-12-23T22:57:52+00:00",
+      "lastSuccessfulAt": "2026-12-27T12:17:39+00:00",
+      "lastAttemptedAt": "2026-12-27T12:17:39+00:00",
       "verificationStatus": "verified",
       "status": "current",
       "evidenceUrl": "https://docs.npmjs.com/about-the-public-npm-registry",
       "samples": [
-        10,
-        3,
-        1,
-        1,
         6,
         5,
         5,
@@ -108,7 +104,11 @@
         61592,
         18589,
         4713,
-        21940
+        21940,
+        4233,
+        3741,
+        1626,
+        36013
       ]
     }
   ],
@@ -871,6 +871,66 @@
       "firstPublicDate": "2026-12-17"
     },
     {
+      "name": "@brajesh31-dev/crown-gauge-balance-station",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcrown-gauge-balance-station",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/crown-gauge-chronograph-station",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcrown-gauge-chronograph-station",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/crown-gauge-crown-dial",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcrown-gauge-crown-dial",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/crown-gauge-escapement-latch",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcrown-gauge-escapement-latch",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/crown-gauge-jewel-tray",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcrown-gauge-jewel-tray",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/crown-gauge-micrometer-bench",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcrown-gauge-micrometer-bench",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/crown-gauge-movement-jig",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcrown-gauge-movement-jig",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/crown-gauge-optic-bench",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcrown-gauge-optic-bench",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/crown-gauge-trace-recorder",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcrown-gauge-trace-recorder",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/crown-gauge-ui",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcrown-gauge-ui",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
       "name": "@brajesh31-dev/curved-carousel",
       "ownership": "organization",
       "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcurved-carousel",
@@ -947,6 +1007,96 @@
       "ownership": "organization",
       "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fenamel-orbit-ui-wire-loop",
       "firstPublicDate": "2026-12-17"
+    },
+    {
+      "name": "@brajesh31-dev/estuary-archive-ui",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/estuary-archive-ui-beacon-sequence",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-beacon-sequence",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/estuary-archive-ui-bubble-level",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-bubble-level",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/estuary-archive-ui-current-vane",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-current-vane",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/estuary-archive-ui-depth-sampler",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-depth-sampler",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/estuary-archive-ui-field-timer",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-field-timer",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/estuary-archive-ui-ledger-seal",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-ledger-seal",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/estuary-archive-ui-quadrat-counter",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-quadrat-counter",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/estuary-archive-ui-sample-divider",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-sample-divider",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/estuary-archive-ui-sediment-strata",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-sediment-strata",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/estuary-archive-ui-specimen-carousel",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-specimen-carousel",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/estuary-archive-ui-station-comparator",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-station-comparator",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/estuary-archive-ui-survey-brush",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-survey-brush",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/estuary-archive-ui-tide-plot",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-tide-plot",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/estuary-archive-ui-transect-picker",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-transect-picker",
+      "firstPublicDate": "2026-12-26"
     },
     {
       "name": "@brajesh31-dev/exhibit-filter",
@@ -2665,6 +2815,156 @@
       "firstPublicDate": "2026-12-19"
     },
     {
+      "name": "@brajesh31-dev/rumble-binding-margin-planner",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-binding-margin-planner",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/rumble-bleed-calculator",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-bleed-calculator",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/rumble-color-separation-viewer",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-color-separation-viewer",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/rumble-column-grid-composer",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-column-grid-composer",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/rumble-crop-window",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-crop-window",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/rumble-die-cut-outline",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-die-cut-outline",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/rumble-dot-gain-curve",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-dot-gain-curve",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/rumble-fold-route",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-fold-route",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/rumble-footnote-index",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-footnote-index",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/rumble-grain-direction-guide",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-grain-direction-guide",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/rumble-halftone-screen",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-halftone-screen",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/rumble-ink-coverage-proof",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-ink-coverage-proof",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/rumble-ink-density-gauge",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-ink-density-gauge",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/rumble-knockout-proof",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-knockout-proof",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/rumble-letterpress-kerning-bench",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-letterpress-kerning-bench",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/rumble-page-creep-estimator",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-page-creep-estimator",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/rumble-press-code",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-press-code",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/rumble-press-queue",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-press-queue",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/rumble-press-sheet-nesting",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-press-sheet-nesting",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/rumble-print-run-counter",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-print-run-counter",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/rumble-proof-approval",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-proof-approval",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/rumble-registration-loupe",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-registration-loupe",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/rumble-signature-imposition",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-signature-imposition",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/rumble-spot-color-mixer",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-spot-color-mixer",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/rumble-type-scale-composer",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-type-scale-composer",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
       "name": "@brajesh31-dev/sable-observatory-ui",
       "ownership": "organization",
       "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fsable-observatory-ui",
@@ -2849,6 +3149,336 @@
       "ownership": "organization",
       "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fsealcurrent-ui-stone-cradle",
       "firstPublicDate": "2026-12-19"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-axis-mode-selector",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-axis-mode-selector",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-balance-rail",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-balance-rail",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-battery-stack",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-battery-stack",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-bench-assembly",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-bench-assembly",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-blueprint-navigator",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-blueprint-navigator",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-calibration-comparator",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-calibration-comparator",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-code-wheels",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-code-wheels",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-control-tray",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-control-tray",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-core-relay",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-core-relay",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-diagnostic-rack",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-diagnostic-rack",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-fault-flag",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-fault-flag",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-gear-ratio",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-gear-ratio",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-inspection-queue",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-inspection-queue",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-inspection-timer",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-inspection-timer",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-iris-coupler",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-iris-coupler",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-job-docket",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-job-docket",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-joint-envelope",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-joint-envelope",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-lens-calibration",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-lens-calibration",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-logic-bridge",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-logic-bridge",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-maintenance-clock",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-maintenance-clock",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-mode-memory",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-mode-memory",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-module-conveyor",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-module-conveyor",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-optic-gantry",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-optic-gantry",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-optical-tray",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-optical-tray",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-paint-cartridge",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-paint-cartridge",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-pivot-encoder",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-pivot-encoder",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-precision-cradle",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-precision-cradle",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-precision-split",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-precision-split",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-privacy-shield",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-privacy-shield",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-punch-tape",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-punch-tape",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-rack-position",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-rack-position",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-repair-history",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-repair-history",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-reset-coil",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-reset-coil",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-routing-matrix",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-routing-matrix",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-sample-purge",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-sample-purge",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-sensor-wake",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-sensor-wake",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-serial-stamp",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-serial-stamp",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-service-folio",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-service-folio",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-service-guard",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-service-guard",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-servo-trim",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-servo-trim",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-shift-drum",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-shift-drum",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-stencil-aperture",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-stencil-aperture",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-tool-dock",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-tool-dock",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-tool-rack-gauge",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-tool-rack-gauge",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-tool-tagger",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-tool-tagger",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-torque-limit",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-torque-limit",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-torque-trace",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-torque-trace",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-tray-transfer",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-tray-transfer",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-twin-tolerances",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-twin-tolerances",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-ui",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-ui",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-vent-hood",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-vent-hood",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-work-log",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-work-log",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-workbench-zoom",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-workbench-zoom",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-workcell-banner",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-workcell-banner",
+      "firstPublicDate": "2026-12-26"
+    },
+    {
+      "name": "@brajesh31-dev/servo-foundry-workcell-selector",
+      "ownership": "organization",
+      "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-workcell-selector",
+      "firstPublicDate": "2026-12-26"
     },
     {
       "name": "@brajesh31-dev/shelf-date-span",
