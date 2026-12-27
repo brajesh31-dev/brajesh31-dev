@@ -1,6 +1,8 @@
 """Compact organically seeded network with synchronized links and packets."""
 import math
 import re
+from collections import defaultdict
+from html import escape
 
 FRAMES=32
 PERIOD=26
@@ -44,7 +46,7 @@ def occupy(items):
     return positions
 
 
-def draw(c,snapshot,data):
+def draw_reference(c,snapshot,data):
     c.title("P R O J E C T  M A P","Everything I build, and how it connects",
             "Size is stars. Lines join projects that share a language or topics.",c.green)
     items=data["map"]
@@ -127,3 +129,59 @@ def draw(c,snapshot,data):
         x+=min(90,len(label)*7+29)
     c.text(1006,621,f'{len(items)} newest repositories',11,c.muted,"end",True)
 
+
+# Expanded maps keep all names legible using six nodes per horizontal cluster row.
+# Shared language is a bounded, visible edge; all cluster hubs share the profile spine.
+COLUMNS=6
+ROW_HEIGHT=68
+
+def clusters(data):
+    groups=defaultdict(list)
+    for repo in data["map"]:
+        groups[repo["language"]].append(repo)
+    return sorted(groups.items(),key=lambda pair:(-len(pair[1]),pair[0] or ""))
+
+def height(data):
+    if len(data["map"]) <= 10:
+        return 650
+    return 180+sum(35+ROW_HEIGHT*math.ceil(len(repos)/COLUMNS) for _,repos in clusters(data))
+
+def draw(c,snapshot,data):
+    if len(data["map"]) <= 10:
+        return draw_reference(c,snapshot,data)
+    c.title("P R O J E C T  M A P","Everything I build, and how it connects",
+            "Every dot is a real repository · stars set node size · language routes connect clusters.",c.green)
+    groups=clusters(data)
+    c.avatar_at(52,125,19,c.wire)
+    c.text(83,129,"@"+snapshot["username"],12,weight=700)
+    c.text(1004,129,f'{len(data["map"]):,} of {data["count"]:,} eligible public repositories',12,c.muted,"end",True)
+    c.path(f"M52 150V{c.height-25}",c.wire,2,'stroke-dasharray="4 5"')
+    y=155
+    index=0
+    for language,repos in groups:
+        color=c.paint(language)
+        c.path(f"M52 {y+15}H79",c.wire,1.5)
+        c.circle(52,y+15,5,color)
+        c.text(86,y+19,language or "Unclassified",14,c.color(language),weight=700,fit=390)
+        c.text(1003,y+19,f'{len(repos)} repositories',11,c.muted,"end",True)
+        y+=35
+        for offset in range(0,len(repos),COLUMNS):
+            row=repos[offset:offset+COLUMNS]
+            xs=[150+j*153 for j in range(len(row))]
+            cy=y+13
+            route=f"M52 {cy}H{xs[-1]}"
+            c.path(route,color,1.4,'stroke-opacity=".35" stroke-dasharray="5 5"')
+            if offset==0 and index<8:
+                c.signal(route,color,13+index,-index*.7,3)
+            for repo,x in zip(row,xs):
+                radius=8+min(6,math.sqrt(repo["stars"]))
+                c.add(f'<g data-map-node="{index}"><title>{escape(repo["name"])} · {repo["stars"]:,} stars</title>')
+                c.circle(x,cy,radius+5,color,extra='opacity=".11"')
+                c.circle(x,cy,radius,c.bg,color,'stroke-width="2.6"')
+                c.circle(x,cy,3,color)
+                c.text(x,cy+25,repo["name"],11,anchor="middle",fit=143,weight=700,outline=True)
+                c.text(x,cy+40,f'★ {repo["stars"]:,}',10,c.muted,"middle",True)
+                c.add("</g>")
+                index+=1
+            y+=ROW_HEIGHT
+    c.text(1005,c.height-13,f'{index:,} repositories · {len(groups)} language groups',11,c.muted,"end",True)
