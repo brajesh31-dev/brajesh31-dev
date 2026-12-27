@@ -76,7 +76,7 @@ def integer(value):
 
 
 def clean(text, limit):
-    return " ".join(str(text or "").split())[:limit]
+    return " ".join(str(text or "").split())[:limit].rstrip()
 
 
 def duration(value):
