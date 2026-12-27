@@ -142,8 +142,9 @@ def present(config, snapshot, achievements, project, production):
     active = data("githubTime")
     packages = data("registry").get("packages")
     downloads = data("downloads")
-    if packages is not None and sorted(p["name"] for p in packages) != downloads.get("packages"):
-        downloads = {}
+    # Keep the last complete verified total, but never describe its inventory as current.
+    download_mismatch = bool(downloads and packages is not None and
+                             sorted(p["name"] for p in packages) != downloads.get("packages"))
     events = [event for event in achievements["events"] if event["publicationStatus"] == "publish"]
     awards = [event["awardCategory"] for event in events if event["achievementType"] == "award"]
     wins = awards.count("win") + awards.count("track-win")
@@ -176,7 +177,8 @@ def present(config, snapshot, achievements, project, production):
         org_count = sum(package.get("ownership") == "organization" for package in packages)
         descriptions["npm-packages"] = f"{len(packages) - org_count} personal · {org_count} organization"
     if downloads:
-        descriptions["npm-downloads"] = f'Both · {window} days through {downloads["to"]}'
+        descriptions["npm-downloads"] = (f'Both · {window} days through {downloads["to"]}'
+                                         + (f' · cached {len(downloads.get("packages", []))} packages' if download_mismatch else ""))
     if not graph:
         descriptions["contributions"] = "Public 365-day calendar · collection pending"
     for key, source in {"followers": "github", "repositories": "github", "total-stars": "github",
@@ -187,7 +189,8 @@ def present(config, snapshot, achievements, project, production):
         attempts = [entry["lastAttemptedAt"] for entry in sources.values() if entry["lastAttemptedAt"]]
         if record["data"] and attempts and source_state(record, max(attempts), timedelta(hours=config["header"]["freshHours"])) == "stale":
             default = next(item[2] for metrics in config["statistics"].values() for item in metrics if item[0] == key)
-            descriptions[key] = descriptions.get(key, default) + " · cached"
+            if "cached" not in descriptions.get(key, default):
+                descriptions[key] = descriptions.get(key, default) + " · cached"
     panels = {
         "award-distribution": {"value": len(awards), "samples": [wins, runners, thirds],
                                "description": f"Wins · Runner-ups · Third: {wins} / {runners} / {thirds}"},
@@ -197,15 +200,14 @@ def present(config, snapshot, achievements, project, production):
                              "description": descriptions.get("npm-packages", "Personal + organization"),
                              "evidenceUrl": packages[0]["evidence"] if packages and len(packages) == 1 else None},
         "download-trend": {"value": npm_total, "samples": downloads.get("daily", [])[-window:],
-                           "description": f"Both accounts · {window} days" +
-                           (f' through {downloads["to"]}' if downloads else "")},
+                           "description": descriptions.get("npm-downloads", f"Both accounts · {window} days")},
     }
     selected = project["projects"][project["activeProject"]]
     for key, metric in {**production["metrics"], **selected["metrics"]}.items():
         panels[key] = metric if metric and metric["verificationStatus"] in {"verified", "dataset-verified"} else {
             "value": None, "samples": [],
         }
-    current = all(sources[key]["status"] == "current" for key in ("registry", "downloads"))
+    current = not download_mismatch and all(sources[key]["status"] == "current" for key in ("registry", "downloads"))
     attempts = [record["lastAttemptedAt"] for record in sources.values() if record["lastAttemptedAt"]]
     github_status = "🟠 Partial data" if github and attempts and source_state(
         sources["github"], max(attempts), timedelta(hours=config["header"]["freshHours"])
