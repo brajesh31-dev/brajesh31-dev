@@ -20,27 +20,27 @@
   ],
   "recentRepositories": [
     {
-      "name": "one-piece-fan-ui",
-      "url": "https://github.com/brajesh31-dev/one-piece-fan-ui",
-      "description": "Unofficial One Piece-inspired nautical scrapbook: 25 dependency-free interactive UI controls with original illustrations, responsive native DOM demos, accessible patterns, typed contracts, tested code-only distribution a",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-27T13:20:46+00:00",
+      "name": "wistoria-fan-ui",
+      "url": "https://github.com/brajesh31-dev/wistoria-fan-ui",
+      "description": "25 standalone interactive academy, paper puzzle and decorative geometry controls. Unofficial Wistoria-inspired gallery with dependency-free original JS/CSS, responsive demos, developer guides and tested local interaction",
+      "language": "HTML",
+      "pushedAt": "2026-12-27T22:17:48+00:00",
       "stars": 0
     },
     {
-      "name": "mintcoil-arcade-controls",
-      "url": "https://github.com/brajesh31-dev/mintcoil-arcade-controls",
-      "description": "Original capsule-arcade UI controls with layered toy artwork, physically choreographed mechanisms and genuine native state. Zero runtime dependencies.",
+      "name": "wild-last-boss-fan-ui",
+      "url": "https://github.com/brajesh31-dev/wild-last-boss-fan-ui",
+      "description": "Unofficial celestial atlas of 31 standalone interactive paper-craft, observatory and constellation puzzle controls. Original dependency-free JS/CSS, responsive illustrated demos, developer guides, typed selector contract",
       "language": "JavaScript",
-      "pushedAt": "2026-12-27T13:20:23+00:00",
+      "pushedAt": "2026-12-27T22:05:17+00:00",
       "stars": 0
     },
     {
-      "name": "magical-girl-raising-project-restart-fan-ui",
-      "url": "https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui",
-      "description": "Unofficial pastel craft storybook UI: 25 dependency-free native controls for decorative paper, bead and textile models, fictional festival planning and toy puzzles. Responsive demos, typed source contracts and audited or",
+      "name": "student-council-fan-ui",
+      "url": "https://github.com/brajesh31-dev/student-council-fan-ui",
+      "description": "25 standalone interactive paper and school-council demo controls: bulletin layouts, stationery, library models and puzzles. Unofficial fan gallery, dependency-free original JS/CSS, responsive demos and developer guides.",
       "language": "JavaScript",
-      "pushedAt": "2026-12-27T12:59:01+00:00",
+      "pushedAt": "2026-12-27T21:03:19+00:00",
       "stars": 0
     }
   ],
@@ -95,11 +95,11 @@
   "languages": [
     {
       "name": "JavaScript",
-      "repositories": 156
+      "repositories": 159
     },
     {
       "name": "HTML",
-      "repositories": 20
+      "repositories": 17
     },
     {
       "name": "Python",
@@ -127,21 +127,21 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-27T13:20:50+00:00",
-      "lastSuccessfulAt": "2026-12-27T13:20:50+00:00",
+      "lastAttemptedAt": "2026-12-27T22:17:49+00:00",
+      "lastSuccessfulAt": "2026-12-27T22:17:49+00:00",
       "errorCategory": null
     },
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-27T13:20:50+00:00",
-      "lastSuccessfulAt": "2026-12-27T13:20:50+00:00",
+      "lastAttemptedAt": "2026-12-27T22:17:49+00:00",
+      "lastSuccessfulAt": "2026-12-27T22:17:49+00:00",
       "errorCategory": null
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-27T13:20:50+00:00",
+      "lastAttemptedAt": "2026-12-27T22:17:49+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar"
     },
@@ -169,15 +169,15 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-27T13:20:50+00:00",
-      "lastSuccessfulAt": "2026-12-27T13:20:50+00:00",
+      "lastAttemptedAt": "2026-12-27T22:17:49+00:00",
+      "lastSuccessfulAt": "2026-12-27T22:17:49+00:00",
       "errorCategory": null
     },
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-27T13:20:50+00:00",
-      "lastSuccessfulAt": "2026-12-27T13:20:50+00:00",
+      "lastAttemptedAt": "2026-12-27T22:17:49+00:00",
+      "lastSuccessfulAt": "2026-12-27T22:17:49+00:00",
       "errorCategory": null
     },
     "achievements": {
