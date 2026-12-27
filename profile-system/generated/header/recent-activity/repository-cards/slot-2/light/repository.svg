@@ -1,17 +1,17 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="145" viewBox="0 0 380 145" role="img" aria-labelledby="title description">
-  <title id="title">mintcoil-arcade-controls</title>
-  <desc id="description">mintcoil-arcade-controls. Original capsule-arcade UI controls with layered toy artwork, physically choreographed mechanisms and genuine native state. Zero runtime dependencies.. JavaScript, 0 stars, pushed 2026-12-27.</desc>
-  <metadata>{"description":"Original capsule-arcade UI controls with layered toy artwork, physically choreographed mechanisms and genuine native state. Zero runtime dependencies.","language":"JavaScript","name":"mintcoil-arcade-controls","pushedAt":"2026-12-27T13:20:23+00:00","stars":0,"url":"https://github.com/brajesh31-dev/mintcoil-arcade-controls"}</metadata>
+  <title id="title">wild-last-boss-fan-ui</title>
+  <desc id="description">wild-last-boss-fan-ui. Unofficial celestial atlas of 31 standalone interactive paper-craft, observatory and constellation puzzle controls. Original dependency-free JS/CSS, responsive illustrated demos, developer guides, typed selector contract. JavaScript, 0 stars, pushed 2026-12-27.</desc>
+  <metadata>{"description":"Unofficial celestial atlas of 31 standalone interactive paper-craft, observatory and constellation puzzle controls. Original dependency-free JS/CSS, responsive illustrated demos, developer guides, typed selector contract","language":"JavaScript","name":"wild-last-boss-fan-ui","pushedAt":"2026-12-27T22:05:17+00:00","stars":0,"url":"https://github.com/brajesh31-dev/wild-last-boss-fan-ui"}</metadata>
   <rect x="0.5" y="0.5" width="379" height="144" rx="8" fill="#F6F8FA" stroke="#C5CDD8" />
   <g transform="translate(17 16) scale(1)">
     <path d="M3 4h7l2 3h9v13H3Z" fill="none" stroke="#785100" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
   </g>
-  <text x="49" y="34" font-size="19" fill="#1F2328" font-weight="770" font-family="system-ui, Helvetica, Arial, sans-serif">mintcoil-arcade-controls</text>
+  <text x="49" y="34" font-size="19" fill="#1F2328" font-weight="770" font-family="system-ui, Helvetica, Arial, sans-serif">wild-last-boss-fan-ui</text>
   <path d="M344 31l14-14m-8 0h8v8" fill="none" stroke="#785100" stroke-width="2" />
-  <text x="18" y="61" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">Original capsule-arcade UI controls with</text>
-  <text x="18" y="78" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">layered toy artwork, physically</text>
-  <text x="18" y="95" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">choreographed mechanisms and genuine…</text>
+  <text x="18" y="61" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">Unofficial celestial atlas of 31 standalone</text>
+  <text x="18" y="78" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">interactive paper-craft, observatory and</text>
+  <text x="18" y="95" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">constellation puzzle controls. Original…</text>
   <circle cx="21" cy="124" r="4" fill="#785100" />
   <text x="32" y="128" font-size="12" fill="#1F2328" font-weight="500" font-family="ui-monospace, Consolas, monospace">JavaScript · ★ 0 · 2026-12-27</text>
   <path d="M9 143H371" fill="none" stroke="#785100" stroke-width="2" />
