@@ -181,6 +181,10 @@ class HeaderTests(unittest.TestCase):
 
 
 class SourceTests(unittest.TestCase):
+    def test_truncated_public_text_has_no_trailing_whitespace(self):
+        self.assertEqual(api.clean('one two three', 8), 'one two')
+        self.assertEqual(api.clean(' one\n two ', 20), 'one two')
+
     def test_github_pagination_filters_private_and_deduplicates(self):
         def repo(identifier, **overrides):
             return dict(id=identifier, private=False, owner={"login": "demo"}, fork=False,
