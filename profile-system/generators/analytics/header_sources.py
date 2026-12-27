@@ -370,7 +370,12 @@ def npm_downloads(registry, windows, today, fetch=None):
         return days
 
     for item in packages.values():
-        for day, count in read(item).items():
+        try:
+            series = read(item)
+        except SourceError as error:
+            print(f"npm download history unavailable for {item['name']}: {error}; previous complete totals retained")
+            raise
+        for day, count in series.items():
             totals[day] += count
     return {"from": str(start), "to": str(end), "packages": sorted(packages), "daily": list(totals.values()),
             "totals": {str(days): sum(list(totals.values())[-days:]) for days in windows}}
