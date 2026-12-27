@@ -13,7 +13,7 @@ from generators.sections.project_universe.generate import (
 from generators.analytics.header_sources import SourceError
 from generators.analytics.project_universe import collect, selections
 from generators.sections.project_universe.canvas import Canvas, linguist_colors, luminance, rgb
-from generators.sections.project_universe import galaxy, map as project_map, solar
+from generators.sections.project_universe import galaxy, map as project_map, solar, metro
 from validation.checks.validate_svg import validate_svg
 
 USERNAME = "brajesh31-dev"
@@ -120,7 +120,8 @@ class ProjectUniverseTests(unittest.TestCase):
         self.assertEqual(updated.split(END)[1], b"\n\n## Unrelated section\n")
         current = (SYSTEM.parent / "README.md").read_bytes()
         snapshot = json.loads((SYSTEM / "data/public/project-universe.json").read_bytes())
-        self.assertEqual(current, replace(current, readme(selections(snapshot, LIMITS))))
+        actual_limits=json.loads((SYSTEM / "config/layout/project-universe/limits.json").read_bytes())
+        self.assertEqual(current, replace(current, readme(selections(snapshot, actual_limits))))
         for name in ("developer-dna", "github-network", "developer-activity-timeline"):
             self.assertNotIn(f"assets/{name}.svg".encode(), current)
             self.assertTrue((SYSTEM.parent / f"assets/{name}.svg").is_file())
@@ -156,7 +157,7 @@ class ProjectUniverseTests(unittest.TestCase):
                     content = path.read_bytes()
                     self.assertIn(b"prefers-reduced-motion", content)
                     self.assertIn(b"@keyframes", content)
-                    self.assertLess(len(content), 140000)
+                    self.assertLess(len(content), 1000000 if key in ("map", "metro") else 140000)
 
     def test_language_colors_remain_legible(self):
         known = linguist_colors()
@@ -206,11 +207,18 @@ class ProjectUniverseTests(unittest.TestCase):
         self.assertEqual(collect(USERNAME, initial, fetch), initial)
 
     def test_reference_canvas_and_ordered_galaxy_labels(self):
-        expected = {"constellation": 460, "launch": 350, "galaxy": 490, "map": 650, "divider": 30}
+        expected = {"constellation": 460, "launch": 350, "galaxy": 490, "divider": 30}
         for key,height in expected.items():
             for theme in ("dark","light"):
                 path=SYSTEM/f"generated/project-universe/{key}/{theme}/visual.svg"
                 self.assertEqual(validate_svg(path).get("viewBox"),f"0 0 1040 {height}")
+        snapshot=json.loads((SYSTEM / "data/public/project-universe.json").read_bytes())
+        actual_limits=json.loads((SYSTEM / "config/layout/project-universe/limits.json").read_bytes())
+        selection=selections(snapshot,actual_limits)
+        for key,module in (("metro",metro),("map",project_map)):
+            for theme in ("dark","light"):
+                path=SYSTEM/f"generated/project-universe/{key}/{theme}/visual.svg"
+                self.assertEqual(validate_svg(path).get("viewBox"),f"0 0 1040 {module.height(selection)}")
         objects=[(dict(name=f"project-{i}-with-a-long-name",stars=10000), "#444444",
                   89+i*8, i*.68) for i in range(10)]
         offsets=galaxy.label_positions(objects)
@@ -219,6 +227,27 @@ class ProjectUniverseTests(unittest.TestCase):
             rows=sorted(galaxy.arm_position(angle,radius,phase)[1]+offsets[i][frame][1]
                         for i,(_,_,radius,angle) in enumerate(objects))
             self.assertTrue(all(b-a>=18.99 for a,b in zip(rows,rows[1:])))
+
+    def test_full_map_and_expanded_metro_inventory(self):
+        configs={**LIMITS,"metro":80,"map":"all"}
+        fetch, _ = provider([[repo(i) for i in range(start,start+100)] for start in range(1,501,100)]+[[repo(501)]],501)
+        snapshot=collect(USERNAME,{},fetch)
+        selected=selections(snapshot,configs)
+        self.assertEqual(len(selected["map"]),501)
+        self.assertEqual(len(selected["metro"]),80)
+        for theme in ("dark","light"):
+            for key,mod,marker,count in (("map",project_map,b'data-map-node=',501),("metro",metro,b'data-station="true"',80)):
+                chart=Canvas(key,theme,"",mod.height(selected),{})
+                mod.draw(chart,snapshot,selected)
+                art=chart.image("Expanded public inventory")
+                self.assertEqual(art.count(marker),count)
+                self.assertLess(len(art),1000000)
+                self.assertIn(b"prefers-reduced-motion",art)
+                import tempfile
+                with tempfile.TemporaryDirectory() as folder:
+                    path=Path(folder)/"visual.svg"
+                    path.write_bytes(art)
+                    validate_svg(path)
 
     def test_dense_map_and_missing_byte_planets_render_without_dummies(self):
         items=[dict(id=i, name="repo-with-long-name-"*4+str(i), language="Future Language",
