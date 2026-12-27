@@ -4,29 +4,21 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-23T22:57:52+00:00",
-      "lastSuccessfulAt": "2026-12-23T22:57:52+00:00",
+      "lastAttemptedAt": "2026-12-27T12:17:39+00:00",
+      "lastSuccessfulAt": "2026-12-27T12:17:39+00:00",
       "errorCategory": null,
       "data": {
-        "followers": 61,
-        "repositories": 176,
-        "stars": 3,
+        "followers": 67,
+        "repositories": 208,
+        "stars": 4,
         "createdAt": "2025-01-27",
         "recent": [
           {
-            "name": "chitose-ramune-fan-ui",
-            "url": "https://github.com/brajesh31-dev/chitose-ramune-fan-ui",
-            "description": "Unofficial Chitose Is in the Ramune Bottle-inspired UI collection: 25 illustrated school festival, friendship and photo collage controls, responsive gallery and tests.",
+            "name": "magical-girl-raising-project-restart-fan-ui",
+            "url": "https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui",
+            "description": "Unofficial pastel craft storybook UI: 25 dependency-free native controls for decorative paper, bead and textile models, fictional festival planning and toy puzzles. Responsive demos, typed source contracts and audited or",
             "language": "HTML",
-            "pushedAt": "2026-12-23T21:54:06+00:00",
-            "stars": 0
-          },
-          {
-            "name": "ascendance-of-a-bookworm-fan-ui",
-            "url": "https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui",
-            "description": "Unofficial Ascendance of a Bookworm-inspired UI collection: 25 illustrated library, reading and bookbinding controls, responsive gallery and tests.",
-            "language": "HTML",
-            "pushedAt": "2026-12-23T21:17:49+00:00",
+            "pushedAt": "2026-12-27T12:17:39+00:00",
             "stars": 0
           },
           {
@@ -34,99 +26,107 @@
             "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
             "description": "BrajeshFolio developer portfolio and selected projects by Brajesh Kumar",
             "language": "HTML",
-            "pushedAt": "2026-12-23T20:51:05+00:00",
+            "pushedAt": "2026-12-27T10:39:19+00:00",
+            "stars": 0
+          },
+          {
+            "name": "mintcoil-arcade-controls",
+            "url": "https://github.com/brajesh31-dev/mintcoil-arcade-controls",
+            "description": "Original capsule-arcade UI controls with layered toy artwork, physically choreographed mechanisms and genuine native state. Zero runtime dependencies.",
+            "language": "JavaScript",
+            "pushedAt": "2026-12-27T10:22:34+00:00",
             "stars": 0
           }
         ],
         "latestCreated": [
           {
-            "id": 1509320100,
-            "name": "one-piece-fan-ui",
-            "url": "https://github.com/brajesh31-dev/one-piece-fan-ui",
-            "description": "Unofficial One Piece-inspired UI collection: 25 illustrated voyage scrapbook, galley, crew and craft controls, responsive gallery and tests.",
-            "language": "HTML",
-            "createdAt": "2026-12-23T22:34:35+00:00",
+            "id": 1513390599,
+            "name": "mintcoil-arcade-controls",
+            "url": "https://github.com/brajesh31-dev/mintcoil-arcade-controls",
+            "description": "Original capsule-arcade UI controls with layered toy artwork, physically choreographed mechanisms and genuine native state. Zero runtime dependencies.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-27T05:57:35+00:00",
             "stars": 0
           },
           {
-            "id": 1509290672,
-            "name": "aoashi-fan-ui",
-            "url": "https://github.com/brajesh31-dev/aoashi-fan-ui",
-            "description": "Unofficial Aoashi-inspired UI collection: 25 illustrated soccer, teamwork and club controls, responsive gallery and tests.",
-            "language": "HTML",
-            "createdAt": "2026-12-23T22:00:59+00:00",
+            "id": 1513342000,
+            "name": "jubilee-toon-controls",
+            "url": "https://github.com/brajesh31-dev/jubilee-toon-controls",
+            "description": "Original living-cartoon interface controls with elastic character motion, illustrated assets and real native state. Zero runtime dependencies.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-27T04:48:28+00:00",
             "stars": 0
           },
           {
-            "id": 1509261364,
-            "name": "chitose-ramune-fan-ui",
-            "url": "https://github.com/brajesh31-dev/chitose-ramune-fan-ui",
-            "description": "Unofficial Chitose Is in the Ramune Bottle-inspired UI collection: 25 illustrated school festival, friendship and photo collage controls, responsive gallery and tests.",
-            "language": "HTML",
-            "createdAt": "2026-12-23T21:29:03+00:00",
+            "id": 1513269840,
+            "name": "recoil-frame-controls",
+            "url": "https://github.com/brajesh31-dev/recoil-frame-controls",
+            "description": "Original anime-action UI controls with hand-keyed recoil, impact frames and zero runtime dependencies.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-27T03:03:39+00:00",
             "stars": 0
           },
           {
-            "id": 1509229369,
-            "name": "ascendance-of-a-bookworm-fan-ui",
-            "url": "https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui",
-            "description": "Unofficial Ascendance of a Bookworm-inspired UI collection: 25 illustrated library, reading and bookbinding controls, responsive gallery and tests.",
-            "language": "HTML",
-            "createdAt": "2026-12-23T20:55:46+00:00",
+            "id": 1513234545,
+            "name": "focal-drift-controls",
+            "url": "https://github.com/brajesh31-dev/focal-drift-controls",
+            "description": "36 original single-file optical-focus UI controls with native interaction, reversible close-up choreography and zero dependencies.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-27T02:09:06+00:00",
             "stars": 0
           },
           {
-            "id": 1509193137,
-            "name": "akane-banashi-fan-ui",
-            "url": "https://github.com/brajesh31-dev/akane-banashi-fan-ui",
-            "description": "Unofficial Akane-banashi-inspired UI collection: 25 illustrated rakugo storytelling, performance and rehearsal controls, responsive gallery and tests.",
-            "language": "HTML",
-            "createdAt": "2026-12-23T20:18:38+00:00",
+            "id": 1512973247,
+            "name": "grit-type-controls",
+            "url": "https://github.com/brajesh31-dev/grit-type-controls",
+            "description": "99 original kinetic-lettering UI controls: illustrated ink motion, native interaction, single-file JavaScript and zero dependencies.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-26T20:05:09+00:00",
             "stars": 0
           },
           {
-            "id": 1509151442,
-            "name": "jaadugar-fan-ui",
-            "url": "https://github.com/brajesh31-dev/jaadugar-fan-ui",
-            "description": "Unofficial Jaadugar: A Witch in Mongolia-inspired UI collection: 25 illustrated manuscript, textile and scholarship controls, responsive gallery and tests.",
-            "language": "HTML",
-            "createdAt": "2026-12-23T19:38:02+00:00",
+            "id": 1512580400,
+            "name": "glasswater-habitat-ui",
+            "url": "https://github.com/brajesh31-dev/glasswater-habitat-ui",
+            "description": "63 original, single-file aquatic UI controls — realistic glass, living specimens, reversible choreography, native semantics and zero runtime dependencies.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-26T13:38:10+00:00",
             "stars": 0
           },
           {
-            "id": 1509094492,
-            "name": "inept-villainess-fan-ui",
-            "url": "https://github.com/brajesh31-dev/inept-villainess-fan-ui",
-            "description": "Unofficial Though I Am an Inept Villainess-inspired UI collection: 25 illustrated palace stationery and craft controls, responsive gallery and tests.",
-            "language": "HTML",
-            "createdAt": "2026-12-23T18:45:47+00:00",
+            "id": 1512516679,
+            "name": "coral-reef-controls",
+            "url": "https://github.com/brajesh31-dev/coral-reef-controls",
+            "description": "Original marine-inspired UI controls whose coral, shells, jellyfish and shoals move with genuine local form values. Single-file web components with zero runtime dependencies.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-26T12:34:52+00:00",
             "stars": 0
           },
           {
-            "id": 1509047294,
-            "name": "polar-opposites-fan-ui",
-            "url": "https://github.com/brajesh31-dev/polar-opposites-fan-ui",
-            "description": "Unofficial You and I Are Polar Opposites-inspired UI collection: 25 illustrated friendship and everyday campus controls, responsive gallery and tests.",
-            "language": "HTML",
-            "createdAt": "2026-12-23T18:04:10+00:00",
+            "id": 1512457352,
+            "name": "velvet-stage-controls",
+            "url": "https://github.com/brajesh31-dev/velvet-stage-controls",
+            "description": "71 original theatre-inspired UI controls: curtains, spotlight shutters, fly ropes and real stage cues. Single-file web components, zero runtime dependencies.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-26T11:32:02+00:00",
             "stars": 0
           },
           {
-            "id": 1509001712,
-            "name": "agents-of-four-seasons-fan-ui",
-            "url": "https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui",
-            "description": "Unofficial Agents of the Four Seasons-inspired UI collection: 25 illustrated seasonal almanac and garden controls, responsive gallery and tests.",
-            "language": "HTML",
-            "createdAt": "2026-12-23T17:25:54+00:00",
+            "id": 1512396693,
+            "name": "cinder-forge-controls",
+            "url": "https://github.com/brajesh31-dev/cinder-forge-controls",
+            "description": "53 original forge-inspired UI controls: hammer, tongs, bellows and ember mechanisms respond to real form state. Single-file web components with zero runtime dependencies.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-26T10:25:19+00:00",
             "stars": 0
           },
           {
-            "id": 1508948994,
-            "name": "classroom-of-the-elite-fan-ui",
-            "url": "https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui",
-            "description": "Unofficial Classroom of the Elite-inspired UI collection: 25 illustrated academic and campus controls, responsive gallery and tests.",
-            "language": "HTML",
-            "createdAt": "2026-12-23T16:43:04+00:00",
+            "id": 1512351019,
+            "name": "bloom-chamber-controls",
+            "url": "https://github.com/brajesh31-dev/bloom-chamber-controls",
+            "description": "71 original botanical UI controls: leaves, petals, roots and seeds move with genuine form state. Single-file web components with zero runtime dependencies.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-26T09:33:54+00:00",
             "stars": 0
           }
         ],
@@ -177,8 +177,12 @@
           "baregrid-ui",
           "basalt-dispatch-ui",
           "bento-chapter-ui",
+          "bias-atelier-ui",
           "black-clover-fan-ui",
+          "bleach-fan-ui",
+          "bloom-chamber-controls",
           "blue-box-fan-ui",
+          "braj-studio-ui",
           "brajesh31-dev",
           "caliper-study-ui",
           "celadon-detent-ui",
@@ -186,28 +190,39 @@
           "chitose-ramune-fan-ui",
           "chroma-crucible-ui",
           "chromaforge-transit-ui",
+          "cinder-forge-controls",
           "cinderfolio-ui",
           "cinnabar-inlay-ui",
           "classroom-of-the-elite-fan-ui",
+          "cold-sato-san-fan-ui",
           "colossuskit-ui",
           "convvit-vision",
+          "coral-reef-controls",
           "cragforge-3d",
+          "crown-gauge-ui",
+          "detective-is-already-dead-fan-ui",
           "dr-stone-fan-ui",
           "dragon-ball-super-fan-ui",
           "eigenspace-pca",
           "enamel-orbit-ui",
+          "estuary-archive-ui",
           "feldspar-lab-ui",
           "fencecraft-3d",
           "fieldplate-gallery-grid",
           "firefly-wedding-fan-ui",
           "floramesh-js",
+          "focal-drift-controls",
           "foldwater-ui",
           "foliodepth-ui",
           "framepulse-3d",
+          "freewheel-studio-ui",
           "frieren-fan-ui",
           "frost-signal-ui",
           "garnet-console-ui",
           "glasshouse-index-ui",
+          "glasswater-habitat-ui",
+          "glint-relay-controls",
+          "grit-type-controls",
           "halation-bench-ui",
           "halftone-relay-ui",
           "headland-cards",
@@ -215,10 +230,13 @@
           "hushgrid-ui",
           "indexwell-ui",
           "inept-villainess-fan-ui",
+          "ink-impact-controls",
+          "ink-impact-ui",
           "ink-meridian-ui",
           "ion-canticle-ui",
           "iris-cabinet-ui",
           "jaadugar-fan-ui",
+          "jubilee-toon-controls",
           "juniper-abacus-ui",
           "kelp-ledger-ui",
           "keyaudit-web",
@@ -231,6 +249,7 @@
           "koma-press-ui",
           "komorebi-field-ui",
           "lacquer-score-ui",
+          "laid-off-mage-fan-ui",
           "lantern-current-ui",
           "lantern-ledger-ui",
           "lantern-market-ui",
@@ -240,22 +259,27 @@
           "lumen-weir-ui",
           "macrolens-ai",
           "magical-girl-raising-project-restart-fan-ui",
+          "marble-flux-controls",
           "marrowtide-ui",
           "masonkit-ui",
           "mezzotint-rail-ui",
+          "mica-assembly-ui",
           "mica-rain-ui",
           "mineral-relay-ui",
+          "mintcoil-arcade-controls",
           "monsoon-terminal-ui",
           "moonkiln-ui",
           "mori-neko-cafe-ui",
           "moss-circuit-ui",
           "night-arc-carousel",
+          "nimbus-field-ui",
           "one-piece-fan-ui",
           "opal-archive-ui",
           "oralvision-ai",
           "orbit-loom-ui",
           "papersignal-ui",
           "peelward-ui",
+          "pixel-verb-ui",
           "pocketfold-ui",
           "polar-opposites-fan-ui",
           "porcelain-parcel-ui",
@@ -265,19 +289,23 @@
           "rally-panel-ui",
           "ramparts-of-ice-fan-ui",
           "ranma-half-fan-ui",
+          "recoil-frame-controls",
           "recurledger",
           "relay-canopy-ui",
           "relickit-ui",
           "rezero-fan-ui",
           "rime-atrium-ui",
           "rivet-aspect-ui",
+          "rumble-press-ui",
           "sable-observatory-ui",
           "schemforge",
           "screenprint-relay-ui",
           "sealcurrent-ui",
+          "servo-foundry-ui",
           "shoji-reservoir-ui",
           "shotreel-3d",
           "signal-atlas-ui",
+          "silvergrain-lab-ui",
           "sketchdeck-studio",
           "skillforge-ai",
           "slate-causeway-ui",
@@ -285,6 +313,7 @@
           "soot-binding-ui",
           "sora-observatory-ui",
           "specimen-meridian-ui",
+          "sprite-surge-controls",
           "stencilkit-ui",
           "strata-roll",
           "student-council-fan-ui",
@@ -300,22 +329,25 @@
           "type-reveal-studio",
           "vapordeck-ui",
           "vela-nav",
+          "velvet-stage-controls",
           "verdigris-index-ui",
           "vermilion-switchboard-ui",
+          "wild-last-boss-fan-ui",
           "windowlight-ui",
           "wistoria-fan-ui",
           "witch-hat-atelier-fan-ui",
+          "witch-letter-atelier-fan-ui",
           "yoru-lantern-ui",
           "yume-library-ui"
         ],
         "languages": [
           {
             "name": "JavaScript",
-            "repositories": 107
+            "repositories": 155
           },
           {
             "name": "HTML",
-            "repositories": 38
+            "repositories": 21
           },
           {
             "name": "Python",
@@ -344,19 +376,19 @@
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-23T22:57:52+00:00",
-      "lastSuccessfulAt": "2026-12-23T22:57:52+00:00",
+      "lastAttemptedAt": "2026-12-27T12:17:39+00:00",
+      "lastSuccessfulAt": "2026-12-27T12:17:39+00:00",
       "errorCategory": null,
       "data": {
         "total": 68,
-        "from": "2025-12-24",
-        "to": "2026-12-23"
+        "from": "2025-12-28",
+        "to": "2026-12-27"
       }
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-23T22:57:52+00:00",
+      "lastAttemptedAt": "2026-12-27T12:17:39+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar",
       "data": {
@@ -706,8 +738,8 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-23T22:57:52+00:00",
-      "lastSuccessfulAt": "2026-12-23T22:57:52+00:00",
+      "lastAttemptedAt": "2026-12-27T12:17:39+00:00",
+      "lastSuccessfulAt": "2026-12-27T12:17:39+00:00",
       "errorCategory": null,
       "data": {
         "packages": [
@@ -1468,6 +1500,66 @@
             "firstPublicDate": "2026-12-17"
           },
           {
+            "name": "@brajesh31-dev/crown-gauge-balance-station",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcrown-gauge-balance-station",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/crown-gauge-chronograph-station",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcrown-gauge-chronograph-station",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/crown-gauge-crown-dial",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcrown-gauge-crown-dial",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/crown-gauge-escapement-latch",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcrown-gauge-escapement-latch",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/crown-gauge-jewel-tray",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcrown-gauge-jewel-tray",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/crown-gauge-micrometer-bench",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcrown-gauge-micrometer-bench",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/crown-gauge-movement-jig",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcrown-gauge-movement-jig",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/crown-gauge-optic-bench",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcrown-gauge-optic-bench",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/crown-gauge-trace-recorder",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcrown-gauge-trace-recorder",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/crown-gauge-ui",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcrown-gauge-ui",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
             "name": "@brajesh31-dev/curved-carousel",
             "ownership": "organization",
             "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fcurved-carousel",
@@ -1544,6 +1636,96 @@
             "ownership": "organization",
             "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fenamel-orbit-ui-wire-loop",
             "firstPublicDate": "2026-12-17"
+          },
+          {
+            "name": "@brajesh31-dev/estuary-archive-ui",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/estuary-archive-ui-beacon-sequence",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-beacon-sequence",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/estuary-archive-ui-bubble-level",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-bubble-level",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/estuary-archive-ui-current-vane",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-current-vane",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/estuary-archive-ui-depth-sampler",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-depth-sampler",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/estuary-archive-ui-field-timer",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-field-timer",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/estuary-archive-ui-ledger-seal",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-ledger-seal",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/estuary-archive-ui-quadrat-counter",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-quadrat-counter",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/estuary-archive-ui-sample-divider",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-sample-divider",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/estuary-archive-ui-sediment-strata",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-sediment-strata",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/estuary-archive-ui-specimen-carousel",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-specimen-carousel",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/estuary-archive-ui-station-comparator",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-station-comparator",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/estuary-archive-ui-survey-brush",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-survey-brush",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/estuary-archive-ui-tide-plot",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-tide-plot",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/estuary-archive-ui-transect-picker",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Festuary-archive-ui-transect-picker",
+            "firstPublicDate": "2026-12-26"
           },
           {
             "name": "@brajesh31-dev/exhibit-filter",
@@ -3262,6 +3444,156 @@
             "firstPublicDate": "2026-12-19"
           },
           {
+            "name": "@brajesh31-dev/rumble-binding-margin-planner",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-binding-margin-planner",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/rumble-bleed-calculator",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-bleed-calculator",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/rumble-color-separation-viewer",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-color-separation-viewer",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/rumble-column-grid-composer",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-column-grid-composer",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/rumble-crop-window",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-crop-window",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/rumble-die-cut-outline",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-die-cut-outline",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/rumble-dot-gain-curve",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-dot-gain-curve",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/rumble-fold-route",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-fold-route",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/rumble-footnote-index",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-footnote-index",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/rumble-grain-direction-guide",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-grain-direction-guide",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/rumble-halftone-screen",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-halftone-screen",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/rumble-ink-coverage-proof",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-ink-coverage-proof",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/rumble-ink-density-gauge",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-ink-density-gauge",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/rumble-knockout-proof",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-knockout-proof",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/rumble-letterpress-kerning-bench",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-letterpress-kerning-bench",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/rumble-page-creep-estimator",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-page-creep-estimator",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/rumble-press-code",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-press-code",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/rumble-press-queue",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-press-queue",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/rumble-press-sheet-nesting",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-press-sheet-nesting",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/rumble-print-run-counter",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-print-run-counter",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/rumble-proof-approval",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-proof-approval",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/rumble-registration-loupe",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-registration-loupe",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/rumble-signature-imposition",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-signature-imposition",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/rumble-spot-color-mixer",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-spot-color-mixer",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/rumble-type-scale-composer",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Frumble-type-scale-composer",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
             "name": "@brajesh31-dev/sable-observatory-ui",
             "ownership": "organization",
             "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fsable-observatory-ui",
@@ -3446,6 +3778,336 @@
             "ownership": "organization",
             "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fsealcurrent-ui-stone-cradle",
             "firstPublicDate": "2026-12-19"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-axis-mode-selector",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-axis-mode-selector",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-balance-rail",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-balance-rail",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-battery-stack",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-battery-stack",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-bench-assembly",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-bench-assembly",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-blueprint-navigator",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-blueprint-navigator",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-calibration-comparator",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-calibration-comparator",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-code-wheels",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-code-wheels",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-control-tray",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-control-tray",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-core-relay",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-core-relay",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-diagnostic-rack",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-diagnostic-rack",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-fault-flag",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-fault-flag",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-gear-ratio",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-gear-ratio",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-inspection-queue",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-inspection-queue",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-inspection-timer",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-inspection-timer",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-iris-coupler",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-iris-coupler",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-job-docket",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-job-docket",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-joint-envelope",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-joint-envelope",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-lens-calibration",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-lens-calibration",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-logic-bridge",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-logic-bridge",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-maintenance-clock",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-maintenance-clock",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-mode-memory",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-mode-memory",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-module-conveyor",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-module-conveyor",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-optic-gantry",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-optic-gantry",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-optical-tray",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-optical-tray",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-paint-cartridge",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-paint-cartridge",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-pivot-encoder",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-pivot-encoder",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-precision-cradle",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-precision-cradle",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-precision-split",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-precision-split",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-privacy-shield",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-privacy-shield",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-punch-tape",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-punch-tape",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-rack-position",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-rack-position",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-repair-history",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-repair-history",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-reset-coil",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-reset-coil",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-routing-matrix",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-routing-matrix",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-sample-purge",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-sample-purge",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-sensor-wake",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-sensor-wake",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-serial-stamp",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-serial-stamp",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-service-folio",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-service-folio",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-service-guard",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-service-guard",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-servo-trim",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-servo-trim",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-shift-drum",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-shift-drum",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-stencil-aperture",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-stencil-aperture",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-tool-dock",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-tool-dock",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-tool-rack-gauge",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-tool-rack-gauge",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-tool-tagger",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-tool-tagger",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-torque-limit",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-torque-limit",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-torque-trace",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-torque-trace",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-tray-transfer",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-tray-transfer",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-twin-tolerances",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-twin-tolerances",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-ui",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-ui",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-vent-hood",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-vent-hood",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-work-log",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-work-log",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-workbench-zoom",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-workbench-zoom",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-workcell-banner",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-workcell-banner",
+            "firstPublicDate": "2026-12-26"
+          },
+          {
+            "name": "@brajesh31-dev/servo-foundry-workcell-selector",
+            "ownership": "organization",
+            "evidence": "https://registry.npmjs.org/%40brajesh31-dev%2Fservo-foundry-workcell-selector",
+            "firstPublicDate": "2026-12-26"
           },
           {
             "name": "@brajesh31-dev/shelf-date-span",
@@ -4059,12 +4721,12 @@
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-23T22:57:52+00:00",
-      "lastSuccessfulAt": "2026-12-23T22:57:52+00:00",
+      "lastAttemptedAt": "2026-12-27T12:17:39+00:00",
+      "lastSuccessfulAt": "2026-12-27T12:17:39+00:00",
       "errorCategory": null,
       "data": {
-        "from": "2026-09-24",
-        "to": "2026-12-22",
+        "from": "2026-09-28",
+        "to": "2026-12-26",
         "packages": [
           "@brajesh31-dev/accession-label-composer",
           "@brajesh31-dev/accession-timeline",
@@ -4192,6 +4854,16 @@
           "@brajesh31-dev/counter",
           "@brajesh31-dev/crate-layout",
           "@brajesh31-dev/crop-frame",
+          "@brajesh31-dev/crown-gauge-balance-station",
+          "@brajesh31-dev/crown-gauge-chronograph-station",
+          "@brajesh31-dev/crown-gauge-crown-dial",
+          "@brajesh31-dev/crown-gauge-escapement-latch",
+          "@brajesh31-dev/crown-gauge-jewel-tray",
+          "@brajesh31-dev/crown-gauge-micrometer-bench",
+          "@brajesh31-dev/crown-gauge-movement-jig",
+          "@brajesh31-dev/crown-gauge-optic-bench",
+          "@brajesh31-dev/crown-gauge-trace-recorder",
+          "@brajesh31-dev/crown-gauge-ui",
           "@brajesh31-dev/curved-carousel",
           "@brajesh31-dev/custody-trail",
           "@brajesh31-dev/display-fit-gauge",
@@ -4205,6 +4877,21 @@
           "@brajesh31-dev/enamel-orbit-ui-glass-clarity",
           "@brajesh31-dev/enamel-orbit-ui-sector-gauge",
           "@brajesh31-dev/enamel-orbit-ui-wire-loop",
+          "@brajesh31-dev/estuary-archive-ui",
+          "@brajesh31-dev/estuary-archive-ui-beacon-sequence",
+          "@brajesh31-dev/estuary-archive-ui-bubble-level",
+          "@brajesh31-dev/estuary-archive-ui-current-vane",
+          "@brajesh31-dev/estuary-archive-ui-depth-sampler",
+          "@brajesh31-dev/estuary-archive-ui-field-timer",
+          "@brajesh31-dev/estuary-archive-ui-ledger-seal",
+          "@brajesh31-dev/estuary-archive-ui-quadrat-counter",
+          "@brajesh31-dev/estuary-archive-ui-sample-divider",
+          "@brajesh31-dev/estuary-archive-ui-sediment-strata",
+          "@brajesh31-dev/estuary-archive-ui-specimen-carousel",
+          "@brajesh31-dev/estuary-archive-ui-station-comparator",
+          "@brajesh31-dev/estuary-archive-ui-survey-brush",
+          "@brajesh31-dev/estuary-archive-ui-tide-plot",
+          "@brajesh31-dev/estuary-archive-ui-transect-picker",
           "@brajesh31-dev/exhibit-filter",
           "@brajesh31-dev/exhibition-sequence",
           "@brajesh31-dev/expand-image-cards",
@@ -4491,6 +5178,31 @@
           "@brajesh31-dev/rime-atrium-ui-dose-budget",
           "@brajesh31-dev/rime-atrium-ui-frost-vent",
           "@brajesh31-dev/rime-atrium-ui-light-window",
+          "@brajesh31-dev/rumble-binding-margin-planner",
+          "@brajesh31-dev/rumble-bleed-calculator",
+          "@brajesh31-dev/rumble-color-separation-viewer",
+          "@brajesh31-dev/rumble-column-grid-composer",
+          "@brajesh31-dev/rumble-crop-window",
+          "@brajesh31-dev/rumble-die-cut-outline",
+          "@brajesh31-dev/rumble-dot-gain-curve",
+          "@brajesh31-dev/rumble-fold-route",
+          "@brajesh31-dev/rumble-footnote-index",
+          "@brajesh31-dev/rumble-grain-direction-guide",
+          "@brajesh31-dev/rumble-halftone-screen",
+          "@brajesh31-dev/rumble-ink-coverage-proof",
+          "@brajesh31-dev/rumble-ink-density-gauge",
+          "@brajesh31-dev/rumble-knockout-proof",
+          "@brajesh31-dev/rumble-letterpress-kerning-bench",
+          "@brajesh31-dev/rumble-page-creep-estimator",
+          "@brajesh31-dev/rumble-press-code",
+          "@brajesh31-dev/rumble-press-queue",
+          "@brajesh31-dev/rumble-press-sheet-nesting",
+          "@brajesh31-dev/rumble-print-run-counter",
+          "@brajesh31-dev/rumble-proof-approval",
+          "@brajesh31-dev/rumble-registration-loupe",
+          "@brajesh31-dev/rumble-signature-imposition",
+          "@brajesh31-dev/rumble-spot-color-mixer",
+          "@brajesh31-dev/rumble-type-scale-composer",
           "@brajesh31-dev/sable-observatory-ui",
           "@brajesh31-dev/sable-observatory-ui-aperture-wheel",
           "@brajesh31-dev/sable-observatory-ui-declination-yoke",
@@ -4522,6 +5234,61 @@
           "@brajesh31-dev/sealcurrent-ui-seal-impression",
           "@brajesh31-dev/sealcurrent-ui-silk-tension",
           "@brajesh31-dev/sealcurrent-ui-stone-cradle",
+          "@brajesh31-dev/servo-foundry-axis-mode-selector",
+          "@brajesh31-dev/servo-foundry-balance-rail",
+          "@brajesh31-dev/servo-foundry-battery-stack",
+          "@brajesh31-dev/servo-foundry-bench-assembly",
+          "@brajesh31-dev/servo-foundry-blueprint-navigator",
+          "@brajesh31-dev/servo-foundry-calibration-comparator",
+          "@brajesh31-dev/servo-foundry-code-wheels",
+          "@brajesh31-dev/servo-foundry-control-tray",
+          "@brajesh31-dev/servo-foundry-core-relay",
+          "@brajesh31-dev/servo-foundry-diagnostic-rack",
+          "@brajesh31-dev/servo-foundry-fault-flag",
+          "@brajesh31-dev/servo-foundry-gear-ratio",
+          "@brajesh31-dev/servo-foundry-inspection-queue",
+          "@brajesh31-dev/servo-foundry-inspection-timer",
+          "@brajesh31-dev/servo-foundry-iris-coupler",
+          "@brajesh31-dev/servo-foundry-job-docket",
+          "@brajesh31-dev/servo-foundry-joint-envelope",
+          "@brajesh31-dev/servo-foundry-lens-calibration",
+          "@brajesh31-dev/servo-foundry-logic-bridge",
+          "@brajesh31-dev/servo-foundry-maintenance-clock",
+          "@brajesh31-dev/servo-foundry-mode-memory",
+          "@brajesh31-dev/servo-foundry-module-conveyor",
+          "@brajesh31-dev/servo-foundry-optic-gantry",
+          "@brajesh31-dev/servo-foundry-optical-tray",
+          "@brajesh31-dev/servo-foundry-paint-cartridge",
+          "@brajesh31-dev/servo-foundry-pivot-encoder",
+          "@brajesh31-dev/servo-foundry-precision-cradle",
+          "@brajesh31-dev/servo-foundry-precision-split",
+          "@brajesh31-dev/servo-foundry-privacy-shield",
+          "@brajesh31-dev/servo-foundry-punch-tape",
+          "@brajesh31-dev/servo-foundry-rack-position",
+          "@brajesh31-dev/servo-foundry-repair-history",
+          "@brajesh31-dev/servo-foundry-reset-coil",
+          "@brajesh31-dev/servo-foundry-routing-matrix",
+          "@brajesh31-dev/servo-foundry-sample-purge",
+          "@brajesh31-dev/servo-foundry-sensor-wake",
+          "@brajesh31-dev/servo-foundry-serial-stamp",
+          "@brajesh31-dev/servo-foundry-service-folio",
+          "@brajesh31-dev/servo-foundry-service-guard",
+          "@brajesh31-dev/servo-foundry-servo-trim",
+          "@brajesh31-dev/servo-foundry-shift-drum",
+          "@brajesh31-dev/servo-foundry-stencil-aperture",
+          "@brajesh31-dev/servo-foundry-tool-dock",
+          "@brajesh31-dev/servo-foundry-tool-rack-gauge",
+          "@brajesh31-dev/servo-foundry-tool-tagger",
+          "@brajesh31-dev/servo-foundry-torque-limit",
+          "@brajesh31-dev/servo-foundry-torque-trace",
+          "@brajesh31-dev/servo-foundry-tray-transfer",
+          "@brajesh31-dev/servo-foundry-twin-tolerances",
+          "@brajesh31-dev/servo-foundry-ui",
+          "@brajesh31-dev/servo-foundry-vent-hood",
+          "@brajesh31-dev/servo-foundry-work-log",
+          "@brajesh31-dev/servo-foundry-workbench-zoom",
+          "@brajesh31-dev/servo-foundry-workcell-banner",
+          "@brajesh31-dev/servo-foundry-workcell-selector",
           "@brajesh31-dev/shelf-date-span",
           "@brajesh31-dev/shelf-pagination",
           "@brajesh31-dev/shoji-reservoir-ui",
@@ -4678,10 +5445,6 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           315,
           19,
           11,
@@ -4714,12 +5477,16 @@
           61592,
           18589,
           4713,
-          21940
+          21940,
+          4233,
+          3741,
+          1626,
+          36013
         ],
         "totals": {
-          "7": 167724,
-          "30": 167826,
-          "90": 168171
+          "7": 90855,
+          "30": 213424,
+          "90": 213784
         }
       }
     }
