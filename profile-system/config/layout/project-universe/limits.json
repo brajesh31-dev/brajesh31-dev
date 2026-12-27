@@ -4,6 +4,6 @@
   "galaxy": 10,
   "moons": 10,
   "comets": 3,
-  "metro": 10,
-  "map": 10
+  "metro": 80,
+  "map": "all"
 }
