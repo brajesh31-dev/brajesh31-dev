@@ -123,12 +123,12 @@ def documentation(snapshot, data):
         for repo in repository_rows(key, data):
             lines.append(f'- [{repo["name"]}]({repo["url"]}) · {repo["createdAt"][:10]} · {repo["language"] or "Unclassified"} · {repo["stars"]} stars')
             if key == "launch" and repo["description"]:
-                lines.append(f'  {repo["description"]}')
+                lines.append(f'  {repo["description"].rstrip()}')
         lines.append("")
     lines.extend(("## Public inventory", "", "[Machine-readable repository snapshot](../../data/public/project-universe.json)", ""))
     for repo in sorted(snapshot["repositories"], key=lambda r: (r["createdAt"], r["id"]), reverse=True):
         titles = ", ".join(repo["languages"]) or "No detected language bytes"
-        description = f' — {repo["description"]}' if repo["description"] else ""
+        description = f' — {repo["description"].rstrip()}' if repo["description"].strip() else ""
         lines.append(f'- [{repo["name"]}]({repo["url"]}) · {repo["createdAt"][:10]} · {titles}{description}')
     lines.extend(("", "Colors use [GitHub Linguist v9.3.0](https://github.com/github-linguist/linguist/blob/v9.3.0/lib/linguist/languages.yml) when available. "
                   "Other languages use a stable theme-adjusted color. Text initials identify languages without a bundled authentic icon.", ""))
