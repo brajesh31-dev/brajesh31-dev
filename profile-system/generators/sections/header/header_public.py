@@ -34,6 +34,10 @@ def build(config, snapshot, view):
         provider_data = provider["data"] or {}
         entry = entry or {}
         status = source_state(provider, latest, freshness) if latest else provider["status"]
+        if source == "downloads" and provider_data:
+            packages = (snapshot["sources"]["registry"]["data"] or {}).get("packages")
+            if packages is not None and sorted(p["name"] for p in packages) != provider_data.get("packages"):
+                status = "stale"
         measurement = entry.get("measurementPeriod")
         if measurement is None and "from" in provider_data:
             start = provider_data["from"]
