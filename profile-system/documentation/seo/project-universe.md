@@ -2,145 +2,446 @@
 
 Animated repository visualizations for [Brajesh Kumar](https://github.com/brajesh31-dev) (brajesh31-dev, previously brajesh31).
 
-177 public repositories on GitHub. The visualization inventory covers 177 eligible repositories with 3 stars.
+208 public repositories on GitHub. The visualization inventory covers 208 eligible repositories with 4 stars.
 
 The inventory includes the profile repository when eligible. Recent views exclude forks, archived and disabled repositories. Newness follows repository creation time. Language totals sum GitHub language bytes across eligible repositories.
 
-Published snapshot verified 2026-12-23T23:28:50+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
+Published snapshot verified 2026-12-27T12:55:04+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
 The graphics respect reduced-motion preferences. The links and repository details below are available independently of the animations.
 
 [Interactive profile on GitHub](https://github.com/brajesh31-dev) · [Portfolio](https://brajesh31.com/) · [Developer Universe archive](https://brajesh31-dev.github.io/brajesh31-dev/project-universe/)
 
 ## Project Constellation
 
-The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: bleach-fan-ui, one-piece-fan-ui, aoashi-fan-ui, chitose-ramune-fan-ui
+The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: mintcoil-arcade-controls, jubilee-toon-controls, recoil-frame-controls, focal-drift-controls
 
-- [bleach-fan-ui](https://github.com/brajesh31-dev/bleach-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [one-piece-fan-ui](https://github.com/brajesh31-dev/one-piece-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [aoashi-fan-ui](https://github.com/brajesh31-dev/aoashi-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [chitose-ramune-fan-ui](https://github.com/brajesh31-dev/chitose-ramune-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [mintcoil-arcade-controls](https://github.com/brajesh31-dev/mintcoil-arcade-controls) · 2026-12-27 · JavaScript · 0 stars
+- [jubilee-toon-controls](https://github.com/brajesh31-dev/jubilee-toon-controls) · 2026-12-27 · JavaScript · 0 stars
+- [recoil-frame-controls](https://github.com/brajesh31-dev/recoil-frame-controls) · 2026-12-27 · JavaScript · 0 stars
+- [focal-drift-controls](https://github.com/brajesh31-dev/focal-drift-controls) · 2026-12-27 · JavaScript · 0 stars
 
 ## Project Launch Sequence
 
-An animated timeline shows the selected repositories in creation order, oldest first. Repositories: akane-banashi-fan-ui, ascendance-of-a-bookworm-fan-ui, chitose-ramune-fan-ui, aoashi-fan-ui, one-piece-fan-ui, bleach-fan-ui
+An animated timeline shows the selected repositories in creation order, oldest first. Repositories: glasswater-habitat-ui, grit-type-controls, focal-drift-controls, recoil-frame-controls, jubilee-toon-controls, mintcoil-arcade-controls
 
-- [akane-banashi-fan-ui](https://github.com/brajesh31-dev/akane-banashi-fan-ui) · 2026-12-23 · HTML · 0 stars
-  Unofficial Akane-banashi-inspired UI collection: 25 illustrated rakugo storytelling, performance and rehearsal controls, responsive gallery and tests.
-- [ascendance-of-a-bookworm-fan-ui](https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui) · 2026-12-23 · HTML · 0 stars
-  Unofficial Ascendance of a Bookworm-inspired UI collection: 25 illustrated library, reading and bookbinding controls, responsive gallery and tests.
-- [chitose-ramune-fan-ui](https://github.com/brajesh31-dev/chitose-ramune-fan-ui) · 2026-12-23 · HTML · 0 stars
-  Unofficial Chitose Is in the Ramune Bottle-inspired UI collection: 25 illustrated school festival, friendship and photo collage controls, responsive gallery and tests.
-- [aoashi-fan-ui](https://github.com/brajesh31-dev/aoashi-fan-ui) · 2026-12-23 · HTML · 0 stars
-  Unofficial Aoashi-inspired UI collection: 25 illustrated soccer, teamwork and club controls, responsive gallery and tests.
-- [one-piece-fan-ui](https://github.com/brajesh31-dev/one-piece-fan-ui) · 2026-12-23 · HTML · 0 stars
-  Unofficial One Piece-inspired UI collection: 25 illustrated voyage scrapbook, galley, crew and craft controls, responsive gallery and tests.
-- [bleach-fan-ui](https://github.com/brajesh31-dev/bleach-fan-ui) · 2026-12-23 · HTML · 0 stars
-  Unofficial Bleach-inspired UI collection: 25 illustrated spirit archive, lantern courtyard, school and craft controls, responsive gallery and tests.
+- [glasswater-habitat-ui](https://github.com/brajesh31-dev/glasswater-habitat-ui) · 2026-12-26 · JavaScript · 0 stars
+  63 original, single-file aquatic UI controls — realistic glass, living specimens, reversible choreography, native semantics and zero runtime dependencies.
+- [grit-type-controls](https://github.com/brajesh31-dev/grit-type-controls) · 2026-12-26 · JavaScript · 0 stars
+  99 original kinetic-lettering UI controls: illustrated ink motion, native interaction, single-file JavaScript and zero dependencies.
+- [focal-drift-controls](https://github.com/brajesh31-dev/focal-drift-controls) · 2026-12-27 · JavaScript · 0 stars
+  36 original single-file optical-focus UI controls with native interaction, reversible close-up choreography and zero dependencies.
+- [recoil-frame-controls](https://github.com/brajesh31-dev/recoil-frame-controls) · 2026-12-27 · JavaScript · 0 stars
+  Original anime-action UI controls with hand-keyed recoil, impact frames and zero runtime dependencies.
+- [jubilee-toon-controls](https://github.com/brajesh31-dev/jubilee-toon-controls) · 2026-12-27 · JavaScript · 0 stars
+  Original living-cartoon interface controls with elastic character motion, illustrated assets and real native state. Zero runtime dependencies.
+- [mintcoil-arcade-controls](https://github.com/brajesh31-dev/mintcoil-arcade-controls) · 2026-12-27 · JavaScript · 0 stars
+  Original capsule-arcade UI controls with layered toy artwork, physically choreographed mechanisms and genuine native state. Zero runtime dependencies.
 
 ## Developer Repo Galaxy
 
-Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: bleach-fan-ui, one-piece-fan-ui, aoashi-fan-ui, chitose-ramune-fan-ui, ascendance-of-a-bookworm-fan-ui, akane-banashi-fan-ui, jaadugar-fan-ui, inept-villainess-fan-ui, polar-opposites-fan-ui, agents-of-four-seasons-fan-ui
+Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: mintcoil-arcade-controls, jubilee-toon-controls, recoil-frame-controls, focal-drift-controls, grit-type-controls, glasswater-habitat-ui, coral-reef-controls, velvet-stage-controls, cinder-forge-controls, bloom-chamber-controls
 
-- [bleach-fan-ui](https://github.com/brajesh31-dev/bleach-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [one-piece-fan-ui](https://github.com/brajesh31-dev/one-piece-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [aoashi-fan-ui](https://github.com/brajesh31-dev/aoashi-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [chitose-ramune-fan-ui](https://github.com/brajesh31-dev/chitose-ramune-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [ascendance-of-a-bookworm-fan-ui](https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [akane-banashi-fan-ui](https://github.com/brajesh31-dev/akane-banashi-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [jaadugar-fan-ui](https://github.com/brajesh31-dev/jaadugar-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [inept-villainess-fan-ui](https://github.com/brajesh31-dev/inept-villainess-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [polar-opposites-fan-ui](https://github.com/brajesh31-dev/polar-opposites-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [agents-of-four-seasons-fan-ui](https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [mintcoil-arcade-controls](https://github.com/brajesh31-dev/mintcoil-arcade-controls) · 2026-12-27 · JavaScript · 0 stars
+- [jubilee-toon-controls](https://github.com/brajesh31-dev/jubilee-toon-controls) · 2026-12-27 · JavaScript · 0 stars
+- [recoil-frame-controls](https://github.com/brajesh31-dev/recoil-frame-controls) · 2026-12-27 · JavaScript · 0 stars
+- [focal-drift-controls](https://github.com/brajesh31-dev/focal-drift-controls) · 2026-12-27 · JavaScript · 0 stars
+- [grit-type-controls](https://github.com/brajesh31-dev/grit-type-controls) · 2026-12-26 · JavaScript · 0 stars
+- [glasswater-habitat-ui](https://github.com/brajesh31-dev/glasswater-habitat-ui) · 2026-12-26 · JavaScript · 0 stars
+- [coral-reef-controls](https://github.com/brajesh31-dev/coral-reef-controls) · 2026-12-26 · JavaScript · 0 stars
+- [velvet-stage-controls](https://github.com/brajesh31-dev/velvet-stage-controls) · 2026-12-26 · JavaScript · 0 stars
+- [cinder-forge-controls](https://github.com/brajesh31-dev/cinder-forge-controls) · 2026-12-26 · JavaScript · 0 stars
+- [bloom-chamber-controls](https://github.com/brajesh31-dev/bloom-chamber-controls) · 2026-12-26 · JavaScript · 0 stars
 
 ## Developer Solar System
 
-Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (37,942,070 bytes), Jupyter Notebook (12,759,595 bytes), TypeScript (10,391,576 bytes), HTML (7,755,911 bytes), Python (5,959,991 bytes), CSS (972,099 bytes), Shell (96,011 bytes), PowerShell (30,219 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes), Just (104 bytes)
+Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (51,949,551 bytes), Jupyter Notebook (12,759,595 bytes), TypeScript (10,414,477 bytes), HTML (10,032,056 bytes), Python (6,032,311 bytes), CSS (987,524 bytes), Shell (115,873 bytes), PowerShell (30,219 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes), Just (104 bytes)
 
-- [bleach-fan-ui](https://github.com/brajesh31-dev/bleach-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [one-piece-fan-ui](https://github.com/brajesh31-dev/one-piece-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [aoashi-fan-ui](https://github.com/brajesh31-dev/aoashi-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [chitose-ramune-fan-ui](https://github.com/brajesh31-dev/chitose-ramune-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [ascendance-of-a-bookworm-fan-ui](https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [akane-banashi-fan-ui](https://github.com/brajesh31-dev/akane-banashi-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [jaadugar-fan-ui](https://github.com/brajesh31-dev/jaadugar-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [inept-villainess-fan-ui](https://github.com/brajesh31-dev/inept-villainess-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [polar-opposites-fan-ui](https://github.com/brajesh31-dev/polar-opposites-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [agents-of-four-seasons-fan-ui](https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [mintcoil-arcade-controls](https://github.com/brajesh31-dev/mintcoil-arcade-controls) · 2026-12-27 · JavaScript · 0 stars
+- [jubilee-toon-controls](https://github.com/brajesh31-dev/jubilee-toon-controls) · 2026-12-27 · JavaScript · 0 stars
+- [recoil-frame-controls](https://github.com/brajesh31-dev/recoil-frame-controls) · 2026-12-27 · JavaScript · 0 stars
+- [focal-drift-controls](https://github.com/brajesh31-dev/focal-drift-controls) · 2026-12-27 · JavaScript · 0 stars
+- [grit-type-controls](https://github.com/brajesh31-dev/grit-type-controls) · 2026-12-26 · JavaScript · 0 stars
+- [glasswater-habitat-ui](https://github.com/brajesh31-dev/glasswater-habitat-ui) · 2026-12-26 · JavaScript · 0 stars
+- [coral-reef-controls](https://github.com/brajesh31-dev/coral-reef-controls) · 2026-12-26 · JavaScript · 0 stars
+- [velvet-stage-controls](https://github.com/brajesh31-dev/velvet-stage-controls) · 2026-12-26 · JavaScript · 0 stars
+- [cinder-forge-controls](https://github.com/brajesh31-dev/cinder-forge-controls) · 2026-12-26 · JavaScript · 0 stars
+- [bloom-chamber-controls](https://github.com/brajesh31-dev/bloom-chamber-controls) · 2026-12-26 · JavaScript · 0 stars
+- [magical-girl-raising-project-restart-fan-ui](https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui) · 2026-12-23 · HTML · 0 stars
 - [brajesh31-dev](https://github.com/brajesh31-dev/brajesh31-dev) · 2026-11-25 · TypeScript · 0 stars
+- [Portfolio-Genesis](https://github.com/brajesh31-dev/Portfolio-Genesis) · 2026-12-04 · HTML · 0 stars
 
 ## Commit Metro
 
-Trains travel along primary-language routes with repository stations and a shared profile interchange. Repositories: bleach-fan-ui, one-piece-fan-ui, aoashi-fan-ui, chitose-ramune-fan-ui, ascendance-of-a-bookworm-fan-ui, akane-banashi-fan-ui, jaadugar-fan-ui, inept-villainess-fan-ui, polar-opposites-fan-ui, agents-of-four-seasons-fan-ui
+Trains travel along primary-language routes with repository stations and a shared profile interchange. 80 repositories; complete names and links in the accompanying documentation.
 
-- [bleach-fan-ui](https://github.com/brajesh31-dev/bleach-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [one-piece-fan-ui](https://github.com/brajesh31-dev/one-piece-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [aoashi-fan-ui](https://github.com/brajesh31-dev/aoashi-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [chitose-ramune-fan-ui](https://github.com/brajesh31-dev/chitose-ramune-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [ascendance-of-a-bookworm-fan-ui](https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [akane-banashi-fan-ui](https://github.com/brajesh31-dev/akane-banashi-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [jaadugar-fan-ui](https://github.com/brajesh31-dev/jaadugar-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [inept-villainess-fan-ui](https://github.com/brajesh31-dev/inept-villainess-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [polar-opposites-fan-ui](https://github.com/brajesh31-dev/polar-opposites-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [agents-of-four-seasons-fan-ui](https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [mintcoil-arcade-controls](https://github.com/brajesh31-dev/mintcoil-arcade-controls) · 2026-12-27 · JavaScript · 0 stars
+- [jubilee-toon-controls](https://github.com/brajesh31-dev/jubilee-toon-controls) · 2026-12-27 · JavaScript · 0 stars
+- [recoil-frame-controls](https://github.com/brajesh31-dev/recoil-frame-controls) · 2026-12-27 · JavaScript · 0 stars
+- [focal-drift-controls](https://github.com/brajesh31-dev/focal-drift-controls) · 2026-12-27 · JavaScript · 0 stars
+- [grit-type-controls](https://github.com/brajesh31-dev/grit-type-controls) · 2026-12-26 · JavaScript · 0 stars
+- [glasswater-habitat-ui](https://github.com/brajesh31-dev/glasswater-habitat-ui) · 2026-12-26 · JavaScript · 0 stars
+- [coral-reef-controls](https://github.com/brajesh31-dev/coral-reef-controls) · 2026-12-26 · JavaScript · 0 stars
+- [velvet-stage-controls](https://github.com/brajesh31-dev/velvet-stage-controls) · 2026-12-26 · JavaScript · 0 stars
+- [cinder-forge-controls](https://github.com/brajesh31-dev/cinder-forge-controls) · 2026-12-26 · JavaScript · 0 stars
+- [bloom-chamber-controls](https://github.com/brajesh31-dev/bloom-chamber-controls) · 2026-12-26 · JavaScript · 0 stars
+- [marble-flux-controls](https://github.com/brajesh31-dev/marble-flux-controls) · 2026-12-26 · JavaScript · 0 stars
+- [sprite-surge-controls](https://github.com/brajesh31-dev/sprite-surge-controls) · 2026-12-26 · JavaScript · 0 stars
+- [glint-relay-controls](https://github.com/brajesh31-dev/glint-relay-controls) · 2026-12-26 · JavaScript · 0 stars
+- [ink-impact-controls](https://github.com/brajesh31-dev/ink-impact-controls) · 2026-12-26 · JavaScript · 0 stars
+- [ink-impact-ui](https://github.com/brajesh31-dev/ink-impact-ui) · 2026-12-26 · JavaScript · 0 stars
+- [pixel-verb-ui](https://github.com/brajesh31-dev/pixel-verb-ui) · 2026-12-26 · JavaScript · 0 stars
+- [estuary-archive-ui](https://github.com/brajesh31-dev/estuary-archive-ui) · 2026-12-26 · JavaScript · 0 stars
+- [freewheel-studio-ui](https://github.com/brajesh31-dev/freewheel-studio-ui) · 2026-12-25 · JavaScript · 0 stars
+- [crown-gauge-ui](https://github.com/brajesh31-dev/crown-gauge-ui) · 2026-12-25 · JavaScript · 0 stars
+- [silvergrain-lab-ui](https://github.com/brajesh31-dev/silvergrain-lab-ui) · 2026-12-25 · HTML · 0 stars
+- [nimbus-field-ui](https://github.com/brajesh31-dev/nimbus-field-ui) · 2026-12-25 · HTML · 0 stars
+- [bias-atelier-ui](https://github.com/brajesh31-dev/bias-atelier-ui) · 2026-12-25 · HTML · 0 stars
+- [servo-foundry-ui](https://github.com/brajesh31-dev/servo-foundry-ui) · 2026-12-25 · HTML · 0 stars
+- [mica-assembly-ui](https://github.com/brajesh31-dev/mica-assembly-ui) · 2026-12-25 · HTML · 0 stars
+- [rumble-press-ui](https://github.com/brajesh31-dev/rumble-press-ui) · 2026-12-25 · JavaScript · 0 stars
+- [witch-letter-atelier-fan-ui](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui) · 2026-12-25 · HTML · 0 stars
+- [braj-studio-ui](https://github.com/brajesh31-dev/braj-studio-ui) · 2026-12-25 · JavaScript · 0 stars
+- [laid-off-mage-fan-ui](https://github.com/brajesh31-dev/laid-off-mage-fan-ui) · 2026-12-24 · Unclassified · 0 stars
+- [wild-last-boss-fan-ui](https://github.com/brajesh31-dev/wild-last-boss-fan-ui) · 2026-12-24 · JavaScript · 0 stars
+- [detective-is-already-dead-fan-ui](https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui) · 2026-12-24 · HTML · 0 stars
+- [cold-sato-san-fan-ui](https://github.com/brajesh31-dev/cold-sato-san-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [bleach-fan-ui](https://github.com/brajesh31-dev/bleach-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [one-piece-fan-ui](https://github.com/brajesh31-dev/one-piece-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [aoashi-fan-ui](https://github.com/brajesh31-dev/aoashi-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [chitose-ramune-fan-ui](https://github.com/brajesh31-dev/chitose-ramune-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [ascendance-of-a-bookworm-fan-ui](https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [akane-banashi-fan-ui](https://github.com/brajesh31-dev/akane-banashi-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [jaadugar-fan-ui](https://github.com/brajesh31-dev/jaadugar-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [inept-villainess-fan-ui](https://github.com/brajesh31-dev/inept-villainess-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [polar-opposites-fan-ui](https://github.com/brajesh31-dev/polar-opposites-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [agents-of-four-seasons-fan-ui](https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [classroom-of-the-elite-fan-ui](https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [love-unseen-fan-ui](https://github.com/brajesh31-dev/love-unseen-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [dr-stone-fan-ui](https://github.com/brajesh31-dev/dr-stone-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [slime-fan-ui](https://github.com/brajesh31-dev/slime-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [wistoria-fan-ui](https://github.com/brajesh31-dev/wistoria-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [witch-hat-atelier-fan-ui](https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [rezero-fan-ui](https://github.com/brajesh31-dev/rezero-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [student-council-fan-ui](https://github.com/brajesh31-dev/student-council-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [magical-girl-raising-project-restart-fan-ui](https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [ramparts-of-ice-fan-ui](https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [firefly-wedding-fan-ui](https://github.com/brajesh31-dev/firefly-wedding-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [dragon-ball-super-fan-ui](https://github.com/brajesh31-dev/dragon-ball-super-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [black-clover-fan-ui](https://github.com/brajesh31-dev/black-clover-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [frieren-fan-ui](https://github.com/brajesh31-dev/frieren-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [ranma-half-fan-ui](https://github.com/brajesh31-dev/ranma-half-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [blue-box-fan-ui](https://github.com/brajesh31-dev/blue-box-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [apothecary-diaries-fan-ui](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui) · 2026-12-23 · JavaScript · 1 stars
+- [yume-library-ui](https://github.com/brajesh31-dev/yume-library-ui) · 2026-12-23 · JavaScript · 1 stars
+- [mori-neko-cafe-ui](https://github.com/brajesh31-dev/mori-neko-cafe-ui) · 2026-12-23 · JavaScript · 0 stars
+- [kintsugi-atelier-ui](https://github.com/brajesh31-dev/kintsugi-atelier-ui) · 2026-12-23 · JavaScript · 0 stars
+- [sora-observatory-ui](https://github.com/brajesh31-dev/sora-observatory-ui) · 2026-12-23 · JavaScript · 0 stars
+- [yoru-lantern-ui](https://github.com/brajesh31-dev/yoru-lantern-ui) · 2026-12-23 · JavaScript · 0 stars
+- [hibiki-studio-ui](https://github.com/brajesh31-dev/hibiki-studio-ui) · 2026-12-23 · JavaScript · 0 stars
+- [aozora-station-ui](https://github.com/brajesh31-dev/aozora-station-ui) · 2026-12-23 · JavaScript · 0 stars
+- [bento-chapter-ui](https://github.com/brajesh31-dev/bento-chapter-ui) · 2026-12-23 · JavaScript · 0 stars
+- [komorebi-field-ui](https://github.com/brajesh31-dev/komorebi-field-ui) · 2026-12-23 · JavaScript · 0 stars
+- [hushgrid-ui](https://github.com/brajesh31-dev/hushgrid-ui) · 2026-12-22 · JavaScript · 0 stars
+- [rally-panel-ui](https://github.com/brajesh31-dev/rally-panel-ui) · 2026-12-22 · JavaScript · 0 stars
+- [koma-press-ui](https://github.com/brajesh31-dev/koma-press-ui) · 2026-12-22 · JavaScript · 0 stars
+- [aquatank-ui](https://github.com/brajesh31-dev/aquatank-ui) · 2026-12-22 · JavaScript · 0 stars
+- [windowlight-ui](https://github.com/brajesh31-dev/windowlight-ui) · 2026-12-21 · HTML · 0 stars
+- [schemforge](https://github.com/brajesh31-dev/schemforge) · 2026-12-21 · JavaScript · 0 stars
+- [masonkit-ui](https://github.com/brajesh31-dev/masonkit-ui) · 2026-12-21 · TypeScript · 0 stars
+- [sketchdeck-studio](https://github.com/brajesh31-dev/sketchdeck-studio) · 2026-12-21 · JavaScript · 0 stars
+- [baregrid-ui](https://github.com/brajesh31-dev/baregrid-ui) · 2026-12-21 · TypeScript · 0 stars
+- [keyaudit-web](https://github.com/brajesh31-dev/keyaudit-web) · 2026-12-21 · CSS · 0 stars
+- [recurledger](https://github.com/brajesh31-dev/recurledger) · 2026-12-21 · JavaScript · 0 stars
+- [signal-atlas-ui](https://github.com/brajesh31-dev/signal-atlas-ui) · 2026-12-20 · JavaScript · 0 stars
+- [kiln-ledger-ui](https://github.com/brajesh31-dev/kiln-ledger-ui) · 2026-12-20 · JavaScript · 0 stars
 
 ## Project Map
 
-Repository nodes drift while connections follow them. Faint edges indicate common ownership, solid edges indicate shared technical topics, and dashed edges indicate a shared primary language. These edges describe relationships between public metadata. Repositories: bleach-fan-ui, one-piece-fan-ui, aoashi-fan-ui, chitose-ramune-fan-ui, ascendance-of-a-bookworm-fan-ui, akane-banashi-fan-ui, jaadugar-fan-ui, inept-villainess-fan-ui, polar-opposites-fan-ui, agents-of-four-seasons-fan-ui
+Every eligible public repository is shown. Language clusters share routes and a common ownership spine; node size reflects stars. Compact inventories use the original drifting connection graph. 208 repositories; complete names and links in the accompanying documentation.
 
-- [bleach-fan-ui](https://github.com/brajesh31-dev/bleach-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [one-piece-fan-ui](https://github.com/brajesh31-dev/one-piece-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [aoashi-fan-ui](https://github.com/brajesh31-dev/aoashi-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [chitose-ramune-fan-ui](https://github.com/brajesh31-dev/chitose-ramune-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [ascendance-of-a-bookworm-fan-ui](https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [akane-banashi-fan-ui](https://github.com/brajesh31-dev/akane-banashi-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [jaadugar-fan-ui](https://github.com/brajesh31-dev/jaadugar-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [inept-villainess-fan-ui](https://github.com/brajesh31-dev/inept-villainess-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [polar-opposites-fan-ui](https://github.com/brajesh31-dev/polar-opposites-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [agents-of-four-seasons-fan-ui](https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [mintcoil-arcade-controls](https://github.com/brajesh31-dev/mintcoil-arcade-controls) · 2026-12-27 · JavaScript · 0 stars
+- [jubilee-toon-controls](https://github.com/brajesh31-dev/jubilee-toon-controls) · 2026-12-27 · JavaScript · 0 stars
+- [recoil-frame-controls](https://github.com/brajesh31-dev/recoil-frame-controls) · 2026-12-27 · JavaScript · 0 stars
+- [focal-drift-controls](https://github.com/brajesh31-dev/focal-drift-controls) · 2026-12-27 · JavaScript · 0 stars
+- [grit-type-controls](https://github.com/brajesh31-dev/grit-type-controls) · 2026-12-26 · JavaScript · 0 stars
+- [glasswater-habitat-ui](https://github.com/brajesh31-dev/glasswater-habitat-ui) · 2026-12-26 · JavaScript · 0 stars
+- [coral-reef-controls](https://github.com/brajesh31-dev/coral-reef-controls) · 2026-12-26 · JavaScript · 0 stars
+- [velvet-stage-controls](https://github.com/brajesh31-dev/velvet-stage-controls) · 2026-12-26 · JavaScript · 0 stars
+- [cinder-forge-controls](https://github.com/brajesh31-dev/cinder-forge-controls) · 2026-12-26 · JavaScript · 0 stars
+- [bloom-chamber-controls](https://github.com/brajesh31-dev/bloom-chamber-controls) · 2026-12-26 · JavaScript · 0 stars
+- [marble-flux-controls](https://github.com/brajesh31-dev/marble-flux-controls) · 2026-12-26 · JavaScript · 0 stars
+- [sprite-surge-controls](https://github.com/brajesh31-dev/sprite-surge-controls) · 2026-12-26 · JavaScript · 0 stars
+- [glint-relay-controls](https://github.com/brajesh31-dev/glint-relay-controls) · 2026-12-26 · JavaScript · 0 stars
+- [ink-impact-controls](https://github.com/brajesh31-dev/ink-impact-controls) · 2026-12-26 · JavaScript · 0 stars
+- [ink-impact-ui](https://github.com/brajesh31-dev/ink-impact-ui) · 2026-12-26 · JavaScript · 0 stars
+- [pixel-verb-ui](https://github.com/brajesh31-dev/pixel-verb-ui) · 2026-12-26 · JavaScript · 0 stars
+- [estuary-archive-ui](https://github.com/brajesh31-dev/estuary-archive-ui) · 2026-12-26 · JavaScript · 0 stars
+- [freewheel-studio-ui](https://github.com/brajesh31-dev/freewheel-studio-ui) · 2026-12-25 · JavaScript · 0 stars
+- [crown-gauge-ui](https://github.com/brajesh31-dev/crown-gauge-ui) · 2026-12-25 · JavaScript · 0 stars
+- [silvergrain-lab-ui](https://github.com/brajesh31-dev/silvergrain-lab-ui) · 2026-12-25 · HTML · 0 stars
+- [nimbus-field-ui](https://github.com/brajesh31-dev/nimbus-field-ui) · 2026-12-25 · HTML · 0 stars
+- [bias-atelier-ui](https://github.com/brajesh31-dev/bias-atelier-ui) · 2026-12-25 · HTML · 0 stars
+- [servo-foundry-ui](https://github.com/brajesh31-dev/servo-foundry-ui) · 2026-12-25 · HTML · 0 stars
+- [mica-assembly-ui](https://github.com/brajesh31-dev/mica-assembly-ui) · 2026-12-25 · HTML · 0 stars
+- [rumble-press-ui](https://github.com/brajesh31-dev/rumble-press-ui) · 2026-12-25 · JavaScript · 0 stars
+- [witch-letter-atelier-fan-ui](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui) · 2026-12-25 · HTML · 0 stars
+- [braj-studio-ui](https://github.com/brajesh31-dev/braj-studio-ui) · 2026-12-25 · JavaScript · 0 stars
+- [laid-off-mage-fan-ui](https://github.com/brajesh31-dev/laid-off-mage-fan-ui) · 2026-12-24 · Unclassified · 0 stars
+- [wild-last-boss-fan-ui](https://github.com/brajesh31-dev/wild-last-boss-fan-ui) · 2026-12-24 · JavaScript · 0 stars
+- [detective-is-already-dead-fan-ui](https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui) · 2026-12-24 · HTML · 0 stars
+- [cold-sato-san-fan-ui](https://github.com/brajesh31-dev/cold-sato-san-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [bleach-fan-ui](https://github.com/brajesh31-dev/bleach-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [one-piece-fan-ui](https://github.com/brajesh31-dev/one-piece-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [aoashi-fan-ui](https://github.com/brajesh31-dev/aoashi-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [chitose-ramune-fan-ui](https://github.com/brajesh31-dev/chitose-ramune-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [ascendance-of-a-bookworm-fan-ui](https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [akane-banashi-fan-ui](https://github.com/brajesh31-dev/akane-banashi-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [jaadugar-fan-ui](https://github.com/brajesh31-dev/jaadugar-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [inept-villainess-fan-ui](https://github.com/brajesh31-dev/inept-villainess-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [polar-opposites-fan-ui](https://github.com/brajesh31-dev/polar-opposites-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [agents-of-four-seasons-fan-ui](https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [classroom-of-the-elite-fan-ui](https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [love-unseen-fan-ui](https://github.com/brajesh31-dev/love-unseen-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [dr-stone-fan-ui](https://github.com/brajesh31-dev/dr-stone-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [slime-fan-ui](https://github.com/brajesh31-dev/slime-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [wistoria-fan-ui](https://github.com/brajesh31-dev/wistoria-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [witch-hat-atelier-fan-ui](https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [rezero-fan-ui](https://github.com/brajesh31-dev/rezero-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [student-council-fan-ui](https://github.com/brajesh31-dev/student-council-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [magical-girl-raising-project-restart-fan-ui](https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [ramparts-of-ice-fan-ui](https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [firefly-wedding-fan-ui](https://github.com/brajesh31-dev/firefly-wedding-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [dragon-ball-super-fan-ui](https://github.com/brajesh31-dev/dragon-ball-super-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [black-clover-fan-ui](https://github.com/brajesh31-dev/black-clover-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [frieren-fan-ui](https://github.com/brajesh31-dev/frieren-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [ranma-half-fan-ui](https://github.com/brajesh31-dev/ranma-half-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [blue-box-fan-ui](https://github.com/brajesh31-dev/blue-box-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [apothecary-diaries-fan-ui](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui) · 2026-12-23 · JavaScript · 1 stars
+- [yume-library-ui](https://github.com/brajesh31-dev/yume-library-ui) · 2026-12-23 · JavaScript · 1 stars
+- [mori-neko-cafe-ui](https://github.com/brajesh31-dev/mori-neko-cafe-ui) · 2026-12-23 · JavaScript · 0 stars
+- [kintsugi-atelier-ui](https://github.com/brajesh31-dev/kintsugi-atelier-ui) · 2026-12-23 · JavaScript · 0 stars
+- [sora-observatory-ui](https://github.com/brajesh31-dev/sora-observatory-ui) · 2026-12-23 · JavaScript · 0 stars
+- [yoru-lantern-ui](https://github.com/brajesh31-dev/yoru-lantern-ui) · 2026-12-23 · JavaScript · 0 stars
+- [hibiki-studio-ui](https://github.com/brajesh31-dev/hibiki-studio-ui) · 2026-12-23 · JavaScript · 0 stars
+- [aozora-station-ui](https://github.com/brajesh31-dev/aozora-station-ui) · 2026-12-23 · JavaScript · 0 stars
+- [bento-chapter-ui](https://github.com/brajesh31-dev/bento-chapter-ui) · 2026-12-23 · JavaScript · 0 stars
+- [komorebi-field-ui](https://github.com/brajesh31-dev/komorebi-field-ui) · 2026-12-23 · JavaScript · 0 stars
+- [hushgrid-ui](https://github.com/brajesh31-dev/hushgrid-ui) · 2026-12-22 · JavaScript · 0 stars
+- [rally-panel-ui](https://github.com/brajesh31-dev/rally-panel-ui) · 2026-12-22 · JavaScript · 0 stars
+- [koma-press-ui](https://github.com/brajesh31-dev/koma-press-ui) · 2026-12-22 · JavaScript · 0 stars
+- [aquatank-ui](https://github.com/brajesh31-dev/aquatank-ui) · 2026-12-22 · JavaScript · 0 stars
+- [windowlight-ui](https://github.com/brajesh31-dev/windowlight-ui) · 2026-12-21 · HTML · 0 stars
+- [schemforge](https://github.com/brajesh31-dev/schemforge) · 2026-12-21 · JavaScript · 0 stars
+- [masonkit-ui](https://github.com/brajesh31-dev/masonkit-ui) · 2026-12-21 · TypeScript · 0 stars
+- [sketchdeck-studio](https://github.com/brajesh31-dev/sketchdeck-studio) · 2026-12-21 · JavaScript · 0 stars
+- [baregrid-ui](https://github.com/brajesh31-dev/baregrid-ui) · 2026-12-21 · TypeScript · 0 stars
+- [keyaudit-web](https://github.com/brajesh31-dev/keyaudit-web) · 2026-12-21 · CSS · 0 stars
+- [recurledger](https://github.com/brajesh31-dev/recurledger) · 2026-12-21 · JavaScript · 0 stars
+- [signal-atlas-ui](https://github.com/brajesh31-dev/signal-atlas-ui) · 2026-12-20 · JavaScript · 0 stars
+- [kiln-ledger-ui](https://github.com/brajesh31-dev/kiln-ledger-ui) · 2026-12-20 · JavaScript · 0 stars
+- [chase-quoin-ui](https://github.com/brajesh31-dev/chase-quoin-ui) · 2026-12-20 · JavaScript · 0 stars
+- [tideglass-observatory-ui](https://github.com/brajesh31-dev/tideglass-observatory-ui) · 2026-12-20 · JavaScript · 0 stars
+- [colossuskit-ui](https://github.com/brajesh31-dev/colossuskit-ui) · 2026-12-19 · JavaScript · 0 stars
+- [stencilkit-ui](https://github.com/brajesh31-dev/stencilkit-ui) · 2026-12-19 · JavaScript · 0 stars
+- [relickit-ui](https://github.com/brajesh31-dev/relickit-ui) · 2026-12-19 · JavaScript · 0 stars
+- [type-reveal-studio](https://github.com/brajesh31-dev/type-reveal-studio) · 2026-12-17 · HTML · 0 stars
+- [night-arc-carousel](https://github.com/brajesh31-dev/night-arc-carousel) · 2026-12-17 · HTML · 0 stars
+- [vela-nav](https://github.com/brajesh31-dev/vela-nav) · 2026-12-17 · JavaScript · 0 stars
+- [strata-roll](https://github.com/brajesh31-dev/strata-roll) · 2026-12-17 · JavaScript · 0 stars
+- [headland-cards](https://github.com/brajesh31-dev/headland-cards) · 2026-12-16 · JavaScript · 0 stars
+- [afterlight-book-flip](https://github.com/brajesh31-dev/afterlight-book-flip) · 2026-12-16 · JavaScript · 0 stars
+- [fieldplate-gallery-grid](https://github.com/brajesh31-dev/fieldplate-gallery-grid) · 2026-12-16 · JavaScript · 0 stars
+- [arcflow-media-gallery](https://github.com/brajesh31-dev/arcflow-media-gallery) · 2026-12-16 · JavaScript · 0 stars
+- [pocketfold-ui](https://github.com/brajesh31-dev/pocketfold-ui) · 2026-12-16 · JavaScript · 0 stars
+- [lantern-ledger-ui](https://github.com/brajesh31-dev/lantern-ledger-ui) · 2026-12-16 · JavaScript · 0 stars
+- [specimen-meridian-ui](https://github.com/brajesh31-dev/specimen-meridian-ui) · 2026-12-16 · JavaScript · 0 stars
+- [peelward-ui](https://github.com/brajesh31-dev/peelward-ui) · 2026-12-16 · JavaScript · 0 stars
+- [indexwell-ui](https://github.com/brajesh31-dev/indexwell-ui) · 2026-12-16 · JavaScript · 0 stars
+- [arenapass-3d](https://github.com/brajesh31-dev/arenapass-3d) · 2026-12-16 · TypeScript · 0 stars
+- [skillforge-ai](https://github.com/brajesh31-dev/skillforge-ai) · 2026-12-16 · Python · 0 stars
+- [eigenspace-pca](https://github.com/brajesh31-dev/eigenspace-pca) · 2026-12-16 · Jupyter Notebook · 0 stars
+- [convvit-vision](https://github.com/brajesh31-dev/convvit-vision) · 2026-12-16 · Jupyter Notebook · 0 stars
+- [macrolens-ai](https://github.com/brajesh31-dev/macrolens-ai) · 2026-12-16 · Python · 0 stars
+- [foliodepth-ui](https://github.com/brajesh31-dev/foliodepth-ui) · 2026-12-15 · JavaScript · 0 stars
+- [kitewright-ui](https://github.com/brajesh31-dev/kitewright-ui) · 2026-12-15 · JavaScript · 0 stars
+- [celadon-detent-ui](https://github.com/brajesh31-dev/celadon-detent-ui) · 2026-12-15 · HTML · 0 stars
+- [shotreel-3d](https://github.com/brajesh31-dev/shotreel-3d) · 2026-12-15 · JavaScript · 0 stars
+- [fencecraft-3d](https://github.com/brajesh31-dev/fencecraft-3d) · 2026-12-15 · JavaScript · 0 stars
+- [framepulse-3d](https://github.com/brajesh31-dev/framepulse-3d) · 2026-12-15 · JavaScript · 0 stars
+- [cragforge-3d](https://github.com/brajesh31-dev/cragforge-3d) · 2026-12-15 · JavaScript · 0 stars
+- [timbergrid-studio](https://github.com/brajesh31-dev/timbergrid-studio) · 2026-12-15 · TypeScript · 0 stars
+- [tidepost-gazette-ui](https://github.com/brajesh31-dev/tidepost-gazette-ui) · 2026-12-15 · JavaScript · 0 stars
+- [kite-atlas-ui](https://github.com/brajesh31-dev/kite-atlas-ui) · 2026-12-15 · JavaScript · 0 stars
+- [lacquer-score-ui](https://github.com/brajesh31-dev/lacquer-score-ui) · 2026-12-15 · JavaScript · 0 stars
+- [floramesh-js](https://github.com/brajesh31-dev/floramesh-js) · 2026-12-15 · JavaScript · 0 stars
+- [arcatlas](https://github.com/brajesh31-dev/arcatlas) · 2026-12-15 · HTML · 0 stars
+- [iris-cabinet-ui](https://github.com/brajesh31-dev/iris-cabinet-ui) · 2026-12-15 · JavaScript · 0 stars
+- [screenprint-relay-ui](https://github.com/brajesh31-dev/screenprint-relay-ui) · 2026-12-15 · JavaScript · 0 stars
+- [kelp-ledger-ui](https://github.com/brajesh31-dev/kelp-ledger-ui) · 2026-12-15 · JavaScript · 0 stars
+- [lantern-market-ui](https://github.com/brajesh31-dev/lantern-market-ui) · 2026-12-15 · JavaScript · 0 stars
+- [caliper-study-ui](https://github.com/brajesh31-dev/caliper-study-ui) · 2026-12-15 · JavaScript · 0 stars
+- [soot-binding-ui](https://github.com/brajesh31-dev/soot-binding-ui) · 2026-12-15 · JavaScript · 0 stars
+- [porcelain-parcel-ui](https://github.com/brajesh31-dev/porcelain-parcel-ui) · 2026-12-15 · JavaScript · 0 stars
+- [glasshouse-index-ui](https://github.com/brajesh31-dev/glasshouse-index-ui) · 2026-12-15 · JavaScript · 0 stars
+- [thermal-loom-ui](https://github.com/brajesh31-dev/thermal-loom-ui) · 2026-12-15 · JavaScript · 0 stars
+- [juniper-abacus-ui](https://github.com/brajesh31-dev/juniper-abacus-ui) · 2026-12-15 · JavaScript · 0 stars
+- [rainprint-press-ui](https://github.com/brajesh31-dev/rainprint-press-ui) · 2026-12-15 · JavaScript · 0 stars
+- [feldspar-lab-ui](https://github.com/brajesh31-dev/feldspar-lab-ui) · 2026-12-15 · JavaScript · 0 stars
+- [amber-causeway-ui](https://github.com/brajesh31-dev/amber-causeway-ui) · 2026-12-15 · JavaScript · 0 stars
+- [basalt-dispatch-ui](https://github.com/brajesh31-dev/basalt-dispatch-ui) · 2026-12-15 · JavaScript · 0 stars
+- [lapis-orrery-ui](https://github.com/brajesh31-dev/lapis-orrery-ui) · 2026-12-15 · JavaScript · 0 stars
+- [vermilion-switchboard-ui](https://github.com/brajesh31-dev/vermilion-switchboard-ui) · 2026-12-15 · JavaScript · 0 stars
+- [linseed-foundry-ui](https://github.com/brajesh31-dev/linseed-foundry-ui) · 2026-12-15 · JavaScript · 0 stars
+- [shoji-reservoir-ui](https://github.com/brajesh31-dev/shoji-reservoir-ui) · 2026-12-15 · JavaScript · 0 stars
+- [opal-archive-ui](https://github.com/brajesh31-dev/opal-archive-ui) · 2026-12-14 · JavaScript · 0 stars
+- [monsoon-terminal-ui](https://github.com/brajesh31-dev/monsoon-terminal-ui) · 2026-12-14 · JavaScript · 0 stars
+- [garnet-console-ui](https://github.com/brajesh31-dev/garnet-console-ui) · 2026-12-14 · JavaScript · 0 stars
+- [terracotta-spindle-ui](https://github.com/brajesh31-dev/terracotta-spindle-ui) · 2026-12-14 · JavaScript · 0 stars
+- [mezzotint-rail-ui](https://github.com/brajesh31-dev/mezzotint-rail-ui) · 2026-12-14 · JavaScript · 0 stars
+- [rime-atrium-ui](https://github.com/brajesh31-dev/rime-atrium-ui) · 2026-12-14 · JavaScript · 0 stars
+- [halation-bench-ui](https://github.com/brajesh31-dev/halation-bench-ui) · 2026-12-14 · JavaScript · 0 stars
+- [verdigris-index-ui](https://github.com/brajesh31-dev/verdigris-index-ui) · 2026-12-14 · JavaScript · 0 stars
+- [slate-causeway-ui](https://github.com/brajesh31-dev/slate-causeway-ui) · 2026-12-14 · JavaScript · 0 stars
+- [kiteglass-ui](https://github.com/brajesh31-dev/kiteglass-ui) · 2026-12-14 · JavaScript · 0 stars
+- [cinnabar-inlay-ui](https://github.com/brajesh31-dev/cinnabar-inlay-ui) · 2026-12-14 · JavaScript · 0 stars
+- [mica-rain-ui](https://github.com/brajesh31-dev/mica-rain-ui) · 2026-12-14 · JavaScript · 0 stars
+- [marrowtide-ui](https://github.com/brajesh31-dev/marrowtide-ui) · 2026-12-14 · JavaScript · 0 stars
+- [moonkiln-ui](https://github.com/brajesh31-dev/moonkiln-ui) · 2026-12-14 · JavaScript · 0 stars
+- [cinderfolio-ui](https://github.com/brajesh31-dev/cinderfolio-ui) · 2026-12-14 · JavaScript · 0 stars
+- [mineral-relay-ui](https://github.com/brajesh31-dev/mineral-relay-ui) · 2026-12-14 · JavaScript · 0 stars
+- [moss-circuit-ui](https://github.com/brajesh31-dev/moss-circuit-ui) · 2026-12-14 · JavaScript · 0 stars
+- [enamel-orbit-ui](https://github.com/brajesh31-dev/enamel-orbit-ui) · 2026-12-14 · JavaScript · 0 stars
+- [sable-observatory-ui](https://github.com/brajesh31-dev/sable-observatory-ui) · 2026-12-14 · JavaScript · 0 stars
+- [frost-signal-ui](https://github.com/brajesh31-dev/frost-signal-ui) · 2026-12-14 · JavaScript · 0 stars
+- [bamboo-weave-ui](https://github.com/brajesh31-dev/bamboo-weave-ui) · 2026-12-14 · JavaScript · 0 stars
+- [lantern-current-ui](https://github.com/brajesh31-dev/lantern-current-ui) · 2026-12-14 · JavaScript · 0 stars
+- [ink-meridian-ui](https://github.com/brajesh31-dev/ink-meridian-ui) · 2026-12-14 · JavaScript · 0 stars
+- [porcelain-traverse-ui](https://github.com/brajesh31-dev/porcelain-traverse-ui) · 2026-12-14 · JavaScript · 0 stars
+- [chromaforge-transit-ui](https://github.com/brajesh31-dev/chromaforge-transit-ui) · 2026-12-14 · JavaScript · 0 stars
+- [relay-canopy-ui](https://github.com/brajesh31-dev/relay-canopy-ui) · 2026-12-14 · JavaScript · 0 stars
+- [sealcurrent-ui](https://github.com/brajesh31-dev/sealcurrent-ui) · 2026-12-14 · JavaScript · 0 stars
+- [lumen-weir-ui](https://github.com/brajesh31-dev/lumen-weir-ui) · 2026-12-14 · JavaScript · 0 stars
+- [foldwater-ui](https://github.com/brajesh31-dev/foldwater-ui) · 2026-12-14 · JavaScript · 0 stars
+- [swatch-wave-ui](https://github.com/brajesh31-dev/swatch-wave-ui) · 2026-12-14 · JavaScript · 0 stars
+- [rivet-aspect-ui](https://github.com/brajesh31-dev/rivet-aspect-ui) · 2026-12-14 · Unclassified · 0 stars
+- [ion-canticle-ui](https://github.com/brajesh31-dev/ion-canticle-ui) · 2026-12-14 · JavaScript · 0 stars
+- [swatch-relief-ui](https://github.com/brajesh31-dev/swatch-relief-ui) · 2026-12-14 · JavaScript · 0 stars
+- [kiln-atlas-ui](https://github.com/brajesh31-dev/kiln-atlas-ui) · 2026-12-14 · JavaScript · 0 stars
+- [tideglass-ui](https://github.com/brajesh31-dev/tideglass-ui) · 2026-12-14 · JavaScript · 0 stars
+- [orbit-loom-ui](https://github.com/brajesh31-dev/orbit-loom-ui) · 2026-12-14 · JavaScript · 0 stars
+- [chroma-crucible-ui](https://github.com/brajesh31-dev/chroma-crucible-ui) · 2026-12-14 · JavaScript · 0 stars
+- [halftone-relay-ui](https://github.com/brajesh31-dev/halftone-relay-ui) · 2026-12-14 · JavaScript · 0 stars
+- [papersignal-ui](https://github.com/brajesh31-dev/papersignal-ui) · 2026-12-14 · JavaScript · 0 stars
+- [Iridesce-UI](https://github.com/brajesh31-dev/Iridesce-UI) · 2026-12-14 · JavaScript · 0 stars
+- [vapordeck-ui](https://github.com/brajesh31-dev/vapordeck-ui) · 2026-12-14 · JavaScript · 0 stars
+- [pulpkit-ui](https://github.com/brajesh31-dev/pulpkit-ui) · 2026-12-13 · JavaScript · 0 stars
+- [PopForge-3D](https://github.com/brajesh31-dev/PopForge-3D) · 2026-12-13 · TypeScript · 0 stars
+- [HoloPull-UI](https://github.com/brajesh31-dev/HoloPull-UI) · 2026-12-13 · HTML · 0 stars
+- [CelRift-UI](https://github.com/brajesh31-dev/CelRift-UI) · 2026-12-12 · JavaScript · 0 stars
+- [Cognivora-AI](https://github.com/brajesh31-dev/Cognivora-AI) · 2026-12-11 · JavaScript · 0 stars
+- [Multilingual-AI-Voice-Agent-and-CRM-Platform](https://github.com/brajesh31-dev/Multilingual-AI-Voice-Agent-and-CRM-Platform) · 2026-12-11 · JavaScript · 0 stars
+- [Student-Awareness-and-Acceptance-of-Blockchain-Authentication-in-IoT](https://github.com/brajesh31-dev/Student-Awareness-and-Acceptance-of-Blockchain-Authentication-in-IoT) · 2026-12-11 · Python · 0 stars
+- [Fashion-MNIST-CNN-Classification-and-Feature-Extraction](https://github.com/brajesh31-dev/Fashion-MNIST-CNN-Classification-and-Feature-Extraction) · 2026-12-11 · Python · 0 stars
+- [Global-CO2-Emissions-Analytics-and-Visualization](https://github.com/brajesh31-dev/Global-CO2-Emissions-Analytics-and-Visualization) · 2026-12-11 · Python · 0 stars
+- [Pneumonia-Classification-Using-VGG16-Transfer-Learning](https://github.com/brajesh31-dev/Pneumonia-Classification-Using-VGG16-Transfer-Learning) · 2026-12-11 · Python · 0 stars
+- [PixelSpectrum-Lab](https://github.com/brajesh31-dev/PixelSpectrum-Lab) · 2026-12-11 · Python · 1 stars
+- [Diabetes-Prediction](https://github.com/brajesh31-dev/Diabetes-Prediction) · 2026-12-11 · Python · 0 stars
+- [InsightNexus](https://github.com/brajesh31-dev/InsightNexus) · 2026-12-11 · Python · 0 stars
+- [GestureCanvas](https://github.com/brajesh31-dev/GestureCanvas) · 2026-12-11 · Python · 0 stars
+- [HeartAttack-Prediction-Lab](https://github.com/brajesh31-dev/HeartAttack-Prediction-Lab) · 2026-12-11 · Jupyter Notebook · 0 stars
+- [AeroVerde-AI](https://github.com/brajesh31-dev/AeroVerde-AI) · 2026-12-10 · TypeScript · 0 stars
+- [CodeVerity-AI](https://github.com/brajesh31-dev/CodeVerity-AI) · 2026-12-10 · Python · 0 stars
+- [SignalForge-AI](https://github.com/brajesh31-dev/SignalForge-AI) · 2026-12-10 · Python · 0 stars
+- [oralvision-ai](https://github.com/brajesh31-dev/oralvision-ai) · 2026-12-08 · Python · 0 stars
+- [taskforge-ai](https://github.com/brajesh31-dev/taskforge-ai) · 2026-12-08 · Python · 0 stars
+- [AirKey-Vision](https://github.com/brajesh31-dev/AirKey-Vision) · 2026-12-05 · Python · 0 stars
+- [ChatterSphere](https://github.com/brajesh31-dev/ChatterSphere) · 2026-12-05 · JavaScript · 0 stars
+- [FailureLens-AI](https://github.com/brajesh31-dev/FailureLens-AI) · 2026-12-05 · Python · 0 stars
+- [Portfolio-Evolution](https://github.com/brajesh31-dev/Portfolio-Evolution) · 2026-12-05 · JavaScript · 0 stars
+- [GitScope](https://github.com/brajesh31-dev/GitScope) · 2026-12-05 · JavaScript · 0 stars
+- [VerityCore](https://github.com/brajesh31-dev/VerityCore) · 2026-12-04 · TypeScript · 0 stars
+- [Blogora](https://github.com/brajesh31-dev/Blogora) · 2026-12-04 · JavaScript · 1 stars
+- [Flexora](https://github.com/brajesh31-dev/Flexora) · 2026-12-04 · Python · 0 stars
+- [Portfolio-Genesis](https://github.com/brajesh31-dev/Portfolio-Genesis) · 2026-12-04 · HTML · 0 stars
+- [SkyCast](https://github.com/brajesh31-dev/SkyCast) · 2026-12-04 · JavaScript · 0 stars
+- [Taskora](https://github.com/brajesh31-dev/Taskora) · 2026-12-04 · PowerShell · 0 stars
+- [EduNexus](https://github.com/brajesh31-dev/EduNexus) · 2026-12-04 · JavaScript · 0 stars
+- [brajesh31-dev](https://github.com/brajesh31-dev/brajesh31-dev) · 2026-11-25 · TypeScript · 0 stars
 
 ## Public inventory
 
 [Machine-readable repository snapshot](../../data/public/project-universe.json)
 
-- [bleach-fan-ui](https://github.com/brajesh31-dev/bleach-fan-ui) · 2026-12-23 · HTML — Unofficial Bleach-inspired UI collection: 25 illustrated spirit archive, lantern courtyard, school and craft controls, responsive gallery and tests.
-- [one-piece-fan-ui](https://github.com/brajesh31-dev/one-piece-fan-ui) · 2026-12-23 · HTML — Unofficial One Piece-inspired UI collection: 25 illustrated voyage scrapbook, galley, crew and craft controls, responsive gallery and tests.
-- [aoashi-fan-ui](https://github.com/brajesh31-dev/aoashi-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Aoashi-inspired UI collection: 25 illustrated soccer, teamwork and club controls, responsive gallery and tests.
-- [chitose-ramune-fan-ui](https://github.com/brajesh31-dev/chitose-ramune-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Chitose Is in the Ramune Bottle-inspired UI collection: 25 illustrated school festival, friendship and photo collage controls, responsive gallery and tests.
-- [ascendance-of-a-bookworm-fan-ui](https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Ascendance of a Bookworm-inspired UI collection: 25 illustrated library, reading and bookbinding controls, responsive gallery and tests.
-- [akane-banashi-fan-ui](https://github.com/brajesh31-dev/akane-banashi-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Akane-banashi-inspired UI collection: 25 illustrated rakugo storytelling, performance and rehearsal controls, responsive gallery and tests.
-- [jaadugar-fan-ui](https://github.com/brajesh31-dev/jaadugar-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Jaadugar: A Witch in Mongolia-inspired UI collection: 25 illustrated manuscript, textile and scholarship controls, responsive gallery and tests.
-- [inept-villainess-fan-ui](https://github.com/brajesh31-dev/inept-villainess-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Though I Am an Inept Villainess-inspired UI collection: 25 illustrated palace stationery and craft controls, responsive gallery and tests.
-- [polar-opposites-fan-ui](https://github.com/brajesh31-dev/polar-opposites-fan-ui) · 2026-12-23 · HTML — Unofficial You and I Are Polar Opposites-inspired UI collection: 25 illustrated friendship and everyday campus controls, responsive gallery and tests.
-- [agents-of-four-seasons-fan-ui](https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Agents of the Four Seasons-inspired UI collection: 25 illustrated seasonal almanac and garden controls, responsive gallery and tests.
-- [classroom-of-the-elite-fan-ui](https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Classroom of the Elite-inspired UI collection: 25 illustrated academic and campus controls, responsive gallery and tests.
-- [love-unseen-fan-ui](https://github.com/brajesh31-dev/love-unseen-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Love Unseen Beneath the Clear Night Sky-inspired UI collection: 25 illustrated twilight journal and correspondence components, responsive gallery and tests.
-- [dr-stone-fan-ui](https://github.com/brajesh31-dev/dr-stone-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Dr. Stone-inspired UI collection: 25 illustrated observation, measurement and field notebook controls with responsive gallery and tests.
-- [slime-fan-ui](https://github.com/brajesh31-dev/slime-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial That Time I Got Reincarnated as a Slime-inspired UI collection: 25 interactive illustrated market and civic components, responsive gallery and tests.
-- [wistoria-fan-ui](https://github.com/brajesh31-dev/wistoria-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — An unofficial Wistoria-inspired academy UI collection: 25 interactive illustrated study and library components, responsive gallery and tests. Original code; no official assets.
-- [witch-hat-atelier-fan-ui](https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — An unofficial Witch Hat Atelier-inspired UI collection with 25 interactive illustrated components and a responsive gallery. Original code; no official assets.
-- [rezero-fan-ui](https://github.com/brajesh31-dev/rezero-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Re:ZERO fan UI: 25 functional illustrated versioned journals, estate archive, garden, tea, travel and decorative puzzle controls with original fan-inspired art.
-- [student-council-fan-ui](https://github.com/brajesh31-dev/student-council-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Even the Student Council Has Its Holes! fan UI: 25 functional school bulletin, agenda, committee, festival and library controls with original fan-inspired art.
-- [magical-girl-raising-project-restart-fan-ui](https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Magical Girl Raising Project Restart fan UI: 25 functional illustrated character roster, craft, festival and decorative puzzle controls with original fan-inspired art.
-- [ramparts-of-ice-fan-ui](https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial The Ramparts of Ice fan UI: 25 independent functional school diary, study, library and winter craft components with original fan-inspired illustrations.
-- [firefly-wedding-fan-ui](https://github.com/brajesh31-dev/firefly-wedding-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Firefly Wedding fan UI: 25 independent functional correspondence, paper crafts, festival, garden and event-planning components with original fan-inspired illustrations.
-- [dragon-ball-super-fan-ui](https://github.com/brajesh31-dev/dragon-ball-super-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Dragon Ball Super fan UI: 25 independent functional capsule travel, cosmic festival, household and puzzle components with original fan-inspired art.
-- [black-clover-fan-ui](https://github.com/brajesh31-dev/black-clover-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Black Clover fan UI: 25 independent functional grimoire, guild records, decorative geometry and puzzle components with original fan-inspired art.
-- [frieren-fan-ui](https://github.com/brajesh31-dev/frieren-fan-ui) · 2026-12-23 · HTML — Unofficial Frieren fan UI: 25 genuinely functional journey, expedition, decorative magical geometry, puzzles and records components with original fan-inspired art.
-- [ranma-half-fan-ui](https://github.com/brajesh31-dev/ranma-half-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Ranma ½ fan UI: 25 genuinely functional dojo, household, design, school-life and puzzle components with original fan-inspired illustrations.
-- [blue-box-fan-ui](https://github.com/brajesh31-dev/blue-box-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Blue Box fan UI: 25 genuinely functional school sports, match records, court diagrams, club scheduling and design controls with original fan-inspired illustrations.
-- [apothecary-diaries-fan-ui](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Apothecary Diaries fan UI: 25 independently working court-mystery, puzzle, design and palace-record components with original fan-inspired art.
-- [yume-library-ui](https://github.com/brajesh31-dev/yume-library-ui) · 2026-12-23 · HTML, JavaScript, Shell — Six original manga library UI components: functional fictional catalog, reading bookmark, loan dates, typography, bookplates and reflections.
-- [mori-neko-cafe-ui](https://github.com/brajesh31-dev/mori-neko-cafe-ui) · 2026-12-23 · HTML, JavaScript, Shell — Six original manga fictional cafe UI components: functional receipt, liquid ratios, portion math, seating plan, inventory and elapsed timer.
-- [kintsugi-atelier-ui](https://github.com/brajesh31-dev/kintsugi-atelier-ui) · 2026-12-23 · HTML, JavaScript, Shell — Six original manga digital craft controls with functional palette mixing, decorative seams, paper symmetry, weaving, block print and material lists.
-- [sora-observatory-ui](https://github.com/brajesh31-dev/sora-observatory-ui) · 2026-12-23 · HTML, JavaScript, Shell — Six original anime observatory UI chapters with functional fictional star charts, geometry models, relative light and local notes.
-- [yoru-lantern-ui](https://github.com/brajesh31-dev/yoru-lantern-ui) · 2026-12-23 · HTML, JavaScript, Shell — Six original midnight festival manga UI chapters: functional craft, local planning, editable notes and vector souvenirs.
-- [hibiki-studio-ui](https://github.com/brajesh31-dev/hibiki-studio-ui) · 2026-12-23 · HTML, JavaScript, Shell — Eight original late-night music studio manga UI components with real local synthesis, MIDI export and standalone packages.
-- [aozora-station-ui](https://github.com/brajesh31-dev/aozora-station-ui) · 2026-12-23 · HTML — Eight original nostalgic railway-travel manga UI components with meaningful local interactions and standalone packages.
+- [mintcoil-arcade-controls](https://github.com/brajesh31-dev/mintcoil-arcade-controls) · 2026-12-27 · HTML, JavaScript — Original capsule-arcade UI controls with layered toy artwork, physically choreographed mechanisms and genuine native state. Zero runtime dependencies.
+- [jubilee-toon-controls](https://github.com/brajesh31-dev/jubilee-toon-controls) · 2026-12-27 · HTML, JavaScript — Original living-cartoon interface controls with elastic character motion, illustrated assets and real native state. Zero runtime dependencies.
+- [recoil-frame-controls](https://github.com/brajesh31-dev/recoil-frame-controls) · 2026-12-27 · HTML, JavaScript — Original anime-action UI controls with hand-keyed recoil, impact frames and zero runtime dependencies.
+- [focal-drift-controls](https://github.com/brajesh31-dev/focal-drift-controls) · 2026-12-27 · HTML, JavaScript — 36 original single-file optical-focus UI controls with native interaction, reversible close-up choreography and zero dependencies.
+- [grit-type-controls](https://github.com/brajesh31-dev/grit-type-controls) · 2026-12-26 · HTML, JavaScript — 99 original kinetic-lettering UI controls: illustrated ink motion, native interaction, single-file JavaScript and zero dependencies.
+- [glasswater-habitat-ui](https://github.com/brajesh31-dev/glasswater-habitat-ui) · 2026-12-26 · HTML, JavaScript — 63 original, single-file aquatic UI controls — realistic glass, living specimens, reversible choreography, native semantics and zero runtime dependencies.
+- [coral-reef-controls](https://github.com/brajesh31-dev/coral-reef-controls) · 2026-12-26 · HTML, JavaScript — Original marine-inspired UI controls whose coral, shells, jellyfish and shoals move with genuine local form values. Single-file web components with zero runtime dependencies.
+- [velvet-stage-controls](https://github.com/brajesh31-dev/velvet-stage-controls) · 2026-12-26 · HTML, JavaScript — 71 original theatre-inspired UI controls: curtains, spotlight shutters, fly ropes and real stage cues. Single-file web components, zero runtime dependencies.
+- [cinder-forge-controls](https://github.com/brajesh31-dev/cinder-forge-controls) · 2026-12-26 · HTML, JavaScript — 53 original forge-inspired UI controls: hammer, tongs, bellows and ember mechanisms respond to real form state. Single-file web components with zero runtime dependencies.
+- [bloom-chamber-controls](https://github.com/brajesh31-dev/bloom-chamber-controls) · 2026-12-26 · HTML, JavaScript — 71 original botanical UI controls: leaves, petals, roots and seeds move with genuine form state. Single-file web components with zero runtime dependencies.
+- [marble-flux-controls](https://github.com/brajesh31-dev/marble-flux-controls) · 2026-12-26 · HTML, JavaScript — Original kinetic glass-marble UI controls. Each single-file web component turns genuine state into tactile rolling, detent, latch or orbit motion, with zero runtime dependencies.
+- [sprite-surge-controls](https://github.com/brajesh31-dev/sprite-surge-controls) · 2026-12-26 · HTML, JavaScript — Original single-file pixel-art UI controls. Native interactions perform distinctive arcade-style special moves, with zero runtime dependencies.
+- [glint-relay-controls](https://github.com/brajesh31-dev/glint-relay-controls) · 2026-12-26 · HTML, JavaScript — Original single-file cel-animation UI controls: moving light, optical arcs, and precise native interaction. Zero runtime dependencies.
+- [ink-impact-controls](https://github.com/brajesh31-dev/ink-impact-controls) · 2026-12-26 · HTML, JavaScript — 84 original single-file manga-inspired UI controls where expressive sound-effect lettering is the moving mechanism. Zero runtime dependencies.
+- [ink-impact-ui](https://github.com/brajesh31-dev/ink-impact-ui) · 2026-12-26 · HTML, JavaScript, TypeScript — 14 original manga-inspired kinetic lettering controls with real native form state, keyboard interaction, reduced-motion support and TypeScript declarations. Dependency-free single-module web components, live demos and or
+- [pixel-verb-ui](https://github.com/brajesh31-dev/pixel-verb-ui) · 2026-12-26 · HTML, JavaScript, TypeScript — 12 original, dependency-free pixel-art UI controls: native custom elements, form state, keyboard interaction, motion choreography and TypeScript declarations. Standalone modules, live gallery and code-only preview distri
+- [estuary-archive-ui](https://github.com/brajesh31-dev/estuary-archive-ui) · 2026-12-26 · HTML, JavaScript — Dependency-free, form-associated coastal instrument UI controls. Independent native ES modules with typed APIs, accessible keyboard/pointer interactions and actual local state.
+- [freewheel-studio-ui](https://github.com/brajesh31-dev/freewheel-studio-ui) · 2026-12-25 · HTML, JavaScript — Original bicycle-workshop UI components: useful ride, gear, planning and archive controls with tactile state-driven motion and original artwork.
+- [crown-gauge-ui](https://github.com/brajesh31-dev/crown-gauge-ui) · 2026-12-25 · CSS, HTML, JavaScript — Dependency-free tactile watchmaker and precision-workshop UI controls. Original layered artwork, real mechanical interactions, reusable native custom elements, typed APIs and accessible state.
+- [silvergrain-lab-ui](https://github.com/brajesh31-dev/silvergrain-lab-ui) · 2026-12-25 · HTML, JavaScript — Original photographic darkroom UI components: tactile image-editing controls, print workflows, and accessible state-driven interactions.
+- [nimbus-field-ui](https://github.com/brajesh31-dev/nimbus-field-ui) · 2026-12-25 · HTML, JavaScript — Original alpine weather field UI components with tactile instruments, local observations, and accessible state-driven interactions.
+- [bias-atelier-ui](https://github.com/brajesh31-dev/bias-atelier-ui) · 2026-12-25 · HTML, JavaScript — Original couture-inspired interactive web components with tactile textile artwork, native form state, precise motion and standalone JavaScript.
+- [servo-foundry-ui](https://github.com/brajesh31-dev/servo-foundry-ui) · 2026-12-25 · HTML, JavaScript, TypeScript — 54 original robot-workshop Web Components: tactile mechanical controls with real state, accessible input, reusable zero-dependency browser modules, developer APIs and interactive demos.
+- [mica-assembly-ui](https://github.com/brajesh31-dev/mica-assembly-ui) · 2026-12-25 · HTML, JavaScript — Original interactive robotics-workshop web components: physical mechanisms, expressive motion, layered WebP artwork, and native accessibility.
+- [rumble-press-ui](https://github.com/brajesh31-dev/rumble-press-ui) · 2026-12-25 · CSS, HTML, JavaScript — 102 print-inspired interactive web controls from Braj Studio: expressive halftone, typography and kinetic mechanisms. 78 original reusable code-only components plus attributed reference demos.
+- [witch-letter-atelier-fan-ui](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui) · 2026-12-25 · HTML, JavaScript, Python, TypeScript — Original, unofficial manga-inspired web components for botanical correspondence, stationery and a fictional atelier. 97 verified interactive components, 98 public code-only packages, v1.0.0.
+- [braj-studio-ui](https://github.com/brajesh31-dev/braj-studio-ui) · 2026-12-25 · CSS, HTML, JavaScript, Python — Creative technology portfolio and interactive Web Component catalog: 253 entries across 21 kits, 137 complete standalone source packages, native motion, local demos and attributed visual studies.
+- [laid-off-mage-fan-ui](https://github.com/brajesh31-dev/laid-off-mage-fan-ui) · 2026-12-24 · No detected language bytes — Unofficial Laid-Off Mage-inspired Second Chance Guild Hall UI: 101 interactive manga-style controls, 102 original illustrations, detailed guides and tested code-only packages.
+- [wild-last-boss-fan-ui](https://github.com/brajesh31-dev/wild-last-boss-fan-ui) · 2026-12-24 · HTML, JavaScript, Shell — Unofficial A Wild Last Boss Appeared! fan UI: 31 interactive, illustrated celestial atlas, observatory and paper-craft controls; 823 maintained files with detailed API docs, examples, accessibility and tested offline cod
+- [detective-is-already-dead-fan-ui](https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui) · 2026-12-24 · HTML, JavaScript, Python, Shell — Unofficial anime-inspired illustrated archive and editorial UI collection: 58 dependency-free native controls for fictional library, café, craft and logic puzzles. Responsive gallery, runnable examples, developer contrac
+- [cold-sato-san-fan-ui](https://github.com/brajesh31-dev/cold-sato-san-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial anime-inspired café and school folio with 25 functional dependency-free HTML/CSS/JS controls for fictional tokens, photo editing, craft, study and decorative design. Illustrated examples, native DOM contracts,
+- [bleach-fan-ui](https://github.com/brajesh31-dev/bleach-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial Bleach-inspired UI controls: 25 standalone interactive browser models for peaceful archive, paper craft, classroom and decorative gallery tasks; native DOM contracts, developer examples, responsive design and
+- [one-piece-fan-ui](https://github.com/brajesh31-dev/one-piece-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial One Piece-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. Illustrated nautical voyage, galley and craft controls.
+- [aoashi-fan-ui](https://github.com/brajesh31-dev/aoashi-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial Aoashi-inspired UI: 25 interactive soccer, squad, matchday, club logistics and design controls; native HTML/CSS/JS, illustrated demos, developer contracts, and original-code package previews.
+- [chitose-ramune-fan-ui](https://github.com/brajesh31-dev/chitose-ramune-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial Chitose Ramune-inspired UI controls: 25 standalone browser models for fictional school projects, festivals, picnic planning, stationery and decorative design; responsive gallery, native DOM contracts, develope
+- [ascendance-of-a-bookworm-fan-ui](https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial Bookworm-inspired library and bookbinding UI: 25 original standalone browser controls for typography, paper geometry, reading and archive logistics; responsive gallery, native DOM contracts, developer examples
+- [akane-banashi-fan-ui](https://github.com/brajesh31-dev/akane-banashi-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial Akane-banashi-inspired UI: 25 interactive rakugo, storytelling, rehearsal, theater and paper-design controls; native HTML/CSS/JS, responsive illustrated demos and code-only package previews.
+- [jaadugar-fan-ui](https://github.com/brajesh31-dev/jaadugar-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial manuscript and textile UI: 25 dependency-free native controls for fictional book catalogs, decorative print studies, mock sky displays and storybook models. Responsive demos, typed source contracts and origina
+- [inept-villainess-fan-ui](https://github.com/brajesh31-dev/inept-villainess-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial court stationery and textile UI: 25 dependency-free native controls for fictional correspondence, ornamental crafts, print studies, poetry text and puzzles. Responsive demos, typed source contracts and audited
+- [polar-opposites-fan-ui](https://github.com/brajesh31-dev/polar-opposites-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial You and I Are Polar Opposites-inspired UI kit with 29 standalone interactive components, original manga illustrations, responsive demos and verified local packages. School friendship and everyday creative cont
+- [agents-of-four-seasons-fan-ui](https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial Four Seasons-inspired UI: 25 interactive calendar, paper-craft, botanical and festival controls; native HTML/CSS/JS, responsive illustrated gallery, accessibility and original-code package previews.
+- [classroom-of-the-elite-fan-ui](https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial anime-inspired academic folio: 25 functional dependency-free HTML/CSS/JS controls for fictional club budgeting, library study, scheduling, print and visual design. Illustrated demos, native DOM contracts and o
+- [love-unseen-fan-ui](https://github.com/brajesh31-dev/love-unseen-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial twilight journal UI: 25 dependency-free native controls for fictional correspondence, campus models, decorative sky studies and paper craft. Responsive demos, typed source contracts, isolation tests and audite
+- [dr-stone-fan-ui](https://github.com/brajesh31-dev/dr-stone-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial anime-inspired field notebook: 25 dependency-free HTML/CSS/JS controls for fictional nature observations, arithmetic, paper art and decorative puzzles. Native DOM contracts, responsive demos and original-code
+- [slime-fan-ui](https://github.com/brajesh31-dev/slime-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial That Time I Got Reincarnated as a Slime-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. Illustrated fantasy community and
+- [wistoria-fan-ui](https://github.com/brajesh31-dev/wistoria-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Wistoria-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. Illustrated academy and fantasy design controls.
+- [witch-hat-atelier-fan-ui](https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Witch Hat Atelier-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. Illustrated craft and fantasy workshop controls.
+- [rezero-fan-ui](https://github.com/brajesh31-dev/rezero-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Re:ZERO-inspired UI kit with 25 standalone interactive estate journal, library, garden, travel and puzzle controls. Original fan-inspired illustrations, detailed guides and responsive browser demos; local pack
+- [student-council-fan-ui](https://github.com/brajesh31-dev/student-council-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Even the Student Council Has Its Holes!-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. School bulletin, agenda and commit
+- [magical-girl-raising-project-restart-fan-ui](https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial pastel craft storybook UI: 25 dependency-free native controls for decorative paper, bead and textile models, fictional festival planning and toy puzzles. Responsive demos, typed source contracts and audited or
+- [ramparts-of-ice-fan-ui](https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial The Ramparts of Ice-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. Winter-school diary, study and friendship controls.
+- [firefly-wedding-fan-ui](https://github.com/brajesh31-dev/firefly-wedding-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial anime-inspired stationery and garden interface: 25 dependency-free HTML/CSS/JS controls for fictional correspondence, decorative crafts, puzzles, and event models. Responsive demos, typed native contracts, aud
+- [dragon-ball-super-fan-ui](https://github.com/brajesh31-dev/dragon-ball-super-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial cosmic festival UI with 25 dependency-free native controls for fictional festival planning, decorative geometry, color, paper puzzles and household models. Responsive demos, typed source contracts and audited
+- [black-clover-fan-ui](https://github.com/brajesh31-dev/black-clover-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial Black Clover-inspired UI controls: 25 standalone interactive browser models for fictional guild workflows, reading, decorative geometry and records; responsive gallery, source-specific developer documentation,
+- [frieren-fan-ui](https://github.com/brajesh31-dev/frieren-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial quiet journey journal: 27 dependency-free controls, including two native Web Components, for fictional journey records, decorative geometry, memo cards and puzzles. Responsive gallery, typed contracts and audi
+- [ranma-half-fan-ui](https://github.com/brajesh31-dev/ranma-half-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Ranma ½-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. Dojo, household and school-life controls.
+- [blue-box-fan-ui](https://github.com/brajesh31-dev/blue-box-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial Blue Box-inspired UI controls: 25 standalone browser models for fictional badminton, basketball scoring, school club planning, and creative stationery; responsive gallery, native DOM contracts, accessible exam
+- [apothecary-diaries-fan-ui](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial Apothecary Diaries-inspired UI: 25 interactive fictional palace mystery, evidence, archive and decorative design controls; dependency-free HTML/CSS/JS, responsive demos and original-code package previews.
+- [yume-library-ui](https://github.com/brajesh31-dev/yume-library-ui) · 2026-12-23 · CSS, HTML, JavaScript, Shell — 25 original manga library and paper-model controls: fictional catalog, bookmarks, loan dates, typography, notes, bookplates, archival layout and geometry. Native HTML/CSS/JS, accessible illustrated demos and standalone e
+- [mori-neko-cafe-ui](https://github.com/brajesh31-dev/mori-neko-cafe-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Six original fictional cafe manga controls for point receipts, liquid ratios, portion scaling, bounded snack stock, table capacity and a silent elapsed visit timer. Accessible native HTML/CSS/JS with original illustrated
+- [kintsugi-atelier-ui](https://github.com/brajesh31-dev/kintsugi-atelier-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Six original digital craft manga controls for RGB palettes, decorative seam selection, paper reflection, weaving draft geometry, vector print repeats and material checklists. Accessible native HTML/CSS/JS and original il
+- [sora-observatory-ui](https://github.com/brajesh31-dev/sora-observatory-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Six original observatory manga controls: fictional constellation drawing, elapsed-time orbit geometry, normalized lunar phases, model field angles, invented relative light and editable local notes. Accessible native HTML
+- [yoru-lantern-ui](https://github.com/brajesh31-dev/yoru-lantern-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Six original midnight festival manga controls: CSS lantern design, bounded queues, itinerary overlap planning, fictional token budgets, wish notes and local SVG souvenirs. Accessible native HTML/CSS/JS with original illu
+- [hibiki-studio-ui](https://github.com/brajesh31-dev/hibiki-studio-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Eight original late-night studio manga controls for sequencing, tempo, mixer settings, chord input, envelopes, waveform regions, transposition and pattern export. Native HTML/CSS/JS, responsive illustrated demos, explici
+- [aozora-station-ui](https://github.com/brajesh31-dev/aozora-station-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Eight original coastal railway manga controls: fictional seat layout, timetables, connections, route seeking, luggage allocation, departure countdown, fare calculation and local postcard export. Accessible native HTML/CS
 - [bento-chapter-ui](https://github.com/brajesh31-dev/bento-chapter-ui) · 2026-12-23 · HTML, JavaScript — Original cooking-manga UI components: expressive, accessible controls with state-driven motion, artwork and standalone JavaScript.
-- [komorebi-field-ui](https://github.com/brajesh31-dev/komorebi-field-ui) · 2026-12-23 · HTML, JavaScript, Shell — Twelve original woodland manga field-journal UI components with meaningful local interactions and standalone packages.
-- [hushgrid-ui](https://github.com/brajesh31-dev/hushgrid-ui) · 2026-12-22 · HTML, JavaScript, Shell — Original cyberpunk anime UI kit with eight interactive, accessible, independently packaged components.
+- [komorebi-field-ui](https://github.com/brajesh31-dev/komorebi-field-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Twelve original woodland manga field-journal controls for sampling, calendars, elevation, weather, timing, visualization, packing, and local data exports. Responsive illustrated demos, native HTML/CSS/JS, accessibility a
+- [hushgrid-ui](https://github.com/brajesh31-dev/hushgrid-ui) · 2026-12-22 · HTML, JavaScript, Python, Shell — Night Couriers: eight original manga-print interactive UI controls for fictional routing, capacity, redaction, replay, checksum, policy, dispatch, and JSON validation. Local-first native HTML/CSS/JS, accessibility, origi
 - [rally-panel-ui](https://github.com/brajesh31-dev/rally-panel-ui) · 2026-12-22 · CSS, HTML, JavaScript, Shell — Original sports-manga UI controls: responsive, kinetic, accessible web components with purpose-built artwork and real interaction.
-- [koma-press-ui](https://github.com/brajesh31-dev/koma-press-ui) · 2026-12-22 · CSS, HTML, JavaScript, Shell — Original manga-inspired interactive web components with ink choreography and custom artwork
+- [koma-press-ui](https://github.com/brajesh31-dev/koma-press-ui) · 2026-12-22 · CSS, HTML, JavaScript, Python, Shell — Original manga-print UI library: 180 interactive native controls, reversible ink choreography, responsive independent demos, local-first JavaScript/CSS, original illustrations, accessibility and tested reusable modules.
 - [aquatank-ui](https://github.com/brajesh31-dev/aquatank-ui) · 2026-12-22 · CSS, HTML, JavaScript
 - [windowlight-ui](https://github.com/brajesh31-dev/windowlight-ui) · 2026-12-21 · HTML, JavaScript, Shell — Windowlight UI: street-scene web components with registered artwork, reversible motion, and optional sound.
 - [schemforge](https://github.com/brajesh31-dev/schemforge) · 2026-12-21 · CSS, HTML, JavaScript, TypeScript — SchemForge — versioned designs, parts lists, wiring and print profiles
