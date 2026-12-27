@@ -35,7 +35,7 @@ EXPLANATIONS = {
     "galaxy": "Repository stars rotate with colored language arms, and star size reflects GitHub stargazers.",
     "solar": "Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes.",
     "metro": "Trains travel along primary-language routes with repository stations and a shared profile interchange.",
-    "map": "Repository nodes drift while connections follow them. Faint edges indicate common ownership, solid edges indicate shared technical topics, and dashed edges indicate a shared primary language. These edges describe relationships between public metadata.",
+    "map": "Every eligible public repository is shown. Language clusters share routes and a common ownership spine; node size reflects stars. Compact inventories use the original drifting connection graph.",
 }
 
 
@@ -81,6 +81,8 @@ def descriptions(key, data):
     if key == "solar":
         return EXPLANATIONS[key] + " Source-code bytes by language: " + ", ".join(
             f"{name} ({size:,} bytes)" for name, size in data["languages"])
+    if key in ("map", "metro") and len(data[key]) > 10:
+        return EXPLANATIONS[key] + f" {len(data[key]):,} repositories; complete names and links in the accompanying documentation."
     return EXPLANATIONS[key] + " Repositories: " + ", ".join(r["name"] for r in repository_rows(key, data))
 
 
@@ -141,7 +143,7 @@ def divider(c):
 
 
 def render_assets(snapshot, data, avatar, icons):
-    heights = dict(reference_design()["heights"],solar=solar.height(data),metro=metro.height(data))
+    heights = dict(reference_design()["heights"],solar=solar.height(data),metro=metro.height(data),map=map.height(data))
     for theme in ("dark","light"):
         for key,module in COMPONENTS.items():
             canvas=Canvas(key,theme,avatar,heights[key],icons)
@@ -190,7 +192,7 @@ def generate(live=False):
         for theme,key,width,height,content in render_assets(snapshot,data,avatar,icons):
             candidate.write_bytes(content)
             validate_svg(candidate)
-            if len(content) > 140_000:
+            if len(content) > (1_000_000 if key in ("map", "metro") else 140_000):
                 raise ValueError(f"E07 asset exceeds size budget: {key}")
             path = f"{FOLDER}/{key}/{theme}/visual.svg"
             output[SYSTEM / path] = content
