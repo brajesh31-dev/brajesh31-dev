@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [one-piece-fan-ui](<https://github.com/brajesh31-dev/one-piece-fan-ui>) · Unofficial One Piece-inspired nautical scrapbook: 25 dependency-free interactive UI controls with original illustrations, responsive native DOM demos, accessible patterns, typed contracts, tested code-only distribution a
-- [mintcoil-arcade-controls](<https://github.com/brajesh31-dev/mintcoil-arcade-controls>) · Original capsule-arcade UI controls with layered toy artwork, physically choreographed mechanisms and genuine native state. Zero runtime dependencies.
-- [magical-girl-raising-project-restart-fan-ui](<https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui>) · Unofficial pastel craft storybook UI: 25 dependency-free native controls for decorative paper, bead and textile models, fictional festival planning and toy puzzles. Responsive demos, typed source contracts and audited or
+- [wistoria-fan-ui](<https://github.com/brajesh31-dev/wistoria-fan-ui>) · 25 standalone interactive academy, paper puzzle and decorative geometry controls. Unofficial Wistoria-inspired gallery with dependency-free original JS/CSS, responsive demos, developer guides and tested local interaction
+- [wild-last-boss-fan-ui](<https://github.com/brajesh31-dev/wild-last-boss-fan-ui>) · Unofficial celestial atlas of 31 standalone interactive paper-craft, observatory and constellation puzzle controls. Original dependency-free JS/CSS, responsive illustrated demos, developer guides, typed selector contract
+- [student-council-fan-ui](<https://github.com/brajesh31-dev/student-council-fan-ui>) · 25 standalone interactive paper and school-council demo controls: bulletin layouts, stationery, library models and puzzles. Unofficial fan gallery, dependency-free original JS/CSS, responsive demos and developer guides.
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
