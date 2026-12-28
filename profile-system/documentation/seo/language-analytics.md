@@ -2,7 +2,7 @@
 
 Brajesh Kumar · [brajesh31-dev](https://github.com/brajesh31-dev) · previous username brajesh31 · [Portfolio](https://brajesh31.com/)
 
-208 eligible public repositories; 16 detected classifications; 93,122,313 detected bytes. Snapshot: 2026-12-27T22:55:02+00:00. Cached: False.
+223 eligible public repositories; 16 detected classifications; 106,206,558 detected bytes. Snapshot: 2026-12-28T07:16:32+00:00. Cached: False.
 
 Source: shared E07 repository inventory. Archived, disabled and forked repositories excluded. GitHub language bytes are not coding duration or skill. Primary languages count each repository once (unclassified separately).
 
@@ -11,63 +11,78 @@ Source: shared E07 repository inventory. Archived, disabled and forked repositor
 <a id="language-spectrum"></a>
 ## Top Programming Languages
 
-JavaScript: 52,690,211 bytes, Jupyter Notebook: 12,759,595 bytes, TypeScript: 10,414,653 bytes, HTML: 10,032,056 bytes, Python: 6,040,296 bytes, CSS: 987,524 bytes, Shell: 117,215 bytes, PowerShell: 30,219 bytes, Dockerfile: 12,920 bytes, MATLAB: 12,312 bytes, HCL: 10,983 bytes, SCSS: 7,828 bytes, C++: 4,058 bytes, CMake: 1,388 bytes, Batchfile: 951 bytes, Just: 104 bytes
+JavaScript: 64,590,814 bytes, Jupyter Notebook: 12,759,595 bytes, HTML: 10,532,286 bytes, TypeScript: 10,422,095 bytes, Python: 6,716,067 bytes, CSS: 987,524 bytes, Shell: 117,414 bytes, PowerShell: 30,219 bytes, Dockerfile: 12,920 bytes, MATLAB: 12,312 bytes, HCL: 10,983 bytes, SCSS: 7,828 bytes, C++: 4,058 bytes, CMake: 1,388 bytes, Batchfile: 951 bytes, Just: 104 bytes
 
 <a id="repository-distribution"></a>
 ## Repository Language Distribution
 
-JavaScript: 159 repositories, HTML: 17 repositories, Python: 17 repositories, TypeScript: 8 repositories, Jupyter Notebook: 3 repositories, Unclassified: 2 repositories, CSS: 1 repositories, PowerShell: 1 repositories
+JavaScript: 168 repositories, HTML: 21 repositories, Python: 19 repositories, TypeScript: 8 repositories, Jupyter Notebook: 3 repositories, Unclassified: 2 repositories, CSS: 1 repositories, PowerShell: 1 repositories
 
 <a id="language-timeline"></a>
 ## Programming Language Timeline
 
-Current language presence by actual repository creation cohorts; not historical learning dates. [{"period": "2026-11", "repositories": 1, "languages": {"CSS": 1, "HTML": 1, "JavaScript": 1, "Python": 1, "Shell": 1, "TypeScript": 1}}, {"period": "2026-12", "repositories": 207, "languages": {"HTML": 199, "JavaScript": 197, "Python": 77, "CSS": 62, "Shell": 55, "TypeScript": 18, "Dockerfile": 6, "Jupyter Notebook": 6, "PowerShell": 4, "SCSS": 2, "Batchfile": 1, "C++": 1, "CMake": 1, "HCL": 1, "Just": 1, "MATLAB": 1}}]
+Current language presence by actual repository creation cohorts; not historical learning dates. [{"period": "2026-11", "repositories": 1, "languages": {"CSS": 1, "HTML": 1, "JavaScript": 1, "Python": 1, "Shell": 1, "TypeScript": 1}}, {"period": "2026-12", "repositories": 222, "languages": {"HTML": 214, "JavaScript": 210, "Python": 85, "CSS": 62, "Shell": 56, "TypeScript": 19, "Dockerfile": 6, "Jupyter Notebook": 6, "PowerShell": 4, "SCSS": 2, "Batchfile": 1, "C++": 1, "CMake": 1, "HCL": 1, "Just": 1, "MATLAB": 1}}]
 
 <a id="activity-radar"></a>
 ## Developer Activity Radar
 
-Web: 201/208, JS / TS: 199/208, Python: 78/208, Automation: 61/208, Systems: 1/208, Containers: 6/208, Other: 9/208; overlapping technology groups, not proficiency.
+Web: 216/223, JS / TS: 212/223, Python: 86/223, Automation: 62/223, Systems: 1/223, Containers: 6/223, Other: 9/223; overlapping technology groups, not proficiency.
 
 <a id="latest-projects-matrix"></a>
 ## Latest projects. Every language.
 
-Newest eligible repositories by UTC creation date, each cell a share of repository detected bytes. mintcoil-arcade-controls, jubilee-toon-controls, recoil-frame-controls, focal-drift-controls, grit-type-controls, glasswater-habitat-ui, coral-reef-controls, velvet-stage-controls, cinder-forge-controls, bloom-chamber-controls
+Newest eligible repositories by UTC creation date, each cell a share of repository detected bytes. cast-and-grain-studio, transfer-loom, proofline-workshop, counterform-type-specimen, crate-circuit, strata-cabinet-controls, sunfold-almanac, atelier-hours-template, occultation-bench, margin-press-casebook
 
 <a id="language-territory"></a>
 ## The shape of my codebase
 
-Proportional territory areas represent GitHub language bytes, with a complete legend. JavaScript: 52690211, Jupyter Notebook: 12759595, TypeScript: 10414653, HTML: 10032056, Python: 6040296, CSS: 987524, Shell: 117215, PowerShell: 30219, Dockerfile: 12920, MATLAB: 12312, HCL: 10983, SCSS: 7828, C++: 4058, CMake: 1388, Batchfile: 951, Just: 104
+Proportional territory areas represent GitHub language bytes, with a complete legend. JavaScript: 64590814, Jupyter Notebook: 12759595, HTML: 10532286, TypeScript: 10422095, Python: 6716067, CSS: 987524, Shell: 117414, PowerShell: 30219, Dockerfile: 12920, MATLAB: 12312, HCL: 10983, SCSS: 7828, C++: 4058, CMake: 1388, Batchfile: 951, Just: 104
 
 ## Latest projects
 
 Ordered by UTC creation timestamp descending, stable repository ID tie-break. Last push does not change selection. All selected language columns are retained; large inventories split into panels.
 
-- [mintcoil-arcade-controls](https://github.com/brajesh31-dev/mintcoil-arcade-controls) — created 2026-12-27T05:57:35+00:00, pushed 2026-12-27T14:06:09+00:00; JavaScript: 197,777 bytes, HTML: 4,265 bytes
-- [jubilee-toon-controls](https://github.com/brajesh31-dev/jubilee-toon-controls) — created 2026-12-27T04:48:28+00:00, pushed 2026-12-27T05:51:33+00:00; JavaScript: 51,075 bytes, HTML: 4,513 bytes
-- [recoil-frame-controls](https://github.com/brajesh31-dev/recoil-frame-controls) — created 2026-12-27T03:03:39+00:00, pushed 2026-12-27T04:40:43+00:00; JavaScript: 101,319 bytes, HTML: 4,538 bytes
-- [focal-drift-controls](https://github.com/brajesh31-dev/focal-drift-controls) — created 2026-12-27T02:09:06+00:00, pushed 2026-12-27T02:58:18+00:00; JavaScript: 38,326 bytes, HTML: 4,473 bytes
-- [grit-type-controls](https://github.com/brajesh31-dev/grit-type-controls) — created 2026-12-26T20:05:09+00:00, pushed 2026-12-27T02:02:24+00:00; JavaScript: 79,937 bytes, HTML: 4,731 bytes
-- [glasswater-habitat-ui](https://github.com/brajesh31-dev/glasswater-habitat-ui) — created 2026-12-26T13:38:10+00:00, pushed 2026-12-26T19:31:19+00:00; JavaScript: 110,140 bytes, HTML: 3,985 bytes
-- [coral-reef-controls](https://github.com/brajesh31-dev/coral-reef-controls) — created 2026-12-26T12:34:52+00:00, pushed 2026-12-26T13:33:19+00:00; JavaScript: 22,260 bytes, HTML: 7,222 bytes
-- [velvet-stage-controls](https://github.com/brajesh31-dev/velvet-stage-controls) — created 2026-12-26T11:32:02+00:00, pushed 2026-12-26T12:30:39+00:00; JavaScript: 36,498 bytes, HTML: 5,809 bytes
-- [cinder-forge-controls](https://github.com/brajesh31-dev/cinder-forge-controls) — created 2026-12-26T10:25:19+00:00, pushed 2026-12-26T11:26:10+00:00; JavaScript: 28,439 bytes, HTML: 5,440 bytes
-- [bloom-chamber-controls](https://github.com/brajesh31-dev/bloom-chamber-controls) — created 2026-12-26T09:33:54+00:00, pushed 2026-12-26T10:22:11+00:00; JavaScript: 34,340 bytes, HTML: 5,843 bytes
+- [cast-and-grain-studio](https://github.com/brajesh31-dev/cast-and-grain-studio) — created 2026-12-28T06:52:09+00:00, pushed 2026-12-28T07:05:02+00:00; HTML: 1,925 bytes
+- [transfer-loom](https://github.com/brajesh31-dev/transfer-loom) — created 2026-12-28T06:23:15+00:00, pushed 2026-12-28T06:30:40+00:00; HTML: 724 bytes
+- [proofline-workshop](https://github.com/brajesh31-dev/proofline-workshop) — created 2026-12-28T05:17:49+00:00, pushed 2026-12-28T05:27:34+00:00; HTML: 10,119 bytes, JavaScript: 9,986 bytes
+- [counterform-type-specimen](https://github.com/brajesh31-dev/counterform-type-specimen) — created 2026-12-28T04:57:29+00:00, pushed 2026-12-28T06:14:13+00:00; HTML: 39,994 bytes, JavaScript: 23,686 bytes, Python: 21,365 bytes
+- [crate-circuit](https://github.com/brajesh31-dev/crate-circuit) — created 2026-12-28T04:17:45+00:00, pushed 2026-12-28T04:29:29+00:00; JavaScript: 16,362 bytes, HTML: 8,972 bytes
+- [strata-cabinet-controls](https://github.com/brajesh31-dev/strata-cabinet-controls) — created 2026-12-28T03:42:02+00:00, pushed 2026-12-28T06:50:38+00:00; Python: 92,185 bytes, JavaScript: 63,895 bytes, TypeScript: 7,442 bytes, HTML: 3,467 bytes
+- [sunfold-almanac](https://github.com/brajesh31-dev/sunfold-almanac) — created 2026-12-28T03:19:16+00:00, pushed 2026-12-28T03:39:17+00:00; JavaScript: 15,745 bytes, HTML: 10,361 bytes
+- [atelier-hours-template](https://github.com/brajesh31-dev/atelier-hours-template) — created 2026-12-28T02:48:05+00:00, pushed 2026-12-28T03:08:36+00:00; HTML: 101,217 bytes, JavaScript: 44,973 bytes, Python: 42,219 bytes
+- [occultation-bench](https://github.com/brajesh31-dev/occultation-bench) — created 2026-12-28T02:25:03+00:00, pushed 2026-12-28T02:39:34+00:00; JavaScript: 13,226 bytes, HTML: 11,216 bytes
+- [margin-press-casebook](https://github.com/brajesh31-dev/margin-press-casebook) — created 2026-12-28T01:41:09+00:00, pushed 2026-12-28T02:03:05+00:00; HTML: 98,381 bytes, Python: 50,644 bytes, JavaScript: 32,450 bytes
 
 ## Technology coverage
 
 Groups overlap. Unmapped languages are shown in Other; no skill scores. Cohorts group current language presence by creation date, not historical adoption.
 
-- Web: 201 repositories; HTML, CSS, SCSS, Sass, Less, Vue, Svelte
-- JS / TS: 199 repositories; JavaScript, TypeScript
-- Python: 78 repositories; Python
-- Automation: 61 repositories; Shell, PowerShell, Batchfile, Makefile
+- Web: 216 repositories; HTML, CSS, SCSS, Sass, Less, Vue, Svelte
+- JS / TS: 212 repositories; JavaScript, TypeScript
+- Python: 86 repositories; Python
+- Automation: 62 repositories; Shell, PowerShell, Batchfile, Makefile
 - Systems: 1 repositories; C++, C, CMake, Rust, Go, Assembly, Zig
 - Containers: 6 repositories; Dockerfile, Containerfile
 - Other: 9 repositories; HCL, Jupyter Notebook, Just, MATLAB
 
 ## Complete inventory
 
-- [mintcoil-arcade-controls](https://github.com/brajesh31-dev/mintcoil-arcade-controls) — JavaScript; JavaScript: 197,777 bytes, HTML: 4,265 bytes
+- [cast-and-grain-studio](https://github.com/brajesh31-dev/cast-and-grain-studio) — HTML; HTML: 1,925 bytes
+- [transfer-loom](https://github.com/brajesh31-dev/transfer-loom) — HTML; HTML: 724 bytes
+- [proofline-workshop](https://github.com/brajesh31-dev/proofline-workshop) — HTML; HTML: 10,119 bytes, JavaScript: 9,986 bytes
+- [counterform-type-specimen](https://github.com/brajesh31-dev/counterform-type-specimen) — HTML; HTML: 39,994 bytes, JavaScript: 23,686 bytes, Python: 21,365 bytes
+- [crate-circuit](https://github.com/brajesh31-dev/crate-circuit) — JavaScript; JavaScript: 16,362 bytes, HTML: 8,972 bytes
+- [strata-cabinet-controls](https://github.com/brajesh31-dev/strata-cabinet-controls) — Python; Python: 92,185 bytes, JavaScript: 63,895 bytes, TypeScript: 7,442 bytes, HTML: 3,467 bytes
+- [sunfold-almanac](https://github.com/brajesh31-dev/sunfold-almanac) — JavaScript; JavaScript: 15,745 bytes, HTML: 10,361 bytes
+- [atelier-hours-template](https://github.com/brajesh31-dev/atelier-hours-template) — HTML; HTML: 101,217 bytes, JavaScript: 44,973 bytes, Python: 42,219 bytes
+- [occultation-bench](https://github.com/brajesh31-dev/occultation-bench) — JavaScript; JavaScript: 13,226 bytes, HTML: 11,216 bytes
+- [margin-press-casebook](https://github.com/brajesh31-dev/margin-press-casebook) — HTML; HTML: 98,381 bytes, Python: 50,644 bytes, JavaScript: 32,450 bytes
+- [vesper-current-controls](https://github.com/brajesh31-dev/vesper-current-controls) — JavaScript; JavaScript: 11,325,776 bytes, HTML: 103,714 bytes
+- [threadwing-puppet-controls](https://github.com/brajesh31-dev/threadwing-puppet-controls) — Python; Python: 393,282 bytes, JavaScript: 103,950 bytes, HTML: 87,981 bytes, Shell: 199 bytes
+- [paperline-studio-template](https://github.com/brajesh31-dev/paperline-studio-template) — JavaScript; JavaScript: 6,602 bytes, HTML: 3,453 bytes
+- [blue-atlas-fieldnotes](https://github.com/brajesh31-dev/blue-atlas-fieldnotes) — JavaScript; JavaScript: 18,462 bytes, HTML: 12,140 bytes
+- [pelagic-observation-atlas](https://github.com/brajesh31-dev/pelagic-observation-atlas) — JavaScript; JavaScript: 10,065 bytes, HTML: 6,566 bytes
+- [mintcoil-arcade-controls](https://github.com/brajesh31-dev/mintcoil-arcade-controls) — JavaScript; JavaScript: 201,287 bytes, Python: 36,528 bytes, HTML: 4,265 bytes
 - [jubilee-toon-controls](https://github.com/brajesh31-dev/jubilee-toon-controls) — JavaScript; JavaScript: 51,075 bytes, HTML: 4,513 bytes
 - [recoil-frame-controls](https://github.com/brajesh31-dev/recoil-frame-controls) — JavaScript; JavaScript: 101,319 bytes, HTML: 4,538 bytes
 - [focal-drift-controls](https://github.com/brajesh31-dev/focal-drift-controls) — JavaScript; JavaScript: 38,326 bytes, HTML: 4,473 bytes
@@ -92,7 +107,7 @@ Groups overlap. Unmapped languages are shown in Other; no skill scores. Cohorts 
 - [servo-foundry-ui](https://github.com/brajesh31-dev/servo-foundry-ui) — HTML; HTML: 249,731 bytes, JavaScript: 237,035 bytes, TypeScript: 15,170 bytes
 - [mica-assembly-ui](https://github.com/brajesh31-dev/mica-assembly-ui) — HTML; HTML: 63,788 bytes, JavaScript: 47,479 bytes
 - [rumble-press-ui](https://github.com/brajesh31-dev/rumble-press-ui) — JavaScript; JavaScript: 1,361,811 bytes, HTML: 134,766 bytes, CSS: 150 bytes
-- [witch-letter-atelier-fan-ui](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui) — HTML; HTML: 302,544 bytes, JavaScript: 25,362 bytes, Python: 17,875 bytes, TypeScript: 1,408 bytes
+- [witch-letter-atelier-fan-ui](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui) — HTML; HTML: 302,544 bytes, Python: 54,229 bytes, JavaScript: 25,362 bytes, TypeScript: 1,408 bytes
 - [braj-studio-ui](https://github.com/brajesh31-dev/braj-studio-ui) — JavaScript; JavaScript: 7,223,708 bytes, HTML: 288,890 bytes, Python: 4,573 bytes, CSS: 2,602 bytes
 - [laid-off-mage-fan-ui](https://github.com/brajesh31-dev/laid-off-mage-fan-ui) — Unclassified
 - [wild-last-boss-fan-ui](https://github.com/brajesh31-dev/wild-last-boss-fan-ui) — JavaScript; JavaScript: 234,209 bytes, HTML: 100,092 bytes, Shell: 4,603 bytes
@@ -112,8 +127,8 @@ Groups overlap. Unmapped languages are shown in Other; no skill scores. Cohorts 
 - [love-unseen-fan-ui](https://github.com/brajesh31-dev/love-unseen-fan-ui) — JavaScript; JavaScript: 145,089 bytes, HTML: 50,149 bytes, Shell: 1,667 bytes, Python: 1,597 bytes
 - [dr-stone-fan-ui](https://github.com/brajesh31-dev/dr-stone-fan-ui) — JavaScript; JavaScript: 115,386 bytes, HTML: 51,580 bytes, Shell: 1,667 bytes, Python: 1,597 bytes
 - [slime-fan-ui](https://github.com/brajesh31-dev/slime-fan-ui) — JavaScript; JavaScript: 117,796 bytes, HTML: 47,941 bytes, Python: 1,597 bytes, Shell: 1,438 bytes
-- [wistoria-fan-ui](https://github.com/brajesh31-dev/wistoria-fan-ui) — HTML; HTML: 48,149 bytes, JavaScript: 14,793 bytes, Shell: 1,438 bytes
-- [witch-hat-atelier-fan-ui](https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui) — HTML; HTML: 48,274 bytes, JavaScript: 14,418 bytes, Shell: 1,438 bytes
+- [wistoria-fan-ui](https://github.com/brajesh31-dev/wistoria-fan-ui) — JavaScript; JavaScript: 120,891 bytes, HTML: 48,149 bytes, Python: 1,597 bytes, Shell: 1,438 bytes
+- [witch-hat-atelier-fan-ui](https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui) — JavaScript; JavaScript: 120,235 bytes, HTML: 48,274 bytes, Python: 1,597 bytes, Shell: 1,438 bytes
 - [rezero-fan-ui](https://github.com/brajesh31-dev/rezero-fan-ui) — JavaScript; JavaScript: 126,264 bytes, HTML: 49,829 bytes, Python: 1,597 bytes, Shell: 1,438 bytes
 - [student-council-fan-ui](https://github.com/brajesh31-dev/student-council-fan-ui) — JavaScript; JavaScript: 179,358 bytes, HTML: 48,924 bytes, Python: 1,597 bytes, Shell: 1,438 bytes
 - [magical-girl-raising-project-restart-fan-ui](https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui) — JavaScript; JavaScript: 115,935 bytes, HTML: 47,310 bytes, Python: 1,597 bytes, Shell: 1,438 bytes
