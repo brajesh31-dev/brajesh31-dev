@@ -2,18 +2,18 @@
   "version": 1,
   "username": "brajesh31-dev",
   "source": "project-universe.json",
-  "generatedAt": "2026-12-27T22:55:02+00:00",
+  "generatedAt": "2026-12-28T07:16:32+00:00",
   "cached": false,
-  "repositoryCount": 208,
-  "totalBytes": 93122313,
+  "repositoryCount": 223,
+  "totalBytes": 106206558,
   "languages": {
-    "JavaScript": 52690211,
+    "JavaScript": 64590814,
     "Jupyter Notebook": 12759595,
-    "TypeScript": 10414653,
-    "HTML": 10032056,
-    "Python": 6040296,
+    "HTML": 10532286,
+    "TypeScript": 10422095,
+    "Python": 6716067,
     "CSS": 987524,
-    "Shell": 117215,
+    "Shell": 117414,
     "PowerShell": 30219,
     "Dockerfile": 12920,
     "MATLAB": 12312,
@@ -25,9 +25,9 @@
     "Just": 104
   },
   "primaryLanguages": {
-    "JavaScript": 159,
-    "HTML": 17,
-    "Python": 17,
+    "JavaScript": 168,
+    "HTML": 21,
+    "Python": 19,
     "TypeScript": 8,
     "Jupyter Notebook": 3,
     "Unclassified": 2,
@@ -50,14 +50,14 @@
     },
     {
       "period": "2026-12",
-      "repositories": 207,
+      "repositories": 222,
       "languages": {
-        "HTML": 199,
-        "JavaScript": 197,
-        "Python": 77,
+        "HTML": 214,
+        "JavaScript": 210,
+        "Python": 85,
         "CSS": 62,
-        "Shell": 55,
-        "TypeScript": 18,
+        "Shell": 56,
+        "TypeScript": 19,
         "Dockerfile": 6,
         "Jupyter Notebook": 6,
         "PowerShell": 4,
@@ -83,7 +83,7 @@
         "Vue",
         "Svelte"
       ],
-      "repositories": 201
+      "repositories": 216
     },
     {
       "group": "JS / TS",
@@ -91,14 +91,14 @@
         "JavaScript",
         "TypeScript"
       ],
-      "repositories": 199
+      "repositories": 212
     },
     {
       "group": "Python",
       "languages": [
         "Python"
       ],
-      "repositories": 78
+      "repositories": 86
     },
     {
       "group": "Automation",
@@ -108,7 +108,7 @@
         "Batchfile",
         "Makefile"
       ],
-      "repositories": 61
+      "repositories": 62
     },
     {
       "group": "Systems",
@@ -144,28 +144,214 @@
   ],
   "matrixLimit": 10,
   "latestRepositoryIds": [
-    1513390599,
-    1513342000,
-    1513269840,
-    1513234545,
-    1512973247,
-    1512580400,
-    1512516679,
-    1512457352,
-    1512396693,
-    1512351019
+    1514741102,
+    1514713031,
+    1514653382,
+    1514636134,
+    1514603761,
+    1514575144,
+    1514557210,
+    1514531092,
+    1514512679,
+    1514477590
   ],
   "repositories": [
+    {
+      "id": 1514741102,
+      "name": "cast-and-grain-studio",
+      "url": "https://github.com/brajesh31-dev/cast-and-grain-studio",
+      "lang": "HTML",
+      "created": "2026-12-28T06:52:09+00:00",
+      "pushed": "2026-12-28T07:05:02+00:00",
+      "bytes": {
+        "HTML": 1925
+      }
+    },
+    {
+      "id": 1514713031,
+      "name": "transfer-loom",
+      "url": "https://github.com/brajesh31-dev/transfer-loom",
+      "lang": "HTML",
+      "created": "2026-12-28T06:23:15+00:00",
+      "pushed": "2026-12-28T06:30:40+00:00",
+      "bytes": {
+        "HTML": 724
+      }
+    },
+    {
+      "id": 1514653382,
+      "name": "proofline-workshop",
+      "url": "https://github.com/brajesh31-dev/proofline-workshop",
+      "lang": "HTML",
+      "created": "2026-12-28T05:17:49+00:00",
+      "pushed": "2026-12-28T05:27:34+00:00",
+      "bytes": {
+        "HTML": 10119,
+        "JavaScript": 9986
+      }
+    },
+    {
+      "id": 1514636134,
+      "name": "counterform-type-specimen",
+      "url": "https://github.com/brajesh31-dev/counterform-type-specimen",
+      "lang": "HTML",
+      "created": "2026-12-28T04:57:29+00:00",
+      "pushed": "2026-12-28T06:14:13+00:00",
+      "bytes": {
+        "HTML": 39994,
+        "JavaScript": 23686,
+        "Python": 21365
+      }
+    },
+    {
+      "id": 1514603761,
+      "name": "crate-circuit",
+      "url": "https://github.com/brajesh31-dev/crate-circuit",
+      "lang": "JavaScript",
+      "created": "2026-12-28T04:17:45+00:00",
+      "pushed": "2026-12-28T04:29:29+00:00",
+      "bytes": {
+        "HTML": 8972,
+        "JavaScript": 16362
+      }
+    },
+    {
+      "id": 1514575144,
+      "name": "strata-cabinet-controls",
+      "url": "https://github.com/brajesh31-dev/strata-cabinet-controls",
+      "lang": "Python",
+      "created": "2026-12-28T03:42:02+00:00",
+      "pushed": "2026-12-28T06:50:38+00:00",
+      "bytes": {
+        "HTML": 3467,
+        "JavaScript": 63895,
+        "Python": 92185,
+        "TypeScript": 7442
+      }
+    },
+    {
+      "id": 1514557210,
+      "name": "sunfold-almanac",
+      "url": "https://github.com/brajesh31-dev/sunfold-almanac",
+      "lang": "JavaScript",
+      "created": "2026-12-28T03:19:16+00:00",
+      "pushed": "2026-12-28T03:39:17+00:00",
+      "bytes": {
+        "HTML": 10361,
+        "JavaScript": 15745
+      }
+    },
+    {
+      "id": 1514531092,
+      "name": "atelier-hours-template",
+      "url": "https://github.com/brajesh31-dev/atelier-hours-template",
+      "lang": "HTML",
+      "created": "2026-12-28T02:48:05+00:00",
+      "pushed": "2026-12-28T03:08:36+00:00",
+      "bytes": {
+        "HTML": 101217,
+        "JavaScript": 44973,
+        "Python": 42219
+      }
+    },
+    {
+      "id": 1514512679,
+      "name": "occultation-bench",
+      "url": "https://github.com/brajesh31-dev/occultation-bench",
+      "lang": "JavaScript",
+      "created": "2026-12-28T02:25:03+00:00",
+      "pushed": "2026-12-28T02:39:34+00:00",
+      "bytes": {
+        "HTML": 11216,
+        "JavaScript": 13226
+      }
+    },
+    {
+      "id": 1514477590,
+      "name": "margin-press-casebook",
+      "url": "https://github.com/brajesh31-dev/margin-press-casebook",
+      "lang": "HTML",
+      "created": "2026-12-28T01:41:09+00:00",
+      "pushed": "2026-12-28T02:03:05+00:00",
+      "bytes": {
+        "HTML": 98381,
+        "JavaScript": 32450,
+        "Python": 50644
+      }
+    },
+    {
+      "id": 1514474201,
+      "name": "vesper-current-controls",
+      "url": "https://github.com/brajesh31-dev/vesper-current-controls",
+      "lang": "JavaScript",
+      "created": "2026-12-28T01:36:37+00:00",
+      "pushed": "2026-12-28T07:13:43+00:00",
+      "bytes": {
+        "HTML": 103714,
+        "JavaScript": 11325776
+      }
+    },
+    {
+      "id": 1514462070,
+      "name": "threadwing-puppet-controls",
+      "url": "https://github.com/brajesh31-dev/threadwing-puppet-controls",
+      "lang": "Python",
+      "created": "2026-12-28T01:20:24+00:00",
+      "pushed": "2026-12-28T07:02:12+00:00",
+      "bytes": {
+        "HTML": 87981,
+        "JavaScript": 103950,
+        "Python": 393282,
+        "Shell": 199
+      }
+    },
+    {
+      "id": 1514456847,
+      "name": "paperline-studio-template",
+      "url": "https://github.com/brajesh31-dev/paperline-studio-template",
+      "lang": "JavaScript",
+      "created": "2026-12-28T01:13:49+00:00",
+      "pushed": "2026-12-28T01:18:59+00:00",
+      "bytes": {
+        "HTML": 3453,
+        "JavaScript": 6602
+      }
+    },
+    {
+      "id": 1514450883,
+      "name": "blue-atlas-fieldnotes",
+      "url": "https://github.com/brajesh31-dev/blue-atlas-fieldnotes",
+      "lang": "JavaScript",
+      "created": "2026-12-28T01:05:58+00:00",
+      "pushed": "2026-12-28T01:41:07+00:00",
+      "bytes": {
+        "HTML": 12140,
+        "JavaScript": 18462
+      }
+    },
+    {
+      "id": 1514450195,
+      "name": "pelagic-observation-atlas",
+      "url": "https://github.com/brajesh31-dev/pelagic-observation-atlas",
+      "lang": "JavaScript",
+      "created": "2026-12-28T01:05:05+00:00",
+      "pushed": "2026-12-28T01:10:30+00:00",
+      "bytes": {
+        "HTML": 6566,
+        "JavaScript": 10065
+      }
+    },
     {
       "id": 1513390599,
       "name": "mintcoil-arcade-controls",
       "url": "https://github.com/brajesh31-dev/mintcoil-arcade-controls",
       "lang": "JavaScript",
       "created": "2026-12-27T05:57:35+00:00",
-      "pushed": "2026-12-27T14:06:09+00:00",
+      "pushed": "2026-12-28T03:50:40+00:00",
       "bytes": {
         "HTML": 4265,
-        "JavaScript": 197777
+        "JavaScript": 201287,
+        "Python": 36528
       }
     },
     {
@@ -467,11 +653,11 @@
       "url": "https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui",
       "lang": "HTML",
       "created": "2026-12-25T06:42:20+00:00",
-      "pushed": "2026-12-25T13:25:50+00:00",
+      "pushed": "2026-12-28T00:38:15+00:00",
       "bytes": {
         "HTML": 302544,
         "JavaScript": 25362,
-        "Python": 17875,
+        "Python": 54229,
         "TypeScript": 1408
       }
     },
@@ -737,12 +923,13 @@
       "id": 1508748171,
       "name": "wistoria-fan-ui",
       "url": "https://github.com/brajesh31-dev/wistoria-fan-ui",
-      "lang": "HTML",
+      "lang": "JavaScript",
       "created": "2026-12-23T14:06:28+00:00",
-      "pushed": "2026-12-27T22:55:05+00:00",
+      "pushed": "2026-12-27T23:09:41+00:00",
       "bytes": {
         "HTML": 48149,
-        "JavaScript": 14793,
+        "JavaScript": 120891,
+        "Python": 1597,
         "Shell": 1438
       }
     },
@@ -750,12 +937,13 @@
       "id": 1508688006,
       "name": "witch-hat-atelier-fan-ui",
       "url": "https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui",
-      "lang": "HTML",
+      "lang": "JavaScript",
       "created": "2026-12-23T13:18:55+00:00",
-      "pushed": "2026-12-23T13:54:50+00:00",
+      "pushed": "2026-12-28T00:20:34+00:00",
       "bytes": {
         "HTML": 48274,
-        "JavaScript": 14418,
+        "JavaScript": 120235,
+        "Python": 1597,
         "Shell": 1438
       }
     },
@@ -1110,7 +1298,7 @@
       "url": "https://github.com/brajesh31-dev/schemforge",
       "lang": "JavaScript",
       "created": "2026-12-21T20:32:48+00:00",
-      "pushed": "2026-12-21T20:41:55+00:00",
+      "pushed": "2026-12-28T03:27:17+00:00",
       "bytes": {
         "CSS": 187,
         "HTML": 281,
@@ -2862,7 +3050,7 @@
       "url": "https://github.com/brajesh31-dev/brajesh31-dev",
       "lang": "TypeScript",
       "created": "2026-11-25T02:17:28+00:00",
-      "pushed": "2026-12-27T21:54:33+00:00",
+      "pushed": "2026-12-28T04:56:31+00:00",
       "bytes": {
         "CSS": 78715,
         "HTML": 3449,
