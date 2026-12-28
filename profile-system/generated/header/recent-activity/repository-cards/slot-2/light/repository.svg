@@ -1,18 +1,18 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="145" viewBox="0 0 380 145" role="img" aria-labelledby="title description">
-  <title id="title">vesper-current-controls</title>
-  <desc id="description">vesper-current-controls. Original interactive hand-inked energy controls with reversible mechanisms, native inputs and zero runtime dependencies.. JavaScript, 0 stars, pushed 2026-12-28.</desc>
-  <metadata>{"description":"Original interactive hand-inked energy controls with reversible mechanisms, native inputs and zero runtime dependencies.","language":"JavaScript","name":"vesper-current-controls","pushedAt":"2026-12-28T06:26:01+00:00","stars":0,"url":"https://github.com/brajesh31-dev/vesper-current-controls"}</metadata>
+  <title id="title">strata-cabinet-controls</title>
+  <desc id="description">strata-cabinet-controls. Strata Cabinet: 66 verified live standalone native UI controls in an original fossil-cast workshop. Tactile brass, wood and slate layers; real keyboard, pointer and form state; dependency-free runtime, 76-control roadmap. Python, 0 stars, pushed 2026-12-28.</desc>
+  <metadata>{"description":"Strata Cabinet: 66 verified live standalone native UI controls in an original fossil-cast workshop. Tactile brass, wood and slate layers; real keyboard, pointer and form state; dependency-free runtime, 76-control roadmap","language":"Python","name":"strata-cabinet-controls","pushedAt":"2026-12-28T17:21:58+00:00","stars":0,"url":"https://github.com/brajesh31-dev/strata-cabinet-controls"}</metadata>
   <rect x="0.5" y="0.5" width="379" height="144" rx="8" fill="#F6F8FA" stroke="#C5CDD8" />
   <g transform="translate(17 16) scale(1)">
-    <path d="M3 4h7l2 3h9v13H3Z" fill="none" stroke="#785100" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M3 4h7l2 3h9v13H3Z" fill="none" stroke="#135BA3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
   </g>
-  <text x="49" y="34" font-size="19" fill="#1F2328" font-weight="770" font-family="system-ui, Helvetica, Arial, sans-serif">vesper-current-controls</text>
-  <path d="M344 31l14-14m-8 0h8v8" fill="none" stroke="#785100" stroke-width="2" />
-  <text x="18" y="61" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">Original interactive hand-inked energy</text>
-  <text x="18" y="78" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">controls with reversible mechanisms, native</text>
-  <text x="18" y="95" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">inputs and zero runtime dependencies.</text>
-  <circle cx="21" cy="124" r="4" fill="#785100" />
-  <text x="32" y="128" font-size="12" fill="#1F2328" font-weight="500" font-family="ui-monospace, Consolas, monospace">JavaScript · ★ 0 · 2026-12-28</text>
-  <path d="M9 143H371" fill="none" stroke="#785100" stroke-width="2" />
+  <text x="49" y="34" font-size="19" fill="#1F2328" font-weight="770" font-family="system-ui, Helvetica, Arial, sans-serif">strata-cabinet-controls</text>
+  <path d="M344 31l14-14m-8 0h8v8" fill="none" stroke="#135BA3" stroke-width="2" />
+  <text x="18" y="61" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">Strata Cabinet: 66 verified live standalone</text>
+  <text x="18" y="78" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">native UI controls in an original fossil-</text>
+  <text x="18" y="95" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">cast workshop. Tactile brass, wood and…</text>
+  <circle cx="21" cy="124" r="4" fill="#135BA3" />
+  <text x="32" y="128" font-size="12" fill="#1F2328" font-weight="500" font-family="ui-monospace, Consolas, monospace">Python · ★ 0 · 2026-12-28</text>
+  <path d="M9 143H371" fill="none" stroke="#135BA3" stroke-width="2" />
 </svg>
