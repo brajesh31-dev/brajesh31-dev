@@ -20,27 +20,27 @@
   ],
   "recentRepositories": [
     {
-      "name": "strata-cabinet-controls",
-      "url": "https://github.com/brajesh31-dev/strata-cabinet-controls",
-      "description": "Strata Cabinet: eighteen verified live standalone native UI controls in an original fossil-cast workshop. Tactile brass, wood and slate layers; real keyboard, pointer and form state; dependency-free runtime, 76-control r",
-      "language": "Python",
-      "pushedAt": "2026-12-28T06:37:41+00:00",
+      "name": "kitefold-controls",
+      "url": "https://github.com/brajesh31-dev/kitefold-controls",
+      "description": "Original tactile paper-workshop UI controls: folded paper, perforated tape, native interaction and one-file zero-dependency modules.",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-28T17:27:38+00:00",
       "stars": 0
     },
     {
-      "name": "vesper-current-controls",
-      "url": "https://github.com/brajesh31-dev/vesper-current-controls",
-      "description": "Original interactive hand-inked energy controls with reversible mechanisms, native inputs and zero runtime dependencies.",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-28T06:26:01+00:00",
+      "name": "strata-cabinet-controls",
+      "url": "https://github.com/brajesh31-dev/strata-cabinet-controls",
+      "description": "Strata Cabinet: 66 verified live standalone native UI controls in an original fossil-cast workshop. Tactile brass, wood and slate layers; real keyboard, pointer and form state; dependency-free runtime, 76-control roadmap",
+      "language": "Python",
+      "pushedAt": "2026-12-28T17:21:58+00:00",
       "stars": 0
     },
     {
       "name": "threadwing-puppet-controls",
       "url": "https://github.com/brajesh31-dev/threadwing-puppet-controls",
-      "description": "Threadwing: fifty-four verified live standalone native UI controls inspired by a carved marionette workshop. Original layered artwork, real form state, keyboard interaction and tactile motion; 219-control roadmap.",
+      "description": "Threadwing: 118 verified live standalone native UI controls inspired by a carved marionette workshop. Original layered artwork, real form state, keyboard interaction and tactile motion; 219-control roadmap.",
       "language": "Python",
-      "pushedAt": "2026-12-28T06:22:01+00:00",
+      "pushedAt": "2026-12-28T17:09:39+00:00",
       "stars": 0
     }
   ],
@@ -95,11 +95,11 @@
   "languages": [
     {
       "name": "JavaScript",
-      "repositories": 168
+      "repositories": 185
     },
     {
       "name": "HTML",
-      "repositories": 20
+      "repositories": 31
     },
     {
       "name": "Python",
@@ -127,21 +127,21 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-28T06:38:37+00:00",
-      "lastSuccessfulAt": "2026-12-28T06:38:37+00:00",
+      "lastAttemptedAt": "2026-12-28T17:32:10+00:00",
+      "lastSuccessfulAt": "2026-12-28T17:32:10+00:00",
       "errorCategory": null
     },
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-28T06:38:37+00:00",
-      "lastSuccessfulAt": "2026-12-28T06:38:37+00:00",
+      "lastAttemptedAt": "2026-12-28T17:32:10+00:00",
+      "lastSuccessfulAt": "2026-12-28T17:32:10+00:00",
       "errorCategory": null
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-28T06:38:37+00:00",
+      "lastAttemptedAt": "2026-12-28T17:32:10+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar"
     },
@@ -169,15 +169,15 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-28T06:38:37+00:00",
-      "lastSuccessfulAt": "2026-12-28T06:38:37+00:00",
+      "lastAttemptedAt": "2026-12-28T17:32:10+00:00",
+      "lastSuccessfulAt": "2026-12-28T17:32:10+00:00",
       "errorCategory": null
     },
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-28T06:38:37+00:00",
-      "lastSuccessfulAt": "2026-12-28T06:38:37+00:00",
+      "lastAttemptedAt": "2026-12-28T17:32:10+00:00",
+      "lastSuccessfulAt": "2026-12-28T17:32:10+00:00",
       "errorCategory": null
     },
     "achievements": {
