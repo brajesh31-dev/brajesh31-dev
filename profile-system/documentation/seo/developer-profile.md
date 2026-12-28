@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [wistoria-fan-ui](<https://github.com/brajesh31-dev/wistoria-fan-ui>) · 25 standalone interactive academy, paper puzzle and decorative geometry controls. Unofficial Wistoria-inspired gallery with dependency-free original JS/CSS, responsive demos, developer guides and tested local interaction
-- [wild-last-boss-fan-ui](<https://github.com/brajesh31-dev/wild-last-boss-fan-ui>) · Unofficial celestial atlas of 31 standalone interactive paper-craft, observatory and constellation puzzle controls. Original dependency-free JS/CSS, responsive illustrated demos, developer guides, typed selector contract
-- [student-council-fan-ui](<https://github.com/brajesh31-dev/student-council-fan-ui>) · 25 standalone interactive paper and school-council demo controls: bulletin layouts, stationery, library models and puzzles. Unofficial fan gallery, dependency-free original JS/CSS, responsive demos and developer guides.
+- [strata-cabinet-controls](<https://github.com/brajesh31-dev/strata-cabinet-controls>) · Strata Cabinet: eighteen verified live standalone native UI controls in an original fossil-cast workshop. Tactile brass, wood and slate layers; real keyboard, pointer and form state; dependency-free runtime, 76-control r
+- [vesper-current-controls](<https://github.com/brajesh31-dev/vesper-current-controls>) · Original interactive hand-inked energy controls with reversible mechanisms, native inputs and zero runtime dependencies.
+- [threadwing-puppet-controls](<https://github.com/brajesh31-dev/threadwing-puppet-controls>) · Threadwing: fifty-four verified live standalone native UI controls inspired by a carved marionette workshop. Original layered artwork, real form state, keyboard interaction and tactile motion; 219-control roadmap.
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
