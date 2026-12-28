@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [kitefold-controls](<https://github.com/brajesh31-dev/kitefold-controls>) · Original tactile paper-workshop UI controls: folded paper, perforated tape, native interaction and one-file zero-dependency modules.
-- [strata-cabinet-controls](<https://github.com/brajesh31-dev/strata-cabinet-controls>) · Strata Cabinet: 66 verified live standalone native UI controls in an original fossil-cast workshop. Tactile brass, wood and slate layers; real keyboard, pointer and form state; dependency-free runtime, 76-control roadmap
-- [threadwing-puppet-controls](<https://github.com/brajesh31-dev/threadwing-puppet-controls>) · Threadwing: 118 verified live standalone native UI controls inspired by a carved marionette workshop. Original layered artwork, real form state, keyboard interaction and tactile motion; 219-control roadmap.
+- [sashiko-thread-controls](<https://github.com/brajesh31-dev/sashiko-thread-controls>) · Sashiko Thread Controls: 18 verified live textile-inspired standalone native UI instruments. Original layered indigo artwork, keyboard and local form state; zero-dependency runtime, fixed 240-control target.
+- [baregrid-ui](<https://github.com/brajesh31-dev/baregrid-ui>) · BareGrid UI — accessible React components styled with UnoCSS
+- [crease-and-carton-studio](<https://github.com/brajesh31-dev/crease-and-carton-studio>) · Crease &amp; Carton Studio: original graphic display studies and an interactive four-panel proportion workbench. Editorial collage portfolio, precise abstract SVG geometry, responsive and accessible; no manufacturing specifi
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
