@@ -2,10 +2,42 @@
   "releases": {
     "source": "GitHub public releases",
     "status": "current",
-    "lastAttemptedAt": "2026-12-28T18:08:05+00:00",
-    "lastSuccessfulAt": "2026-12-28T18:08:05+00:00",
+    "lastAttemptedAt": "2026-12-28T23:05:43+00:00",
+    "lastSuccessfulAt": "2026-12-28T23:05:43+00:00",
     "errorCategory": null,
     "data": [
+      {
+        "repository": "petal-meridian-atlas",
+        "tag": "v0.1.0",
+        "name": "Petal Meridian Atlas v0.1.0 · When the world blooms",
+        "url": "https://github.com/brajesh31-dev/petal-meridian-atlas/releases/tag/v0.1.0",
+        "publishedAt": "2026-12-28T21:39:37Z",
+        "prerelease": false
+      },
+      {
+        "repository": "aerolite-observatory-controls",
+        "tag": "v0.1.0",
+        "name": "Aerolite Observatory Controls v0.1.0 · Control the night sky",
+        "url": "https://github.com/brajesh31-dev/aerolite-observatory-controls/releases/tag/v0.1.0",
+        "publishedAt": "2026-12-28T21:26:45Z",
+        "prerelease": false
+      },
+      {
+        "repository": "ledge-lime-studio-template",
+        "tag": "v0.1.0",
+        "name": "Ledge & Lime Studio 0.1.0",
+        "url": "https://github.com/brajesh31-dev/ledge-lime-studio-template/releases/tag/v0.1.0",
+        "publishedAt": "2026-12-28T19:54:33Z",
+        "prerelease": false
+      },
+      {
+        "repository": "kitefold-controls",
+        "tag": "v0.1.0",
+        "name": "Kitefold Controls v0.1.0 · Paper in motion",
+        "url": "https://github.com/brajesh31-dev/kitefold-controls/releases/tag/v0.1.0",
+        "publishedAt": "2026-12-28T19:40:22Z",
+        "prerelease": false
+      },
       {
         "repository": "oblique-reel-festival-template",
         "tag": "v0.1.0",
@@ -13779,10 +13811,22 @@
   "workflows": {
     "source": "GitHub public workflow results",
     "status": "current",
-    "lastAttemptedAt": "2026-12-28T18:08:05+00:00",
-    "lastSuccessfulAt": "2026-12-28T18:08:05+00:00",
+    "lastAttemptedAt": "2026-12-28T23:05:43+00:00",
+    "lastSuccessfulAt": "2026-12-28T23:05:43+00:00",
     "errorCategory": null,
     "data": [
+      {
+        "name": "Deploy Developer Universe",
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/52355179069",
+        "conclusion": "success",
+        "updatedAt": "2026-12-28T18:11:57Z"
+      },
+      {
+        "name": "Update profile header",
+        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/52348317504",
+        "conclusion": "success",
+        "updatedAt": "2026-12-28T18:11:04Z"
+      },
       {
         "name": "Deploy Developer Universe",
         "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/52330959692",
@@ -13800,18 +13844,6 @@
         "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/52328349835",
         "conclusion": "success",
         "updatedAt": "2026-12-28T15:41:31Z"
-      },
-      {
-        "name": "Contribution Snake",
-        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/52328274527",
-        "conclusion": "success",
-        "updatedAt": "2026-12-28T15:40:40Z"
-      },
-      {
-        "name": "Deploy Developer Universe",
-        "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/52312563562",
-        "conclusion": "success",
-        "updatedAt": "2026-12-28T14:13:53Z"
       }
     ]
   }
