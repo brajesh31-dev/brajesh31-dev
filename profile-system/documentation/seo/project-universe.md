@@ -2,78 +2,92 @@
 
 Animated repository visualizations for [Brajesh Kumar](https://github.com/brajesh31-dev) (brajesh31-dev, previously brajesh31).
 
-208 public repositories on GitHub. The visualization inventory covers 208 eligible repositories with 4 stars.
+223 public repositories on GitHub. The visualization inventory covers 223 eligible repositories with 4 stars.
 
 The inventory includes the profile repository when eligible. Recent views exclude forks, archived and disabled repositories. Newness follows repository creation time. Language totals sum GitHub language bytes across eligible repositories.
 
-Published snapshot verified 2026-12-27T22:55:02+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
+Published snapshot verified 2026-12-28T07:16:32+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
 The graphics respect reduced-motion preferences. The links and repository details below are available independently of the animations.
 
 [Interactive profile on GitHub](https://github.com/brajesh31-dev) · [Portfolio](https://brajesh31.com/) · [Developer Universe archive](https://brajesh31-dev.github.io/brajesh31-dev/project-universe/)
 
 ## Project Constellation
 
-The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: mintcoil-arcade-controls, jubilee-toon-controls, recoil-frame-controls, focal-drift-controls
+The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: cast-and-grain-studio, transfer-loom, proofline-workshop, counterform-type-specimen
 
-- [mintcoil-arcade-controls](https://github.com/brajesh31-dev/mintcoil-arcade-controls) · 2026-12-27 · JavaScript · 0 stars
-- [jubilee-toon-controls](https://github.com/brajesh31-dev/jubilee-toon-controls) · 2026-12-27 · JavaScript · 0 stars
-- [recoil-frame-controls](https://github.com/brajesh31-dev/recoil-frame-controls) · 2026-12-27 · JavaScript · 0 stars
-- [focal-drift-controls](https://github.com/brajesh31-dev/focal-drift-controls) · 2026-12-27 · JavaScript · 0 stars
+- [cast-and-grain-studio](https://github.com/brajesh31-dev/cast-and-grain-studio) · 2026-12-28 · HTML · 0 stars
+- [transfer-loom](https://github.com/brajesh31-dev/transfer-loom) · 2026-12-28 · HTML · 0 stars
+- [proofline-workshop](https://github.com/brajesh31-dev/proofline-workshop) · 2026-12-28 · HTML · 0 stars
+- [counterform-type-specimen](https://github.com/brajesh31-dev/counterform-type-specimen) · 2026-12-28 · HTML · 0 stars
 
 ## Project Launch Sequence
 
-An animated timeline shows the selected repositories in creation order, oldest first. Repositories: glasswater-habitat-ui, grit-type-controls, focal-drift-controls, recoil-frame-controls, jubilee-toon-controls, mintcoil-arcade-controls
+An animated timeline shows the selected repositories in creation order, oldest first. Repositories: strata-cabinet-controls, crate-circuit, counterform-type-specimen, proofline-workshop, transfer-loom, cast-and-grain-studio
 
-- [glasswater-habitat-ui](https://github.com/brajesh31-dev/glasswater-habitat-ui) · 2026-12-26 · JavaScript · 0 stars
-  63 original, single-file aquatic UI controls — realistic glass, living specimens, reversible choreography, native semantics and zero runtime dependencies.
-- [grit-type-controls](https://github.com/brajesh31-dev/grit-type-controls) · 2026-12-26 · JavaScript · 0 stars
-  99 original kinetic-lettering UI controls: illustrated ink motion, native interaction, single-file JavaScript and zero dependencies.
-- [focal-drift-controls](https://github.com/brajesh31-dev/focal-drift-controls) · 2026-12-27 · JavaScript · 0 stars
-  36 original single-file optical-focus UI controls with native interaction, reversible close-up choreography and zero dependencies.
-- [recoil-frame-controls](https://github.com/brajesh31-dev/recoil-frame-controls) · 2026-12-27 · JavaScript · 0 stars
-  Original anime-action UI controls with hand-keyed recoil, impact frames and zero runtime dependencies.
-- [jubilee-toon-controls](https://github.com/brajesh31-dev/jubilee-toon-controls) · 2026-12-27 · JavaScript · 0 stars
-  Original living-cartoon interface controls with elastic character motion, illustrated assets and real native state. Zero runtime dependencies.
-- [mintcoil-arcade-controls](https://github.com/brajesh31-dev/mintcoil-arcade-controls) · 2026-12-27 · JavaScript · 0 stars
-  Original capsule-arcade UI controls with layered toy artwork, physically choreographed mechanisms and genuine native state. Zero runtime dependencies.
+- [strata-cabinet-controls](https://github.com/brajesh31-dev/strata-cabinet-controls) · 2026-12-28 · Python · 0 stars
+  Strata Cabinet: twenty-four verified live standalone native UI controls in an original fossil-cast workshop. Tactile brass, wood and slate layers; real keyboard, pointer and form state; dependency-free runtime, 76-contro
+- [crate-circuit](https://github.com/brajesh31-dev/crate-circuit) · 2026-12-28 · JavaScript · 0 stars
+  Crate Circuit: independently built educational reuse-allocation workshop with manual token transfers, exact maximum-flow optimization, conservation, undo and synthetic inventory constraints. Verified live and keyboard ac
+- [counterform-type-specimen](https://github.com/brajesh31-dev/counterform-type-specimen) · 2026-12-28 · HTML · 0 stars
+  Counterform: verified live original typography exhibition and responsive editorial template, with four specimen studies, six original SVG artworks and an interactive native type lab. No external fonts or runtime dependen
+- [proofline-workshop](https://github.com/brajesh31-dev/proofline-workshop) · 2026-12-28 · HTML · 0 stars
+  Proofline Workshop: verified live original accessibility education app with exact sRGB contrast, bounded color repair, fictional pattern inspection and session-only evidence notebook. Independent, non-certifying teaching
+- [transfer-loom](https://github.com/brajesh31-dev/transfer-loom) · 2026-12-28 · HTML · 0 stars
+  Original educational timetable workshop: fictional transit network, exact constrained route planning, transfer explanations and local CSV receipts. No real travel advice or competition data.
+- [cast-and-grain-studio](https://github.com/brajesh31-dev/cast-and-grain-studio) · 2026-12-28 · HTML · 0 stars
+  Original fictional object-design studio portfolio template: four industrial object studies, material sketches and interactive comparison. Responsive and accessible static website.
 
 ## Developer Repo Galaxy
 
-Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: mintcoil-arcade-controls, jubilee-toon-controls, recoil-frame-controls, focal-drift-controls, grit-type-controls, glasswater-habitat-ui, coral-reef-controls, velvet-stage-controls, cinder-forge-controls, bloom-chamber-controls
+Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: cast-and-grain-studio, transfer-loom, proofline-workshop, counterform-type-specimen, crate-circuit, strata-cabinet-controls, sunfold-almanac, atelier-hours-template, occultation-bench, margin-press-casebook
 
-- [mintcoil-arcade-controls](https://github.com/brajesh31-dev/mintcoil-arcade-controls) · 2026-12-27 · JavaScript · 0 stars
-- [jubilee-toon-controls](https://github.com/brajesh31-dev/jubilee-toon-controls) · 2026-12-27 · JavaScript · 0 stars
-- [recoil-frame-controls](https://github.com/brajesh31-dev/recoil-frame-controls) · 2026-12-27 · JavaScript · 0 stars
-- [focal-drift-controls](https://github.com/brajesh31-dev/focal-drift-controls) · 2026-12-27 · JavaScript · 0 stars
-- [grit-type-controls](https://github.com/brajesh31-dev/grit-type-controls) · 2026-12-26 · JavaScript · 0 stars
-- [glasswater-habitat-ui](https://github.com/brajesh31-dev/glasswater-habitat-ui) · 2026-12-26 · JavaScript · 0 stars
-- [coral-reef-controls](https://github.com/brajesh31-dev/coral-reef-controls) · 2026-12-26 · JavaScript · 0 stars
-- [velvet-stage-controls](https://github.com/brajesh31-dev/velvet-stage-controls) · 2026-12-26 · JavaScript · 0 stars
-- [cinder-forge-controls](https://github.com/brajesh31-dev/cinder-forge-controls) · 2026-12-26 · JavaScript · 0 stars
-- [bloom-chamber-controls](https://github.com/brajesh31-dev/bloom-chamber-controls) · 2026-12-26 · JavaScript · 0 stars
+- [cast-and-grain-studio](https://github.com/brajesh31-dev/cast-and-grain-studio) · 2026-12-28 · HTML · 0 stars
+- [transfer-loom](https://github.com/brajesh31-dev/transfer-loom) · 2026-12-28 · HTML · 0 stars
+- [proofline-workshop](https://github.com/brajesh31-dev/proofline-workshop) · 2026-12-28 · HTML · 0 stars
+- [counterform-type-specimen](https://github.com/brajesh31-dev/counterform-type-specimen) · 2026-12-28 · HTML · 0 stars
+- [crate-circuit](https://github.com/brajesh31-dev/crate-circuit) · 2026-12-28 · JavaScript · 0 stars
+- [strata-cabinet-controls](https://github.com/brajesh31-dev/strata-cabinet-controls) · 2026-12-28 · Python · 0 stars
+- [sunfold-almanac](https://github.com/brajesh31-dev/sunfold-almanac) · 2026-12-28 · JavaScript · 0 stars
+- [atelier-hours-template](https://github.com/brajesh31-dev/atelier-hours-template) · 2026-12-28 · HTML · 0 stars
+- [occultation-bench](https://github.com/brajesh31-dev/occultation-bench) · 2026-12-28 · JavaScript · 0 stars
+- [margin-press-casebook](https://github.com/brajesh31-dev/margin-press-casebook) · 2026-12-28 · HTML · 0 stars
 
 ## Developer Solar System
 
-Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (52,690,211 bytes), Jupyter Notebook (12,759,595 bytes), TypeScript (10,414,653 bytes), HTML (10,032,056 bytes), Python (6,040,296 bytes), CSS (987,524 bytes), Shell (117,215 bytes), PowerShell (30,219 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes), Just (104 bytes)
+Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (64,590,814 bytes), Jupyter Notebook (12,759,595 bytes), HTML (10,532,286 bytes), TypeScript (10,422,095 bytes), Python (6,716,067 bytes), CSS (987,524 bytes), Shell (117,414 bytes), PowerShell (30,219 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes), Just (104 bytes)
 
-- [mintcoil-arcade-controls](https://github.com/brajesh31-dev/mintcoil-arcade-controls) · 2026-12-27 · JavaScript · 0 stars
-- [jubilee-toon-controls](https://github.com/brajesh31-dev/jubilee-toon-controls) · 2026-12-27 · JavaScript · 0 stars
-- [recoil-frame-controls](https://github.com/brajesh31-dev/recoil-frame-controls) · 2026-12-27 · JavaScript · 0 stars
-- [focal-drift-controls](https://github.com/brajesh31-dev/focal-drift-controls) · 2026-12-27 · JavaScript · 0 stars
-- [grit-type-controls](https://github.com/brajesh31-dev/grit-type-controls) · 2026-12-26 · JavaScript · 0 stars
-- [glasswater-habitat-ui](https://github.com/brajesh31-dev/glasswater-habitat-ui) · 2026-12-26 · JavaScript · 0 stars
-- [coral-reef-controls](https://github.com/brajesh31-dev/coral-reef-controls) · 2026-12-26 · JavaScript · 0 stars
-- [velvet-stage-controls](https://github.com/brajesh31-dev/velvet-stage-controls) · 2026-12-26 · JavaScript · 0 stars
-- [cinder-forge-controls](https://github.com/brajesh31-dev/cinder-forge-controls) · 2026-12-26 · JavaScript · 0 stars
-- [bloom-chamber-controls](https://github.com/brajesh31-dev/bloom-chamber-controls) · 2026-12-26 · JavaScript · 0 stars
-- [wistoria-fan-ui](https://github.com/brajesh31-dev/wistoria-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [wild-last-boss-fan-ui](https://github.com/brajesh31-dev/wild-last-boss-fan-ui) · 2026-12-24 · JavaScript · 0 stars
-- [brajesh31-dev](https://github.com/brajesh31-dev/brajesh31-dev) · 2026-11-25 · TypeScript · 0 stars
+- [cast-and-grain-studio](https://github.com/brajesh31-dev/cast-and-grain-studio) · 2026-12-28 · HTML · 0 stars
+- [transfer-loom](https://github.com/brajesh31-dev/transfer-loom) · 2026-12-28 · HTML · 0 stars
+- [proofline-workshop](https://github.com/brajesh31-dev/proofline-workshop) · 2026-12-28 · HTML · 0 stars
+- [counterform-type-specimen](https://github.com/brajesh31-dev/counterform-type-specimen) · 2026-12-28 · HTML · 0 stars
+- [crate-circuit](https://github.com/brajesh31-dev/crate-circuit) · 2026-12-28 · JavaScript · 0 stars
+- [strata-cabinet-controls](https://github.com/brajesh31-dev/strata-cabinet-controls) · 2026-12-28 · Python · 0 stars
+- [sunfold-almanac](https://github.com/brajesh31-dev/sunfold-almanac) · 2026-12-28 · JavaScript · 0 stars
+- [atelier-hours-template](https://github.com/brajesh31-dev/atelier-hours-template) · 2026-12-28 · HTML · 0 stars
+- [occultation-bench](https://github.com/brajesh31-dev/occultation-bench) · 2026-12-28 · JavaScript · 0 stars
+- [margin-press-casebook](https://github.com/brajesh31-dev/margin-press-casebook) · 2026-12-28 · HTML · 0 stars
+- [vesper-current-controls](https://github.com/brajesh31-dev/vesper-current-controls) · 2026-12-28 · JavaScript · 0 stars
+- [threadwing-puppet-controls](https://github.com/brajesh31-dev/threadwing-puppet-controls) · 2026-12-28 · Python · 0 stars
 
 ## Commit Metro
 
 Trains travel along primary-language routes with repository stations and a shared profile interchange. 80 repositories; complete names and links in the accompanying documentation.
 
+- [cast-and-grain-studio](https://github.com/brajesh31-dev/cast-and-grain-studio) · 2026-12-28 · HTML · 0 stars
+- [transfer-loom](https://github.com/brajesh31-dev/transfer-loom) · 2026-12-28 · HTML · 0 stars
+- [proofline-workshop](https://github.com/brajesh31-dev/proofline-workshop) · 2026-12-28 · HTML · 0 stars
+- [counterform-type-specimen](https://github.com/brajesh31-dev/counterform-type-specimen) · 2026-12-28 · HTML · 0 stars
+- [crate-circuit](https://github.com/brajesh31-dev/crate-circuit) · 2026-12-28 · JavaScript · 0 stars
+- [strata-cabinet-controls](https://github.com/brajesh31-dev/strata-cabinet-controls) · 2026-12-28 · Python · 0 stars
+- [sunfold-almanac](https://github.com/brajesh31-dev/sunfold-almanac) · 2026-12-28 · JavaScript · 0 stars
+- [atelier-hours-template](https://github.com/brajesh31-dev/atelier-hours-template) · 2026-12-28 · HTML · 0 stars
+- [occultation-bench](https://github.com/brajesh31-dev/occultation-bench) · 2026-12-28 · JavaScript · 0 stars
+- [margin-press-casebook](https://github.com/brajesh31-dev/margin-press-casebook) · 2026-12-28 · HTML · 0 stars
+- [vesper-current-controls](https://github.com/brajesh31-dev/vesper-current-controls) · 2026-12-28 · JavaScript · 0 stars
+- [threadwing-puppet-controls](https://github.com/brajesh31-dev/threadwing-puppet-controls) · 2026-12-28 · Python · 0 stars
+- [paperline-studio-template](https://github.com/brajesh31-dev/paperline-studio-template) · 2026-12-28 · JavaScript · 0 stars
+- [blue-atlas-fieldnotes](https://github.com/brajesh31-dev/blue-atlas-fieldnotes) · 2026-12-28 · JavaScript · 0 stars
+- [pelagic-observation-atlas](https://github.com/brajesh31-dev/pelagic-observation-atlas) · 2026-12-28 · JavaScript · 0 stars
 - [mintcoil-arcade-controls](https://github.com/brajesh31-dev/mintcoil-arcade-controls) · 2026-12-27 · JavaScript · 0 stars
 - [jubilee-toon-controls](https://github.com/brajesh31-dev/jubilee-toon-controls) · 2026-12-27 · JavaScript · 0 stars
 - [recoil-frame-controls](https://github.com/brajesh31-dev/recoil-frame-controls) · 2026-12-27 · JavaScript · 0 stars
@@ -119,8 +133,8 @@ Trains travel along primary-language routes with repository stations and a share
 - [love-unseen-fan-ui](https://github.com/brajesh31-dev/love-unseen-fan-ui) · 2026-12-23 · JavaScript · 0 stars
 - [dr-stone-fan-ui](https://github.com/brajesh31-dev/dr-stone-fan-ui) · 2026-12-23 · JavaScript · 0 stars
 - [slime-fan-ui](https://github.com/brajesh31-dev/slime-fan-ui) · 2026-12-23 · JavaScript · 0 stars
-- [wistoria-fan-ui](https://github.com/brajesh31-dev/wistoria-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [witch-hat-atelier-fan-ui](https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [wistoria-fan-ui](https://github.com/brajesh31-dev/wistoria-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [witch-hat-atelier-fan-ui](https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui) · 2026-12-23 · JavaScript · 0 stars
 - [rezero-fan-ui](https://github.com/brajesh31-dev/rezero-fan-ui) · 2026-12-23 · JavaScript · 0 stars
 - [student-council-fan-ui](https://github.com/brajesh31-dev/student-council-fan-ui) · 2026-12-23 · JavaScript · 0 stars
 - [magical-girl-raising-project-restart-fan-ui](https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui) · 2026-12-23 · JavaScript · 0 stars
@@ -139,26 +153,26 @@ Trains travel along primary-language routes with repository stations and a share
 - [yoru-lantern-ui](https://github.com/brajesh31-dev/yoru-lantern-ui) · 2026-12-23 · JavaScript · 0 stars
 - [hibiki-studio-ui](https://github.com/brajesh31-dev/hibiki-studio-ui) · 2026-12-23 · JavaScript · 0 stars
 - [aozora-station-ui](https://github.com/brajesh31-dev/aozora-station-ui) · 2026-12-23 · JavaScript · 0 stars
-- [bento-chapter-ui](https://github.com/brajesh31-dev/bento-chapter-ui) · 2026-12-23 · JavaScript · 0 stars
-- [komorebi-field-ui](https://github.com/brajesh31-dev/komorebi-field-ui) · 2026-12-23 · JavaScript · 0 stars
-- [hushgrid-ui](https://github.com/brajesh31-dev/hushgrid-ui) · 2026-12-22 · JavaScript · 0 stars
-- [rally-panel-ui](https://github.com/brajesh31-dev/rally-panel-ui) · 2026-12-22 · JavaScript · 0 stars
-- [koma-press-ui](https://github.com/brajesh31-dev/koma-press-ui) · 2026-12-22 · JavaScript · 0 stars
-- [aquatank-ui](https://github.com/brajesh31-dev/aquatank-ui) · 2026-12-22 · JavaScript · 0 stars
-- [windowlight-ui](https://github.com/brajesh31-dev/windowlight-ui) · 2026-12-21 · HTML · 0 stars
-- [schemforge](https://github.com/brajesh31-dev/schemforge) · 2026-12-21 · JavaScript · 0 stars
-- [masonkit-ui](https://github.com/brajesh31-dev/masonkit-ui) · 2026-12-21 · TypeScript · 0 stars
-- [sketchdeck-studio](https://github.com/brajesh31-dev/sketchdeck-studio) · 2026-12-21 · JavaScript · 0 stars
-- [baregrid-ui](https://github.com/brajesh31-dev/baregrid-ui) · 2026-12-21 · TypeScript · 0 stars
-- [keyaudit-web](https://github.com/brajesh31-dev/keyaudit-web) · 2026-12-21 · CSS · 0 stars
-- [recurledger](https://github.com/brajesh31-dev/recurledger) · 2026-12-21 · JavaScript · 0 stars
-- [signal-atlas-ui](https://github.com/brajesh31-dev/signal-atlas-ui) · 2026-12-20 · JavaScript · 0 stars
-- [kiln-ledger-ui](https://github.com/brajesh31-dev/kiln-ledger-ui) · 2026-12-20 · JavaScript · 0 stars
 
 ## Project Map
 
-Every eligible public repository is shown. Language clusters share routes and a common ownership spine; node size reflects stars. Compact inventories use the original drifting connection graph. 208 repositories; complete names and links in the accompanying documentation.
+Every eligible public repository is shown. Language clusters share routes and a common ownership spine; node size reflects stars. Compact inventories use the original drifting connection graph. 223 repositories; complete names and links in the accompanying documentation.
 
+- [cast-and-grain-studio](https://github.com/brajesh31-dev/cast-and-grain-studio) · 2026-12-28 · HTML · 0 stars
+- [transfer-loom](https://github.com/brajesh31-dev/transfer-loom) · 2026-12-28 · HTML · 0 stars
+- [proofline-workshop](https://github.com/brajesh31-dev/proofline-workshop) · 2026-12-28 · HTML · 0 stars
+- [counterform-type-specimen](https://github.com/brajesh31-dev/counterform-type-specimen) · 2026-12-28 · HTML · 0 stars
+- [crate-circuit](https://github.com/brajesh31-dev/crate-circuit) · 2026-12-28 · JavaScript · 0 stars
+- [strata-cabinet-controls](https://github.com/brajesh31-dev/strata-cabinet-controls) · 2026-12-28 · Python · 0 stars
+- [sunfold-almanac](https://github.com/brajesh31-dev/sunfold-almanac) · 2026-12-28 · JavaScript · 0 stars
+- [atelier-hours-template](https://github.com/brajesh31-dev/atelier-hours-template) · 2026-12-28 · HTML · 0 stars
+- [occultation-bench](https://github.com/brajesh31-dev/occultation-bench) · 2026-12-28 · JavaScript · 0 stars
+- [margin-press-casebook](https://github.com/brajesh31-dev/margin-press-casebook) · 2026-12-28 · HTML · 0 stars
+- [vesper-current-controls](https://github.com/brajesh31-dev/vesper-current-controls) · 2026-12-28 · JavaScript · 0 stars
+- [threadwing-puppet-controls](https://github.com/brajesh31-dev/threadwing-puppet-controls) · 2026-12-28 · Python · 0 stars
+- [paperline-studio-template](https://github.com/brajesh31-dev/paperline-studio-template) · 2026-12-28 · JavaScript · 0 stars
+- [blue-atlas-fieldnotes](https://github.com/brajesh31-dev/blue-atlas-fieldnotes) · 2026-12-28 · JavaScript · 0 stars
+- [pelagic-observation-atlas](https://github.com/brajesh31-dev/pelagic-observation-atlas) · 2026-12-28 · JavaScript · 0 stars
 - [mintcoil-arcade-controls](https://github.com/brajesh31-dev/mintcoil-arcade-controls) · 2026-12-27 · JavaScript · 0 stars
 - [jubilee-toon-controls](https://github.com/brajesh31-dev/jubilee-toon-controls) · 2026-12-27 · JavaScript · 0 stars
 - [recoil-frame-controls](https://github.com/brajesh31-dev/recoil-frame-controls) · 2026-12-27 · JavaScript · 0 stars
@@ -204,8 +218,8 @@ Every eligible public repository is shown. Language clusters share routes and a 
 - [love-unseen-fan-ui](https://github.com/brajesh31-dev/love-unseen-fan-ui) · 2026-12-23 · JavaScript · 0 stars
 - [dr-stone-fan-ui](https://github.com/brajesh31-dev/dr-stone-fan-ui) · 2026-12-23 · JavaScript · 0 stars
 - [slime-fan-ui](https://github.com/brajesh31-dev/slime-fan-ui) · 2026-12-23 · JavaScript · 0 stars
-- [wistoria-fan-ui](https://github.com/brajesh31-dev/wistoria-fan-ui) · 2026-12-23 · HTML · 0 stars
-- [witch-hat-atelier-fan-ui](https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui) · 2026-12-23 · HTML · 0 stars
+- [wistoria-fan-ui](https://github.com/brajesh31-dev/wistoria-fan-ui) · 2026-12-23 · JavaScript · 0 stars
+- [witch-hat-atelier-fan-ui](https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui) · 2026-12-23 · JavaScript · 0 stars
 - [rezero-fan-ui](https://github.com/brajesh31-dev/rezero-fan-ui) · 2026-12-23 · JavaScript · 0 stars
 - [student-council-fan-ui](https://github.com/brajesh31-dev/student-council-fan-ui) · 2026-12-23 · JavaScript · 0 stars
 - [magical-girl-raising-project-restart-fan-ui](https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui) · 2026-12-23 · JavaScript · 0 stars
@@ -372,7 +386,22 @@ Every eligible public repository is shown. Language clusters share routes and a 
 
 [Machine-readable repository snapshot](../../data/public/project-universe.json)
 
-- [mintcoil-arcade-controls](https://github.com/brajesh31-dev/mintcoil-arcade-controls) · 2026-12-27 · HTML, JavaScript — Original capsule-arcade UI controls with layered toy artwork, physically choreographed mechanisms and genuine native state. Zero runtime dependencies.
+- [cast-and-grain-studio](https://github.com/brajesh31-dev/cast-and-grain-studio) · 2026-12-28 · HTML — Original fictional object-design studio portfolio template: four industrial object studies, material sketches and interactive comparison. Responsive and accessible static website.
+- [transfer-loom](https://github.com/brajesh31-dev/transfer-loom) · 2026-12-28 · HTML — Original educational timetable workshop: fictional transit network, exact constrained route planning, transfer explanations and local CSV receipts. No real travel advice or competition data.
+- [proofline-workshop](https://github.com/brajesh31-dev/proofline-workshop) · 2026-12-28 · HTML, JavaScript — Proofline Workshop: verified live original accessibility education app with exact sRGB contrast, bounded color repair, fictional pattern inspection and session-only evidence notebook. Independent, non-certifying teaching
+- [counterform-type-specimen](https://github.com/brajesh31-dev/counterform-type-specimen) · 2026-12-28 · HTML, JavaScript, Python — Counterform: verified live original typography exhibition and responsive editorial template, with four specimen studies, six original SVG artworks and an interactive native type lab. No external fonts or runtime dependen
+- [crate-circuit](https://github.com/brajesh31-dev/crate-circuit) · 2026-12-28 · HTML, JavaScript — Crate Circuit: independently built educational reuse-allocation workshop with manual token transfers, exact maximum-flow optimization, conservation, undo and synthetic inventory constraints. Verified live and keyboard ac
+- [strata-cabinet-controls](https://github.com/brajesh31-dev/strata-cabinet-controls) · 2026-12-28 · HTML, JavaScript, Python, TypeScript — Strata Cabinet: twenty-four verified live standalone native UI controls in an original fossil-cast workshop. Tactile brass, wood and slate layers; real keyboard, pointer and form state; dependency-free runtime, 76-contro
+- [sunfold-almanac](https://github.com/brajesh31-dev/sunfold-almanac) · 2026-12-28 · HTML, JavaScript — Independent classroom seasonal daylight workbook: an idealized annual model, nine abstract latitude bands, interactive solar dial, geometric daylight comparison and local-only lesson notebook.
+- [atelier-hours-template](https://github.com/brajesh31-dev/atelier-hours-template) · 2026-12-28 · HTML, JavaScript, Python — Original printed workshop almanac template with six fictional class studies, twelve example sessions, genuine searchable schedule filters and a conflict-checked local personal agenda.
+- [occultation-bench](https://github.com/brajesh31-dev/occultation-bench) · 2026-12-28 · HTML, JavaScript — Independent transit-photometry practicum: eight verified NASA Exoplanet Archive parameter sets, reproducible synthetic light curves, interactive model fitting, residual plots and uncertainty explanation.
+- [margin-press-casebook](https://github.com/brajesh31-dev/margin-press-casebook) · 2026-12-28 · HTML, JavaScript, Python — Original 13-page print-inspired editorial portfolio template: four fictional case studies, twelve illustrated process stages, searchable work, theme switching and a local-only outline builder.
+- [vesper-current-controls](https://github.com/brajesh31-dev/vesper-current-controls) · 2026-12-28 · HTML, JavaScript — Original interactive hand-inked energy controls with reversible mechanisms, native inputs and zero runtime dependencies.
+- [threadwing-puppet-controls](https://github.com/brajesh31-dev/threadwing-puppet-controls) · 2026-12-28 · HTML, JavaScript, Python, Shell — Threadwing: sixty-two verified live standalone native UI controls inspired by a carved marionette workshop. Original layered artwork, real form state, keyboard interaction and tactile motion; 219-control roadmap.
+- [paperline-studio-template](https://github.com/brajesh31-dev/paperline-studio-template) · 2026-12-28 · HTML, JavaScript — Original editorial creative studio portfolio template with artwork-led case studies, interactive filters, accessible dialogs and two visual themes.
+- [blue-atlas-fieldnotes](https://github.com/brajesh31-dev/blue-atlas-fieldnotes) · 2026-12-28 · HTML, JavaScript — Independent educational ocean observation explorer: 216 NOAA Pacific temperature anomaly observations, regional charts, exact ledger, and attributed NASA satellite context. Inspired by NASA Space Apps 2025; not an offici
+- [pelagic-observation-atlas](https://github.com/brajesh31-dev/pelagic-observation-atlas) · 2026-12-28 · HTML, JavaScript — Independent ocean observation explorer: compare station time series, validate local CSV data, inspect evidence and export filtered records.
+- [mintcoil-arcade-controls](https://github.com/brajesh31-dev/mintcoil-arcade-controls) · 2026-12-27 · HTML, JavaScript, Python — 202 original dependency-free arcade controls with layered collectible artwork, native form state, reversible physical motion, keyboard and touch interaction, and reduced-motion support. Explore the interactive gallery.
 - [jubilee-toon-controls](https://github.com/brajesh31-dev/jubilee-toon-controls) · 2026-12-27 · HTML, JavaScript — Original living-cartoon interface controls with elastic character motion, illustrated assets and real native state. Zero runtime dependencies.
 - [recoil-frame-controls](https://github.com/brajesh31-dev/recoil-frame-controls) · 2026-12-27 · HTML, JavaScript — Original anime-action UI controls with hand-keyed recoil, impact frames and zero runtime dependencies.
 - [focal-drift-controls](https://github.com/brajesh31-dev/focal-drift-controls) · 2026-12-27 · HTML, JavaScript — 36 original single-file optical-focus UI controls with native interaction, reversible close-up choreography and zero dependencies.
@@ -397,7 +426,7 @@ Every eligible public repository is shown. Language clusters share routes and a 
 - [servo-foundry-ui](https://github.com/brajesh31-dev/servo-foundry-ui) · 2026-12-25 · HTML, JavaScript, TypeScript — 54 original robot-workshop Web Components: tactile mechanical controls with real state, accessible input, reusable zero-dependency browser modules, developer APIs and interactive demos.
 - [mica-assembly-ui](https://github.com/brajesh31-dev/mica-assembly-ui) · 2026-12-25 · HTML, JavaScript — Original interactive robotics-workshop web components: physical mechanisms, expressive motion, layered WebP artwork, and native accessibility.
 - [rumble-press-ui](https://github.com/brajesh31-dev/rumble-press-ui) · 2026-12-25 · CSS, HTML, JavaScript — 102 print-inspired interactive web controls from Braj Studio: expressive halftone, typography and kinetic mechanisms. 78 original reusable code-only components plus attributed reference demos.
-- [witch-letter-atelier-fan-ui](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui) · 2026-12-25 · HTML, JavaScript, Python, TypeScript — Original, unofficial manga-inspired web components for botanical correspondence, stationery and a fictional atelier. 97 verified interactive components, 98 public code-only packages, v1.0.0.
+- [witch-letter-atelier-fan-ui](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui) · 2026-12-25 · HTML, JavaScript, Python, TypeScript — 97 original, dependency-free native web components for fictional botanical stationery and atelier controls. Shadow DOM, typed APIs, keyboard accessibility, live demos, 98 public code-only GitHub Packages and verified v1.
 - [braj-studio-ui](https://github.com/brajesh31-dev/braj-studio-ui) · 2026-12-25 · CSS, HTML, JavaScript, Python — Creative technology portfolio and interactive Web Component catalog: 253 entries across 21 kits, 137 complete standalone source packages, native motion, local demos and attributed visual studies.
 - [laid-off-mage-fan-ui](https://github.com/brajesh31-dev/laid-off-mage-fan-ui) · 2026-12-24 · No detected language bytes — Unofficial Laid-Off Mage-inspired Second Chance Guild Hall UI: 101 interactive manga-style controls, 102 original illustrations, detailed guides and tested code-only packages.
 - [wild-last-boss-fan-ui](https://github.com/brajesh31-dev/wild-last-boss-fan-ui) · 2026-12-24 · HTML, JavaScript, Shell — Unofficial celestial atlas of 31 standalone interactive paper-craft, observatory and constellation puzzle controls. Original dependency-free JS/CSS, responsive illustrated demos, developer guides, typed selector contract
@@ -417,8 +446,8 @@ Every eligible public repository is shown. Language clusters share routes and a 
 - [love-unseen-fan-ui](https://github.com/brajesh31-dev/love-unseen-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial twilight journal UI: 25 dependency-free native controls for fictional correspondence, campus models, decorative sky studies and paper craft. Responsive demos, typed source contracts, isolation tests and audite
 - [dr-stone-fan-ui](https://github.com/brajesh31-dev/dr-stone-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial anime-inspired field notebook: 25 dependency-free HTML/CSS/JS controls for fictional nature observations, arithmetic, paper art and decorative puzzles. Native DOM contracts, responsive demos and original-code
 - [slime-fan-ui](https://github.com/brajesh31-dev/slime-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial Slime-inspired collection of 25 independent market token, decorative design, hospitality model and puzzle controls. Dependency-free native browser demos, documented interactions and original-code distribution.
-- [wistoria-fan-ui](https://github.com/brajesh31-dev/wistoria-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — 25 standalone interactive academy, paper puzzle and decorative geometry controls. Unofficial Wistoria-inspired gallery with dependency-free original JS/CSS, responsive demos, developer guides and tested local interaction
-- [witch-hat-atelier-fan-ui](https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui) · 2026-12-23 · HTML, JavaScript, Shell — Unofficial Witch Hat Atelier-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. Illustrated craft and fantasy workshop controls.
+- [wistoria-fan-ui](https://github.com/brajesh31-dev/wistoria-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — 25 standalone interactive academy, paper puzzle and decorative geometry controls. Unofficial Wistoria-inspired gallery with dependency-free original JS/CSS, responsive demos, developer guides and tested local interaction
+- [witch-hat-atelier-fan-ui](https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — 25 standalone interactive ink, paper craft and decorative workshop controls. Unofficial Witch Hat Atelier-inspired gallery, original dependency-free JS/CSS, responsive demos, developer guides and tested local interaction
 - [rezero-fan-ui](https://github.com/brajesh31-dev/rezero-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial Re:ZERO-inspired collection of 25 independent estate archive, library, botanical design and decorative puzzle controls. Dependency-free native demos, documented interactions, accessible browser models and orig
 - [student-council-fan-ui](https://github.com/brajesh31-dev/student-council-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — 25 standalone interactive paper and school-council demo controls: bulletin layouts, stationery, library models and puzzles. Unofficial fan gallery, dependency-free original JS/CSS, responsive demos and developer guides.
 - [magical-girl-raising-project-restart-fan-ui](https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui) · 2026-12-23 · HTML, JavaScript, Python, Shell — Unofficial pastel craft storybook UI: 25 dependency-free native controls for decorative paper, bead and textile models, fictional festival planning and toy puzzles. Responsive demos, typed source contracts and audited or
