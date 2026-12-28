@@ -2,6 +2,10 @@
 
 Public releases verified.
 
+- [oblique-reel-festival-template v0.1.0](<https://github.com/brajesh31-dev/oblique-reel-festival-template/releases/tag/v0.1.0>) · 2026-12-28
+- [rainroot-season-lab v0.1.0](<https://github.com/brajesh31-dev/rainroot-season-lab/releases/tag/v0.1.0>) · 2026-12-28
+- [asterfen-lodge-template v0.1.0](<https://github.com/brajesh31-dev/asterfen-lodge-template/releases/tag/v0.1.0>) · 2026-12-28
+- [canopy-district-lab v0.1.0](<https://github.com/brajesh31-dev/canopy-district-lab/releases/tag/v0.1.0>) · 2026-12-28
 - [mintcoil-arcade-controls v0.1.0](<https://github.com/brajesh31-dev/mintcoil-arcade-controls/releases/tag/v0.1.0>) · 2026-12-28
 - [mintcoil-arcade-controls mintcoil-final-proof-v0.1.0](<https://github.com/brajesh31-dev/mintcoil-arcade-controls/releases/tag/mintcoil-final-proof-v0.1.0>) · 2026-12-28
 - [mintcoil-arcade-controls mintcoil-phrase-seal-v0.1.0](<https://github.com/brajesh31-dev/mintcoil-arcade-controls/releases/tag/mintcoil-phrase-seal-v0.1.0>) · 2026-12-28
