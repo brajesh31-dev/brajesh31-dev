@@ -2,7 +2,7 @@
 
 Brajesh Kumar · [brajesh31-dev](https://github.com/brajesh31-dev) · previous username brajesh31 · [Portfolio](https://brajesh31.com/)
 
-223 eligible public repositories; 16 detected classifications; 106,206,558 detected bytes. Snapshot: 2026-12-28T07:16:32+00:00. Cached: False.
+252 eligible public repositories; 16 detected classifications; 120,707,093 detected bytes. Snapshot: 2026-12-28T18:09:45+00:00. Cached: False.
 
 Source: shared E07 repository inventory. Archived, disabled and forked repositories excluded. GitHub language bytes are not coding duration or skill. Primary languages count each repository once (unclassified separately).
 
@@ -11,55 +11,55 @@ Source: shared E07 repository inventory. Archived, disabled and forked repositor
 <a id="language-spectrum"></a>
 ## Top Programming Languages
 
-JavaScript: 64,590,814 bytes, Jupyter Notebook: 12,759,595 bytes, HTML: 10,532,286 bytes, TypeScript: 10,422,095 bytes, Python: 6,716,067 bytes, CSS: 987,524 bytes, Shell: 117,414 bytes, PowerShell: 30,219 bytes, Dockerfile: 12,920 bytes, MATLAB: 12,312 bytes, HCL: 10,983 bytes, SCSS: 7,828 bytes, C++: 4,058 bytes, CMake: 1,388 bytes, Batchfile: 951 bytes, Just: 104 bytes
+JavaScript: 77,752,140 bytes, Jupyter Notebook: 12,759,595 bytes, HTML: 11,084,583 bytes, TypeScript: 10,437,499 bytes, Python: 7,487,575 bytes, CSS: 987,524 bytes, Shell: 117,414 bytes, PowerShell: 30,219 bytes, Dockerfile: 12,920 bytes, MATLAB: 12,312 bytes, HCL: 10,983 bytes, SCSS: 7,828 bytes, C++: 4,058 bytes, CMake: 1,388 bytes, Batchfile: 951 bytes, Just: 104 bytes
 
 <a id="repository-distribution"></a>
 ## Repository Language Distribution
 
-JavaScript: 168 repositories, HTML: 21 repositories, Python: 19 repositories, TypeScript: 8 repositories, Jupyter Notebook: 3 repositories, Unclassified: 2 repositories, CSS: 1 repositories, PowerShell: 1 repositories
+JavaScript: 185 repositories, HTML: 33 repositories, Python: 19 repositories, TypeScript: 8 repositories, Jupyter Notebook: 3 repositories, Unclassified: 2 repositories, CSS: 1 repositories, PowerShell: 1 repositories
 
 <a id="language-timeline"></a>
 ## Programming Language Timeline
 
-Current language presence by actual repository creation cohorts; not historical learning dates. [{"period": "2026-11", "repositories": 1, "languages": {"CSS": 1, "HTML": 1, "JavaScript": 1, "Python": 1, "Shell": 1, "TypeScript": 1}}, {"period": "2026-12", "repositories": 222, "languages": {"HTML": 214, "JavaScript": 210, "Python": 85, "CSS": 62, "Shell": 56, "TypeScript": 19, "Dockerfile": 6, "Jupyter Notebook": 6, "PowerShell": 4, "SCSS": 2, "Batchfile": 1, "C++": 1, "CMake": 1, "HCL": 1, "Just": 1, "MATLAB": 1}}]
+Current language presence by actual repository creation cohorts; not historical learning dates. [{"period": "2026-11", "repositories": 1, "languages": {"CSS": 1, "HTML": 1, "JavaScript": 1, "Python": 1, "Shell": 1, "TypeScript": 1}}, {"period": "2026-12", "repositories": 251, "languages": {"HTML": 243, "JavaScript": 237, "Python": 95, "CSS": 62, "Shell": 56, "TypeScript": 19, "Dockerfile": 6, "Jupyter Notebook": 6, "PowerShell": 4, "SCSS": 2, "Batchfile": 1, "C++": 1, "CMake": 1, "HCL": 1, "Just": 1, "MATLAB": 1}}]
 
 <a id="activity-radar"></a>
 ## Developer Activity Radar
 
-Web: 216/223, JS / TS: 212/223, Python: 86/223, Automation: 62/223, Systems: 1/223, Containers: 6/223, Other: 9/223; overlapping technology groups, not proficiency.
+Web: 245/252, JS / TS: 239/252, Python: 96/252, Automation: 62/252, Systems: 1/252, Containers: 6/252, Other: 9/252; overlapping technology groups, not proficiency.
 
 <a id="latest-projects-matrix"></a>
 ## Latest projects. Every language.
 
-Newest eligible repositories by UTC creation date, each cell a share of repository detected bytes. cast-and-grain-studio, transfer-loom, proofline-workshop, counterform-type-specimen, crate-circuit, strata-cabinet-controls, sunfold-almanac, atelier-hours-template, occultation-bench, margin-press-casebook
+Newest eligible repositories by UTC creation date, each cell a share of repository detected bytes. spine-room-press, cascade-ledger, caption-register-studio, rule-sash, umbra-light-studio, sheet-harbor, amber-vault-object-gallery, unit-rivet, baseline-grid-studio, kitefold-controls
 
 <a id="language-territory"></a>
 ## The shape of my codebase
 
-Proportional territory areas represent GitHub language bytes, with a complete legend. JavaScript: 64590814, Jupyter Notebook: 12759595, HTML: 10532286, TypeScript: 10422095, Python: 6716067, CSS: 987524, Shell: 117414, PowerShell: 30219, Dockerfile: 12920, MATLAB: 12312, HCL: 10983, SCSS: 7828, C++: 4058, CMake: 1388, Batchfile: 951, Just: 104
+Proportional territory areas represent GitHub language bytes, with a complete legend. JavaScript: 77752140, Jupyter Notebook: 12759595, HTML: 11084583, TypeScript: 10437499, Python: 7487575, CSS: 987524, Shell: 117414, PowerShell: 30219, Dockerfile: 12920, MATLAB: 12312, HCL: 10983, SCSS: 7828, C++: 4058, CMake: 1388, Batchfile: 951, Just: 104
 
 ## Latest projects
 
 Ordered by UTC creation timestamp descending, stable repository ID tie-break. Last push does not change selection. All selected language columns are retained; large inventories split into panels.
 
-- [cast-and-grain-studio](https://github.com/brajesh31-dev/cast-and-grain-studio) — created 2026-12-28T06:52:09+00:00, pushed 2026-12-28T07:05:02+00:00; HTML: 1,925 bytes
-- [transfer-loom](https://github.com/brajesh31-dev/transfer-loom) — created 2026-12-28T06:23:15+00:00, pushed 2026-12-28T06:30:40+00:00; HTML: 724 bytes
-- [proofline-workshop](https://github.com/brajesh31-dev/proofline-workshop) — created 2026-12-28T05:17:49+00:00, pushed 2026-12-28T05:27:34+00:00; HTML: 10,119 bytes, JavaScript: 9,986 bytes
-- [counterform-type-specimen](https://github.com/brajesh31-dev/counterform-type-specimen) — created 2026-12-28T04:57:29+00:00, pushed 2026-12-28T06:14:13+00:00; HTML: 39,994 bytes, JavaScript: 23,686 bytes, Python: 21,365 bytes
-- [crate-circuit](https://github.com/brajesh31-dev/crate-circuit) — created 2026-12-28T04:17:45+00:00, pushed 2026-12-28T04:29:29+00:00; JavaScript: 16,362 bytes, HTML: 8,972 bytes
-- [strata-cabinet-controls](https://github.com/brajesh31-dev/strata-cabinet-controls) — created 2026-12-28T03:42:02+00:00, pushed 2026-12-28T06:50:38+00:00; Python: 92,185 bytes, JavaScript: 63,895 bytes, TypeScript: 7,442 bytes, HTML: 3,467 bytes
-- [sunfold-almanac](https://github.com/brajesh31-dev/sunfold-almanac) — created 2026-12-28T03:19:16+00:00, pushed 2026-12-28T03:39:17+00:00; JavaScript: 15,745 bytes, HTML: 10,361 bytes
-- [atelier-hours-template](https://github.com/brajesh31-dev/atelier-hours-template) — created 2026-12-28T02:48:05+00:00, pushed 2026-12-28T03:08:36+00:00; HTML: 101,217 bytes, JavaScript: 44,973 bytes, Python: 42,219 bytes
-- [occultation-bench](https://github.com/brajesh31-dev/occultation-bench) — created 2026-12-28T02:25:03+00:00, pushed 2026-12-28T02:39:34+00:00; JavaScript: 13,226 bytes, HTML: 11,216 bytes
-- [margin-press-casebook](https://github.com/brajesh31-dev/margin-press-casebook) — created 2026-12-28T01:41:09+00:00, pushed 2026-12-28T02:03:05+00:00; HTML: 98,381 bytes, Python: 50,644 bytes, JavaScript: 32,450 bytes
+- [spine-room-press](https://github.com/brajesh31-dev/spine-room-press) — created 2026-12-28T17:54:40+00:00, pushed 2026-12-28T18:05:37+00:00; HTML: 1,845 bytes
+- [cascade-ledger](https://github.com/brajesh31-dev/cascade-ledger) — created 2026-12-28T17:36:23+00:00, pushed 2026-12-28T17:45:41+00:00; HTML: 539 bytes
+- [caption-register-studio](https://github.com/brajesh31-dev/caption-register-studio) — created 2026-12-28T17:09:02+00:00, pushed 2026-12-28T17:26:11+00:00; HTML: 1,902 bytes
+- [rule-sash](https://github.com/brajesh31-dev/rule-sash) — created 2026-12-28T16:36:57+00:00, pushed 2026-12-28T16:44:24+00:00; JavaScript: 7,402 bytes, HTML: 527 bytes
+- [umbra-light-studio](https://github.com/brajesh31-dev/umbra-light-studio) — created 2026-12-28T16:07:06+00:00, pushed 2026-12-28T16:22:17+00:00; HTML: 27,564 bytes, JavaScript: 24,726 bytes, Python: 18,235 bytes
+- [sheet-harbor](https://github.com/brajesh31-dev/sheet-harbor) — created 2026-12-28T15:42:08+00:00, pushed 2026-12-28T16:02:41+00:00; JavaScript: 22,207 bytes, HTML: 5,214 bytes
+- [amber-vault-object-gallery](https://github.com/brajesh31-dev/amber-vault-object-gallery) — created 2026-12-28T14:31:32+00:00, pushed 2026-12-28T14:40:09+00:00; HTML: 31,800 bytes, JavaScript: 25,891 bytes, Python: 20,284 bytes
+- [unit-rivet](https://github.com/brajesh31-dev/unit-rivet) — created 2026-12-28T14:07:36+00:00, pushed 2026-12-28T14:19:23+00:00; JavaScript: 22,617 bytes, HTML: 6,817 bytes
+- [baseline-grid-studio](https://github.com/brajesh31-dev/baseline-grid-studio) — created 2026-12-28T13:53:08+00:00, pushed 2026-12-28T14:04:45+00:00; HTML: 30,056 bytes, JavaScript: 22,017 bytes, Python: 16,416 bytes
+- [kitefold-controls](https://github.com/brajesh31-dev/kitefold-controls) — created 2026-12-28T13:45:38+00:00, pushed 2026-12-28T18:07:04+00:00; JavaScript: 8,918,922 bytes, HTML: 3,372 bytes
 
 ## Technology coverage
 
 Groups overlap. Unmapped languages are shown in Other; no skill scores. Cohorts group current language presence by creation date, not historical adoption.
 
-- Web: 216 repositories; HTML, CSS, SCSS, Sass, Less, Vue, Svelte
-- JS / TS: 212 repositories; JavaScript, TypeScript
-- Python: 86 repositories; Python
+- Web: 245 repositories; HTML, CSS, SCSS, Sass, Less, Vue, Svelte
+- JS / TS: 239 repositories; JavaScript, TypeScript
+- Python: 96 repositories; Python
 - Automation: 62 repositories; Shell, PowerShell, Batchfile, Makefile
 - Systems: 1 repositories; C++, C, CMake, Rust, Go, Assembly, Zig
 - Containers: 6 repositories; Dockerfile, Containerfile
@@ -67,18 +67,47 @@ Groups overlap. Unmapped languages are shown in Other; no skill scores. Cohorts 
 
 ## Complete inventory
 
+- [spine-room-press](https://github.com/brajesh31-dev/spine-room-press) — HTML; HTML: 1,845 bytes
+- [cascade-ledger](https://github.com/brajesh31-dev/cascade-ledger) — HTML; HTML: 539 bytes
+- [caption-register-studio](https://github.com/brajesh31-dev/caption-register-studio) — HTML; HTML: 1,902 bytes
+- [rule-sash](https://github.com/brajesh31-dev/rule-sash) — JavaScript; JavaScript: 7,402 bytes, HTML: 527 bytes
+- [umbra-light-studio](https://github.com/brajesh31-dev/umbra-light-studio) — HTML; HTML: 27,564 bytes, JavaScript: 24,726 bytes, Python: 18,235 bytes
+- [sheet-harbor](https://github.com/brajesh31-dev/sheet-harbor) — JavaScript; JavaScript: 22,207 bytes, HTML: 5,214 bytes
+- [amber-vault-object-gallery](https://github.com/brajesh31-dev/amber-vault-object-gallery) — HTML; HTML: 31,800 bytes, JavaScript: 25,891 bytes, Python: 20,284 bytes
+- [unit-rivet](https://github.com/brajesh31-dev/unit-rivet) — JavaScript; JavaScript: 22,617 bytes, HTML: 6,817 bytes
+- [baseline-grid-studio](https://github.com/brajesh31-dev/baseline-grid-studio) — HTML; HTML: 30,056 bytes, JavaScript: 22,017 bytes, Python: 16,416 bytes
+- [kitefold-controls](https://github.com/brajesh31-dev/kitefold-controls) — JavaScript; JavaScript: 8,918,922 bytes, HTML: 3,372 bytes
+- [oblique-reel-festival-template](https://github.com/brajesh31-dev/oblique-reel-festival-template) — JavaScript; JavaScript: 11,331 bytes, HTML: 5,094 bytes
+- [rainroot-season-lab](https://github.com/brajesh31-dev/rainroot-season-lab) — JavaScript; JavaScript: 10,804 bytes, HTML: 5,856 bytes
+- [contour-splice](https://github.com/brajesh31-dev/contour-splice) — JavaScript; JavaScript: 21,396 bytes, HTML: 6,195 bytes
+- [asterfen-lodge-template](https://github.com/brajesh31-dev/asterfen-lodge-template) — JavaScript; JavaScript: 6,461 bytes, HTML: 5,863 bytes
+- [canopy-district-lab](https://github.com/brajesh31-dev/canopy-district-lab) — JavaScript; JavaScript: 13,220 bytes, HTML: 6,566 bytes
+- [interval-motion-workbench](https://github.com/brajesh31-dev/interval-motion-workbench) — HTML; HTML: 30,664 bytes, JavaScript: 25,819 bytes, Python: 17,223 bytes
+- [sample-tally](https://github.com/brajesh31-dev/sample-tally) — JavaScript; JavaScript: 20,951 bytes, HTML: 6,097 bytes
+- [repeat-room-pattern-studio](https://github.com/brajesh31-dev/repeat-room-pattern-studio) — HTML; HTML: 30,478 bytes, JavaScript: 25,995 bytes, Python: 16,377 bytes
+- [pixel-fold-lab](https://github.com/brajesh31-dev/pixel-fold-lab) — JavaScript; JavaScript: 17,101 bytes, HTML: 5,578 bytes
+- [forme-press-issue-desk](https://github.com/brajesh31-dev/forme-press-issue-desk) — HTML; HTML: 41,234 bytes, JavaScript: 29,761 bytes, Python: 17,323 bytes
+- [join-kiln](https://github.com/brajesh31-dev/join-kiln) — JavaScript; JavaScript: 16,764 bytes, HTML: 5,487 bytes
+- [frame-index-darkroom](https://github.com/brajesh31-dev/frame-index-darkroom) — HTML; HTML: 30,251 bytes, JavaScript: 20,446 bytes, Python: 17,158 bytes
+- [glyph-sieve](https://github.com/brajesh31-dev/glyph-sieve) — JavaScript; JavaScript: 15,430 bytes, HTML: 5,382 bytes
+- [vellum-works-sample-room](https://github.com/brajesh31-dev/vellum-works-sample-room) — HTML; HTML: 27,361 bytes, JavaScript: 23,839 bytes, Python: 16,689 bytes
+- [session-spool](https://github.com/brajesh31-dev/session-spool) — JavaScript; JavaScript: 18,407 bytes, HTML: 4,530 bytes
+- [afterimage-assembly-programme](https://github.com/brajesh31-dev/afterimage-assembly-programme) — HTML; HTML: 42,063 bytes, JavaScript: 28,027 bytes, Python: 17,855 bytes
+- [folio-trace](https://github.com/brajesh31-dev/folio-trace) — JavaScript; JavaScript: 15,113 bytes, HTML: 5,127 bytes
+- [contour-common-fieldnotes](https://github.com/brajesh31-dev/contour-common-fieldnotes) — HTML; HTML: 40,999 bytes, JavaScript: 22,645 bytes, Python: 16,075 bytes
+- [recall-cabinet](https://github.com/brajesh31-dev/recall-cabinet) — JavaScript; JavaScript: 13,879 bytes, HTML: 5,402 bytes
 - [cast-and-grain-studio](https://github.com/brajesh31-dev/cast-and-grain-studio) — HTML; HTML: 1,925 bytes
-- [transfer-loom](https://github.com/brajesh31-dev/transfer-loom) — HTML; HTML: 724 bytes
+- [transfer-loom](https://github.com/brajesh31-dev/transfer-loom) — JavaScript; JavaScript: 10,218 bytes, HTML: 9,114 bytes
 - [proofline-workshop](https://github.com/brajesh31-dev/proofline-workshop) — HTML; HTML: 10,119 bytes, JavaScript: 9,986 bytes
 - [counterform-type-specimen](https://github.com/brajesh31-dev/counterform-type-specimen) — HTML; HTML: 39,994 bytes, JavaScript: 23,686 bytes, Python: 21,365 bytes
 - [crate-circuit](https://github.com/brajesh31-dev/crate-circuit) — JavaScript; JavaScript: 16,362 bytes, HTML: 8,972 bytes
-- [strata-cabinet-controls](https://github.com/brajesh31-dev/strata-cabinet-controls) — Python; Python: 92,185 bytes, JavaScript: 63,895 bytes, TypeScript: 7,442 bytes, HTML: 3,467 bytes
+- [strata-cabinet-controls](https://github.com/brajesh31-dev/strata-cabinet-controls) — Python; Python: 388,890 bytes, JavaScript: 239,532 bytes, TypeScript: 22,846 bytes, HTML: 3,457 bytes
 - [sunfold-almanac](https://github.com/brajesh31-dev/sunfold-almanac) — JavaScript; JavaScript: 15,745 bytes, HTML: 10,361 bytes
 - [atelier-hours-template](https://github.com/brajesh31-dev/atelier-hours-template) — HTML; HTML: 101,217 bytes, JavaScript: 44,973 bytes, Python: 42,219 bytes
 - [occultation-bench](https://github.com/brajesh31-dev/occultation-bench) — JavaScript; JavaScript: 13,226 bytes, HTML: 11,216 bytes
 - [margin-press-casebook](https://github.com/brajesh31-dev/margin-press-casebook) — HTML; HTML: 98,381 bytes, Python: 50,644 bytes, JavaScript: 32,450 bytes
-- [vesper-current-controls](https://github.com/brajesh31-dev/vesper-current-controls) — JavaScript; JavaScript: 11,325,776 bytes, HTML: 103,714 bytes
-- [threadwing-puppet-controls](https://github.com/brajesh31-dev/threadwing-puppet-controls) — Python; Python: 393,282 bytes, JavaScript: 103,950 bytes, HTML: 87,981 bytes, Shell: 199 bytes
+- [vesper-current-controls](https://github.com/brajesh31-dev/vesper-current-controls) — JavaScript; JavaScript: 14,742,000 bytes, HTML: 135,624 bytes
+- [threadwing-puppet-controls](https://github.com/brajesh31-dev/threadwing-puppet-controls) — Python; Python: 694,450 bytes, JavaScript: 262,026 bytes, HTML: 180,125 bytes, Shell: 199 bytes
 - [paperline-studio-template](https://github.com/brajesh31-dev/paperline-studio-template) — JavaScript; JavaScript: 6,602 bytes, HTML: 3,453 bytes
 - [blue-atlas-fieldnotes](https://github.com/brajesh31-dev/blue-atlas-fieldnotes) — JavaScript; JavaScript: 18,462 bytes, HTML: 12,140 bytes
 - [pelagic-observation-atlas](https://github.com/brajesh31-dev/pelagic-observation-atlas) — JavaScript; JavaScript: 10,065 bytes, HTML: 6,566 bytes
