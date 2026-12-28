@@ -1,21 +1,462 @@
 {
-  "generatedAt": "2026-12-27T11:46:13.948Z",
+  "generatedAt": "2026-12-28T14:12:52.696Z",
   "source": "GitHub REST API public profile and repositories",
   "profile": {
     "login": "brajesh31-dev",
-    "publicRepos": 208,
-    "followers": 67,
+    "publicRepos": 245,
+    "followers": 69,
     "following": 120
   },
   "repositories": [
+    {
+      "name": "contour-splice",
+      "url": "https://github.com/brajesh31-dev/contour-splice",
+      "description": "Original planar stroke simplification workbench. Compare recursive farthest-point and exact minimum-link subsequences under one bounded tolerance, with pinned anchors and per-point error receipts. Synthetic geometry only.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T14:10:37Z"
+    },
+    {
+      "name": "unit-rivet",
+      "url": "https://github.com/brajesh31-dev/unit-rivet",
+      "description": "Original educational exact unit arithmetic workbench. Compare conversions and dimension-compatible operations with rational BigInt receipts, adjustable decimal precision and public NIST-based factors. Bounded fictional examples only.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T14:10:31Z"
+    },
+    {
+      "name": "threadwing-puppet-controls",
+      "url": "https://github.com/brajesh31-dev/threadwing-puppet-controls",
+      "description": "Threadwing: 102 verified live standalone native UI controls inspired by a carved marionette workshop. Original layered artwork, real form state, keyboard interaction and tactile motion; 219-control roadmap.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-28T14:05:12Z"
+    },
+    {
+      "name": "baseline-grid-studio",
+      "url": "https://github.com/brajesh31-dev/baseline-grid-studio",
+      "description": "Original editorial layout studio and interactive CSS grid workbench. Adjust simulated canvas width, columns, gutters, feature span and guides with exact computed layout receipts and six original grid studies.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-28T13:56:25Z"
+    },
+    {
+      "name": "kitefold-controls",
+      "url": "https://github.com/brajesh31-dev/kitefold-controls",
+      "description": "Original tactile paper-workshop UI controls: folded paper, perforated tape, native interaction and one-file zero-dependency modules.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T13:47:34Z"
+    },
+    {
+      "name": "oblique-reel-festival-template",
+      "url": "https://github.com/brajesh31-dev/oblique-reel-festival-template",
+      "description": "Original fictional cinema festival website template with combined programme filters, overlap-checked personal plan and UTC calendar export.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T13:34:37Z"
+    },
+    {
+      "name": "rainroot-season-lab",
+      "url": "https://github.com/brajesh31-dev/rainroot-season-lab",
+      "description": "Original educational 30-day farm-season game: finite reservoir, crop and weather scenarios, undo, local CSV import and JSON export. Synthetic teaching model.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T13:19:21Z"
+    },
+    {
+      "name": "sample-tally",
+      "url": "https://github.com/brajesh31-dev/sample-tally",
+      "description": "Original local sampling-distribution workbench for invented numbered craft tokens. Compare exact simple-subset and equal-tray samples, frequencies, variability and manual selection.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T13:16:54Z"
+    },
+    {
+      "name": "asterfen-lodge-template",
+      "url": "https://github.com/brajesh31-dev/asterfen-lodge-template",
+      "description": "Original image-led alpine hospitality website template with room filtering, local date estimates, gallery and responsive design.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T13:09:14Z"
+    },
+    {
+      "name": "strata-cabinet-controls",
+      "url": "https://github.com/brajesh31-dev/strata-cabinet-controls",
+      "description": "Strata Cabinet: 48 verified live standalone native UI controls in an original fossil-cast workshop. Tactile brass, wood and slate layers; real keyboard, pointer and form state; dependency-free runtime, 76-control roadmap.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-28T12:49:23Z"
+    },
+    {
+      "name": "canopy-district-lab",
+      "url": "https://github.com/brajesh31-dev/canopy-district-lab",
+      "description": "Interactive educational urban planning scenarios: district atlas, transparent scoring, budget constraints, local CSV intake and JSON export.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T12:46:39Z"
+    },
+    {
+      "name": "interval-motion-workbench",
+      "url": "https://github.com/brajesh31-dev/interval-motion-workbench",
+      "description": "Original silent visual motion research studio with real cubic Bézier easing, graph and position comparison, adjustable duration, manual scrub, explicit play/pause and reduced-motion support.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-28T12:34:28Z"
+    },
+    {
+      "name": "repeat-room-pattern-studio",
+      "url": "https://github.com/brajesh31-dev/repeat-room-pattern-studio",
+      "description": "Original fictional surface-pattern studio with an interactive 4×4 motif composition bench: rotation, synchronized repetition, whole-board mirror and undo. Static source preview.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-28T12:00:29Z"
+    },
+    {
+      "name": "pixel-fold-lab",
+      "url": "https://github.com/brajesh31-dev/pixel-fold-lab",
+      "description": "Original local 8×8 pixel-pattern compression workbench with real two-bit packing, run-length encoding, exact decoding, keyboard editing and undo. Synthetic pattern source preview.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T11:42:52Z"
+    },
+    {
+      "name": "forme-press-issue-desk",
+      "url": "https://github.com/brajesh31-dev/forme-press-issue-desk",
+      "description": "Original editorial magazine studio and interactive issue compositor: article allocation, reorder, pagination and bounded 24-page planning. Fictional static source preview.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-28T11:28:35Z"
+    },
+    {
+      "name": "join-kiln",
+      "url": "https://github.com/brajesh31-dev/join-kiln",
+      "description": "Original local relational-join workbench for fictional craft records. Inspect key normalization, multiplicity, unmatched rows and exact join results without external data.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T11:18:28Z"
+    },
+    {
+      "name": "glyph-sieve",
+      "url": "https://github.com/brajesh31-dev/glyph-sieve",
+      "description": "Original local text proofing bench: exact minimum-cost alignment, Unicode code point and word comparison, selective edit acceptance, residual distance and undo.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T11:06:50Z"
+    },
+    {
+      "name": "frame-index-darkroom",
+      "url": "https://github.com/brajesh31-dev/frame-index-darkroom",
+      "description": "An original editorial composition journal and local framing bench with real SVG crop, aspect ratio, zoom, pan and grid controls. Static dependency-free source preview.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-28T10:52:48Z"
+    },
+    {
+      "name": "vellum-works-sample-room",
+      "url": "https://github.com/brajesh31-dev/vellum-works-sample-room",
+      "description": "Original fictional editorial paper studio with illustrated material index, independent two-slot specimen comparison, 27 variants per slot and calculated digital contrast.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-28T09:52:12Z"
+    },
+    {
+      "name": "folio-trace",
+      "url": "https://github.com/brajesh31-dev/folio-trace",
+      "description": "An independent fictional photographic exhibition evidence desk with inspectable AND/OR provenance, local source toggles and accessible interactive traces.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T09:32:43Z"
+    },
+    {
+      "name": "session-spool",
+      "url": "https://github.com/brajesh31-dev/session-spool",
+      "description": "Original fictional workshop scheduling lab: exact finite room and track constraints, alternative count/priority objectives, reversible placement locks and explanation receipts.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T09:22:00Z"
+    },
+    {
+      "name": "afterimage-assembly-programme",
+      "url": "https://github.com/brajesh31-dev/afterimage-assembly-programme",
+      "description": "Original nocturnal exhibition programme website: four fictional geometric studies, two nights, eight demonstration slots, accessible local itinerary with overlap detection.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-28T08:49:03Z"
+    },
+    {
+      "name": "recall-cabinet",
+      "url": "https://github.com/brajesh31-dev/recall-cabinet",
+      "description": "Original fictional AI-literacy practice workshop with source-linked scenarios, a deterministic virtual review scheduler, topic filters and a local reading queue. No AI calls, learner profiling or grades.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T08:25:58Z"
+    },
+    {
+      "name": "contour-common-fieldnotes",
+      "url": "https://github.com/brajesh31-dev/contour-common-fieldnotes",
+      "description": "Original fictional landscape documentation journal and editorial website template: illustrated essays, accessible article navigation, archive search and local reading list. Responsive static site.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-28T07:30:38Z"
+    },
+    {
+      "name": "transfer-loom",
+      "url": "https://github.com/brajesh31-dev/transfer-loom",
+      "description": "Original educational timetable workshop: fictional transit network, exact constrained route planning, transfer explanations and local CSV receipts. No real travel advice or competition data.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T07:24:57Z"
+    },
+    {
+      "name": "cast-and-grain-studio",
+      "url": "https://github.com/brajesh31-dev/cast-and-grain-studio",
+      "description": "Original fictional object-design studio portfolio template: four industrial object studies, material sketches and interactive comparison. Responsive and accessible static website.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-28T06:58:50Z"
+    },
+    {
+      "name": "proofline-workshop",
+      "url": "https://github.com/brajesh31-dev/proofline-workshop",
+      "description": "Proofline Workshop: verified live original accessibility education app with exact sRGB contrast, bounded color repair, fictional pattern inspection and session-only evidence notebook. Independent, non-certifying teaching exercise.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-28T05:26:27Z"
+    },
+    {
+      "name": "crate-circuit",
+      "url": "https://github.com/brajesh31-dev/crate-circuit",
+      "description": "Crate Circuit: independently built educational reuse-allocation workshop with manual token transfers, exact maximum-flow optimization, conservation, undo and synthetic inventory constraints. Verified live and keyboard accessible.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T05:19:39Z"
+    },
+    {
+      "name": "counterform-type-specimen",
+      "url": "https://github.com/brajesh31-dev/counterform-type-specimen",
+      "description": "Counterform: verified live original typography exhibition and responsive editorial template, with four specimen studies, six original SVG artworks and an interactive native type lab. No external fonts or runtime dependencies.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-28T05:06:42Z"
+    },
+    {
+      "name": "sunfold-almanac",
+      "url": "https://github.com/brajesh31-dev/sunfold-almanac",
+      "description": "Independent classroom seasonal daylight workbook: an idealized annual model, nine abstract latitude bands, interactive solar dial, geometric daylight comparison and local-only lesson notebook.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T03:30:54Z"
+    },
+    {
+      "name": "occultation-bench",
+      "url": "https://github.com/brajesh31-dev/occultation-bench",
+      "description": "Independent transit-photometry practicum: eight verified NASA Exoplanet Archive parameter sets, reproducible synthetic light curves, interactive model fitting, residual plots and uncertainty explanation.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T03:27:00Z"
+    },
+    {
+      "name": "atelier-hours-template",
+      "url": "https://github.com/brajesh31-dev/atelier-hours-template",
+      "description": "Original printed workshop almanac template with six fictional class studies, twelve example sessions, genuine searchable schedule filters and a conflict-checked local personal agenda.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-28T03:05:57Z"
+    },
+    {
+      "name": "paperline-studio-template",
+      "url": "https://github.com/brajesh31-dev/paperline-studio-template",
+      "description": "Original editorial creative studio portfolio template with artwork-led case studies, interactive filters, accessible dialogs and two visual themes.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T02:14:18Z"
+    },
+    {
+      "name": "blue-atlas-fieldnotes",
+      "url": "https://github.com/brajesh31-dev/blue-atlas-fieldnotes",
+      "description": "Independent educational ocean observation explorer: 216 NOAA Pacific temperature anomaly observations, regional charts, exact ledger, and attributed NASA satellite context. Inspired by NASA Space Apps 2025; not an official entry.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T02:06:52Z"
+    },
+    {
+      "name": "margin-press-casebook",
+      "url": "https://github.com/brajesh31-dev/margin-press-casebook",
+      "description": "Original 13-page print-inspired editorial portfolio template: four fictional case studies, twelve illustrated process stages, searchable work, theme switching and a local-only outline builder.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-28T01:59:15Z"
+    },
+    {
+      "name": "vesper-current-controls",
+      "url": "https://github.com/brajesh31-dev/vesper-current-controls",
+      "description": "Original interactive hand-inked energy controls with reversible mechanisms, native inputs and zero runtime dependencies.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T01:37:39Z"
+    },
+    {
+      "name": "pelagic-observation-atlas",
+      "url": "https://github.com/brajesh31-dev/pelagic-observation-atlas",
+      "description": "Independent ocean observation explorer: compare station time series, validate local CSV data, inspect evidence and export filtered records.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T01:09:23Z"
+    },
+    {
+      "name": "mintcoil-arcade-controls",
+      "url": "https://github.com/brajesh31-dev/mintcoil-arcade-controls",
+      "description": "202 original dependency-free arcade controls with layered collectible artwork, native form state, reversible physical motion, keyboard and touch interaction, and reduced-motion support. Explore the interactive gallery.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T00:56:55Z"
+    },
+    {
+      "name": "witch-letter-atelier-fan-ui",
+      "url": "https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui",
+      "description": "97 original, dependency-free native web components for fictional botanical stationery and atelier controls. Shadow DOM, typed APIs, keyboard accessibility, live demos, 98 public code-only GitHub Packages and verified v1.0.0.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-28T00:27:23Z"
+    },
+    {
+      "name": "witch-hat-atelier-fan-ui",
+      "url": "https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui",
+      "description": "25 standalone interactive ink, paper craft and decorative workshop controls. Unofficial Witch Hat Atelier-inspired gallery, original dependency-free JS/CSS, responsive demos, developer guides and tested local interactions.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T00:19:05Z"
+    },
+    {
+      "name": "wistoria-fan-ui",
+      "url": "https://github.com/brajesh31-dev/wistoria-fan-ui",
+      "description": "25 standalone interactive academy, paper puzzle and decorative geometry controls. Unofficial Wistoria-inspired gallery with dependency-free original JS/CSS, responsive demos, developer guides and tested local interactions.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-27T23:15:10Z"
+    },
+    {
+      "name": "wild-last-boss-fan-ui",
+      "url": "https://github.com/brajesh31-dev/wild-last-boss-fan-ui",
+      "description": "Unofficial celestial atlas of 31 standalone interactive paper-craft, observatory and constellation puzzle controls. Original dependency-free JS/CSS, responsive illustrated demos, developer guides, typed selector contracts and verified local tests.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-27T21:13:24Z"
+    },
+    {
+      "name": "student-council-fan-ui",
+      "url": "https://github.com/brajesh31-dev/student-council-fan-ui",
+      "description": "25 standalone interactive paper and school-council demo controls: bulletin layouts, stationery, library models and puzzles. Unofficial fan gallery, dependency-free original JS/CSS, responsive demos and developer guides.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-27T20:08:43Z"
+    },
+    {
+      "name": "slime-fan-ui",
+      "url": "https://github.com/brajesh31-dev/slime-fan-ui",
+      "description": "Unofficial Slime-inspired collection of 25 independent market token, decorative design, hospitality model and puzzle controls. Dependency-free native browser demos, documented interactions and original-code distribution.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-27T19:39:02Z"
+    },
+    {
+      "name": "rezero-fan-ui",
+      "url": "https://github.com/brajesh31-dev/rezero-fan-ui",
+      "description": "Unofficial Re:ZERO-inspired collection of 25 independent estate archive, library, botanical design and decorative puzzle controls. Dependency-free native demos, documented interactions, accessible browser models and original-code distribution.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-27T18:32:58Z"
+    },
+    {
+      "name": "ranma-half-fan-ui",
+      "url": "https://github.com/brajesh31-dev/ranma-half-fan-ui",
+      "description": "Unofficial Ranma ½-inspired UI collection: 25 independent dojo scheduling, household, stationery, puzzle and decorative design controls. Dependency-free browser demos, documented native interactions and original-code distribution.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-27T16:06:15Z"
+    },
+    {
+      "name": "ramparts-of-ice-fan-ui",
+      "url": "https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui",
+      "description": "Unofficial Ramparts of Ice-inspired winter-school diary: 25 dependency-free interactive UI controls for fictional study, school stationery and decorative puzzles; illustrated responsive native DOM demos, accessible contracts and code-only distribution.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-27T16:05:22Z"
+    },
+    {
+      "name": "polar-opposites-fan-ui",
+      "url": "https://github.com/brajesh31-dev/polar-opposites-fan-ui",
+      "description": "Unofficial You and I Are Polar Opposites-inspired scrapbook: 29 dependency-free interactive UI controls for fictional school friendships and creative paper tools, illustrated native DOM demos, typed contracts, accessibility and code-only distribution.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-27T14:03:54Z"
+    },
+    {
+      "name": "one-piece-fan-ui",
+      "url": "https://github.com/brajesh31-dev/one-piece-fan-ui",
+      "description": "Unofficial One Piece-inspired nautical scrapbook: 25 dependency-free interactive UI controls with original illustrations, responsive native DOM demos, accessible patterns, typed contracts, tested code-only distribution and GitHub Pages.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-27T13:09:31Z"
+    },
     {
       "name": "magical-girl-raising-project-restart-fan-ui",
       "url": "https://github.com/brajesh31-dev/magical-girl-raising-project-restart-fan-ui",
       "description": "Unofficial pastel craft storybook UI: 25 dependency-free native controls for decorative paper, bead and textile models, fictional festival planning and toy puzzles. Responsive demos, typed source contracts and audited original-code distribution.",
       "stars": 0,
       "forks": 0,
-      "language": "HTML",
-      "updatedAt": "2026-12-27T10:13:58Z"
+      "language": "JavaScript",
+      "updatedAt": "2026-12-27T12:57:08Z"
     },
     {
       "name": "love-unseen-fan-ui",
@@ -61,15 +502,6 @@
       "forks": 0,
       "language": "JavaScript",
       "updatedAt": "2026-12-27T06:19:31Z"
-    },
-    {
-      "name": "mintcoil-arcade-controls",
-      "url": "https://github.com/brajesh31-dev/mintcoil-arcade-controls",
-      "description": "Original capsule-arcade UI controls with layered toy artwork, physically choreographed mechanisms and genuine native state. Zero runtime dependencies.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-27T06:03:39Z"
     },
     {
       "name": "jubilee-toon-controls",
@@ -513,33 +945,6 @@
       "updatedAt": "2026-12-25T18:17:17Z"
     },
     {
-      "name": "rezero-fan-ui",
-      "url": "https://github.com/brajesh31-dev/rezero-fan-ui",
-      "description": "Unofficial Re:ZERO-inspired UI kit with 25 standalone interactive estate journal, library, garden, travel and puzzle controls. Original fan-inspired illustrations, detailed guides and responsive browser demos; local packages only.",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "updatedAt": "2026-12-25T15:33:43Z"
-    },
-    {
-      "name": "witch-letter-atelier-fan-ui",
-      "url": "https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui",
-      "description": "Original, unofficial manga-inspired web components for botanical correspondence, stationery and a fictional atelier. 97 verified interactive components, 98 public code-only packages, v1.0.0.",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "updatedAt": "2026-12-25T13:29:26Z"
-    },
-    {
-      "name": "polar-opposites-fan-ui",
-      "url": "https://github.com/brajesh31-dev/polar-opposites-fan-ui",
-      "description": "Unofficial You and I Are Polar Opposites-inspired UI kit with 29 standalone interactive components, original manga illustrations, responsive demos and verified local packages. School friendship and everyday creative controls.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-24T18:34:37Z"
-    },
-    {
       "name": "laid-off-mage-fan-ui",
       "url": "https://github.com/brajesh31-dev/laid-off-mage-fan-ui",
       "description": "Unofficial Laid-Off Mage-inspired Second Chance Guild Hall UI: 101 interactive manga-style controls, 102 original illustrations, detailed guides and tested code-only packages.",
@@ -547,33 +952,6 @@
       "forks": 0,
       "language": null,
       "updatedAt": "2026-12-24T06:10:04Z"
-    },
-    {
-      "name": "one-piece-fan-ui",
-      "url": "https://github.com/brajesh31-dev/one-piece-fan-ui",
-      "description": "Unofficial One Piece-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. Illustrated nautical voyage, galley and craft controls.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-24T06:00:29Z"
-    },
-    {
-      "name": "wild-last-boss-fan-ui",
-      "url": "https://github.com/brajesh31-dev/wild-last-boss-fan-ui",
-      "description": "Unofficial A Wild Last Boss Appeared! fan UI: 31 interactive, illustrated celestial atlas, observatory and paper-craft controls; 823 maintained files with detailed API docs, examples, accessibility and tested offline code-only archives.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-24T05:47:27Z"
-    },
-    {
-      "name": "student-council-fan-ui",
-      "url": "https://github.com/brajesh31-dev/student-council-fan-ui",
-      "description": "Unofficial Even the Student Council Has Its Holes!-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. School bulletin, agenda and committee controls.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-24T04:41:48Z"
     },
     {
       "name": "AirKey-Vision",
@@ -592,51 +970,6 @@
       "forks": 0,
       "language": "Python",
       "updatedAt": "2026-12-24T01:49:33Z"
-    },
-    {
-      "name": "slime-fan-ui",
-      "url": "https://github.com/brajesh31-dev/slime-fan-ui",
-      "description": "Unofficial That Time I Got Reincarnated as a Slime-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. Illustrated fantasy community and everyday controls.",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "updatedAt": "2026-12-24T00:52:08Z"
-    },
-    {
-      "name": "wistoria-fan-ui",
-      "url": "https://github.com/brajesh31-dev/wistoria-fan-ui",
-      "description": "Unofficial Wistoria-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. Illustrated academy and fantasy design controls.",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "updatedAt": "2026-12-24T00:51:47Z"
-    },
-    {
-      "name": "witch-hat-atelier-fan-ui",
-      "url": "https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui",
-      "description": "Unofficial Witch Hat Atelier-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. Illustrated craft and fantasy workshop controls.",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "updatedAt": "2026-12-24T00:51:24Z"
-    },
-    {
-      "name": "ramparts-of-ice-fan-ui",
-      "url": "https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui",
-      "description": "Unofficial The Ramparts of Ice-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. Winter-school diary, study and friendship controls.",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "updatedAt": "2026-12-24T00:49:54Z"
-    },
-    {
-      "name": "ranma-half-fan-ui",
-      "url": "https://github.com/brajesh31-dev/ranma-half-fan-ui",
-      "description": "Unofficial Ranma ½-inspired UI kit with 25 standalone interactive components, original manga illustrations, responsive demos and verified local packages. Dojo, household and school-life controls.",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "updatedAt": "2026-12-24T00:47:13Z"
     },
     {
       "name": "bento-chapter-ui",
@@ -1882,12 +2215,12 @@
     }
   ],
   "languages": {
-    "HTML": 10032056,
-    "JavaScript": 51949551,
-    "Shell": 115873,
-    "Python": 6032073,
+    "JavaScript": 68941262,
+    "HTML": 10985196,
+    "Python": 7220765,
+    "Shell": 117414,
+    "TypeScript": 10429512,
     "CSS": 987524,
-    "TypeScript": 10414477,
     "MATLAB": 12312,
     "Just": 104,
     "PowerShell": 30219,
