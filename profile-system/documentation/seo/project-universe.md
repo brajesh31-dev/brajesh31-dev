@@ -2,79 +2,95 @@
 
 Animated repository visualizations for [Brajesh Kumar](https://github.com/brajesh31-dev) (brajesh31-dev, previously brajesh31).
 
-252 public repositories on GitHub. The visualization inventory covers 252 eligible repositories with 4 stars.
+269 public repositories on GitHub. The visualization inventory covers 269 eligible repositories with 4 stars.
 
 The inventory includes the profile repository when eligible. Recent views exclude forks, archived and disabled repositories. Newness follows repository creation time. Language totals sum GitHub language bytes across eligible repositories.
 
-Published snapshot verified 2026-12-28T18:09:45+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
+Published snapshot verified 2026-12-28T23:07:04+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
 The graphics respect reduced-motion preferences. The links and repository details below are available independently of the animations.
 
 [Interactive profile on GitHub](https://github.com/brajesh31-dev) · [Portfolio](https://brajesh31.com/) · [Developer Universe archive](https://brajesh31-dev.github.io/brajesh31-dev/project-universe/)
 
 ## Project Constellation
 
-The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: spine-room-press, cascade-ledger, caption-register-studio, rule-sash
+The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: weft-register-studio, bubble-loom-arcade, tandem-ink-poster-lab, loop-foundry-ledger
 
-- [spine-room-press](https://github.com/brajesh31-dev/spine-room-press) · 2026-12-28 · HTML · 0 stars
-- [cascade-ledger](https://github.com/brajesh31-dev/cascade-ledger) · 2026-12-28 · HTML · 0 stars
-- [caption-register-studio](https://github.com/brajesh31-dev/caption-register-studio) · 2026-12-28 · HTML · 0 stars
-- [rule-sash](https://github.com/brajesh31-dev/rule-sash) · 2026-12-28 · JavaScript · 0 stars
+- [weft-register-studio](https://github.com/brajesh31-dev/weft-register-studio) · 2026-12-28 · HTML · 0 stars
+- [bubble-loom-arcade](https://github.com/brajesh31-dev/bubble-loom-arcade) · 2026-12-28 · HTML · 0 stars
+- [tandem-ink-poster-lab](https://github.com/brajesh31-dev/tandem-ink-poster-lab) · 2026-12-28 · HTML · 0 stars
+- [loop-foundry-ledger](https://github.com/brajesh31-dev/loop-foundry-ledger) · 2026-12-28 · JavaScript · 0 stars
 
 ## Project Launch Sequence
 
-An animated timeline shows the selected repositories in creation order, oldest first. Repositories: sheet-harbor, umbra-light-studio, rule-sash, caption-register-studio, cascade-ledger, spine-room-press
+An animated timeline shows the selected repositories in creation order, oldest first. Repositories: petal-meridian-atlas, tessera-mosaic-controls, loop-foundry-ledger, tandem-ink-poster-lab, bubble-loom-arcade, weft-register-studio
 
-- [sheet-harbor](https://github.com/brajesh31-dev/sheet-harbor) · 2026-12-28 · JavaScript · 0 stars
-  Sheet Harbor is a dependency-free educational paper-layout optimizer: exact bounded row/shelf placement, rotation-aware comparisons, original visual stock diagrams and transparent utilization receipts. No unrestricted ne
-- [umbra-light-studio](https://github.com/brajesh31-dev/umbra-light-studio) · 2026-12-28 · HTML · 0 stars
-  Umbra Light Studio: original still-life illumination gallery and illustrative interactive graphic light bench. Direction, shadow reach, opacity, softness and guide controls change actual SVG geometry. Fictional study; no
-- [rule-sash](https://github.com/brajesh31-dev/rule-sash) · 2026-12-28 · JavaScript · 0 stars
-  Rule Sash: an original educational Boolean coverage bench for fictional textile swatches. Edit ternary rules, inspect exhaustive state coverage, agreeing overlap, conflicting outputs and exact removal redundancy. No real
-- [caption-register-studio](https://github.com/brajesh31-dev/caption-register-studio) · 2026-12-28 · HTML · 0 stars
-  Caption Register Studio: an original editorial visual-annotation workshop with fictional diagram plates, native keyboard callout placement, actual coordinate controls, ordering and proximity diagnostics. Accessible local
-- [cascade-ledger](https://github.com/brajesh31-dev/cascade-ledger) · 2026-12-28 · HTML · 0 stars
-  Cascade Ledger: an original tactile print-proof laboratory for bounded CSS specificity, priority, source order and computed styles. Real keyboard-friendly rule controls, independent browser oracle, educational source pre
-- [spine-room-press](https://github.com/brajesh31-dev/spine-room-press) · 2026-12-28 · HTML · 0 stars
-  Spine Room Press: an original independent-press website template with four fictional illustrated book editions, an accessible native shelf composition bench, exact local width and capacity diagnostics, and responsive edi
+- [petal-meridian-atlas](https://github.com/brajesh31-dev/petal-meridian-atlas) · 2026-12-28 · JavaScript · 0 stars
+  Original interactive flowering-phenology learning atlas: compare sample seasons, explore site observations, import CSV, and export transparent summaries.
+- [tessera-mosaic-controls](https://github.com/brajesh31-dev/tessera-mosaic-controls) · 2026-12-28 · JavaScript · 0 stars
+  Original tactile ceramic mosaic UI controls: moving glazed tiles, playful mechanical states, native accessible interactions, and zero runtime dependencies.
+- [loop-foundry-ledger](https://github.com/brajesh31-dev/loop-foundry-ledger) · 2026-12-28 · JavaScript · 0 stars
+  Loop Foundry Ledger: original synthetic token conservation and discrete allocation workbench. Exact integer flows, accessible interactive scenario comparisons, no real materials processing or mission claims.
+- [tandem-ink-poster-lab](https://github.com/brajesh31-dev/tandem-ink-poster-lab) · 2026-12-28 · HTML · 0 stars
+  Tandem Ink Poster Lab: original poster portfolio and an interactive two-layer digital color-compositing proof. Exact RGB arithmetic, live SVG layers, responsive accessible native controls; fictional screen study.
+- [bubble-loom-arcade](https://github.com/brajesh31-dev/bubble-loom-arcade) · 2026-12-28 · HTML · 0 stars
+  Bubble Loom Arcade: original silent 4×4 glass-bubble parity puzzle. Three authored levels, exact minimum-move hints, native keyboard and touch, undo/reset and reduced motion. No external services.
+- [weft-register-studio](https://github.com/brajesh31-dev/weft-register-studio) · 2026-12-28 · HTML · 0 stars
+  An original textile research portfolio template with an interactive over-under weaving draft, original plates, keyboard controls and zero runtime dependencies.
 
 ## Developer Repo Galaxy
 
-Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: spine-room-press, cascade-ledger, caption-register-studio, rule-sash, umbra-light-studio, sheet-harbor, amber-vault-object-gallery, unit-rivet, baseline-grid-studio, kitefold-controls
+Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: weft-register-studio, bubble-loom-arcade, tandem-ink-poster-lab, loop-foundry-ledger, tessera-mosaic-controls, petal-meridian-atlas, crease-and-carton-studio, echo-grain-observatory, mark-and-measure-identity-manual, schema-sentry-ledger
 
-- [spine-room-press](https://github.com/brajesh31-dev/spine-room-press) · 2026-12-28 · HTML · 0 stars
-- [cascade-ledger](https://github.com/brajesh31-dev/cascade-ledger) · 2026-12-28 · HTML · 0 stars
-- [caption-register-studio](https://github.com/brajesh31-dev/caption-register-studio) · 2026-12-28 · HTML · 0 stars
-- [rule-sash](https://github.com/brajesh31-dev/rule-sash) · 2026-12-28 · JavaScript · 0 stars
-- [umbra-light-studio](https://github.com/brajesh31-dev/umbra-light-studio) · 2026-12-28 · HTML · 0 stars
-- [sheet-harbor](https://github.com/brajesh31-dev/sheet-harbor) · 2026-12-28 · JavaScript · 0 stars
-- [amber-vault-object-gallery](https://github.com/brajesh31-dev/amber-vault-object-gallery) · 2026-12-28 · HTML · 0 stars
-- [unit-rivet](https://github.com/brajesh31-dev/unit-rivet) · 2026-12-28 · JavaScript · 0 stars
-- [baseline-grid-studio](https://github.com/brajesh31-dev/baseline-grid-studio) · 2026-12-28 · HTML · 0 stars
-- [kitefold-controls](https://github.com/brajesh31-dev/kitefold-controls) · 2026-12-28 · JavaScript · 0 stars
+- [weft-register-studio](https://github.com/brajesh31-dev/weft-register-studio) · 2026-12-28 · HTML · 0 stars
+- [bubble-loom-arcade](https://github.com/brajesh31-dev/bubble-loom-arcade) · 2026-12-28 · HTML · 0 stars
+- [tandem-ink-poster-lab](https://github.com/brajesh31-dev/tandem-ink-poster-lab) · 2026-12-28 · HTML · 0 stars
+- [loop-foundry-ledger](https://github.com/brajesh31-dev/loop-foundry-ledger) · 2026-12-28 · JavaScript · 0 stars
+- [tessera-mosaic-controls](https://github.com/brajesh31-dev/tessera-mosaic-controls) · 2026-12-28 · JavaScript · 0 stars
+- [petal-meridian-atlas](https://github.com/brajesh31-dev/petal-meridian-atlas) · 2026-12-28 · JavaScript · 0 stars
+- [crease-and-carton-studio](https://github.com/brajesh31-dev/crease-and-carton-studio) · 2026-12-28 · HTML · 0 stars
+- [echo-grain-observatory](https://github.com/brajesh31-dev/echo-grain-observatory) · 2026-12-28 · JavaScript · 0 stars
+- [mark-and-measure-identity-manual](https://github.com/brajesh31-dev/mark-and-measure-identity-manual) · 2026-12-28 · HTML · 0 stars
+- [schema-sentry-ledger](https://github.com/brajesh31-dev/schema-sentry-ledger) · 2026-12-28 · JavaScript · 0 stars
 
 ## Developer Solar System
 
-Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (77,752,140 bytes), Jupyter Notebook (12,759,595 bytes), HTML (11,084,583 bytes), TypeScript (10,437,499 bytes), Python (7,487,575 bytes), CSS (987,524 bytes), Shell (117,414 bytes), PowerShell (30,219 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes), Just (104 bytes)
+Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (93,690,187 bytes), Jupyter Notebook (12,759,595 bytes), HTML (11,360,758 bytes), TypeScript (10,448,958 bytes), Python (7,970,464 bytes), CSS (987,524 bytes), Shell (117,414 bytes), PowerShell (30,219 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes), Just (104 bytes)
 
-- [spine-room-press](https://github.com/brajesh31-dev/spine-room-press) · 2026-12-28 · HTML · 0 stars
-- [cascade-ledger](https://github.com/brajesh31-dev/cascade-ledger) · 2026-12-28 · HTML · 0 stars
-- [caption-register-studio](https://github.com/brajesh31-dev/caption-register-studio) · 2026-12-28 · HTML · 0 stars
-- [rule-sash](https://github.com/brajesh31-dev/rule-sash) · 2026-12-28 · JavaScript · 0 stars
-- [umbra-light-studio](https://github.com/brajesh31-dev/umbra-light-studio) · 2026-12-28 · HTML · 0 stars
-- [sheet-harbor](https://github.com/brajesh31-dev/sheet-harbor) · 2026-12-28 · JavaScript · 0 stars
-- [amber-vault-object-gallery](https://github.com/brajesh31-dev/amber-vault-object-gallery) · 2026-12-28 · HTML · 0 stars
-- [unit-rivet](https://github.com/brajesh31-dev/unit-rivet) · 2026-12-28 · JavaScript · 0 stars
-- [baseline-grid-studio](https://github.com/brajesh31-dev/baseline-grid-studio) · 2026-12-28 · HTML · 0 stars
-- [kitefold-controls](https://github.com/brajesh31-dev/kitefold-controls) · 2026-12-28 · JavaScript · 0 stars
-- [threadwing-puppet-controls](https://github.com/brajesh31-dev/threadwing-puppet-controls) · 2026-12-28 · Python · 0 stars
-- [strata-cabinet-controls](https://github.com/brajesh31-dev/strata-cabinet-controls) · 2026-12-28 · Python · 0 stars
+- [weft-register-studio](https://github.com/brajesh31-dev/weft-register-studio) · 2026-12-28 · HTML · 0 stars
+- [bubble-loom-arcade](https://github.com/brajesh31-dev/bubble-loom-arcade) · 2026-12-28 · HTML · 0 stars
+- [tandem-ink-poster-lab](https://github.com/brajesh31-dev/tandem-ink-poster-lab) · 2026-12-28 · HTML · 0 stars
+- [loop-foundry-ledger](https://github.com/brajesh31-dev/loop-foundry-ledger) · 2026-12-28 · JavaScript · 0 stars
+- [tessera-mosaic-controls](https://github.com/brajesh31-dev/tessera-mosaic-controls) · 2026-12-28 · JavaScript · 0 stars
+- [petal-meridian-atlas](https://github.com/brajesh31-dev/petal-meridian-atlas) · 2026-12-28 · JavaScript · 0 stars
+- [crease-and-carton-studio](https://github.com/brajesh31-dev/crease-and-carton-studio) · 2026-12-28 · HTML · 0 stars
+- [echo-grain-observatory](https://github.com/brajesh31-dev/echo-grain-observatory) · 2026-12-28 · JavaScript · 0 stars
+- [mark-and-measure-identity-manual](https://github.com/brajesh31-dev/mark-and-measure-identity-manual) · 2026-12-28 · HTML · 0 stars
+- [schema-sentry-ledger](https://github.com/brajesh31-dev/schema-sentry-ledger) · 2026-12-28 · JavaScript · 0 stars
+- [sashiko-thread-controls](https://github.com/brajesh31-dev/sashiko-thread-controls) · 2026-12-28 · Python · 0 stars
 
 ## Commit Metro
 
 Trains travel along primary-language routes with repository stations and a shared profile interchange. 80 repositories; complete names and links in the accompanying documentation.
 
+- [weft-register-studio](https://github.com/brajesh31-dev/weft-register-studio) · 2026-12-28 · HTML · 0 stars
+- [bubble-loom-arcade](https://github.com/brajesh31-dev/bubble-loom-arcade) · 2026-12-28 · HTML · 0 stars
+- [tandem-ink-poster-lab](https://github.com/brajesh31-dev/tandem-ink-poster-lab) · 2026-12-28 · HTML · 0 stars
+- [loop-foundry-ledger](https://github.com/brajesh31-dev/loop-foundry-ledger) · 2026-12-28 · JavaScript · 0 stars
+- [tessera-mosaic-controls](https://github.com/brajesh31-dev/tessera-mosaic-controls) · 2026-12-28 · JavaScript · 0 stars
+- [petal-meridian-atlas](https://github.com/brajesh31-dev/petal-meridian-atlas) · 2026-12-28 · JavaScript · 0 stars
+- [crease-and-carton-studio](https://github.com/brajesh31-dev/crease-and-carton-studio) · 2026-12-28 · HTML · 0 stars
+- [echo-grain-observatory](https://github.com/brajesh31-dev/echo-grain-observatory) · 2026-12-28 · JavaScript · 0 stars
+- [mark-and-measure-identity-manual](https://github.com/brajesh31-dev/mark-and-measure-identity-manual) · 2026-12-28 · HTML · 0 stars
+- [schema-sentry-ledger](https://github.com/brajesh31-dev/schema-sentry-ledger) · 2026-12-28 · JavaScript · 0 stars
+- [edition-signal-release-journal](https://github.com/brajesh31-dev/edition-signal-release-journal) · 2026-12-28 · HTML · 0 stars
+- [aerolite-observatory-controls](https://github.com/brajesh31-dev/aerolite-observatory-controls) · 2026-12-28 · JavaScript · 0 stars
+- [ledge-lime-studio-template](https://github.com/brajesh31-dev/ledge-lime-studio-template) · 2026-12-28 · HTML · 0 stars
+- [sashiko-thread-controls](https://github.com/brajesh31-dev/sashiko-thread-controls) · 2026-12-28 · Python · 0 stars
+- [neighborhood-park-commons](https://github.com/brajesh31-dev/neighborhood-park-commons) · 2026-12-28 · HTML · 0 stars
+- [celluloid-proof-studio](https://github.com/brajesh31-dev/celluloid-proof-studio) · 2026-12-28 · HTML · 0 stars
+- [orbital-herbarium-index](https://github.com/brajesh31-dev/orbital-herbarium-index) · 2026-12-28 · JavaScript · 0 stars
 - [spine-room-press](https://github.com/brajesh31-dev/spine-room-press) · 2026-12-28 · HTML · 0 stars
-- [cascade-ledger](https://github.com/brajesh31-dev/cascade-ledger) · 2026-12-28 · HTML · 0 stars
+- [cascade-ledger](https://github.com/brajesh31-dev/cascade-ledger) · 2026-12-28 · JavaScript · 0 stars
 - [caption-register-studio](https://github.com/brajesh31-dev/caption-register-studio) · 2026-12-28 · HTML · 0 stars
 - [rule-sash](https://github.com/brajesh31-dev/rule-sash) · 2026-12-28 · JavaScript · 0 stars
 - [umbra-light-studio](https://github.com/brajesh31-dev/umbra-light-studio) · 2026-12-28 · HTML · 0 stars
@@ -136,30 +152,30 @@ Trains travel along primary-language routes with repository stations and a share
 - [estuary-archive-ui](https://github.com/brajesh31-dev/estuary-archive-ui) · 2026-12-26 · JavaScript · 0 stars
 - [freewheel-studio-ui](https://github.com/brajesh31-dev/freewheel-studio-ui) · 2026-12-25 · JavaScript · 0 stars
 - [crown-gauge-ui](https://github.com/brajesh31-dev/crown-gauge-ui) · 2026-12-25 · JavaScript · 0 stars
-- [silvergrain-lab-ui](https://github.com/brajesh31-dev/silvergrain-lab-ui) · 2026-12-25 · HTML · 0 stars
-- [nimbus-field-ui](https://github.com/brajesh31-dev/nimbus-field-ui) · 2026-12-25 · HTML · 0 stars
-- [bias-atelier-ui](https://github.com/brajesh31-dev/bias-atelier-ui) · 2026-12-25 · HTML · 0 stars
-- [servo-foundry-ui](https://github.com/brajesh31-dev/servo-foundry-ui) · 2026-12-25 · HTML · 0 stars
-- [mica-assembly-ui](https://github.com/brajesh31-dev/mica-assembly-ui) · 2026-12-25 · HTML · 0 stars
-- [rumble-press-ui](https://github.com/brajesh31-dev/rumble-press-ui) · 2026-12-25 · JavaScript · 0 stars
-- [witch-letter-atelier-fan-ui](https://github.com/brajesh31-dev/witch-letter-atelier-fan-ui) · 2026-12-25 · HTML · 0 stars
-- [braj-studio-ui](https://github.com/brajesh31-dev/braj-studio-ui) · 2026-12-25 · JavaScript · 0 stars
-- [laid-off-mage-fan-ui](https://github.com/brajesh31-dev/laid-off-mage-fan-ui) · 2026-12-24 · Unclassified · 0 stars
-- [wild-last-boss-fan-ui](https://github.com/brajesh31-dev/wild-last-boss-fan-ui) · 2026-12-24 · JavaScript · 0 stars
-- [detective-is-already-dead-fan-ui](https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui) · 2026-12-24 · HTML · 0 stars
-- [cold-sato-san-fan-ui](https://github.com/brajesh31-dev/cold-sato-san-fan-ui) · 2026-12-23 · JavaScript · 0 stars
-- [bleach-fan-ui](https://github.com/brajesh31-dev/bleach-fan-ui) · 2026-12-23 · JavaScript · 0 stars
-- [one-piece-fan-ui](https://github.com/brajesh31-dev/one-piece-fan-ui) · 2026-12-23 · JavaScript · 0 stars
-- [aoashi-fan-ui](https://github.com/brajesh31-dev/aoashi-fan-ui) · 2026-12-23 · JavaScript · 0 stars
-- [chitose-ramune-fan-ui](https://github.com/brajesh31-dev/chitose-ramune-fan-ui) · 2026-12-23 · JavaScript · 0 stars
-- [ascendance-of-a-bookworm-fan-ui](https://github.com/brajesh31-dev/ascendance-of-a-bookworm-fan-ui) · 2026-12-23 · JavaScript · 0 stars
 
 ## Project Map
 
-Every eligible public repository is shown. Language clusters share routes and a common ownership spine; node size reflects stars. Compact inventories use the original drifting connection graph. 252 repositories; complete names and links in the accompanying documentation.
+Every eligible public repository is shown. Language clusters share routes and a common ownership spine; node size reflects stars. Compact inventories use the original drifting connection graph. 269 repositories; complete names and links in the accompanying documentation.
 
+- [weft-register-studio](https://github.com/brajesh31-dev/weft-register-studio) · 2026-12-28 · HTML · 0 stars
+- [bubble-loom-arcade](https://github.com/brajesh31-dev/bubble-loom-arcade) · 2026-12-28 · HTML · 0 stars
+- [tandem-ink-poster-lab](https://github.com/brajesh31-dev/tandem-ink-poster-lab) · 2026-12-28 · HTML · 0 stars
+- [loop-foundry-ledger](https://github.com/brajesh31-dev/loop-foundry-ledger) · 2026-12-28 · JavaScript · 0 stars
+- [tessera-mosaic-controls](https://github.com/brajesh31-dev/tessera-mosaic-controls) · 2026-12-28 · JavaScript · 0 stars
+- [petal-meridian-atlas](https://github.com/brajesh31-dev/petal-meridian-atlas) · 2026-12-28 · JavaScript · 0 stars
+- [crease-and-carton-studio](https://github.com/brajesh31-dev/crease-and-carton-studio) · 2026-12-28 · HTML · 0 stars
+- [echo-grain-observatory](https://github.com/brajesh31-dev/echo-grain-observatory) · 2026-12-28 · JavaScript · 0 stars
+- [mark-and-measure-identity-manual](https://github.com/brajesh31-dev/mark-and-measure-identity-manual) · 2026-12-28 · HTML · 0 stars
+- [schema-sentry-ledger](https://github.com/brajesh31-dev/schema-sentry-ledger) · 2026-12-28 · JavaScript · 0 stars
+- [edition-signal-release-journal](https://github.com/brajesh31-dev/edition-signal-release-journal) · 2026-12-28 · HTML · 0 stars
+- [aerolite-observatory-controls](https://github.com/brajesh31-dev/aerolite-observatory-controls) · 2026-12-28 · JavaScript · 0 stars
+- [ledge-lime-studio-template](https://github.com/brajesh31-dev/ledge-lime-studio-template) · 2026-12-28 · HTML · 0 stars
+- [sashiko-thread-controls](https://github.com/brajesh31-dev/sashiko-thread-controls) · 2026-12-28 · Python · 0 stars
+- [neighborhood-park-commons](https://github.com/brajesh31-dev/neighborhood-park-commons) · 2026-12-28 · HTML · 0 stars
+- [celluloid-proof-studio](https://github.com/brajesh31-dev/celluloid-proof-studio) · 2026-12-28 · HTML · 0 stars
+- [orbital-herbarium-index](https://github.com/brajesh31-dev/orbital-herbarium-index) · 2026-12-28 · JavaScript · 0 stars
 - [spine-room-press](https://github.com/brajesh31-dev/spine-room-press) · 2026-12-28 · HTML · 0 stars
-- [cascade-ledger](https://github.com/brajesh31-dev/cascade-ledger) · 2026-12-28 · HTML · 0 stars
+- [cascade-ledger](https://github.com/brajesh31-dev/cascade-ledger) · 2026-12-28 · JavaScript · 0 stars
 - [caption-register-studio](https://github.com/brajesh31-dev/caption-register-studio) · 2026-12-28 · HTML · 0 stars
 - [rule-sash](https://github.com/brajesh31-dev/rule-sash) · 2026-12-28 · JavaScript · 0 stars
 - [umbra-light-studio](https://github.com/brajesh31-dev/umbra-light-studio) · 2026-12-28 · HTML · 0 stars
@@ -415,8 +431,25 @@ Every eligible public repository is shown. Language clusters share routes and a 
 
 [Machine-readable repository snapshot](../../data/public/project-universe.json)
 
-- [spine-room-press](https://github.com/brajesh31-dev/spine-room-press) · 2026-12-28 · HTML — Spine Room Press: an original independent-press website template with four fictional illustrated book editions, an accessible native shelf composition bench, exact local width and capacity diagnostics, and responsive edi
-- [cascade-ledger](https://github.com/brajesh31-dev/cascade-ledger) · 2026-12-28 · HTML — Cascade Ledger: an original tactile print-proof laboratory for bounded CSS specificity, priority, source order and computed styles. Real keyboard-friendly rule controls, independent browser oracle, educational source pre
+- [weft-register-studio](https://github.com/brajesh31-dev/weft-register-studio) · 2026-12-28 · HTML — An original textile research portfolio template with an interactive over-under weaving draft, original plates, keyboard controls and zero runtime dependencies.
+- [bubble-loom-arcade](https://github.com/brajesh31-dev/bubble-loom-arcade) · 2026-12-28 · HTML — Bubble Loom Arcade: original silent 4×4 glass-bubble parity puzzle. Three authored levels, exact minimum-move hints, native keyboard and touch, undo/reset and reduced motion. No external services.
+- [tandem-ink-poster-lab](https://github.com/brajesh31-dev/tandem-ink-poster-lab) · 2026-12-28 · HTML — Tandem Ink Poster Lab: original poster portfolio and an interactive two-layer digital color-compositing proof. Exact RGB arithmetic, live SVG layers, responsive accessible native controls; fictional screen study.
+- [loop-foundry-ledger](https://github.com/brajesh31-dev/loop-foundry-ledger) · 2026-12-28 · HTML, JavaScript — Loop Foundry Ledger: original synthetic token conservation and discrete allocation workbench. Exact integer flows, accessible interactive scenario comparisons, no real materials processing or mission claims.
+- [tessera-mosaic-controls](https://github.com/brajesh31-dev/tessera-mosaic-controls) · 2026-12-28 · HTML, JavaScript, Python — Original tactile ceramic mosaic UI controls: moving glazed tiles, playful mechanical states, native accessible interactions, and zero runtime dependencies.
+- [petal-meridian-atlas](https://github.com/brajesh31-dev/petal-meridian-atlas) · 2026-12-28 · HTML, JavaScript, Python — Original interactive flowering-phenology learning atlas: compare sample seasons, explore site observations, import CSV, and export transparent summaries.
+- [crease-and-carton-studio](https://github.com/brajesh31-dev/crease-and-carton-studio) · 2026-12-28 · HTML, JavaScript, Python — Crease & Carton Studio: original graphic display studies and an interactive four-panel proportion workbench. Editorial collage portfolio, precise abstract SVG geometry, responsive and accessible; no manufacturing specifi
+- [echo-grain-observatory](https://github.com/brajesh31-dev/echo-grain-observatory) · 2026-12-28 · HTML, JavaScript — Echo Grain Observatory: interactive educational paired-grid arithmetic with fictional reflectance tiles, exact difference and ratio thresholds, keyboard inspection, zero-dependency local visualization.
+- [mark-and-measure-identity-manual](https://github.com/brajesh31-dev/mark-and-measure-identity-manual) · 2026-12-28 · HTML, JavaScript, Python — Mark & Measure Identity Manual: original fictional brand-guide template with three geometric mark variants, a real interactive clear-space proof, responsive editorial pages and local geometry.
+- [schema-sentry-ledger](https://github.com/brajesh31-dev/schema-sentry-ledger) · 2026-12-28 · HTML, JavaScript — Schema Sentry Ledger: original educational data-quality sandbox for fictional specimen records, with deterministic field and schema validation, transparent issue receipts, reversible sample patches and local state.
+- [edition-signal-release-journal](https://github.com/brajesh31-dev/edition-signal-release-journal) · 2026-12-28 · HTML, JavaScript, Python — Edition Signal Release Journal: original responsive editorial template with a fictional chronological release archive, version-to-version comparison, category filtering and transparent local state.
+- [aerolite-observatory-controls](https://github.com/brajesh31-dev/aerolite-observatory-controls) · 2026-12-28 · HTML, JavaScript, Python — Original observatory-inspired interactive UI controls: kinetic telescope mechanisms, precision celestial dials and tactile optical instruments. Zero runtime dependencies.
+- [ledge-lime-studio-template](https://github.com/brajesh31-dev/ledge-lime-studio-template) · 2026-12-28 · HTML, JavaScript, Python — Original architectural studio portfolio template with editorial photography, filterable case studies and a local inquiry draft. Responsive, accessible, dependency-free.
+- [sashiko-thread-controls](https://github.com/brajesh31-dev/sashiko-thread-controls) · 2026-12-28 · HTML, JavaScript, Python, TypeScript — Sashiko Thread Controls: 24 verified live textile-inspired standalone native UI instruments. Original layered indigo artwork, keyboard and local form state; zero-dependency runtime, fixed 240-control target.
+- [neighborhood-park-commons](https://github.com/brajesh31-dev/neighborhood-park-commons) · 2026-12-28 · HTML, JavaScript, Python — Neighborhood Park Commons: original fictional park-use allocation sandbox with transparent priority, slot and capacity recomputation. Responsive, accessible, no real bookings or personal data.
+- [celluloid-proof-studio](https://github.com/brajesh31-dev/celluloid-proof-studio) · 2026-12-28 · HTML, JavaScript, Python — Celluloid Proof Studio: an original silent storyboard and graphic-motion website template with six illustrated still frames, four archive studies, and a functional accessible manual sequence compositor with exact timing
+- [orbital-herbarium-index](https://github.com/brajesh31-dev/orbital-herbarium-index) · 2026-12-28 · HTML, JavaScript — Orbital Herbarium Index: an original educational explorer of eight public NASA OSDR plant-study catalogue records, with an accessible topic graph, local filtering and exact bibliographic comparison. Source-linked; no res
+- [spine-room-press](https://github.com/brajesh31-dev/spine-room-press) · 2026-12-28 · HTML, JavaScript, Python — Spine Room Press: an original independent-press website template with four fictional illustrated book editions, an accessible native shelf composition bench, exact local width and capacity diagnostics, and responsive edi
+- [cascade-ledger](https://github.com/brajesh31-dev/cascade-ledger) · 2026-12-28 · HTML, JavaScript — Cascade Ledger: an original tactile print-proof laboratory for bounded CSS specificity, priority, source order and computed styles. Real keyboard-friendly rule controls, independent browser oracle, educational source pre
 - [caption-register-studio](https://github.com/brajesh31-dev/caption-register-studio) · 2026-12-28 · HTML — Caption Register Studio: an original editorial visual-annotation workshop with fictional diagram plates, native keyboard callout placement, actual coordinate controls, ordering and proximity diagnostics. Accessible local
 - [rule-sash](https://github.com/brajesh31-dev/rule-sash) · 2026-12-28 · HTML, JavaScript — Rule Sash: an original educational Boolean coverage bench for fictional textile swatches. Edit ternary rules, inspect exhaustive state coverage, agreeing overlap, conflicting outputs and exact removal redundancy. No real
 - [umbra-light-studio](https://github.com/brajesh31-dev/umbra-light-studio) · 2026-12-28 · HTML, JavaScript, Python — Umbra Light Studio: original still-life illumination gallery and illustrative interactive graphic light bench. Direction, shadow reach, opacity, softness and guide controls change actual SVG geometry. Fictional study; no
@@ -449,13 +482,13 @@ Every eligible public repository is shown. Language clusters share routes and a 
 - [proofline-workshop](https://github.com/brajesh31-dev/proofline-workshop) · 2026-12-28 · HTML, JavaScript — Proofline Workshop: verified live original accessibility education app with exact sRGB contrast, bounded color repair, fictional pattern inspection and session-only evidence notebook. Independent, non-certifying teaching
 - [counterform-type-specimen](https://github.com/brajesh31-dev/counterform-type-specimen) · 2026-12-28 · HTML, JavaScript, Python — Counterform: verified live original typography exhibition and responsive editorial template, with four specimen studies, six original SVG artworks and an interactive native type lab. No external fonts or runtime dependen
 - [crate-circuit](https://github.com/brajesh31-dev/crate-circuit) · 2026-12-28 · HTML, JavaScript — Crate Circuit: independently built educational reuse-allocation workshop with manual token transfers, exact maximum-flow optimization, conservation, undo and synthetic inventory constraints. Verified live and keyboard ac
-- [strata-cabinet-controls](https://github.com/brajesh31-dev/strata-cabinet-controls) · 2026-12-28 · HTML, JavaScript, Python, TypeScript — Strata Cabinet: 66 verified live standalone native UI controls in an original fossil-cast workshop. Tactile brass, wood and slate layers; real keyboard, pointer and form state; dependency-free runtime, 76-control roadmap
+- [strata-cabinet-controls](https://github.com/brajesh31-dev/strata-cabinet-controls) · 2026-12-28 · HTML, JavaScript, Python, TypeScript — Strata Cabinet: 76 of 76 verified live standalone native UI controls in a fictional specimen workshop. Original layered brass, wood and slate; keyboard, pointer and native form state; zero-dependency runtime. Fixed targe
 - [sunfold-almanac](https://github.com/brajesh31-dev/sunfold-almanac) · 2026-12-28 · HTML, JavaScript — Independent classroom seasonal daylight workbook: an idealized annual model, nine abstract latitude bands, interactive solar dial, geometric daylight comparison and local-only lesson notebook.
 - [atelier-hours-template](https://github.com/brajesh31-dev/atelier-hours-template) · 2026-12-28 · HTML, JavaScript, Python — Original printed workshop almanac template with six fictional class studies, twelve example sessions, genuine searchable schedule filters and a conflict-checked local personal agenda.
 - [occultation-bench](https://github.com/brajesh31-dev/occultation-bench) · 2026-12-28 · HTML, JavaScript — Independent transit-photometry practicum: eight verified NASA Exoplanet Archive parameter sets, reproducible synthetic light curves, interactive model fitting, residual plots and uncertainty explanation.
 - [margin-press-casebook](https://github.com/brajesh31-dev/margin-press-casebook) · 2026-12-28 · HTML, JavaScript, Python — Original 13-page print-inspired editorial portfolio template: four fictional case studies, twelve illustrated process stages, searchable work, theme switching and a local-only outline builder.
 - [vesper-current-controls](https://github.com/brajesh31-dev/vesper-current-controls) · 2026-12-28 · HTML, JavaScript — Original interactive hand-inked energy controls with reversible mechanisms, native inputs and zero runtime dependencies.
-- [threadwing-puppet-controls](https://github.com/brajesh31-dev/threadwing-puppet-controls) · 2026-12-28 · HTML, JavaScript, Python, Shell — Threadwing: 126 verified live standalone native UI controls inspired by a carved marionette workshop. Original layered artwork, real form state, keyboard interaction and tactile motion; 219-control roadmap.
+- [threadwing-puppet-controls](https://github.com/brajesh31-dev/threadwing-puppet-controls) · 2026-12-28 · HTML, JavaScript, Python, Shell — Threadwing: 134 verified live standalone native UI controls inspired by a carved marionette workshop. Original layered artwork, real form state, keyboard interaction and tactile motion; 219-control roadmap.
 - [paperline-studio-template](https://github.com/brajesh31-dev/paperline-studio-template) · 2026-12-28 · HTML, JavaScript — Original editorial creative studio portfolio template with artwork-led case studies, interactive filters, accessible dialogs and two visual themes.
 - [blue-atlas-fieldnotes](https://github.com/brajesh31-dev/blue-atlas-fieldnotes) · 2026-12-28 · HTML, JavaScript — Independent educational ocean observation explorer: 216 NOAA Pacific temperature anomaly observations, regional charts, exact ledger, and attributed NASA satellite context. Inspired by NASA Space Apps 2025; not an offici
 - [pelagic-observation-atlas](https://github.com/brajesh31-dev/pelagic-observation-atlas) · 2026-12-28 · HTML, JavaScript — Independent ocean observation explorer: compare station time series, validate local CSV data, inspect evidence and export filtered records.
