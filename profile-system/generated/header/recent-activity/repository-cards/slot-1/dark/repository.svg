@@ -1,18 +1,18 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="145" viewBox="0 0 380 145" role="img" aria-labelledby="title description">
-  <title id="title">kitefold-controls</title>
-  <desc id="description">kitefold-controls. Original tactile paper-workshop UI controls: folded paper, perforated tape, native interaction and one-file zero-dependency modules.. JavaScript, 0 stars, pushed 2026-12-28.</desc>
-  <metadata>{"description":"Original tactile paper-workshop UI controls: folded paper, perforated tape, native interaction and one-file zero-dependency modules.","language":"JavaScript","name":"kitefold-controls","pushedAt":"2026-12-28T17:27:38+00:00","stars":0,"url":"https://github.com/brajesh31-dev/kitefold-controls"}</metadata>
+  <title id="title">sashiko-thread-controls</title>
+  <desc id="description">sashiko-thread-controls. Sashiko Thread Controls: 18 verified live textile-inspired standalone native UI instruments. Original layered indigo artwork, keyboard and local form state; zero-dependency runtime, fixed 240-control target.. Python, 0 stars, pushed 2026-12-28.</desc>
+  <metadata>{"description":"Sashiko Thread Controls: 18 verified live textile-inspired standalone native UI instruments. Original layered indigo artwork, keyboard and local form state; zero-dependency runtime, fixed 240-control target.","language":"Python","name":"sashiko-thread-controls","pushedAt":"2026-12-28T22:27:53+00:00","stars":0,"url":"https://github.com/brajesh31-dev/sashiko-thread-controls"}</metadata>
   <rect x="0.5" y="0.5" width="379" height="144" rx="8" fill="#161B22" stroke="#30363D" />
   <g transform="translate(17 16) scale(1)">
-    <path d="M3 4h7l2 3h9v13H3Z" fill="none" stroke="#E3B341" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M3 4h7l2 3h9v13H3Z" fill="none" stroke="#58A6FF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
   </g>
-  <text x="49" y="34" font-size="19" fill="#F0F6FC" font-weight="770" font-family="system-ui, Helvetica, Arial, sans-serif">kitefold-controls</text>
-  <path d="M344 31l14-14m-8 0h8v8" fill="none" stroke="#E3B341" stroke-width="2" />
-  <text x="18" y="61" font-size="14" fill="#8B949E" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">Original tactile paper-workshop UI</text>
-  <text x="18" y="78" font-size="14" fill="#8B949E" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">controls: folded paper, perforated tape,</text>
-  <text x="18" y="95" font-size="14" fill="#8B949E" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">native interaction and one-file zero-…</text>
-  <circle cx="21" cy="124" r="4" fill="#E3B341" />
-  <text x="32" y="128" font-size="12" fill="#F0F6FC" font-weight="500" font-family="ui-monospace, Consolas, monospace">JavaScript · ★ 0 · 2026-12-28</text>
-  <path d="M9 143H371" fill="none" stroke="#E3B341" stroke-width="2" />
+  <text x="49" y="34" font-size="19" fill="#F0F6FC" font-weight="770" font-family="system-ui, Helvetica, Arial, sans-serif">sashiko-thread-controls</text>
+  <path d="M344 31l14-14m-8 0h8v8" fill="none" stroke="#58A6FF" stroke-width="2" />
+  <text x="18" y="61" font-size="14" fill="#8B949E" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">Sashiko Thread Controls: 18 verified live</text>
+  <text x="18" y="78" font-size="14" fill="#8B949E" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">textile-inspired standalone native UI</text>
+  <text x="18" y="95" font-size="14" fill="#8B949E" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">instruments. Original layered indigo…</text>
+  <circle cx="21" cy="124" r="4" fill="#58A6FF" />
+  <text x="32" y="128" font-size="12" fill="#F0F6FC" font-weight="500" font-family="ui-monospace, Consolas, monospace">Python · ★ 0 · 2026-12-28</text>
+  <path d="M9 143H371" fill="none" stroke="#58A6FF" stroke-width="2" />
 </svg>
