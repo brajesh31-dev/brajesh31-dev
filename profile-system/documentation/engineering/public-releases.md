@@ -2,6 +2,10 @@
 
 Public releases verified.
 
+- [petal-meridian-atlas v0.1.0](<https://github.com/brajesh31-dev/petal-meridian-atlas/releases/tag/v0.1.0>) · 2026-12-28
+- [aerolite-observatory-controls v0.1.0](<https://github.com/brajesh31-dev/aerolite-observatory-controls/releases/tag/v0.1.0>) · 2026-12-28
+- [ledge-lime-studio-template v0.1.0](<https://github.com/brajesh31-dev/ledge-lime-studio-template/releases/tag/v0.1.0>) · 2026-12-28
+- [kitefold-controls v0.1.0](<https://github.com/brajesh31-dev/kitefold-controls/releases/tag/v0.1.0>) · 2026-12-28
 - [oblique-reel-festival-template v0.1.0](<https://github.com/brajesh31-dev/oblique-reel-festival-template/releases/tag/v0.1.0>) · 2026-12-28
 - [rainroot-season-lab v0.1.0](<https://github.com/brajesh31-dev/rainroot-season-lab/releases/tag/v0.1.0>) · 2026-12-28
 - [asterfen-lodge-template v0.1.0](<https://github.com/brajesh31-dev/asterfen-lodge-template/releases/tag/v0.1.0>) · 2026-12-28
