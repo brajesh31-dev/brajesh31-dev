@@ -1,18 +1,18 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="145" viewBox="0 0 380 145" role="img" aria-labelledby="title description">
-  <title id="title">threadwing-puppet-controls</title>
-  <desc id="description">threadwing-puppet-controls. Threadwing: 118 verified live standalone native UI controls inspired by a carved marionette workshop. Original layered artwork, real form state, keyboard interaction and tactile motion; 219-control roadmap.. Python, 0 stars, pushed 2026-12-28.</desc>
-  <metadata>{"description":"Threadwing: 118 verified live standalone native UI controls inspired by a carved marionette workshop. Original layered artwork, real form state, keyboard interaction and tactile motion; 219-control roadmap.","language":"Python","name":"threadwing-puppet-controls","pushedAt":"2026-12-28T17:09:39+00:00","stars":0,"url":"https://github.com/brajesh31-dev/threadwing-puppet-controls"}</metadata>
+  <title id="title">crease-and-carton-studio</title>
+  <desc id="description">crease-and-carton-studio. Crease &amp; Carton Studio: original graphic display studies and an interactive four-panel proportion workbench. Editorial collage portfolio, precise abstract SVG geometry, responsive and accessible; no manufacturing specifi. HTML, 0 stars, pushed 2026-12-28.</desc>
+  <metadata>{"description":"Crease &amp; Carton Studio: original graphic display studies and an interactive four-panel proportion workbench. Editorial collage portfolio, precise abstract SVG geometry, responsive and accessible; no manufacturing specifi","language":"HTML","name":"crease-and-carton-studio","pushedAt":"2026-12-28T21:51:23+00:00","stars":0,"url":"https://github.com/brajesh31-dev/crease-and-carton-studio"}</metadata>
   <rect x="0.5" y="0.5" width="379" height="144" rx="8" fill="#F6F8FA" stroke="#C5CDD8" />
   <g transform="translate(17 16) scale(1)">
-    <path d="M3 4h7l2 3h9v13H3Z" fill="none" stroke="#135BA3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M3 4h7l2 3h9v13H3Z" fill="none" stroke="#8D4009" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
   </g>
-  <text x="49" y="34" font-size="15" fill="#1F2328" font-weight="770" font-family="system-ui, Helvetica, Arial, sans-serif">threadwing-puppet-controls</text>
-  <path d="M344 31l14-14m-8 0h8v8" fill="none" stroke="#135BA3" stroke-width="2" />
-  <text x="18" y="61" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">Threadwing: 118 verified live standalone</text>
-  <text x="18" y="78" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">native UI controls inspired by a carved</text>
-  <text x="18" y="95" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">marionette workshop. Original layered…</text>
-  <circle cx="21" cy="124" r="4" fill="#135BA3" />
-  <text x="32" y="128" font-size="12" fill="#1F2328" font-weight="500" font-family="ui-monospace, Consolas, monospace">Python · ★ 0 · 2026-12-28</text>
-  <path d="M9 143H371" fill="none" stroke="#135BA3" stroke-width="2" />
+  <text x="49" y="34" font-size="19" fill="#1F2328" font-weight="770" font-family="system-ui, Helvetica, Arial, sans-serif">crease-and-carton-studio</text>
+  <path d="M344 31l14-14m-8 0h8v8" fill="none" stroke="#8D4009" stroke-width="2" />
+  <text x="18" y="61" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">Crease &amp; Carton Studio: original graphic</text>
+  <text x="18" y="78" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">display studies and an interactive four-</text>
+  <text x="18" y="95" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">panel proportion workbench. Editorial…</text>
+  <circle cx="21" cy="124" r="4" fill="#8D4009" />
+  <text x="32" y="128" font-size="12" fill="#1F2328" font-weight="500" font-family="ui-monospace, Consolas, monospace">HTML · ★ 0 · 2026-12-28</text>
+  <path d="M9 143H371" fill="none" stroke="#8D4009" stroke-width="2" />
 </svg>
