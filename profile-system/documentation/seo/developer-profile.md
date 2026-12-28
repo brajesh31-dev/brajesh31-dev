@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [strata-cabinet-controls](<https://github.com/brajesh31-dev/strata-cabinet-controls>) · Strata Cabinet: eighteen verified live standalone native UI controls in an original fossil-cast workshop. Tactile brass, wood and slate layers; real keyboard, pointer and form state; dependency-free runtime, 76-control r
-- [vesper-current-controls](<https://github.com/brajesh31-dev/vesper-current-controls>) · Original interactive hand-inked energy controls with reversible mechanisms, native inputs and zero runtime dependencies.
-- [threadwing-puppet-controls](<https://github.com/brajesh31-dev/threadwing-puppet-controls>) · Threadwing: fifty-four verified live standalone native UI controls inspired by a carved marionette workshop. Original layered artwork, real form state, keyboard interaction and tactile motion; 219-control roadmap.
+- [kitefold-controls](<https://github.com/brajesh31-dev/kitefold-controls>) · Original tactile paper-workshop UI controls: folded paper, perforated tape, native interaction and one-file zero-dependency modules.
+- [strata-cabinet-controls](<https://github.com/brajesh31-dev/strata-cabinet-controls>) · Strata Cabinet: 66 verified live standalone native UI controls in an original fossil-cast workshop. Tactile brass, wood and slate layers; real keyboard, pointer and form state; dependency-free runtime, 76-control roadmap
+- [threadwing-puppet-controls](<https://github.com/brajesh31-dev/threadwing-puppet-controls>) · Threadwing: 118 verified live standalone native UI controls inspired by a carved marionette workshop. Original layered artwork, real form state, keyboard interaction and tactile motion; 219-control roadmap.
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
