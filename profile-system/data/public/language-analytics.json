@@ -2,17 +2,17 @@
   "version": 1,
   "username": "brajesh31-dev",
   "source": "project-universe.json",
-  "generatedAt": "2026-12-29T07:48:02+00:00",
+  "generatedAt": "2026-12-29T20:36:49+00:00",
   "cached": false,
-  "repositoryCount": 292,
-  "totalBytes": 152447071,
+  "repositoryCount": 357,
+  "totalBytes": 153946119,
   "languages": {
-    "JavaScript": 108062851,
+    "JavaScript": 108852963,
     "Jupyter Notebook": 12759595,
-    "HTML": 11658917,
+    "HTML": 12342073,
     "TypeScript": 10462659,
     "Python": 8311837,
-    "CSS": 993035,
+    "CSS": 1018815,
     "Shell": 117414,
     "PowerShell": 30219,
     "Dockerfile": 12920,
@@ -25,8 +25,8 @@
     "Just": 104
   },
   "primaryLanguages": {
-    "JavaScript": 211,
-    "HTML": 46,
+    "JavaScript": 249,
+    "HTML": 73,
     "Python": 20,
     "TypeScript": 8,
     "Jupyter Notebook": 3,
@@ -50,12 +50,12 @@
     },
     {
       "period": "2026-12",
-      "repositories": 291,
+      "repositories": 356,
       "languages": {
-        "HTML": 279,
-        "JavaScript": 278,
+        "JavaScript": 343,
+        "HTML": 340,
         "Python": 108,
-        "CSS": 63,
+        "CSS": 69,
         "Shell": 56,
         "TypeScript": 20,
         "Dockerfile": 6,
@@ -83,7 +83,7 @@
         "Vue",
         "Svelte"
       ],
-      "repositories": 281
+      "repositories": 342
     },
     {
       "group": "JS / TS",
@@ -91,7 +91,7 @@
         "JavaScript",
         "TypeScript"
       ],
-      "repositories": 280
+      "repositories": 345
     },
     {
       "group": "Python",
@@ -144,27 +144,808 @@
   ],
   "matrixLimit": 10,
   "latestRepositoryIds": [
-    1516265687,
-    1516247516,
-    1516228365,
-    1516213946,
-    1516158214,
-    1516139385,
-    1516136238,
-    1516125710,
-    1516114680,
-    1516100678
+    1517175511,
+    1517164861,
+    1517154523,
+    1517140624,
+    1517130686,
+    1517118717,
+    1517108170,
+    1517093797,
+    1517083669,
+    1517068060
   ],
   "repositories": [
+    {
+      "id": 1517175511,
+      "name": "popover-plate-register",
+      "url": "https://github.com/brajesh31-dev/popover-plate-register",
+      "lang": "JavaScript",
+      "created": "2026-12-29T20:30:15+00:00",
+      "pushed": "2026-12-29T20:34:53+00:00",
+      "bytes": {
+        "JavaScript": 1383
+      }
+    },
+    {
+      "id": 1517164861,
+      "name": "proof-packet-reader",
+      "url": "https://github.com/brajesh31-dev/proof-packet-reader",
+      "lang": "JavaScript",
+      "created": "2026-12-29T20:19:40+00:00",
+      "pushed": "2026-12-29T20:26:43+00:00",
+      "bytes": {
+        "JavaScript": 1354
+      }
+    },
+    {
+      "id": 1517154523,
+      "name": "specimen-key-cabinet",
+      "url": "https://github.com/brajesh31-dev/specimen-key-cabinet",
+      "lang": "JavaScript",
+      "created": "2026-12-29T20:09:43+00:00",
+      "pushed": "2026-12-29T20:16:33+00:00",
+      "bytes": {
+        "JavaScript": 2028
+      }
+    },
+    {
+      "id": 1517140624,
+      "name": "time-slot-folio",
+      "url": "https://github.com/brajesh31-dev/time-slot-folio",
+      "lang": "JavaScript",
+      "created": "2026-12-29T19:56:44+00:00",
+      "pushed": "2026-12-29T20:06:42+00:00",
+      "bytes": {
+        "JavaScript": 1501
+      }
+    },
+    {
+      "id": 1517130686,
+      "name": "modal-folio-chamber",
+      "url": "https://github.com/brajesh31-dev/modal-folio-chamber",
+      "lang": "JavaScript",
+      "created": "2026-12-29T19:47:42+00:00",
+      "pushed": "2026-12-29T19:54:16+00:00",
+      "bytes": {
+        "JavaScript": 1136
+      }
+    },
+    {
+      "id": 1517118717,
+      "name": "meter-proof-atelier",
+      "url": "https://github.com/brajesh31-dev/meter-proof-atelier",
+      "lang": "JavaScript",
+      "created": "2026-12-29T19:37:03+00:00",
+      "pushed": "2026-12-29T19:44:04+00:00",
+      "bytes": {
+        "JavaScript": 1319
+      }
+    },
+    {
+      "id": 1517108170,
+      "name": "disclosure-folio-press",
+      "url": "https://github.com/brajesh31-dev/disclosure-folio-press",
+      "lang": "JavaScript",
+      "created": "2026-12-29T19:26:58+00:00",
+      "pushed": "2026-12-29T19:33:44+00:00",
+      "bytes": {
+        "CSS": 4229,
+        "HTML": 11468,
+        "JavaScript": 13589
+      }
+    },
+    {
+      "id": 1517093797,
+      "name": "range-window-press",
+      "url": "https://github.com/brajesh31-dev/range-window-press",
+      "lang": "HTML",
+      "created": "2026-12-29T19:14:01+00:00",
+      "pushed": "2026-12-29T19:23:00+00:00",
+      "bytes": {
+        "HTML": 15365,
+        "JavaScript": 12985
+      }
+    },
+    {
+      "id": 1517083669,
+      "name": "selection-ledger-atelier",
+      "url": "https://github.com/brajesh31-dev/selection-ledger-atelier",
+      "lang": "JavaScript",
+      "created": "2026-12-29T19:05:04+00:00",
+      "pushed": "2026-12-29T19:11:52+00:00",
+      "bytes": {
+        "CSS": 4544,
+        "HTML": 9890,
+        "JavaScript": 14653
+      }
+    },
+    {
+      "id": 1517068060,
+      "name": "table-reading-room",
+      "url": "https://github.com/brajesh31-dev/table-reading-room",
+      "lang": "JavaScript",
+      "created": "2026-12-29T18:51:48+00:00",
+      "pushed": "2026-12-29T19:02:38+00:00",
+      "bytes": {
+        "HTML": 11237,
+        "JavaScript": 15627
+      }
+    },
+    {
+      "id": 1517056746,
+      "name": "field-rule-press",
+      "url": "https://github.com/brajesh31-dev/field-rule-press",
+      "lang": "JavaScript",
+      "created": "2026-12-29T18:42:16+00:00",
+      "pushed": "2026-12-29T18:49:31+00:00",
+      "bytes": {
+        "CSS": 3890,
+        "HTML": 11081,
+        "JavaScript": 13283
+      }
+    },
+    {
+      "id": 1517045716,
+      "name": "focus-flow-atelier",
+      "url": "https://github.com/brajesh31-dev/focus-flow-atelier",
+      "lang": "JavaScript",
+      "created": "2026-12-29T18:32:41+00:00",
+      "pushed": "2026-12-29T18:40:14+00:00",
+      "bytes": {
+        "HTML": 12267,
+        "JavaScript": 12735
+      }
+    },
+    {
+      "id": 1517033821,
+      "name": "catalan-arc-atelier",
+      "url": "https://github.com/brajesh31-dev/catalan-arc-atelier",
+      "lang": "JavaScript",
+      "created": "2026-12-29T18:22:53+00:00",
+      "pushed": "2026-12-29T18:30:23+00:00",
+      "bytes": {
+        "CSS": 4355,
+        "HTML": 9869,
+        "JavaScript": 11214
+      }
+    },
+    {
+      "id": 1517021114,
+      "name": "square-operator-register",
+      "url": "https://github.com/brajesh31-dev/square-operator-register",
+      "lang": "JavaScript",
+      "created": "2026-12-29T18:12:12+00:00",
+      "pushed": "2026-12-29T18:20:54+00:00",
+      "bytes": {
+        "HTML": 13006,
+        "JavaScript": 13150
+      }
+    },
+    {
+      "id": 1517010062,
+      "name": "factor-lattice-atelier",
+      "url": "https://github.com/brajesh31-dev/factor-lattice-atelier",
+      "lang": "JavaScript",
+      "created": "2026-12-29T18:02:49+00:00",
+      "pushed": "2026-12-29T18:10:09+00:00",
+      "bytes": {
+        "CSS": 4327,
+        "HTML": 10399,
+        "JavaScript": 11681
+      }
+    },
+    {
+      "id": 1516999632,
+      "name": "bearing-interval-press",
+      "url": "https://github.com/brajesh31-dev/bearing-interval-press",
+      "lang": "HTML",
+      "created": "2026-12-29T17:53:57+00:00",
+      "pushed": "2026-12-29T18:00:41+00:00",
+      "bytes": {
+        "HTML": 13629,
+        "JavaScript": 12325
+      }
+    },
+    {
+      "id": 1516985215,
+      "name": "convergent-fraction-register",
+      "url": "https://github.com/brajesh31-dev/convergent-fraction-register",
+      "lang": "JavaScript",
+      "created": "2026-12-29T17:42:15+00:00",
+      "pushed": "2026-12-29T17:49:42+00:00",
+      "bytes": {
+        "HTML": 4085,
+        "JavaScript": 11217
+      }
+    },
+    {
+      "id": 1516970180,
+      "name": "winding-proof-studio",
+      "url": "https://github.com/brajesh31-dev/winding-proof-studio",
+      "lang": "HTML",
+      "created": "2026-12-29T17:30:12+00:00",
+      "pushed": "2026-12-29T17:39:52+00:00",
+      "bytes": {
+        "HTML": 17825,
+        "JavaScript": 9955
+      }
+    },
+    {
+      "id": 1516956311,
+      "name": "cell-census-lab",
+      "url": "https://github.com/brajesh31-dev/cell-census-lab",
+      "lang": "JavaScript",
+      "created": "2026-12-29T17:19:16+00:00",
+      "pushed": "2026-12-29T17:27:31+00:00",
+      "bytes": {
+        "HTML": 10955,
+        "JavaScript": 12122
+      }
+    },
+    {
+      "id": 1516943528,
+      "name": "inlay-field-specimen",
+      "url": "https://github.com/brajesh31-dev/inlay-field-specimen",
+      "lang": "JavaScript",
+      "created": "2026-12-29T17:08:55+00:00",
+      "pushed": "2026-12-29T17:16:35+00:00",
+      "bytes": {
+        "CSS": 4435,
+        "HTML": 10658,
+        "JavaScript": 13091
+      }
+    },
+    {
+      "id": 1516928698,
+      "name": "pairing-proof-lab",
+      "url": "https://github.com/brajesh31-dev/pairing-proof-lab",
+      "lang": "HTML",
+      "created": "2026-12-29T16:57:04+00:00",
+      "pushed": "2026-12-29T17:05:48+00:00",
+      "bytes": {
+        "HTML": 16997,
+        "JavaScript": 13640
+      }
+    },
+    {
+      "id": 1516912981,
+      "name": "concordance-cabinet-studio",
+      "url": "https://github.com/brajesh31-dev/concordance-cabinet-studio",
+      "lang": "JavaScript",
+      "created": "2026-12-29T16:44:37+00:00",
+      "pushed": "2026-12-29T16:52:58+00:00",
+      "bytes": {
+        "HTML": 10997,
+        "JavaScript": 12068
+      }
+    },
+    {
+      "id": 1516900071,
+      "name": "magic-sum-register",
+      "url": "https://github.com/brajesh31-dev/magic-sum-register",
+      "lang": "JavaScript",
+      "created": "2026-12-29T16:34:47+00:00",
+      "pushed": "2026-12-29T16:42:24+00:00",
+      "bytes": {
+        "HTML": 3856,
+        "JavaScript": 12089
+      }
+    },
+    {
+      "id": 1516883087,
+      "name": "silhouette-offset-studio",
+      "url": "https://github.com/brajesh31-dev/silhouette-offset-studio",
+      "lang": "HTML",
+      "created": "2026-12-29T16:21:35+00:00",
+      "pushed": "2026-12-29T16:32:24+00:00",
+      "bytes": {
+        "HTML": 16998,
+        "JavaScript": 14830
+      }
+    },
+    {
+      "id": 1516872024,
+      "name": "necklace-orbit-register",
+      "url": "https://github.com/brajesh31-dev/necklace-orbit-register",
+      "lang": "JavaScript",
+      "created": "2026-12-29T16:13:06+00:00",
+      "pushed": "2026-12-29T16:19:05+00:00",
+      "bytes": {
+        "HTML": 3927,
+        "JavaScript": 11697
+      }
+    },
+    {
+      "id": 1516857998,
+      "name": "duotone-specimen-index",
+      "url": "https://github.com/brajesh31-dev/duotone-specimen-index",
+      "lang": "HTML",
+      "created": "2026-12-29T16:02:23+00:00",
+      "pushed": "2026-12-29T16:10:35+00:00",
+      "bytes": {
+        "HTML": 16499,
+        "JavaScript": 13264
+      }
+    },
+    {
+      "id": 1516844215,
+      "name": "exact-cover-mosaic-register",
+      "url": "https://github.com/brajesh31-dev/exact-cover-mosaic-register",
+      "lang": "JavaScript",
+      "created": "2026-12-29T15:51:57+00:00",
+      "pushed": "2026-12-29T15:58:26+00:00",
+      "bytes": {
+        "HTML": 3999,
+        "JavaScript": 12415
+      }
+    },
+    {
+      "id": 1516830595,
+      "name": "radial-rosette-archive",
+      "url": "https://github.com/brajesh31-dev/radial-rosette-archive",
+      "lang": "HTML",
+      "created": "2026-12-29T15:41:36+00:00",
+      "pushed": "2026-12-29T15:49:26+00:00",
+      "bytes": {
+        "HTML": 16461,
+        "JavaScript": 12129
+      }
+    },
+    {
+      "id": 1516818249,
+      "name": "lattice-triangle-register",
+      "url": "https://github.com/brajesh31-dev/lattice-triangle-register",
+      "lang": "JavaScript",
+      "created": "2026-12-29T15:32:04+00:00",
+      "pushed": "2026-12-29T15:38:23+00:00",
+      "bytes": {
+        "HTML": 3718,
+        "JavaScript": 12312
+      }
+    },
+    {
+      "id": 1516803404,
+      "name": "chromatic-overprint-archive",
+      "url": "https://github.com/brajesh31-dev/chromatic-overprint-archive",
+      "lang": "HTML",
+      "created": "2026-12-29T15:21:00+00:00",
+      "pushed": "2026-12-29T15:29:11+00:00",
+      "bytes": {
+        "HTML": 17350,
+        "JavaScript": 13799
+      }
+    },
+    {
+      "id": 1516792165,
+      "name": "cubic-divided-difference-register",
+      "url": "https://github.com/brajesh31-dev/cubic-divided-difference-register",
+      "lang": "JavaScript",
+      "created": "2026-12-29T15:12:30+00:00",
+      "pushed": "2026-12-29T15:18:55+00:00",
+      "bytes": {
+        "HTML": 4323,
+        "JavaScript": 11643
+      }
+    },
+    {
+      "id": 1516778924,
+      "name": "isometric-cabinet-studio",
+      "url": "https://github.com/brajesh31-dev/isometric-cabinet-studio",
+      "lang": "HTML",
+      "created": "2026-12-29T15:02:35+00:00",
+      "pushed": "2026-12-29T15:10:04+00:00",
+      "bytes": {
+        "HTML": 16443,
+        "JavaScript": 14116
+      }
+    },
+    {
+      "id": 1516767032,
+      "name": "bipartite-match-register",
+      "url": "https://github.com/brajesh31-dev/bipartite-match-register",
+      "lang": "JavaScript",
+      "created": "2026-12-29T14:53:35+00:00",
+      "pushed": "2026-12-29T14:59:51+00:00",
+      "bytes": {
+        "HTML": 3996,
+        "JavaScript": 11770
+      }
+    },
+    {
+      "id": 1516748391,
+      "name": "foldline-paper-atlas",
+      "url": "https://github.com/brajesh31-dev/foldline-paper-atlas",
+      "lang": "HTML",
+      "created": "2026-12-29T14:39:37+00:00",
+      "pushed": "2026-12-29T14:51:04+00:00",
+      "bytes": {
+        "HTML": 16872,
+        "JavaScript": 13633
+      }
+    },
+    {
+      "id": 1516733019,
+      "name": "residue-alignment-register",
+      "url": "https://github.com/brajesh31-dev/residue-alignment-register",
+      "lang": "JavaScript",
+      "created": "2026-12-29T14:27:51+00:00",
+      "pushed": "2026-12-29T14:36:20+00:00",
+      "bytes": {
+        "HTML": 3989,
+        "JavaScript": 11276
+      }
+    },
+    {
+      "id": 1516712374,
+      "name": "lattice-letter-studio",
+      "url": "https://github.com/brajesh31-dev/lattice-letter-studio",
+      "lang": "HTML",
+      "created": "2026-12-29T14:12:16+00:00",
+      "pushed": "2026-12-29T14:24:29+00:00",
+      "bytes": {
+        "HTML": 15908,
+        "JavaScript": 13529
+      }
+    },
+    {
+      "id": 1516696104,
+      "name": "euclidean-tiling-register",
+      "url": "https://github.com/brajesh31-dev/euclidean-tiling-register",
+      "lang": "JavaScript",
+      "created": "2026-12-29T13:59:52+00:00",
+      "pushed": "2026-12-29T14:07:45+00:00",
+      "bytes": {
+        "HTML": 4087,
+        "JavaScript": 11531
+      }
+    },
+    {
+      "id": 1516676758,
+      "name": "storyboard-continuity-studio",
+      "url": "https://github.com/brajesh31-dev/storyboard-continuity-studio",
+      "lang": "HTML",
+      "created": "2026-12-29T13:45:07+00:00",
+      "pushed": "2026-12-29T13:56:43+00:00",
+      "bytes": {
+        "HTML": 19093,
+        "JavaScript": 14349
+      }
+    },
+    {
+      "id": 1516661646,
+      "name": "polynomial-interpolation-register",
+      "url": "https://github.com/brajesh31-dev/polynomial-interpolation-register",
+      "lang": "JavaScript",
+      "created": "2026-12-29T13:33:08+00:00",
+      "pushed": "2026-12-29T13:41:37+00:00",
+      "bytes": {
+        "HTML": 4150,
+        "JavaScript": 11664
+      }
+    },
+    {
+      "id": 1516647869,
+      "name": "moire-plate-studio",
+      "url": "https://github.com/brajesh31-dev/moire-plate-studio",
+      "lang": "HTML",
+      "created": "2026-12-29T13:21:59+00:00",
+      "pushed": "2026-12-29T13:30:41+00:00",
+      "bytes": {
+        "HTML": 16527,
+        "JavaScript": 12168
+      }
+    },
+    {
+      "id": 1516633999,
+      "name": "integer-partition-register",
+      "url": "https://github.com/brajesh31-dev/integer-partition-register",
+      "lang": "JavaScript",
+      "created": "2026-12-29T13:10:36+00:00",
+      "pushed": "2026-12-29T13:19:23+00:00",
+      "bytes": {
+        "HTML": 4103,
+        "JavaScript": 12077
+      }
+    },
+    {
+      "id": 1516617129,
+      "name": "loom-draft-atelier",
+      "url": "https://github.com/brajesh31-dev/loom-draft-atelier",
+      "lang": "HTML",
+      "created": "2026-12-29T12:56:32+00:00",
+      "pushed": "2026-12-29T13:06:36+00:00",
+      "bytes": {
+        "HTML": 16533,
+        "JavaScript": 12985
+      }
+    },
+    {
+      "id": 1516600674,
+      "name": "permutation-rank-register",
+      "url": "https://github.com/brajesh31-dev/permutation-rank-register",
+      "lang": "JavaScript",
+      "created": "2026-12-29T12:42:47+00:00",
+      "pushed": "2026-12-29T12:52:58+00:00",
+      "bytes": {
+        "HTML": 3840,
+        "JavaScript": 12153
+      }
+    },
+    {
+      "id": 1516588400,
+      "name": "cell-boundary-atelier",
+      "url": "https://github.com/brajesh31-dev/cell-boundary-atelier",
+      "lang": "HTML",
+      "created": "2026-12-29T12:32:19+00:00",
+      "pushed": "2026-12-29T12:39:48+00:00",
+      "bytes": {
+        "HTML": 16333,
+        "JavaScript": 13913
+      }
+    },
+    {
+      "id": 1516575679,
+      "name": "finite-state-register",
+      "url": "https://github.com/brajesh31-dev/finite-state-register",
+      "lang": "JavaScript",
+      "created": "2026-12-29T12:21:35+00:00",
+      "pushed": "2026-12-29T12:28:43+00:00",
+      "bytes": {
+        "HTML": 3936,
+        "JavaScript": 14338
+      }
+    },
+    {
+      "id": 1516562959,
+      "name": "contour-ink-atlas",
+      "url": "https://github.com/brajesh31-dev/contour-ink-atlas",
+      "lang": "HTML",
+      "created": "2026-12-29T12:10:42+00:00",
+      "pushed": "2026-12-29T12:18:29+00:00",
+      "bytes": {
+        "HTML": 16560,
+        "JavaScript": 12295
+      }
+    },
+    {
+      "id": 1516547269,
+      "name": "graph-colour-register",
+      "url": "https://github.com/brajesh31-dev/graph-colour-register",
+      "lang": "JavaScript",
+      "created": "2026-12-29T11:57:05+00:00",
+      "pushed": "2026-12-29T12:06:59+00:00",
+      "bytes": {
+        "HTML": 4080,
+        "JavaScript": 12996
+      }
+    },
+    {
+      "id": 1516535765,
+      "name": "refraction-grid-studio",
+      "url": "https://github.com/brajesh31-dev/refraction-grid-studio",
+      "lang": "HTML",
+      "created": "2026-12-29T11:46:39+00:00",
+      "pushed": "2026-12-29T11:53:53+00:00",
+      "bytes": {
+        "HTML": 16299,
+        "JavaScript": 12197
+      }
+    },
+    {
+      "id": 1516523037,
+      "name": "polynomial-difference-register",
+      "url": "https://github.com/brajesh31-dev/polynomial-difference-register",
+      "lang": "JavaScript",
+      "created": "2026-12-29T11:35:10+00:00",
+      "pushed": "2026-12-29T11:44:27+00:00",
+      "bytes": {
+        "HTML": 4189,
+        "JavaScript": 11780
+      }
+    },
+    {
+      "id": 1516507583,
+      "name": "linebreak-folio-studio",
+      "url": "https://github.com/brajesh31-dev/linebreak-folio-studio",
+      "lang": "HTML",
+      "created": "2026-12-29T11:20:53+00:00",
+      "pushed": "2026-12-29T11:31:46+00:00",
+      "bytes": {
+        "HTML": 15876,
+        "JavaScript": 12528
+      }
+    },
+    {
+      "id": 1516492359,
+      "name": "basis-shift-register",
+      "url": "https://github.com/brajesh31-dev/basis-shift-register",
+      "lang": "JavaScript",
+      "created": "2026-12-29T11:06:51+00:00",
+      "pushed": "2026-12-29T11:18:43+00:00",
+      "bytes": {
+        "HTML": 4457,
+        "JavaScript": 11919
+      }
+    },
+    {
+      "id": 1516480800,
+      "name": "contrast-plate-atelier",
+      "url": "https://github.com/brajesh31-dev/contrast-plate-atelier",
+      "lang": "HTML",
+      "created": "2026-12-29T10:56:26+00:00",
+      "pushed": "2026-12-29T11:04:18+00:00",
+      "bytes": {
+        "HTML": 19524,
+        "JavaScript": 15933
+      }
+    },
+    {
+      "id": 1516469859,
+      "name": "carry-column-register",
+      "url": "https://github.com/brajesh31-dev/carry-column-register",
+      "lang": "JavaScript",
+      "created": "2026-12-29T10:46:50+00:00",
+      "pushed": "2026-12-29T10:53:19+00:00",
+      "bytes": {
+        "HTML": 3607,
+        "JavaScript": 11085
+      }
+    },
+    {
+      "id": 1516455209,
+      "name": "crossreference-exhibition-index",
+      "url": "https://github.com/brajesh31-dev/crossreference-exhibition-index",
+      "lang": "HTML",
+      "created": "2026-12-29T10:33:43+00:00",
+      "pushed": "2026-12-29T10:41:55+00:00",
+      "bytes": {
+        "HTML": 20274,
+        "JavaScript": 15253
+      }
+    },
+    {
+      "id": 1516443920,
+      "name": "combination-cabinet-register",
+      "url": "https://github.com/brajesh31-dev/combination-cabinet-register",
+      "lang": "JavaScript",
+      "created": "2026-12-29T10:23:25+00:00",
+      "pushed": "2026-12-29T10:31:08+00:00",
+      "bytes": {
+        "HTML": 3583,
+        "JavaScript": 11954
+      }
+    },
+    {
+      "id": 1516431380,
+      "name": "dashline-letterpress-studio",
+      "url": "https://github.com/brajesh31-dev/dashline-letterpress-studio",
+      "lang": "HTML",
+      "created": "2026-12-29T10:12:05+00:00",
+      "pushed": "2026-12-29T10:20:24+00:00",
+      "bytes": {
+        "HTML": 18147,
+        "JavaScript": 14968
+      }
+    },
+    {
+      "id": 1516418960,
+      "name": "fraction-mosaic-register",
+      "url": "https://github.com/brajesh31-dev/fraction-mosaic-register",
+      "lang": "JavaScript",
+      "created": "2026-12-29T10:00:52+00:00",
+      "pushed": "2026-12-29T10:09:03+00:00",
+      "bytes": {
+        "HTML": 3966,
+        "JavaScript": 11132
+      }
+    },
+    {
+      "id": 1516406637,
+      "name": "foldline-editorial-map",
+      "url": "https://github.com/brajesh31-dev/foldline-editorial-map",
+      "lang": "HTML",
+      "created": "2026-12-29T09:50:08+00:00",
+      "pushed": "2026-12-29T09:57:55+00:00",
+      "bytes": {
+        "HTML": 18272,
+        "JavaScript": 16331
+      }
+    },
+    {
+      "id": 1516395863,
+      "name": "leap-cycle-register",
+      "url": "https://github.com/brajesh31-dev/leap-cycle-register",
+      "lang": "JavaScript",
+      "created": "2026-12-29T09:40:16+00:00",
+      "pushed": "2026-12-29T09:47:51+00:00",
+      "bytes": {
+        "HTML": 3764,
+        "JavaScript": 12676
+      }
+    },
+    {
+      "id": 1516380441,
+      "name": "spline-press-studio",
+      "url": "https://github.com/brajesh31-dev/spline-press-studio",
+      "lang": "HTML",
+      "created": "2026-12-29T09:26:57+00:00",
+      "pushed": "2026-12-29T09:36:45+00:00",
+      "bytes": {
+        "HTML": 18324,
+        "JavaScript": 13156
+      }
+    },
+    {
+      "id": 1516366201,
+      "name": "dot-screen-register",
+      "url": "https://github.com/brajesh31-dev/dot-screen-register",
+      "lang": "JavaScript",
+      "created": "2026-12-29T09:14:21+00:00",
+      "pushed": "2026-12-29T09:22:20+00:00",
+      "bytes": {
+        "HTML": 3812,
+        "JavaScript": 11709
+      }
+    },
+    {
+      "id": 1516349529,
+      "name": "leafbound-reading-room",
+      "url": "https://github.com/brajesh31-dev/leafbound-reading-room",
+      "lang": "HTML",
+      "created": "2026-12-29T08:59:32+00:00",
+      "pushed": "2026-12-29T09:09:45+00:00",
+      "bytes": {
+        "HTML": 26041,
+        "JavaScript": 16689
+      }
+    },
+    {
+      "id": 1516334628,
+      "name": "grapheme-field-register",
+      "url": "https://github.com/brajesh31-dev/grapheme-field-register",
+      "lang": "JavaScript",
+      "created": "2026-12-29T08:46:21+00:00",
+      "pushed": "2026-12-29T08:54:31+00:00",
+      "bytes": {
+        "HTML": 3813,
+        "JavaScript": 11998
+      }
+    },
+    {
+      "id": 1516319033,
+      "name": "rill-relief-studio",
+      "url": "https://github.com/brajesh31-dev/rill-relief-studio",
+      "lang": "HTML",
+      "created": "2026-12-29T08:32:07+00:00",
+      "pushed": "2026-12-29T08:41:17+00:00",
+      "bytes": {
+        "HTML": 18205,
+        "JavaScript": 14197
+      }
+    },
+    {
+      "id": 1516305399,
+      "name": "scale-ladder-atlas",
+      "url": "https://github.com/brajesh31-dev/scale-ladder-atlas",
+      "lang": "JavaScript",
+      "created": "2026-12-29T08:19:42+00:00",
+      "pushed": "2026-12-29T08:27:17+00:00",
+      "bytes": {
+        "HTML": 4019,
+        "JavaScript": 11366
+      }
+    },
     {
       "id": 1516265687,
       "name": "iris-aperture-studio",
       "url": "https://github.com/brajesh31-dev/iris-aperture-studio",
-      "lang": "JavaScript",
+      "lang": "HTML",
       "created": "2026-12-29T07:43:09+00:00",
-      "pushed": "2026-12-29T07:47:50+00:00",
+      "pushed": "2026-12-29T08:16:04+00:00",
       "bytes": {
-        "JavaScript": 1776
+        "HTML": 16675,
+        "JavaScript": 12624
       }
     },
     {
@@ -182,11 +963,12 @@
       "id": 1516228365,
       "name": "chroma-relay-studio",
       "url": "https://github.com/brajesh31-dev/chroma-relay-studio",
-      "lang": "JavaScript",
+      "lang": "HTML",
       "created": "2026-12-29T07:07:57+00:00",
       "pushed": "2026-12-29T07:17:54+00:00",
       "bytes": {
-        "JavaScript": 3017
+        "HTML": 17000,
+        "JavaScript": 14383
       }
     },
     {
@@ -599,7 +1381,7 @@
       "url": "https://github.com/brajesh31-dev/sashiko-thread-controls",
       "lang": "Python",
       "created": "2026-12-28T19:30:31+00:00",
-      "pushed": "2026-12-29T04:22:12+00:00",
+      "pushed": "2026-12-29T09:03:05+00:00",
       "bytes": {
         "HTML": 3292,
         "JavaScript": 228845,
@@ -1069,7 +1851,7 @@
       "url": "https://github.com/brajesh31-dev/strata-cabinet-controls",
       "lang": "Python",
       "created": "2026-12-28T03:42:02+00:00",
-      "pushed": "2026-12-28T19:19:33+00:00",
+      "pushed": "2026-12-29T08:58:52+00:00",
       "bytes": {
         "HTML": 3496,
         "JavaScript": 258831,
@@ -1145,7 +1927,7 @@
       "url": "https://github.com/brajesh31-dev/threadwing-puppet-controls",
       "lang": "Python",
       "created": "2026-12-28T01:20:24+00:00",
-      "pushed": "2026-12-28T19:20:08+00:00",
+      "pushed": "2026-12-29T09:03:02+00:00",
       "bytes": {
         "HTML": 205802,
         "JavaScript": 307778,
@@ -2105,7 +2887,7 @@
       "url": "https://github.com/brajesh31-dev/koma-press-ui",
       "lang": "JavaScript",
       "created": "2026-12-22T12:53:56+00:00",
-      "pushed": "2026-12-26T14:46:47+00:00",
+      "pushed": "2026-12-29T13:06:12+00:00",
       "bytes": {
         "CSS": 240562,
         "HTML": 477659,
@@ -2694,7 +3476,7 @@
       "url": "https://github.com/brajesh31-dev/floramesh-js",
       "lang": "JavaScript",
       "created": "2026-12-15T02:03:46+00:00",
-      "pushed": "2026-12-22T13:54:54+00:00",
+      "pushed": "2026-12-29T13:54:42+00:00",
       "bytes": {
         "HTML": 38883,
         "JavaScript": 907374
@@ -3756,7 +4538,7 @@
       "url": "https://github.com/brajesh31-dev/FailureLens-AI",
       "lang": "Python",
       "created": "2026-12-05T11:41:27+00:00",
-      "pushed": "2026-12-15T12:08:58+00:00",
+      "pushed": "2026-12-29T09:18:29+00:00",
       "bytes": {
         "CSS": 22335,
         "Dockerfile": 857,
@@ -3841,7 +4623,7 @@
       "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
       "lang": "HTML",
       "created": "2026-12-04T19:06:59+00:00",
-      "pushed": "2026-12-29T00:15:58+00:00",
+      "pushed": "2026-12-29T11:30:16+00:00",
       "bytes": {
         "CSS": 2751,
         "HTML": 21269,
@@ -3898,7 +4680,7 @@
       "url": "https://github.com/brajesh31-dev/brajesh31-dev",
       "lang": "TypeScript",
       "created": "2026-11-25T02:17:28+00:00",
-      "pushed": "2026-12-29T07:42:16+00:00",
+      "pushed": "2026-12-29T14:37:36+00:00",
       "bytes": {
         "CSS": 78715,
         "HTML": 3449,
