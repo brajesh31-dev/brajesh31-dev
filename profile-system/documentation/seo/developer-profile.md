@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [sashiko-thread-controls](<https://github.com/brajesh31-dev/sashiko-thread-controls>) · Sashiko Thread Controls: 18 verified live textile-inspired standalone native UI instruments. Original layered indigo artwork, keyboard and local form state; zero-dependency runtime, fixed 240-control target.
-- [baregrid-ui](<https://github.com/brajesh31-dev/baregrid-ui>) · BareGrid UI — accessible React components styled with UnoCSS
-- [crease-and-carton-studio](<https://github.com/brajesh31-dev/crease-and-carton-studio>) · Crease &amp; Carton Studio: original graphic display studies and an interactive four-panel proportion workbench. Editorial collage portfolio, precise abstract SVG geometry, responsive and accessible; no manufacturing specifi
+- [prism-peg-puzzle-lab](<https://github.com/brajesh31-dev/prism-peg-puzzle-lab>) · Original 5×5 prism peg puzzles: three authored levels, genuine orthogonal jump mechanics, native keyboard and touch controls, undo and reset.
+- [arc-index-sign-studio](<https://github.com/brajesh31-dev/arc-index-sign-studio>) · Original responsive exhibition typography studio with an interactive circular glyph layout, accurate SVG positioning, presets, inspection and undo.
+- [wave-loom-science-lab](<https://github.com/brajesh31-dev/wave-loom-science-lab>) · Silent visual educational lab for idealized two-wave superposition, native amplitude, cycles and phase controls, sampled RMS, probe, presets and undo.
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
