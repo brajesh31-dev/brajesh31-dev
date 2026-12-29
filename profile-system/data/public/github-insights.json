@@ -1,7 +1,7 @@
 {
   "version": 1,
   "username": "brajesh31-dev",
-  "inventoryAt": "2026-12-29T07:48:02+00:00",
+  "inventoryAt": "2026-12-29T20:36:49+00:00",
   "inventoryCached": false,
   "repositories": [
     {
@@ -13,7 +13,7 @@
       "homepage": null,
       "createdAt": "2026-11-25T02:17:28+00:00",
       "updatedAt": "2026-12-19T12:23:57+00:00",
-      "pushedAt": "2026-12-29T07:42:16+00:00",
+      "pushedAt": "2026-12-29T14:37:36+00:00",
       "language": "TypeScript",
       "languages": {
         "CSS": 78715,
@@ -23,7 +23,7 @@
         "Shell": 13052,
         "TypeScript": 814468
       },
-      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [],
@@ -155,14 +155,14 @@
       "homepage": "https://brajesh31-dev.github.io/Portfolio-Genesis/",
       "createdAt": "2026-12-04T19:06:59+00:00",
       "updatedAt": "2026-12-15T20:37:50+00:00",
-      "pushedAt": "2026-12-29T00:15:58+00:00",
+      "pushedAt": "2026-12-29T11:30:16+00:00",
       "language": "HTML",
       "languages": {
         "CSS": 2751,
         "HTML": 21269,
         "PowerShell": 9280
       },
-      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -398,7 +398,7 @@
       "homepage": "https://brajesh31-dev.github.io/FailureLens-AI/",
       "createdAt": "2026-12-05T11:41:27+00:00",
       "updatedAt": "2026-12-14T22:11:59+00:00",
-      "pushedAt": "2026-12-15T12:08:58+00:00",
+      "pushedAt": "2026-12-29T09:18:29+00:00",
       "language": "Python",
       "languages": {
         "CSS": 22335,
@@ -408,7 +408,7 @@
         "Python": 172093,
         "TypeScript": 76752
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -597,7 +597,7 @@
         "Shell": 3444,
         "TypeScript": 514220
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -672,7 +672,7 @@
         "Python": 123173,
         "TypeScript": 58551
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -715,7 +715,7 @@
         "Python": 4932,
         "TypeScript": 476579
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -848,7 +848,7 @@
         "JavaScript": 4651,
         "Python": 31577
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -1156,7 +1156,7 @@
         "JavaScript": 189004,
         "Python": 16223
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -1200,7 +1200,7 @@
         "JavaScript": 73476,
         "Python": 29712
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -1245,7 +1245,7 @@
         "Shell": 4123,
         "TypeScript": 53589
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -1410,7 +1410,7 @@
         "JavaScript": 3140427,
         "Python": 2783
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -1447,7 +1447,7 @@
         "JavaScript": 1305057,
         "Python": 5450
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -1493,7 +1493,7 @@
         "JavaScript": 40657,
         "Shell": 1329
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -1531,7 +1531,7 @@
         "JavaScript": 45218,
         "Python": 4830
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -1578,7 +1578,7 @@
         "HTML": 16411,
         "JavaScript": 56359
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -1621,7 +1621,7 @@
         "JavaScript": 44706,
         "Shell": 1116
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -1691,7 +1691,7 @@
         "JavaScript": 31186,
         "Shell": 576
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -2831,7 +2831,7 @@
         "HTML": 3835,
         "JavaScript": 27404
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -2866,7 +2866,7 @@
         "HTML": 4543,
         "JavaScript": 53388
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -2934,7 +2934,7 @@
         "HTML": 3870,
         "JavaScript": 27038
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -2968,7 +2968,7 @@
         "HTML": 2842,
         "JavaScript": 24861
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -3005,7 +3005,7 @@
         "HTML": 2772,
         "JavaScript": 13654
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -3042,7 +3042,7 @@
         "HTML": 4519,
         "JavaScript": 53227
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -3080,7 +3080,7 @@
         "HTML": 2303,
         "JavaScript": 16119
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -3114,7 +3114,7 @@
         "HTML": 1944,
         "JavaScript": 13124
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -3152,7 +3152,7 @@
         "HTML": 4068,
         "JavaScript": 34139
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -3186,7 +3186,7 @@
         "HTML": 2074,
         "JavaScript": 12922
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -3223,7 +3223,7 @@
         "HTML": 3932,
         "JavaScript": 14508
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -3258,7 +3258,7 @@
         "HTML": 2198,
         "JavaScript": 19635
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -3293,7 +3293,7 @@
         "HTML": 5968,
         "JavaScript": 76529
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -3330,7 +3330,7 @@
         "HTML": 5505,
         "JavaScript": 19994
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -3364,7 +3364,7 @@
         "HTML": 10381,
         "JavaScript": 50288
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -3402,7 +3402,7 @@
         "HTML": 5418,
         "JavaScript": 19422
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -3437,7 +3437,7 @@
         "HTML": 5618,
         "JavaScript": 18260
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -3509,13 +3509,13 @@
       "homepage": "https://brajesh31-dev.github.io/floramesh-js/",
       "createdAt": "2026-12-15T02:03:46+00:00",
       "updatedAt": "2026-12-15T08:32:01+00:00",
-      "pushedAt": "2026-12-22T13:54:54+00:00",
+      "pushedAt": "2026-12-29T13:54:42+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 38883,
         "JavaScript": 907374
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -3588,7 +3588,7 @@
         "HTML": 5357,
         "JavaScript": 19679
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -3687,7 +3687,7 @@
         "HTML": 42408,
         "JavaScript": 108241
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -3728,7 +3728,7 @@
         "HTML": 1763,
         "JavaScript": 116441
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [],
@@ -3753,7 +3753,7 @@
         "HTML": 18793,
         "JavaScript": 111578
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [],
@@ -3778,7 +3778,7 @@
         "HTML": 3173,
         "JavaScript": 32557
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [],
@@ -3839,7 +3839,7 @@
         "HTML": 11153,
         "JavaScript": 110050
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -3876,7 +3876,7 @@
         "JavaScript": 167820,
         "Python": 10297
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -4833,7 +4833,7 @@
         "JavaScript": 25234,
         "Shell": 1266
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [],
@@ -4859,7 +4859,7 @@
         "HTML": 24607,
         "JavaScript": 6921713
       },
-      "languageCheckedAt": "2026-12-22T14:29:31+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [],
@@ -4878,7 +4878,7 @@
       "homepage": "https://brajesh31-dev.github.io/koma-press-ui/",
       "createdAt": "2026-12-22T12:53:56+00:00",
       "updatedAt": "2026-12-26T13:55:44+00:00",
-      "pushedAt": "2026-12-26T14:46:47+00:00",
+      "pushedAt": "2026-12-29T13:06:12+00:00",
       "language": "JavaScript",
       "languages": {
         "CSS": 240562,
@@ -4887,7 +4887,7 @@
         "Python": 1359,
         "Shell": 2265
       },
-      "languageCheckedAt": "2026-12-27T12:55:04+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -7808,7 +7808,7 @@
       "homepage": "https://brajesh31-dev.github.io/threadwing-puppet-controls/",
       "createdAt": "2026-12-28T01:20:24+00:00",
       "updatedAt": "2026-12-28T19:34:47+00:00",
-      "pushedAt": "2026-12-28T19:20:08+00:00",
+      "pushedAt": "2026-12-29T09:03:02+00:00",
       "language": "Python",
       "languages": {
         "HTML": 205802,
@@ -7816,7 +7816,7 @@
         "Python": 779482,
         "Shell": 199
       },
-      "languageCheckedAt": "2026-12-28T23:07:04+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -8047,7 +8047,7 @@
       "homepage": "https://brajesh31-dev.github.io/strata-cabinet-controls/",
       "createdAt": "2026-12-28T03:42:02+00:00",
       "updatedAt": "2026-12-28T19:18:44+00:00",
-      "pushedAt": "2026-12-28T19:19:33+00:00",
+      "pushedAt": "2026-12-29T08:58:52+00:00",
       "language": "Python",
       "languages": {
         "HTML": 3496,
@@ -8055,7 +8055,7 @@
         "Python": 419647,
         "TypeScript": 24260
       },
-      "languageCheckedAt": "2026-12-28T23:07:04+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -9613,7 +9613,7 @@
       "homepage": "https://brajesh31-dev.github.io/sashiko-thread-controls/",
       "createdAt": "2026-12-28T19:30:31+00:00",
       "updatedAt": "2026-12-29T04:26:58+00:00",
-      "pushedAt": "2026-12-29T04:22:12+00:00",
+      "pushedAt": "2026-12-29T09:03:05+00:00",
       "language": "Python",
       "languages": {
         "HTML": 3292,
@@ -9621,7 +9621,7 @@
         "Python": 397344,
         "TypeScript": 23746
       },
-      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -10998,13 +10998,14 @@
       "description": "Original digital color-design studio and interactive two-layer compositing bench, comparing encoded sRGB and linear-light alpha with real SVG swatches, native controls and editorial case studies.",
       "homepage": "https://brajesh31-dev.github.io/chroma-relay-studio/",
       "createdAt": "2026-12-29T07:07:57+00:00",
-      "updatedAt": "2026-12-29T07:09:35+00:00",
+      "updatedAt": "2026-12-29T08:09:28+00:00",
       "pushedAt": "2026-12-29T07:17:54+00:00",
-      "language": "JavaScript",
+      "language": "HTML",
       "languages": {
-        "JavaScript": 3017
+        "HTML": 17000,
+        "JavaScript": 14383
       },
-      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -11080,13 +11081,14 @@
       "description": "Original optical design exhibition and mathematical polygon aperture bench with actual SVG geometry, area and circle-fraction comparisons, accessible native controls and original graphic studies.",
       "homepage": "https://brajesh31-dev.github.io/iris-aperture-studio/",
       "createdAt": "2026-12-29T07:43:09+00:00",
-      "updatedAt": "2026-12-29T07:46:46+00:00",
-      "pushedAt": "2026-12-29T07:47:50+00:00",
-      "language": "JavaScript",
+      "updatedAt": "2026-12-29T08:44:25+00:00",
+      "pushedAt": "2026-12-29T08:16:04+00:00",
+      "language": "HTML",
       "languages": {
-        "JavaScript": 1776
+        "HTML": 16675,
+        "JavaScript": 12624
       },
-      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -11112,135 +11114,2865 @@
       "disabled": false,
       "visibility": "public",
       "defaultBranch": "main"
+    },
+    {
+      "id": 1516305399,
+      "name": "scale-ladder-atlas",
+      "fullName": "brajesh31-dev/scale-ladder-atlas",
+      "url": "https://github.com/brajesh31-dev/scale-ladder-atlas",
+      "description": "Original educational exact SI length-prefix conversion atlas with all 25 meter units, a comparative logarithmic ruler, accessible interactive controls and independent decimal arithmetic tests.",
+      "homepage": "https://brajesh31-dev.github.io/scale-ladder-atlas/",
+      "createdAt": "2026-12-29T08:19:42+00:00",
+      "updatedAt": "2026-12-29T08:21:12+00:00",
+      "pushedAt": "2026-12-29T08:27:17+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 4019,
+        "JavaScript": 11366
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "bigint",
+        "data-visualization",
+        "decimal-arithmetic",
+        "education",
+        "github-pages",
+        "interactive",
+        "javascript",
+        "mathematics",
+        "metric-system",
+        "original-art",
+        "responsive-design",
+        "science-education",
+        "si-units",
+        "svg",
+        "unit-conversion"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516319033,
+      "name": "rill-relief-studio",
+      "fullName": "brajesh31-dev/rill-relief-studio",
+      "url": "https://github.com/brajesh31-dev/rill-relief-studio",
+      "description": "Original abstract relief-art editorial gallery with a real tile-threshold bench, coverage and four-neighbor connected regions, accessible native controls and original SVG studies.",
+      "homepage": "https://brajesh31-dev.github.io/rill-relief-studio/",
+      "createdAt": "2026-12-29T08:32:07+00:00",
+      "updatedAt": "2026-12-29T09:33:34+00:00",
+      "pushedAt": "2026-12-29T08:41:17+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 18205,
+        "JavaScript": 14197
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "abstract-art",
+        "accessibility",
+        "connected-components",
+        "design-studio",
+        "editorial-design",
+        "geometry",
+        "github-pages",
+        "grid-algorithms",
+        "interactive",
+        "javascript",
+        "mathematics",
+        "original-art",
+        "relief-art",
+        "responsive-design",
+        "svg",
+        "web-design"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516334628,
+      "name": "grapheme-field-register",
+      "fullName": "brajesh31-dev/grapheme-field-register",
+      "url": "https://github.com/brajesh31-dev/grapheme-field-register",
+      "description": "Original educational Unicode text register with local grapheme segmentation, explicit normalization, exact code-point and UTF-8 byte receipts, accessible native controls and independent test fixtures.",
+      "homepage": "https://brajesh31-dev.github.io/grapheme-field-register/",
+      "createdAt": "2026-12-29T08:46:21+00:00",
+      "updatedAt": "2026-12-29T08:47:34+00:00",
+      "pushedAt": "2026-12-29T08:54:31+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 3813,
+        "JavaScript": 11998
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "codepoints",
+        "educational",
+        "github-pages",
+        "grapheme",
+        "interactive",
+        "javascript",
+        "original-art",
+        "responsive-design",
+        "text-segmentation",
+        "typography",
+        "unicode",
+        "unicode-normalization",
+        "utf16",
+        "utf8",
+        "web-design"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516349529,
+      "name": "leafbound-reading-room",
+      "fullName": "brajesh31-dev/leafbound-reading-room",
+      "url": "https://github.com/brajesh31-dev/leafbound-reading-room",
+      "description": "Original fictional small-press catalogue and interactive reading-allotment workbench with exact page ranges, ordered selection, daily budget controls, and distinct illustrated book covers.",
+      "homepage": "https://brajesh31-dev.github.io/leafbound-reading-room/",
+      "createdAt": "2026-12-29T08:59:32+00:00",
+      "updatedAt": "2026-12-29T10:00:52+00:00",
+      "pushedAt": "2026-12-29T09:09:45+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 26041,
+        "JavaScript": 16689
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "book-catalogue",
+        "book-design",
+        "editorial-design",
+        "educational",
+        "github-pages",
+        "interactive",
+        "javascript",
+        "original-art",
+        "reading",
+        "reading-planner",
+        "responsive-design",
+        "scheduling",
+        "small-press",
+        "svg",
+        "web-design"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516366201,
+      "name": "dot-screen-register",
+      "fullName": "brajesh31-dev/dot-screen-register",
+      "url": "https://github.com/brajesh31-dev/dot-screen-register",
+      "description": "Original educational raster halftone register with exact mathematical ordered dithering, synthetic grayscale fields, actual SVG pixel comparisons, accessible controls and independent model oracles.",
+      "homepage": "https://brajesh31-dev.github.io/dot-screen-register/",
+      "createdAt": "2026-12-29T09:14:21+00:00",
+      "updatedAt": "2026-12-29T09:15:58+00:00",
+      "pushedAt": "2026-12-29T09:22:20+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 3812,
+        "JavaScript": 11709
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "computer-graphics",
+        "dithering",
+        "educational",
+        "github-pages",
+        "grayscale",
+        "halftone",
+        "interactive",
+        "javascript",
+        "mathematics",
+        "ordered-dithering",
+        "original-art",
+        "pixel-art",
+        "raster",
+        "responsive-design",
+        "svg"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516380441,
+      "name": "spline-press-studio",
+      "fullName": "brajesh31-dev/spline-press-studio",
+      "url": "https://github.com/brajesh31-dev/spline-press-studio",
+      "description": "Original abstract graphic specimen portfolio with a real spatial cubic Bézier subdivision bench, exact SVG curve segments, accessible native controls and original line studies.",
+      "homepage": "https://brajesh31-dev.github.io/spline-press-studio/",
+      "createdAt": "2026-12-29T09:26:57+00:00",
+      "updatedAt": "2026-12-29T10:28:18+00:00",
+      "pushedAt": "2026-12-29T09:36:45+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 18324,
+        "JavaScript": 13156
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "bezier-curves",
+        "de-casteljau",
+        "design-studio",
+        "editorial-design",
+        "educational",
+        "geometry",
+        "github-pages",
+        "graphic-design",
+        "interactive",
+        "javascript",
+        "mathematics",
+        "original-art",
+        "responsive-design",
+        "svg",
+        "vector-graphics"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516395863,
+      "name": "leap-cycle-register",
+      "fullName": "brajesh31-dev/leap-cycle-register",
+      "url": "https://github.com/brajesh31-dev/leap-cycle-register",
+      "description": "Original educational Gregorian calendar arithmetic register with exact date receipts, actual month grids, a 400-year leap cycle visualizer and independent UTC oracle tests.",
+      "homepage": "https://brajesh31-dev.github.io/leap-cycle-register/",
+      "createdAt": "2026-12-29T09:40:16+00:00",
+      "updatedAt": "2026-12-29T09:44:00+00:00",
+      "pushedAt": "2026-12-29T09:47:51+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 3764,
+        "JavaScript": 12676
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "calendar",
+        "calendar-grid",
+        "date-arithmetic",
+        "educational",
+        "github-pages",
+        "gregorian-calendar",
+        "interactive",
+        "javascript",
+        "leap-year",
+        "mathematics",
+        "responsive-design",
+        "unit-testing",
+        "vanilla-js",
+        "visualization",
+        "web-app"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516406637,
+      "name": "foldline-editorial-map",
+      "fullName": "brajesh31-dev/foldline-editorial-map",
+      "url": "https://github.com/brajesh31-dev/foldline-editorial-map",
+      "description": "Original editorial design studio template with a functional symbolic foldout panel map, mirrored face layout, logical reading order, independent mapping tests and original artwork.",
+      "homepage": "https://brajesh31-dev.github.io/foldline-editorial-map/",
+      "createdAt": "2026-12-29T09:50:08+00:00",
+      "updatedAt": "2026-12-29T10:51:22+00:00",
+      "pushedAt": "2026-12-29T09:57:55+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 18272,
+        "JavaScript": 16331
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "design-studio",
+        "editorial-design",
+        "github-pages",
+        "graphic-design",
+        "interactive",
+        "javascript",
+        "panel-layout",
+        "portfolio",
+        "reading-order",
+        "responsive-design",
+        "static-site",
+        "svg",
+        "vanilla-js",
+        "visualization",
+        "website-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516418960,
+      "name": "fraction-mosaic-register",
+      "fullName": "brajesh31-dev/fraction-mosaic-register",
+      "url": "https://github.com/brajesh31-dev/fraction-mosaic-register",
+      "description": "Original interactive mathematics register for exact fraction equivalence, comparison and shared denominators with actual equal-whole mosaics and independent exhaustive tests.",
+      "homepage": "https://brajesh31-dev.github.io/fraction-mosaic-register/",
+      "createdAt": "2026-12-29T10:00:52+00:00",
+      "updatedAt": "2026-12-29T10:02:38+00:00",
+      "pushedAt": "2026-12-29T10:09:03+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 3966,
+        "JavaScript": 11132
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "arithmetic",
+        "educational",
+        "fractions",
+        "geometry",
+        "github-pages",
+        "interactive",
+        "javascript",
+        "math-education",
+        "mathematics",
+        "responsive-design",
+        "svg",
+        "unit-testing",
+        "vanilla-js",
+        "visualization",
+        "web-app"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516431380,
+      "name": "dashline-letterpress-studio",
+      "fullName": "brajesh31-dev/dashline-letterpress-studio",
+      "url": "https://github.com/brajesh31-dev/dashline-letterpress-studio",
+      "description": "Original graphic-design studio template with a real continuous polyline dash-and-phase workbench, exact SVG subpaths, coverage receipts and independent geometry tests.",
+      "homepage": "https://brajesh31-dev.github.io/dashline-letterpress-studio/",
+      "createdAt": "2026-12-29T10:12:05+00:00",
+      "updatedAt": "2026-12-29T11:13:24+00:00",
+      "pushedAt": "2026-12-29T10:20:24+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 18147,
+        "JavaScript": 14968
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "arclength",
+        "design-studio",
+        "editorial-design",
+        "geometry",
+        "github-pages",
+        "graphic-design",
+        "interactive",
+        "javascript",
+        "portfolio",
+        "responsive-design",
+        "svg",
+        "unit-testing",
+        "vanilla-js",
+        "vector-graphics",
+        "website-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516443920,
+      "name": "combination-cabinet-register",
+      "fullName": "brajesh31-dev/combination-cabinet-register",
+      "url": "https://github.com/brajesh31-dev/combination-cabinet-register",
+      "description": "Original educational combinatorics register with exact unordered k-subsets, lexicographic catalogue, interactive specimen tiles, complement lookup and independent exhaustive tests.",
+      "homepage": "https://brajesh31-dev.github.io/combination-cabinet-register/",
+      "createdAt": "2026-12-29T10:23:25+00:00",
+      "updatedAt": "2026-12-29T10:24:56+00:00",
+      "pushedAt": "2026-12-29T10:31:08+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 3583,
+        "JavaScript": 11954
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "binomial-coefficients",
+        "combinations",
+        "combinatorics",
+        "educational",
+        "github-pages",
+        "interactive",
+        "javascript",
+        "math-education",
+        "mathematics",
+        "responsive-design",
+        "set-theory",
+        "unit-testing",
+        "vanilla-js",
+        "visualization",
+        "web-app"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516455209,
+      "name": "crossreference-exhibition-index",
+      "fullName": "brajesh31-dev/crossreference-exhibition-index",
+      "url": "https://github.com/brajesh31-dev/crossreference-exhibition-index",
+      "description": "Original graphic exhibition website template with eight original specimens, exact multi-facet union/intersection filtering, contextual tag counts and transparent related-item ranking.",
+      "homepage": "https://brajesh31-dev.github.io/crossreference-exhibition-index/",
+      "createdAt": "2026-12-29T10:33:43+00:00",
+      "updatedAt": "2026-12-29T11:35:01+00:00",
+      "pushedAt": "2026-12-29T10:41:55+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 20274,
+        "JavaScript": 15253
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "catalogue",
+        "editorial-design",
+        "exhibition",
+        "faceted-search",
+        "filtering",
+        "github-pages",
+        "graphic-design",
+        "interactive",
+        "javascript",
+        "portfolio",
+        "responsive-design",
+        "svg",
+        "unit-testing",
+        "vanilla-js",
+        "website-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516469859,
+      "name": "carry-column-register",
+      "fullName": "brajesh31-dev/carry-column-register",
+      "url": "https://github.com/brajesh31-dev/carry-column-register",
+      "description": "Original educational radix-addition register with exact digit columns, carry-in/out, validated operands, native interactive controls and independent BigInt exhaustive tests.",
+      "homepage": "https://brajesh31-dev.github.io/carry-column-register/",
+      "createdAt": "2026-12-29T10:46:50+00:00",
+      "updatedAt": "2026-12-29T10:48:32+00:00",
+      "pushedAt": "2026-12-29T10:53:19+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 3607,
+        "JavaScript": 11085
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "addition",
+        "arithmetic",
+        "binary",
+        "educational",
+        "github-pages",
+        "hexadecimal",
+        "interactive",
+        "javascript",
+        "math-education",
+        "mathematics",
+        "number-systems",
+        "radix",
+        "responsive-design",
+        "unit-testing",
+        "vanilla-js"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516480800,
+      "name": "contrast-plate-atelier",
+      "fullName": "brajesh31-dev/contrast-plate-atelier",
+      "url": "https://github.com/brajesh31-dev/contrast-plate-atelier",
+      "description": "Original editorial color-proof studio template with real sRGB relative luminance, dynamic contrast matrix, native typography preview and independent arithmetic verification.",
+      "homepage": "https://brajesh31-dev.github.io/contrast-plate-atelier/",
+      "createdAt": "2026-12-29T10:56:26+00:00",
+      "updatedAt": "2026-12-29T11:57:36+00:00",
+      "pushedAt": "2026-12-29T11:04:18+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 19524,
+        "JavaScript": 15933
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "color-contrast",
+        "editorial-design",
+        "github-pages",
+        "graphic-design",
+        "interactive",
+        "javascript",
+        "portfolio",
+        "relative-luminance",
+        "responsive-design",
+        "srgb",
+        "typography",
+        "unit-testing",
+        "vanilla-js",
+        "wcag",
+        "website-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516492359,
+      "name": "basis-shift-register",
+      "fullName": "brajesh31-dev/basis-shift-register",
+      "url": "https://github.com/brajesh31-dev/basis-shift-register",
+      "description": "Original educational linear-map register with exact integer 2×2 matrices, real SVG basis vectors and transformed shapes, determinant and rank receipts, independent exhaustive tests.",
+      "homepage": "https://brajesh31-dev.github.io/basis-shift-register/",
+      "createdAt": "2026-12-29T11:06:51+00:00",
+      "updatedAt": "2026-12-29T11:08:25+00:00",
+      "pushedAt": "2026-12-29T11:18:43+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 4457,
+        "JavaScript": 11919
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "determinant",
+        "educational",
+        "geometry",
+        "github-pages",
+        "interactive",
+        "javascript",
+        "linear-algebra",
+        "linear-transformations",
+        "math-education",
+        "mathematics",
+        "matrix",
+        "svg",
+        "unit-testing",
+        "vanilla-js",
+        "visualization"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516507583,
+      "name": "linebreak-folio-studio",
+      "fullName": "brajesh31-dev/linebreak-folio-studio",
+      "url": "https://github.com/brajesh31-dev/linebreak-folio-studio",
+      "description": "An original editorial line-breaking workbench: compare greedy and globally optimized line partitions with exact spacing costs, native controls and a responsive specimen archive.",
+      "homepage": "https://brajesh31-dev.github.io/linebreak-folio-studio/",
+      "createdAt": "2026-12-29T11:20:53+00:00",
+      "updatedAt": "2026-12-29T12:22:17+00:00",
+      "pushedAt": "2026-12-29T11:31:46+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 15876,
+        "JavaScript": 12528
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "algorithms",
+        "css-grid",
+        "design-system",
+        "dynamic-programming",
+        "editorial-design",
+        "educational-tool",
+        "github-pages",
+        "greedy-algorithm",
+        "html",
+        "javascript",
+        "line-breaking",
+        "responsive-design",
+        "svg",
+        "typography",
+        "web-design"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516523037,
+      "name": "polynomial-difference-register",
+      "fullName": "brajesh31-dev/polynomial-difference-register",
+      "url": "https://github.com/brajesh31-dev/polynomial-difference-register",
+      "description": "An original educational finite-difference workbench: build bounded integer polynomials, inspect exact difference triangles and compare declared next values with interactive sample plots.",
+      "homepage": "https://brajesh31-dev.github.io/polynomial-difference-register/",
+      "createdAt": "2026-12-29T11:35:10+00:00",
+      "updatedAt": "2026-12-29T11:36:47+00:00",
+      "pushedAt": "2026-12-29T11:44:27+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 4189,
+        "JavaScript": 11780
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "algebra",
+        "css",
+        "data-visualization",
+        "educational-tool",
+        "finite-differences",
+        "github-pages",
+        "html",
+        "interactive-visualization",
+        "javascript",
+        "math-education",
+        "mathematics",
+        "numerical-methods",
+        "polynomial",
+        "responsive-design",
+        "svg"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516535765,
+      "name": "refraction-grid-studio",
+      "fullName": "brajesh31-dev/refraction-grid-studio",
+      "url": "https://github.com/brajesh31-dev/refraction-grid-studio",
+      "description": "An original image-making studio with interactive synthetic radial grid deformation, exact normalized geometry, SVG field studies and an editorial specimen archive. Not a camera calibration tool.",
+      "homepage": "https://brajesh31-dev.github.io/refraction-grid-studio/",
+      "createdAt": "2026-12-29T11:46:39+00:00",
+      "updatedAt": "2026-12-29T12:47:51+00:00",
+      "pushedAt": "2026-12-29T11:53:53+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 16299,
+        "JavaScript": 12197
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "css",
+        "design-studio",
+        "editorial-design",
+        "educational-tool",
+        "generative-art",
+        "geometry",
+        "github-pages",
+        "html",
+        "javascript",
+        "mathematics",
+        "radial-transform",
+        "responsive-design",
+        "svg",
+        "visualization",
+        "web-design"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516547269,
+      "name": "graph-colour-register",
+      "fullName": "brajesh31-dev/graph-colour-register",
+      "url": "https://github.com/brajesh31-dev/graph-colour-register",
+      "description": "An original five-vertex graph-colouring workbench: toggle edges, inspect exact minimum colourings and trial conflicts with native controls and actual graph diagrams.",
+      "homepage": "https://brajesh31-dev.github.io/graph-colour-register/",
+      "createdAt": "2026-12-29T11:57:05+00:00",
+      "updatedAt": "2026-12-29T11:58:49+00:00",
+      "pushedAt": "2026-12-29T12:06:59+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 4080,
+        "JavaScript": 12996
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "algorithms",
+        "backtracking",
+        "combinatorics",
+        "css",
+        "educational-tool",
+        "github-pages",
+        "graph-coloring",
+        "graph-theory",
+        "html",
+        "interactive-visualization",
+        "javascript",
+        "mathematics",
+        "responsive-design",
+        "svg",
+        "visualization"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516562959,
+      "name": "contour-ink-atlas",
+      "fullName": "brajesh31-dev/contour-ink-atlas",
+      "url": "https://github.com/brajesh31-dev/contour-ink-atlas",
+      "description": "An original print-design atlas with interactive synthetic contour interpolation, exact piecewise-affine geometry and a curated field-plate archive. No real map data.",
+      "homepage": "https://brajesh31-dev.github.io/contour-ink-atlas/",
+      "createdAt": "2026-12-29T12:10:42+00:00",
+      "updatedAt": "2026-12-29T13:12:12+00:00",
+      "pushedAt": "2026-12-29T12:18:29+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 16560,
+        "JavaScript": 12295
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "contour-lines",
+        "css",
+        "data-visualization",
+        "editorial-design",
+        "educational-tool",
+        "generative-art",
+        "geometry",
+        "github-pages",
+        "html",
+        "interpolation",
+        "javascript",
+        "mathematics",
+        "print-design",
+        "responsive-design",
+        "svg"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516575679,
+      "name": "finite-state-register",
+      "fullName": "brajesh31-dev/finite-state-register",
+      "url": "https://github.com/brajesh31-dev/finite-state-register",
+      "description": "An original educational three-state automaton workbench: edit a toy binary transition table, inspect exact traces and interact with state diagrams using native controls.",
+      "homepage": "https://brajesh31-dev.github.io/finite-state-register/",
+      "createdAt": "2026-12-29T12:21:35+00:00",
+      "updatedAt": "2026-12-29T12:23:18+00:00",
+      "pushedAt": "2026-12-29T12:28:43+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 3936,
+        "JavaScript": 14338
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "algorithms",
+        "automata-theory",
+        "computer-science",
+        "css",
+        "educational-tool",
+        "finite-automata",
+        "finite-state-machine",
+        "formal-languages",
+        "github-pages",
+        "html",
+        "javascript",
+        "mathematics",
+        "responsive-design",
+        "svg",
+        "visualization"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516588400,
+      "name": "cell-boundary-atelier",
+      "fullName": "brajesh31-dev/cell-boundary-atelier",
+      "url": "https://github.com/brajesh31-dev/cell-boundary-atelier",
+      "description": "An original geometric print atelier with interactive synthetic Voronoi cells, precise polygon clipping, native site offsets and a curated graphic archive. No geographic data.",
+      "homepage": "https://brajesh31-dev.github.io/cell-boundary-atelier/",
+      "createdAt": "2026-12-29T12:32:19+00:00",
+      "updatedAt": "2026-12-29T13:33:37+00:00",
+      "pushedAt": "2026-12-29T12:39:48+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 16333,
+        "JavaScript": 13913
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "computational-geometry",
+        "css",
+        "editorial-design",
+        "generative-art",
+        "geometry",
+        "github-pages",
+        "html",
+        "javascript",
+        "mathematics",
+        "polygon-clipping",
+        "print-design",
+        "responsive-design",
+        "svg",
+        "visualization",
+        "voronoi"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516600674,
+      "name": "permutation-rank-register",
+      "fullName": "brajesh31-dev/permutation-rank-register",
+      "url": "https://github.com/brajesh31-dev/permutation-rank-register",
+      "description": "An original educational six-tile permutation register: reorder symbols, inspect exact lexicographic ranks and inverses, with native controls and actual SVG ribbons.",
+      "homepage": "https://brajesh31-dev.github.io/permutation-rank-register/",
+      "createdAt": "2026-12-29T12:42:47+00:00",
+      "updatedAt": "2026-12-29T12:46:52+00:00",
+      "pushedAt": "2026-12-29T12:52:58+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 3840,
+        "JavaScript": 12153
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "combinatorics",
+        "css",
+        "discrete-mathematics",
+        "educational-tool",
+        "factorial-number-system",
+        "github-pages",
+        "html",
+        "interactive-learning",
+        "javascript",
+        "lexicographic-order",
+        "math-education",
+        "permutations",
+        "svg",
+        "visualization",
+        "zero-dependencies"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516617129,
+      "name": "loom-draft-atelier",
+      "fullName": "brajesh31-dev/loom-draft-atelier",
+      "url": "https://github.com/brajesh31-dev/loom-draft-atelier",
+      "description": "An original textile-inspired editorial template and virtual drawdown bench with 64 live SVG crossings, editable synthetic tie-up patterns, accessibility and responsive layouts.",
+      "homepage": "https://brajesh31-dev.github.io/loom-draft-atelier/",
+      "createdAt": "2026-12-29T12:56:32+00:00",
+      "updatedAt": "2026-12-29T13:58:05+00:00",
+      "pushedAt": "2026-12-29T13:06:36+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 16533,
+        "JavaScript": 12985
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "css",
+        "digital-art",
+        "drawdown",
+        "editorial-design",
+        "generative-art",
+        "github-pages",
+        "html",
+        "interactive-learning",
+        "javascript",
+        "responsive-design",
+        "svg",
+        "textile-design",
+        "weave-pattern",
+        "website-template",
+        "zero-dependencies"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516633999,
+      "name": "integer-partition-register",
+      "fullName": "brajesh31-dev/integer-partition-register",
+      "url": "https://github.com/brajesh31-dev/integer-partition-register",
+      "description": "An original educational integer-partition register with exact bounded counts, catalogue selection, and interactive Ferrers and conjugate diagrams using native controls.",
+      "homepage": "https://brajesh31-dev.github.io/integer-partition-register/",
+      "createdAt": "2026-12-29T13:10:36+00:00",
+      "updatedAt": "2026-12-29T13:12:12+00:00",
+      "pushedAt": "2026-12-29T13:19:23+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 4103,
+        "JavaScript": 12077
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "combinatorics",
+        "css",
+        "discrete-mathematics",
+        "dynamic-programming",
+        "educational-tool",
+        "ferrers-diagram",
+        "github-pages",
+        "html",
+        "integer-partitions",
+        "interactive-learning",
+        "javascript",
+        "math-education",
+        "svg",
+        "visualization",
+        "zero-dependencies"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516647869,
+      "name": "moire-plate-studio",
+      "fullName": "brajesh31-dev/moire-plate-studio",
+      "url": "https://github.com/brajesh31-dev/moire-plate-studio",
+      "description": "An original editorial graphic-design template and virtual grating workbench with responsive SVG geometry, controllable angle, spacing, offset and layer visibility.",
+      "homepage": "https://brajesh31-dev.github.io/moire-plate-studio/",
+      "createdAt": "2026-12-29T13:21:59+00:00",
+      "updatedAt": "2026-12-29T14:23:16+00:00",
+      "pushedAt": "2026-12-29T13:30:41+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 16527,
+        "JavaScript": 12168
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "css",
+        "editorial-design",
+        "generative-art",
+        "geometric-art",
+        "github-pages",
+        "graphic-design",
+        "html",
+        "interactive-learning",
+        "javascript",
+        "line-art",
+        "moire",
+        "responsive-design",
+        "svg",
+        "website-template",
+        "zero-dependencies"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516661646,
+      "name": "polynomial-interpolation-register",
+      "fullName": "brajesh31-dev/polynomial-interpolation-register",
+      "url": "https://github.com/brajesh31-dev/polynomial-interpolation-register",
+      "description": "An original educational three-node polynomial interpolation register with exact rational coefficients, SVG quadratic geometry and native draft, probe and history controls.",
+      "homepage": "https://brajesh31-dev.github.io/polynomial-interpolation-register/",
+      "createdAt": "2026-12-29T13:33:08+00:00",
+      "updatedAt": "2026-12-29T13:34:25+00:00",
+      "pushedAt": "2026-12-29T13:41:37+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 4150,
+        "JavaScript": 11664
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "css",
+        "educational-tool",
+        "github-pages",
+        "html",
+        "interactive-learning",
+        "javascript",
+        "lagrange-interpolation",
+        "math-education",
+        "mathematics",
+        "polynomial-interpolation",
+        "quadratic",
+        "rational-arithmetic",
+        "svg",
+        "visualization",
+        "zero-dependencies"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516676758,
+      "name": "storyboard-continuity-studio",
+      "fullName": "brajesh31-dev/storyboard-continuity-studio",
+      "url": "https://github.com/brajesh31-dev/storyboard-continuity-studio",
+      "description": "An original cinematic editorial template with sixteen geometric storyboard stills and a silent interactive timeline for shot order, duration and exact manual scrubbing.",
+      "homepage": "https://brajesh31-dev.github.io/storyboard-continuity-studio/",
+      "createdAt": "2026-12-29T13:45:07+00:00",
+      "updatedAt": "2026-12-29T14:46:38+00:00",
+      "pushedAt": "2026-12-29T13:56:43+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 19093,
+        "JavaScript": 14349
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "cinematic-design",
+        "css",
+        "digital-art",
+        "editorial-design",
+        "github-pages",
+        "graphic-design",
+        "html",
+        "interactive-learning",
+        "javascript",
+        "responsive-design",
+        "storyboard",
+        "svg",
+        "timeline",
+        "website-template",
+        "zero-dependencies"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516696104,
+      "name": "euclidean-tiling-register",
+      "fullName": "brajesh31-dev/euclidean-tiling-register",
+      "url": "https://github.com/brajesh31-dev/euclidean-tiling-register",
+      "description": "An original educational Euclidean algorithm register with exact gcd and quotient-remainder trace, real square-tiling SVG geometry and native interactive step controls.",
+      "homepage": "https://brajesh31-dev.github.io/euclidean-tiling-register/",
+      "createdAt": "2026-12-29T13:59:52+00:00",
+      "updatedAt": "2026-12-29T15:01:22+00:00",
+      "pushedAt": "2026-12-29T14:07:45+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 4087,
+        "JavaScript": 11531
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "css",
+        "discrete-mathematics",
+        "educational-tool",
+        "euclidean-algorithm",
+        "github-pages",
+        "greatest-common-divisor",
+        "html",
+        "interactive-learning",
+        "javascript",
+        "math-education",
+        "number-theory",
+        "svg",
+        "tiling",
+        "visualization",
+        "zero-dependencies"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516712374,
+      "name": "lattice-letter-studio",
+      "fullName": "brajesh31-dev/lattice-letter-studio",
+      "url": "https://github.com/brajesh31-dev/lattice-letter-studio",
+      "description": "An original typographic editorial template with interactive modular letterform studies, native bit-grid editing, rotation, reflection and live symbolic glyph previews.",
+      "homepage": "https://brajesh31-dev.github.io/lattice-letter-studio/",
+      "createdAt": "2026-12-29T14:12:16+00:00",
+      "updatedAt": "2026-12-29T15:13:47+00:00",
+      "pushedAt": "2026-12-29T14:24:29+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 15908,
+        "JavaScript": 13529
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "bit-grid",
+        "css",
+        "editorial-design",
+        "geometric-art",
+        "github-pages",
+        "glyph-design",
+        "html",
+        "interactive-learning",
+        "javascript",
+        "letterforms",
+        "responsive-design",
+        "svg",
+        "typography",
+        "website-template",
+        "zero-dependencies"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516733019,
+      "name": "residue-alignment-register",
+      "fullName": "brajesh31-dev/residue-alignment-register",
+      "url": "https://github.com/brajesh31-dev/residue-alignment-register",
+      "description": "An original educational modular arithmetic register with bounded simultaneous congruences, exact symbolic period and gcd, two SVG tracks and native interactive draft controls.",
+      "homepage": "https://brajesh31-dev.github.io/residue-alignment-register/",
+      "createdAt": "2026-12-29T14:27:51+00:00",
+      "updatedAt": "2026-12-29T15:29:31+00:00",
+      "pushedAt": "2026-12-29T14:36:20+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 3989,
+        "JavaScript": 11276
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "congruences",
+        "css",
+        "discrete-mathematics",
+        "educational-tool",
+        "github-pages",
+        "html",
+        "interactive-learning",
+        "javascript",
+        "least-common-multiple",
+        "math-education",
+        "modular-arithmetic",
+        "number-theory",
+        "svg",
+        "visualization",
+        "zero-dependencies"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516748391,
+      "name": "foldline-paper-atlas",
+      "fullName": "brajesh31-dev/foldline-paper-atlas",
+      "url": "https://github.com/brajesh31-dev/foldline-paper-atlas",
+      "description": "An original editorial graphic studies template and virtual polygon reflection workbench with clipped shapes, crease controls, exact vertex receipts and responsive SVG illustrations.",
+      "homepage": "https://brajesh31-dev.github.io/foldline-paper-atlas/",
+      "createdAt": "2026-12-29T14:39:37+00:00",
+      "updatedAt": "2026-12-29T15:41:16+00:00",
+      "pushedAt": "2026-12-29T14:51:04+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 16872,
+        "JavaScript": 13633
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "computational-geometry",
+        "css",
+        "editorial-design",
+        "geometric-art",
+        "github-pages",
+        "graphic-design",
+        "html",
+        "interactive-learning",
+        "javascript",
+        "polygon-clipping",
+        "reflection",
+        "responsive-design",
+        "svg",
+        "website-template",
+        "zero-dependencies"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516767032,
+      "name": "bipartite-match-register",
+      "fullName": "brajesh31-dev/bipartite-match-register",
+      "url": "https://github.com/brajesh31-dev/bipartite-match-register",
+      "description": "Interactive mathematical matching register for a symbolic 4×4 bipartite graph, with exact maximum witness, native controls and exhaustive verification.",
+      "homepage": "https://brajesh31-dev.github.io/bipartite-match-register/",
+      "createdAt": "2026-12-29T14:53:35+00:00",
+      "updatedAt": "2026-12-29T15:55:04+00:00",
+      "pushedAt": "2026-12-29T14:59:51+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 3996,
+        "JavaScript": 11770
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "algorithms",
+        "bipartite-graph",
+        "browser-testing",
+        "combinatorics",
+        "discrete-mathematics",
+        "educational-tool",
+        "github-pages",
+        "graph-theory",
+        "interactive-learning",
+        "maximum-matching",
+        "responsive-design",
+        "svg",
+        "unit-testing",
+        "vanilla-javascript",
+        "visualization"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516778924,
+      "name": "isometric-cabinet-studio",
+      "fullName": "brajesh31-dev/isometric-cabinet-studio",
+      "url": "https://github.com/brajesh31-dev/isometric-cabinet-studio",
+      "description": "Original editorial portfolio and interactive virtual voxel artwork bench, with 27 editable cells, isometric rotation, layered illustrations and exact geometry.",
+      "homepage": "https://brajesh31-dev.github.io/isometric-cabinet-studio/",
+      "createdAt": "2026-12-29T15:02:35+00:00",
+      "updatedAt": "2026-12-29T16:03:52+00:00",
+      "pushedAt": "2026-12-29T15:10:04+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 16443,
+        "JavaScript": 14116
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "browser-testing",
+        "creative-coding",
+        "editorial-design",
+        "generative-art",
+        "geometry",
+        "github-pages",
+        "interactive-design",
+        "isometric",
+        "portfolio-template",
+        "responsive-design",
+        "svg",
+        "unit-testing",
+        "vanilla-javascript",
+        "voxel-art",
+        "web-design"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516792165,
+      "name": "cubic-divided-difference-register",
+      "fullName": "brajesh31-dev/cubic-divided-difference-register",
+      "url": "https://github.com/brajesh31-dev/cubic-divided-difference-register",
+      "description": "Exact rational cubic divided-difference learning register with four nonuniform symbolic nodes, native controls, Newton coefficients and real SVG sample receipts.",
+      "homepage": "https://brajesh31-dev.github.io/cubic-divided-difference-register/",
+      "createdAt": "2026-12-29T15:12:30+00:00",
+      "updatedAt": "2026-12-29T16:14:04+00:00",
+      "pushedAt": "2026-12-29T15:18:55+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 4323,
+        "JavaScript": 11643
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "browser-testing",
+        "divided-differences",
+        "educational-tool",
+        "github-pages",
+        "interactive-learning",
+        "mathematics",
+        "newton-interpolation",
+        "numerical-analysis",
+        "polynomials",
+        "rational-arithmetic",
+        "responsive-design",
+        "svg",
+        "unit-testing",
+        "vanilla-javascript",
+        "visualization"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516803404,
+      "name": "chromatic-overprint-archive",
+      "fullName": "brajesh31-dev/chromatic-overprint-archive",
+      "url": "https://github.com/brajesh31-dev/chromatic-overprint-archive",
+      "description": "Original editorial archive and interactive symbolic four-layer overprint bench, with exact masked geometry, RGB receipts and original SVG study plates.",
+      "homepage": "https://brajesh31-dev.github.io/chromatic-overprint-archive/",
+      "createdAt": "2026-12-29T15:21:00+00:00",
+      "updatedAt": "2026-12-29T16:22:23+00:00",
+      "pushedAt": "2026-12-29T15:29:11+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 17350,
+        "JavaScript": 13799
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "browser-testing",
+        "color-composition",
+        "editorial-design",
+        "generative-art",
+        "geometry",
+        "github-pages",
+        "interactive-design",
+        "overprint",
+        "portfolio-template",
+        "poster-design",
+        "responsive-design",
+        "svg",
+        "unit-testing",
+        "vanilla-javascript",
+        "web-design"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516818249,
+      "name": "lattice-triangle-register",
+      "fullName": "brajesh31-dev/lattice-triangle-register",
+      "url": "https://github.com/brajesh31-dev/lattice-triangle-register",
+      "description": "Interactive lattice triangle geometry register with six native coordinate controls, exact area, Pick theorem and actual boundary/interior point classification.",
+      "homepage": "https://brajesh31-dev.github.io/lattice-triangle-register/",
+      "createdAt": "2026-12-29T15:32:04+00:00",
+      "updatedAt": "2026-12-29T16:33:35+00:00",
+      "pushedAt": "2026-12-29T15:38:23+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 3718,
+        "JavaScript": 12312
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "browser-testing",
+        "computational-geometry",
+        "discrete-mathematics",
+        "educational-tool",
+        "github-pages",
+        "interactive-learning",
+        "lattice-geometry",
+        "mathematics",
+        "picks-theorem",
+        "responsive-design",
+        "svg",
+        "triangles",
+        "unit-testing",
+        "vanilla-javascript",
+        "visualization"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516830595,
+      "name": "radial-rosette-archive",
+      "fullName": "brajesh31-dev/radial-rosette-archive",
+      "url": "https://github.com/brajesh31-dev/radial-rosette-archive",
+      "description": "Original radial-art portfolio and interactive rosette workbench with editable petal counts, radii, phase, exact geometry and original SVG studies.",
+      "homepage": "https://brajesh31-dev.github.io/radial-rosette-archive/",
+      "createdAt": "2026-12-29T15:41:36+00:00",
+      "updatedAt": "2026-12-29T16:43:00+00:00",
+      "pushedAt": "2026-12-29T15:49:26+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 16461,
+        "JavaScript": 12129
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "browser-testing",
+        "creative-coding",
+        "editorial-design",
+        "generative-art",
+        "geometry",
+        "github-pages",
+        "interactive-design",
+        "portfolio-template",
+        "radial-symmetry",
+        "responsive-design",
+        "rosette",
+        "svg",
+        "unit-testing",
+        "vanilla-javascript",
+        "web-design"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516844215,
+      "name": "exact-cover-mosaic-register",
+      "fullName": "brajesh31-dev/exact-cover-mosaic-register",
+      "url": "https://github.com/brajesh31-dev/exact-cover-mosaic-register",
+      "description": "Interactive symbolic domino mosaic register with twelve native blocked-cell controls, exact cover counts, orientation filters and actual SVG solution witnesses.",
+      "homepage": "https://brajesh31-dev.github.io/exact-cover-mosaic-register/",
+      "createdAt": "2026-12-29T15:51:57+00:00",
+      "updatedAt": "2026-12-29T16:53:25+00:00",
+      "pushedAt": "2026-12-29T15:58:26+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 3999,
+        "JavaScript": 12415
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "algorithms",
+        "browser-testing",
+        "combinatorics",
+        "discrete-mathematics",
+        "domino-tiling",
+        "educational-tool",
+        "exact-cover",
+        "github-pages",
+        "interactive-learning",
+        "puzzle",
+        "responsive-design",
+        "svg",
+        "unit-testing",
+        "vanilla-javascript",
+        "visualization"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516857998,
+      "name": "duotone-specimen-index",
+      "fullName": "brajesh31-dev/duotone-specimen-index",
+      "url": "https://github.com/brajesh31-dev/duotone-specimen-index",
+      "description": "Original editorial color archive with interactive symbolic grayscale-to-duotone mapping, rational pivot and inversion controls, actual SVG samples and histograms.",
+      "homepage": "https://brajesh31-dev.github.io/duotone-specimen-index/",
+      "createdAt": "2026-12-29T16:02:23+00:00",
+      "updatedAt": "2026-12-29T17:03:58+00:00",
+      "pushedAt": "2026-12-29T16:10:35+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 16499,
+        "JavaScript": 13264
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "browser-testing",
+        "color-mapping",
+        "creative-coding",
+        "duotone",
+        "editorial-design",
+        "generative-art",
+        "github-pages",
+        "histogram",
+        "interactive-design",
+        "portfolio-template",
+        "responsive-design",
+        "svg",
+        "unit-testing",
+        "vanilla-javascript",
+        "web-design"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516872024,
+      "name": "necklace-orbit-register",
+      "fullName": "brajesh31-dev/necklace-orbit-register",
+      "url": "https://github.com/brajesh31-dev/necklace-orbit-register",
+      "description": "Interactive six-symbol symmetry register with native controls, actual rotation and reflection orbits, canonical representatives and SVG sequence rings.",
+      "homepage": "https://brajesh31-dev.github.io/necklace-orbit-register/",
+      "createdAt": "2026-12-29T16:13:06+00:00",
+      "updatedAt": "2026-12-29T17:14:36+00:00",
+      "pushedAt": "2026-12-29T16:19:05+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 3927,
+        "JavaScript": 11697
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "browser-testing",
+        "combinatorics",
+        "cyclic-group",
+        "dihedral-group",
+        "educational-tool",
+        "github-pages",
+        "group-theory",
+        "interactive-learning",
+        "necklace",
+        "responsive-design",
+        "svg",
+        "symmetry",
+        "unit-testing",
+        "vanilla-javascript",
+        "visualization"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516883087,
+      "name": "silhouette-offset-studio",
+      "fullName": "brajesh31-dev/silhouette-offset-studio",
+      "url": "https://github.com/brajesh31-dev/silhouette-offset-studio",
+      "description": "Original editorial silhouette portfolio with native 7×7 binary controls, digital morphology operations, actual SVG output and exact topology receipts.",
+      "homepage": "https://brajesh31-dev.github.io/silhouette-offset-studio/",
+      "createdAt": "2026-12-29T16:21:35+00:00",
+      "updatedAt": "2026-12-29T17:25:09+00:00",
+      "pushedAt": "2026-12-29T16:32:24+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 16998,
+        "JavaScript": 14830
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessible-ui",
+        "binary-images",
+        "design-studio",
+        "digital-morphology",
+        "editorial-design",
+        "educational-tool",
+        "github-pages",
+        "interactive-demo",
+        "mathematical-morphology",
+        "native-controls",
+        "playwright",
+        "responsive-design",
+        "shape-editor",
+        "svg",
+        "vanilla-javascript",
+        "web-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516900071,
+      "name": "magic-sum-register",
+      "fullName": "brajesh31-dev/magic-sum-register",
+      "url": "https://github.com/brajesh31-dev/magic-sum-register",
+      "description": "Original educational magic-square register with nine editable clue controls, exact 3×3 normal-magic completion counts, witness boards and line-sum receipts.",
+      "homepage": "https://brajesh31-dev.github.io/magic-sum-register/",
+      "createdAt": "2026-12-29T16:34:47+00:00",
+      "updatedAt": "2026-12-29T17:36:16+00:00",
+      "pushedAt": "2026-12-29T16:42:24+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 3856,
+        "JavaScript": 12089
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessible-ui",
+        "combinatorics",
+        "constraint-solving",
+        "educational-tool",
+        "exact-enumeration",
+        "github-pages",
+        "interactive-learning",
+        "magic-square",
+        "mathematics-education",
+        "native-controls",
+        "number-puzzle",
+        "playwright",
+        "recreational-mathematics",
+        "responsive-design",
+        "svg",
+        "vanilla-javascript"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516912981,
+      "name": "concordance-cabinet-studio",
+      "fullName": "brajesh31-dev/concordance-cabinet-studio",
+      "url": "https://github.com/brajesh31-dev/concordance-cabinet-studio",
+      "description": "Original fictional editorial archive and functional keyword-in-context concordance: exact literal phrase matches, case modes, context windows, sorted receipts and native controls.",
+      "homepage": "https://brajesh31-dev.github.io/concordance-cabinet-studio/",
+      "createdAt": "2026-12-29T16:44:37+00:00",
+      "updatedAt": "2026-12-29T17:47:27+00:00",
+      "pushedAt": "2026-12-29T16:52:58+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 10997,
+        "JavaScript": 12068
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessible-ui",
+        "concordance",
+        "digital-humanities",
+        "editorial-design",
+        "github-pages",
+        "interactive-demo",
+        "keyword-in-context",
+        "native-controls",
+        "phrase-matching",
+        "playwright",
+        "responsive-design",
+        "svg",
+        "text-search",
+        "typography",
+        "vanilla-javascript",
+        "web-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516928698,
+      "name": "pairing-proof-lab",
+      "fullName": "brajesh31-dev/pairing-proof-lab",
+      "url": "https://github.com/brajesh31-dev/pairing-proof-lab",
+      "description": "Original educational pairing proof lab with editable synthetic 3×3 and 4×4 integer matrices, exact min/max objectives, optimal tie counts and visual witnesses.",
+      "homepage": "https://brajesh31-dev.github.io/pairing-proof-lab/",
+      "createdAt": "2026-12-29T16:57:04+00:00",
+      "updatedAt": "2026-12-29T17:58:28+00:00",
+      "pushedAt": "2026-12-29T17:05:48+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 16997,
+        "JavaScript": 13640
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessible-ui",
+        "assignment-problem",
+        "bipartite-matching",
+        "combinatorics",
+        "dynamic-programming",
+        "educational-tool",
+        "github-pages",
+        "interactive-demo",
+        "mathematics-education",
+        "native-controls",
+        "optimization-puzzle",
+        "permutation",
+        "playwright",
+        "responsive-design",
+        "svg",
+        "vanilla-javascript"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516943528,
+      "name": "inlay-field-specimen",
+      "fullName": "brajesh31-dev/inlay-field-specimen",
+      "url": "https://github.com/brajesh31-dev/inlay-field-specimen",
+      "description": "Original fictional graphic specimen portfolio with a real digital rectangle partition editor, bounded splits, sibling merges, SVG mosaic and exact area/adjacency receipts.",
+      "homepage": "https://brajesh31-dev.github.io/inlay-field-specimen/",
+      "createdAt": "2026-12-29T17:08:55+00:00",
+      "updatedAt": "2026-12-29T17:10:31+00:00",
+      "pushedAt": "2026-12-29T17:16:35+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "CSS": 4435,
+        "HTML": 10658,
+        "JavaScript": 13091
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessible-ui",
+        "design-studio",
+        "digital-mosaic",
+        "editorial-design",
+        "educational-tool",
+        "geometric-design",
+        "github-pages",
+        "graphic-specimen",
+        "interactive-editor",
+        "native-controls",
+        "playwright",
+        "rectangle-partition",
+        "responsive-design",
+        "svg",
+        "vanilla-javascript",
+        "web-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516956311,
+      "name": "cell-census-lab",
+      "fullName": "brajesh31-dev/cell-census-lab",
+      "url": "https://github.com/brajesh31-dev/cell-census-lab",
+      "description": "Original educational 5×5 digital topology editor with native cell toggles, complementary 4/8 connectivity, labelled components and holes, exact Euler, area and perimeter receipts.",
+      "homepage": "https://brajesh31-dev.github.io/cell-census-lab/",
+      "createdAt": "2026-12-29T17:19:16+00:00",
+      "updatedAt": "2026-12-29T18:21:58+00:00",
+      "pushedAt": "2026-12-29T17:27:31+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 10955,
+        "JavaScript": 12122
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessible-ui",
+        "binary-images",
+        "connected-components",
+        "digital-topology",
+        "educational-tool",
+        "euler-characteristic",
+        "github-pages",
+        "image-analysis",
+        "interactive-demo",
+        "mathematics-education",
+        "native-controls",
+        "pixel-editor",
+        "playwright",
+        "responsive-design",
+        "svg",
+        "vanilla-javascript"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516970180,
+      "name": "winding-proof-studio",
+      "fullName": "brajesh31-dev/winding-proof-studio",
+      "url": "https://github.com/brajesh31-dev/winding-proof-studio",
+      "description": "Original graphic stencil exhibition with real SVG nonzero/evenodd fill-rule comparison, directed winding and crossing receipts, and adjustable point-probe native controls.",
+      "homepage": "https://brajesh31-dev.github.io/winding-proof-studio/",
+      "createdAt": "2026-12-29T17:30:12+00:00",
+      "updatedAt": "2026-12-29T18:32:03+00:00",
+      "pushedAt": "2026-12-29T17:39:52+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 17825,
+        "JavaScript": 9955
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessible-ui",
+        "editorial-design",
+        "educational-tool",
+        "fill-rule",
+        "github-pages",
+        "graphic-design",
+        "interactive-demo",
+        "native-controls",
+        "playwright",
+        "polygon-geometry",
+        "responsive-design",
+        "stencil",
+        "svg",
+        "vanilla-javascript",
+        "web-template",
+        "winding-number"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516985215,
+      "name": "convergent-fraction-register",
+      "fullName": "brajesh31-dev/convergent-fraction-register",
+      "url": "https://github.com/brajesh31-dev/convergent-fraction-register",
+      "description": "Original educational continued-fraction register with native rational input, exact quotient/remainder, convergent prefixes, reduced error ladder and actual SVG number-line receipts.",
+      "homepage": "https://brajesh31-dev.github.io/convergent-fraction-register/",
+      "createdAt": "2026-12-29T17:42:15+00:00",
+      "updatedAt": "2026-12-29T18:43:58+00:00",
+      "pushedAt": "2026-12-29T17:49:42+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 4085,
+        "JavaScript": 11217
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessible-ui",
+        "continued-fractions",
+        "educational-tool",
+        "euclidean-algorithm",
+        "exact-arithmetic",
+        "github-pages",
+        "interactive-demo",
+        "mathematics-education",
+        "native-controls",
+        "number-theory",
+        "playwright",
+        "rational-numbers",
+        "responsive-design",
+        "svg",
+        "vanilla-javascript",
+        "visualization"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516999632,
+      "name": "bearing-interval-press",
+      "fullName": "brajesh31-dev/bearing-interval-press",
+      "url": "https://github.com/brajesh31-dev/bearing-interval-press",
+      "description": "Original abstract mark-pair specimen portfolio with real native spacing controls, exact row clearance and overlap receipts, and a minimum offset recommendation in an SVG proof bench.",
+      "homepage": "https://brajesh31-dev.github.io/bearing-interval-press/",
+      "createdAt": "2026-12-29T17:53:57+00:00",
+      "updatedAt": "2026-12-29T17:56:50+00:00",
+      "pushedAt": "2026-12-29T18:00:41+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 13629,
+        "JavaScript": 12325
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessible-ui",
+        "digital-specimen",
+        "editorial-design",
+        "educational-tool",
+        "geometric-spacing",
+        "github-pages",
+        "graphic-design",
+        "interactive-demo",
+        "interval-analysis",
+        "mark-pair",
+        "native-controls",
+        "playwright",
+        "responsive-design",
+        "svg",
+        "vanilla-javascript",
+        "web-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1517010062,
+      "name": "factor-lattice-atelier",
+      "fullName": "brajesh31-dev/factor-lattice-atelier",
+      "url": "https://github.com/brajesh31-dev/factor-lattice-atelier",
+      "description": "Original editorial prime-exponent comparison atelier with native integer controls, exact GCD, LCM and product receipts, and a geometric SVG workbench.",
+      "homepage": "https://brajesh31-dev.github.io/factor-lattice-atelier/",
+      "createdAt": "2026-12-29T18:02:49+00:00",
+      "updatedAt": "2026-12-29T18:04:36+00:00",
+      "pushedAt": "2026-12-29T18:10:09+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "CSS": 4327,
+        "HTML": 10399,
+        "JavaScript": 11681
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessible-ui",
+        "editorial-design",
+        "educational-tool",
+        "gcd",
+        "github-pages",
+        "graphic-design",
+        "integer-arithmetic",
+        "interactive-demo",
+        "lcm",
+        "number-theory",
+        "playwright",
+        "prime-factorization",
+        "responsive-design",
+        "svg",
+        "vanilla-javascript",
+        "web-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1517021114,
+      "name": "square-operator-register",
+      "fullName": "brajesh31-dev/square-operator-register",
+      "url": "https://github.com/brajesh31-dev/square-operator-register",
+      "description": "Original geometric symmetry studio with real D4 ordered compositions, inverses, an interactive 8×8 operator register, and native SVG proof controls.",
+      "homepage": "https://brajesh31-dev.github.io/square-operator-register/",
+      "createdAt": "2026-12-29T18:12:12+00:00",
+      "updatedAt": "2026-12-29T19:14:46+00:00",
+      "pushedAt": "2026-12-29T18:20:54+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 13006,
+        "JavaScript": 13150
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessible-ui",
+        "cayley-table",
+        "dihedral-group",
+        "editorial-design",
+        "geometric-transformations",
+        "github-pages",
+        "group-theory",
+        "interactive-demo",
+        "mathematics-education",
+        "native-controls",
+        "playwright",
+        "responsive-design",
+        "svg",
+        "symmetry",
+        "vanilla-javascript",
+        "web-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1517033821,
+      "name": "catalan-arc-atelier",
+      "fullName": "brajesh31-dev/catalan-arc-atelier",
+      "url": "https://github.com/brajesh31-dev/catalan-arc-atelier",
+      "description": "Original combinatorial arc studio with native constrained-path inputs, exact Dyck completion counts, SVG witness proofs, and editorial geometric art.",
+      "homepage": "https://brajesh31-dev.github.io/catalan-arc-atelier/",
+      "createdAt": "2026-12-29T18:22:53+00:00",
+      "updatedAt": "2026-12-29T18:25:33+00:00",
+      "pushedAt": "2026-12-29T18:30:23+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "CSS": 4355,
+        "HTML": 9869,
+        "JavaScript": 11214
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessible-ui",
+        "catalan-numbers",
+        "combinatorics",
+        "dyck-paths",
+        "editorial-design",
+        "github-pages",
+        "graphic-design",
+        "interactive-demo",
+        "mathematics-education",
+        "native-controls",
+        "path-enumeration",
+        "playwright",
+        "responsive-design",
+        "svg",
+        "vanilla-javascript",
+        "web-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1517045716,
+      "name": "focus-flow-atelier",
+      "fullName": "brajesh31-dev/focus-flow-atelier",
+      "url": "https://github.com/brajesh31-dev/focus-flow-atelier",
+      "description": "Original keyboard interaction studio with real DOM and visual order controls, native focus trace, reorder and alignment receipts, and accessible editorial design.",
+      "homepage": "https://brajesh31-dev.github.io/focus-flow-atelier/",
+      "createdAt": "2026-12-29T18:32:41+00:00",
+      "updatedAt": "2026-12-29T19:35:35+00:00",
+      "pushedAt": "2026-12-29T18:40:14+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 12267,
+        "JavaScript": 12735
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessible-ui",
+        "dom-order",
+        "editorial-design",
+        "educational-tool",
+        "focus-management",
+        "focus-order",
+        "github-pages",
+        "keyboard-navigation",
+        "native-controls",
+        "playwright",
+        "responsive-design",
+        "skip-links",
+        "tab-order",
+        "vanilla-javascript",
+        "web-accessibility",
+        "web-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1517056746,
+      "name": "field-rule-press",
+      "fullName": "brajesh31-dev/field-rule-press",
+      "url": "https://github.com/brajesh31-dev/field-rule-press",
+      "description": "Original editorial print-proof studio with actual native conditional form validation, accessible error summaries, and interactive geometric sample receipts.",
+      "homepage": "https://brajesh31-dev.github.io/field-rule-press/",
+      "createdAt": "2026-12-29T18:42:16+00:00",
+      "updatedAt": "2026-12-29T18:43:54+00:00",
+      "pushedAt": "2026-12-29T18:49:31+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "CSS": 3890,
+        "HTML": 11081,
+        "JavaScript": 13283
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessible-forms",
+        "conditional-fields",
+        "constraint-validation",
+        "editorial-design",
+        "error-summary",
+        "form-validation",
+        "github-pages",
+        "interactive-demo",
+        "native-controls",
+        "native-forms",
+        "playwright",
+        "responsive-design",
+        "svg",
+        "vanilla-javascript",
+        "web-accessibility",
+        "web-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1517068060,
+      "name": "table-reading-room",
+      "fullName": "brajesh31-dev/table-reading-room",
+      "url": "https://github.com/brajesh31-dev/table-reading-room",
+      "description": "Original print-swatch catalogue studio with native sortable table, stable ties and null handling, real column visibility and priority controls, and keyboard focus retention.",
+      "homepage": "https://brajesh31-dev.github.io/table-reading-room/",
+      "createdAt": "2026-12-29T18:51:48+00:00",
+      "updatedAt": "2026-12-29T19:54:27+00:00",
+      "pushedAt": "2026-12-29T19:02:38+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 11237,
+        "JavaScript": 15627
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "aria-sort",
+        "column-visibility",
+        "data-table",
+        "editorial-design",
+        "github-pages",
+        "interactive-demo",
+        "keyboard-navigation",
+        "native-controls",
+        "native-table",
+        "playwright",
+        "responsive-design",
+        "sortable-table",
+        "stable-sort",
+        "vanilla-javascript",
+        "web-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1517083669,
+      "name": "selection-ledger-atelier",
+      "fullName": "brajesh31-dev/selection-ledger-atelier",
+      "url": "https://github.com/brajesh31-dev/selection-ledger-atelier",
+      "description": "Original swatch selection studio with genuine native grouped checkboxes, indeterminate states, filter-scoped selection, exact SVG receipts and reversible interaction.",
+      "homepage": "https://brajesh31-dev.github.io/selection-ledger-atelier/",
+      "createdAt": "2026-12-29T19:05:04+00:00",
+      "updatedAt": "2026-12-29T19:06:43+00:00",
+      "pushedAt": "2026-12-29T19:11:52+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "CSS": 4544,
+        "HTML": 9890,
+        "JavaScript": 14653
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessible-forms",
+        "editorial-design",
+        "filter-scoped-selection",
+        "github-pages",
+        "group-selection",
+        "indeterminate-checkbox",
+        "interactive-demo",
+        "keyboard-navigation",
+        "native-checkbox",
+        "native-controls",
+        "playwright",
+        "responsive-design",
+        "selection-state",
+        "svg",
+        "vanilla-javascript",
+        "web-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1517093797,
+      "name": "range-window-press",
+      "fullName": "brajesh31-dev/range-window-press",
+      "url": "https://github.com/brajesh31-dev/range-window-press",
+      "description": "Original ordinal specimen studio with paired native range controls, dependent bounds, exact inclusive-window receipts, local FormData and SVG chart geometry.",
+      "homepage": "https://brajesh31-dev.github.io/range-window-press/",
+      "createdAt": "2026-12-29T19:14:01+00:00",
+      "updatedAt": "2026-12-29T19:16:43+00:00",
+      "pushedAt": "2026-12-29T19:23:00+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 15365,
+        "JavaScript": 12985
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessible-ui",
+        "dual-range",
+        "editorial-design",
+        "formdata",
+        "github-pages",
+        "histogram-visualization",
+        "interactive-demo",
+        "interval-selection",
+        "keyboard-navigation",
+        "native-range",
+        "playwright",
+        "range-input",
+        "responsive-design",
+        "svg",
+        "vanilla-javascript",
+        "web-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1517108170,
+      "name": "disclosure-folio-press",
+      "fullName": "brajesh31-dev/disclosure-folio-press",
+      "url": "https://github.com/brajesh31-dev/disclosure-folio-press",
+      "description": "Original editorial folio studio with native details/summary disclosures, independent and exclusive modes, category filters, ordered receipts and real SVG geometry.",
+      "homepage": "https://brajesh31-dev.github.io/disclosure-folio-press/",
+      "createdAt": "2026-12-29T19:26:58+00:00",
+      "updatedAt": "2026-12-29T19:29:05+00:00",
+      "pushedAt": "2026-12-29T19:33:44+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "CSS": 4229,
+        "HTML": 11468,
+        "JavaScript": 13589
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessible-ui",
+        "accordion",
+        "details-summary",
+        "disclosure",
+        "editorial-design",
+        "github-pages",
+        "interactive-demo",
+        "keyboard-navigation",
+        "native-html",
+        "playwright",
+        "responsive-design",
+        "semantic-html",
+        "svg",
+        "undo-history",
+        "vanilla-javascript",
+        "web-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1517118717,
+      "name": "meter-proof-atelier",
+      "fullName": "brajesh31-dev/meter-proof-atelier",
+      "url": "https://github.com/brajesh31-dev/meter-proof-atelier",
+      "description": "Original fictional print proof studio with native meter thresholds, determinate and indeterminate progress, editable bounds, checklist receipts and reversible history.",
+      "homepage": "https://brajesh31-dev.github.io/meter-proof-atelier/",
+      "createdAt": "2026-12-29T19:37:03+00:00",
+      "updatedAt": "2026-12-29T19:38:56+00:00",
+      "pushedAt": "2026-12-29T19:44:04+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 1319
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessible-ui",
+        "editorial-design",
+        "form-controls",
+        "github-pages",
+        "indeterminate-progress",
+        "interactive-demo",
+        "meter-element",
+        "native-html",
+        "playwright",
+        "progress-element",
+        "responsive-design",
+        "semantic-html",
+        "svg",
+        "undo-history",
+        "vanilla-javascript",
+        "web-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1517130686,
+      "name": "modal-folio-chamber",
+      "fullName": "brajesh31-dev/modal-folio-chamber",
+      "url": "https://github.com/brajesh31-dev/modal-folio-chamber",
+      "description": "Original specimen chamber for native modal and nonmodal dialogs, local draft transactions, focus restoration, real close events and visual folio geometry.",
+      "homepage": "https://brajesh31-dev.github.io/modal-folio-chamber/",
+      "createdAt": "2026-12-29T19:47:42+00:00",
+      "updatedAt": "2026-12-29T19:49:28+00:00",
+      "pushedAt": "2026-12-29T19:54:16+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 1136
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessible-ui",
+        "dialog-element",
+        "editorial-design",
+        "focus-management",
+        "github-pages",
+        "interactive-demo",
+        "keyboard-navigation",
+        "modal-dialog",
+        "native-html",
+        "nonmodal-dialog",
+        "playwright",
+        "responsive-design",
+        "semantic-html",
+        "svg",
+        "vanilla-javascript",
+        "web-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1517140624,
+      "name": "time-slot-folio",
+      "fullName": "brajesh31-dev/time-slot-folio",
+      "url": "https://github.com/brajesh31-dev/time-slot-folio",
+      "description": "Original fictional print study scheduler with native date and time constraints, minute-grid interval validation, conflict receipts, visual slot ledger and undo.",
+      "homepage": "https://brajesh31-dev.github.io/time-slot-folio/",
+      "createdAt": "2026-12-29T19:56:44+00:00",
+      "updatedAt": "2026-12-29T19:58:44+00:00",
+      "pushedAt": "2026-12-29T20:06:42+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 1501
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessible-ui",
+        "date-input",
+        "editorial-design",
+        "form-validation",
+        "github-pages",
+        "html-forms",
+        "interactive-demo",
+        "interval-overlap",
+        "native-html",
+        "playwright",
+        "responsive-design",
+        "semantic-html",
+        "time-input",
+        "undo-history",
+        "vanilla-javascript",
+        "web-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1517154523,
+      "name": "specimen-key-cabinet",
+      "fullName": "brajesh31-dev/specimen-key-cabinet",
+      "url": "https://github.com/brajesh31-dev/specimen-key-cabinet",
+      "description": "Original editorial specimen cabinet with native datalist suggestions, scoped exact key resolution, ambiguity checks, local custom entries and reversible specimen receipts.",
+      "homepage": "https://brajesh31-dev.github.io/specimen-key-cabinet/",
+      "createdAt": "2026-12-29T20:09:43+00:00",
+      "updatedAt": "2026-12-29T20:11:35+00:00",
+      "pushedAt": "2026-12-29T20:16:33+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 2028
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessible-ui",
+        "catalogue",
+        "datalist",
+        "editorial-design",
+        "form-validation",
+        "github-pages",
+        "html-forms",
+        "interactive-demo",
+        "local-search",
+        "native-html",
+        "playwright",
+        "responsive-design",
+        "semantic-html",
+        "svg",
+        "vanilla-javascript",
+        "web-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1517164861,
+      "name": "proof-packet-reader",
+      "fullName": "brajesh31-dev/proof-packet-reader",
+      "url": "https://github.com/brajesh31-dev/proof-packet-reader",
+      "description": "Original editorial text specimen reader with native local file selection, bounded strict UTF-8 decoding, exact byte and line receipts, safe literal preview and reset.",
+      "homepage": "https://brajesh31-dev.github.io/proof-packet-reader/",
+      "createdAt": "2026-12-29T20:19:40+00:00",
+      "updatedAt": "2026-12-29T20:21:46+00:00",
+      "pushedAt": "2026-12-29T20:26:43+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 1354
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessible-ui",
+        "editorial-design",
+        "file-api",
+        "file-input",
+        "github-pages",
+        "interactive-demo",
+        "local-only",
+        "native-html",
+        "playwright",
+        "responsive-design",
+        "semantic-html",
+        "svg",
+        "text-preview",
+        "utf8",
+        "vanilla-javascript",
+        "web-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1517175511,
+      "name": "popover-plate-register",
+      "fullName": "brajesh31-dev/popover-plate-register",
+      "url": "https://github.com/brajesh31-dev/popover-plate-register",
+      "description": "Original specimen register with real native auto and manual popovers, independent SVG previews, native toggle receipts, explicit commit, dismissal and reversible history.",
+      "homepage": "https://brajesh31-dev.github.io/popover-plate-register/",
+      "createdAt": "2026-12-29T20:30:15+00:00",
+      "updatedAt": "2026-12-29T20:32:09+00:00",
+      "pushedAt": "2026-12-29T20:34:53+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 1383
+      },
+      "languageCheckedAt": "2026-12-29T20:36:49+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessible-ui",
+        "auto-popover",
+        "editorial-design",
+        "github-pages",
+        "interactive-demo",
+        "keyboard-navigation",
+        "manual-popover",
+        "native-html",
+        "playwright",
+        "popover-api",
+        "responsive-design",
+        "semantic-html",
+        "svg",
+        "undo-history",
+        "vanilla-javascript",
+        "web-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
     }
   ],
   "header": {
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-29T07:09:55+00:00",
-      "lastSuccessfulAt": "2026-12-29T07:09:55+00:00",
+      "lastAttemptedAt": "2026-12-29T19:58:56+00:00",
+      "lastSuccessfulAt": "2026-12-29T19:58:56+00:00",
       "errorCategory": null,
       "data": {
-        "followers": 71,
-        "repositories": 290,
+        "followers": 73,
+        "repositories": 354,
         "stars": 6,
         "createdAt": "2025-01-27",
         "recent": [
           {
-            "name": "prism-peg-puzzle-lab",
-            "url": "https://github.com/brajesh31-dev/prism-peg-puzzle-lab",
-            "description": "Original 5×5 prism peg puzzles: three authored levels, genuine orthogonal jump mechanics, native keyboard and touch controls, undo and reset.",
+            "name": "table-reading-room",
+            "url": "https://github.com/brajesh31-dev/table-reading-room",
+            "description": "Original print-swatch catalogue studio with native sortable table, stable ties and null handling, real column visibility and priority controls, and keyboard focus retention.",
             "language": "JavaScript",
-            "pushedAt": "2026-12-29T06:46:50+00:00",
+            "pushedAt": "2026-12-29T19:02:38+00:00",
             "stars": 0
           },
           {
-            "name": "arc-index-sign-studio",
-            "url": "https://github.com/brajesh31-dev/arc-index-sign-studio",
-            "description": "Original responsive exhibition typography studio with an interactive circular glyph layout, accurate SVG positioning, presets, inspection and undo.",
+            "name": "field-rule-press",
+            "url": "https://github.com/brajesh31-dev/field-rule-press",
+            "description": "Original editorial print-proof studio with actual native conditional form validation, accessible error summaries, and interactive geometric sample receipts.",
             "language": "JavaScript",
-            "pushedAt": "2026-12-29T06:38:50+00:00",
+            "pushedAt": "2026-12-29T18:49:31+00:00",
             "stars": 0
           },
           {
-            "name": "wave-loom-science-lab",
-            "url": "https://github.com/brajesh31-dev/wave-loom-science-lab",
-            "description": "Silent visual educational lab for idealized two-wave superposition, native amplitude, cycles and phase controls, sampled RMS, probe, presets and undo.",
+            "name": "focus-flow-atelier",
+            "url": "https://github.com/brajesh31-dev/focus-flow-atelier",
+            "description": "Original keyboard interaction studio with real DOM and visual order controls, native focus trace, reorder and alignment receipts, and accessible editorial design.",
             "language": "JavaScript",
-            "pushedAt": "2026-12-29T06:33:13+00:00",
+            "pushedAt": "2026-12-29T18:40:14+00:00",
             "stars": 0
           }
         ],
         "latestCreated": [
           {
-            "id": 1516228365,
-            "name": "chroma-relay-studio",
-            "url": "https://github.com/brajesh31-dev/chroma-relay-studio",
-            "description": "Original digital color-design studio and interactive two-layer compositing bench, comparing encoded sRGB and linear-light alpha with real SVG swatches, native controls and editorial case studies.",
+            "id": 1517140624,
+            "name": "time-slot-folio",
+            "url": "https://github.com/brajesh31-dev/time-slot-folio",
+            "description": "Original fictional print study scheduler with native date and time constraints, minute-grid interval validation, conflict receipts, visual slot ledger and undo.",
             "language": "JavaScript",
-            "createdAt": "2026-12-29T07:07:57+00:00",
+            "createdAt": "2026-12-29T19:56:44+00:00",
             "stars": 0
           },
           {
-            "id": 1516213946,
-            "name": "selenite-phase-register",
-            "url": "https://github.com/brajesh31-dev/selenite-phase-register",
-            "description": "Original educational lunar illumination geometry lab with adjustable phase angle, mathematical SVG disk, inverse fraction comparison and accessible native controls. Synthetic angles only, not an ephemeris.",
+            "id": 1517130686,
+            "name": "modal-folio-chamber",
+            "url": "https://github.com/brajesh31-dev/modal-folio-chamber",
+            "description": "Original specimen chamber for native modal and nonmodal dialogs, local draft transactions, focus restoration, real close events and visual folio geometry.",
             "language": "JavaScript",
-            "createdAt": "2026-12-29T06:53:53+00:00",
-            "stars": 1
-          },
-          {
-            "id": 1516158214,
-            "name": "hatch-register-studio",
-            "url": "https://github.com/brajesh31-dev/hatch-register-studio",
-            "description": "Original editorial print exhibition and interactive geometric hatch-line workbench with precise clipping, angle and spacing controls, accessible native inputs and responsive SVG artwork.",
-            "language": "JavaScript",
-            "createdAt": "2026-12-29T05:59:33+00:00",
-            "stars": 1
-          },
-          {
-            "id": 1516139385,
-            "name": "deep-time-register",
-            "url": "https://github.com/brajesh31-dev/deep-time-register",
-            "description": "Original educational Phanerozoic time atlas using the official ICS June 2026 boundary snapshot, proportional timeline zoom, age probe, period receipts and uncertainty labels.",
-            "language": "JavaScript",
-            "createdAt": "2026-12-29T05:40:00+00:00",
+            "createdAt": "2026-12-29T19:47:42+00:00",
             "stars": 0
           },
           {
-            "id": 1516136238,
-            "name": "umbra-transit-lab",
-            "url": "https://github.com/brajesh31-dev/umbra-transit-lab",
-            "description": "Independent educational exoplanet transit simulator: synthetic light curves, phase folding, candidate period scan and local CSV exploration.",
+            "id": 1517118717,
+            "name": "meter-proof-atelier",
+            "url": "https://github.com/brajesh31-dev/meter-proof-atelier",
+            "description": "Original fictional print proof studio with native meter thresholds, determinate and indeterminate progress, editable bounds, checklist receipts and reversible history.",
             "language": "JavaScript",
-            "createdAt": "2026-12-29T05:36:35+00:00",
+            "createdAt": "2026-12-29T19:37:03+00:00",
             "stars": 0
           },
           {
-            "id": 1516125710,
-            "name": "signature-fold-press-studio",
-            "url": "https://github.com/brajesh31-dev/signature-fold-press-studio",
-            "description": "Original multi-page editorial studio template with a genuine booklet page-imposition workbench, sheet and side inspection, exact page location, sequential view and undo.",
+            "id": 1517108170,
+            "name": "disclosure-folio-press",
+            "url": "https://github.com/brajesh31-dev/disclosure-folio-press",
+            "description": "Original editorial folio studio with native details/summary disclosures, independent and exclusive modes, category filters, ordered receipts and real SVG geometry.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-29T19:26:58+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1517093797,
+            "name": "range-window-press",
+            "url": "https://github.com/brajesh31-dev/range-window-press",
+            "description": "Original ordinal specimen studio with paired native range controls, dependent bounds, exact inclusive-window receipts, local FormData and SVG chart geometry.",
             "language": "HTML",
-            "createdAt": "2026-12-29T05:24:35+00:00",
+            "createdAt": "2026-12-29T19:14:01+00:00",
             "stars": 0
           },
           {
-            "id": 1516114680,
-            "name": "planet-measure-atlas",
-            "url": "https://github.com/brajesh31-dev/planet-measure-atlas",
-            "description": "Original educational planetary comparison atlas using verified NASA equatorial diameter and orbital-period facts, true linear circles and log markers, filters and ratios.",
+            "id": 1517083669,
+            "name": "selection-ledger-atelier",
+            "url": "https://github.com/brajesh31-dev/selection-ledger-atelier",
+            "description": "Original swatch selection studio with genuine native grouped checkboxes, indeterminate states, filter-scoped selection, exact SVG receipts and reversible interaction.",
             "language": "JavaScript",
-            "createdAt": "2026-12-29T05:12:32+00:00",
+            "createdAt": "2026-12-29T19:05:04+00:00",
             "stars": 0
           },
           {
-            "id": 1516100678,
-            "name": "axon-cabinet-object-studio",
-            "url": "https://github.com/brajesh31-dev/axon-cabinet-object-studio",
-            "description": "Original object-design studio template with a native axonometric projection workbench: dimensions, quarter-turns, cap separation, exact vertex inspection and undo.",
+            "id": 1517068060,
+            "name": "table-reading-room",
+            "url": "https://github.com/brajesh31-dev/table-reading-room",
+            "description": "Original print-swatch catalogue studio with native sortable table, stable ties and null handling, real column visibility and priority controls, and keyboard focus retention.",
             "language": "JavaScript",
-            "createdAt": "2026-12-29T04:57:15+00:00",
+            "createdAt": "2026-12-29T18:51:48+00:00",
             "stars": 0
           },
           {
-            "id": 1516090253,
-            "name": "wave-loom-science-lab",
-            "url": "https://github.com/brajesh31-dev/wave-loom-science-lab",
-            "description": "Silent visual educational lab for idealized two-wave superposition, native amplitude, cycles and phase controls, sampled RMS, probe, presets and undo.",
+            "id": 1517056746,
+            "name": "field-rule-press",
+            "url": "https://github.com/brajesh31-dev/field-rule-press",
+            "description": "Original editorial print-proof studio with actual native conditional form validation, accessible error summaries, and interactive geometric sample receipts.",
             "language": "JavaScript",
-            "createdAt": "2026-12-29T04:45:32+00:00",
+            "createdAt": "2026-12-29T18:42:16+00:00",
             "stars": 0
           },
           {
-            "id": 1516078194,
-            "name": "arc-index-sign-studio",
-            "url": "https://github.com/brajesh31-dev/arc-index-sign-studio",
-            "description": "Original responsive exhibition typography studio with an interactive circular glyph layout, accurate SVG positioning, presets, inspection and undo.",
+            "id": 1517045716,
+            "name": "focus-flow-atelier",
+            "url": "https://github.com/brajesh31-dev/focus-flow-atelier",
+            "description": "Original keyboard interaction studio with real DOM and visual order controls, native focus trace, reorder and alignment receipts, and accessible editorial design.",
             "language": "JavaScript",
-            "createdAt": "2026-12-29T04:32:32+00:00",
+            "createdAt": "2026-12-29T18:32:41+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1517033821,
+            "name": "catalan-arc-atelier",
+            "url": "https://github.com/brajesh31-dev/catalan-arc-atelier",
+            "description": "Original combinatorial arc studio with native constrained-path inputs, exact Dyck completion counts, SVG witness proofs, and editorial geometric art.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-29T18:22:53+00:00",
             "stars": 0
           }
         ],
@@ -11299,8 +14031,11 @@
           "baregrid-ui",
           "basalt-dispatch-ui",
           "baseline-grid-studio",
+          "basis-shift-register",
+          "bearing-interval-press",
           "bento-chapter-ui",
           "bias-atelier-ui",
+          "bipartite-match-register",
           "black-clover-fan-ui",
           "bleach-fan-ui",
           "bloom-chamber-controls",
@@ -11312,51 +14047,76 @@
           "caliper-study-ui",
           "canopy-district-lab",
           "caption-register-studio",
+          "carry-column-register",
           "cascade-ledger",
           "cast-and-grain-studio",
+          "catalan-arc-atelier",
           "celadon-detent-ui",
+          "cell-boundary-atelier",
+          "cell-census-lab",
           "celluloid-proof-studio",
           "chase-quoin-ui",
           "chitose-ramune-fan-ui",
           "chroma-crucible-ui",
           "chroma-relay-studio",
           "chromaforge-transit-ui",
+          "chromatic-overprint-archive",
           "cinder-forge-controls",
           "cinderfolio-ui",
           "cinnabar-inlay-ui",
           "classroom-of-the-elite-fan-ui",
           "cold-sato-san-fan-ui",
           "colossuskit-ui",
+          "combination-cabinet-register",
+          "concordance-cabinet-studio",
           "contour-common-fieldnotes",
+          "contour-ink-atlas",
           "contour-splice",
+          "contrast-plate-atelier",
+          "convergent-fraction-register",
           "convvit-vision",
           "coral-reef-controls",
           "counterform-type-specimen",
           "cragforge-3d",
           "crate-circuit",
           "crease-and-carton-studio",
+          "crossreference-exhibition-index",
           "crown-gauge-ui",
+          "cubic-divided-difference-register",
           "cutline-form-studio",
+          "dashline-letterpress-studio",
           "deep-time-register",
           "detective-is-already-dead-fan-ui",
+          "disclosure-folio-press",
+          "dot-screen-register",
           "dotfield-print-bureau",
           "dr-stone-fan-ui",
           "dragon-ball-super-fan-ui",
+          "duotone-specimen-index",
           "echo-grain-observatory",
           "edition-signal-release-journal",
           "eigenspace-pca",
           "enamel-orbit-ui",
           "estuary-archive-ui",
+          "euclidean-tiling-register",
+          "exact-cover-mosaic-register",
+          "factor-lattice-atelier",
           "feldspar-lab-ui",
           "fencecraft-3d",
+          "field-rule-press",
           "fieldplate-gallery-grid",
+          "finite-state-register",
           "firefly-wedding-fan-ui",
           "floramesh-js",
           "focal-drift-controls",
+          "focus-flow-atelier",
+          "foldline-editorial-map",
+          "foldline-paper-atlas",
           "foldwater-ui",
           "folio-trace",
           "foliodepth-ui",
           "forme-press-issue-desk",
+          "fraction-mosaic-register",
           "frame-index-darkroom",
           "framepulse-3d",
           "freewheel-studio-ui",
@@ -11367,6 +14127,8 @@
           "glasswater-habitat-ui",
           "glint-relay-controls",
           "glyph-sieve",
+          "graph-colour-register",
+          "grapheme-field-register",
           "grit-type-controls",
           "halation-bench-ui",
           "halftone-relay-ui",
@@ -11379,9 +14141,14 @@
           "ink-impact-controls",
           "ink-impact-ui",
           "ink-meridian-ui",
+          "inlay-field-specimen",
+          "integer-partition-register",
           "interval-motion-workbench",
           "ion-canticle-ui",
+          "iris-aperture-studio",
           "iris-cabinet-ui",
+          "isometric-cabinet-studio",
+          "isotope-mass-register",
           "jaadugar-fan-ui",
           "join-kiln",
           "jubilee-toon-controls",
@@ -11403,29 +14170,40 @@
           "lantern-ledger-ui",
           "lantern-market-ui",
           "lapis-orrery-ui",
+          "lattice-letter-studio",
+          "lattice-triangle-register",
+          "leafbound-reading-room",
+          "leap-cycle-register",
           "ledge-lime-studio-template",
           "lenticular-folio-studio",
+          "linebreak-folio-studio",
           "linseed-foundry-ui",
+          "loom-draft-atelier",
           "loop-foundry-ledger",
           "love-unseen-fan-ui",
           "lumen-weir-ui",
           "macrolens-ai",
+          "magic-sum-register",
           "magical-girl-raising-project-restart-fan-ui",
           "marble-flux-controls",
           "margin-press-casebook",
           "mark-and-measure-identity-manual",
           "marrowtide-ui",
           "masonkit-ui",
+          "meter-proof-atelier",
           "mezzotint-rail-ui",
           "mica-assembly-ui",
           "mica-rain-ui",
           "mineral-relay-ui",
           "mintcoil-arcade-controls",
+          "modal-folio-chamber",
+          "moire-plate-studio",
           "monsoon-terminal-ui",
           "moonkiln-ui",
           "mori-neko-cafe-ui",
           "mosaic-relay-puzzle-lab",
           "moss-circuit-ui",
+          "necklace-orbit-register",
           "neighborhood-park-commons",
           "night-arc-carousel",
           "nimbus-field-ui",
@@ -11436,10 +14214,12 @@
           "oralvision-ai",
           "orbit-loom-ui",
           "orbital-herbarium-index",
+          "pairing-proof-lab",
           "paperline-studio-template",
           "papersignal-ui",
           "peelward-ui",
           "pelagic-observation-atlas",
+          "permutation-rank-register",
           "petal-meridian-atlas",
           "pixel-fold-lab",
           "pixel-verb-ui",
@@ -11447,26 +14227,33 @@
           "platemark-relief-studio",
           "pocketfold-ui",
           "polar-opposites-fan-ui",
+          "polynomial-difference-register",
+          "polynomial-interpolation-register",
           "porcelain-parcel-ui",
           "porcelain-traverse-ui",
           "prism-peg-puzzle-lab",
           "proofline-workshop",
           "pulpkit-ui",
           "quadrant-seal-puzzle-lab",
+          "radial-rosette-archive",
           "rain-ledger-observatory",
           "rainprint-press-ui",
           "rainroot-season-lab",
           "rally-panel-ui",
           "ramparts-of-ice-fan-ui",
+          "range-window-press",
           "ranma-half-fan-ui",
           "recall-cabinet",
           "recoil-frame-controls",
           "recurledger",
+          "refraction-grid-studio",
           "register-tile-workshop",
           "relay-canopy-ui",
           "relickit-ui",
           "repeat-room-pattern-studio",
+          "residue-alignment-register",
           "rezero-fan-ui",
+          "rill-relief-studio",
           "rime-atrium-ui",
           "rivet-aspect-ui",
           "rootway-puzzle-lab",
@@ -11475,10 +14262,12 @@
           "sable-observatory-ui",
           "sample-tally",
           "sashiko-thread-controls",
+          "scale-ladder-atlas",
           "schema-sentry-ledger",
           "schemforge",
           "screenprint-relay-ui",
           "sealcurrent-ui",
+          "selection-ledger-atelier",
           "selenite-phase-register",
           "servo-foundry-ui",
           "session-spool",
@@ -11487,6 +14276,7 @@
           "shotreel-3d",
           "signal-atlas-ui",
           "signature-fold-press-studio",
+          "silhouette-offset-studio",
           "silvergrain-lab-ui",
           "sketchdeck-studio",
           "skillforge-ai",
@@ -11496,14 +14286,18 @@
           "sora-observatory-ui",
           "specimen-meridian-ui",
           "spine-room-press",
+          "spline-press-studio",
           "sprite-surge-controls",
+          "square-operator-register",
           "stencilkit-ui",
+          "storyboard-continuity-studio",
           "strata-cabinet-controls",
           "strata-roll",
           "student-council-fan-ui",
           "sunfold-almanac",
           "swatch-relief-ui",
           "swatch-wave-ui",
+          "table-reading-room",
           "tandem-ink-poster-lab",
           "taskforge-ai",
           "terracotta-spindle-ui",
@@ -11514,6 +14308,7 @@
           "tideglass-ui",
           "tidepost-gazette-ui",
           "timbergrid-studio",
+          "time-slot-folio",
           "transfer-loom",
           "type-reveal-studio",
           "umbra-light-studio",
@@ -11529,6 +14324,7 @@
           "wave-loom-science-lab",
           "weft-register-studio",
           "wild-last-boss-fan-ui",
+          "winding-proof-studio",
           "windowlight-ui",
           "wistoria-fan-ui",
           "witch-hat-atelier-fan-ui",
@@ -11539,11 +14335,11 @@
         "languages": [
           {
             "name": "JavaScript",
-            "repositories": 209
+            "repositories": 246
           },
           {
             "name": "HTML",
-            "repositories": 46
+            "repositories": 73
           },
           {
             "name": "Python",
@@ -11572,8 +14368,8 @@
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-29T07:09:55+00:00",
-      "lastSuccessfulAt": "2026-12-29T07:09:55+00:00",
+      "lastAttemptedAt": "2026-12-29T19:58:56+00:00",
+      "lastSuccessfulAt": "2026-12-29T19:58:56+00:00",
       "errorCategory": null,
       "data": {
         "total": 68,
@@ -11584,7 +14380,7 @@
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-29T07:09:55+00:00",
+      "lastAttemptedAt": "2026-12-29T19:58:56+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar",
       "data": {
@@ -11934,8 +14730,8 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-29T07:09:55+00:00",
-      "lastSuccessfulAt": "2026-12-29T07:09:55+00:00",
+      "lastAttemptedAt": "2026-12-29T19:58:56+00:00",
+      "lastSuccessfulAt": "2026-12-29T19:58:56+00:00",
       "errorCategory": null,
       "data": {
         "packages": [
@@ -15917,8 +18713,8 @@
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-29T07:09:55+00:00",
-      "lastSuccessfulAt": "2026-12-29T07:09:55+00:00",
+      "lastAttemptedAt": "2026-12-29T19:58:56+00:00",
+      "lastSuccessfulAt": "2026-12-29T19:58:56+00:00",
       "errorCategory": null,
       "data": {
         "from": "2026-09-30",
@@ -16677,12 +19473,12 @@
           1626,
           36013,
           7421,
-          0
+          2557
         ],
         "totals": {
-          "7": 74974,
-          "30": 220834,
-          "90": 221205
+          "7": 77531,
+          "30": 223391,
+          "90": 223762
         }
       }
     }
@@ -16691,8 +19487,8 @@
     "releases": {
       "source": "GitHub public releases",
       "status": "current",
-      "lastAttemptedAt": "2026-12-29T07:45:37+00:00",
-      "lastSuccessfulAt": "2026-12-29T07:45:37+00:00",
+      "lastAttemptedAt": "2026-12-29T20:34:46+00:00",
+      "lastSuccessfulAt": "2026-12-29T20:34:46+00:00",
       "errorCategory": null,
       "data": [
         {
@@ -30508,39 +33304,39 @@
     "workflows": {
       "source": "GitHub public workflow results",
       "status": "current",
-      "lastAttemptedAt": "2026-12-29T07:45:37+00:00",
-      "lastSuccessfulAt": "2026-12-29T07:45:37+00:00",
+      "lastAttemptedAt": "2026-12-29T20:34:46+00:00",
+      "lastSuccessfulAt": "2026-12-29T20:34:46+00:00",
       "errorCategory": null,
       "data": [
         {
           "name": "Deploy Developer Universe",
-          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/52475034307",
+          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/52563313831",
           "conclusion": "success",
-          "updatedAt": "2026-12-29T07:43:19Z"
+          "updatedAt": "2026-12-29T16:25:29Z"
         },
         {
-          "name": "Koi",
-          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/52474931152",
+          "name": "Engineering Journal — Medium Refresh",
+          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/52563237426",
           "conclusion": "success",
-          "updatedAt": "2026-12-29T07:42:19Z"
+          "updatedAt": "2026-12-29T16:25:11Z"
         },
         {
           "name": "Deploy Developer Universe",
-          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/52425716548",
+          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/52543154877",
           "conclusion": "success",
-          "updatedAt": "2026-12-29T01:33:27Z"
+          "updatedAt": "2026-12-29T14:38:49Z"
         },
         {
           "name": "Contribution Snake",
-          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/52425645884",
+          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/52543076299",
           "conclusion": "success",
-          "updatedAt": "2026-12-29T01:31:00Z"
+          "updatedAt": "2026-12-29T14:37:39Z"
         },
         {
           "name": "Deploy Developer Universe",
-          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/52422039310",
+          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/52531196650",
           "conclusion": "success",
-          "updatedAt": "2026-12-29T01:05:06Z"
+          "updatedAt": "2026-12-29T13:31:58Z"
         }
       ]
     }
@@ -30585,7 +33381,7 @@
     "daily": {
       "source": "GitHub GraphQL contribution detail",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-29T07:49:11+00:00",
+      "lastAttemptedAt": "2026-12-29T20:38:16+00:00",
       "lastSuccessfulAt": "2026-12-16T08:37:53+00:00",
       "errorCategory": "restricted_calendar",
       "data": {
@@ -32380,8 +35176,8 @@
     "external": {
       "source": "GitHub public issue/PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-29T07:49:11+00:00",
-      "lastSuccessfulAt": "2026-12-29T07:49:11+00:00",
+      "lastAttemptedAt": "2026-12-29T20:38:16+00:00",
+      "lastSuccessfulAt": "2026-12-29T20:38:16+00:00",
       "errorCategory": null,
       "data": {
         "counts": {
@@ -32400,15 +35196,15 @@
     "health": {
       "source": "GitHub default-branch tree checks",
       "status": "current",
-      "lastAttemptedAt": "2026-12-29T07:49:11+00:00",
-      "lastSuccessfulAt": "2026-12-29T07:49:11+00:00",
+      "lastAttemptedAt": "2026-12-29T20:38:16+00:00",
+      "lastSuccessfulAt": "2026-12-29T20:38:16+00:00",
       "errorCategory": null,
       "data": [
         {
           "id": 1471106616,
           "name": "brajesh31-dev",
           "signature": [
-            "2026-12-29T07:42:16+00:00",
+            "2026-12-29T14:37:36+00:00",
             "main",
             "brajesh31-dev/brajesh31-dev"
           ],
@@ -32472,7 +35268,7 @@
           "id": 1483906437,
           "name": "Portfolio-Genesis",
           "signature": [
-            "2026-12-29T00:15:58+00:00",
+            "2026-12-29T11:30:16+00:00",
             "main",
             "brajesh31-dev/Portfolio-Genesis"
           ],
@@ -32568,7 +35364,7 @@
           "id": 1484616590,
           "name": "FailureLens-AI",
           "signature": [
-            "2026-12-15T12:08:58+00:00",
+            "2026-12-29T09:18:29+00:00",
             "main",
             "brajesh31-dev/FailureLens-AI"
           ],
@@ -33896,7 +36692,7 @@
           "id": 1497142387,
           "name": "floramesh-js",
           "signature": [
-            "2026-12-22T13:54:54+00:00",
+            "2026-12-29T13:54:42+00:00",
             "main",
             "brajesh31-dev/floramesh-js"
           ],
@@ -34616,7 +37412,7 @@
           "id": 1507130447,
           "name": "koma-press-ui",
           "signature": [
-            "2026-12-26T14:46:47+00:00",
+            "2026-12-29T13:06:12+00:00",
             "main",
             "brajesh31-dev/koma-press-ui"
           ],
@@ -35784,7 +38580,7 @@
           "id": 1514462070,
           "name": "threadwing-puppet-controls",
           "signature": [
-            "2026-12-28T19:20:08+00:00",
+            "2026-12-29T09:03:02+00:00",
             "main",
             "brajesh31-dev/threadwing-puppet-controls"
           ],
@@ -35880,7 +38676,7 @@
           "id": 1514575144,
           "name": "strata-cabinet-controls",
           "signature": [
-            "2026-12-28T19:19:33+00:00",
+            "2026-12-29T08:58:52+00:00",
             "main",
             "brajesh31-dev/strata-cabinet-controls"
           ],
@@ -36488,7 +39284,7 @@
           "id": 1515606690,
           "name": "sashiko-thread-controls",
           "signature": [
-            "2026-12-29T04:22:12+00:00",
+            "2026-12-29T09:03:05+00:00",
             "main",
             "brajesh31-dev/sashiko-thread-controls"
           ],
@@ -37064,9 +39860,1049 @@
           "id": 1516265687,
           "name": "iris-aperture-studio",
           "signature": [
-            "2026-12-29T07:47:50+00:00",
+            "2026-12-29T08:16:04+00:00",
             "main",
             "brajesh31-dev/iris-aperture-studio"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516305399,
+          "name": "scale-ladder-atlas",
+          "signature": [
+            "2026-12-29T08:27:17+00:00",
+            "main",
+            "brajesh31-dev/scale-ladder-atlas"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516319033,
+          "name": "rill-relief-studio",
+          "signature": [
+            "2026-12-29T08:41:17+00:00",
+            "main",
+            "brajesh31-dev/rill-relief-studio"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516334628,
+          "name": "grapheme-field-register",
+          "signature": [
+            "2026-12-29T08:54:31+00:00",
+            "main",
+            "brajesh31-dev/grapheme-field-register"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516349529,
+          "name": "leafbound-reading-room",
+          "signature": [
+            "2026-12-29T09:09:45+00:00",
+            "main",
+            "brajesh31-dev/leafbound-reading-room"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516366201,
+          "name": "dot-screen-register",
+          "signature": [
+            "2026-12-29T09:22:20+00:00",
+            "main",
+            "brajesh31-dev/dot-screen-register"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516380441,
+          "name": "spline-press-studio",
+          "signature": [
+            "2026-12-29T09:36:45+00:00",
+            "main",
+            "brajesh31-dev/spline-press-studio"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516395863,
+          "name": "leap-cycle-register",
+          "signature": [
+            "2026-12-29T09:47:51+00:00",
+            "main",
+            "brajesh31-dev/leap-cycle-register"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516406637,
+          "name": "foldline-editorial-map",
+          "signature": [
+            "2026-12-29T09:57:55+00:00",
+            "main",
+            "brajesh31-dev/foldline-editorial-map"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516418960,
+          "name": "fraction-mosaic-register",
+          "signature": [
+            "2026-12-29T10:09:03+00:00",
+            "main",
+            "brajesh31-dev/fraction-mosaic-register"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516431380,
+          "name": "dashline-letterpress-studio",
+          "signature": [
+            "2026-12-29T10:20:24+00:00",
+            "main",
+            "brajesh31-dev/dashline-letterpress-studio"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516443920,
+          "name": "combination-cabinet-register",
+          "signature": [
+            "2026-12-29T10:31:08+00:00",
+            "main",
+            "brajesh31-dev/combination-cabinet-register"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516455209,
+          "name": "crossreference-exhibition-index",
+          "signature": [
+            "2026-12-29T10:41:55+00:00",
+            "main",
+            "brajesh31-dev/crossreference-exhibition-index"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516469859,
+          "name": "carry-column-register",
+          "signature": [
+            "2026-12-29T10:53:19+00:00",
+            "main",
+            "brajesh31-dev/carry-column-register"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516480800,
+          "name": "contrast-plate-atelier",
+          "signature": [
+            "2026-12-29T11:04:18+00:00",
+            "main",
+            "brajesh31-dev/contrast-plate-atelier"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516492359,
+          "name": "basis-shift-register",
+          "signature": [
+            "2026-12-29T11:18:43+00:00",
+            "main",
+            "brajesh31-dev/basis-shift-register"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516507583,
+          "name": "linebreak-folio-studio",
+          "signature": [
+            "2026-12-29T11:31:46+00:00",
+            "main",
+            "brajesh31-dev/linebreak-folio-studio"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516523037,
+          "name": "polynomial-difference-register",
+          "signature": [
+            "2026-12-29T11:44:27+00:00",
+            "main",
+            "brajesh31-dev/polynomial-difference-register"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516535765,
+          "name": "refraction-grid-studio",
+          "signature": [
+            "2026-12-29T11:53:53+00:00",
+            "main",
+            "brajesh31-dev/refraction-grid-studio"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516547269,
+          "name": "graph-colour-register",
+          "signature": [
+            "2026-12-29T12:06:59+00:00",
+            "main",
+            "brajesh31-dev/graph-colour-register"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516562959,
+          "name": "contour-ink-atlas",
+          "signature": [
+            "2026-12-29T12:18:29+00:00",
+            "main",
+            "brajesh31-dev/contour-ink-atlas"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516575679,
+          "name": "finite-state-register",
+          "signature": [
+            "2026-12-29T12:28:43+00:00",
+            "main",
+            "brajesh31-dev/finite-state-register"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516588400,
+          "name": "cell-boundary-atelier",
+          "signature": [
+            "2026-12-29T12:39:48+00:00",
+            "main",
+            "brajesh31-dev/cell-boundary-atelier"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516600674,
+          "name": "permutation-rank-register",
+          "signature": [
+            "2026-12-29T12:52:58+00:00",
+            "main",
+            "brajesh31-dev/permutation-rank-register"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516617129,
+          "name": "loom-draft-atelier",
+          "signature": [
+            "2026-12-29T13:06:36+00:00",
+            "main",
+            "brajesh31-dev/loom-draft-atelier"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516633999,
+          "name": "integer-partition-register",
+          "signature": [
+            "2026-12-29T13:19:23+00:00",
+            "main",
+            "brajesh31-dev/integer-partition-register"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516647869,
+          "name": "moire-plate-studio",
+          "signature": [
+            "2026-12-29T13:30:41+00:00",
+            "main",
+            "brajesh31-dev/moire-plate-studio"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516661646,
+          "name": "polynomial-interpolation-register",
+          "signature": [
+            "2026-12-29T13:41:37+00:00",
+            "main",
+            "brajesh31-dev/polynomial-interpolation-register"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516676758,
+          "name": "storyboard-continuity-studio",
+          "signature": [
+            "2026-12-29T13:56:43+00:00",
+            "main",
+            "brajesh31-dev/storyboard-continuity-studio"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516696104,
+          "name": "euclidean-tiling-register",
+          "signature": [
+            "2026-12-29T14:07:45+00:00",
+            "main",
+            "brajesh31-dev/euclidean-tiling-register"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516712374,
+          "name": "lattice-letter-studio",
+          "signature": [
+            "2026-12-29T14:24:29+00:00",
+            "main",
+            "brajesh31-dev/lattice-letter-studio"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516733019,
+          "name": "residue-alignment-register",
+          "signature": [
+            "2026-12-29T14:36:20+00:00",
+            "main",
+            "brajesh31-dev/residue-alignment-register"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516748391,
+          "name": "foldline-paper-atlas",
+          "signature": [
+            "2026-12-29T14:51:04+00:00",
+            "main",
+            "brajesh31-dev/foldline-paper-atlas"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516767032,
+          "name": "bipartite-match-register",
+          "signature": [
+            "2026-12-29T14:59:51+00:00",
+            "main",
+            "brajesh31-dev/bipartite-match-register"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516778924,
+          "name": "isometric-cabinet-studio",
+          "signature": [
+            "2026-12-29T15:10:04+00:00",
+            "main",
+            "brajesh31-dev/isometric-cabinet-studio"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516792165,
+          "name": "cubic-divided-difference-register",
+          "signature": [
+            "2026-12-29T15:18:55+00:00",
+            "main",
+            "brajesh31-dev/cubic-divided-difference-register"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516803404,
+          "name": "chromatic-overprint-archive",
+          "signature": [
+            "2026-12-29T15:29:11+00:00",
+            "main",
+            "brajesh31-dev/chromatic-overprint-archive"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516818249,
+          "name": "lattice-triangle-register",
+          "signature": [
+            "2026-12-29T15:38:23+00:00",
+            "main",
+            "brajesh31-dev/lattice-triangle-register"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516830595,
+          "name": "radial-rosette-archive",
+          "signature": [
+            "2026-12-29T15:49:26+00:00",
+            "main",
+            "brajesh31-dev/radial-rosette-archive"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516844215,
+          "name": "exact-cover-mosaic-register",
+          "signature": [
+            "2026-12-29T15:58:26+00:00",
+            "main",
+            "brajesh31-dev/exact-cover-mosaic-register"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516857998,
+          "name": "duotone-specimen-index",
+          "signature": [
+            "2026-12-29T16:10:35+00:00",
+            "main",
+            "brajesh31-dev/duotone-specimen-index"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516872024,
+          "name": "necklace-orbit-register",
+          "signature": [
+            "2026-12-29T16:19:05+00:00",
+            "main",
+            "brajesh31-dev/necklace-orbit-register"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516883087,
+          "name": "silhouette-offset-studio",
+          "signature": [
+            "2026-12-29T16:32:24+00:00",
+            "main",
+            "brajesh31-dev/silhouette-offset-studio"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516900071,
+          "name": "magic-sum-register",
+          "signature": [
+            "2026-12-29T16:42:24+00:00",
+            "main",
+            "brajesh31-dev/magic-sum-register"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516912981,
+          "name": "concordance-cabinet-studio",
+          "signature": [
+            "2026-12-29T16:52:58+00:00",
+            "main",
+            "brajesh31-dev/concordance-cabinet-studio"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516928698,
+          "name": "pairing-proof-lab",
+          "signature": [
+            "2026-12-29T17:05:48+00:00",
+            "main",
+            "brajesh31-dev/pairing-proof-lab"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516943528,
+          "name": "inlay-field-specimen",
+          "signature": [
+            "2026-12-29T17:16:35+00:00",
+            "main",
+            "brajesh31-dev/inlay-field-specimen"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516956311,
+          "name": "cell-census-lab",
+          "signature": [
+            "2026-12-29T17:27:31+00:00",
+            "main",
+            "brajesh31-dev/cell-census-lab"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516970180,
+          "name": "winding-proof-studio",
+          "signature": [
+            "2026-12-29T17:39:52+00:00",
+            "main",
+            "brajesh31-dev/winding-proof-studio"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516985215,
+          "name": "convergent-fraction-register",
+          "signature": [
+            "2026-12-29T17:49:42+00:00",
+            "main",
+            "brajesh31-dev/convergent-fraction-register"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516999632,
+          "name": "bearing-interval-press",
+          "signature": [
+            "2026-12-29T18:00:41+00:00",
+            "main",
+            "brajesh31-dev/bearing-interval-press"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1517010062,
+          "name": "factor-lattice-atelier",
+          "signature": [
+            "2026-12-29T18:10:09+00:00",
+            "main",
+            "brajesh31-dev/factor-lattice-atelier"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1517021114,
+          "name": "square-operator-register",
+          "signature": [
+            "2026-12-29T18:20:54+00:00",
+            "main",
+            "brajesh31-dev/square-operator-register"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1517033821,
+          "name": "catalan-arc-atelier",
+          "signature": [
+            "2026-12-29T18:30:23+00:00",
+            "main",
+            "brajesh31-dev/catalan-arc-atelier"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1517045716,
+          "name": "focus-flow-atelier",
+          "signature": [
+            "2026-12-29T18:40:14+00:00",
+            "main",
+            "brajesh31-dev/focus-flow-atelier"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1517056746,
+          "name": "field-rule-press",
+          "signature": [
+            "2026-12-29T18:49:31+00:00",
+            "main",
+            "brajesh31-dev/field-rule-press"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1517068060,
+          "name": "table-reading-room",
+          "signature": [
+            "2026-12-29T19:02:38+00:00",
+            "main",
+            "brajesh31-dev/table-reading-room"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1517083669,
+          "name": "selection-ledger-atelier",
+          "signature": [
+            "2026-12-29T19:11:52+00:00",
+            "main",
+            "brajesh31-dev/selection-ledger-atelier"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1517093797,
+          "name": "range-window-press",
+          "signature": [
+            "2026-12-29T19:23:00+00:00",
+            "main",
+            "brajesh31-dev/range-window-press"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1517108170,
+          "name": "disclosure-folio-press",
+          "signature": [
+            "2026-12-29T19:33:44+00:00",
+            "main",
+            "brajesh31-dev/disclosure-folio-press"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1517118717,
+          "name": "meter-proof-atelier",
+          "signature": [
+            "2026-12-29T19:44:04+00:00",
+            "main",
+            "brajesh31-dev/meter-proof-atelier"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1517130686,
+          "name": "modal-folio-chamber",
+          "signature": [
+            "2026-12-29T19:54:16+00:00",
+            "main",
+            "brajesh31-dev/modal-folio-chamber"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1517140624,
+          "name": "time-slot-folio",
+          "signature": [
+            "2026-12-29T20:06:42+00:00",
+            "main",
+            "brajesh31-dev/time-slot-folio"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1517154523,
+          "name": "specimen-key-cabinet",
+          "signature": [
+            "2026-12-29T20:16:33+00:00",
+            "main",
+            "brajesh31-dev/specimen-key-cabinet"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1517164861,
+          "name": "proof-packet-reader",
+          "signature": [
+            "2026-12-29T20:26:43+00:00",
+            "main",
+            "brajesh31-dev/proof-packet-reader"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1517175511,
+          "name": "popover-plate-register",
+          "signature": [
+            "2026-12-29T20:34:53+00:00",
+            "main",
+            "brajesh31-dev/popover-plate-register"
           ],
           "checks": [
             true,
@@ -37081,8 +40917,8 @@
     "awesome": {
       "source": "Existing Awesome GitHub Stats provider",
       "status": "current",
-      "lastAttemptedAt": "2026-12-29T07:49:11+00:00",
-      "lastSuccessfulAt": "2026-12-29T07:49:11+00:00",
+      "lastAttemptedAt": "2026-12-29T20:38:16+00:00",
+      "lastSuccessfulAt": "2026-12-29T20:38:16+00:00",
       "errorCategory": null,
       "data": true
     }
