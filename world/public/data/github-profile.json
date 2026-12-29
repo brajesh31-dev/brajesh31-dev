@@ -1,13 +1,697 @@
 {
-  "generatedAt": "2026-12-28T14:12:52.696Z",
+  "generatedAt": "2026-12-29T13:30:39.825Z",
   "source": "GitHub REST API public profile and repositories",
   "profile": {
     "login": "brajesh31-dev",
-    "publicRepos": 245,
-    "followers": 69,
+    "publicRepos": 318,
+    "followers": 71,
     "following": 120
   },
   "repositories": [
+    {
+      "name": "moire-plate-studio",
+      "url": "https://github.com/brajesh31-dev/moire-plate-studio",
+      "description": "An original editorial graphic-design template and virtual grating workbench with responsive SVG geometry, controllable angle, spacing, offset and layer visibility.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T13:23:19Z"
+    },
+    {
+      "name": "contour-ink-atlas",
+      "url": "https://github.com/brajesh31-dev/contour-ink-atlas",
+      "description": "An original print-design atlas with interactive synthetic contour interpolation, exact piecewise-affine geometry and a curated field-plate archive. No real map data.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-29T13:12:12Z"
+    },
+    {
+      "name": "integer-partition-register",
+      "url": "https://github.com/brajesh31-dev/integer-partition-register",
+      "description": "An original educational integer-partition register with exact bounded counts, catalogue selection, and interactive Ferrers and conjugate diagrams using native controls.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T13:12:12Z"
+    },
+    {
+      "name": "loom-draft-atelier",
+      "url": "https://github.com/brajesh31-dev/loom-draft-atelier",
+      "description": "An original textile-inspired editorial template and virtual drawdown bench with 64 live SVG crossings, editable synthetic tie-up patterns, accessibility and responsive layouts.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T12:58:02Z"
+    },
+    {
+      "name": "refraction-grid-studio",
+      "url": "https://github.com/brajesh31-dev/refraction-grid-studio",
+      "description": "An original image-making studio with interactive synthetic radial grid deformation, exact normalized geometry, SVG field studies and an editorial specimen archive. Not a camera calibration tool.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-29T12:47:51Z"
+    },
+    {
+      "name": "permutation-rank-register",
+      "url": "https://github.com/brajesh31-dev/permutation-rank-register",
+      "description": "An original educational six-tile permutation register: reorder symbols, inspect exact lexicographic ranks and inverses, with native controls and actual SVG ribbons.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T12:46:52Z"
+    },
+    {
+      "name": "cell-boundary-atelier",
+      "url": "https://github.com/brajesh31-dev/cell-boundary-atelier",
+      "description": "An original geometric print atelier with interactive synthetic Voronoi cells, precise polygon clipping, native site offsets and a curated graphic archive. No geographic data.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T12:33:58Z"
+    },
+    {
+      "name": "finite-state-register",
+      "url": "https://github.com/brajesh31-dev/finite-state-register",
+      "description": "An original educational three-state automaton workbench: edit a toy binary transition table, inspect exact traces and interact with state diagrams using native controls.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T12:23:18Z"
+    },
+    {
+      "name": "linebreak-folio-studio",
+      "url": "https://github.com/brajesh31-dev/linebreak-folio-studio",
+      "description": "An original editorial line-breaking workbench: compare greedy and globally optimized line partitions with exact spacing costs, native controls and a responsive specimen archive.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-29T12:22:17Z"
+    },
+    {
+      "name": "graph-colour-register",
+      "url": "https://github.com/brajesh31-dev/graph-colour-register",
+      "description": "An original five-vertex graph-colouring workbench: toggle edges, inspect exact minimum colourings and trial conflicts with native controls and actual graph diagrams.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T11:58:49Z"
+    },
+    {
+      "name": "contrast-plate-atelier",
+      "url": "https://github.com/brajesh31-dev/contrast-plate-atelier",
+      "description": "Original editorial color-proof studio template with real sRGB relative luminance, dynamic contrast matrix, native typography preview and independent arithmetic verification.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-29T11:57:36Z"
+    },
+    {
+      "name": "polynomial-difference-register",
+      "url": "https://github.com/brajesh31-dev/polynomial-difference-register",
+      "description": "An original educational finite-difference workbench: build bounded integer polynomials, inspect exact difference triangles and compare declared next values with interactive sample plots.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T11:36:47Z"
+    },
+    {
+      "name": "crossreference-exhibition-index",
+      "url": "https://github.com/brajesh31-dev/crossreference-exhibition-index",
+      "description": "Original graphic exhibition website template with eight original specimens, exact multi-facet union/intersection filtering, contextual tag counts and transparent related-item ranking.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-29T11:35:01Z"
+    },
+    {
+      "name": "dashline-letterpress-studio",
+      "url": "https://github.com/brajesh31-dev/dashline-letterpress-studio",
+      "description": "Original graphic-design studio template with a real continuous polyline dash-and-phase workbench, exact SVG subpaths, coverage receipts and independent geometry tests.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-29T11:13:24Z"
+    },
+    {
+      "name": "basis-shift-register",
+      "url": "https://github.com/brajesh31-dev/basis-shift-register",
+      "description": "Original educational linear-map register with exact integer 2×2 matrices, real SVG basis vectors and transformed shapes, determinant and rank receipts, independent exhaustive tests.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T11:08:25Z"
+    },
+    {
+      "name": "foldline-editorial-map",
+      "url": "https://github.com/brajesh31-dev/foldline-editorial-map",
+      "description": "Original editorial design studio template with a functional symbolic foldout panel map, mirrored face layout, logical reading order, independent mapping tests and original artwork.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-29T10:51:22Z"
+    },
+    {
+      "name": "carry-column-register",
+      "url": "https://github.com/brajesh31-dev/carry-column-register",
+      "description": "Original educational radix-addition register with exact digit columns, carry-in/out, validated operands, native interactive controls and independent BigInt exhaustive tests.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T10:48:32Z"
+    },
+    {
+      "name": "spline-press-studio",
+      "url": "https://github.com/brajesh31-dev/spline-press-studio",
+      "description": "Original abstract graphic specimen portfolio with a real spatial cubic Bézier subdivision bench, exact SVG curve segments, accessible native controls and original line studies.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-29T10:28:18Z"
+    },
+    {
+      "name": "combination-cabinet-register",
+      "url": "https://github.com/brajesh31-dev/combination-cabinet-register",
+      "description": "Original educational combinatorics register with exact unordered k-subsets, lexicographic catalogue, interactive specimen tiles, complement lookup and independent exhaustive tests.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T10:24:56Z"
+    },
+    {
+      "name": "fraction-mosaic-register",
+      "url": "https://github.com/brajesh31-dev/fraction-mosaic-register",
+      "description": "Original interactive mathematics register for exact fraction equivalence, comparison and shared denominators with actual equal-whole mosaics and independent exhaustive tests.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T10:02:38Z"
+    },
+    {
+      "name": "leafbound-reading-room",
+      "url": "https://github.com/brajesh31-dev/leafbound-reading-room",
+      "description": "Original fictional small-press catalogue and interactive reading-allotment workbench with exact page ranges, ordered selection, daily budget controls, and distinct illustrated book covers.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-29T10:00:52Z"
+    },
+    {
+      "name": "leap-cycle-register",
+      "url": "https://github.com/brajesh31-dev/leap-cycle-register",
+      "description": "Original educational Gregorian calendar arithmetic register with exact date receipts, actual month grids, a 400-year leap cycle visualizer and independent UTC oracle tests.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T09:44:00Z"
+    },
+    {
+      "name": "rill-relief-studio",
+      "url": "https://github.com/brajesh31-dev/rill-relief-studio",
+      "description": "Original abstract relief-art editorial gallery with a real tile-threshold bench, coverage and four-neighbor connected regions, accessible native controls and original SVG studies.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-29T09:33:34Z"
+    },
+    {
+      "name": "dot-screen-register",
+      "url": "https://github.com/brajesh31-dev/dot-screen-register",
+      "description": "Original educational raster halftone register with exact mathematical ordered dithering, synthetic grayscale fields, actual SVG pixel comparisons, accessible controls and independent model oracles.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T09:15:58Z"
+    },
+    {
+      "name": "grapheme-field-register",
+      "url": "https://github.com/brajesh31-dev/grapheme-field-register",
+      "description": "Original educational Unicode text register with local grapheme segmentation, explicit normalization, exact code-point and UTF-8 byte receipts, accessible native controls and independent test fixtures.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T08:47:34Z"
+    },
+    {
+      "name": "iris-aperture-studio",
+      "url": "https://github.com/brajesh31-dev/iris-aperture-studio",
+      "description": "Original optical design exhibition and mathematical polygon aperture bench with actual SVG geometry, area and circle-fraction comparisons, accessible native controls and original graphic studies.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-29T08:44:25Z"
+    },
+    {
+      "name": "scale-ladder-atlas",
+      "url": "https://github.com/brajesh31-dev/scale-ladder-atlas",
+      "description": "Original educational exact SI length-prefix conversion atlas with all 25 meter units, a comparative logarithmic ruler, accessible interactive controls and independent decimal arithmetic tests.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T08:21:12Z"
+    },
+    {
+      "name": "chroma-relay-studio",
+      "url": "https://github.com/brajesh31-dev/chroma-relay-studio",
+      "description": "Original digital color-design studio and interactive two-layer compositing bench, comparing encoded sRGB and linear-light alpha with real SVG swatches, native controls and editorial case studies.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-29T08:09:28Z"
+    },
+    {
+      "name": "isotope-mass-register",
+      "url": "https://github.com/brajesh31-dev/isotope-mass-register",
+      "description": "Original stable-isotope teaching notebook with official NIST and CIAAW data, conserved hypothetical atom counts, weighted mean mass and proportional SVG comparisons. Educational arithmetic, not a laboratory tool.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T07:27:23Z"
+    },
+    {
+      "name": "hatch-register-studio",
+      "url": "https://github.com/brajesh31-dev/hatch-register-studio",
+      "description": "Original editorial print exhibition and interactive geometric hatch-line workbench with precise clipping, angle and spacing controls, accessible native inputs and responsive SVG artwork.",
+      "stars": 1,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T07:09:04Z"
+    },
+    {
+      "name": "selenite-phase-register",
+      "url": "https://github.com/brajesh31-dev/selenite-phase-register",
+      "description": "Original educational lunar illumination geometry lab with adjustable phase angle, mathematical SVG disk, inverse fraction comparison and accessible native controls. Synthetic angles only, not an ephemeris.",
+      "stars": 1,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T07:09:03Z"
+    },
+    {
+      "name": "signature-fold-press-studio",
+      "url": "https://github.com/brajesh31-dev/signature-fold-press-studio",
+      "description": "Original multi-page editorial studio template with a genuine booklet page-imposition workbench, sheet and side inspection, exact page location, sequential view and undo.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-29T06:25:56Z"
+    },
+    {
+      "name": "deep-time-register",
+      "url": "https://github.com/brajesh31-dev/deep-time-register",
+      "description": "Original educational Phanerozoic time atlas using the official ICS June 2026 boundary snapshot, proportional timeline zoom, age probe, period receipts and uncertainty labels.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T05:41:30Z"
+    },
+    {
+      "name": "umbra-transit-lab",
+      "url": "https://github.com/brajesh31-dev/umbra-transit-lab",
+      "description": "Independent educational exoplanet transit simulator: synthetic light curves, phase folding, candidate period scan and local CSV exploration.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T05:38:53Z"
+    },
+    {
+      "name": "planet-measure-atlas",
+      "url": "https://github.com/brajesh31-dev/planet-measure-atlas",
+      "description": "Original educational planetary comparison atlas using verified NASA equatorial diameter and orbital-period facts, true linear circles and log markers, filters and ratios.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T05:14:02Z"
+    },
+    {
+      "name": "axon-cabinet-object-studio",
+      "url": "https://github.com/brajesh31-dev/axon-cabinet-object-studio",
+      "description": "Original object-design studio template with a native axonometric projection workbench: dimensions, quarter-turns, cap separation, exact vertex inspection and undo.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T04:58:27Z"
+    },
+    {
+      "name": "wave-loom-science-lab",
+      "url": "https://github.com/brajesh31-dev/wave-loom-science-lab",
+      "description": "Silent visual educational lab for idealized two-wave superposition, native amplitude, cycles and phase controls, sampled RMS, probe, presets and undo.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T04:47:10Z"
+    },
+    {
+      "name": "arc-index-sign-studio",
+      "url": "https://github.com/brajesh31-dev/arc-index-sign-studio",
+      "description": "Original responsive exhibition typography studio with an interactive circular glyph layout, accurate SVG positioning, presets, inspection and undo.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T04:33:59Z"
+    },
+    {
+      "name": "sashiko-thread-controls",
+      "url": "https://github.com/brajesh31-dev/sashiko-thread-controls",
+      "description": "Sashiko Thread Controls: 54 verified live textile-inspired standalone native UI instruments. Original layered indigo artwork, keyboard and local form state; zero-dependency runtime, fixed 240-control target.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-29T04:26:58Z"
+    },
+    {
+      "name": "prism-peg-puzzle-lab",
+      "url": "https://github.com/brajesh31-dev/prism-peg-puzzle-lab",
+      "description": "Original 5×5 prism peg puzzles: three authored levels, genuine orthogonal jump mechanics, native keyboard and touch controls, undo and reset.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T04:21:31Z"
+    },
+    {
+      "name": "quadrant-seal-puzzle-lab",
+      "url": "https://github.com/brajesh31-dev/quadrant-seal-puzzle-lab",
+      "description": "Original silent 4×4 seal-placement Latin-square puzzle lab. Four uniquely solvable boards, accessible keyboard and touch controls, conflict witnesses, undo and reset.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T03:58:23Z"
+    },
+    {
+      "name": "lenticular-folio-studio",
+      "url": "https://github.com/brajesh31-dev/lenticular-folio-studio",
+      "description": "Original editorial print study with an interactive digital strip-interlacing and phase-selection bench, three original SVG frames, exact column receipts and accessible controls.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-29T03:21:49Z"
+    },
+    {
+      "name": "platemark-relief-studio",
+      "url": "https://github.com/brajesh31-dev/platemark-relief-studio",
+      "description": "Original embossed-paper exhibition and interactive relief-lighting bench. Four mathematical surface studies with directional light, accessible controls, and a local SVG preview.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-29T02:24:44Z"
+    },
+    {
+      "name": "mosaic-relay-puzzle-lab",
+      "url": "https://github.com/brajesh31-dev/mosaic-relay-puzzle-lab",
+      "description": "A silent, original ink-and-tile nonogram puzzle lab with three independently verified 6×6 designs, accessible controls and native JavaScript.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T01:45:19Z"
+    },
+    {
+      "name": "register-tile-workshop",
+      "url": "https://github.com/brajesh31-dev/register-tile-workshop",
+      "description": "Three original silent 3×3 sliding-tile print puzzles with real tile movement, accessible native controls and independently exhaustively verified solvability.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T01:31:43Z"
+    },
+    {
+      "name": "dotfield-print-bureau",
+      "url": "https://github.com/brajesh31-dev/dotfield-print-bureau",
+      "description": "Original fictional print design studio and responsive editorial template with a working synthetic monochrome halftone bench, native controls and measurable SVG geometry.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-29T01:08:50Z"
+    },
+    {
+      "name": "rootway-puzzle-lab",
+      "url": "https://github.com/brajesh31-dev/rootway-puzzle-lab",
+      "description": "An original silent root-network puzzle with three solvable hand-authored levels, reciprocal port matching, seed reachability, native keyboard controls and zero runtime dependencies.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T01:04:03Z"
+    },
+    {
+      "name": "cutline-form-studio",
+      "url": "https://github.com/brajesh31-dev/cutline-form-studio",
+      "description": "Original fictional negative-space graphic portfolio with four studies, eleven vector artworks and an interactive bounded SVG aperture bench. Native state, exact symbolic area and zero runtime dependencies.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-29T00:25:08Z"
+    },
+    {
+      "name": "rain-ledger-observatory",
+      "url": "https://github.com/brajesh31-dev/rain-ledger-observatory",
+      "description": "Original precipitation-data teaching notebook with two fictional gauges, date-range totals, missing-versus-zero handling and paired-day comparisons. No live or forecast weather.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-29T00:24:40Z"
+    },
+    {
+      "name": "backcloth-stage-studio",
+      "url": "https://github.com/brajesh31-dev/backcloth-stage-studio",
+      "description": "Original fictional scenography portfolio template, with four independent symbolic planes, viewpoint parallax, rank swaps, native state and eleven original vector studies. No real stage-engineering claims.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-28T23:42:47Z"
+    },
+    {
+      "name": "bubble-loom-arcade",
+      "url": "https://github.com/brajesh31-dev/bubble-loom-arcade",
+      "description": "Bubble Loom Arcade: original silent 4×4 glass-bubble parity puzzle. Three authored levels, exact minimum-move hints, native keyboard and touch, undo/reset and reduced motion. No external services.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T23:42:31Z"
+    },
+    {
+      "name": "weft-register-studio",
+      "url": "https://github.com/brajesh31-dev/weft-register-studio",
+      "description": "An original textile research portfolio template with an interactive over-under weaving draft, original plates, keyboard controls and zero runtime dependencies.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-28T23:05:35Z"
+    },
+    {
+      "name": "loop-foundry-ledger",
+      "url": "https://github.com/brajesh31-dev/loop-foundry-ledger",
+      "description": "Loop Foundry Ledger: original synthetic token conservation and discrete allocation workbench. Exact integer flows, accessible interactive scenario comparisons, no real materials processing or mission claims.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T23:02:00Z"
+    },
+    {
+      "name": "tandem-ink-poster-lab",
+      "url": "https://github.com/brajesh31-dev/tandem-ink-poster-lab",
+      "description": "Tandem Ink Poster Lab: original poster portfolio and an interactive two-layer digital color-compositing proof. Exact RGB arithmetic, live SVG layers, responsive accessible native controls; fictional screen study.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-28T22:23:20Z"
+    },
+    {
+      "name": "echo-grain-observatory",
+      "url": "https://github.com/brajesh31-dev/echo-grain-observatory",
+      "description": "Echo Grain Observatory: interactive educational paired-grid arithmetic with fictional reflectance tiles, exact difference and ratio thresholds, keyboard inspection, zero-dependency local visualization.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T22:19:57Z"
+    },
+    {
+      "name": "schema-sentry-ledger",
+      "url": "https://github.com/brajesh31-dev/schema-sentry-ledger",
+      "description": "Schema Sentry Ledger: original educational data-quality sandbox for fictional specimen records, with deterministic field and schema validation, transparent issue receipts, reversible sample patches and local state.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T21:47:06Z"
+    },
+    {
+      "name": "tessera-mosaic-controls",
+      "url": "https://github.com/brajesh31-dev/tessera-mosaic-controls",
+      "description": "Original tactile ceramic mosaic UI controls: moving glazed tiles, playful mechanical states, native accessible interactions, and zero runtime dependencies.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T21:46:01Z"
+    },
+    {
+      "name": "petal-meridian-atlas",
+      "url": "https://github.com/brajesh31-dev/petal-meridian-atlas",
+      "description": "Original interactive flowering-phenology learning atlas: compare sample seasons, explore site observations, import CSV, and export transparent summaries.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T21:39:47Z"
+    },
+    {
+      "name": "crease-and-carton-studio",
+      "url": "https://github.com/brajesh31-dev/crease-and-carton-studio",
+      "description": "Crease & Carton Studio: original graphic display studies and an interactive four-panel proportion workbench. Editorial collage portfolio, precise abstract SVG geometry, responsive and accessible; no manufacturing specifications.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-28T21:34:18Z"
+    },
+    {
+      "name": "aerolite-observatory-controls",
+      "url": "https://github.com/brajesh31-dev/aerolite-observatory-controls",
+      "description": "Original observatory-inspired interactive UI controls: kinetic telescope mechanisms, precision celestial dials and tactile optical instruments. Zero runtime dependencies.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T21:17:19Z"
+    },
+    {
+      "name": "mark-and-measure-identity-manual",
+      "url": "https://github.com/brajesh31-dev/mark-and-measure-identity-manual",
+      "description": "Mark & Measure Identity Manual: original fictional brand-guide template with three geometric mark variants, a real interactive clear-space proof, responsive editorial pages and local geometry.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-28T21:00:18Z"
+    },
+    {
+      "name": "edition-signal-release-journal",
+      "url": "https://github.com/brajesh31-dev/edition-signal-release-journal",
+      "description": "Edition Signal Release Journal: original responsive editorial template with a fictional chronological release archive, version-to-version comparison, category filtering and transparent local state.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-28T20:30:00Z"
+    },
+    {
+      "name": "ledge-lime-studio-template",
+      "url": "https://github.com/brajesh31-dev/ledge-lime-studio-template",
+      "description": "Original architectural studio portfolio template with editorial photography, filterable case studies and a local inquiry draft. Responsive, accessible, dependency-free.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-28T19:51:21Z"
+    },
+    {
+      "name": "orbital-herbarium-index",
+      "url": "https://github.com/brajesh31-dev/orbital-herbarium-index",
+      "description": "Orbital Herbarium Index: an original educational explorer of eight public NASA OSDR plant-study catalogue records, with an accessible topic graph, local filtering and exact bibliographic comparison. Source-linked; no research or experimental claims.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T19:42:51Z"
+    },
+    {
+      "name": "threadwing-puppet-controls",
+      "url": "https://github.com/brajesh31-dev/threadwing-puppet-controls",
+      "description": "Threadwing: 134 verified live standalone native UI controls inspired by a carved marionette workshop. Original layered artwork, real form state, keyboard interaction and tactile motion; 219-control roadmap.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-28T19:34:47Z"
+    },
+    {
+      "name": "neighborhood-park-commons",
+      "url": "https://github.com/brajesh31-dev/neighborhood-park-commons",
+      "description": "Neighborhood Park Commons: original fictional park-use allocation sandbox with transparent priority, slot and capacity recomputation. Responsive, accessible, no real bookings or personal data.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-28T19:23:46Z"
+    },
+    {
+      "name": "strata-cabinet-controls",
+      "url": "https://github.com/brajesh31-dev/strata-cabinet-controls",
+      "description": "Strata Cabinet: 76 of 76 verified live standalone native UI controls in a fictional specimen workshop. Original layered brass, wood and slate; keyboard, pointer and native form state; zero-dependency runtime. Fixed target complete.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-28T19:18:44Z"
+    },
+    {
+      "name": "celluloid-proof-studio",
+      "url": "https://github.com/brajesh31-dev/celluloid-proof-studio",
+      "description": "Celluloid Proof Studio: an original silent storyboard and graphic-motion website template with six illustrated still frames, four archive studies, and a functional accessible manual sequence compositor with exact timing and frame ordering.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-28T19:03:12Z"
+    },
+    {
+      "name": "cascade-ledger",
+      "url": "https://github.com/brajesh31-dev/cascade-ledger",
+      "description": "Cascade Ledger: an original tactile print-proof laboratory for bounded CSS specificity, priority, source order and computed styles. Real keyboard-friendly rule controls, independent browser oracle, educational source preview.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T18:38:37Z"
+    },
+    {
+      "name": "spine-room-press",
+      "url": "https://github.com/brajesh31-dev/spine-room-press",
+      "description": "Spine Room Press: an original independent-press website template with four fictional illustrated book editions, an accessible native shelf composition bench, exact local width and capacity diagnostics, and responsive editorial design.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-28T17:58:27Z"
+    },
+    {
+      "name": "caption-register-studio",
+      "url": "https://github.com/brajesh31-dev/caption-register-studio",
+      "description": "Caption Register Studio: an original editorial visual-annotation workshop with fictional diagram plates, native keyboard callout placement, actual coordinate controls, ordering and proximity diagnostics. Accessible local-only source preview.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-28T17:19:12Z"
+    },
+    {
+      "name": "sheet-harbor",
+      "url": "https://github.com/brajesh31-dev/sheet-harbor",
+      "description": "Sheet Harbor is a dependency-free educational paper-layout optimizer: exact bounded row/shelf placement, rotation-aware comparisons, original visual stock diagrams and transparent utilization receipts. No unrestricted nesting or production-savings claims.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T16:47:21Z"
+    },
+    {
+      "name": "rule-sash",
+      "url": "https://github.com/brajesh31-dev/rule-sash",
+      "description": "Rule Sash: an original educational Boolean coverage bench for fictional textile swatches. Edit ternary rules, inspect exhaustive state coverage, agreeing overlap, conflicting outputs and exact removal redundancy. No real records or policy decisions.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T16:40:03Z"
+    },
+    {
+      "name": "umbra-light-studio",
+      "url": "https://github.com/brajesh31-dev/umbra-light-studio",
+      "description": "Umbra Light Studio: original still-life illumination gallery and illustrative interactive graphic light bench. Direction, shadow reach, opacity, softness and guide controls change actual SVG geometry. Fictional study; not measured photometry or electrical advice.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-28T16:12:30Z"
+    },
+    {
+      "name": "kitefold-controls",
+      "url": "https://github.com/brajesh31-dev/kitefold-controls",
+      "description": "Original tactile paper-workshop UI controls: folded paper, perforated tape, native interaction and one-file zero-dependency modules.",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "updatedAt": "2026-12-28T15:11:09Z"
+    },
+    {
+      "name": "amber-vault-object-gallery",
+      "url": "https://github.com/brajesh31-dev/amber-vault-object-gallery",
+      "description": "Original fictional craft-object gallery with dark walnut editorial styling and an interactive SVG layer-reading bench. Explore three conceptual artworks, adjust layer separation, visibility and isolation, and read interpretive details.",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-28T14:34:30Z"
+    },
     {
       "name": "contour-splice",
       "url": "https://github.com/brajesh31-dev/contour-splice",
@@ -27,15 +711,6 @@
       "updatedAt": "2026-12-28T14:10:31Z"
     },
     {
-      "name": "threadwing-puppet-controls",
-      "url": "https://github.com/brajesh31-dev/threadwing-puppet-controls",
-      "description": "Threadwing: 102 verified live standalone native UI controls inspired by a carved marionette workshop. Original layered artwork, real form state, keyboard interaction and tactile motion; 219-control roadmap.",
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "updatedAt": "2026-12-28T14:05:12Z"
-    },
-    {
       "name": "baseline-grid-studio",
       "url": "https://github.com/brajesh31-dev/baseline-grid-studio",
       "description": "Original editorial layout studio and interactive CSS grid workbench. Adjust simulated canvas width, columns, gutters, feature span and guides with exact computed layout receipts and six original grid studies.",
@@ -43,15 +718,6 @@
       "forks": 0,
       "language": "HTML",
       "updatedAt": "2026-12-28T13:56:25Z"
-    },
-    {
-      "name": "kitefold-controls",
-      "url": "https://github.com/brajesh31-dev/kitefold-controls",
-      "description": "Original tactile paper-workshop UI controls: folded paper, perforated tape, native interaction and one-file zero-dependency modules.",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "updatedAt": "2026-12-28T13:47:34Z"
     },
     {
       "name": "oblique-reel-festival-template",
@@ -88,15 +754,6 @@
       "forks": 0,
       "language": "JavaScript",
       "updatedAt": "2026-12-28T13:09:14Z"
-    },
-    {
-      "name": "strata-cabinet-controls",
-      "url": "https://github.com/brajesh31-dev/strata-cabinet-controls",
-      "description": "Strata Cabinet: 48 verified live standalone native UI controls in an original fossil-cast workshop. Tactile brass, wood and slate layers; real keyboard, pointer and form state; dependency-free runtime, 76-control roadmap.",
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "updatedAt": "2026-12-28T12:49:23Z"
     },
     {
       "name": "canopy-district-lab",
@@ -2215,12 +2872,12 @@
     }
   ],
   "languages": {
-    "JavaScript": 68941262,
-    "HTML": 10985196,
-    "Python": 7220765,
+    "JavaScript": 108535858,
+    "HTML": 12022494,
+    "Python": 8374084,
+    "TypeScript": 10462659,
+    "CSS": 993035,
     "Shell": 117414,
-    "TypeScript": 10429512,
-    "CSS": 987524,
     "MATLAB": 12312,
     "Just": 104,
     "PowerShell": 30219,
