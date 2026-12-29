@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [prism-peg-puzzle-lab](<https://github.com/brajesh31-dev/prism-peg-puzzle-lab>) · Original 5×5 prism peg puzzles: three authored levels, genuine orthogonal jump mechanics, native keyboard and touch controls, undo and reset.
-- [arc-index-sign-studio](<https://github.com/brajesh31-dev/arc-index-sign-studio>) · Original responsive exhibition typography studio with an interactive circular glyph layout, accurate SVG positioning, presets, inspection and undo.
-- [wave-loom-science-lab](<https://github.com/brajesh31-dev/wave-loom-science-lab>) · Silent visual educational lab for idealized two-wave superposition, native amplitude, cycles and phase controls, sampled RMS, probe, presets and undo.
+- [table-reading-room](<https://github.com/brajesh31-dev/table-reading-room>) · Original print-swatch catalogue studio with native sortable table, stable ties and null handling, real column visibility and priority controls, and keyboard focus retention.
+- [field-rule-press](<https://github.com/brajesh31-dev/field-rule-press>) · Original editorial print-proof studio with actual native conditional form validation, accessible error summaries, and interactive geometric sample receipts.
+- [focus-flow-atelier](<https://github.com/brajesh31-dev/focus-flow-atelier>) · Original keyboard interaction studio with real DOM and visual order controls, native focus trace, reorder and alignment receipts, and accessible editorial design.
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
