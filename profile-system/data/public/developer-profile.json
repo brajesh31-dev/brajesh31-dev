@@ -20,27 +20,27 @@
   ],
   "recentRepositories": [
     {
-      "name": "prism-peg-puzzle-lab",
-      "url": "https://github.com/brajesh31-dev/prism-peg-puzzle-lab",
-      "description": "Original 5×5 prism peg puzzles: three authored levels, genuine orthogonal jump mechanics, native keyboard and touch controls, undo and reset.",
+      "name": "table-reading-room",
+      "url": "https://github.com/brajesh31-dev/table-reading-room",
+      "description": "Original print-swatch catalogue studio with native sortable table, stable ties and null handling, real column visibility and priority controls, and keyboard focus retention.",
       "language": "JavaScript",
-      "pushedAt": "2026-12-29T06:46:50+00:00",
+      "pushedAt": "2026-12-29T19:02:38+00:00",
       "stars": 0
     },
     {
-      "name": "arc-index-sign-studio",
-      "url": "https://github.com/brajesh31-dev/arc-index-sign-studio",
-      "description": "Original responsive exhibition typography studio with an interactive circular glyph layout, accurate SVG positioning, presets, inspection and undo.",
+      "name": "field-rule-press",
+      "url": "https://github.com/brajesh31-dev/field-rule-press",
+      "description": "Original editorial print-proof studio with actual native conditional form validation, accessible error summaries, and interactive geometric sample receipts.",
       "language": "JavaScript",
-      "pushedAt": "2026-12-29T06:38:50+00:00",
+      "pushedAt": "2026-12-29T18:49:31+00:00",
       "stars": 0
     },
     {
-      "name": "wave-loom-science-lab",
-      "url": "https://github.com/brajesh31-dev/wave-loom-science-lab",
-      "description": "Silent visual educational lab for idealized two-wave superposition, native amplitude, cycles and phase controls, sampled RMS, probe, presets and undo.",
+      "name": "focus-flow-atelier",
+      "url": "https://github.com/brajesh31-dev/focus-flow-atelier",
+      "description": "Original keyboard interaction studio with real DOM and visual order controls, native focus trace, reorder and alignment receipts, and accessible editorial design.",
       "language": "JavaScript",
-      "pushedAt": "2026-12-29T06:33:13+00:00",
+      "pushedAt": "2026-12-29T18:40:14+00:00",
       "stars": 0
     }
   ],
@@ -95,11 +95,11 @@
   "languages": [
     {
       "name": "JavaScript",
-      "repositories": 209
+      "repositories": 246
     },
     {
       "name": "HTML",
-      "repositories": 46
+      "repositories": 73
     },
     {
       "name": "Python",
@@ -127,21 +127,21 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-29T07:09:55+00:00",
-      "lastSuccessfulAt": "2026-12-29T07:09:55+00:00",
+      "lastAttemptedAt": "2026-12-29T19:58:56+00:00",
+      "lastSuccessfulAt": "2026-12-29T19:58:56+00:00",
       "errorCategory": null
     },
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-29T07:09:55+00:00",
-      "lastSuccessfulAt": "2026-12-29T07:09:55+00:00",
+      "lastAttemptedAt": "2026-12-29T19:58:56+00:00",
+      "lastSuccessfulAt": "2026-12-29T19:58:56+00:00",
       "errorCategory": null
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-29T07:09:55+00:00",
+      "lastAttemptedAt": "2026-12-29T19:58:56+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar"
     },
@@ -169,15 +169,15 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-29T07:09:55+00:00",
-      "lastSuccessfulAt": "2026-12-29T07:09:55+00:00",
+      "lastAttemptedAt": "2026-12-29T19:58:56+00:00",
+      "lastSuccessfulAt": "2026-12-29T19:58:56+00:00",
       "errorCategory": null
     },
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-29T07:09:55+00:00",
-      "lastSuccessfulAt": "2026-12-29T07:09:55+00:00",
+      "lastAttemptedAt": "2026-12-29T19:58:56+00:00",
+      "lastSuccessfulAt": "2026-12-29T19:58:56+00:00",
       "errorCategory": null
     },
     "achievements": {
