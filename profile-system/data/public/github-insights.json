@@ -1,7 +1,7 @@
 {
   "version": 1,
   "username": "brajesh31-dev",
-  "inventoryAt": "2026-12-28T23:07:04+00:00",
+  "inventoryAt": "2026-12-29T07:48:02+00:00",
   "inventoryCached": false,
   "repositories": [
     {
@@ -13,7 +13,7 @@
       "homepage": null,
       "createdAt": "2026-11-25T02:17:28+00:00",
       "updatedAt": "2026-12-19T12:23:57+00:00",
-      "pushedAt": "2026-12-28T18:11:01+00:00",
+      "pushedAt": "2026-12-29T07:42:16+00:00",
       "language": "TypeScript",
       "languages": {
         "CSS": 78715,
@@ -23,7 +23,7 @@
         "Shell": 13052,
         "TypeScript": 814468
       },
-      "languageCheckedAt": "2026-12-28T23:07:04+00:00",
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [],
@@ -155,14 +155,14 @@
       "homepage": "https://brajesh31-dev.github.io/Portfolio-Genesis/",
       "createdAt": "2026-12-04T19:06:59+00:00",
       "updatedAt": "2026-12-15T20:37:50+00:00",
-      "pushedAt": "2026-12-28T12:13:34+00:00",
+      "pushedAt": "2026-12-29T00:15:58+00:00",
       "language": "HTML",
       "languages": {
         "CSS": 2751,
         "HTML": 21269,
         "PowerShell": 9280
       },
-      "languageCheckedAt": "2026-12-28T18:09:45+00:00",
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -1120,7 +1120,7 @@
         "JavaScript": 2915,
         "Python": 18321
       },
-      "languageCheckedAt": "2026-12-22T01:03:50+00:00",
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -1657,7 +1657,7 @@
         "HTML": 14895,
         "JavaScript": 65207
       },
-      "languageCheckedAt": "2026-12-22T01:03:50+00:00",
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -1735,7 +1735,7 @@
         "JavaScript": 27640,
         "Shell": 548
       },
-      "languageCheckedAt": "2026-12-22T01:03:50+00:00",
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -1802,7 +1802,7 @@
       "pushedAt": "2026-12-14T05:22:29+00:00",
       "language": null,
       "languages": {},
-      "languageCheckedAt": "2026-12-22T01:03:50+00:00",
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [],
@@ -1827,7 +1827,7 @@
         "HTML": 32605,
         "JavaScript": 45758
       },
-      "languageCheckedAt": "2026-12-22T01:03:50+00:00",
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -1946,7 +1946,7 @@
         "HTML": 5580,
         "JavaScript": 80475
       },
-      "languageCheckedAt": "2026-12-22T01:03:50+00:00",
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [],
@@ -1971,7 +1971,7 @@
         "HTML": 13822,
         "JavaScript": 17557
       },
-      "languageCheckedAt": "2026-12-22T01:03:50+00:00",
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -2007,7 +2007,7 @@
         "HTML": 9724,
         "JavaScript": 86520
       },
-      "languageCheckedAt": "2026-12-22T01:03:50+00:00",
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -2179,7 +2179,7 @@
         "HTML": 14077,
         "JavaScript": 15009
       },
-      "languageCheckedAt": "2026-12-22T01:03:50+00:00",
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [],
@@ -2370,7 +2370,7 @@
         "HTML": 4277,
         "JavaScript": 49715
       },
-      "languageCheckedAt": "2026-12-22T01:03:50+00:00",
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -2439,7 +2439,7 @@
         "HTML": 5162,
         "JavaScript": 44744
       },
-      "languageCheckedAt": "2026-12-22T01:03:50+00:00",
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -2515,7 +2515,7 @@
         "HTML": 4525,
         "JavaScript": 53552
       },
-      "languageCheckedAt": "2026-12-22T01:03:50+00:00",
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -2549,7 +2549,7 @@
         "HTML": 2557,
         "JavaScript": 30696
       },
-      "languageCheckedAt": "2026-12-22T01:03:50+00:00",
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -2656,7 +2656,7 @@
         "HTML": 4487,
         "JavaScript": 46698
       },
-      "languageCheckedAt": "2026-12-22T01:03:50+00:00",
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -2725,7 +2725,7 @@
         "HTML": 4606,
         "JavaScript": 51155
       },
-      "languageCheckedAt": "2026-12-22T01:03:50+00:00",
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -3476,7 +3476,7 @@
         "HTML": 1959927,
         "JavaScript": 341940
       },
-      "languageCheckedAt": "2026-12-22T01:03:50+00:00",
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -4647,7 +4647,7 @@
         "JavaScript": 481741,
         "Python": 233850
       },
-      "languageCheckedAt": "2026-12-22T01:03:50+00:00",
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [],
@@ -7962,14 +7962,14 @@
       "homepage": "https://brajesh31-dev.github.io/atelier-hours-template/",
       "createdAt": "2026-12-28T02:48:05+00:00",
       "updatedAt": "2026-12-28T03:05:57+00:00",
-      "pushedAt": "2026-12-28T03:08:36+00:00",
+      "pushedAt": "2026-12-28T23:46:33+00:00",
       "language": "HTML",
       "languages": {
         "HTML": 101217,
         "JavaScript": 44973,
         "Python": 42219
       },
-      "languageCheckedAt": "2026-12-28T07:16:32+00:00",
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -9189,14 +9189,14 @@
       "homepage": "https://brajesh31-dev.github.io/amber-vault-object-gallery/",
       "createdAt": "2026-12-28T14:31:32+00:00",
       "updatedAt": "2026-12-28T14:34:30+00:00",
-      "pushedAt": "2026-12-28T14:40:09+00:00",
+      "pushedAt": "2026-12-28T23:46:33+00:00",
       "language": "HTML",
       "languages": {
         "HTML": 31800,
         "JavaScript": 25891,
         "Python": 20284
       },
-      "languageCheckedAt": "2026-12-28T18:09:45+00:00",
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -9609,19 +9609,19 @@
       "name": "sashiko-thread-controls",
       "fullName": "brajesh31-dev/sashiko-thread-controls",
       "url": "https://github.com/brajesh31-dev/sashiko-thread-controls",
-      "description": "Sashiko Thread Controls: 24 verified live textile-inspired standalone native UI instruments. Original layered indigo artwork, keyboard and local form state; zero-dependency runtime, fixed 240-control target.",
+      "description": "Sashiko Thread Controls: 54 verified live textile-inspired standalone native UI instruments. Original layered indigo artwork, keyboard and local form state; zero-dependency runtime, fixed 240-control target.",
       "homepage": "https://brajesh31-dev.github.io/sashiko-thread-controls/",
       "createdAt": "2026-12-28T19:30:31+00:00",
-      "updatedAt": "2026-12-28T22:29:55+00:00",
-      "pushedAt": "2026-12-28T23:04:56+00:00",
+      "updatedAt": "2026-12-29T04:26:58+00:00",
+      "pushedAt": "2026-12-29T04:22:12+00:00",
       "language": "Python",
       "languages": {
-        "HTML": 3314,
-        "JavaScript": 94045,
-        "Python": 171820,
-        "TypeScript": 10045
+        "HTML": 3292,
+        "JavaScript": 228845,
+        "Python": 397344,
+        "TypeScript": 23746
       },
-      "languageCheckedAt": "2026-12-28T23:07:04+00:00",
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -9896,14 +9896,14 @@
       "homepage": "https://brajesh31-dev.github.io/crease-and-carton-studio/",
       "createdAt": "2026-12-28T21:28:42+00:00",
       "updatedAt": "2026-12-28T21:34:18+00:00",
-      "pushedAt": "2026-12-28T22:36:34+00:00",
+      "pushedAt": "2026-12-28T23:34:21+00:00",
       "language": "HTML",
       "languages": {
         "HTML": 31953,
         "JavaScript": 27208,
         "Python": 19288
       },
-      "languageCheckedAt": "2026-12-28T23:07:04+00:00",
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -9973,14 +9973,14 @@
       "homepage": null,
       "createdAt": "2026-12-28T21:41:11+00:00",
       "updatedAt": "2026-12-28T21:46:01+00:00",
-      "pushedAt": "2026-12-28T22:57:13+00:00",
+      "pushedAt": "2026-12-29T05:27:36+00:00",
       "language": "JavaScript",
       "languages": {
         "HTML": 2268,
-        "JavaScript": 5056037,
-        "Python": 33223
+        "JavaScript": 18896727,
+        "Python": 125004
       },
-      "languageCheckedAt": "2026-12-28T23:07:04+00:00",
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [],
@@ -10081,13 +10081,14 @@
       "description": "Bubble Loom Arcade: original silent 4×4 glass-bubble parity puzzle. Three authored levels, exact minimum-move hints, native keyboard and touch, undo/reset and reduced motion. No external services.",
       "homepage": "https://brajesh31-dev.github.io/bubble-loom-arcade/",
       "createdAt": "2026-12-28T22:38:44+00:00",
-      "updatedAt": "2026-12-28T22:42:26+00:00",
+      "updatedAt": "2026-12-28T23:42:31+00:00",
       "pushedAt": "2026-12-28T22:50:27+00:00",
-      "language": "HTML",
+      "language": "JavaScript",
       "languages": {
-        "HTML": 573
+        "HTML": 5025,
+        "JavaScript": 24562
       },
-      "languageCheckedAt": "2026-12-28T23:07:04+00:00",
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -10123,12 +10124,14 @@
       "homepage": "https://brajesh31-dev.github.io/weft-register-studio/",
       "createdAt": "2026-12-28T23:00:55+00:00",
       "updatedAt": "2026-12-28T23:05:35+00:00",
-      "pushedAt": "2026-12-28T23:07:04+00:00",
+      "pushedAt": "2026-12-28T23:13:39+00:00",
       "language": "HTML",
       "languages": {
-        "HTML": 2042
+        "HTML": 71609,
+        "JavaScript": 31768,
+        "Python": 20270
       },
-      "languageCheckedAt": "2026-12-28T23:07:04+00:00",
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
       "stars": 0,
       "forks": 0,
       "topics": [
@@ -10154,135 +10157,1090 @@
       "disabled": false,
       "visibility": "public",
       "defaultBranch": "main"
+    },
+    {
+      "id": 1515821845,
+      "name": "rain-ledger-observatory",
+      "fullName": "brajesh31-dev/rain-ledger-observatory",
+      "url": "https://github.com/brajesh31-dev/rain-ledger-observatory",
+      "description": "Original precipitation-data teaching notebook with two fictional gauges, date-range totals, missing-versus-zero handling and paired-day comparisons. No live or forecast weather.",
+      "homepage": "https://brajesh31-dev.github.io/rain-ledger-observatory/",
+      "createdAt": "2026-12-28T23:21:51+00:00",
+      "updatedAt": "2026-12-29T00:24:40+00:00",
+      "pushedAt": "2026-12-28T23:30:40+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 4889,
+        "JavaScript": 20886
+      },
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "css",
+        "data-quality",
+        "data-visualization",
+        "educational-app",
+        "fictional-data",
+        "github-pages",
+        "html",
+        "javascript",
+        "keyboard-navigation",
+        "missing-data",
+        "precipitation",
+        "reduced-motion",
+        "responsive-design",
+        "time-series",
+        "zero-dependencies"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1515836110,
+      "name": "backcloth-stage-studio",
+      "fullName": "brajesh31-dev/backcloth-stage-studio",
+      "url": "https://github.com/brajesh31-dev/backcloth-stage-studio",
+      "description": "Original fictional scenography portfolio template, with four independent symbolic planes, viewpoint parallax, rank swaps, native state and eleven original vector studies. No real stage-engineering claims.",
+      "homepage": "https://brajesh31-dev.github.io/backcloth-stage-studio/",
+      "createdAt": "2026-12-28T23:40:04+00:00",
+      "updatedAt": "2026-12-28T23:42:47+00:00",
+      "pushedAt": "2026-12-28T23:52:31+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 29790,
+        "JavaScript": 19620
+      },
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "creative-coding",
+        "css",
+        "editorial-design",
+        "github-pages",
+        "html",
+        "interactive-design",
+        "javascript",
+        "keyboard-navigation",
+        "parallax",
+        "portfolio-template",
+        "responsive-design",
+        "scenography",
+        "svg",
+        "web-design",
+        "zero-dependencies"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1515852594,
+      "name": "rootway-puzzle-lab",
+      "fullName": "brajesh31-dev/rootway-puzzle-lab",
+      "url": "https://github.com/brajesh31-dev/rootway-puzzle-lab",
+      "description": "An original silent root-network puzzle with three solvable hand-authored levels, reciprocal port matching, seed reachability, native keyboard controls and zero runtime dependencies.",
+      "homepage": "https://brajesh31-dev.github.io/rootway-puzzle-lab/",
+      "createdAt": "2026-12-29T00:00:47+00:00",
+      "updatedAt": "2026-12-29T01:04:03+00:00",
+      "pushedAt": "2026-12-29T00:12:15+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 4508,
+        "JavaScript": 25808
+      },
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "breadth-first-search",
+        "browser-game",
+        "creative-coding",
+        "css",
+        "game-development",
+        "github-pages",
+        "graph-algorithms",
+        "html",
+        "javascript",
+        "keyboard-navigation",
+        "puzzle-game",
+        "responsive-design",
+        "svg",
+        "tile-puzzle",
+        "zero-dependencies"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1515869598,
+      "name": "cutline-form-studio",
+      "fullName": "brajesh31-dev/cutline-form-studio",
+      "url": "https://github.com/brajesh31-dev/cutline-form-studio",
+      "description": "Original fictional negative-space graphic portfolio with four studies, eleven vector artworks and an interactive bounded SVG aperture bench. Native state, exact symbolic area and zero runtime dependencies.",
+      "homepage": "https://brajesh31-dev.github.io/cutline-form-studio/",
+      "createdAt": "2026-12-29T00:22:36+00:00",
+      "updatedAt": "2026-12-29T00:25:08+00:00",
+      "pushedAt": "2026-12-29T00:33:15+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 29823,
+        "JavaScript": 22526
+      },
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "creative-coding",
+        "css",
+        "editorial-design",
+        "geometry",
+        "github-pages",
+        "graphic-design",
+        "html",
+        "interactive-design",
+        "javascript",
+        "negative-space",
+        "portfolio-template",
+        "responsive-design",
+        "svg",
+        "svg-mask",
+        "zero-dependencies"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1515885219,
+      "name": "mosaic-relay-puzzle-lab",
+      "fullName": "brajesh31-dev/mosaic-relay-puzzle-lab",
+      "url": "https://github.com/brajesh31-dev/mosaic-relay-puzzle-lab",
+      "description": "A silent, original ink-and-tile nonogram puzzle lab with three independently verified 6×6 designs, accessible controls and native JavaScript.",
+      "homepage": "https://brajesh31-dev.github.io/mosaic-relay-puzzle-lab/",
+      "createdAt": "2026-12-29T00:42:24+00:00",
+      "updatedAt": "2026-12-29T01:45:19+00:00",
+      "pushedAt": "2026-12-29T00:54:17+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 5273,
+        "JavaScript": 25399
+      },
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "css",
+        "github-pages",
+        "grid-puzzle",
+        "html",
+        "javascript",
+        "keyboard-accessibility",
+        "logic-puzzle",
+        "nonogram",
+        "picross",
+        "puzzle-game",
+        "reduced-motion",
+        "responsive-design",
+        "static-site",
+        "unit-testing",
+        "web-game",
+        "zero-dependency"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1515903542,
+      "name": "dotfield-print-bureau",
+      "fullName": "brajesh31-dev/dotfield-print-bureau",
+      "url": "https://github.com/brajesh31-dev/dotfield-print-bureau",
+      "description": "Original fictional print design studio and responsive editorial template with a working synthetic monochrome halftone bench, native controls and measurable SVG geometry.",
+      "homepage": "https://brajesh31-dev.github.io/dotfield-print-bureau/",
+      "createdAt": "2026-12-29T01:06:14+00:00",
+      "updatedAt": "2026-12-29T01:08:50+00:00",
+      "pushedAt": "2026-12-29T01:19:11+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 29733,
+        "JavaScript": 20177
+      },
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "creative-coding",
+        "css",
+        "editorial-design",
+        "geometry",
+        "github-pages",
+        "graphic-design",
+        "halftone",
+        "html",
+        "javascript",
+        "portfolio-template",
+        "print-design",
+        "responsive-design",
+        "static-site",
+        "svg",
+        "zero-dependency"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1515921192,
+      "name": "register-tile-workshop",
+      "fullName": "brajesh31-dev/register-tile-workshop",
+      "url": "https://github.com/brajesh31-dev/register-tile-workshop",
+      "description": "Three original silent 3×3 sliding-tile print puzzles with real tile movement, accessible native controls and independently exhaustively verified solvability.",
+      "homepage": "https://brajesh31-dev.github.io/register-tile-workshop/",
+      "createdAt": "2026-12-29T01:27:52+00:00",
+      "updatedAt": "2026-12-29T01:31:43+00:00",
+      "pushedAt": "2026-12-29T01:39:30+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 4900,
+        "JavaScript": 23840
+      },
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "creative-coding",
+        "css",
+        "github-pages",
+        "html",
+        "javascript",
+        "keyboard-accessibility",
+        "logic-puzzle",
+        "puzzle-game",
+        "reduced-motion",
+        "responsive-design",
+        "sliding-puzzle",
+        "static-site",
+        "svg",
+        "unit-testing",
+        "web-game",
+        "zero-dependency"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1515965999,
+      "name": "platemark-relief-studio",
+      "fullName": "brajesh31-dev/platemark-relief-studio",
+      "url": "https://github.com/brajesh31-dev/platemark-relief-studio",
+      "description": "Original embossed-paper exhibition and interactive relief-lighting bench. Four mathematical surface studies with directional light, accessible controls, and a local SVG preview.",
+      "homepage": "https://brajesh31-dev.github.io/platemark-relief-studio/",
+      "createdAt": "2026-12-29T02:21:50+00:00",
+      "updatedAt": "2026-12-29T02:24:44+00:00",
+      "pushedAt": "2026-12-29T02:42:47+00:00",
+      "language": "HTML",
+      "languages": {
+        "CSS": 5511,
+        "HTML": 28245,
+        "JavaScript": 22395
+      },
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "creative-coding",
+        "css",
+        "digital-art",
+        "editorial-design",
+        "github-pages",
+        "html",
+        "interactive-design",
+        "javascript",
+        "lighting-model",
+        "mathematical-art",
+        "portfolio-template",
+        "relief-art",
+        "responsive-design",
+        "svg",
+        "web-design"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1515995436,
+      "name": "quadrant-seal-puzzle-lab",
+      "fullName": "brajesh31-dev/quadrant-seal-puzzle-lab",
+      "url": "https://github.com/brajesh31-dev/quadrant-seal-puzzle-lab",
+      "description": "Original silent 4×4 seal-placement Latin-square puzzle lab. Four uniquely solvable boards, accessible keyboard and touch controls, conflict witnesses, undo and reset.",
+      "homepage": "https://brajesh31-dev.github.io/quadrant-seal-puzzle-lab/",
+      "createdAt": "2026-12-29T02:55:46+00:00",
+      "updatedAt": "2026-12-29T03:58:23+00:00",
+      "pushedAt": "2026-12-29T03:10:03+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 6420,
+        "JavaScript": 22535
+      },
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "browser-game",
+        "creative-coding",
+        "css",
+        "educational-game",
+        "game-development",
+        "github-pages",
+        "html",
+        "javascript",
+        "keyboard-navigation",
+        "latin-square",
+        "logic-puzzle",
+        "puzzle-game",
+        "responsive-design",
+        "svg",
+        "touch-friendly"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516015659,
+      "name": "lenticular-folio-studio",
+      "fullName": "brajesh31-dev/lenticular-folio-studio",
+      "url": "https://github.com/brajesh31-dev/lenticular-folio-studio",
+      "description": "Original editorial print study with an interactive digital strip-interlacing and phase-selection bench, three original SVG frames, exact column receipts and accessible controls.",
+      "homepage": "https://brajesh31-dev.github.io/lenticular-folio-studio/",
+      "createdAt": "2026-12-29T03:19:23+00:00",
+      "updatedAt": "2026-12-29T03:21:49+00:00",
+      "pushedAt": "2026-12-29T03:46:39+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 18942,
+        "JavaScript": 16923
+      },
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "creative-coding",
+        "css",
+        "digital-art",
+        "editorial-design",
+        "github-pages",
+        "html",
+        "image-processing",
+        "interactive-design",
+        "javascript",
+        "portfolio-template",
+        "print-design",
+        "responsive-design",
+        "svg",
+        "visualization",
+        "web-design"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516067249,
+      "name": "prism-peg-puzzle-lab",
+      "fullName": "brajesh31-dev/prism-peg-puzzle-lab",
+      "url": "https://github.com/brajesh31-dev/prism-peg-puzzle-lab",
+      "description": "Original 5×5 prism peg puzzles: three authored levels, genuine orthogonal jump mechanics, native keyboard and touch controls, undo and reset.",
+      "homepage": "https://brajesh31-dev.github.io/prism-peg-puzzle-lab/",
+      "createdAt": "2026-12-29T04:20:02+00:00",
+      "updatedAt": "2026-12-29T04:21:31+00:00",
+      "pushedAt": "2026-12-29T06:46:50+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 2844,
+        "JavaScript": 11172
+      },
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "browser-game",
+        "creative-coding",
+        "css",
+        "dependency-free",
+        "game-development",
+        "github-pages",
+        "html",
+        "javascript",
+        "keyboard-navigation",
+        "peg-solitaire",
+        "puzzle-game",
+        "responsive-design",
+        "static-site",
+        "vanilla-javascript",
+        "web-game"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516078194,
+      "name": "arc-index-sign-studio",
+      "fullName": "brajesh31-dev/arc-index-sign-studio",
+      "url": "https://github.com/brajesh31-dev/arc-index-sign-studio",
+      "description": "Original responsive exhibition typography studio with an interactive circular glyph layout, accurate SVG positioning, presets, inspection and undo.",
+      "homepage": "https://brajesh31-dev.github.io/arc-index-sign-studio/",
+      "createdAt": "2026-12-29T04:32:32+00:00",
+      "updatedAt": "2026-12-29T04:33:59+00:00",
+      "pushedAt": "2026-12-29T06:38:50+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 5152,
+        "JavaScript": 12514
+      },
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "creative-coding",
+        "css",
+        "design-studio",
+        "editorial-design",
+        "github-pages",
+        "html",
+        "interactive-design",
+        "javascript",
+        "responsive-design",
+        "signage-design",
+        "static-site",
+        "svg",
+        "typography",
+        "vanilla-javascript",
+        "website-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516090253,
+      "name": "wave-loom-science-lab",
+      "fullName": "brajesh31-dev/wave-loom-science-lab",
+      "url": "https://github.com/brajesh31-dev/wave-loom-science-lab",
+      "description": "Silent visual educational lab for idealized two-wave superposition, native amplitude, cycles and phase controls, sampled RMS, probe, presets and undo.",
+      "homepage": "https://brajesh31-dev.github.io/wave-loom-science-lab/",
+      "createdAt": "2026-12-29T04:45:32+00:00",
+      "updatedAt": "2026-12-29T04:47:10+00:00",
+      "pushedAt": "2026-12-29T06:33:13+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 4661,
+        "JavaScript": 10605
+      },
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "creative-coding",
+        "css",
+        "data-visualization",
+        "educational",
+        "github-pages",
+        "html",
+        "interactive-learning",
+        "javascript",
+        "mathematics",
+        "physics-education",
+        "responsive-design",
+        "static-site",
+        "svg",
+        "vanilla-javascript",
+        "wave-superposition"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516100678,
+      "name": "axon-cabinet-object-studio",
+      "fullName": "brajesh31-dev/axon-cabinet-object-studio",
+      "url": "https://github.com/brajesh31-dev/axon-cabinet-object-studio",
+      "description": "Original object-design studio template with a native axonometric projection workbench: dimensions, quarter-turns, cap separation, exact vertex inspection and undo.",
+      "homepage": "https://brajesh31-dev.github.io/axon-cabinet-object-studio/",
+      "createdAt": "2026-12-29T04:57:15+00:00",
+      "updatedAt": "2026-12-29T04:58:27+00:00",
+      "pushedAt": "2026-12-29T06:28:19+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 5535,
+        "JavaScript": 12726
+      },
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "axonometric",
+        "creative-coding",
+        "css",
+        "design-studio",
+        "geometry",
+        "github-pages",
+        "html",
+        "interactive-design",
+        "javascript",
+        "object-design",
+        "responsive-design",
+        "static-site",
+        "svg",
+        "vanilla-javascript",
+        "website-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516114680,
+      "name": "planet-measure-atlas",
+      "fullName": "brajesh31-dev/planet-measure-atlas",
+      "url": "https://github.com/brajesh31-dev/planet-measure-atlas",
+      "description": "Original educational planetary comparison atlas using verified NASA equatorial diameter and orbital-period facts, true linear circles and log markers, filters and ratios.",
+      "homepage": "https://brajesh31-dev.github.io/planet-measure-atlas/",
+      "createdAt": "2026-12-29T05:12:32+00:00",
+      "updatedAt": "2026-12-29T05:14:02+00:00",
+      "pushedAt": "2026-12-29T06:22:45+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 5087,
+        "JavaScript": 11494
+      },
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "astronomy",
+        "creative-coding",
+        "data-visualization",
+        "educational",
+        "github-pages",
+        "html",
+        "interactive-learning",
+        "javascript",
+        "mathematics",
+        "nasa-data",
+        "planetary-science",
+        "responsive-design",
+        "solar-system",
+        "static-site",
+        "svg"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516125710,
+      "name": "signature-fold-press-studio",
+      "fullName": "brajesh31-dev/signature-fold-press-studio",
+      "url": "https://github.com/brajesh31-dev/signature-fold-press-studio",
+      "description": "Original multi-page editorial studio template with a genuine booklet page-imposition workbench, sheet and side inspection, exact page location, sequential view and undo.",
+      "homepage": "https://brajesh31-dev.github.io/signature-fold-press-studio/",
+      "createdAt": "2026-12-29T05:24:35+00:00",
+      "updatedAt": "2026-12-29T06:25:56+00:00",
+      "pushedAt": "2026-12-29T06:17:08+00:00",
+      "language": "HTML",
+      "languages": {
+        "HTML": 13547,
+        "JavaScript": 11649
+      },
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "booklet",
+        "creative-coding",
+        "css",
+        "editorial-design",
+        "github-pages",
+        "html",
+        "imposition",
+        "interactive-design",
+        "javascript",
+        "print-design",
+        "responsive-design",
+        "static-site",
+        "svg",
+        "vanilla-javascript",
+        "website-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516136238,
+      "name": "umbra-transit-lab",
+      "fullName": "brajesh31-dev/umbra-transit-lab",
+      "url": "https://github.com/brajesh31-dev/umbra-transit-lab",
+      "description": "Independent educational exoplanet transit simulator: synthetic light curves, phase folding, candidate period scan and local CSV exploration.",
+      "homepage": "https://brajesh31-dev.github.io/umbra-transit-lab/",
+      "createdAt": "2026-12-29T05:36:35+00:00",
+      "updatedAt": "2026-12-29T05:38:53+00:00",
+      "pushedAt": "2026-12-29T05:39:21+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 6203,
+        "JavaScript": 12118,
+        "Python": 3798
+      },
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "astronomy",
+        "data-visualization",
+        "exoplanets",
+        "github-pages",
+        "javascript",
+        "science-education",
+        "simulation"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516139385,
+      "name": "deep-time-register",
+      "fullName": "brajesh31-dev/deep-time-register",
+      "url": "https://github.com/brajesh31-dev/deep-time-register",
+      "description": "Original educational Phanerozoic time atlas using the official ICS June 2026 boundary snapshot, proportional timeline zoom, age probe, period receipts and uncertainty labels.",
+      "homepage": "https://brajesh31-dev.github.io/deep-time-register/",
+      "createdAt": "2026-12-29T05:40:00+00:00",
+      "updatedAt": "2026-12-29T05:41:30+00:00",
+      "pushedAt": "2026-12-29T05:53:30+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 4841,
+        "JavaScript": 12845
+      },
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "chronostratigraphy",
+        "creative-coding",
+        "data-visualization",
+        "deep-time",
+        "educational",
+        "geology",
+        "github-pages",
+        "html",
+        "interactive-timeline",
+        "javascript",
+        "phanerozoic",
+        "responsive-design",
+        "static-site",
+        "stratigraphy",
+        "svg"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516158214,
+      "name": "hatch-register-studio",
+      "fullName": "brajesh31-dev/hatch-register-studio",
+      "url": "https://github.com/brajesh31-dev/hatch-register-studio",
+      "description": "Original editorial print exhibition and interactive geometric hatch-line workbench with precise clipping, angle and spacing controls, accessible native inputs and responsive SVG artwork.",
+      "homepage": "https://brajesh31-dev.github.io/hatch-register-studio/",
+      "createdAt": "2026-12-29T05:59:33+00:00",
+      "updatedAt": "2026-12-29T07:09:04+00:00",
+      "pushedAt": "2026-12-29T06:09:23+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 13769,
+        "JavaScript": 15077
+      },
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "stars": 1,
+      "forks": 0,
+      "topics": [
+        "accessible-web",
+        "creative-coding",
+        "editorial-design",
+        "framer-inspired",
+        "generative-art",
+        "geometry",
+        "github-pages",
+        "graphic-design",
+        "hatching",
+        "interactive-art",
+        "javascript",
+        "print-design",
+        "responsive-design",
+        "svg",
+        "visualization",
+        "web-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516213946,
+      "name": "selenite-phase-register",
+      "fullName": "brajesh31-dev/selenite-phase-register",
+      "url": "https://github.com/brajesh31-dev/selenite-phase-register",
+      "description": "Original educational lunar illumination geometry lab with adjustable phase angle, mathematical SVG disk, inverse fraction comparison and accessible native controls. Synthetic angles only, not an ephemeris.",
+      "homepage": "https://brajesh31-dev.github.io/selenite-phase-register/",
+      "createdAt": "2026-12-29T06:53:53+00:00",
+      "updatedAt": "2026-12-29T07:09:03+00:00",
+      "pushedAt": "2026-12-29T07:00:50+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 2243
+      },
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "stars": 1,
+      "forks": 0,
+      "topics": [
+        "accessible-web",
+        "astronomy",
+        "data-visualization",
+        "educational-app",
+        "geometry",
+        "github-pages",
+        "interactive-learning",
+        "javascript",
+        "lunar-phases",
+        "moon",
+        "responsive-design",
+        "science-education",
+        "scientific-visualization",
+        "space-apps-inspired",
+        "stem",
+        "svg"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516228365,
+      "name": "chroma-relay-studio",
+      "fullName": "brajesh31-dev/chroma-relay-studio",
+      "url": "https://github.com/brajesh31-dev/chroma-relay-studio",
+      "description": "Original digital color-design studio and interactive two-layer compositing bench, comparing encoded sRGB and linear-light alpha with real SVG swatches, native controls and editorial case studies.",
+      "homepage": "https://brajesh31-dev.github.io/chroma-relay-studio/",
+      "createdAt": "2026-12-29T07:07:57+00:00",
+      "updatedAt": "2026-12-29T07:09:35+00:00",
+      "pushedAt": "2026-12-29T07:17:54+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 3017
+      },
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessible-web",
+        "alpha-compositing",
+        "color-science",
+        "color-visualization",
+        "creative-coding",
+        "editorial-design",
+        "framer-inspired",
+        "github-pages",
+        "graphic-design",
+        "interactive-design",
+        "javascript",
+        "linear-light",
+        "responsive-design",
+        "srgb",
+        "svg",
+        "web-template"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516247516,
+      "name": "isotope-mass-register",
+      "fullName": "brajesh31-dev/isotope-mass-register",
+      "url": "https://github.com/brajesh31-dev/isotope-mass-register",
+      "description": "Original stable-isotope teaching notebook with official NIST and CIAAW data, conserved hypothetical atom counts, weighted mean mass and proportional SVG comparisons. Educational arithmetic, not a laboratory tool.",
+      "homepage": "https://brajesh31-dev.github.io/isotope-mass-register/",
+      "createdAt": "2026-12-29T07:25:55+00:00",
+      "updatedAt": "2026-12-29T07:27:23+00:00",
+      "pushedAt": "2026-12-29T07:35:47+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 3499
+      },
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessible-web",
+        "atomic-mass",
+        "chemistry-education",
+        "data-visualization",
+        "educational-app",
+        "github-pages",
+        "interactive-learning",
+        "javascript",
+        "mathematics",
+        "open-data",
+        "responsive-design",
+        "science-education",
+        "stable-isotopes",
+        "stem",
+        "svg",
+        "weighted-average"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
+    },
+    {
+      "id": 1516265687,
+      "name": "iris-aperture-studio",
+      "fullName": "brajesh31-dev/iris-aperture-studio",
+      "url": "https://github.com/brajesh31-dev/iris-aperture-studio",
+      "description": "Original optical design exhibition and mathematical polygon aperture bench with actual SVG geometry, area and circle-fraction comparisons, accessible native controls and original graphic studies.",
+      "homepage": "https://brajesh31-dev.github.io/iris-aperture-studio/",
+      "createdAt": "2026-12-29T07:43:09+00:00",
+      "updatedAt": "2026-12-29T07:46:46+00:00",
+      "pushedAt": "2026-12-29T07:47:50+00:00",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 1776
+      },
+      "languageCheckedAt": "2026-12-29T07:48:02+00:00",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "accessibility",
+        "design-studio",
+        "editorial-design",
+        "educational",
+        "geometry",
+        "github-pages",
+        "graphic-design",
+        "html-css",
+        "interactive",
+        "javascript",
+        "mathematics",
+        "original-art",
+        "polygon",
+        "responsive-design",
+        "svg",
+        "web-design"
+      ],
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "visibility": "public",
+      "defaultBranch": "main"
     }
   ],
   "header": {
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-28T22:29:37+00:00",
-      "lastSuccessfulAt": "2026-12-28T22:29:37+00:00",
+      "lastAttemptedAt": "2026-12-29T07:09:55+00:00",
+      "lastSuccessfulAt": "2026-12-29T07:09:55+00:00",
       "errorCategory": null,
       "data": {
         "followers": 71,
-        "repositories": 267,
-        "stars": 4,
+        "repositories": 290,
+        "stars": 6,
         "createdAt": "2025-01-27",
         "recent": [
           {
-            "name": "sashiko-thread-controls",
-            "url": "https://github.com/brajesh31-dev/sashiko-thread-controls",
-            "description": "Sashiko Thread Controls: 18 verified live textile-inspired standalone native UI instruments. Original layered indigo artwork, keyboard and local form state; zero-dependency runtime, fixed 240-control target.",
-            "language": "Python",
-            "pushedAt": "2026-12-28T22:27:53+00:00",
+            "name": "prism-peg-puzzle-lab",
+            "url": "https://github.com/brajesh31-dev/prism-peg-puzzle-lab",
+            "description": "Original 5×5 prism peg puzzles: three authored levels, genuine orthogonal jump mechanics, native keyboard and touch controls, undo and reset.",
+            "language": "JavaScript",
+            "pushedAt": "2026-12-29T06:46:50+00:00",
             "stars": 0
           },
           {
-            "name": "baregrid-ui",
-            "url": "https://github.com/brajesh31-dev/baregrid-ui",
-            "description": "BareGrid UI — accessible React components styled with UnoCSS",
-            "language": "TypeScript",
-            "pushedAt": "2026-12-28T22:16:29+00:00",
+            "name": "arc-index-sign-studio",
+            "url": "https://github.com/brajesh31-dev/arc-index-sign-studio",
+            "description": "Original responsive exhibition typography studio with an interactive circular glyph layout, accurate SVG positioning, presets, inspection and undo.",
+            "language": "JavaScript",
+            "pushedAt": "2026-12-29T06:38:50+00:00",
             "stars": 0
           },
           {
-            "name": "crease-and-carton-studio",
-            "url": "https://github.com/brajesh31-dev/crease-and-carton-studio",
-            "description": "Crease & Carton Studio: original graphic display studies and an interactive four-panel proportion workbench. Editorial collage portfolio, precise abstract SVG geometry, responsive and accessible; no manufacturing specifi",
-            "language": "HTML",
-            "pushedAt": "2026-12-28T21:51:23+00:00",
+            "name": "wave-loom-science-lab",
+            "url": "https://github.com/brajesh31-dev/wave-loom-science-lab",
+            "description": "Silent visual educational lab for idealized two-wave superposition, native amplitude, cycles and phase controls, sampled RMS, probe, presets and undo.",
+            "language": "JavaScript",
+            "pushedAt": "2026-12-29T06:33:13+00:00",
             "stars": 0
           }
         ],
         "latestCreated": [
           {
-            "id": 1515772193,
-            "name": "tandem-ink-poster-lab",
-            "url": "https://github.com/brajesh31-dev/tandem-ink-poster-lab",
-            "description": "Tandem Ink Poster Lab: original poster portfolio and an interactive two-layer digital color-compositing proof. Exact RGB arithmetic, live SVG layers, responsive accessible native controls; fictional screen study.",
-            "language": "HTML",
-            "createdAt": "2026-12-28T22:21:43+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1515752084,
-            "name": "loop-foundry-ledger",
-            "url": "https://github.com/brajesh31-dev/loop-foundry-ledger",
-            "description": "Loop Foundry Ledger: original synthetic token conservation and discrete allocation workbench. Exact integer flows, accessible interactive scenario comparisons, no real materials processing or mission claims.",
-            "language": "HTML",
-            "createdAt": "2026-12-28T21:58:43+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1515735786,
-            "name": "tessera-mosaic-controls",
-            "url": "https://github.com/brajesh31-dev/tessera-mosaic-controls",
-            "description": "Original tactile ceramic mosaic UI controls: moving glazed tiles, playful mechanical states, native accessible interactions, and zero runtime dependencies.",
+            "id": 1516228365,
+            "name": "chroma-relay-studio",
+            "url": "https://github.com/brajesh31-dev/chroma-relay-studio",
+            "description": "Original digital color-design studio and interactive two-layer compositing bench, comparing encoded sRGB and linear-light alpha with real SVG swatches, native controls and editorial case studies.",
             "language": "JavaScript",
-            "createdAt": "2026-12-28T21:41:11+00:00",
+            "createdAt": "2026-12-29T07:07:57+00:00",
             "stars": 0
           },
           {
-            "id": 1515727397,
-            "name": "petal-meridian-atlas",
-            "url": "https://github.com/brajesh31-dev/petal-meridian-atlas",
-            "description": "Original interactive flowering-phenology learning atlas: compare sample seasons, explore site observations, import CSV, and export transparent summaries.",
+            "id": 1516213946,
+            "name": "selenite-phase-register",
+            "url": "https://github.com/brajesh31-dev/selenite-phase-register",
+            "description": "Original educational lunar illumination geometry lab with adjustable phase angle, mathematical SVG disk, inverse fraction comparison and accessible native controls. Synthetic angles only, not an ephemeris.",
             "language": "JavaScript",
-            "createdAt": "2026-12-28T21:32:07+00:00",
+            "createdAt": "2026-12-29T06:53:53+00:00",
+            "stars": 1
+          },
+          {
+            "id": 1516158214,
+            "name": "hatch-register-studio",
+            "url": "https://github.com/brajesh31-dev/hatch-register-studio",
+            "description": "Original editorial print exhibition and interactive geometric hatch-line workbench with precise clipping, angle and spacing controls, accessible native inputs and responsive SVG artwork.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-29T05:59:33+00:00",
+            "stars": 1
+          },
+          {
+            "id": 1516139385,
+            "name": "deep-time-register",
+            "url": "https://github.com/brajesh31-dev/deep-time-register",
+            "description": "Original educational Phanerozoic time atlas using the official ICS June 2026 boundary snapshot, proportional timeline zoom, age probe, period receipts and uncertainty labels.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-29T05:40:00+00:00",
             "stars": 0
           },
           {
-            "id": 1515724261,
-            "name": "crease-and-carton-studio",
-            "url": "https://github.com/brajesh31-dev/crease-and-carton-studio",
-            "description": "Crease & Carton Studio: original graphic display studies and an interactive four-panel proportion workbench. Editorial collage portfolio, precise abstract SVG geometry, responsive and accessible; no manufacturing specifi",
+            "id": 1516136238,
+            "name": "umbra-transit-lab",
+            "url": "https://github.com/brajesh31-dev/umbra-transit-lab",
+            "description": "Independent educational exoplanet transit simulator: synthetic light curves, phase folding, candidate period scan and local CSV exploration.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-29T05:36:35+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1516125710,
+            "name": "signature-fold-press-studio",
+            "url": "https://github.com/brajesh31-dev/signature-fold-press-studio",
+            "description": "Original multi-page editorial studio template with a genuine booklet page-imposition workbench, sheet and side inspection, exact page location, sequential view and undo.",
             "language": "HTML",
-            "createdAt": "2026-12-28T21:28:42+00:00",
+            "createdAt": "2026-12-29T05:24:35+00:00",
             "stars": 0
           },
           {
-            "id": 1515714634,
-            "name": "echo-grain-observatory",
-            "url": "https://github.com/brajesh31-dev/echo-grain-observatory",
-            "description": "Echo Grain Observatory: interactive educational paired-grid arithmetic with fictional reflectance tiles, exact difference and ratio thresholds, keyboard inspection, zero-dependency local visualization.",
+            "id": 1516114680,
+            "name": "planet-measure-atlas",
+            "url": "https://github.com/brajesh31-dev/planet-measure-atlas",
+            "description": "Original educational planetary comparison atlas using verified NASA equatorial diameter and orbital-period facts, true linear circles and log markers, filters and ratios.",
             "language": "JavaScript",
-            "createdAt": "2026-12-28T21:18:22+00:00",
+            "createdAt": "2026-12-29T05:12:32+00:00",
             "stars": 0
           },
           {
-            "id": 1515695310,
-            "name": "mark-and-measure-identity-manual",
-            "url": "https://github.com/brajesh31-dev/mark-and-measure-identity-manual",
-            "description": "Mark & Measure Identity Manual: original fictional brand-guide template with three geometric mark variants, a real interactive clear-space proof, responsive editorial pages and local geometry.",
-            "language": "HTML",
-            "createdAt": "2026-12-28T20:57:55+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1515682255,
-            "name": "schema-sentry-ledger",
-            "url": "https://github.com/brajesh31-dev/schema-sentry-ledger",
-            "description": "Schema Sentry Ledger: original educational data-quality sandbox for fictional specimen records, with deterministic field and schema validation, transparent issue receipts, reversible sample patches and local state.",
+            "id": 1516100678,
+            "name": "axon-cabinet-object-studio",
+            "url": "https://github.com/brajesh31-dev/axon-cabinet-object-studio",
+            "description": "Original object-design studio template with a native axonometric projection workbench: dimensions, quarter-turns, cap separation, exact vertex inspection and undo.",
             "language": "JavaScript",
-            "createdAt": "2026-12-28T20:44:52+00:00",
+            "createdAt": "2026-12-29T04:57:15+00:00",
             "stars": 0
           },
           {
-            "id": 1515665771,
-            "name": "edition-signal-release-journal",
-            "url": "https://github.com/brajesh31-dev/edition-signal-release-journal",
-            "description": "Edition Signal Release Journal: original responsive editorial template with a fictional chronological release archive, version-to-version comparison, category filtering and transparent local state.",
-            "language": "HTML",
-            "createdAt": "2026-12-28T20:28:15+00:00",
-            "stars": 0
-          },
-          {
-            "id": 1515633313,
-            "name": "aerolite-observatory-controls",
-            "url": "https://github.com/brajesh31-dev/aerolite-observatory-controls",
-            "description": "Original observatory-inspired interactive UI controls: kinetic telescope mechanisms, precision celestial dials and tactile optical instruments. Zero runtime dependencies.",
+            "id": 1516090253,
+            "name": "wave-loom-science-lab",
+            "url": "https://github.com/brajesh31-dev/wave-loom-science-lab",
+            "description": "Silent visual educational lab for idealized two-wave superposition, native amplitude, cycles and phase controls, sampled RMS, probe, presets and undo.",
             "language": "JavaScript",
-            "createdAt": "2026-12-28T19:56:11+00:00",
+            "createdAt": "2026-12-29T04:45:32+00:00",
+            "stars": 0
+          },
+          {
+            "id": 1516078194,
+            "name": "arc-index-sign-studio",
+            "url": "https://github.com/brajesh31-dev/arc-index-sign-studio",
+            "description": "Original responsive exhibition typography studio with an interactive circular glyph layout, accurate SVG positioning, presets, inspection and undo.",
+            "language": "JavaScript",
+            "createdAt": "2026-12-29T04:32:32+00:00",
             "stars": 0
           }
         ],
@@ -10328,12 +11286,15 @@
           "aozora-station-ui",
           "apothecary-diaries-fan-ui",
           "aquatank-ui",
+          "arc-index-sign-studio",
           "arcatlas",
           "arcflow-media-gallery",
           "arenapass-3d",
           "ascendance-of-a-bookworm-fan-ui",
           "asterfen-lodge-template",
           "atelier-hours-template",
+          "axon-cabinet-object-studio",
+          "backcloth-stage-studio",
           "bamboo-weave-ui",
           "baregrid-ui",
           "basalt-dispatch-ui",
@@ -10347,6 +11308,7 @@
           "blue-box-fan-ui",
           "braj-studio-ui",
           "brajesh31-dev",
+          "bubble-loom-arcade",
           "caliper-study-ui",
           "canopy-district-lab",
           "caption-register-studio",
@@ -10357,6 +11319,7 @@
           "chase-quoin-ui",
           "chitose-ramune-fan-ui",
           "chroma-crucible-ui",
+          "chroma-relay-studio",
           "chromaforge-transit-ui",
           "cinder-forge-controls",
           "cinderfolio-ui",
@@ -10373,7 +11336,10 @@
           "crate-circuit",
           "crease-and-carton-studio",
           "crown-gauge-ui",
+          "cutline-form-studio",
+          "deep-time-register",
           "detective-is-already-dead-fan-ui",
+          "dotfield-print-bureau",
           "dr-stone-fan-ui",
           "dragon-ball-super-fan-ui",
           "echo-grain-observatory",
@@ -10404,6 +11370,7 @@
           "grit-type-controls",
           "halation-bench-ui",
           "halftone-relay-ui",
+          "hatch-register-studio",
           "headland-cards",
           "hibiki-studio-ui",
           "hushgrid-ui",
@@ -10437,6 +11404,7 @@
           "lantern-market-ui",
           "lapis-orrery-ui",
           "ledge-lime-studio-template",
+          "lenticular-folio-studio",
           "linseed-foundry-ui",
           "loop-foundry-ledger",
           "love-unseen-fan-ui",
@@ -10456,6 +11424,7 @@
           "monsoon-terminal-ui",
           "moonkiln-ui",
           "mori-neko-cafe-ui",
+          "mosaic-relay-puzzle-lab",
           "moss-circuit-ui",
           "neighborhood-park-commons",
           "night-arc-carousel",
@@ -10474,12 +11443,17 @@
           "petal-meridian-atlas",
           "pixel-fold-lab",
           "pixel-verb-ui",
+          "planet-measure-atlas",
+          "platemark-relief-studio",
           "pocketfold-ui",
           "polar-opposites-fan-ui",
           "porcelain-parcel-ui",
           "porcelain-traverse-ui",
+          "prism-peg-puzzle-lab",
           "proofline-workshop",
           "pulpkit-ui",
+          "quadrant-seal-puzzle-lab",
+          "rain-ledger-observatory",
           "rainprint-press-ui",
           "rainroot-season-lab",
           "rally-panel-ui",
@@ -10488,12 +11462,14 @@
           "recall-cabinet",
           "recoil-frame-controls",
           "recurledger",
+          "register-tile-workshop",
           "relay-canopy-ui",
           "relickit-ui",
           "repeat-room-pattern-studio",
           "rezero-fan-ui",
           "rime-atrium-ui",
           "rivet-aspect-ui",
+          "rootway-puzzle-lab",
           "rule-sash",
           "rumble-press-ui",
           "sable-observatory-ui",
@@ -10503,12 +11479,14 @@
           "schemforge",
           "screenprint-relay-ui",
           "sealcurrent-ui",
+          "selenite-phase-register",
           "servo-foundry-ui",
           "session-spool",
           "sheet-harbor",
           "shoji-reservoir-ui",
           "shotreel-3d",
           "signal-atlas-ui",
+          "signature-fold-press-studio",
           "silvergrain-lab-ui",
           "sketchdeck-studio",
           "skillforge-ai",
@@ -10539,6 +11517,7 @@
           "transfer-loom",
           "type-reveal-studio",
           "umbra-light-studio",
+          "umbra-transit-lab",
           "unit-rivet",
           "vapordeck-ui",
           "vela-nav",
@@ -10547,6 +11526,8 @@
           "verdigris-index-ui",
           "vermilion-switchboard-ui",
           "vesper-current-controls",
+          "wave-loom-science-lab",
+          "weft-register-studio",
           "wild-last-boss-fan-ui",
           "windowlight-ui",
           "wistoria-fan-ui",
@@ -10558,11 +11539,11 @@
         "languages": [
           {
             "name": "JavaScript",
-            "repositories": 192
+            "repositories": 209
           },
           {
             "name": "HTML",
-            "repositories": 40
+            "repositories": 46
           },
           {
             "name": "Python",
@@ -10591,19 +11572,19 @@
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-28T22:29:37+00:00",
-      "lastSuccessfulAt": "2026-12-28T22:29:37+00:00",
+      "lastAttemptedAt": "2026-12-29T07:09:55+00:00",
+      "lastSuccessfulAt": "2026-12-29T07:09:55+00:00",
       "errorCategory": null,
       "data": {
         "total": 68,
-        "from": "2025-12-29",
-        "to": "2026-12-28"
+        "from": "2025-12-30",
+        "to": "2026-12-29"
       }
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-28T22:29:37+00:00",
+      "lastAttemptedAt": "2026-12-29T07:09:55+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar",
       "data": {
@@ -10953,8 +11934,8 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-28T22:29:37+00:00",
-      "lastSuccessfulAt": "2026-12-28T22:29:37+00:00",
+      "lastAttemptedAt": "2026-12-29T07:09:55+00:00",
+      "lastSuccessfulAt": "2026-12-29T07:09:55+00:00",
       "errorCategory": null,
       "data": {
         "packages": [
@@ -14936,12 +15917,12 @@
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-28T22:29:37+00:00",
-      "lastSuccessfulAt": "2026-12-28T22:29:37+00:00",
+      "lastAttemptedAt": "2026-12-29T07:09:55+00:00",
+      "lastSuccessfulAt": "2026-12-29T07:09:55+00:00",
       "errorCategory": null,
       "data": {
-        "from": "2026-09-29",
-        "to": "2026-12-27",
+        "from": "2026-09-30",
+        "to": "2026-12-28",
         "packages": [
           "@brajesh31-dev/accession-label-composer",
           "@brajesh31-dev/accession-timeline",
@@ -15658,7 +16639,6 @@
           0,
           0,
           0,
-          0,
           315,
           19,
           11,
@@ -15696,11 +16676,12 @@
           3741,
           1626,
           36013,
-          7421
+          7421,
+          0
         ],
         "totals": {
-          "7": 79687,
-          "30": 220839,
+          "7": 74974,
+          "30": 220834,
           "90": 221205
         }
       }
@@ -15710,10 +16691,18 @@
     "releases": {
       "source": "GitHub public releases",
       "status": "current",
-      "lastAttemptedAt": "2026-12-28T23:05:43+00:00",
-      "lastSuccessfulAt": "2026-12-28T23:05:43+00:00",
+      "lastAttemptedAt": "2026-12-29T07:45:37+00:00",
+      "lastSuccessfulAt": "2026-12-29T07:45:37+00:00",
       "errorCategory": null,
       "data": [
+        {
+          "repository": "tessera-mosaic-controls",
+          "tag": "v0.1.0",
+          "name": "Tessera Mosaic Controls v0.1.0 · Small pieces, big motion",
+          "url": "https://github.com/brajesh31-dev/tessera-mosaic-controls/releases/tag/v0.1.0",
+          "publishedAt": "2026-12-29T05:27:36Z",
+          "prerelease": false
+        },
         {
           "repository": "petal-meridian-atlas",
           "tag": "v0.1.0",
@@ -29519,39 +30508,39 @@
     "workflows": {
       "source": "GitHub public workflow results",
       "status": "current",
-      "lastAttemptedAt": "2026-12-28T23:05:43+00:00",
-      "lastSuccessfulAt": "2026-12-28T23:05:43+00:00",
+      "lastAttemptedAt": "2026-12-29T07:45:37+00:00",
+      "lastSuccessfulAt": "2026-12-29T07:45:37+00:00",
       "errorCategory": null,
       "data": [
         {
           "name": "Deploy Developer Universe",
-          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/52355179069",
+          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/52475034307",
           "conclusion": "success",
-          "updatedAt": "2026-12-28T18:11:57Z"
+          "updatedAt": "2026-12-29T07:43:19Z"
         },
         {
-          "name": "Update profile header",
-          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/52348317504",
+          "name": "Koi",
+          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/52474931152",
           "conclusion": "success",
-          "updatedAt": "2026-12-28T18:11:04Z"
-        },
-        {
-          "name": "Deploy Developer Universe",
-          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/52330959692",
-          "conclusion": "success",
-          "updatedAt": "2026-12-28T15:55:36Z"
-        },
-        {
-          "name": "Engineering Journal — Medium Refresh",
-          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/52330890997",
-          "conclusion": "success",
-          "updatedAt": "2026-12-28T15:55:19Z"
+          "updatedAt": "2026-12-29T07:42:19Z"
         },
         {
           "name": "Deploy Developer Universe",
-          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/52328349835",
+          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/52425716548",
           "conclusion": "success",
-          "updatedAt": "2026-12-28T15:41:31Z"
+          "updatedAt": "2026-12-29T01:33:27Z"
+        },
+        {
+          "name": "Contribution Snake",
+          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/52425645884",
+          "conclusion": "success",
+          "updatedAt": "2026-12-29T01:31:00Z"
+        },
+        {
+          "name": "Deploy Developer Universe",
+          "url": "https://github.com/brajesh31-dev/brajesh31-dev/actions/runs/52422039310",
+          "conclusion": "success",
+          "updatedAt": "2026-12-29T01:05:06Z"
         }
       ]
     }
@@ -29596,7 +30585,7 @@
     "daily": {
       "source": "GitHub GraphQL contribution detail",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-28T23:07:57+00:00",
+      "lastAttemptedAt": "2026-12-29T07:49:11+00:00",
       "lastSuccessfulAt": "2026-12-16T08:37:53+00:00",
       "errorCategory": "restricted_calendar",
       "data": {
@@ -31391,8 +32380,8 @@
     "external": {
       "source": "GitHub public issue/PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-28T23:07:57+00:00",
-      "lastSuccessfulAt": "2026-12-28T23:07:57+00:00",
+      "lastAttemptedAt": "2026-12-29T07:49:11+00:00",
+      "lastSuccessfulAt": "2026-12-29T07:49:11+00:00",
       "errorCategory": null,
       "data": {
         "counts": {
@@ -31411,15 +32400,15 @@
     "health": {
       "source": "GitHub default-branch tree checks",
       "status": "current",
-      "lastAttemptedAt": "2026-12-28T23:07:57+00:00",
-      "lastSuccessfulAt": "2026-12-28T23:07:57+00:00",
+      "lastAttemptedAt": "2026-12-29T07:49:11+00:00",
+      "lastSuccessfulAt": "2026-12-29T07:49:11+00:00",
       "errorCategory": null,
       "data": [
         {
           "id": 1471106616,
           "name": "brajesh31-dev",
           "signature": [
-            "2026-12-28T18:11:01+00:00",
+            "2026-12-29T07:42:16+00:00",
             "main",
             "brajesh31-dev/brajesh31-dev"
           ],
@@ -31483,7 +32472,7 @@
           "id": 1483906437,
           "name": "Portfolio-Genesis",
           "signature": [
-            "2026-12-28T12:13:34+00:00",
+            "2026-12-29T00:15:58+00:00",
             "main",
             "brajesh31-dev/Portfolio-Genesis"
           ],
@@ -34859,7 +35848,7 @@
           "id": 1514531092,
           "name": "atelier-hours-template",
           "signature": [
-            "2026-12-28T03:08:36+00:00",
+            "2026-12-28T23:46:33+00:00",
             "main",
             "brajesh31-dev/atelier-hours-template"
           ],
@@ -35339,7 +36328,7 @@
           "id": 1515249521,
           "name": "amber-vault-object-gallery",
           "signature": [
-            "2026-12-28T14:40:09+00:00",
+            "2026-12-28T23:46:33+00:00",
             "main",
             "brajesh31-dev/amber-vault-object-gallery"
           ],
@@ -35499,7 +36488,7 @@
           "id": 1515606690,
           "name": "sashiko-thread-controls",
           "signature": [
-            "2026-12-28T23:04:56+00:00",
+            "2026-12-29T04:22:12+00:00",
             "main",
             "brajesh31-dev/sashiko-thread-controls"
           ],
@@ -35611,7 +36600,7 @@
           "id": 1515724261,
           "name": "crease-and-carton-studio",
           "signature": [
-            "2026-12-28T22:36:34+00:00",
+            "2026-12-28T23:34:21+00:00",
             "main",
             "brajesh31-dev/crease-and-carton-studio"
           ],
@@ -35643,7 +36632,7 @@
           "id": 1515735786,
           "name": "tessera-mosaic-controls",
           "signature": [
-            "2026-12-28T22:57:13+00:00",
+            "2026-12-29T05:27:36+00:00",
             "main",
             "brajesh31-dev/tessera-mosaic-controls"
           ],
@@ -35707,15 +36696,383 @@
           "id": 1515805045,
           "name": "weft-register-studio",
           "signature": [
-            "2026-12-28T23:07:04+00:00",
+            "2026-12-28T23:13:39+00:00",
             "main",
             "brajesh31-dev/weft-register-studio"
           ],
           "checks": [
             true,
             false,
+            true,
             false,
+            true
+          ]
+        },
+        {
+          "id": 1515821845,
+          "name": "rain-ledger-observatory",
+          "signature": [
+            "2026-12-28T23:30:40+00:00",
+            "main",
+            "brajesh31-dev/rain-ledger-observatory"
+          ],
+          "checks": [
+            true,
             false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1515836110,
+          "name": "backcloth-stage-studio",
+          "signature": [
+            "2026-12-28T23:52:31+00:00",
+            "main",
+            "brajesh31-dev/backcloth-stage-studio"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1515852594,
+          "name": "rootway-puzzle-lab",
+          "signature": [
+            "2026-12-29T00:12:15+00:00",
+            "main",
+            "brajesh31-dev/rootway-puzzle-lab"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1515869598,
+          "name": "cutline-form-studio",
+          "signature": [
+            "2026-12-29T00:33:15+00:00",
+            "main",
+            "brajesh31-dev/cutline-form-studio"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1515885219,
+          "name": "mosaic-relay-puzzle-lab",
+          "signature": [
+            "2026-12-29T00:54:17+00:00",
+            "main",
+            "brajesh31-dev/mosaic-relay-puzzle-lab"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1515903542,
+          "name": "dotfield-print-bureau",
+          "signature": [
+            "2026-12-29T01:19:11+00:00",
+            "main",
+            "brajesh31-dev/dotfield-print-bureau"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1515921192,
+          "name": "register-tile-workshop",
+          "signature": [
+            "2026-12-29T01:39:30+00:00",
+            "main",
+            "brajesh31-dev/register-tile-workshop"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1515965999,
+          "name": "platemark-relief-studio",
+          "signature": [
+            "2026-12-29T02:42:47+00:00",
+            "main",
+            "brajesh31-dev/platemark-relief-studio"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1515995436,
+          "name": "quadrant-seal-puzzle-lab",
+          "signature": [
+            "2026-12-29T03:10:03+00:00",
+            "main",
+            "brajesh31-dev/quadrant-seal-puzzle-lab"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516015659,
+          "name": "lenticular-folio-studio",
+          "signature": [
+            "2026-12-29T03:46:39+00:00",
+            "main",
+            "brajesh31-dev/lenticular-folio-studio"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516067249,
+          "name": "prism-peg-puzzle-lab",
+          "signature": [
+            "2026-12-29T06:46:50+00:00",
+            "main",
+            "brajesh31-dev/prism-peg-puzzle-lab"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516078194,
+          "name": "arc-index-sign-studio",
+          "signature": [
+            "2026-12-29T06:38:50+00:00",
+            "main",
+            "brajesh31-dev/arc-index-sign-studio"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516090253,
+          "name": "wave-loom-science-lab",
+          "signature": [
+            "2026-12-29T06:33:13+00:00",
+            "main",
+            "brajesh31-dev/wave-loom-science-lab"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516100678,
+          "name": "axon-cabinet-object-studio",
+          "signature": [
+            "2026-12-29T06:28:19+00:00",
+            "main",
+            "brajesh31-dev/axon-cabinet-object-studio"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516114680,
+          "name": "planet-measure-atlas",
+          "signature": [
+            "2026-12-29T06:22:45+00:00",
+            "main",
+            "brajesh31-dev/planet-measure-atlas"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516125710,
+          "name": "signature-fold-press-studio",
+          "signature": [
+            "2026-12-29T06:17:08+00:00",
+            "main",
+            "brajesh31-dev/signature-fold-press-studio"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516136238,
+          "name": "umbra-transit-lab",
+          "signature": [
+            "2026-12-29T05:39:21+00:00",
+            "main",
+            "brajesh31-dev/umbra-transit-lab"
+          ],
+          "checks": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516139385,
+          "name": "deep-time-register",
+          "signature": [
+            "2026-12-29T05:53:30+00:00",
+            "main",
+            "brajesh31-dev/deep-time-register"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516158214,
+          "name": "hatch-register-studio",
+          "signature": [
+            "2026-12-29T06:09:23+00:00",
+            "main",
+            "brajesh31-dev/hatch-register-studio"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516213946,
+          "name": "selenite-phase-register",
+          "signature": [
+            "2026-12-29T07:00:50+00:00",
+            "main",
+            "brajesh31-dev/selenite-phase-register"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516228365,
+          "name": "chroma-relay-studio",
+          "signature": [
+            "2026-12-29T07:17:54+00:00",
+            "main",
+            "brajesh31-dev/chroma-relay-studio"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516247516,
+          "name": "isotope-mass-register",
+          "signature": [
+            "2026-12-29T07:35:47+00:00",
+            "main",
+            "brajesh31-dev/isotope-mass-register"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": 1516265687,
+          "name": "iris-aperture-studio",
+          "signature": [
+            "2026-12-29T07:47:50+00:00",
+            "main",
+            "brajesh31-dev/iris-aperture-studio"
+          ],
+          "checks": [
+            true,
+            false,
+            true,
+            true,
             true
           ]
         }
@@ -35724,8 +37081,8 @@
     "awesome": {
       "source": "Existing Awesome GitHub Stats provider",
       "status": "current",
-      "lastAttemptedAt": "2026-12-28T23:07:57+00:00",
-      "lastSuccessfulAt": "2026-12-28T23:07:57+00:00",
+      "lastAttemptedAt": "2026-12-29T07:49:11+00:00",
+      "lastSuccessfulAt": "2026-12-29T07:49:11+00:00",
       "errorCategory": null,
       "data": true
     }
