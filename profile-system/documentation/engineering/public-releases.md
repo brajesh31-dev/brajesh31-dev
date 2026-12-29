@@ -2,6 +2,7 @@
 
 Public releases verified.
 
+- [tessera-mosaic-controls v0.1.0](<https://github.com/brajesh31-dev/tessera-mosaic-controls/releases/tag/v0.1.0>) · 2026-12-29
 - [petal-meridian-atlas v0.1.0](<https://github.com/brajesh31-dev/petal-meridian-atlas/releases/tag/v0.1.0>) · 2026-12-28
 - [aerolite-observatory-controls v0.1.0](<https://github.com/brajesh31-dev/aerolite-observatory-controls/releases/tag/v0.1.0>) · 2026-12-28
 - [ledge-lime-studio-template v0.1.0](<https://github.com/brajesh31-dev/ledge-lime-studio-template/releases/tag/v0.1.0>) · 2026-12-28
