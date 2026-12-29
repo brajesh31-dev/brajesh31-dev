@@ -2,7 +2,7 @@
 
 Brajesh Kumar · [brajesh31-dev](https://github.com/brajesh31-dev) · previous username brajesh31 · [Portfolio](https://brajesh31.com/)
 
-269 eligible public repositories; 16 detected classifications; 137,415,663 detected bytes. Snapshot: 2026-12-28T23:07:04+00:00. Cached: False.
+292 eligible public repositories; 16 detected classifications; 152,447,071 detected bytes. Snapshot: 2026-12-29T07:48:02+00:00. Cached: False.
 
 Source: shared E07 repository inventory. Archived, disabled and forked repositories excluded. GitHub language bytes are not coding duration or skill. Primary languages count each repository once (unclassified separately).
 
@@ -11,55 +11,55 @@ Source: shared E07 repository inventory. Archived, disabled and forked repositor
 <a id="language-spectrum"></a>
 ## Top Programming Languages
 
-JavaScript: 93,690,187 bytes, Jupyter Notebook: 12,759,595 bytes, HTML: 11,360,758 bytes, TypeScript: 10,448,958 bytes, Python: 7,970,464 bytes, CSS: 987,524 bytes, Shell: 117,414 bytes, PowerShell: 30,219 bytes, Dockerfile: 12,920 bytes, MATLAB: 12,312 bytes, HCL: 10,983 bytes, SCSS: 7,828 bytes, C++: 4,058 bytes, CMake: 1,388 bytes, Batchfile: 951 bytes, Just: 104 bytes
+JavaScript: 108,062,851 bytes, Jupyter Notebook: 12,759,595 bytes, HTML: 11,658,917 bytes, TypeScript: 10,462,659 bytes, Python: 8,311,837 bytes, CSS: 993,035 bytes, Shell: 117,414 bytes, PowerShell: 30,219 bytes, Dockerfile: 12,920 bytes, MATLAB: 12,312 bytes, HCL: 10,983 bytes, SCSS: 7,828 bytes, C++: 4,058 bytes, CMake: 1,388 bytes, Batchfile: 951 bytes, Just: 104 bytes
 
 <a id="repository-distribution"></a>
 ## Repository Language Distribution
 
-JavaScript: 193 repositories, HTML: 41 repositories, Python: 20 repositories, TypeScript: 8 repositories, Jupyter Notebook: 3 repositories, Unclassified: 2 repositories, CSS: 1 repositories, PowerShell: 1 repositories
+JavaScript: 211 repositories, HTML: 46 repositories, Python: 20 repositories, TypeScript: 8 repositories, Jupyter Notebook: 3 repositories, Unclassified: 2 repositories, CSS: 1 repositories, PowerShell: 1 repositories
 
 <a id="language-timeline"></a>
 ## Programming Language Timeline
 
-Current language presence by actual repository creation cohorts; not historical learning dates. [{"period": "2026-11", "repositories": 1, "languages": {"CSS": 1, "HTML": 1, "JavaScript": 1, "Python": 1, "Shell": 1, "TypeScript": 1}}, {"period": "2026-12", "repositories": 268, "languages": {"HTML": 260, "JavaScript": 253, "Python": 106, "CSS": 62, "Shell": 56, "TypeScript": 20, "Dockerfile": 6, "Jupyter Notebook": 6, "PowerShell": 4, "SCSS": 2, "Batchfile": 1, "C++": 1, "CMake": 1, "HCL": 1, "Just": 1, "MATLAB": 1}}]
+Current language presence by actual repository creation cohorts; not historical learning dates. [{"period": "2026-11", "repositories": 1, "languages": {"CSS": 1, "HTML": 1, "JavaScript": 1, "Python": 1, "Shell": 1, "TypeScript": 1}}, {"period": "2026-12", "repositories": 291, "languages": {"HTML": 279, "JavaScript": 278, "Python": 108, "CSS": 63, "Shell": 56, "TypeScript": 20, "Dockerfile": 6, "Jupyter Notebook": 6, "PowerShell": 4, "SCSS": 2, "Batchfile": 1, "C++": 1, "CMake": 1, "HCL": 1, "Just": 1, "MATLAB": 1}}]
 
 <a id="activity-radar"></a>
 ## Developer Activity Radar
 
-Web: 262/269, JS / TS: 255/269, Python: 107/269, Automation: 62/269, Systems: 1/269, Containers: 6/269, Other: 9/269; overlapping technology groups, not proficiency.
+Web: 281/292, JS / TS: 280/292, Python: 109/292, Automation: 62/292, Systems: 1/292, Containers: 6/292, Other: 9/292; overlapping technology groups, not proficiency.
 
 <a id="latest-projects-matrix"></a>
 ## Latest projects. Every language.
 
-Newest eligible repositories by UTC creation date, each cell a share of repository detected bytes. weft-register-studio, bubble-loom-arcade, tandem-ink-poster-lab, loop-foundry-ledger, tessera-mosaic-controls, petal-meridian-atlas, crease-and-carton-studio, echo-grain-observatory, mark-and-measure-identity-manual, schema-sentry-ledger
+Newest eligible repositories by UTC creation date, each cell a share of repository detected bytes. iris-aperture-studio, isotope-mass-register, chroma-relay-studio, selenite-phase-register, hatch-register-studio, deep-time-register, umbra-transit-lab, signature-fold-press-studio, planet-measure-atlas, axon-cabinet-object-studio
 
 <a id="language-territory"></a>
 ## The shape of my codebase
 
-Proportional territory areas represent GitHub language bytes, with a complete legend. JavaScript: 93690187, Jupyter Notebook: 12759595, HTML: 11360758, TypeScript: 10448958, Python: 7970464, CSS: 987524, Shell: 117414, PowerShell: 30219, Dockerfile: 12920, MATLAB: 12312, HCL: 10983, SCSS: 7828, C++: 4058, CMake: 1388, Batchfile: 951, Just: 104
+Proportional territory areas represent GitHub language bytes, with a complete legend. JavaScript: 108062851, Jupyter Notebook: 12759595, HTML: 11658917, TypeScript: 10462659, Python: 8311837, CSS: 993035, Shell: 117414, PowerShell: 30219, Dockerfile: 12920, MATLAB: 12312, HCL: 10983, SCSS: 7828, C++: 4058, CMake: 1388, Batchfile: 951, Just: 104
 
 ## Latest projects
 
 Ordered by UTC creation timestamp descending, stable repository ID tie-break. Last push does not change selection. All selected language columns are retained; large inventories split into panels.
 
-- [weft-register-studio](https://github.com/brajesh31-dev/weft-register-studio) — created 2026-12-28T23:00:55+00:00, pushed 2026-12-28T23:07:04+00:00; HTML: 2,042 bytes
-- [bubble-loom-arcade](https://github.com/brajesh31-dev/bubble-loom-arcade) — created 2026-12-28T22:38:44+00:00, pushed 2026-12-28T22:50:27+00:00; HTML: 573 bytes
-- [tandem-ink-poster-lab](https://github.com/brajesh31-dev/tandem-ink-poster-lab) — created 2026-12-28T22:21:43+00:00, pushed 2026-12-28T22:28:50+00:00; HTML: 4,737 bytes
-- [loop-foundry-ledger](https://github.com/brajesh31-dev/loop-foundry-ledger) — created 2026-12-28T21:58:43+00:00, pushed 2026-12-28T22:14:01+00:00; JavaScript: 27,915 bytes, HTML: 6,447 bytes
-- [tessera-mosaic-controls](https://github.com/brajesh31-dev/tessera-mosaic-controls) — created 2026-12-28T21:41:11+00:00, pushed 2026-12-28T22:57:13+00:00; JavaScript: 5,056,037 bytes, Python: 33,223 bytes, HTML: 2,268 bytes
-- [petal-meridian-atlas](https://github.com/brajesh31-dev/petal-meridian-atlas) — created 2026-12-28T21:32:07+00:00, pushed 2026-12-28T21:39:36+00:00; JavaScript: 10,931 bytes, HTML: 5,632 bytes, Python: 3,904 bytes
-- [crease-and-carton-studio](https://github.com/brajesh31-dev/crease-and-carton-studio) — created 2026-12-28T21:28:42+00:00, pushed 2026-12-28T22:36:34+00:00; HTML: 31,953 bytes, JavaScript: 27,208 bytes, Python: 19,288 bytes
-- [echo-grain-observatory](https://github.com/brajesh31-dev/echo-grain-observatory) — created 2026-12-28T21:18:22+00:00, pushed 2026-12-28T21:24:57+00:00; JavaScript: 25,878 bytes, HTML: 5,705 bytes
-- [mark-and-measure-identity-manual](https://github.com/brajesh31-dev/mark-and-measure-identity-manual) — created 2026-12-28T20:57:55+00:00, pushed 2026-12-28T21:07:50+00:00; HTML: 32,883 bytes, JavaScript: 25,332 bytes, Python: 19,643 bytes
-- [schema-sentry-ledger](https://github.com/brajesh31-dev/schema-sentry-ledger) — created 2026-12-28T20:44:52+00:00, pushed 2026-12-28T20:52:32+00:00; JavaScript: 32,111 bytes, HTML: 5,661 bytes
+- [iris-aperture-studio](https://github.com/brajesh31-dev/iris-aperture-studio) — created 2026-12-29T07:43:09+00:00, pushed 2026-12-29T07:47:50+00:00; JavaScript: 1,776 bytes
+- [isotope-mass-register](https://github.com/brajesh31-dev/isotope-mass-register) — created 2026-12-29T07:25:55+00:00, pushed 2026-12-29T07:35:47+00:00; JavaScript: 3,499 bytes
+- [chroma-relay-studio](https://github.com/brajesh31-dev/chroma-relay-studio) — created 2026-12-29T07:07:57+00:00, pushed 2026-12-29T07:17:54+00:00; JavaScript: 3,017 bytes
+- [selenite-phase-register](https://github.com/brajesh31-dev/selenite-phase-register) — created 2026-12-29T06:53:53+00:00, pushed 2026-12-29T07:00:50+00:00; JavaScript: 2,243 bytes
+- [hatch-register-studio](https://github.com/brajesh31-dev/hatch-register-studio) — created 2026-12-29T05:59:33+00:00, pushed 2026-12-29T06:09:23+00:00; JavaScript: 15,077 bytes, HTML: 13,769 bytes
+- [deep-time-register](https://github.com/brajesh31-dev/deep-time-register) — created 2026-12-29T05:40:00+00:00, pushed 2026-12-29T05:53:30+00:00; JavaScript: 12,845 bytes, HTML: 4,841 bytes
+- [umbra-transit-lab](https://github.com/brajesh31-dev/umbra-transit-lab) — created 2026-12-29T05:36:35+00:00, pushed 2026-12-29T05:39:21+00:00; JavaScript: 12,118 bytes, HTML: 6,203 bytes, Python: 3,798 bytes
+- [signature-fold-press-studio](https://github.com/brajesh31-dev/signature-fold-press-studio) — created 2026-12-29T05:24:35+00:00, pushed 2026-12-29T06:17:08+00:00; HTML: 13,547 bytes, JavaScript: 11,649 bytes
+- [planet-measure-atlas](https://github.com/brajesh31-dev/planet-measure-atlas) — created 2026-12-29T05:12:32+00:00, pushed 2026-12-29T06:22:45+00:00; JavaScript: 11,494 bytes, HTML: 5,087 bytes
+- [axon-cabinet-object-studio](https://github.com/brajesh31-dev/axon-cabinet-object-studio) — created 2026-12-29T04:57:15+00:00, pushed 2026-12-29T06:28:19+00:00; JavaScript: 12,726 bytes, HTML: 5,535 bytes
 
 ## Technology coverage
 
 Groups overlap. Unmapped languages are shown in Other; no skill scores. Cohorts group current language presence by creation date, not historical adoption.
 
-- Web: 262 repositories; HTML, CSS, SCSS, Sass, Less, Vue, Svelte
-- JS / TS: 255 repositories; JavaScript, TypeScript
-- Python: 107 repositories; Python
+- Web: 281 repositories; HTML, CSS, SCSS, Sass, Less, Vue, Svelte
+- JS / TS: 280 repositories; JavaScript, TypeScript
+- Python: 109 repositories; Python
 - Automation: 62 repositories; Shell, PowerShell, Batchfile, Makefile
 - Systems: 1 repositories; C++, C, CMake, Rust, Go, Assembly, Zig
 - Containers: 6 repositories; Dockerfile, Containerfile
@@ -67,11 +67,34 @@ Groups overlap. Unmapped languages are shown in Other; no skill scores. Cohorts 
 
 ## Complete inventory
 
-- [weft-register-studio](https://github.com/brajesh31-dev/weft-register-studio) — HTML; HTML: 2,042 bytes
-- [bubble-loom-arcade](https://github.com/brajesh31-dev/bubble-loom-arcade) — HTML; HTML: 573 bytes
+- [iris-aperture-studio](https://github.com/brajesh31-dev/iris-aperture-studio) — JavaScript; JavaScript: 1,776 bytes
+- [isotope-mass-register](https://github.com/brajesh31-dev/isotope-mass-register) — JavaScript; JavaScript: 3,499 bytes
+- [chroma-relay-studio](https://github.com/brajesh31-dev/chroma-relay-studio) — JavaScript; JavaScript: 3,017 bytes
+- [selenite-phase-register](https://github.com/brajesh31-dev/selenite-phase-register) — JavaScript; JavaScript: 2,243 bytes
+- [hatch-register-studio](https://github.com/brajesh31-dev/hatch-register-studio) — JavaScript; JavaScript: 15,077 bytes, HTML: 13,769 bytes
+- [deep-time-register](https://github.com/brajesh31-dev/deep-time-register) — JavaScript; JavaScript: 12,845 bytes, HTML: 4,841 bytes
+- [umbra-transit-lab](https://github.com/brajesh31-dev/umbra-transit-lab) — JavaScript; JavaScript: 12,118 bytes, HTML: 6,203 bytes, Python: 3,798 bytes
+- [signature-fold-press-studio](https://github.com/brajesh31-dev/signature-fold-press-studio) — HTML; HTML: 13,547 bytes, JavaScript: 11,649 bytes
+- [planet-measure-atlas](https://github.com/brajesh31-dev/planet-measure-atlas) — JavaScript; JavaScript: 11,494 bytes, HTML: 5,087 bytes
+- [axon-cabinet-object-studio](https://github.com/brajesh31-dev/axon-cabinet-object-studio) — JavaScript; JavaScript: 12,726 bytes, HTML: 5,535 bytes
+- [wave-loom-science-lab](https://github.com/brajesh31-dev/wave-loom-science-lab) — JavaScript; JavaScript: 10,605 bytes, HTML: 4,661 bytes
+- [arc-index-sign-studio](https://github.com/brajesh31-dev/arc-index-sign-studio) — JavaScript; JavaScript: 12,514 bytes, HTML: 5,152 bytes
+- [prism-peg-puzzle-lab](https://github.com/brajesh31-dev/prism-peg-puzzle-lab) — JavaScript; JavaScript: 11,172 bytes, HTML: 2,844 bytes
+- [lenticular-folio-studio](https://github.com/brajesh31-dev/lenticular-folio-studio) — HTML; HTML: 18,942 bytes, JavaScript: 16,923 bytes
+- [quadrant-seal-puzzle-lab](https://github.com/brajesh31-dev/quadrant-seal-puzzle-lab) — JavaScript; JavaScript: 22,535 bytes, HTML: 6,420 bytes
+- [platemark-relief-studio](https://github.com/brajesh31-dev/platemark-relief-studio) — HTML; HTML: 28,245 bytes, JavaScript: 22,395 bytes, CSS: 5,511 bytes
+- [register-tile-workshop](https://github.com/brajesh31-dev/register-tile-workshop) — JavaScript; JavaScript: 23,840 bytes, HTML: 4,900 bytes
+- [dotfield-print-bureau](https://github.com/brajesh31-dev/dotfield-print-bureau) — HTML; HTML: 29,733 bytes, JavaScript: 20,177 bytes
+- [mosaic-relay-puzzle-lab](https://github.com/brajesh31-dev/mosaic-relay-puzzle-lab) — JavaScript; JavaScript: 25,399 bytes, HTML: 5,273 bytes
+- [cutline-form-studio](https://github.com/brajesh31-dev/cutline-form-studio) — HTML; HTML: 29,823 bytes, JavaScript: 22,526 bytes
+- [rootway-puzzle-lab](https://github.com/brajesh31-dev/rootway-puzzle-lab) — JavaScript; JavaScript: 25,808 bytes, HTML: 4,508 bytes
+- [backcloth-stage-studio](https://github.com/brajesh31-dev/backcloth-stage-studio) — HTML; HTML: 29,790 bytes, JavaScript: 19,620 bytes
+- [rain-ledger-observatory](https://github.com/brajesh31-dev/rain-ledger-observatory) — JavaScript; JavaScript: 20,886 bytes, HTML: 4,889 bytes
+- [weft-register-studio](https://github.com/brajesh31-dev/weft-register-studio) — HTML; HTML: 71,609 bytes, JavaScript: 31,768 bytes, Python: 20,270 bytes
+- [bubble-loom-arcade](https://github.com/brajesh31-dev/bubble-loom-arcade) — JavaScript; JavaScript: 24,562 bytes, HTML: 5,025 bytes
 - [tandem-ink-poster-lab](https://github.com/brajesh31-dev/tandem-ink-poster-lab) — HTML; HTML: 4,737 bytes
 - [loop-foundry-ledger](https://github.com/brajesh31-dev/loop-foundry-ledger) — JavaScript; JavaScript: 27,915 bytes, HTML: 6,447 bytes
-- [tessera-mosaic-controls](https://github.com/brajesh31-dev/tessera-mosaic-controls) — JavaScript; JavaScript: 5,056,037 bytes, Python: 33,223 bytes, HTML: 2,268 bytes
+- [tessera-mosaic-controls](https://github.com/brajesh31-dev/tessera-mosaic-controls) — JavaScript; JavaScript: 18,896,727 bytes, Python: 125,004 bytes, HTML: 2,268 bytes
 - [petal-meridian-atlas](https://github.com/brajesh31-dev/petal-meridian-atlas) — JavaScript; JavaScript: 10,931 bytes, HTML: 5,632 bytes, Python: 3,904 bytes
 - [crease-and-carton-studio](https://github.com/brajesh31-dev/crease-and-carton-studio) — HTML; HTML: 31,953 bytes, JavaScript: 27,208 bytes, Python: 19,288 bytes
 - [echo-grain-observatory](https://github.com/brajesh31-dev/echo-grain-observatory) — JavaScript; JavaScript: 25,878 bytes, HTML: 5,705 bytes
@@ -80,7 +103,7 @@ Groups overlap. Unmapped languages are shown in Other; no skill scores. Cohorts 
 - [edition-signal-release-journal](https://github.com/brajesh31-dev/edition-signal-release-journal) — HTML; HTML: 35,653 bytes, JavaScript: 27,549 bytes, Python: 18,930 bytes
 - [aerolite-observatory-controls](https://github.com/brajesh31-dev/aerolite-observatory-controls) — JavaScript; JavaScript: 4,092,634 bytes, Python: 37,966 bytes, HTML: 2,256 bytes
 - [ledge-lime-studio-template](https://github.com/brajesh31-dev/ledge-lime-studio-template) — HTML; HTML: 10,859 bytes, Python: 4,023 bytes, JavaScript: 3,384 bytes
-- [sashiko-thread-controls](https://github.com/brajesh31-dev/sashiko-thread-controls) — Python; Python: 171,820 bytes, JavaScript: 94,045 bytes, TypeScript: 10,045 bytes, HTML: 3,314 bytes
+- [sashiko-thread-controls](https://github.com/brajesh31-dev/sashiko-thread-controls) — Python; Python: 397,344 bytes, JavaScript: 228,845 bytes, TypeScript: 23,746 bytes, HTML: 3,292 bytes
 - [neighborhood-park-commons](https://github.com/brajesh31-dev/neighborhood-park-commons) — HTML; HTML: 29,827 bytes, JavaScript: 28,832 bytes, Python: 19,327 bytes
 - [celluloid-proof-studio](https://github.com/brajesh31-dev/celluloid-proof-studio) — HTML; HTML: 31,638 bytes, JavaScript: 31,434 bytes, Python: 19,555 bytes
 - [orbital-herbarium-index](https://github.com/brajesh31-dev/orbital-herbarium-index) — JavaScript; JavaScript: 25,215 bytes, HTML: 6,151 bytes
