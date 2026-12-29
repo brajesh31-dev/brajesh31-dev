@@ -2,17 +2,17 @@
   "version": 1,
   "username": "brajesh31-dev",
   "source": "project-universe.json",
-  "generatedAt": "2026-12-28T23:07:04+00:00",
+  "generatedAt": "2026-12-29T07:48:02+00:00",
   "cached": false,
-  "repositoryCount": 269,
-  "totalBytes": 137415663,
+  "repositoryCount": 292,
+  "totalBytes": 152447071,
   "languages": {
-    "JavaScript": 93690187,
+    "JavaScript": 108062851,
     "Jupyter Notebook": 12759595,
-    "HTML": 11360758,
-    "TypeScript": 10448958,
-    "Python": 7970464,
-    "CSS": 987524,
+    "HTML": 11658917,
+    "TypeScript": 10462659,
+    "Python": 8311837,
+    "CSS": 993035,
     "Shell": 117414,
     "PowerShell": 30219,
     "Dockerfile": 12920,
@@ -25,8 +25,8 @@
     "Just": 104
   },
   "primaryLanguages": {
-    "JavaScript": 193,
-    "HTML": 41,
+    "JavaScript": 211,
+    "HTML": 46,
     "Python": 20,
     "TypeScript": 8,
     "Jupyter Notebook": 3,
@@ -50,12 +50,12 @@
     },
     {
       "period": "2026-12",
-      "repositories": 268,
+      "repositories": 291,
       "languages": {
-        "HTML": 260,
-        "JavaScript": 253,
-        "Python": 106,
-        "CSS": 62,
+        "HTML": 279,
+        "JavaScript": 278,
+        "Python": 108,
+        "CSS": 63,
         "Shell": 56,
         "TypeScript": 20,
         "Dockerfile": 6,
@@ -83,7 +83,7 @@
         "Vue",
         "Svelte"
       ],
-      "repositories": 262
+      "repositories": 281
     },
     {
       "group": "JS / TS",
@@ -91,14 +91,14 @@
         "JavaScript",
         "TypeScript"
       ],
-      "repositories": 255
+      "repositories": 280
     },
     {
       "group": "Python",
       "languages": [
         "Python"
       ],
-      "repositories": 107
+      "repositories": 109
     },
     {
       "group": "Automation",
@@ -144,38 +144,315 @@
   ],
   "matrixLimit": 10,
   "latestRepositoryIds": [
-    1515805045,
-    1515786533,
-    1515772193,
-    1515752084,
-    1515735786,
-    1515727397,
-    1515724261,
-    1515714634,
-    1515695310,
-    1515682255
+    1516265687,
+    1516247516,
+    1516228365,
+    1516213946,
+    1516158214,
+    1516139385,
+    1516136238,
+    1516125710,
+    1516114680,
+    1516100678
   ],
   "repositories": [
+    {
+      "id": 1516265687,
+      "name": "iris-aperture-studio",
+      "url": "https://github.com/brajesh31-dev/iris-aperture-studio",
+      "lang": "JavaScript",
+      "created": "2026-12-29T07:43:09+00:00",
+      "pushed": "2026-12-29T07:47:50+00:00",
+      "bytes": {
+        "JavaScript": 1776
+      }
+    },
+    {
+      "id": 1516247516,
+      "name": "isotope-mass-register",
+      "url": "https://github.com/brajesh31-dev/isotope-mass-register",
+      "lang": "JavaScript",
+      "created": "2026-12-29T07:25:55+00:00",
+      "pushed": "2026-12-29T07:35:47+00:00",
+      "bytes": {
+        "JavaScript": 3499
+      }
+    },
+    {
+      "id": 1516228365,
+      "name": "chroma-relay-studio",
+      "url": "https://github.com/brajesh31-dev/chroma-relay-studio",
+      "lang": "JavaScript",
+      "created": "2026-12-29T07:07:57+00:00",
+      "pushed": "2026-12-29T07:17:54+00:00",
+      "bytes": {
+        "JavaScript": 3017
+      }
+    },
+    {
+      "id": 1516213946,
+      "name": "selenite-phase-register",
+      "url": "https://github.com/brajesh31-dev/selenite-phase-register",
+      "lang": "JavaScript",
+      "created": "2026-12-29T06:53:53+00:00",
+      "pushed": "2026-12-29T07:00:50+00:00",
+      "bytes": {
+        "JavaScript": 2243
+      }
+    },
+    {
+      "id": 1516158214,
+      "name": "hatch-register-studio",
+      "url": "https://github.com/brajesh31-dev/hatch-register-studio",
+      "lang": "JavaScript",
+      "created": "2026-12-29T05:59:33+00:00",
+      "pushed": "2026-12-29T06:09:23+00:00",
+      "bytes": {
+        "HTML": 13769,
+        "JavaScript": 15077
+      }
+    },
+    {
+      "id": 1516139385,
+      "name": "deep-time-register",
+      "url": "https://github.com/brajesh31-dev/deep-time-register",
+      "lang": "JavaScript",
+      "created": "2026-12-29T05:40:00+00:00",
+      "pushed": "2026-12-29T05:53:30+00:00",
+      "bytes": {
+        "HTML": 4841,
+        "JavaScript": 12845
+      }
+    },
+    {
+      "id": 1516136238,
+      "name": "umbra-transit-lab",
+      "url": "https://github.com/brajesh31-dev/umbra-transit-lab",
+      "lang": "JavaScript",
+      "created": "2026-12-29T05:36:35+00:00",
+      "pushed": "2026-12-29T05:39:21+00:00",
+      "bytes": {
+        "HTML": 6203,
+        "JavaScript": 12118,
+        "Python": 3798
+      }
+    },
+    {
+      "id": 1516125710,
+      "name": "signature-fold-press-studio",
+      "url": "https://github.com/brajesh31-dev/signature-fold-press-studio",
+      "lang": "HTML",
+      "created": "2026-12-29T05:24:35+00:00",
+      "pushed": "2026-12-29T06:17:08+00:00",
+      "bytes": {
+        "HTML": 13547,
+        "JavaScript": 11649
+      }
+    },
+    {
+      "id": 1516114680,
+      "name": "planet-measure-atlas",
+      "url": "https://github.com/brajesh31-dev/planet-measure-atlas",
+      "lang": "JavaScript",
+      "created": "2026-12-29T05:12:32+00:00",
+      "pushed": "2026-12-29T06:22:45+00:00",
+      "bytes": {
+        "HTML": 5087,
+        "JavaScript": 11494
+      }
+    },
+    {
+      "id": 1516100678,
+      "name": "axon-cabinet-object-studio",
+      "url": "https://github.com/brajesh31-dev/axon-cabinet-object-studio",
+      "lang": "JavaScript",
+      "created": "2026-12-29T04:57:15+00:00",
+      "pushed": "2026-12-29T06:28:19+00:00",
+      "bytes": {
+        "HTML": 5535,
+        "JavaScript": 12726
+      }
+    },
+    {
+      "id": 1516090253,
+      "name": "wave-loom-science-lab",
+      "url": "https://github.com/brajesh31-dev/wave-loom-science-lab",
+      "lang": "JavaScript",
+      "created": "2026-12-29T04:45:32+00:00",
+      "pushed": "2026-12-29T06:33:13+00:00",
+      "bytes": {
+        "HTML": 4661,
+        "JavaScript": 10605
+      }
+    },
+    {
+      "id": 1516078194,
+      "name": "arc-index-sign-studio",
+      "url": "https://github.com/brajesh31-dev/arc-index-sign-studio",
+      "lang": "JavaScript",
+      "created": "2026-12-29T04:32:32+00:00",
+      "pushed": "2026-12-29T06:38:50+00:00",
+      "bytes": {
+        "HTML": 5152,
+        "JavaScript": 12514
+      }
+    },
+    {
+      "id": 1516067249,
+      "name": "prism-peg-puzzle-lab",
+      "url": "https://github.com/brajesh31-dev/prism-peg-puzzle-lab",
+      "lang": "JavaScript",
+      "created": "2026-12-29T04:20:02+00:00",
+      "pushed": "2026-12-29T06:46:50+00:00",
+      "bytes": {
+        "HTML": 2844,
+        "JavaScript": 11172
+      }
+    },
+    {
+      "id": 1516015659,
+      "name": "lenticular-folio-studio",
+      "url": "https://github.com/brajesh31-dev/lenticular-folio-studio",
+      "lang": "HTML",
+      "created": "2026-12-29T03:19:23+00:00",
+      "pushed": "2026-12-29T03:46:39+00:00",
+      "bytes": {
+        "HTML": 18942,
+        "JavaScript": 16923
+      }
+    },
+    {
+      "id": 1515995436,
+      "name": "quadrant-seal-puzzle-lab",
+      "url": "https://github.com/brajesh31-dev/quadrant-seal-puzzle-lab",
+      "lang": "JavaScript",
+      "created": "2026-12-29T02:55:46+00:00",
+      "pushed": "2026-12-29T03:10:03+00:00",
+      "bytes": {
+        "HTML": 6420,
+        "JavaScript": 22535
+      }
+    },
+    {
+      "id": 1515965999,
+      "name": "platemark-relief-studio",
+      "url": "https://github.com/brajesh31-dev/platemark-relief-studio",
+      "lang": "HTML",
+      "created": "2026-12-29T02:21:50+00:00",
+      "pushed": "2026-12-29T02:42:47+00:00",
+      "bytes": {
+        "CSS": 5511,
+        "HTML": 28245,
+        "JavaScript": 22395
+      }
+    },
+    {
+      "id": 1515921192,
+      "name": "register-tile-workshop",
+      "url": "https://github.com/brajesh31-dev/register-tile-workshop",
+      "lang": "JavaScript",
+      "created": "2026-12-29T01:27:52+00:00",
+      "pushed": "2026-12-29T01:39:30+00:00",
+      "bytes": {
+        "HTML": 4900,
+        "JavaScript": 23840
+      }
+    },
+    {
+      "id": 1515903542,
+      "name": "dotfield-print-bureau",
+      "url": "https://github.com/brajesh31-dev/dotfield-print-bureau",
+      "lang": "HTML",
+      "created": "2026-12-29T01:06:14+00:00",
+      "pushed": "2026-12-29T01:19:11+00:00",
+      "bytes": {
+        "HTML": 29733,
+        "JavaScript": 20177
+      }
+    },
+    {
+      "id": 1515885219,
+      "name": "mosaic-relay-puzzle-lab",
+      "url": "https://github.com/brajesh31-dev/mosaic-relay-puzzle-lab",
+      "lang": "JavaScript",
+      "created": "2026-12-29T00:42:24+00:00",
+      "pushed": "2026-12-29T00:54:17+00:00",
+      "bytes": {
+        "HTML": 5273,
+        "JavaScript": 25399
+      }
+    },
+    {
+      "id": 1515869598,
+      "name": "cutline-form-studio",
+      "url": "https://github.com/brajesh31-dev/cutline-form-studio",
+      "lang": "HTML",
+      "created": "2026-12-29T00:22:36+00:00",
+      "pushed": "2026-12-29T00:33:15+00:00",
+      "bytes": {
+        "HTML": 29823,
+        "JavaScript": 22526
+      }
+    },
+    {
+      "id": 1515852594,
+      "name": "rootway-puzzle-lab",
+      "url": "https://github.com/brajesh31-dev/rootway-puzzle-lab",
+      "lang": "JavaScript",
+      "created": "2026-12-29T00:00:47+00:00",
+      "pushed": "2026-12-29T00:12:15+00:00",
+      "bytes": {
+        "HTML": 4508,
+        "JavaScript": 25808
+      }
+    },
+    {
+      "id": 1515836110,
+      "name": "backcloth-stage-studio",
+      "url": "https://github.com/brajesh31-dev/backcloth-stage-studio",
+      "lang": "HTML",
+      "created": "2026-12-28T23:40:04+00:00",
+      "pushed": "2026-12-28T23:52:31+00:00",
+      "bytes": {
+        "HTML": 29790,
+        "JavaScript": 19620
+      }
+    },
+    {
+      "id": 1515821845,
+      "name": "rain-ledger-observatory",
+      "url": "https://github.com/brajesh31-dev/rain-ledger-observatory",
+      "lang": "JavaScript",
+      "created": "2026-12-28T23:21:51+00:00",
+      "pushed": "2026-12-28T23:30:40+00:00",
+      "bytes": {
+        "HTML": 4889,
+        "JavaScript": 20886
+      }
+    },
     {
       "id": 1515805045,
       "name": "weft-register-studio",
       "url": "https://github.com/brajesh31-dev/weft-register-studio",
       "lang": "HTML",
       "created": "2026-12-28T23:00:55+00:00",
-      "pushed": "2026-12-28T23:07:04+00:00",
+      "pushed": "2026-12-28T23:13:39+00:00",
       "bytes": {
-        "HTML": 2042
+        "HTML": 71609,
+        "JavaScript": 31768,
+        "Python": 20270
       }
     },
     {
       "id": 1515786533,
       "name": "bubble-loom-arcade",
       "url": "https://github.com/brajesh31-dev/bubble-loom-arcade",
-      "lang": "HTML",
+      "lang": "JavaScript",
       "created": "2026-12-28T22:38:44+00:00",
       "pushed": "2026-12-28T22:50:27+00:00",
       "bytes": {
-        "HTML": 573
+        "HTML": 5025,
+        "JavaScript": 24562
       }
     },
     {
@@ -207,11 +484,11 @@
       "url": "https://github.com/brajesh31-dev/tessera-mosaic-controls",
       "lang": "JavaScript",
       "created": "2026-12-28T21:41:11+00:00",
-      "pushed": "2026-12-28T22:57:13+00:00",
+      "pushed": "2026-12-29T05:27:36+00:00",
       "bytes": {
         "HTML": 2268,
-        "JavaScript": 5056037,
-        "Python": 33223
+        "JavaScript": 18896727,
+        "Python": 125004
       }
     },
     {
@@ -233,7 +510,7 @@
       "url": "https://github.com/brajesh31-dev/crease-and-carton-studio",
       "lang": "HTML",
       "created": "2026-12-28T21:28:42+00:00",
-      "pushed": "2026-12-28T22:36:34+00:00",
+      "pushed": "2026-12-28T23:34:21+00:00",
       "bytes": {
         "HTML": 31953,
         "JavaScript": 27208,
@@ -322,12 +599,12 @@
       "url": "https://github.com/brajesh31-dev/sashiko-thread-controls",
       "lang": "Python",
       "created": "2026-12-28T19:30:31+00:00",
-      "pushed": "2026-12-28T23:04:56+00:00",
+      "pushed": "2026-12-29T04:22:12+00:00",
       "bytes": {
-        "HTML": 3314,
-        "JavaScript": 94045,
-        "Python": 171820,
-        "TypeScript": 10045
+        "HTML": 3292,
+        "JavaScript": 228845,
+        "Python": 397344,
+        "TypeScript": 23746
       }
     },
     {
@@ -447,7 +724,7 @@
       "url": "https://github.com/brajesh31-dev/amber-vault-object-gallery",
       "lang": "HTML",
       "created": "2026-12-28T14:31:32+00:00",
-      "pushed": "2026-12-28T14:40:09+00:00",
+      "pushed": "2026-12-28T23:46:33+00:00",
       "bytes": {
         "HTML": 31800,
         "JavaScript": 25891,
@@ -818,7 +1095,7 @@
       "url": "https://github.com/brajesh31-dev/atelier-hours-template",
       "lang": "HTML",
       "created": "2026-12-28T02:48:05+00:00",
-      "pushed": "2026-12-28T03:08:36+00:00",
+      "pushed": "2026-12-28T23:46:33+00:00",
       "bytes": {
         "HTML": 101217,
         "JavaScript": 44973,
@@ -3564,7 +3841,7 @@
       "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
       "lang": "HTML",
       "created": "2026-12-04T19:06:59+00:00",
-      "pushed": "2026-12-28T12:13:34+00:00",
+      "pushed": "2026-12-29T00:15:58+00:00",
       "bytes": {
         "CSS": 2751,
         "HTML": 21269,
@@ -3621,7 +3898,7 @@
       "url": "https://github.com/brajesh31-dev/brajesh31-dev",
       "lang": "TypeScript",
       "created": "2026-11-25T02:17:28+00:00",
-      "pushed": "2026-12-28T18:11:01+00:00",
+      "pushed": "2026-12-29T07:42:16+00:00",
       "bytes": {
         "CSS": 78715,
         "HTML": 3449,
