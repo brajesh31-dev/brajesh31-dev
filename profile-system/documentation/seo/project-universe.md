@@ -2,79 +2,143 @@
 
 Animated repository visualizations for [Brajesh Kumar](https://github.com/brajesh31-dev) (brajesh31-dev, previously brajesh31).
 
-292 public repositories on GitHub. The visualization inventory covers 292 eligible repositories with 6 stars.
+357 public repositories on GitHub. The visualization inventory covers 357 eligible repositories with 6 stars.
 
 The inventory includes the profile repository when eligible. Recent views exclude forks, archived and disabled repositories. Newness follows repository creation time. Language totals sum GitHub language bytes across eligible repositories.
 
-Published snapshot verified 2026-12-29T07:48:02+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
+Published snapshot verified 2026-12-29T20:36:49+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
 The graphics respect reduced-motion preferences. The links and repository details below are available independently of the animations.
 
 [Interactive profile on GitHub](https://github.com/brajesh31-dev) · [Portfolio](https://brajesh31.com/) · [Developer Universe archive](https://brajesh31-dev.github.io/brajesh31-dev/project-universe/)
 
 ## Project Constellation
 
-The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: iris-aperture-studio, isotope-mass-register, chroma-relay-studio, selenite-phase-register
+The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: popover-plate-register, proof-packet-reader, specimen-key-cabinet, time-slot-folio
 
-- [iris-aperture-studio](https://github.com/brajesh31-dev/iris-aperture-studio) · 2026-12-29 · JavaScript · 0 stars
-- [isotope-mass-register](https://github.com/brajesh31-dev/isotope-mass-register) · 2026-12-29 · JavaScript · 0 stars
-- [chroma-relay-studio](https://github.com/brajesh31-dev/chroma-relay-studio) · 2026-12-29 · JavaScript · 0 stars
-- [selenite-phase-register](https://github.com/brajesh31-dev/selenite-phase-register) · 2026-12-29 · JavaScript · 1 stars
+- [popover-plate-register](https://github.com/brajesh31-dev/popover-plate-register) · 2026-12-29 · JavaScript · 0 stars
+- [proof-packet-reader](https://github.com/brajesh31-dev/proof-packet-reader) · 2026-12-29 · JavaScript · 0 stars
+- [specimen-key-cabinet](https://github.com/brajesh31-dev/specimen-key-cabinet) · 2026-12-29 · JavaScript · 0 stars
+- [time-slot-folio](https://github.com/brajesh31-dev/time-slot-folio) · 2026-12-29 · JavaScript · 0 stars
 
 ## Project Launch Sequence
 
-An animated timeline shows the selected repositories in creation order, oldest first. Repositories: deep-time-register, hatch-register-studio, selenite-phase-register, chroma-relay-studio, isotope-mass-register, iris-aperture-studio
+An animated timeline shows the selected repositories in creation order, oldest first. Repositories: meter-proof-atelier, modal-folio-chamber, time-slot-folio, specimen-key-cabinet, proof-packet-reader, popover-plate-register
 
-- [deep-time-register](https://github.com/brajesh31-dev/deep-time-register) · 2026-12-29 · JavaScript · 0 stars
-  Original educational Phanerozoic time atlas using the official ICS June 2026 boundary snapshot, proportional timeline zoom, age probe, period receipts and uncertainty labels.
-- [hatch-register-studio](https://github.com/brajesh31-dev/hatch-register-studio) · 2026-12-29 · JavaScript · 1 stars
-  Original editorial print exhibition and interactive geometric hatch-line workbench with precise clipping, angle and spacing controls, accessible native inputs and responsive SVG artwork.
-- [selenite-phase-register](https://github.com/brajesh31-dev/selenite-phase-register) · 2026-12-29 · JavaScript · 1 stars
-  Original educational lunar illumination geometry lab with adjustable phase angle, mathematical SVG disk, inverse fraction comparison and accessible native controls. Synthetic angles only, not an ephemeris.
-- [chroma-relay-studio](https://github.com/brajesh31-dev/chroma-relay-studio) · 2026-12-29 · JavaScript · 0 stars
-  Original digital color-design studio and interactive two-layer compositing bench, comparing encoded sRGB and linear-light alpha with real SVG swatches, native controls and editorial case studies.
-- [isotope-mass-register](https://github.com/brajesh31-dev/isotope-mass-register) · 2026-12-29 · JavaScript · 0 stars
-  Original stable-isotope teaching notebook with official NIST and CIAAW data, conserved hypothetical atom counts, weighted mean mass and proportional SVG comparisons. Educational arithmetic, not a laboratory tool.
-- [iris-aperture-studio](https://github.com/brajesh31-dev/iris-aperture-studio) · 2026-12-29 · JavaScript · 0 stars
-  Original optical design exhibition and mathematical polygon aperture bench with actual SVG geometry, area and circle-fraction comparisons, accessible native controls and original graphic studies.
+- [meter-proof-atelier](https://github.com/brajesh31-dev/meter-proof-atelier) · 2026-12-29 · JavaScript · 0 stars
+  Original fictional print proof studio with native meter thresholds, determinate and indeterminate progress, editable bounds, checklist receipts and reversible history.
+- [modal-folio-chamber](https://github.com/brajesh31-dev/modal-folio-chamber) · 2026-12-29 · JavaScript · 0 stars
+  Original specimen chamber for native modal and nonmodal dialogs, local draft transactions, focus restoration, real close events and visual folio geometry.
+- [time-slot-folio](https://github.com/brajesh31-dev/time-slot-folio) · 2026-12-29 · JavaScript · 0 stars
+  Original fictional print study scheduler with native date and time constraints, minute-grid interval validation, conflict receipts, visual slot ledger and undo.
+- [specimen-key-cabinet](https://github.com/brajesh31-dev/specimen-key-cabinet) · 2026-12-29 · JavaScript · 0 stars
+  Original editorial specimen cabinet with native datalist suggestions, scoped exact key resolution, ambiguity checks, local custom entries and reversible specimen receipts.
+- [proof-packet-reader](https://github.com/brajesh31-dev/proof-packet-reader) · 2026-12-29 · JavaScript · 0 stars
+  Original editorial text specimen reader with native local file selection, bounded strict UTF-8 decoding, exact byte and line receipts, safe literal preview and reset.
+- [popover-plate-register](https://github.com/brajesh31-dev/popover-plate-register) · 2026-12-29 · JavaScript · 0 stars
+  Original specimen register with real native auto and manual popovers, independent SVG previews, native toggle receipts, explicit commit, dismissal and reversible history.
 
 ## Developer Repo Galaxy
 
-Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: iris-aperture-studio, isotope-mass-register, chroma-relay-studio, selenite-phase-register, hatch-register-studio, deep-time-register, umbra-transit-lab, signature-fold-press-studio, planet-measure-atlas, axon-cabinet-object-studio
+Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: popover-plate-register, proof-packet-reader, specimen-key-cabinet, time-slot-folio, modal-folio-chamber, meter-proof-atelier, disclosure-folio-press, range-window-press, selection-ledger-atelier, table-reading-room
 
-- [iris-aperture-studio](https://github.com/brajesh31-dev/iris-aperture-studio) · 2026-12-29 · JavaScript · 0 stars
-- [isotope-mass-register](https://github.com/brajesh31-dev/isotope-mass-register) · 2026-12-29 · JavaScript · 0 stars
-- [chroma-relay-studio](https://github.com/brajesh31-dev/chroma-relay-studio) · 2026-12-29 · JavaScript · 0 stars
-- [selenite-phase-register](https://github.com/brajesh31-dev/selenite-phase-register) · 2026-12-29 · JavaScript · 1 stars
-- [hatch-register-studio](https://github.com/brajesh31-dev/hatch-register-studio) · 2026-12-29 · JavaScript · 1 stars
-- [deep-time-register](https://github.com/brajesh31-dev/deep-time-register) · 2026-12-29 · JavaScript · 0 stars
-- [umbra-transit-lab](https://github.com/brajesh31-dev/umbra-transit-lab) · 2026-12-29 · JavaScript · 0 stars
-- [signature-fold-press-studio](https://github.com/brajesh31-dev/signature-fold-press-studio) · 2026-12-29 · HTML · 0 stars
-- [planet-measure-atlas](https://github.com/brajesh31-dev/planet-measure-atlas) · 2026-12-29 · JavaScript · 0 stars
-- [axon-cabinet-object-studio](https://github.com/brajesh31-dev/axon-cabinet-object-studio) · 2026-12-29 · JavaScript · 0 stars
+- [popover-plate-register](https://github.com/brajesh31-dev/popover-plate-register) · 2026-12-29 · JavaScript · 0 stars
+- [proof-packet-reader](https://github.com/brajesh31-dev/proof-packet-reader) · 2026-12-29 · JavaScript · 0 stars
+- [specimen-key-cabinet](https://github.com/brajesh31-dev/specimen-key-cabinet) · 2026-12-29 · JavaScript · 0 stars
+- [time-slot-folio](https://github.com/brajesh31-dev/time-slot-folio) · 2026-12-29 · JavaScript · 0 stars
+- [modal-folio-chamber](https://github.com/brajesh31-dev/modal-folio-chamber) · 2026-12-29 · JavaScript · 0 stars
+- [meter-proof-atelier](https://github.com/brajesh31-dev/meter-proof-atelier) · 2026-12-29 · JavaScript · 0 stars
+- [disclosure-folio-press](https://github.com/brajesh31-dev/disclosure-folio-press) · 2026-12-29 · JavaScript · 0 stars
+- [range-window-press](https://github.com/brajesh31-dev/range-window-press) · 2026-12-29 · HTML · 0 stars
+- [selection-ledger-atelier](https://github.com/brajesh31-dev/selection-ledger-atelier) · 2026-12-29 · JavaScript · 0 stars
+- [table-reading-room](https://github.com/brajesh31-dev/table-reading-room) · 2026-12-29 · JavaScript · 0 stars
 
 ## Developer Solar System
 
-Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (108,062,851 bytes), Jupyter Notebook (12,759,595 bytes), HTML (11,658,917 bytes), TypeScript (10,462,659 bytes), Python (8,311,837 bytes), CSS (993,035 bytes), Shell (117,414 bytes), PowerShell (30,219 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes), Just (104 bytes)
+Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (108,852,963 bytes), Jupyter Notebook (12,759,595 bytes), HTML (12,342,073 bytes), TypeScript (10,462,659 bytes), Python (8,311,837 bytes), CSS (1,018,815 bytes), Shell (117,414 bytes), PowerShell (30,219 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes), Just (104 bytes)
 
-- [iris-aperture-studio](https://github.com/brajesh31-dev/iris-aperture-studio) · 2026-12-29 · JavaScript · 0 stars
-- [isotope-mass-register](https://github.com/brajesh31-dev/isotope-mass-register) · 2026-12-29 · JavaScript · 0 stars
-- [chroma-relay-studio](https://github.com/brajesh31-dev/chroma-relay-studio) · 2026-12-29 · JavaScript · 0 stars
-- [selenite-phase-register](https://github.com/brajesh31-dev/selenite-phase-register) · 2026-12-29 · JavaScript · 1 stars
-- [hatch-register-studio](https://github.com/brajesh31-dev/hatch-register-studio) · 2026-12-29 · JavaScript · 1 stars
-- [deep-time-register](https://github.com/brajesh31-dev/deep-time-register) · 2026-12-29 · JavaScript · 0 stars
-- [umbra-transit-lab](https://github.com/brajesh31-dev/umbra-transit-lab) · 2026-12-29 · JavaScript · 0 stars
-- [signature-fold-press-studio](https://github.com/brajesh31-dev/signature-fold-press-studio) · 2026-12-29 · HTML · 0 stars
-- [planet-measure-atlas](https://github.com/brajesh31-dev/planet-measure-atlas) · 2026-12-29 · JavaScript · 0 stars
-- [axon-cabinet-object-studio](https://github.com/brajesh31-dev/axon-cabinet-object-studio) · 2026-12-29 · JavaScript · 0 stars
-- [brajesh31-dev](https://github.com/brajesh31-dev/brajesh31-dev) · 2026-11-25 · TypeScript · 0 stars
+- [popover-plate-register](https://github.com/brajesh31-dev/popover-plate-register) · 2026-12-29 · JavaScript · 0 stars
+- [proof-packet-reader](https://github.com/brajesh31-dev/proof-packet-reader) · 2026-12-29 · JavaScript · 0 stars
+- [specimen-key-cabinet](https://github.com/brajesh31-dev/specimen-key-cabinet) · 2026-12-29 · JavaScript · 0 stars
+- [time-slot-folio](https://github.com/brajesh31-dev/time-slot-folio) · 2026-12-29 · JavaScript · 0 stars
+- [modal-folio-chamber](https://github.com/brajesh31-dev/modal-folio-chamber) · 2026-12-29 · JavaScript · 0 stars
+- [meter-proof-atelier](https://github.com/brajesh31-dev/meter-proof-atelier) · 2026-12-29 · JavaScript · 0 stars
+- [disclosure-folio-press](https://github.com/brajesh31-dev/disclosure-folio-press) · 2026-12-29 · JavaScript · 0 stars
+- [range-window-press](https://github.com/brajesh31-dev/range-window-press) · 2026-12-29 · HTML · 0 stars
+- [selection-ledger-atelier](https://github.com/brajesh31-dev/selection-ledger-atelier) · 2026-12-29 · JavaScript · 0 stars
+- [table-reading-room](https://github.com/brajesh31-dev/table-reading-room) · 2026-12-29 · JavaScript · 0 stars
 
 ## Commit Metro
 
 Trains travel along primary-language routes with repository stations and a shared profile interchange. 80 repositories; complete names and links in the accompanying documentation.
 
-- [iris-aperture-studio](https://github.com/brajesh31-dev/iris-aperture-studio) · 2026-12-29 · JavaScript · 0 stars
+- [popover-plate-register](https://github.com/brajesh31-dev/popover-plate-register) · 2026-12-29 · JavaScript · 0 stars
+- [proof-packet-reader](https://github.com/brajesh31-dev/proof-packet-reader) · 2026-12-29 · JavaScript · 0 stars
+- [specimen-key-cabinet](https://github.com/brajesh31-dev/specimen-key-cabinet) · 2026-12-29 · JavaScript · 0 stars
+- [time-slot-folio](https://github.com/brajesh31-dev/time-slot-folio) · 2026-12-29 · JavaScript · 0 stars
+- [modal-folio-chamber](https://github.com/brajesh31-dev/modal-folio-chamber) · 2026-12-29 · JavaScript · 0 stars
+- [meter-proof-atelier](https://github.com/brajesh31-dev/meter-proof-atelier) · 2026-12-29 · JavaScript · 0 stars
+- [disclosure-folio-press](https://github.com/brajesh31-dev/disclosure-folio-press) · 2026-12-29 · JavaScript · 0 stars
+- [range-window-press](https://github.com/brajesh31-dev/range-window-press) · 2026-12-29 · HTML · 0 stars
+- [selection-ledger-atelier](https://github.com/brajesh31-dev/selection-ledger-atelier) · 2026-12-29 · JavaScript · 0 stars
+- [table-reading-room](https://github.com/brajesh31-dev/table-reading-room) · 2026-12-29 · JavaScript · 0 stars
+- [field-rule-press](https://github.com/brajesh31-dev/field-rule-press) · 2026-12-29 · JavaScript · 0 stars
+- [focus-flow-atelier](https://github.com/brajesh31-dev/focus-flow-atelier) · 2026-12-29 · JavaScript · 0 stars
+- [catalan-arc-atelier](https://github.com/brajesh31-dev/catalan-arc-atelier) · 2026-12-29 · JavaScript · 0 stars
+- [square-operator-register](https://github.com/brajesh31-dev/square-operator-register) · 2026-12-29 · JavaScript · 0 stars
+- [factor-lattice-atelier](https://github.com/brajesh31-dev/factor-lattice-atelier) · 2026-12-29 · JavaScript · 0 stars
+- [bearing-interval-press](https://github.com/brajesh31-dev/bearing-interval-press) · 2026-12-29 · HTML · 0 stars
+- [convergent-fraction-register](https://github.com/brajesh31-dev/convergent-fraction-register) · 2026-12-29 · JavaScript · 0 stars
+- [winding-proof-studio](https://github.com/brajesh31-dev/winding-proof-studio) · 2026-12-29 · HTML · 0 stars
+- [cell-census-lab](https://github.com/brajesh31-dev/cell-census-lab) · 2026-12-29 · JavaScript · 0 stars
+- [inlay-field-specimen](https://github.com/brajesh31-dev/inlay-field-specimen) · 2026-12-29 · JavaScript · 0 stars
+- [pairing-proof-lab](https://github.com/brajesh31-dev/pairing-proof-lab) · 2026-12-29 · HTML · 0 stars
+- [concordance-cabinet-studio](https://github.com/brajesh31-dev/concordance-cabinet-studio) · 2026-12-29 · JavaScript · 0 stars
+- [magic-sum-register](https://github.com/brajesh31-dev/magic-sum-register) · 2026-12-29 · JavaScript · 0 stars
+- [silhouette-offset-studio](https://github.com/brajesh31-dev/silhouette-offset-studio) · 2026-12-29 · HTML · 0 stars
+- [necklace-orbit-register](https://github.com/brajesh31-dev/necklace-orbit-register) · 2026-12-29 · JavaScript · 0 stars
+- [duotone-specimen-index](https://github.com/brajesh31-dev/duotone-specimen-index) · 2026-12-29 · HTML · 0 stars
+- [exact-cover-mosaic-register](https://github.com/brajesh31-dev/exact-cover-mosaic-register) · 2026-12-29 · JavaScript · 0 stars
+- [radial-rosette-archive](https://github.com/brajesh31-dev/radial-rosette-archive) · 2026-12-29 · HTML · 0 stars
+- [lattice-triangle-register](https://github.com/brajesh31-dev/lattice-triangle-register) · 2026-12-29 · JavaScript · 0 stars
+- [chromatic-overprint-archive](https://github.com/brajesh31-dev/chromatic-overprint-archive) · 2026-12-29 · HTML · 0 stars
+- [cubic-divided-difference-register](https://github.com/brajesh31-dev/cubic-divided-difference-register) · 2026-12-29 · JavaScript · 0 stars
+- [isometric-cabinet-studio](https://github.com/brajesh31-dev/isometric-cabinet-studio) · 2026-12-29 · HTML · 0 stars
+- [bipartite-match-register](https://github.com/brajesh31-dev/bipartite-match-register) · 2026-12-29 · JavaScript · 0 stars
+- [foldline-paper-atlas](https://github.com/brajesh31-dev/foldline-paper-atlas) · 2026-12-29 · HTML · 0 stars
+- [residue-alignment-register](https://github.com/brajesh31-dev/residue-alignment-register) · 2026-12-29 · JavaScript · 0 stars
+- [lattice-letter-studio](https://github.com/brajesh31-dev/lattice-letter-studio) · 2026-12-29 · HTML · 0 stars
+- [euclidean-tiling-register](https://github.com/brajesh31-dev/euclidean-tiling-register) · 2026-12-29 · JavaScript · 0 stars
+- [storyboard-continuity-studio](https://github.com/brajesh31-dev/storyboard-continuity-studio) · 2026-12-29 · HTML · 0 stars
+- [polynomial-interpolation-register](https://github.com/brajesh31-dev/polynomial-interpolation-register) · 2026-12-29 · JavaScript · 0 stars
+- [moire-plate-studio](https://github.com/brajesh31-dev/moire-plate-studio) · 2026-12-29 · HTML · 0 stars
+- [integer-partition-register](https://github.com/brajesh31-dev/integer-partition-register) · 2026-12-29 · JavaScript · 0 stars
+- [loom-draft-atelier](https://github.com/brajesh31-dev/loom-draft-atelier) · 2026-12-29 · HTML · 0 stars
+- [permutation-rank-register](https://github.com/brajesh31-dev/permutation-rank-register) · 2026-12-29 · JavaScript · 0 stars
+- [cell-boundary-atelier](https://github.com/brajesh31-dev/cell-boundary-atelier) · 2026-12-29 · HTML · 0 stars
+- [finite-state-register](https://github.com/brajesh31-dev/finite-state-register) · 2026-12-29 · JavaScript · 0 stars
+- [contour-ink-atlas](https://github.com/brajesh31-dev/contour-ink-atlas) · 2026-12-29 · HTML · 0 stars
+- [graph-colour-register](https://github.com/brajesh31-dev/graph-colour-register) · 2026-12-29 · JavaScript · 0 stars
+- [refraction-grid-studio](https://github.com/brajesh31-dev/refraction-grid-studio) · 2026-12-29 · HTML · 0 stars
+- [polynomial-difference-register](https://github.com/brajesh31-dev/polynomial-difference-register) · 2026-12-29 · JavaScript · 0 stars
+- [linebreak-folio-studio](https://github.com/brajesh31-dev/linebreak-folio-studio) · 2026-12-29 · HTML · 0 stars
+- [basis-shift-register](https://github.com/brajesh31-dev/basis-shift-register) · 2026-12-29 · JavaScript · 0 stars
+- [contrast-plate-atelier](https://github.com/brajesh31-dev/contrast-plate-atelier) · 2026-12-29 · HTML · 0 stars
+- [carry-column-register](https://github.com/brajesh31-dev/carry-column-register) · 2026-12-29 · JavaScript · 0 stars
+- [crossreference-exhibition-index](https://github.com/brajesh31-dev/crossreference-exhibition-index) · 2026-12-29 · HTML · 0 stars
+- [combination-cabinet-register](https://github.com/brajesh31-dev/combination-cabinet-register) · 2026-12-29 · JavaScript · 0 stars
+- [dashline-letterpress-studio](https://github.com/brajesh31-dev/dashline-letterpress-studio) · 2026-12-29 · HTML · 0 stars
+- [fraction-mosaic-register](https://github.com/brajesh31-dev/fraction-mosaic-register) · 2026-12-29 · JavaScript · 0 stars
+- [foldline-editorial-map](https://github.com/brajesh31-dev/foldline-editorial-map) · 2026-12-29 · HTML · 0 stars
+- [leap-cycle-register](https://github.com/brajesh31-dev/leap-cycle-register) · 2026-12-29 · JavaScript · 0 stars
+- [spline-press-studio](https://github.com/brajesh31-dev/spline-press-studio) · 2026-12-29 · HTML · 0 stars
+- [dot-screen-register](https://github.com/brajesh31-dev/dot-screen-register) · 2026-12-29 · JavaScript · 0 stars
+- [leafbound-reading-room](https://github.com/brajesh31-dev/leafbound-reading-room) · 2026-12-29 · HTML · 0 stars
+- [grapheme-field-register](https://github.com/brajesh31-dev/grapheme-field-register) · 2026-12-29 · JavaScript · 0 stars
+- [rill-relief-studio](https://github.com/brajesh31-dev/rill-relief-studio) · 2026-12-29 · HTML · 0 stars
+- [scale-ladder-atlas](https://github.com/brajesh31-dev/scale-ladder-atlas) · 2026-12-29 · JavaScript · 0 stars
+- [iris-aperture-studio](https://github.com/brajesh31-dev/iris-aperture-studio) · 2026-12-29 · HTML · 0 stars
 - [isotope-mass-register](https://github.com/brajesh31-dev/isotope-mass-register) · 2026-12-29 · JavaScript · 0 stars
-- [chroma-relay-studio](https://github.com/brajesh31-dev/chroma-relay-studio) · 2026-12-29 · JavaScript · 0 stars
+- [chroma-relay-studio](https://github.com/brajesh31-dev/chroma-relay-studio) · 2026-12-29 · HTML · 0 stars
 - [selenite-phase-register](https://github.com/brajesh31-dev/selenite-phase-register) · 2026-12-29 · JavaScript · 1 stars
 - [hatch-register-studio](https://github.com/brajesh31-dev/hatch-register-studio) · 2026-12-29 · JavaScript · 1 stars
 - [deep-time-register](https://github.com/brajesh31-dev/deep-time-register) · 2026-12-29 · JavaScript · 0 stars
@@ -87,79 +151,79 @@ Trains travel along primary-language routes with repository stations and a share
 - [prism-peg-puzzle-lab](https://github.com/brajesh31-dev/prism-peg-puzzle-lab) · 2026-12-29 · JavaScript · 0 stars
 - [lenticular-folio-studio](https://github.com/brajesh31-dev/lenticular-folio-studio) · 2026-12-29 · HTML · 0 stars
 - [quadrant-seal-puzzle-lab](https://github.com/brajesh31-dev/quadrant-seal-puzzle-lab) · 2026-12-29 · JavaScript · 0 stars
-- [platemark-relief-studio](https://github.com/brajesh31-dev/platemark-relief-studio) · 2026-12-29 · HTML · 0 stars
-- [register-tile-workshop](https://github.com/brajesh31-dev/register-tile-workshop) · 2026-12-29 · JavaScript · 0 stars
-- [dotfield-print-bureau](https://github.com/brajesh31-dev/dotfield-print-bureau) · 2026-12-29 · HTML · 0 stars
-- [mosaic-relay-puzzle-lab](https://github.com/brajesh31-dev/mosaic-relay-puzzle-lab) · 2026-12-29 · JavaScript · 0 stars
-- [cutline-form-studio](https://github.com/brajesh31-dev/cutline-form-studio) · 2026-12-29 · HTML · 0 stars
-- [rootway-puzzle-lab](https://github.com/brajesh31-dev/rootway-puzzle-lab) · 2026-12-29 · JavaScript · 0 stars
-- [backcloth-stage-studio](https://github.com/brajesh31-dev/backcloth-stage-studio) · 2026-12-28 · HTML · 0 stars
-- [rain-ledger-observatory](https://github.com/brajesh31-dev/rain-ledger-observatory) · 2026-12-28 · JavaScript · 0 stars
-- [weft-register-studio](https://github.com/brajesh31-dev/weft-register-studio) · 2026-12-28 · HTML · 0 stars
-- [bubble-loom-arcade](https://github.com/brajesh31-dev/bubble-loom-arcade) · 2026-12-28 · JavaScript · 0 stars
-- [tandem-ink-poster-lab](https://github.com/brajesh31-dev/tandem-ink-poster-lab) · 2026-12-28 · HTML · 0 stars
-- [loop-foundry-ledger](https://github.com/brajesh31-dev/loop-foundry-ledger) · 2026-12-28 · JavaScript · 0 stars
-- [tessera-mosaic-controls](https://github.com/brajesh31-dev/tessera-mosaic-controls) · 2026-12-28 · JavaScript · 0 stars
-- [petal-meridian-atlas](https://github.com/brajesh31-dev/petal-meridian-atlas) · 2026-12-28 · JavaScript · 0 stars
-- [crease-and-carton-studio](https://github.com/brajesh31-dev/crease-and-carton-studio) · 2026-12-28 · HTML · 0 stars
-- [echo-grain-observatory](https://github.com/brajesh31-dev/echo-grain-observatory) · 2026-12-28 · JavaScript · 0 stars
-- [mark-and-measure-identity-manual](https://github.com/brajesh31-dev/mark-and-measure-identity-manual) · 2026-12-28 · HTML · 0 stars
-- [schema-sentry-ledger](https://github.com/brajesh31-dev/schema-sentry-ledger) · 2026-12-28 · JavaScript · 0 stars
-- [edition-signal-release-journal](https://github.com/brajesh31-dev/edition-signal-release-journal) · 2026-12-28 · HTML · 0 stars
-- [aerolite-observatory-controls](https://github.com/brajesh31-dev/aerolite-observatory-controls) · 2026-12-28 · JavaScript · 0 stars
-- [ledge-lime-studio-template](https://github.com/brajesh31-dev/ledge-lime-studio-template) · 2026-12-28 · HTML · 0 stars
-- [sashiko-thread-controls](https://github.com/brajesh31-dev/sashiko-thread-controls) · 2026-12-28 · Python · 0 stars
-- [neighborhood-park-commons](https://github.com/brajesh31-dev/neighborhood-park-commons) · 2026-12-28 · HTML · 0 stars
-- [celluloid-proof-studio](https://github.com/brajesh31-dev/celluloid-proof-studio) · 2026-12-28 · HTML · 0 stars
-- [orbital-herbarium-index](https://github.com/brajesh31-dev/orbital-herbarium-index) · 2026-12-28 · JavaScript · 0 stars
-- [spine-room-press](https://github.com/brajesh31-dev/spine-room-press) · 2026-12-28 · HTML · 0 stars
-- [cascade-ledger](https://github.com/brajesh31-dev/cascade-ledger) · 2026-12-28 · JavaScript · 0 stars
-- [caption-register-studio](https://github.com/brajesh31-dev/caption-register-studio) · 2026-12-28 · HTML · 0 stars
-- [rule-sash](https://github.com/brajesh31-dev/rule-sash) · 2026-12-28 · JavaScript · 0 stars
-- [umbra-light-studio](https://github.com/brajesh31-dev/umbra-light-studio) · 2026-12-28 · HTML · 0 stars
-- [sheet-harbor](https://github.com/brajesh31-dev/sheet-harbor) · 2026-12-28 · JavaScript · 0 stars
-- [amber-vault-object-gallery](https://github.com/brajesh31-dev/amber-vault-object-gallery) · 2026-12-28 · HTML · 0 stars
-- [unit-rivet](https://github.com/brajesh31-dev/unit-rivet) · 2026-12-28 · JavaScript · 0 stars
-- [baseline-grid-studio](https://github.com/brajesh31-dev/baseline-grid-studio) · 2026-12-28 · HTML · 0 stars
-- [kitefold-controls](https://github.com/brajesh31-dev/kitefold-controls) · 2026-12-28 · JavaScript · 0 stars
-- [oblique-reel-festival-template](https://github.com/brajesh31-dev/oblique-reel-festival-template) · 2026-12-28 · JavaScript · 0 stars
-- [rainroot-season-lab](https://github.com/brajesh31-dev/rainroot-season-lab) · 2026-12-28 · JavaScript · 0 stars
-- [contour-splice](https://github.com/brajesh31-dev/contour-splice) · 2026-12-28 · JavaScript · 0 stars
-- [asterfen-lodge-template](https://github.com/brajesh31-dev/asterfen-lodge-template) · 2026-12-28 · JavaScript · 0 stars
-- [canopy-district-lab](https://github.com/brajesh31-dev/canopy-district-lab) · 2026-12-28 · JavaScript · 0 stars
-- [interval-motion-workbench](https://github.com/brajesh31-dev/interval-motion-workbench) · 2026-12-28 · HTML · 0 stars
-- [sample-tally](https://github.com/brajesh31-dev/sample-tally) · 2026-12-28 · JavaScript · 0 stars
-- [repeat-room-pattern-studio](https://github.com/brajesh31-dev/repeat-room-pattern-studio) · 2026-12-28 · HTML · 0 stars
-- [pixel-fold-lab](https://github.com/brajesh31-dev/pixel-fold-lab) · 2026-12-28 · JavaScript · 0 stars
-- [forme-press-issue-desk](https://github.com/brajesh31-dev/forme-press-issue-desk) · 2026-12-28 · HTML · 0 stars
-- [join-kiln](https://github.com/brajesh31-dev/join-kiln) · 2026-12-28 · JavaScript · 0 stars
-- [frame-index-darkroom](https://github.com/brajesh31-dev/frame-index-darkroom) · 2026-12-28 · HTML · 0 stars
-- [glyph-sieve](https://github.com/brajesh31-dev/glyph-sieve) · 2026-12-28 · JavaScript · 0 stars
-- [vellum-works-sample-room](https://github.com/brajesh31-dev/vellum-works-sample-room) · 2026-12-28 · HTML · 0 stars
-- [session-spool](https://github.com/brajesh31-dev/session-spool) · 2026-12-28 · JavaScript · 0 stars
-- [afterimage-assembly-programme](https://github.com/brajesh31-dev/afterimage-assembly-programme) · 2026-12-28 · HTML · 0 stars
-- [folio-trace](https://github.com/brajesh31-dev/folio-trace) · 2026-12-28 · JavaScript · 0 stars
-- [contour-common-fieldnotes](https://github.com/brajesh31-dev/contour-common-fieldnotes) · 2026-12-28 · HTML · 0 stars
-- [recall-cabinet](https://github.com/brajesh31-dev/recall-cabinet) · 2026-12-28 · JavaScript · 0 stars
-- [cast-and-grain-studio](https://github.com/brajesh31-dev/cast-and-grain-studio) · 2026-12-28 · HTML · 0 stars
-- [transfer-loom](https://github.com/brajesh31-dev/transfer-loom) · 2026-12-28 · JavaScript · 0 stars
-- [proofline-workshop](https://github.com/brajesh31-dev/proofline-workshop) · 2026-12-28 · HTML · 0 stars
-- [counterform-type-specimen](https://github.com/brajesh31-dev/counterform-type-specimen) · 2026-12-28 · HTML · 0 stars
-- [crate-circuit](https://github.com/brajesh31-dev/crate-circuit) · 2026-12-28 · JavaScript · 0 stars
-- [strata-cabinet-controls](https://github.com/brajesh31-dev/strata-cabinet-controls) · 2026-12-28 · Python · 0 stars
-- [sunfold-almanac](https://github.com/brajesh31-dev/sunfold-almanac) · 2026-12-28 · JavaScript · 0 stars
-- [atelier-hours-template](https://github.com/brajesh31-dev/atelier-hours-template) · 2026-12-28 · HTML · 0 stars
-- [occultation-bench](https://github.com/brajesh31-dev/occultation-bench) · 2026-12-28 · JavaScript · 0 stars
-- [margin-press-casebook](https://github.com/brajesh31-dev/margin-press-casebook) · 2026-12-28 · HTML · 0 stars
-- [vesper-current-controls](https://github.com/brajesh31-dev/vesper-current-controls) · 2026-12-28 · JavaScript · 0 stars
 
 ## Project Map
 
-Every eligible public repository is shown. Language clusters share routes and a common ownership spine; node size reflects stars. Compact inventories use the original drifting connection graph. 292 repositories; complete names and links in the accompanying documentation.
+Every eligible public repository is shown. Language clusters share routes and a common ownership spine; node size reflects stars. Compact inventories use the original drifting connection graph. 357 repositories; complete names and links in the accompanying documentation.
 
-- [iris-aperture-studio](https://github.com/brajesh31-dev/iris-aperture-studio) · 2026-12-29 · JavaScript · 0 stars
+- [popover-plate-register](https://github.com/brajesh31-dev/popover-plate-register) · 2026-12-29 · JavaScript · 0 stars
+- [proof-packet-reader](https://github.com/brajesh31-dev/proof-packet-reader) · 2026-12-29 · JavaScript · 0 stars
+- [specimen-key-cabinet](https://github.com/brajesh31-dev/specimen-key-cabinet) · 2026-12-29 · JavaScript · 0 stars
+- [time-slot-folio](https://github.com/brajesh31-dev/time-slot-folio) · 2026-12-29 · JavaScript · 0 stars
+- [modal-folio-chamber](https://github.com/brajesh31-dev/modal-folio-chamber) · 2026-12-29 · JavaScript · 0 stars
+- [meter-proof-atelier](https://github.com/brajesh31-dev/meter-proof-atelier) · 2026-12-29 · JavaScript · 0 stars
+- [disclosure-folio-press](https://github.com/brajesh31-dev/disclosure-folio-press) · 2026-12-29 · JavaScript · 0 stars
+- [range-window-press](https://github.com/brajesh31-dev/range-window-press) · 2026-12-29 · HTML · 0 stars
+- [selection-ledger-atelier](https://github.com/brajesh31-dev/selection-ledger-atelier) · 2026-12-29 · JavaScript · 0 stars
+- [table-reading-room](https://github.com/brajesh31-dev/table-reading-room) · 2026-12-29 · JavaScript · 0 stars
+- [field-rule-press](https://github.com/brajesh31-dev/field-rule-press) · 2026-12-29 · JavaScript · 0 stars
+- [focus-flow-atelier](https://github.com/brajesh31-dev/focus-flow-atelier) · 2026-12-29 · JavaScript · 0 stars
+- [catalan-arc-atelier](https://github.com/brajesh31-dev/catalan-arc-atelier) · 2026-12-29 · JavaScript · 0 stars
+- [square-operator-register](https://github.com/brajesh31-dev/square-operator-register) · 2026-12-29 · JavaScript · 0 stars
+- [factor-lattice-atelier](https://github.com/brajesh31-dev/factor-lattice-atelier) · 2026-12-29 · JavaScript · 0 stars
+- [bearing-interval-press](https://github.com/brajesh31-dev/bearing-interval-press) · 2026-12-29 · HTML · 0 stars
+- [convergent-fraction-register](https://github.com/brajesh31-dev/convergent-fraction-register) · 2026-12-29 · JavaScript · 0 stars
+- [winding-proof-studio](https://github.com/brajesh31-dev/winding-proof-studio) · 2026-12-29 · HTML · 0 stars
+- [cell-census-lab](https://github.com/brajesh31-dev/cell-census-lab) · 2026-12-29 · JavaScript · 0 stars
+- [inlay-field-specimen](https://github.com/brajesh31-dev/inlay-field-specimen) · 2026-12-29 · JavaScript · 0 stars
+- [pairing-proof-lab](https://github.com/brajesh31-dev/pairing-proof-lab) · 2026-12-29 · HTML · 0 stars
+- [concordance-cabinet-studio](https://github.com/brajesh31-dev/concordance-cabinet-studio) · 2026-12-29 · JavaScript · 0 stars
+- [magic-sum-register](https://github.com/brajesh31-dev/magic-sum-register) · 2026-12-29 · JavaScript · 0 stars
+- [silhouette-offset-studio](https://github.com/brajesh31-dev/silhouette-offset-studio) · 2026-12-29 · HTML · 0 stars
+- [necklace-orbit-register](https://github.com/brajesh31-dev/necklace-orbit-register) · 2026-12-29 · JavaScript · 0 stars
+- [duotone-specimen-index](https://github.com/brajesh31-dev/duotone-specimen-index) · 2026-12-29 · HTML · 0 stars
+- [exact-cover-mosaic-register](https://github.com/brajesh31-dev/exact-cover-mosaic-register) · 2026-12-29 · JavaScript · 0 stars
+- [radial-rosette-archive](https://github.com/brajesh31-dev/radial-rosette-archive) · 2026-12-29 · HTML · 0 stars
+- [lattice-triangle-register](https://github.com/brajesh31-dev/lattice-triangle-register) · 2026-12-29 · JavaScript · 0 stars
+- [chromatic-overprint-archive](https://github.com/brajesh31-dev/chromatic-overprint-archive) · 2026-12-29 · HTML · 0 stars
+- [cubic-divided-difference-register](https://github.com/brajesh31-dev/cubic-divided-difference-register) · 2026-12-29 · JavaScript · 0 stars
+- [isometric-cabinet-studio](https://github.com/brajesh31-dev/isometric-cabinet-studio) · 2026-12-29 · HTML · 0 stars
+- [bipartite-match-register](https://github.com/brajesh31-dev/bipartite-match-register) · 2026-12-29 · JavaScript · 0 stars
+- [foldline-paper-atlas](https://github.com/brajesh31-dev/foldline-paper-atlas) · 2026-12-29 · HTML · 0 stars
+- [residue-alignment-register](https://github.com/brajesh31-dev/residue-alignment-register) · 2026-12-29 · JavaScript · 0 stars
+- [lattice-letter-studio](https://github.com/brajesh31-dev/lattice-letter-studio) · 2026-12-29 · HTML · 0 stars
+- [euclidean-tiling-register](https://github.com/brajesh31-dev/euclidean-tiling-register) · 2026-12-29 · JavaScript · 0 stars
+- [storyboard-continuity-studio](https://github.com/brajesh31-dev/storyboard-continuity-studio) · 2026-12-29 · HTML · 0 stars
+- [polynomial-interpolation-register](https://github.com/brajesh31-dev/polynomial-interpolation-register) · 2026-12-29 · JavaScript · 0 stars
+- [moire-plate-studio](https://github.com/brajesh31-dev/moire-plate-studio) · 2026-12-29 · HTML · 0 stars
+- [integer-partition-register](https://github.com/brajesh31-dev/integer-partition-register) · 2026-12-29 · JavaScript · 0 stars
+- [loom-draft-atelier](https://github.com/brajesh31-dev/loom-draft-atelier) · 2026-12-29 · HTML · 0 stars
+- [permutation-rank-register](https://github.com/brajesh31-dev/permutation-rank-register) · 2026-12-29 · JavaScript · 0 stars
+- [cell-boundary-atelier](https://github.com/brajesh31-dev/cell-boundary-atelier) · 2026-12-29 · HTML · 0 stars
+- [finite-state-register](https://github.com/brajesh31-dev/finite-state-register) · 2026-12-29 · JavaScript · 0 stars
+- [contour-ink-atlas](https://github.com/brajesh31-dev/contour-ink-atlas) · 2026-12-29 · HTML · 0 stars
+- [graph-colour-register](https://github.com/brajesh31-dev/graph-colour-register) · 2026-12-29 · JavaScript · 0 stars
+- [refraction-grid-studio](https://github.com/brajesh31-dev/refraction-grid-studio) · 2026-12-29 · HTML · 0 stars
+- [polynomial-difference-register](https://github.com/brajesh31-dev/polynomial-difference-register) · 2026-12-29 · JavaScript · 0 stars
+- [linebreak-folio-studio](https://github.com/brajesh31-dev/linebreak-folio-studio) · 2026-12-29 · HTML · 0 stars
+- [basis-shift-register](https://github.com/brajesh31-dev/basis-shift-register) · 2026-12-29 · JavaScript · 0 stars
+- [contrast-plate-atelier](https://github.com/brajesh31-dev/contrast-plate-atelier) · 2026-12-29 · HTML · 0 stars
+- [carry-column-register](https://github.com/brajesh31-dev/carry-column-register) · 2026-12-29 · JavaScript · 0 stars
+- [crossreference-exhibition-index](https://github.com/brajesh31-dev/crossreference-exhibition-index) · 2026-12-29 · HTML · 0 stars
+- [combination-cabinet-register](https://github.com/brajesh31-dev/combination-cabinet-register) · 2026-12-29 · JavaScript · 0 stars
+- [dashline-letterpress-studio](https://github.com/brajesh31-dev/dashline-letterpress-studio) · 2026-12-29 · HTML · 0 stars
+- [fraction-mosaic-register](https://github.com/brajesh31-dev/fraction-mosaic-register) · 2026-12-29 · JavaScript · 0 stars
+- [foldline-editorial-map](https://github.com/brajesh31-dev/foldline-editorial-map) · 2026-12-29 · HTML · 0 stars
+- [leap-cycle-register](https://github.com/brajesh31-dev/leap-cycle-register) · 2026-12-29 · JavaScript · 0 stars
+- [spline-press-studio](https://github.com/brajesh31-dev/spline-press-studio) · 2026-12-29 · HTML · 0 stars
+- [dot-screen-register](https://github.com/brajesh31-dev/dot-screen-register) · 2026-12-29 · JavaScript · 0 stars
+- [leafbound-reading-room](https://github.com/brajesh31-dev/leafbound-reading-room) · 2026-12-29 · HTML · 0 stars
+- [grapheme-field-register](https://github.com/brajesh31-dev/grapheme-field-register) · 2026-12-29 · JavaScript · 0 stars
+- [rill-relief-studio](https://github.com/brajesh31-dev/rill-relief-studio) · 2026-12-29 · HTML · 0 stars
+- [scale-ladder-atlas](https://github.com/brajesh31-dev/scale-ladder-atlas) · 2026-12-29 · JavaScript · 0 stars
+- [iris-aperture-studio](https://github.com/brajesh31-dev/iris-aperture-studio) · 2026-12-29 · HTML · 0 stars
 - [isotope-mass-register](https://github.com/brajesh31-dev/isotope-mass-register) · 2026-12-29 · JavaScript · 0 stars
-- [chroma-relay-studio](https://github.com/brajesh31-dev/chroma-relay-studio) · 2026-12-29 · JavaScript · 0 stars
+- [chroma-relay-studio](https://github.com/brajesh31-dev/chroma-relay-studio) · 2026-12-29 · HTML · 0 stars
 - [selenite-phase-register](https://github.com/brajesh31-dev/selenite-phase-register) · 2026-12-29 · JavaScript · 1 stars
 - [hatch-register-studio](https://github.com/brajesh31-dev/hatch-register-studio) · 2026-12-29 · JavaScript · 1 stars
 - [deep-time-register](https://github.com/brajesh31-dev/deep-time-register) · 2026-12-29 · JavaScript · 0 stars
@@ -454,9 +518,74 @@ Every eligible public repository is shown. Language clusters share routes and a 
 
 [Machine-readable repository snapshot](../../data/public/project-universe.json)
 
-- [iris-aperture-studio](https://github.com/brajesh31-dev/iris-aperture-studio) · 2026-12-29 · JavaScript — Original optical design exhibition and mathematical polygon aperture bench with actual SVG geometry, area and circle-fraction comparisons, accessible native controls and original graphic studies.
+- [popover-plate-register](https://github.com/brajesh31-dev/popover-plate-register) · 2026-12-29 · JavaScript — Original specimen register with real native auto and manual popovers, independent SVG previews, native toggle receipts, explicit commit, dismissal and reversible history.
+- [proof-packet-reader](https://github.com/brajesh31-dev/proof-packet-reader) · 2026-12-29 · JavaScript — Original editorial text specimen reader with native local file selection, bounded strict UTF-8 decoding, exact byte and line receipts, safe literal preview and reset.
+- [specimen-key-cabinet](https://github.com/brajesh31-dev/specimen-key-cabinet) · 2026-12-29 · JavaScript — Original editorial specimen cabinet with native datalist suggestions, scoped exact key resolution, ambiguity checks, local custom entries and reversible specimen receipts.
+- [time-slot-folio](https://github.com/brajesh31-dev/time-slot-folio) · 2026-12-29 · JavaScript — Original fictional print study scheduler with native date and time constraints, minute-grid interval validation, conflict receipts, visual slot ledger and undo.
+- [modal-folio-chamber](https://github.com/brajesh31-dev/modal-folio-chamber) · 2026-12-29 · JavaScript — Original specimen chamber for native modal and nonmodal dialogs, local draft transactions, focus restoration, real close events and visual folio geometry.
+- [meter-proof-atelier](https://github.com/brajesh31-dev/meter-proof-atelier) · 2026-12-29 · JavaScript — Original fictional print proof studio with native meter thresholds, determinate and indeterminate progress, editable bounds, checklist receipts and reversible history.
+- [disclosure-folio-press](https://github.com/brajesh31-dev/disclosure-folio-press) · 2026-12-29 · CSS, HTML, JavaScript — Original editorial folio studio with native details/summary disclosures, independent and exclusive modes, category filters, ordered receipts and real SVG geometry.
+- [range-window-press](https://github.com/brajesh31-dev/range-window-press) · 2026-12-29 · HTML, JavaScript — Original ordinal specimen studio with paired native range controls, dependent bounds, exact inclusive-window receipts, local FormData and SVG chart geometry.
+- [selection-ledger-atelier](https://github.com/brajesh31-dev/selection-ledger-atelier) · 2026-12-29 · CSS, HTML, JavaScript — Original swatch selection studio with genuine native grouped checkboxes, indeterminate states, filter-scoped selection, exact SVG receipts and reversible interaction.
+- [table-reading-room](https://github.com/brajesh31-dev/table-reading-room) · 2026-12-29 · HTML, JavaScript — Original print-swatch catalogue studio with native sortable table, stable ties and null handling, real column visibility and priority controls, and keyboard focus retention.
+- [field-rule-press](https://github.com/brajesh31-dev/field-rule-press) · 2026-12-29 · CSS, HTML, JavaScript — Original editorial print-proof studio with actual native conditional form validation, accessible error summaries, and interactive geometric sample receipts.
+- [focus-flow-atelier](https://github.com/brajesh31-dev/focus-flow-atelier) · 2026-12-29 · HTML, JavaScript — Original keyboard interaction studio with real DOM and visual order controls, native focus trace, reorder and alignment receipts, and accessible editorial design.
+- [catalan-arc-atelier](https://github.com/brajesh31-dev/catalan-arc-atelier) · 2026-12-29 · CSS, HTML, JavaScript — Original combinatorial arc studio with native constrained-path inputs, exact Dyck completion counts, SVG witness proofs, and editorial geometric art.
+- [square-operator-register](https://github.com/brajesh31-dev/square-operator-register) · 2026-12-29 · HTML, JavaScript — Original geometric symmetry studio with real D4 ordered compositions, inverses, an interactive 8×8 operator register, and native SVG proof controls.
+- [factor-lattice-atelier](https://github.com/brajesh31-dev/factor-lattice-atelier) · 2026-12-29 · CSS, HTML, JavaScript — Original editorial prime-exponent comparison atelier with native integer controls, exact GCD, LCM and product receipts, and a geometric SVG workbench.
+- [bearing-interval-press](https://github.com/brajesh31-dev/bearing-interval-press) · 2026-12-29 · HTML, JavaScript — Original abstract mark-pair specimen portfolio with real native spacing controls, exact row clearance and overlap receipts, and a minimum offset recommendation in an SVG proof bench.
+- [convergent-fraction-register](https://github.com/brajesh31-dev/convergent-fraction-register) · 2026-12-29 · HTML, JavaScript — Original educational continued-fraction register with native rational input, exact quotient/remainder, convergent prefixes, reduced error ladder and actual SVG number-line receipts.
+- [winding-proof-studio](https://github.com/brajesh31-dev/winding-proof-studio) · 2026-12-29 · HTML, JavaScript — Original graphic stencil exhibition with real SVG nonzero/evenodd fill-rule comparison, directed winding and crossing receipts, and adjustable point-probe native controls.
+- [cell-census-lab](https://github.com/brajesh31-dev/cell-census-lab) · 2026-12-29 · HTML, JavaScript — Original educational 5×5 digital topology editor with native cell toggles, complementary 4/8 connectivity, labelled components and holes, exact Euler, area and perimeter receipts.
+- [inlay-field-specimen](https://github.com/brajesh31-dev/inlay-field-specimen) · 2026-12-29 · CSS, HTML, JavaScript — Original fictional graphic specimen portfolio with a real digital rectangle partition editor, bounded splits, sibling merges, SVG mosaic and exact area/adjacency receipts.
+- [pairing-proof-lab](https://github.com/brajesh31-dev/pairing-proof-lab) · 2026-12-29 · HTML, JavaScript — Original educational pairing proof lab with editable synthetic 3×3 and 4×4 integer matrices, exact min/max objectives, optimal tie counts and visual witnesses.
+- [concordance-cabinet-studio](https://github.com/brajesh31-dev/concordance-cabinet-studio) · 2026-12-29 · HTML, JavaScript — Original fictional editorial archive and functional keyword-in-context concordance: exact literal phrase matches, case modes, context windows, sorted receipts and native controls.
+- [magic-sum-register](https://github.com/brajesh31-dev/magic-sum-register) · 2026-12-29 · HTML, JavaScript — Original educational magic-square register with nine editable clue controls, exact 3×3 normal-magic completion counts, witness boards and line-sum receipts.
+- [silhouette-offset-studio](https://github.com/brajesh31-dev/silhouette-offset-studio) · 2026-12-29 · HTML, JavaScript — Original editorial silhouette portfolio with native 7×7 binary controls, digital morphology operations, actual SVG output and exact topology receipts.
+- [necklace-orbit-register](https://github.com/brajesh31-dev/necklace-orbit-register) · 2026-12-29 · HTML, JavaScript — Interactive six-symbol symmetry register with native controls, actual rotation and reflection orbits, canonical representatives and SVG sequence rings.
+- [duotone-specimen-index](https://github.com/brajesh31-dev/duotone-specimen-index) · 2026-12-29 · HTML, JavaScript — Original editorial color archive with interactive symbolic grayscale-to-duotone mapping, rational pivot and inversion controls, actual SVG samples and histograms.
+- [exact-cover-mosaic-register](https://github.com/brajesh31-dev/exact-cover-mosaic-register) · 2026-12-29 · HTML, JavaScript — Interactive symbolic domino mosaic register with twelve native blocked-cell controls, exact cover counts, orientation filters and actual SVG solution witnesses.
+- [radial-rosette-archive](https://github.com/brajesh31-dev/radial-rosette-archive) · 2026-12-29 · HTML, JavaScript — Original radial-art portfolio and interactive rosette workbench with editable petal counts, radii, phase, exact geometry and original SVG studies.
+- [lattice-triangle-register](https://github.com/brajesh31-dev/lattice-triangle-register) · 2026-12-29 · HTML, JavaScript — Interactive lattice triangle geometry register with six native coordinate controls, exact area, Pick theorem and actual boundary/interior point classification.
+- [chromatic-overprint-archive](https://github.com/brajesh31-dev/chromatic-overprint-archive) · 2026-12-29 · HTML, JavaScript — Original editorial archive and interactive symbolic four-layer overprint bench, with exact masked geometry, RGB receipts and original SVG study plates.
+- [cubic-divided-difference-register](https://github.com/brajesh31-dev/cubic-divided-difference-register) · 2026-12-29 · HTML, JavaScript — Exact rational cubic divided-difference learning register with four nonuniform symbolic nodes, native controls, Newton coefficients and real SVG sample receipts.
+- [isometric-cabinet-studio](https://github.com/brajesh31-dev/isometric-cabinet-studio) · 2026-12-29 · HTML, JavaScript — Original editorial portfolio and interactive virtual voxel artwork bench, with 27 editable cells, isometric rotation, layered illustrations and exact geometry.
+- [bipartite-match-register](https://github.com/brajesh31-dev/bipartite-match-register) · 2026-12-29 · HTML, JavaScript — Interactive mathematical matching register for a symbolic 4×4 bipartite graph, with exact maximum witness, native controls and exhaustive verification.
+- [foldline-paper-atlas](https://github.com/brajesh31-dev/foldline-paper-atlas) · 2026-12-29 · HTML, JavaScript — An original editorial graphic studies template and virtual polygon reflection workbench with clipped shapes, crease controls, exact vertex receipts and responsive SVG illustrations.
+- [residue-alignment-register](https://github.com/brajesh31-dev/residue-alignment-register) · 2026-12-29 · HTML, JavaScript — An original educational modular arithmetic register with bounded simultaneous congruences, exact symbolic period and gcd, two SVG tracks and native interactive draft controls.
+- [lattice-letter-studio](https://github.com/brajesh31-dev/lattice-letter-studio) · 2026-12-29 · HTML, JavaScript — An original typographic editorial template with interactive modular letterform studies, native bit-grid editing, rotation, reflection and live symbolic glyph previews.
+- [euclidean-tiling-register](https://github.com/brajesh31-dev/euclidean-tiling-register) · 2026-12-29 · HTML, JavaScript — An original educational Euclidean algorithm register with exact gcd and quotient-remainder trace, real square-tiling SVG geometry and native interactive step controls.
+- [storyboard-continuity-studio](https://github.com/brajesh31-dev/storyboard-continuity-studio) · 2026-12-29 · HTML, JavaScript — An original cinematic editorial template with sixteen geometric storyboard stills and a silent interactive timeline for shot order, duration and exact manual scrubbing.
+- [polynomial-interpolation-register](https://github.com/brajesh31-dev/polynomial-interpolation-register) · 2026-12-29 · HTML, JavaScript — An original educational three-node polynomial interpolation register with exact rational coefficients, SVG quadratic geometry and native draft, probe and history controls.
+- [moire-plate-studio](https://github.com/brajesh31-dev/moire-plate-studio) · 2026-12-29 · HTML, JavaScript — An original editorial graphic-design template and virtual grating workbench with responsive SVG geometry, controllable angle, spacing, offset and layer visibility.
+- [integer-partition-register](https://github.com/brajesh31-dev/integer-partition-register) · 2026-12-29 · HTML, JavaScript — An original educational integer-partition register with exact bounded counts, catalogue selection, and interactive Ferrers and conjugate diagrams using native controls.
+- [loom-draft-atelier](https://github.com/brajesh31-dev/loom-draft-atelier) · 2026-12-29 · HTML, JavaScript — An original textile-inspired editorial template and virtual drawdown bench with 64 live SVG crossings, editable synthetic tie-up patterns, accessibility and responsive layouts.
+- [permutation-rank-register](https://github.com/brajesh31-dev/permutation-rank-register) · 2026-12-29 · HTML, JavaScript — An original educational six-tile permutation register: reorder symbols, inspect exact lexicographic ranks and inverses, with native controls and actual SVG ribbons.
+- [cell-boundary-atelier](https://github.com/brajesh31-dev/cell-boundary-atelier) · 2026-12-29 · HTML, JavaScript — An original geometric print atelier with interactive synthetic Voronoi cells, precise polygon clipping, native site offsets and a curated graphic archive. No geographic data.
+- [finite-state-register](https://github.com/brajesh31-dev/finite-state-register) · 2026-12-29 · HTML, JavaScript — An original educational three-state automaton workbench: edit a toy binary transition table, inspect exact traces and interact with state diagrams using native controls.
+- [contour-ink-atlas](https://github.com/brajesh31-dev/contour-ink-atlas) · 2026-12-29 · HTML, JavaScript — An original print-design atlas with interactive synthetic contour interpolation, exact piecewise-affine geometry and a curated field-plate archive. No real map data.
+- [graph-colour-register](https://github.com/brajesh31-dev/graph-colour-register) · 2026-12-29 · HTML, JavaScript — An original five-vertex graph-colouring workbench: toggle edges, inspect exact minimum colourings and trial conflicts with native controls and actual graph diagrams.
+- [refraction-grid-studio](https://github.com/brajesh31-dev/refraction-grid-studio) · 2026-12-29 · HTML, JavaScript — An original image-making studio with interactive synthetic radial grid deformation, exact normalized geometry, SVG field studies and an editorial specimen archive. Not a camera calibration tool.
+- [polynomial-difference-register](https://github.com/brajesh31-dev/polynomial-difference-register) · 2026-12-29 · HTML, JavaScript — An original educational finite-difference workbench: build bounded integer polynomials, inspect exact difference triangles and compare declared next values with interactive sample plots.
+- [linebreak-folio-studio](https://github.com/brajesh31-dev/linebreak-folio-studio) · 2026-12-29 · HTML, JavaScript — An original editorial line-breaking workbench: compare greedy and globally optimized line partitions with exact spacing costs, native controls and a responsive specimen archive.
+- [basis-shift-register](https://github.com/brajesh31-dev/basis-shift-register) · 2026-12-29 · HTML, JavaScript — Original educational linear-map register with exact integer 2×2 matrices, real SVG basis vectors and transformed shapes, determinant and rank receipts, independent exhaustive tests.
+- [contrast-plate-atelier](https://github.com/brajesh31-dev/contrast-plate-atelier) · 2026-12-29 · HTML, JavaScript — Original editorial color-proof studio template with real sRGB relative luminance, dynamic contrast matrix, native typography preview and independent arithmetic verification.
+- [carry-column-register](https://github.com/brajesh31-dev/carry-column-register) · 2026-12-29 · HTML, JavaScript — Original educational radix-addition register with exact digit columns, carry-in/out, validated operands, native interactive controls and independent BigInt exhaustive tests.
+- [crossreference-exhibition-index](https://github.com/brajesh31-dev/crossreference-exhibition-index) · 2026-12-29 · HTML, JavaScript — Original graphic exhibition website template with eight original specimens, exact multi-facet union/intersection filtering, contextual tag counts and transparent related-item ranking.
+- [combination-cabinet-register](https://github.com/brajesh31-dev/combination-cabinet-register) · 2026-12-29 · HTML, JavaScript — Original educational combinatorics register with exact unordered k-subsets, lexicographic catalogue, interactive specimen tiles, complement lookup and independent exhaustive tests.
+- [dashline-letterpress-studio](https://github.com/brajesh31-dev/dashline-letterpress-studio) · 2026-12-29 · HTML, JavaScript — Original graphic-design studio template with a real continuous polyline dash-and-phase workbench, exact SVG subpaths, coverage receipts and independent geometry tests.
+- [fraction-mosaic-register](https://github.com/brajesh31-dev/fraction-mosaic-register) · 2026-12-29 · HTML, JavaScript — Original interactive mathematics register for exact fraction equivalence, comparison and shared denominators with actual equal-whole mosaics and independent exhaustive tests.
+- [foldline-editorial-map](https://github.com/brajesh31-dev/foldline-editorial-map) · 2026-12-29 · HTML, JavaScript — Original editorial design studio template with a functional symbolic foldout panel map, mirrored face layout, logical reading order, independent mapping tests and original artwork.
+- [leap-cycle-register](https://github.com/brajesh31-dev/leap-cycle-register) · 2026-12-29 · HTML, JavaScript — Original educational Gregorian calendar arithmetic register with exact date receipts, actual month grids, a 400-year leap cycle visualizer and independent UTC oracle tests.
+- [spline-press-studio](https://github.com/brajesh31-dev/spline-press-studio) · 2026-12-29 · HTML, JavaScript — Original abstract graphic specimen portfolio with a real spatial cubic Bézier subdivision bench, exact SVG curve segments, accessible native controls and original line studies.
+- [dot-screen-register](https://github.com/brajesh31-dev/dot-screen-register) · 2026-12-29 · HTML, JavaScript — Original educational raster halftone register with exact mathematical ordered dithering, synthetic grayscale fields, actual SVG pixel comparisons, accessible controls and independent model oracles.
+- [leafbound-reading-room](https://github.com/brajesh31-dev/leafbound-reading-room) · 2026-12-29 · HTML, JavaScript — Original fictional small-press catalogue and interactive reading-allotment workbench with exact page ranges, ordered selection, daily budget controls, and distinct illustrated book covers.
+- [grapheme-field-register](https://github.com/brajesh31-dev/grapheme-field-register) · 2026-12-29 · HTML, JavaScript — Original educational Unicode text register with local grapheme segmentation, explicit normalization, exact code-point and UTF-8 byte receipts, accessible native controls and independent test fixtures.
+- [rill-relief-studio](https://github.com/brajesh31-dev/rill-relief-studio) · 2026-12-29 · HTML, JavaScript — Original abstract relief-art editorial gallery with a real tile-threshold bench, coverage and four-neighbor connected regions, accessible native controls and original SVG studies.
+- [scale-ladder-atlas](https://github.com/brajesh31-dev/scale-ladder-atlas) · 2026-12-29 · HTML, JavaScript — Original educational exact SI length-prefix conversion atlas with all 25 meter units, a comparative logarithmic ruler, accessible interactive controls and independent decimal arithmetic tests.
+- [iris-aperture-studio](https://github.com/brajesh31-dev/iris-aperture-studio) · 2026-12-29 · HTML, JavaScript — Original optical design exhibition and mathematical polygon aperture bench with actual SVG geometry, area and circle-fraction comparisons, accessible native controls and original graphic studies.
 - [isotope-mass-register](https://github.com/brajesh31-dev/isotope-mass-register) · 2026-12-29 · JavaScript — Original stable-isotope teaching notebook with official NIST and CIAAW data, conserved hypothetical atom counts, weighted mean mass and proportional SVG comparisons. Educational arithmetic, not a laboratory tool.
-- [chroma-relay-studio](https://github.com/brajesh31-dev/chroma-relay-studio) · 2026-12-29 · JavaScript — Original digital color-design studio and interactive two-layer compositing bench, comparing encoded sRGB and linear-light alpha with real SVG swatches, native controls and editorial case studies.
+- [chroma-relay-studio](https://github.com/brajesh31-dev/chroma-relay-studio) · 2026-12-29 · HTML, JavaScript — Original digital color-design studio and interactive two-layer compositing bench, comparing encoded sRGB and linear-light alpha with real SVG swatches, native controls and editorial case studies.
 - [selenite-phase-register](https://github.com/brajesh31-dev/selenite-phase-register) · 2026-12-29 · JavaScript — Original educational lunar illumination geometry lab with adjustable phase angle, mathematical SVG disk, inverse fraction comparison and accessible native controls. Synthetic angles only, not an ephemeris.
 - [hatch-register-studio](https://github.com/brajesh31-dev/hatch-register-studio) · 2026-12-29 · HTML, JavaScript — Original editorial print exhibition and interactive geometric hatch-line workbench with precise clipping, angle and spacing controls, accessible native inputs and responsive SVG artwork.
 - [deep-time-register](https://github.com/brajesh31-dev/deep-time-register) · 2026-12-29 · HTML, JavaScript — Original educational Phanerozoic time atlas using the official ICS June 2026 boundary snapshot, proportional timeline zoom, age probe, period receipts and uncertainty labels.
