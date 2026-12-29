@@ -20,27 +20,27 @@
   ],
   "recentRepositories": [
     {
-      "name": "sashiko-thread-controls",
-      "url": "https://github.com/brajesh31-dev/sashiko-thread-controls",
-      "description": "Sashiko Thread Controls: 18 verified live textile-inspired standalone native UI instruments. Original layered indigo artwork, keyboard and local form state; zero-dependency runtime, fixed 240-control target.",
-      "language": "Python",
-      "pushedAt": "2026-12-28T22:27:53+00:00",
+      "name": "prism-peg-puzzle-lab",
+      "url": "https://github.com/brajesh31-dev/prism-peg-puzzle-lab",
+      "description": "Original 5×5 prism peg puzzles: three authored levels, genuine orthogonal jump mechanics, native keyboard and touch controls, undo and reset.",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-29T06:46:50+00:00",
       "stars": 0
     },
     {
-      "name": "baregrid-ui",
-      "url": "https://github.com/brajesh31-dev/baregrid-ui",
-      "description": "BareGrid UI — accessible React components styled with UnoCSS",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-28T22:16:29+00:00",
+      "name": "arc-index-sign-studio",
+      "url": "https://github.com/brajesh31-dev/arc-index-sign-studio",
+      "description": "Original responsive exhibition typography studio with an interactive circular glyph layout, accurate SVG positioning, presets, inspection and undo.",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-29T06:38:50+00:00",
       "stars": 0
     },
     {
-      "name": "crease-and-carton-studio",
-      "url": "https://github.com/brajesh31-dev/crease-and-carton-studio",
-      "description": "Crease & Carton Studio: original graphic display studies and an interactive four-panel proportion workbench. Editorial collage portfolio, precise abstract SVG geometry, responsive and accessible; no manufacturing specifi",
-      "language": "HTML",
-      "pushedAt": "2026-12-28T21:51:23+00:00",
+      "name": "wave-loom-science-lab",
+      "url": "https://github.com/brajesh31-dev/wave-loom-science-lab",
+      "description": "Silent visual educational lab for idealized two-wave superposition, native amplitude, cycles and phase controls, sampled RMS, probe, presets and undo.",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-29T06:33:13+00:00",
       "stars": 0
     }
   ],
@@ -95,11 +95,11 @@
   "languages": [
     {
       "name": "JavaScript",
-      "repositories": 192
+      "repositories": 209
     },
     {
       "name": "HTML",
-      "repositories": 40
+      "repositories": 46
     },
     {
       "name": "Python",
@@ -127,21 +127,21 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-28T22:29:37+00:00",
-      "lastSuccessfulAt": "2026-12-28T22:29:37+00:00",
+      "lastAttemptedAt": "2026-12-29T07:09:55+00:00",
+      "lastSuccessfulAt": "2026-12-29T07:09:55+00:00",
       "errorCategory": null
     },
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-28T22:29:37+00:00",
-      "lastSuccessfulAt": "2026-12-28T22:29:37+00:00",
+      "lastAttemptedAt": "2026-12-29T07:09:55+00:00",
+      "lastSuccessfulAt": "2026-12-29T07:09:55+00:00",
       "errorCategory": null
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-28T22:29:37+00:00",
+      "lastAttemptedAt": "2026-12-29T07:09:55+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar"
     },
@@ -169,15 +169,15 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-28T22:29:37+00:00",
-      "lastSuccessfulAt": "2026-12-28T22:29:37+00:00",
+      "lastAttemptedAt": "2026-12-29T07:09:55+00:00",
+      "lastSuccessfulAt": "2026-12-29T07:09:55+00:00",
       "errorCategory": null
     },
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-28T22:29:37+00:00",
-      "lastSuccessfulAt": "2026-12-28T22:29:37+00:00",
+      "lastAttemptedAt": "2026-12-29T07:09:55+00:00",
+      "lastSuccessfulAt": "2026-12-29T07:09:55+00:00",
       "errorCategory": null
     },
     "achievements": {
