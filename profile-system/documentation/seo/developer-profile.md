@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [table-reading-room](<https://github.com/brajesh31-dev/table-reading-room>) · Original print-swatch catalogue studio with native sortable table, stable ties and null handling, real column visibility and priority controls, and keyboard focus retention.
-- [field-rule-press](<https://github.com/brajesh31-dev/field-rule-press>) · Original editorial print-proof studio with actual native conditional form validation, accessible error summaries, and interactive geometric sample receipts.
-- [focus-flow-atelier](<https://github.com/brajesh31-dev/focus-flow-atelier>) · Original keyboard interaction studio with real DOM and visual order controls, native focus trace, reorder and alignment receipts, and accessible editorial design.
+- [CelRift-UI](<https://github.com/brajesh31-dev/CelRift-UI>) · CelRift-UI development preview: 60 anime-inspired Web Components, 61 interactive demos, and the CelRiftFX motion engine.
+- [container-query-specimen-room](<https://github.com/brajesh31-dev/container-query-specimen-room>) · Original specimen room with two independent native CSS container-query displays, measured local breakpoints and geometry, keyboard controls and Apply/Undo/Restore/Reset.
+- [subgrid-alignment-workshop](<https://github.com/brajesh31-dev/subgrid-alignment-workshop>) · Original textile-inspired CSS subgrid workshop comparing real shared and independent track alignment, measured offsets, adjustable ratios and gaps, Apply/Undo/Reset.
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
