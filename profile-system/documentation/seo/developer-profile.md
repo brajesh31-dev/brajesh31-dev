@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [CelRift-UI](<https://github.com/brajesh31-dev/CelRift-UI>) · CelRift-UI development preview: 60 anime-inspired Web Components, 61 interactive demos, and the CelRiftFX motion engine.
-- [container-query-specimen-room](<https://github.com/brajesh31-dev/container-query-specimen-room>) · Original specimen room with two independent native CSS container-query displays, measured local breakpoints and geometry, keyboard controls and Apply/Undo/Restore/Reset.
-- [subgrid-alignment-workshop](<https://github.com/brajesh31-dev/subgrid-alignment-workshop>) · Original textile-inspired CSS subgrid workshop comparing real shared and independent track alignment, measured offsets, adjustable ratios and gaps, Apply/Undo/Reset.
+- [AeroVerde-AI](<https://github.com/brajesh31-dev/AeroVerde-AI>) · Bilingual air-quality dashboard and sustainable living planner by Brajesh Kumar. Explore Open-Meteo forecasts, indicative NAQI, and personalized routines with optional Gemini guidance.
+- [schemforge](<https://github.com/brajesh31-dev/schemforge>) · SchemForge — versioned designs, parts lists, wiring and print profiles
+- [ChatterSphere](<https://github.com/brajesh31-dev/ChatterSphere>) · ChatterSphere is a full-stack real-time communication application built with React, JavaScript, Express, Socket.IO and PeerJS, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
