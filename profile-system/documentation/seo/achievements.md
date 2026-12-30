@@ -6,8 +6,8 @@ Public profile information for Brajesh Kumar (`brajesh31-dev`).
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hackathon awards | 6 | count | Developer-supplied records | — | Achievement records | developer-supplied · developer_supplied | — |
 | Hackathons | 8 | count | Awards and participation | — | Achievement records | developer-supplied · developer_supplied | — |
-| Published npm packages | 662 | count | 1 personal · 661 organization | — | [npm Registry](<https://registry.npmjs.org/-/v1/search?text=maintainer%3Abrajesh31>) | verified · current | 2026-12-30T06:31:12+00:00 |
-| npm downloads | 223,386 | count | Both · 30 days through 2026-12-29 | 2026-11-30 through 2026-12-29 | [npm Downloads](<https://docs.npmjs.com/about-the-public-npm-registry>) | verified · current | 2026-12-30T06:31:12+00:00 |
+| Published npm packages | 662 | count | 1 personal · 661 organization | — | [npm Registry](<https://registry.npmjs.org/-/v1/search?text=maintainer%3Abrajesh31>) | verified · current | 2026-12-30T19:33:38+00:00 |
+| npm downloads | 226,911 | count | Both · 30 days through 2026-12-29 | 2026-11-30 through 2026-12-29 | [npm Downloads](<https://docs.npmjs.com/about-the-public-npm-registry>) | verified · current | 2026-12-30T19:33:38+00:00 |
 
 The companion JSON preserves raw normalized values, chart samples when available, and source fields. A live badge is delivered independently. A missing observation has a null raw value.
 
