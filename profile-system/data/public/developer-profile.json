@@ -20,27 +20,27 @@
   ],
   "recentRepositories": [
     {
-      "name": "CelRift-UI",
-      "url": "https://github.com/brajesh31-dev/CelRift-UI",
-      "description": "CelRift-UI development preview: 60 anime-inspired Web Components, 61 interactive demos, and the CelRiftFX motion engine.",
+      "name": "AeroVerde-AI",
+      "url": "https://github.com/brajesh31-dev/AeroVerde-AI",
+      "description": "Bilingual air-quality dashboard and sustainable living planner by Brajesh Kumar. Explore Open-Meteo forecasts, indicative NAQI, and personalized routines with optional Gemini guidance.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-30T18:37:57+00:00",
+      "stars": 0
+    },
+    {
+      "name": "schemforge",
+      "url": "https://github.com/brajesh31-dev/schemforge",
+      "description": "SchemForge — versioned designs, parts lists, wiring and print profiles",
       "language": "JavaScript",
-      "pushedAt": "2026-12-29T23:24:03+00:00",
+      "pushedAt": "2026-12-30T18:10:31+00:00",
       "stars": 0
     },
     {
-      "name": "container-query-specimen-room",
-      "url": "https://github.com/brajesh31-dev/container-query-specimen-room",
-      "description": "Original specimen room with two independent native CSS container-query displays, measured local breakpoints and geometry, keyboard controls and Apply/Undo/Restore/Reset.",
-      "language": "HTML",
-      "pushedAt": "2026-12-29T23:21:33+00:00",
-      "stars": 0
-    },
-    {
-      "name": "subgrid-alignment-workshop",
-      "url": "https://github.com/brajesh31-dev/subgrid-alignment-workshop",
-      "description": "Original textile-inspired CSS subgrid workshop comparing real shared and independent track alignment, measured offsets, adjustable ratios and gaps, Apply/Undo/Reset.",
-      "language": "HTML",
-      "pushedAt": "2026-12-29T23:11:15+00:00",
+      "name": "ChatterSphere",
+      "url": "https://github.com/brajesh31-dev/ChatterSphere",
+      "description": "ChatterSphere is a full-stack real-time communication application built with React, JavaScript, Express, Socket.IO and PeerJS, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-30T14:57:26+00:00",
       "stars": 0
     }
   ],
@@ -127,21 +127,21 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-30T06:31:12+00:00",
-      "lastSuccessfulAt": "2026-12-30T06:31:12+00:00",
+      "lastAttemptedAt": "2026-12-30T19:33:38+00:00",
+      "lastSuccessfulAt": "2026-12-30T19:33:38+00:00",
       "errorCategory": null
     },
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-30T06:31:12+00:00",
-      "lastSuccessfulAt": "2026-12-30T06:31:12+00:00",
+      "lastAttemptedAt": "2026-12-30T19:33:38+00:00",
+      "lastSuccessfulAt": "2026-12-30T19:33:38+00:00",
       "errorCategory": null
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-30T06:31:12+00:00",
+      "lastAttemptedAt": "2026-12-30T19:33:38+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar"
     },
@@ -169,15 +169,15 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-30T06:31:12+00:00",
-      "lastSuccessfulAt": "2026-12-30T06:31:12+00:00",
+      "lastAttemptedAt": "2026-12-30T19:33:38+00:00",
+      "lastSuccessfulAt": "2026-12-30T19:33:38+00:00",
       "errorCategory": null
     },
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-30T06:31:12+00:00",
-      "lastSuccessfulAt": "2026-12-30T06:31:12+00:00",
+      "lastAttemptedAt": "2026-12-30T19:33:38+00:00",
+      "lastSuccessfulAt": "2026-12-30T19:33:38+00:00",
       "errorCategory": null
     },
     "achievements": {
