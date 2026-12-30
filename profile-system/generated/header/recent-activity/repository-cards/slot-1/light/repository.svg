@@ -1,17 +1,17 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="145" viewBox="0 0 380 145" role="img" aria-labelledby="title description">
-  <title id="title">table-reading-room</title>
-  <desc id="description">table-reading-room. Original print-swatch catalogue studio with native sortable table, stable ties and null handling, real column visibility and priority controls, and keyboard focus retention.. JavaScript, 0 stars, pushed 2026-12-29.</desc>
-  <metadata>{"description":"Original print-swatch catalogue studio with native sortable table, stable ties and null handling, real column visibility and priority controls, and keyboard focus retention.","language":"JavaScript","name":"table-reading-room","pushedAt":"2026-12-29T19:02:38+00:00","stars":0,"url":"https://github.com/brajesh31-dev/table-reading-room"}</metadata>
+  <title id="title">CelRift-UI</title>
+  <desc id="description">CelRift-UI. CelRift-UI development preview: 60 anime-inspired Web Components, 61 interactive demos, and the CelRiftFX motion engine.. JavaScript, 0 stars, pushed 2026-12-29.</desc>
+  <metadata>{"description":"CelRift-UI development preview: 60 anime-inspired Web Components, 61 interactive demos, and the CelRiftFX motion engine.","language":"JavaScript","name":"CelRift-UI","pushedAt":"2026-12-29T23:24:03+00:00","stars":0,"url":"https://github.com/brajesh31-dev/CelRift-UI"}</metadata>
   <rect x="0.5" y="0.5" width="379" height="144" rx="8" fill="#F6F8FA" stroke="#C5CDD8" />
   <g transform="translate(17 16) scale(1)">
     <path d="M3 4h7l2 3h9v13H3Z" fill="none" stroke="#785100" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
   </g>
-  <text x="49" y="34" font-size="19" fill="#1F2328" font-weight="770" font-family="system-ui, Helvetica, Arial, sans-serif">table-reading-room</text>
+  <text x="49" y="34" font-size="19" fill="#1F2328" font-weight="770" font-family="system-ui, Helvetica, Arial, sans-serif">CelRift-UI</text>
   <path d="M344 31l14-14m-8 0h8v8" fill="none" stroke="#785100" stroke-width="2" />
-  <text x="18" y="61" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">Original print-swatch catalogue studio with</text>
-  <text x="18" y="78" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">native sortable table, stable ties and null</text>
-  <text x="18" y="95" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">handling, real column visibility and…</text>
+  <text x="18" y="61" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">CelRift-UI development preview: 60 anime-</text>
+  <text x="18" y="78" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">inspired Web Components, 61 interactive</text>
+  <text x="18" y="95" font-size="14" fill="#57606A" font-weight="500" font-family="system-ui, Helvetica, Arial, sans-serif">demos, and the CelRiftFX motion engine.</text>
   <circle cx="21" cy="124" r="4" fill="#785100" />
   <text x="32" y="128" font-size="12" fill="#1F2328" font-weight="500" font-family="ui-monospace, Consolas, monospace">JavaScript · ★ 0 · 2026-12-29</text>
   <path d="M9 143H371" fill="none" stroke="#785100" stroke-width="2" />
