@@ -20,27 +20,27 @@
   ],
   "recentRepositories": [
     {
-      "name": "table-reading-room",
-      "url": "https://github.com/brajesh31-dev/table-reading-room",
-      "description": "Original print-swatch catalogue studio with native sortable table, stable ties and null handling, real column visibility and priority controls, and keyboard focus retention.",
+      "name": "CelRift-UI",
+      "url": "https://github.com/brajesh31-dev/CelRift-UI",
+      "description": "CelRift-UI development preview: 60 anime-inspired Web Components, 61 interactive demos, and the CelRiftFX motion engine.",
       "language": "JavaScript",
-      "pushedAt": "2026-12-29T19:02:38+00:00",
+      "pushedAt": "2026-12-29T23:24:03+00:00",
       "stars": 0
     },
     {
-      "name": "field-rule-press",
-      "url": "https://github.com/brajesh31-dev/field-rule-press",
-      "description": "Original editorial print-proof studio with actual native conditional form validation, accessible error summaries, and interactive geometric sample receipts.",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-29T18:49:31+00:00",
+      "name": "container-query-specimen-room",
+      "url": "https://github.com/brajesh31-dev/container-query-specimen-room",
+      "description": "Original specimen room with two independent native CSS container-query displays, measured local breakpoints and geometry, keyboard controls and Apply/Undo/Restore/Reset.",
+      "language": "HTML",
+      "pushedAt": "2026-12-29T23:21:33+00:00",
       "stars": 0
     },
     {
-      "name": "focus-flow-atelier",
-      "url": "https://github.com/brajesh31-dev/focus-flow-atelier",
-      "description": "Original keyboard interaction studio with real DOM and visual order controls, native focus trace, reorder and alignment receipts, and accessible editorial design.",
-      "language": "JavaScript",
-      "pushedAt": "2026-12-29T18:40:14+00:00",
+      "name": "subgrid-alignment-workshop",
+      "url": "https://github.com/brajesh31-dev/subgrid-alignment-workshop",
+      "description": "Original textile-inspired CSS subgrid workshop comparing real shared and independent track alignment, measured offsets, adjustable ratios and gaps, Apply/Undo/Reset.",
+      "language": "HTML",
+      "pushedAt": "2026-12-29T23:11:15+00:00",
       "stars": 0
     }
   ],
@@ -95,11 +95,11 @@
   "languages": [
     {
       "name": "JavaScript",
-      "repositories": 246
+      "repositories": 253
     },
     {
       "name": "HTML",
-      "repositories": 73
+      "repositories": 83
     },
     {
       "name": "Python",
@@ -127,21 +127,21 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2026-12-29T19:58:56+00:00",
-      "lastSuccessfulAt": "2026-12-29T19:58:56+00:00",
+      "lastAttemptedAt": "2026-12-30T06:31:12+00:00",
+      "lastSuccessfulAt": "2026-12-30T06:31:12+00:00",
       "errorCategory": null
     },
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2026-12-29T19:58:56+00:00",
-      "lastSuccessfulAt": "2026-12-29T19:58:56+00:00",
+      "lastAttemptedAt": "2026-12-30T06:31:12+00:00",
+      "lastSuccessfulAt": "2026-12-30T06:31:12+00:00",
       "errorCategory": null
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2026-12-29T19:58:56+00:00",
+      "lastAttemptedAt": "2026-12-30T06:31:12+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar"
     },
@@ -169,15 +169,15 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2026-12-29T19:58:56+00:00",
-      "lastSuccessfulAt": "2026-12-29T19:58:56+00:00",
+      "lastAttemptedAt": "2026-12-30T06:31:12+00:00",
+      "lastSuccessfulAt": "2026-12-30T06:31:12+00:00",
       "errorCategory": null
     },
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2026-12-29T19:58:56+00:00",
-      "lastSuccessfulAt": "2026-12-29T19:58:56+00:00",
+      "lastAttemptedAt": "2026-12-30T06:31:12+00:00",
+      "lastSuccessfulAt": "2026-12-30T06:31:12+00:00",
       "errorCategory": null
     },
     "achievements": {
