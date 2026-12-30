@@ -6,7 +6,7 @@ Animated repository visualizations for [Brajesh Kumar](https://github.com/brajes
 
 The inventory includes the profile repository when eligible. Recent views exclude forks, archived and disabled repositories. Newness follows repository creation time. Language totals sum GitHub language bytes across eligible repositories.
 
-Published snapshot verified 2026-12-30T07:09:13+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
+Published snapshot verified 2026-12-30T20:11:26+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
 The graphics respect reduced-motion preferences. The links and repository details below are available independently of the animations.
 
 [Interactive profile on GitHub](https://github.com/brajesh31-dev) · [Portfolio](https://brajesh31.com/) · [Developer Universe archive](https://brajesh31-dev.github.io/brajesh31-dev/project-universe/)
@@ -66,8 +66,9 @@ Language planets orbit the avatar, recent repositories appear as moons, and come
 - [text-selection-bindery](https://github.com/brajesh31-dev/text-selection-bindery) · 2026-12-29 · JavaScript · 0 stars
 - [chroma-contrast-proof-studio](https://github.com/brajesh31-dev/chroma-contrast-proof-studio) · 2026-12-29 · HTML · 0 stars
 - [glyph-length-press](https://github.com/brajesh31-dev/glyph-length-press) · 2026-12-29 · JavaScript · 0 stars
-- [brajesh31-dev](https://github.com/brajesh31-dev/brajesh31-dev) · 2026-11-25 · TypeScript · 0 stars
-- [CelRift-UI](https://github.com/brajesh31-dev/CelRift-UI) · 2026-12-12 · JavaScript · 0 stars
+- [AeroVerde-AI](https://github.com/brajesh31-dev/AeroVerde-AI) · 2026-12-10 · TypeScript · 0 stars
+- [schemforge](https://github.com/brajesh31-dev/schemforge) · 2026-12-21 · JavaScript · 0 stars
+- [ChatterSphere](https://github.com/brajesh31-dev/ChatterSphere) · 2026-12-05 · JavaScript · 0 stars
 
 ## Commit Metro
 
