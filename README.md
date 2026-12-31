@@ -89,7 +89,7 @@
 </p>
 
 <p align="center">
-  <a href="./profile-system/documentation/seo/engineering-impact.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/dashboards/engineering-impact/dark/dashboard.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/dashboards/engineering-impact/light/dashboard.svg"><img src="./profile-system/generated/header/dashboards/engineering-impact/dark/dashboard.svg" width="100%" alt="Brajesh Kumar, Engineering Impact. Hackathon awards: 6. Wins · Runner-ups · Third: 3 / 2 / 1. Hackathons: 8. Awards &amp; participation · 6 / 2. npm packages: 662. 1 personal · 661 organization. npm downloads: 226,910. Both · 30 days through 2026-12-30."></picture></a>
+  <a href="./profile-system/documentation/seo/engineering-impact.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-system/generated/header/dashboards/engineering-impact/dark/dashboard.svg"><source media="(prefers-color-scheme: light)" srcset="./profile-system/generated/header/dashboards/engineering-impact/light/dashboard.svg"><img src="./profile-system/generated/header/dashboards/engineering-impact/dark/dashboard.svg" width="100%" alt="Brajesh Kumar, Engineering Impact. Hackathon awards: 6. Wins · Runner-ups · Third: 3 / 2 / 1. Hackathons: 8. Awards &amp; participation · 6 / 2. npm packages: 662. 1 personal · 661 organization. npm downloads: 228,185. Both · 30 days through 2026-12-30."></picture></a>
 </p>
 
 <p align="center">
