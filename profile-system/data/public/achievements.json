@@ -43,8 +43,8 @@
       "source": "npm Registry",
       "scope": "1 personal · 661 organization",
       "measurementPeriod": null,
-      "lastSuccessfulAt": "2026-12-31T19:51:50+00:00",
-      "lastAttemptedAt": "2026-12-31T19:51:50+00:00",
+      "lastSuccessfulAt": "2027-01-01T06:56:49+00:00",
+      "lastAttemptedAt": "2027-01-01T06:56:49+00:00",
       "verificationStatus": "verified",
       "status": "current",
       "evidenceUrl": "https://registry.npmjs.org/-/v1/search?text=maintainer%3Abrajesh31"
@@ -52,17 +52,17 @@
     {
       "metricId": "npm-downloads",
       "label": "npm downloads",
-      "value": 228185,
-      "displayValue": "228,185",
+      "value": 228173,
+      "displayValue": "228,173",
       "unit": "count",
       "source": "npm Downloads",
-      "scope": "Both · 30 days through 2026-12-30",
+      "scope": "Both · 30 days through 2026-12-31",
       "measurementPeriod": {
-        "from": "2026-12-01",
-        "through": "2026-12-30"
+        "from": "2026-12-02",
+        "through": "2026-12-31"
       },
-      "lastSuccessfulAt": "2026-12-31T19:51:50+00:00",
-      "lastAttemptedAt": "2026-12-31T19:51:50+00:00",
+      "lastSuccessfulAt": "2027-01-01T06:56:49+00:00",
+      "lastAttemptedAt": "2027-01-01T06:56:49+00:00",
       "verificationStatus": "verified",
       "status": "current",
       "evidenceUrl": "https://docs.npmjs.com/about-the-public-npm-registry"
