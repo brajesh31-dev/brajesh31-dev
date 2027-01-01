@@ -6,8 +6,8 @@ Public profile information for Brajesh Kumar (`brajesh31-dev`).
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hackathon awards | 6 | count | Wins · Runner-ups · Third: 3 / 2 / 1 | — | Achievement records | developer-supplied · developer_supplied | — |
 | Hackathons | 8 | count | Awards &amp; participation · 6 / 2 | — | Achievement records | developer-supplied · developer_supplied | — |
-| npm packages | 662 | count | 1 personal · 661 organization | — | [npm Registry](<https://registry.npmjs.org/-/v1/search?text=maintainer%3Abrajesh31>) | verified · current | 2027-01-01T06:56:49+00:00 |
-| npm downloads | 228,173 | count | Both · 30 days through 2026-12-31 | 2026-12-02 through 2026-12-31 | [npm Downloads](<https://docs.npmjs.com/about-the-public-npm-registry>) | verified · current | 2027-01-01T06:56:49+00:00 |
+| npm packages | 662 | count | 1 personal · 661 organization | — | [npm Registry](<https://registry.npmjs.org/-/v1/search?text=maintainer%3Abrajesh31>) | verified · current | 2027-01-01T19:53:14+00:00 |
+| npm downloads | 229,546 | count | Both · 30 days through 2026-12-31 | 2026-12-02 through 2026-12-31 | [npm Downloads](<https://docs.npmjs.com/about-the-public-npm-registry>) | verified · current | 2027-01-01T19:53:14+00:00 |
 
 The companion JSON preserves raw normalized values, chart samples when available, and source fields. A live badge is delivered independently. A missing observation has a null raw value.
 
