@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [GestureCanvas](<https://github.com/brajesh31-dev/GestureCanvas>) · Camera-free browser drawing studio with pointer, touch, keyboard, simulated pinch, undo/redo, and transparent PNG export.
-- [AeroVerde-AI](<https://github.com/brajesh31-dev/AeroVerde-AI>) · Bilingual air-quality dashboard and sustainable living planner by Brajesh Kumar. Explore Open-Meteo forecasts, indicative NAQI, and personalized routines with optional Gemini guidance.
-- [schemforge](<https://github.com/brajesh31-dev/schemforge>) · SchemForge — versioned designs, parts lists, wiring and print profiles
+- [paper-tessera-assembly](<https://github.com/brajesh31-dev/paper-tessera-assembly>) · An original virtual paper assembly board with seven movable geometric pieces, rotation, overlap feedback and target-coverage receipts.
+- [lissajous-line-atelier](<https://github.com/brajesh31-dev/lissajous-line-atelier>) · An original silent mathematical art studio with interactive Lissajous curves, reversible composition controls and a native point probe.
+- [vanishing-point-atelier](<https://github.com/brajesh31-dev/vanishing-point-atelier>) · An original one-point perspective art studio with a live decorative geometry grid and reversible visual composition controls.
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
