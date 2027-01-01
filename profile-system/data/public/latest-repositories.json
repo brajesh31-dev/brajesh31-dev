@@ -2,97 +2,97 @@
   "schemaVersion": 1,
   "developer": "Brajesh Kumar",
   "github": "brajesh31-dev",
-  "lastSuccessfulAt": "2027-01-01T06:56:49+00:00",
+  "lastSuccessfulAt": "2027-01-01T19:53:14+00:00",
   "selection": "Public owned non-forks, newest created first",
   "repositories": [
     {
-      "id": 1517322472,
-      "name": "container-query-specimen-room",
-      "url": "https://github.com/brajesh31-dev/container-query-specimen-room",
-      "description": "Original specimen room with two independent native CSS container-query displays, measured local breakpoints and geometry, keyboard controls and Apply/Undo/Restore/Reset.",
-      "language": "HTML",
-      "createdAt": "2026-12-29T23:13:58+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1517313906,
-      "name": "subgrid-alignment-workshop",
-      "url": "https://github.com/brajesh31-dev/subgrid-alignment-workshop",
-      "description": "Original textile-inspired CSS subgrid workshop comparing real shared and independent track alignment, measured offsets, adjustable ratios and gaps, Apply/Undo/Reset.",
-      "language": "HTML",
-      "createdAt": "2026-12-29T23:02:53+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1517304855,
-      "name": "intrinsic-track-foundry",
-      "url": "https://github.com/brajesh31-dev/intrinsic-track-foundry",
-      "description": "Original intrinsic CSS grid track foundry with native auto-fill and auto-fit minmax geometry, live widths, occupancy and local Apply/Undo/Restore/Reset.",
+      "id": 1520931307,
+      "name": "logical-axis-specimen",
+      "url": "https://github.com/brajesh31-dev/logical-axis-specimen",
+      "description": "Original interactive CSS logical box specimen: native writing modes, asymmetric padding, measured physical geometry and an independent axis oracle.",
       "language": "JavaScript",
-      "createdAt": "2026-12-29T22:51:46+00:00",
+      "createdAt": "2027-01-01T19:48:00+00:00",
       "stars": 0
     },
     {
-      "id": 1517295303,
-      "name": "column-flow-proof-press",
-      "url": "https://github.com/brajesh31-dev/column-flow-proof-press",
-      "description": "Original editorial proof press with actual native CSS multicolumn flow, adjustable gaps and keep rules, measured article fragments and local Apply/Undo/Reset.",
+      "id": 1520912244,
+      "name": "picture-variant-proof-studio",
+      "url": "https://github.com/brajesh31-dev/picture-variant-proof-studio",
+      "description": "An original responsive image proof studio using native picture source-media selection, reversible breakpoints and actual source receipts.",
+      "language": "JavaScript",
+      "createdAt": "2027-01-01T19:26:02+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1520898152,
+      "name": "editorial-proof-queue",
+      "url": "https://github.com/brajesh31-dev/editorial-proof-queue",
+      "description": "An original local fictional editorial proof board with four stages, dependency-gated moves, rejection witnesses and reversible task state.",
+      "language": "JavaScript",
+      "createdAt": "2027-01-01T19:10:18+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1520885027,
+      "name": "design-token-alias-desk",
+      "url": "https://github.com/brajesh31-dev/design-token-alias-desk",
+      "description": "An original local design-token workbench with controlled aliases, cycle detection, live CSS variable swatches and reversible editing.",
+      "language": "JavaScript",
+      "createdAt": "2027-01-01T18:55:55+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1520870851,
+      "name": "paper-tessera-assembly",
+      "url": "https://github.com/brajesh31-dev/paper-tessera-assembly",
+      "description": "An original virtual paper assembly board with seven movable geometric pieces, rotation, overlap feedback and target-coverage receipts.",
       "language": "HTML",
-      "createdAt": "2026-12-29T22:40:05+00:00",
+      "createdAt": "2027-01-01T18:40:24+00:00",
       "stars": 0
     },
     {
-      "id": 1517287031,
-      "name": "resize-specimen-press",
-      "url": "https://github.com/brajesh31-dev/resize-specimen-press",
-      "description": "Original responsive specimen press with actual native CSS resizing, measured box and overflow receipts, keyboard controls, local apply, undo and reset.",
-      "language": "JavaScript",
-      "createdAt": "2026-12-29T22:30:08+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1517269184,
-      "name": "scroll-snap-folio-gallery",
-      "url": "https://github.com/brajesh31-dev/scroll-snap-folio-gallery",
-      "description": "Original editorial gallery with real native CSS scroll snapping, independently sized specimen plates, measured scroll geometry, accessible keyboard navigation and reversible local bookmarks.",
+      "id": 1520858195,
+      "name": "lissajous-line-atelier",
+      "url": "https://github.com/brajesh31-dev/lissajous-line-atelier",
+      "description": "An original silent mathematical art studio with interactive Lissajous curves, reversible composition controls and a native point probe.",
       "language": "HTML",
-      "createdAt": "2026-12-29T22:09:29+00:00",
+      "createdAt": "2027-01-01T18:26:51+00:00",
       "stars": 0
     },
     {
-      "id": 1517259714,
-      "name": "form-ownership-proof-press",
-      "url": "https://github.com/brajesh31-dev/form-ownership-proof-press",
-      "description": "Original native HTML form owner workbench: external control reassociation, ordered duplicate FormData entries, actual validation and independent SVG ownership proofs. Local-only fictional settings.",
-      "language": "JavaScript",
-      "createdAt": "2026-12-29T21:58:50+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1517248564,
-      "name": "text-selection-bindery",
-      "url": "https://github.com/brajesh31-dev/text-selection-bindery",
-      "description": "Original native textarea selection and editing workbench: actual selection ranges, safe UTF-16 surrogate boundaries, reversible synthetic edits and live SVG offset proofs.",
-      "language": "JavaScript",
-      "createdAt": "2026-12-29T21:46:42+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1517238615,
-      "name": "chroma-contrast-proof-studio",
-      "url": "https://github.com/brajesh31-dev/chroma-contrast-proof-studio",
-      "description": "Original native color and typography proof studio with real text-size/weight controls, WCAG sRGB contrast calculations, exact threshold checks and live SVG receipts. Educational, not certification.",
+      "id": 1520843949,
+      "name": "vanishing-point-atelier",
+      "url": "https://github.com/brajesh31-dev/vanishing-point-atelier",
+      "description": "An original one-point perspective art studio with a live decorative geometry grid and reversible visual composition controls.",
       "language": "HTML",
-      "createdAt": "2026-12-29T21:36:07+00:00",
+      "createdAt": "2027-01-01T18:11:52+00:00",
       "stars": 0
     },
     {
-      "id": 1517229162,
-      "name": "glyph-length-press",
-      "url": "https://github.com/brajesh31-dev/glyph-length-press",
-      "description": "Original typography workbench comparing native input and textarea maxlength, user edits and synthetic assignment, UTF-16 cells and grapheme proofs. Local-only, zero runtime dependencies.",
-      "language": "JavaScript",
-      "createdAt": "2026-12-29T21:25:43+00:00",
+      "id": 1520829299,
+      "name": "byte-ribbon-encoding-desk",
+      "url": "https://github.com/brajesh31-dev/byte-ribbon-encoding-desk",
+      "description": "A local educational UTF-8 byte ribbon and Base64 grouping desk showing literal bits, padding and reversible specimen text.",
+      "language": "HTML",
+      "createdAt": "2027-01-01T17:56:45+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1520812431,
+      "name": "nested-specimen-json-viewer",
+      "url": "https://github.com/brajesh31-dev/nested-specimen-json-viewer",
+      "description": "A local JSON specimen cabinet with typed native tree branches, literal JSON Pointer lookup and reversible draft state.",
+      "language": "HTML",
+      "createdAt": "2027-01-01T17:39:27+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1520797171,
+      "name": "delimited-ledger-workbench",
+      "url": "https://github.com/brajesh31-dev/delimited-ledger-workbench",
+      "description": "A local CSV specimen workbench with literal parsing, quoted fields, row-width receipts and a reversible table preview.",
+      "language": "HTML",
+      "createdAt": "2027-01-01T17:24:13+00:00",
       "stars": 0
     }
   ]
