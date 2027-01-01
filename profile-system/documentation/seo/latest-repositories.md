@@ -2,25 +2,25 @@
 
 10 eligible repositories. Newest creation date first. Private, archived, disabled, forked and configured exclusions are omitted.
 
-Last successful GitHub refresh 2027-01-01T06:56:49+00:00.
+Last successful GitHub refresh 2027-01-01T19:53:14+00:00.
 
-1. [container-query-specimen-room](https://github.com/brajesh31-dev/container-query-specimen-room) · 2026-12-29 · HTML · 0 stars
-   Original specimen room with two independent native CSS container-query displays, measured local breakpoints and geometry, keyboard controls and Apply/Undo/Restore/Reset.
-2. [subgrid-alignment-workshop](https://github.com/brajesh31-dev/subgrid-alignment-workshop) · 2026-12-29 · HTML · 0 stars
-   Original textile-inspired CSS subgrid workshop comparing real shared and independent track alignment, measured offsets, adjustable ratios and gaps, Apply/Undo/Reset.
-3. [intrinsic-track-foundry](https://github.com/brajesh31-dev/intrinsic-track-foundry) · 2026-12-29 · JavaScript · 0 stars
-   Original intrinsic CSS grid track foundry with native auto-fill and auto-fit minmax geometry, live widths, occupancy and local Apply/Undo/Restore/Reset.
-4. [column-flow-proof-press](https://github.com/brajesh31-dev/column-flow-proof-press) · 2026-12-29 · HTML · 0 stars
-   Original editorial proof press with actual native CSS multicolumn flow, adjustable gaps and keep rules, measured article fragments and local Apply/Undo/Reset.
-5. [resize-specimen-press](https://github.com/brajesh31-dev/resize-specimen-press) · 2026-12-29 · JavaScript · 0 stars
-   Original responsive specimen press with actual native CSS resizing, measured box and overflow receipts, keyboard controls, local apply, undo and reset.
-6. [scroll-snap-folio-gallery](https://github.com/brajesh31-dev/scroll-snap-folio-gallery) · 2026-12-29 · HTML · 0 stars
-   Original editorial gallery with real native CSS scroll snapping, independently sized specimen plates, measured scroll geometry, accessible keyboard navigation and reversible local bookmarks.
-7. [form-ownership-proof-press](https://github.com/brajesh31-dev/form-ownership-proof-press) · 2026-12-29 · JavaScript · 0 stars
-   Original native HTML form owner workbench: external control reassociation, ordered duplicate FormData entries, actual validation and independent SVG ownership proofs. Local-only fictional settings.
-8. [text-selection-bindery](https://github.com/brajesh31-dev/text-selection-bindery) · 2026-12-29 · JavaScript · 0 stars
-   Original native textarea selection and editing workbench: actual selection ranges, safe UTF-16 surrogate boundaries, reversible synthetic edits and live SVG offset proofs.
-9. [chroma-contrast-proof-studio](https://github.com/brajesh31-dev/chroma-contrast-proof-studio) · 2026-12-29 · HTML · 0 stars
-   Original native color and typography proof studio with real text-size/weight controls, WCAG sRGB contrast calculations, exact threshold checks and live SVG receipts. Educational, not certification.
-10. [glyph-length-press](https://github.com/brajesh31-dev/glyph-length-press) · 2026-12-29 · JavaScript · 0 stars
-   Original typography workbench comparing native input and textarea maxlength, user edits and synthetic assignment, UTF-16 cells and grapheme proofs. Local-only, zero runtime dependencies.
+1. [logical-axis-specimen](https://github.com/brajesh31-dev/logical-axis-specimen) · 2027-01-01 · JavaScript · 0 stars
+   Original interactive CSS logical box specimen: native writing modes, asymmetric padding, measured physical geometry and an independent axis oracle.
+2. [picture-variant-proof-studio](https://github.com/brajesh31-dev/picture-variant-proof-studio) · 2027-01-01 · JavaScript · 0 stars
+   An original responsive image proof studio using native picture source-media selection, reversible breakpoints and actual source receipts.
+3. [editorial-proof-queue](https://github.com/brajesh31-dev/editorial-proof-queue) · 2027-01-01 · JavaScript · 0 stars
+   An original local fictional editorial proof board with four stages, dependency-gated moves, rejection witnesses and reversible task state.
+4. [design-token-alias-desk](https://github.com/brajesh31-dev/design-token-alias-desk) · 2027-01-01 · JavaScript · 0 stars
+   An original local design-token workbench with controlled aliases, cycle detection, live CSS variable swatches and reversible editing.
+5. [paper-tessera-assembly](https://github.com/brajesh31-dev/paper-tessera-assembly) · 2027-01-01 · HTML · 0 stars
+   An original virtual paper assembly board with seven movable geometric pieces, rotation, overlap feedback and target-coverage receipts.
+6. [lissajous-line-atelier](https://github.com/brajesh31-dev/lissajous-line-atelier) · 2027-01-01 · HTML · 0 stars
+   An original silent mathematical art studio with interactive Lissajous curves, reversible composition controls and a native point probe.
+7. [vanishing-point-atelier](https://github.com/brajesh31-dev/vanishing-point-atelier) · 2027-01-01 · HTML · 0 stars
+   An original one-point perspective art studio with a live decorative geometry grid and reversible visual composition controls.
+8. [byte-ribbon-encoding-desk](https://github.com/brajesh31-dev/byte-ribbon-encoding-desk) · 2027-01-01 · HTML · 0 stars
+   A local educational UTF-8 byte ribbon and Base64 grouping desk showing literal bits, padding and reversible specimen text.
+9. [nested-specimen-json-viewer](https://github.com/brajesh31-dev/nested-specimen-json-viewer) · 2027-01-01 · HTML · 0 stars
+   A local JSON specimen cabinet with typed native tree branches, literal JSON Pointer lookup and reversible draft state.
+10. [delimited-ledger-workbench](https://github.com/brajesh31-dev/delimited-ledger-workbench) · 2027-01-01 · HTML · 0 stars
+   A local CSV specimen workbench with literal parsing, quoted fields, row-width receipts and a reversible table preview.
