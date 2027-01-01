@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
+- [GestureCanvas](<https://github.com/brajesh31-dev/GestureCanvas>) · Camera-free browser drawing studio with pointer, touch, keyboard, simulated pinch, undo/redo, and transparent PNG export.
 - [AeroVerde-AI](<https://github.com/brajesh31-dev/AeroVerde-AI>) · Bilingual air-quality dashboard and sustainable living planner by Brajesh Kumar. Explore Open-Meteo forecasts, indicative NAQI, and personalized routines with optional Gemini guidance.
 - [schemforge](<https://github.com/brajesh31-dev/schemforge>) · SchemForge — versioned designs, parts lists, wiring and print profiles
-- [ChatterSphere](<https://github.com/brajesh31-dev/ChatterSphere>) · ChatterSphere is a full-stack real-time communication application built with React, JavaScript, Express, Socket.IO and PeerJS, maintained by Brajesh Kumar (brajesh31, brajesh31-dev).
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
