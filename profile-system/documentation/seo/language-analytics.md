@@ -2,7 +2,7 @@
 
 Brajesh Kumar · [brajesh31-dev](https://github.com/brajesh31-dev) · previous username brajesh31 · [Portfolio](https://brajesh31.com/)
 
-371 eligible public repositories; 16 detected classifications; 154,474,662 detected bytes. Snapshot: 2027-01-01T07:34:45+00:00. Cached: False.
+385 eligible public repositories; 16 detected classifications; 154,745,613 detected bytes. Snapshot: 2027-01-01T20:30:53+00:00. Cached: False.
 
 Source: shared E07 repository inventory. Archived, disabled and forked repositories excluded. GitHub language bytes are not coding duration or skill. Primary languages count each repository once (unclassified separately).
 
@@ -11,54 +11,54 @@ Source: shared E07 repository inventory. Archived, disabled and forked repositor
 <a id="language-spectrum"></a>
 ## Top Programming Languages
 
-JavaScript: 109,094,734 bytes, Jupyter Notebook: 12,759,595 bytes, HTML: 12,613,708 bytes, TypeScript: 10,462,659 bytes, Python: 8,311,837 bytes, CSS: 1,033,952 bytes, Shell: 117,414 bytes, PowerShell: 30,219 bytes, Dockerfile: 12,920 bytes, MATLAB: 12,312 bytes, HCL: 10,983 bytes, SCSS: 7,828 bytes, C++: 4,058 bytes, CMake: 1,388 bytes, Batchfile: 951 bytes, Just: 104 bytes
+JavaScript: 109,218,195 bytes, HTML: 12,761,198 bytes, Jupyter Notebook: 12,759,595 bytes, TypeScript: 10,462,659 bytes, Python: 8,311,837 bytes, CSS: 1,033,952 bytes, Shell: 117,414 bytes, PowerShell: 30,219 bytes, Dockerfile: 12,920 bytes, MATLAB: 12,312 bytes, HCL: 10,983 bytes, SCSS: 7,828 bytes, C++: 4,058 bytes, CMake: 1,388 bytes, Batchfile: 951 bytes, Just: 104 bytes
 
 <a id="repository-distribution"></a>
 ## Repository Language Distribution
 
-JavaScript: 253 repositories, HTML: 83 repositories, Python: 20 repositories, TypeScript: 8 repositories, Jupyter Notebook: 3 repositories, Unclassified: 2 repositories, CSS: 1 repositories, PowerShell: 1 repositories
+JavaScript: 256 repositories, HTML: 94 repositories, Python: 20 repositories, TypeScript: 8 repositories, Jupyter Notebook: 3 repositories, Unclassified: 2 repositories, CSS: 1 repositories, PowerShell: 1 repositories
 
 <a id="language-timeline"></a>
 ## Programming Language Timeline
 
-Current language presence by actual repository creation cohorts; not historical learning dates. [{"period": "2026-11", "repositories": 1, "languages": {"CSS": 1, "HTML": 1, "JavaScript": 1, "Python": 1, "Shell": 1, "TypeScript": 1}}, {"period": "2026-12", "repositories": 370, "languages": {"HTML": 358, "JavaScript": 357, "Python": 108, "CSS": 73, "Shell": 56, "TypeScript": 20, "Dockerfile": 6, "Jupyter Notebook": 6, "PowerShell": 4, "SCSS": 2, "Batchfile": 1, "C++": 1, "CMake": 1, "HCL": 1, "Just": 1, "MATLAB": 1}}]
+Current language presence by actual repository creation cohorts; not historical learning dates. [{"period": "2026-11", "repositories": 1, "languages": {"CSS": 1, "HTML": 1, "JavaScript": 1, "Python": 1, "Shell": 1, "TypeScript": 1}}, {"period": "2026-12", "repositories": 370, "languages": {"HTML": 358, "JavaScript": 357, "Python": 108, "CSS": 73, "Shell": 56, "TypeScript": 20, "Dockerfile": 6, "Jupyter Notebook": 6, "PowerShell": 4, "SCSS": 2, "Batchfile": 1, "C++": 1, "CMake": 1, "HCL": 1, "Just": 1, "MATLAB": 1}}, {"period": "2027-01", "repositories": 14, "languages": {"JavaScript": 14, "HTML": 11}}]
 
 <a id="activity-radar"></a>
 ## Developer Activity Radar
 
-Web: 360/371, JS / TS: 359/371, Python: 109/371, Automation: 62/371, Systems: 1/371, Containers: 6/371, Other: 9/371; overlapping technology groups, not proficiency.
+Web: 371/385, JS / TS: 373/385, Python: 109/385, Automation: 62/385, Systems: 1/385, Containers: 6/385, Other: 9/385; overlapping technology groups, not proficiency.
 
 <a id="latest-projects-matrix"></a>
 ## Latest projects. Every language.
 
-Newest eligible repositories by UTC creation date, each cell a share of repository detected bytes. container-query-specimen-room, subgrid-alignment-workshop, intrinsic-track-foundry, column-flow-proof-press, resize-specimen-press, scroll-snap-folio-gallery, form-ownership-proof-press, text-selection-bindery, chroma-contrast-proof-studio, glyph-length-press
+Newest eligible repositories by UTC creation date, each cell a share of repository detected bytes. imprint-storyroom, flow-contour-type-desk, logical-axis-specimen, picture-variant-proof-studio, editorial-proof-queue, design-token-alias-desk, paper-tessera-assembly, lissajous-line-atelier, vanishing-point-atelier, byte-ribbon-encoding-desk
 
 <a id="language-territory"></a>
 ## The shape of my codebase
 
-Proportional territory areas represent GitHub language bytes, with a complete legend. JavaScript: 109094734, Jupyter Notebook: 12759595, HTML: 12613708, TypeScript: 10462659, Python: 8311837, CSS: 1033952, Shell: 117414, PowerShell: 30219, Dockerfile: 12920, MATLAB: 12312, HCL: 10983, SCSS: 7828, C++: 4058, CMake: 1388, Batchfile: 951, Just: 104
+Proportional territory areas represent GitHub language bytes, with a complete legend. JavaScript: 109218195, HTML: 12761198, Jupyter Notebook: 12759595, TypeScript: 10462659, Python: 8311837, CSS: 1033952, Shell: 117414, PowerShell: 30219, Dockerfile: 12920, MATLAB: 12312, HCL: 10983, SCSS: 7828, C++: 4058, CMake: 1388, Batchfile: 951, Just: 104
 
 ## Latest projects
 
 Ordered by UTC creation timestamp descending, stable repository ID tie-break. Last push does not change selection. All selected language columns are retained; large inventories split into panels.
 
-- [container-query-specimen-room](https://github.com/brajesh31-dev/container-query-specimen-room) — created 2026-12-29T23:13:58+00:00, pushed 2026-12-29T23:21:33+00:00; HTML: 13,027 bytes, JavaScript: 12,404 bytes
-- [subgrid-alignment-workshop](https://github.com/brajesh31-dev/subgrid-alignment-workshop) — created 2026-12-29T23:02:53+00:00, pushed 2026-12-29T23:11:15+00:00; HTML: 18,205 bytes, JavaScript: 13,243 bytes
-- [intrinsic-track-foundry](https://github.com/brajesh31-dev/intrinsic-track-foundry) — created 2026-12-29T22:51:46+00:00, pushed 2026-12-29T23:00:11+00:00; JavaScript: 13,705 bytes, HTML: 12,313 bytes
-- [column-flow-proof-press](https://github.com/brajesh31-dev/column-flow-proof-press) — created 2026-12-29T22:40:05+00:00, pushed 2026-12-29T22:49:23+00:00; HTML: 19,133 bytes, JavaScript: 11,472 bytes
-- [resize-specimen-press](https://github.com/brajesh31-dev/resize-specimen-press) — created 2026-12-29T22:30:08+00:00, pushed 2026-12-29T22:37:50+00:00; JavaScript: 13,654 bytes, HTML: 12,140 bytes
-- [scroll-snap-folio-gallery](https://github.com/brajesh31-dev/scroll-snap-folio-gallery) — created 2026-12-29T22:09:29+00:00, pushed 2026-12-29T22:27:21+00:00; HTML: 17,605 bytes, JavaScript: 13,450 bytes
-- [form-ownership-proof-press](https://github.com/brajesh31-dev/form-ownership-proof-press) — created 2026-12-29T21:58:50+00:00, pushed 2026-12-29T22:05:58+00:00; JavaScript: 17,118 bytes, HTML: 12,755 bytes, CSS: 3,835 bytes
-- [text-selection-bindery](https://github.com/brajesh31-dev/text-selection-bindery) — created 2026-12-29T21:46:42+00:00, pushed 2026-12-29T21:56:18+00:00; JavaScript: 18,183 bytes, HTML: 13,061 bytes
-- [chroma-contrast-proof-studio](https://github.com/brajesh31-dev/chroma-contrast-proof-studio) — created 2026-12-29T21:36:07+00:00, pushed 2026-12-29T21:43:29+00:00; HTML: 18,665 bytes, JavaScript: 12,355 bytes
-- [glyph-length-press](https://github.com/brajesh31-dev/glyph-length-press) — created 2026-12-29T21:25:43+00:00, pushed 2026-12-29T21:32:58+00:00; JavaScript: 14,835 bytes, HTML: 11,347 bytes, CSS: 3,610 bytes
+- [imprint-storyroom](https://github.com/brajesh31-dev/imprint-storyroom) — created 2027-01-01T20:18:04+00:00, pushed 2027-01-01T20:27:00+00:00; JavaScript: 3,322 bytes
+- [flow-contour-type-desk](https://github.com/brajesh31-dev/flow-contour-type-desk) — created 2027-01-01T20:02:58+00:00, pushed 2027-01-01T20:11:15+00:00; JavaScript: 859 bytes
+- [logical-axis-specimen](https://github.com/brajesh31-dev/logical-axis-specimen) — created 2027-01-01T19:48:00+00:00, pushed 2027-01-01T19:56:44+00:00; JavaScript: 1,310 bytes
+- [picture-variant-proof-studio](https://github.com/brajesh31-dev/picture-variant-proof-studio) — created 2027-01-01T19:26:02+00:00, pushed 2027-01-01T19:40:17+00:00; HTML: 13,494 bytes, JavaScript: 9,557 bytes
+- [editorial-proof-queue](https://github.com/brajesh31-dev/editorial-proof-queue) — created 2027-01-01T19:10:18+00:00, pushed 2027-01-01T19:19:17+00:00; HTML: 12,498 bytes, JavaScript: 11,286 bytes
+- [design-token-alias-desk](https://github.com/brajesh31-dev/design-token-alias-desk) — created 2027-01-01T18:55:55+00:00, pushed 2027-01-01T19:05:03+00:00; HTML: 13,224 bytes, JavaScript: 10,591 bytes
+- [paper-tessera-assembly](https://github.com/brajesh31-dev/paper-tessera-assembly) — created 2027-01-01T18:40:24+00:00, pushed 2027-01-01T18:50:12+00:00; HTML: 14,376 bytes, JavaScript: 11,774 bytes
+- [lissajous-line-atelier](https://github.com/brajesh31-dev/lissajous-line-atelier) — created 2027-01-01T18:26:51+00:00, pushed 2027-01-01T18:34:53+00:00; HTML: 13,713 bytes, JavaScript: 8,549 bytes
+- [vanishing-point-atelier](https://github.com/brajesh31-dev/vanishing-point-atelier) — created 2027-01-01T18:11:52+00:00, pushed 2027-01-01T18:21:09+00:00; HTML: 13,918 bytes, JavaScript: 9,934 bytes
+- [byte-ribbon-encoding-desk](https://github.com/brajesh31-dev/byte-ribbon-encoding-desk) — created 2027-01-01T17:56:45+00:00, pushed 2027-01-01T18:05:25+00:00; HTML: 12,890 bytes, JavaScript: 11,561 bytes
 
 ## Technology coverage
 
 Groups overlap. Unmapped languages are shown in Other; no skill scores. Cohorts group current language presence by creation date, not historical adoption.
 
-- Web: 360 repositories; HTML, CSS, SCSS, Sass, Less, Vue, Svelte
-- JS / TS: 359 repositories; JavaScript, TypeScript
+- Web: 371 repositories; HTML, CSS, SCSS, Sass, Less, Vue, Svelte
+- JS / TS: 373 repositories; JavaScript, TypeScript
 - Python: 109 repositories; Python
 - Automation: 62 repositories; Shell, PowerShell, Batchfile, Makefile
 - Systems: 1 repositories; C++, C, CMake, Rust, Go, Assembly, Zig
@@ -67,6 +67,20 @@ Groups overlap. Unmapped languages are shown in Other; no skill scores. Cohorts 
 
 ## Complete inventory
 
+- [imprint-storyroom](https://github.com/brajesh31-dev/imprint-storyroom) — JavaScript; JavaScript: 3,322 bytes
+- [flow-contour-type-desk](https://github.com/brajesh31-dev/flow-contour-type-desk) — JavaScript; JavaScript: 859 bytes
+- [logical-axis-specimen](https://github.com/brajesh31-dev/logical-axis-specimen) — JavaScript; JavaScript: 1,310 bytes
+- [picture-variant-proof-studio](https://github.com/brajesh31-dev/picture-variant-proof-studio) — HTML; HTML: 13,494 bytes, JavaScript: 9,557 bytes
+- [editorial-proof-queue](https://github.com/brajesh31-dev/editorial-proof-queue) — HTML; HTML: 12,498 bytes, JavaScript: 11,286 bytes
+- [design-token-alias-desk](https://github.com/brajesh31-dev/design-token-alias-desk) — HTML; HTML: 13,224 bytes, JavaScript: 10,591 bytes
+- [paper-tessera-assembly](https://github.com/brajesh31-dev/paper-tessera-assembly) — HTML; HTML: 14,376 bytes, JavaScript: 11,774 bytes
+- [lissajous-line-atelier](https://github.com/brajesh31-dev/lissajous-line-atelier) — HTML; HTML: 13,713 bytes, JavaScript: 8,549 bytes
+- [vanishing-point-atelier](https://github.com/brajesh31-dev/vanishing-point-atelier) — HTML; HTML: 13,918 bytes, JavaScript: 9,934 bytes
+- [byte-ribbon-encoding-desk](https://github.com/brajesh31-dev/byte-ribbon-encoding-desk) — HTML; HTML: 12,890 bytes, JavaScript: 11,561 bytes
+- [nested-specimen-json-viewer](https://github.com/brajesh31-dev/nested-specimen-json-viewer) — HTML; HTML: 13,008 bytes, JavaScript: 12,160 bytes
+- [delimited-ledger-workbench](https://github.com/brajesh31-dev/delimited-ledger-workbench) — HTML; HTML: 13,039 bytes, JavaScript: 11,532 bytes
+- [aspect-ratio-specimen-cabinet](https://github.com/brajesh31-dev/aspect-ratio-specimen-cabinet) — HTML; HTML: 14,076 bytes, JavaScript: 10,059 bytes
+- [pointer-capture-specimen-board](https://github.com/brajesh31-dev/pointer-capture-specimen-board) — HTML; HTML: 13,254 bytes, JavaScript: 10,967 bytes
 - [container-query-specimen-room](https://github.com/brajesh31-dev/container-query-specimen-room) — HTML; HTML: 13,027 bytes, JavaScript: 12,404 bytes
 - [subgrid-alignment-workshop](https://github.com/brajesh31-dev/subgrid-alignment-workshop) — HTML; HTML: 18,205 bytes, JavaScript: 13,243 bytes
 - [intrinsic-track-foundry](https://github.com/brajesh31-dev/intrinsic-track-foundry) — JavaScript; JavaScript: 13,705 bytes, HTML: 12,313 bytes
