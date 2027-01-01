@@ -2,78 +2,89 @@
 
 Animated repository visualizations for [Brajesh Kumar](https://github.com/brajesh31-dev) (brajesh31-dev, previously brajesh31).
 
-371 public repositories on GitHub. The visualization inventory covers 371 eligible repositories with 6 stars.
+385 public repositories on GitHub. The visualization inventory covers 385 eligible repositories with 6 stars.
 
 The inventory includes the profile repository when eligible. Recent views exclude forks, archived and disabled repositories. Newness follows repository creation time. Language totals sum GitHub language bytes across eligible repositories.
 
-Published snapshot verified 2027-01-01T07:34:45+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
+Published snapshot verified 2027-01-01T20:30:53+00:00. Complete public snapshot. An unchanged check leaves the published timestamp intact.
 The graphics respect reduced-motion preferences. The links and repository details below are available independently of the animations.
 
 [Interactive profile on GitHub](https://github.com/brajesh31-dev) · [Portfolio](https://brajesh31.com/) · [Developer Universe archive](https://brajesh31-dev.github.io/brajesh31-dev/project-universe/)
 
 ## Project Constellation
 
-The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: container-query-specimen-room, subgrid-alignment-workshop, intrinsic-track-foundry, column-flow-proof-press
+The newest eligible repository sits in the center. Orbit rings and signals connect repositories owned by the same account. Repositories: imprint-storyroom, flow-contour-type-desk, logical-axis-specimen, picture-variant-proof-studio
 
-- [container-query-specimen-room](https://github.com/brajesh31-dev/container-query-specimen-room) · 2026-12-29 · HTML · 0 stars
-- [subgrid-alignment-workshop](https://github.com/brajesh31-dev/subgrid-alignment-workshop) · 2026-12-29 · HTML · 0 stars
-- [intrinsic-track-foundry](https://github.com/brajesh31-dev/intrinsic-track-foundry) · 2026-12-29 · JavaScript · 0 stars
-- [column-flow-proof-press](https://github.com/brajesh31-dev/column-flow-proof-press) · 2026-12-29 · HTML · 0 stars
+- [imprint-storyroom](https://github.com/brajesh31-dev/imprint-storyroom) · 2027-01-01 · JavaScript · 0 stars
+- [flow-contour-type-desk](https://github.com/brajesh31-dev/flow-contour-type-desk) · 2027-01-01 · JavaScript · 0 stars
+- [logical-axis-specimen](https://github.com/brajesh31-dev/logical-axis-specimen) · 2027-01-01 · JavaScript · 0 stars
+- [picture-variant-proof-studio](https://github.com/brajesh31-dev/picture-variant-proof-studio) · 2027-01-01 · HTML · 0 stars
 
 ## Project Launch Sequence
 
-An animated timeline shows the selected repositories in creation order, oldest first. Repositories: scroll-snap-folio-gallery, resize-specimen-press, column-flow-proof-press, intrinsic-track-foundry, subgrid-alignment-workshop, container-query-specimen-room
+An animated timeline shows the selected repositories in creation order, oldest first. Repositories: design-token-alias-desk, editorial-proof-queue, picture-variant-proof-studio, logical-axis-specimen, flow-contour-type-desk, imprint-storyroom
 
-- [scroll-snap-folio-gallery](https://github.com/brajesh31-dev/scroll-snap-folio-gallery) · 2026-12-29 · HTML · 0 stars
-  Original editorial gallery with real native CSS scroll snapping, independently sized specimen plates, measured scroll geometry, accessible keyboard navigation and reversible local bookmarks.
-- [resize-specimen-press](https://github.com/brajesh31-dev/resize-specimen-press) · 2026-12-29 · JavaScript · 0 stars
-  Original responsive specimen press with actual native CSS resizing, measured box and overflow receipts, keyboard controls, local apply, undo and reset.
-- [column-flow-proof-press](https://github.com/brajesh31-dev/column-flow-proof-press) · 2026-12-29 · HTML · 0 stars
-  Original editorial proof press with actual native CSS multicolumn flow, adjustable gaps and keep rules, measured article fragments and local Apply/Undo/Reset.
-- [intrinsic-track-foundry](https://github.com/brajesh31-dev/intrinsic-track-foundry) · 2026-12-29 · JavaScript · 0 stars
-  Original intrinsic CSS grid track foundry with native auto-fill and auto-fit minmax geometry, live widths, occupancy and local Apply/Undo/Restore/Reset.
-- [subgrid-alignment-workshop](https://github.com/brajesh31-dev/subgrid-alignment-workshop) · 2026-12-29 · HTML · 0 stars
-  Original textile-inspired CSS subgrid workshop comparing real shared and independent track alignment, measured offsets, adjustable ratios and gaps, Apply/Undo/Reset.
-- [container-query-specimen-room](https://github.com/brajesh31-dev/container-query-specimen-room) · 2026-12-29 · HTML · 0 stars
-  Original specimen room with two independent native CSS container-query displays, measured local breakpoints and geometry, keyboard controls and Apply/Undo/Restore/Reset.
+- [design-token-alias-desk](https://github.com/brajesh31-dev/design-token-alias-desk) · 2027-01-01 · HTML · 0 stars
+  An original local design-token workbench with controlled aliases, cycle detection, live CSS variable swatches and reversible editing.
+- [editorial-proof-queue](https://github.com/brajesh31-dev/editorial-proof-queue) · 2027-01-01 · HTML · 0 stars
+  An original local fictional editorial proof board with four stages, dependency-gated moves, rejection witnesses and reversible task state.
+- [picture-variant-proof-studio](https://github.com/brajesh31-dev/picture-variant-proof-studio) · 2027-01-01 · HTML · 0 stars
+  An original responsive image proof studio using native picture source-media selection, reversible breakpoints and actual source receipts.
+- [logical-axis-specimen](https://github.com/brajesh31-dev/logical-axis-specimen) · 2027-01-01 · JavaScript · 0 stars
+  Original interactive CSS logical box specimen: native writing modes, asymmetric padding, measured physical geometry and an independent axis oracle.
+- [flow-contour-type-desk](https://github.com/brajesh31-dev/flow-contour-type-desk) · 2027-01-01 · JavaScript · 0 stars
+  Original interactive CSS Shapes workbench: native float exclusion, contour silhouettes, measured line occupancy and independent chip geometry.
+- [imprint-storyroom](https://github.com/brajesh31-dev/imprint-storyroom) · 2027-01-01 · JavaScript · 0 stars
+  Original illustrated branching editorial fiction: seven scenes, conditional imprint choices, three endings, route history and reachable-ending receipts.
 
 ## Developer Repo Galaxy
 
-Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: container-query-specimen-room, subgrid-alignment-workshop, intrinsic-track-foundry, column-flow-proof-press, resize-specimen-press, scroll-snap-folio-gallery, form-ownership-proof-press, text-selection-bindery, chroma-contrast-proof-studio, glyph-length-press
+Repository stars rotate with colored language arms, and star size reflects GitHub stargazers. Repositories: imprint-storyroom, flow-contour-type-desk, logical-axis-specimen, picture-variant-proof-studio, editorial-proof-queue, design-token-alias-desk, paper-tessera-assembly, lissajous-line-atelier, vanishing-point-atelier, byte-ribbon-encoding-desk
 
-- [container-query-specimen-room](https://github.com/brajesh31-dev/container-query-specimen-room) · 2026-12-29 · HTML · 0 stars
-- [subgrid-alignment-workshop](https://github.com/brajesh31-dev/subgrid-alignment-workshop) · 2026-12-29 · HTML · 0 stars
-- [intrinsic-track-foundry](https://github.com/brajesh31-dev/intrinsic-track-foundry) · 2026-12-29 · JavaScript · 0 stars
-- [column-flow-proof-press](https://github.com/brajesh31-dev/column-flow-proof-press) · 2026-12-29 · HTML · 0 stars
-- [resize-specimen-press](https://github.com/brajesh31-dev/resize-specimen-press) · 2026-12-29 · JavaScript · 0 stars
-- [scroll-snap-folio-gallery](https://github.com/brajesh31-dev/scroll-snap-folio-gallery) · 2026-12-29 · HTML · 0 stars
-- [form-ownership-proof-press](https://github.com/brajesh31-dev/form-ownership-proof-press) · 2026-12-29 · JavaScript · 0 stars
-- [text-selection-bindery](https://github.com/brajesh31-dev/text-selection-bindery) · 2026-12-29 · JavaScript · 0 stars
-- [chroma-contrast-proof-studio](https://github.com/brajesh31-dev/chroma-contrast-proof-studio) · 2026-12-29 · HTML · 0 stars
-- [glyph-length-press](https://github.com/brajesh31-dev/glyph-length-press) · 2026-12-29 · JavaScript · 0 stars
+- [imprint-storyroom](https://github.com/brajesh31-dev/imprint-storyroom) · 2027-01-01 · JavaScript · 0 stars
+- [flow-contour-type-desk](https://github.com/brajesh31-dev/flow-contour-type-desk) · 2027-01-01 · JavaScript · 0 stars
+- [logical-axis-specimen](https://github.com/brajesh31-dev/logical-axis-specimen) · 2027-01-01 · JavaScript · 0 stars
+- [picture-variant-proof-studio](https://github.com/brajesh31-dev/picture-variant-proof-studio) · 2027-01-01 · HTML · 0 stars
+- [editorial-proof-queue](https://github.com/brajesh31-dev/editorial-proof-queue) · 2027-01-01 · HTML · 0 stars
+- [design-token-alias-desk](https://github.com/brajesh31-dev/design-token-alias-desk) · 2027-01-01 · HTML · 0 stars
+- [paper-tessera-assembly](https://github.com/brajesh31-dev/paper-tessera-assembly) · 2027-01-01 · HTML · 0 stars
+- [lissajous-line-atelier](https://github.com/brajesh31-dev/lissajous-line-atelier) · 2027-01-01 · HTML · 0 stars
+- [vanishing-point-atelier](https://github.com/brajesh31-dev/vanishing-point-atelier) · 2027-01-01 · HTML · 0 stars
+- [byte-ribbon-encoding-desk](https://github.com/brajesh31-dev/byte-ribbon-encoding-desk) · 2027-01-01 · HTML · 0 stars
 
 ## Developer Solar System
 
-Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (109,094,734 bytes), Jupyter Notebook (12,759,595 bytes), HTML (12,613,708 bytes), TypeScript (10,462,659 bytes), Python (8,311,837 bytes), CSS (1,033,952 bytes), Shell (117,414 bytes), PowerShell (30,219 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes), Just (104 bytes)
+Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes. Source-code bytes by language: JavaScript (109,218,195 bytes), HTML (12,761,198 bytes), Jupyter Notebook (12,759,595 bytes), TypeScript (10,462,659 bytes), Python (8,311,837 bytes), CSS (1,033,952 bytes), Shell (117,414 bytes), PowerShell (30,219 bytes), Dockerfile (12,920 bytes), MATLAB (12,312 bytes), HCL (10,983 bytes), SCSS (7,828 bytes), C++ (4,058 bytes), CMake (1,388 bytes), Batchfile (951 bytes), Just (104 bytes)
 
-- [container-query-specimen-room](https://github.com/brajesh31-dev/container-query-specimen-room) · 2026-12-29 · HTML · 0 stars
-- [subgrid-alignment-workshop](https://github.com/brajesh31-dev/subgrid-alignment-workshop) · 2026-12-29 · HTML · 0 stars
-- [intrinsic-track-foundry](https://github.com/brajesh31-dev/intrinsic-track-foundry) · 2026-12-29 · JavaScript · 0 stars
-- [column-flow-proof-press](https://github.com/brajesh31-dev/column-flow-proof-press) · 2026-12-29 · HTML · 0 stars
-- [resize-specimen-press](https://github.com/brajesh31-dev/resize-specimen-press) · 2026-12-29 · JavaScript · 0 stars
-- [scroll-snap-folio-gallery](https://github.com/brajesh31-dev/scroll-snap-folio-gallery) · 2026-12-29 · HTML · 0 stars
-- [form-ownership-proof-press](https://github.com/brajesh31-dev/form-ownership-proof-press) · 2026-12-29 · JavaScript · 0 stars
-- [text-selection-bindery](https://github.com/brajesh31-dev/text-selection-bindery) · 2026-12-29 · JavaScript · 0 stars
-- [chroma-contrast-proof-studio](https://github.com/brajesh31-dev/chroma-contrast-proof-studio) · 2026-12-29 · HTML · 0 stars
-- [glyph-length-press](https://github.com/brajesh31-dev/glyph-length-press) · 2026-12-29 · JavaScript · 0 stars
-- [Diabetes-Prediction](https://github.com/brajesh31-dev/Diabetes-Prediction) · 2026-12-11 · Python · 0 stars
-- [Portfolio-Genesis](https://github.com/brajesh31-dev/Portfolio-Genesis) · 2026-12-04 · HTML · 0 stars
-- [brajesh31-dev](https://github.com/brajesh31-dev/brajesh31-dev) · 2026-11-25 · TypeScript · 0 stars
+- [imprint-storyroom](https://github.com/brajesh31-dev/imprint-storyroom) · 2027-01-01 · JavaScript · 0 stars
+- [flow-contour-type-desk](https://github.com/brajesh31-dev/flow-contour-type-desk) · 2027-01-01 · JavaScript · 0 stars
+- [logical-axis-specimen](https://github.com/brajesh31-dev/logical-axis-specimen) · 2027-01-01 · JavaScript · 0 stars
+- [picture-variant-proof-studio](https://github.com/brajesh31-dev/picture-variant-proof-studio) · 2027-01-01 · HTML · 0 stars
+- [editorial-proof-queue](https://github.com/brajesh31-dev/editorial-proof-queue) · 2027-01-01 · HTML · 0 stars
+- [design-token-alias-desk](https://github.com/brajesh31-dev/design-token-alias-desk) · 2027-01-01 · HTML · 0 stars
+- [paper-tessera-assembly](https://github.com/brajesh31-dev/paper-tessera-assembly) · 2027-01-01 · HTML · 0 stars
+- [lissajous-line-atelier](https://github.com/brajesh31-dev/lissajous-line-atelier) · 2027-01-01 · HTML · 0 stars
+- [vanishing-point-atelier](https://github.com/brajesh31-dev/vanishing-point-atelier) · 2027-01-01 · HTML · 0 stars
+- [byte-ribbon-encoding-desk](https://github.com/brajesh31-dev/byte-ribbon-encoding-desk) · 2027-01-01 · HTML · 0 stars
 
 ## Commit Metro
 
 Trains travel along primary-language routes with repository stations and a shared profile interchange. 80 repositories; complete names and links in the accompanying documentation.
 
+- [imprint-storyroom](https://github.com/brajesh31-dev/imprint-storyroom) · 2027-01-01 · JavaScript · 0 stars
+- [flow-contour-type-desk](https://github.com/brajesh31-dev/flow-contour-type-desk) · 2027-01-01 · JavaScript · 0 stars
+- [logical-axis-specimen](https://github.com/brajesh31-dev/logical-axis-specimen) · 2027-01-01 · JavaScript · 0 stars
+- [picture-variant-proof-studio](https://github.com/brajesh31-dev/picture-variant-proof-studio) · 2027-01-01 · HTML · 0 stars
+- [editorial-proof-queue](https://github.com/brajesh31-dev/editorial-proof-queue) · 2027-01-01 · HTML · 0 stars
+- [design-token-alias-desk](https://github.com/brajesh31-dev/design-token-alias-desk) · 2027-01-01 · HTML · 0 stars
+- [paper-tessera-assembly](https://github.com/brajesh31-dev/paper-tessera-assembly) · 2027-01-01 · HTML · 0 stars
+- [lissajous-line-atelier](https://github.com/brajesh31-dev/lissajous-line-atelier) · 2027-01-01 · HTML · 0 stars
+- [vanishing-point-atelier](https://github.com/brajesh31-dev/vanishing-point-atelier) · 2027-01-01 · HTML · 0 stars
+- [byte-ribbon-encoding-desk](https://github.com/brajesh31-dev/byte-ribbon-encoding-desk) · 2027-01-01 · HTML · 0 stars
+- [nested-specimen-json-viewer](https://github.com/brajesh31-dev/nested-specimen-json-viewer) · 2027-01-01 · HTML · 0 stars
+- [delimited-ledger-workbench](https://github.com/brajesh31-dev/delimited-ledger-workbench) · 2027-01-01 · HTML · 0 stars
+- [aspect-ratio-specimen-cabinet](https://github.com/brajesh31-dev/aspect-ratio-specimen-cabinet) · 2027-01-01 · HTML · 0 stars
+- [pointer-capture-specimen-board](https://github.com/brajesh31-dev/pointer-capture-specimen-board) · 2027-01-01 · HTML · 0 stars
 - [container-query-specimen-room](https://github.com/brajesh31-dev/container-query-specimen-room) · 2026-12-29 · HTML · 0 stars
 - [subgrid-alignment-workshop](https://github.com/brajesh31-dev/subgrid-alignment-workshop) · 2026-12-29 · HTML · 0 stars
 - [intrinsic-track-foundry](https://github.com/brajesh31-dev/intrinsic-track-foundry) · 2026-12-29 · JavaScript · 0 stars
@@ -140,25 +151,25 @@ Trains travel along primary-language routes with repository stations and a share
 - [linebreak-folio-studio](https://github.com/brajesh31-dev/linebreak-folio-studio) · 2026-12-29 · HTML · 0 stars
 - [basis-shift-register](https://github.com/brajesh31-dev/basis-shift-register) · 2026-12-29 · JavaScript · 0 stars
 - [contrast-plate-atelier](https://github.com/brajesh31-dev/contrast-plate-atelier) · 2026-12-29 · HTML · 0 stars
-- [carry-column-register](https://github.com/brajesh31-dev/carry-column-register) · 2026-12-29 · JavaScript · 0 stars
-- [crossreference-exhibition-index](https://github.com/brajesh31-dev/crossreference-exhibition-index) · 2026-12-29 · HTML · 0 stars
-- [combination-cabinet-register](https://github.com/brajesh31-dev/combination-cabinet-register) · 2026-12-29 · JavaScript · 0 stars
-- [dashline-letterpress-studio](https://github.com/brajesh31-dev/dashline-letterpress-studio) · 2026-12-29 · HTML · 0 stars
-- [fraction-mosaic-register](https://github.com/brajesh31-dev/fraction-mosaic-register) · 2026-12-29 · JavaScript · 0 stars
-- [foldline-editorial-map](https://github.com/brajesh31-dev/foldline-editorial-map) · 2026-12-29 · HTML · 0 stars
-- [leap-cycle-register](https://github.com/brajesh31-dev/leap-cycle-register) · 2026-12-29 · JavaScript · 0 stars
-- [spline-press-studio](https://github.com/brajesh31-dev/spline-press-studio) · 2026-12-29 · HTML · 0 stars
-- [dot-screen-register](https://github.com/brajesh31-dev/dot-screen-register) · 2026-12-29 · JavaScript · 0 stars
-- [leafbound-reading-room](https://github.com/brajesh31-dev/leafbound-reading-room) · 2026-12-29 · HTML · 0 stars
-- [grapheme-field-register](https://github.com/brajesh31-dev/grapheme-field-register) · 2026-12-29 · JavaScript · 0 stars
-- [rill-relief-studio](https://github.com/brajesh31-dev/rill-relief-studio) · 2026-12-29 · HTML · 0 stars
-- [scale-ladder-atlas](https://github.com/brajesh31-dev/scale-ladder-atlas) · 2026-12-29 · JavaScript · 0 stars
-- [iris-aperture-studio](https://github.com/brajesh31-dev/iris-aperture-studio) · 2026-12-29 · HTML · 0 stars
 
 ## Project Map
 
-Every eligible public repository is shown. Language clusters share routes and a common ownership spine; node size reflects stars. Compact inventories use the original drifting connection graph. 371 repositories; complete names and links in the accompanying documentation.
+Every eligible public repository is shown. Language clusters share routes and a common ownership spine; node size reflects stars. Compact inventories use the original drifting connection graph. 385 repositories; complete names and links in the accompanying documentation.
 
+- [imprint-storyroom](https://github.com/brajesh31-dev/imprint-storyroom) · 2027-01-01 · JavaScript · 0 stars
+- [flow-contour-type-desk](https://github.com/brajesh31-dev/flow-contour-type-desk) · 2027-01-01 · JavaScript · 0 stars
+- [logical-axis-specimen](https://github.com/brajesh31-dev/logical-axis-specimen) · 2027-01-01 · JavaScript · 0 stars
+- [picture-variant-proof-studio](https://github.com/brajesh31-dev/picture-variant-proof-studio) · 2027-01-01 · HTML · 0 stars
+- [editorial-proof-queue](https://github.com/brajesh31-dev/editorial-proof-queue) · 2027-01-01 · HTML · 0 stars
+- [design-token-alias-desk](https://github.com/brajesh31-dev/design-token-alias-desk) · 2027-01-01 · HTML · 0 stars
+- [paper-tessera-assembly](https://github.com/brajesh31-dev/paper-tessera-assembly) · 2027-01-01 · HTML · 0 stars
+- [lissajous-line-atelier](https://github.com/brajesh31-dev/lissajous-line-atelier) · 2027-01-01 · HTML · 0 stars
+- [vanishing-point-atelier](https://github.com/brajesh31-dev/vanishing-point-atelier) · 2027-01-01 · HTML · 0 stars
+- [byte-ribbon-encoding-desk](https://github.com/brajesh31-dev/byte-ribbon-encoding-desk) · 2027-01-01 · HTML · 0 stars
+- [nested-specimen-json-viewer](https://github.com/brajesh31-dev/nested-specimen-json-viewer) · 2027-01-01 · HTML · 0 stars
+- [delimited-ledger-workbench](https://github.com/brajesh31-dev/delimited-ledger-workbench) · 2027-01-01 · HTML · 0 stars
+- [aspect-ratio-specimen-cabinet](https://github.com/brajesh31-dev/aspect-ratio-specimen-cabinet) · 2027-01-01 · HTML · 0 stars
+- [pointer-capture-specimen-board](https://github.com/brajesh31-dev/pointer-capture-specimen-board) · 2027-01-01 · HTML · 0 stars
 - [container-query-specimen-room](https://github.com/brajesh31-dev/container-query-specimen-room) · 2026-12-29 · HTML · 0 stars
 - [subgrid-alignment-workshop](https://github.com/brajesh31-dev/subgrid-alignment-workshop) · 2026-12-29 · HTML · 0 stars
 - [intrinsic-track-foundry](https://github.com/brajesh31-dev/intrinsic-track-foundry) · 2026-12-29 · JavaScript · 0 stars
@@ -535,6 +546,20 @@ Every eligible public repository is shown. Language clusters share routes and a 
 
 [Machine-readable repository snapshot](../../data/public/project-universe.json)
 
+- [imprint-storyroom](https://github.com/brajesh31-dev/imprint-storyroom) · 2027-01-01 · JavaScript — Original illustrated branching editorial fiction: seven scenes, conditional imprint choices, three endings, route history and reachable-ending receipts.
+- [flow-contour-type-desk](https://github.com/brajesh31-dev/flow-contour-type-desk) · 2027-01-01 · JavaScript — Original interactive CSS Shapes workbench: native float exclusion, contour silhouettes, measured line occupancy and independent chip geometry.
+- [logical-axis-specimen](https://github.com/brajesh31-dev/logical-axis-specimen) · 2027-01-01 · JavaScript — Original interactive CSS logical box specimen: native writing modes, asymmetric padding, measured physical geometry and an independent axis oracle.
+- [picture-variant-proof-studio](https://github.com/brajesh31-dev/picture-variant-proof-studio) · 2027-01-01 · HTML, JavaScript — An original responsive image proof studio using native picture source-media selection, reversible breakpoints and actual source receipts.
+- [editorial-proof-queue](https://github.com/brajesh31-dev/editorial-proof-queue) · 2027-01-01 · HTML, JavaScript — An original local fictional editorial proof board with four stages, dependency-gated moves, rejection witnesses and reversible task state.
+- [design-token-alias-desk](https://github.com/brajesh31-dev/design-token-alias-desk) · 2027-01-01 · HTML, JavaScript — An original local design-token workbench with controlled aliases, cycle detection, live CSS variable swatches and reversible editing.
+- [paper-tessera-assembly](https://github.com/brajesh31-dev/paper-tessera-assembly) · 2027-01-01 · HTML, JavaScript — An original virtual paper assembly board with seven movable geometric pieces, rotation, overlap feedback and target-coverage receipts.
+- [lissajous-line-atelier](https://github.com/brajesh31-dev/lissajous-line-atelier) · 2027-01-01 · HTML, JavaScript — An original silent mathematical art studio with interactive Lissajous curves, reversible composition controls and a native point probe.
+- [vanishing-point-atelier](https://github.com/brajesh31-dev/vanishing-point-atelier) · 2027-01-01 · HTML, JavaScript — An original one-point perspective art studio with a live decorative geometry grid and reversible visual composition controls.
+- [byte-ribbon-encoding-desk](https://github.com/brajesh31-dev/byte-ribbon-encoding-desk) · 2027-01-01 · HTML, JavaScript — A local educational UTF-8 byte ribbon and Base64 grouping desk showing literal bits, padding and reversible specimen text.
+- [nested-specimen-json-viewer](https://github.com/brajesh31-dev/nested-specimen-json-viewer) · 2027-01-01 · HTML, JavaScript — A local JSON specimen cabinet with typed native tree branches, literal JSON Pointer lookup and reversible draft state.
+- [delimited-ledger-workbench](https://github.com/brajesh31-dev/delimited-ledger-workbench) · 2027-01-01 · HTML, JavaScript — A local CSV specimen workbench with literal parsing, quoted fields, row-width receipts and a reversible table preview.
+- [aspect-ratio-specimen-cabinet](https://github.com/brajesh31-dev/aspect-ratio-specimen-cabinet) · 2027-01-01 · HTML, JavaScript — Original specimen cabinet exploring native CSS aspect-ratio frames, min/max bounds, actual frame and image geometry, contain/cover and local Apply/Undo/Reset.
+- [pointer-capture-specimen-board](https://github.com/brajesh31-dev/pointer-capture-specimen-board) · 2027-01-01 · HTML, JavaScript — Original tactile pointer specimen board with scoped native pointer capture, genuine drag and cancellation, measured position, keyboard alternative and local Apply/Undo/Reset.
 - [container-query-specimen-room](https://github.com/brajesh31-dev/container-query-specimen-room) · 2026-12-29 · HTML, JavaScript — Original specimen room with two independent native CSS container-query displays, measured local breakpoints and geometry, keyboard controls and Apply/Undo/Restore/Reset.
 - [subgrid-alignment-workshop](https://github.com/brajesh31-dev/subgrid-alignment-workshop) · 2026-12-29 · HTML, JavaScript — Original textile-inspired CSS subgrid workshop comparing real shared and independent track alignment, measured offsets, adjustable ratios and gaps, Apply/Undo/Reset.
 - [intrinsic-track-foundry](https://github.com/brajesh31-dev/intrinsic-track-foundry) · 2026-12-29 · HTML, JavaScript — Original intrinsic CSS grid track foundry with native auto-fill and auto-fit minmax geometry, live widths, occupancy and local Apply/Undo/Restore/Reset.
