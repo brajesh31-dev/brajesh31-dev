@@ -20,27 +20,27 @@
   ],
   "recentRepositories": [
     {
-      "name": "paper-tessera-assembly",
-      "url": "https://github.com/brajesh31-dev/paper-tessera-assembly",
-      "description": "An original virtual paper assembly board with seven movable geometric pieces, rotation, overlap feedback and target-coverage receipts.",
-      "language": "HTML",
-      "pushedAt": "2027-01-01T18:50:12+00:00",
+      "name": "Pneumonia-Classification-Using-VGG16-Transfer-Learning",
+      "url": "https://github.com/brajesh31-dev/Pneumonia-Classification-Using-VGG16-Transfer-Learning",
+      "description": "Research-only VGG16 transfer-learning project for chest X-ray classification, with reproducible evaluation tools and a showcase of historical results. No live diagnosis or image uploads.",
+      "language": "Python",
+      "pushedAt": "2027-01-01T23:20:00+00:00",
       "stars": 0
     },
     {
-      "name": "lissajous-line-atelier",
-      "url": "https://github.com/brajesh31-dev/lissajous-line-atelier",
-      "description": "An original silent mathematical art studio with interactive Lissajous curves, reversible composition controls and a native point probe.",
-      "language": "HTML",
-      "pushedAt": "2027-01-01T18:34:53+00:00",
+      "name": "Global-CO2-Emissions-Analytics-and-Visualization",
+      "url": "https://github.com/brajesh31-dev/Global-CO2-Emissions-Analytics-and-Visualization",
+      "description": "Carbon Atlas: Python tools for analyzing annual CO₂ emissions per person, with data validation, coverage checks, regional comparisons and an interactive dashboard using fictional data.",
+      "language": "Python",
+      "pushedAt": "2027-01-01T21:51:22+00:00",
       "stars": 0
     },
     {
-      "name": "vanishing-point-atelier",
-      "url": "https://github.com/brajesh31-dev/vanishing-point-atelier",
-      "description": "An original one-point perspective art studio with a live decorative geometry grid and reversible visual composition controls.",
+      "name": "Portfolio-Genesis",
+      "url": "https://github.com/brajesh31-dev/Portfolio-Genesis",
+      "description": "BrajeshFolio developer portfolio and selected projects by Brajesh Kumar",
       "language": "HTML",
-      "pushedAt": "2027-01-01T18:21:09+00:00",
+      "pushedAt": "2027-01-01T21:47:08+00:00",
       "stars": 0
     }
   ],
@@ -95,11 +95,11 @@
   "languages": [
     {
       "name": "JavaScript",
-      "repositories": 257
+      "repositories": 254
     },
     {
       "name": "HTML",
-      "repositories": 91
+      "repositories": 98
     },
     {
       "name": "Python",
@@ -127,21 +127,21 @@
     "github": {
       "source": "GitHub REST",
       "status": "current",
-      "lastAttemptedAt": "2027-01-01T19:53:14+00:00",
-      "lastSuccessfulAt": "2027-01-01T19:53:14+00:00",
+      "lastAttemptedAt": "2027-01-02T07:10:09+00:00",
+      "lastSuccessfulAt": "2027-01-02T07:10:09+00:00",
       "errorCategory": null
     },
     "pullRequests": {
       "source": "GitHub public PR search",
       "status": "current",
-      "lastAttemptedAt": "2027-01-01T19:53:14+00:00",
-      "lastSuccessfulAt": "2027-01-01T19:53:14+00:00",
+      "lastAttemptedAt": "2027-01-02T07:10:09+00:00",
+      "lastSuccessfulAt": "2027-01-02T07:10:09+00:00",
       "errorCategory": null
     },
     "graphql": {
       "source": "GitHub GraphQL",
       "status": "failed",
-      "lastAttemptedAt": "2027-01-01T19:53:14+00:00",
+      "lastAttemptedAt": "2027-01-02T07:10:09+00:00",
       "lastSuccessfulAt": "2026-12-16T08:35:47+00:00",
       "errorCategory": "restricted_calendar"
     },
@@ -169,15 +169,15 @@
     "registry": {
       "source": "npm Registry",
       "status": "current",
-      "lastAttemptedAt": "2027-01-01T19:53:14+00:00",
-      "lastSuccessfulAt": "2027-01-01T19:53:14+00:00",
+      "lastAttemptedAt": "2027-01-02T07:10:09+00:00",
+      "lastSuccessfulAt": "2027-01-02T07:10:09+00:00",
       "errorCategory": null
     },
     "downloads": {
       "source": "npm Downloads",
       "status": "current",
-      "lastAttemptedAt": "2027-01-01T19:53:14+00:00",
-      "lastSuccessfulAt": "2027-01-01T19:53:14+00:00",
+      "lastAttemptedAt": "2027-01-02T07:10:09+00:00",
+      "lastSuccessfulAt": "2027-01-02T07:10:09+00:00",
       "errorCategory": null
     },
     "achievements": {
