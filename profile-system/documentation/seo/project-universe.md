@@ -154,7 +154,7 @@ Trains travel along primary-language routes with repository stations and a share
 
 ## Project Map
 
-Every eligible public repository is shown. Language clusters share routes and a common ownership spine; node size reflects stars. Compact inventories use the original drifting connection graph. 385 repositories; complete names and links in the accompanying documentation.
+An avatar-centered network highlights starred and newest repositories using language icons, star counts and genuine shared-language or topic links. The complete connected network below includes every eligible public repository in readable panels. Node size reflects stars. 385 repositories; complete names and links in the accompanying documentation.
 
 - [imprint-storyroom](https://github.com/brajesh31-dev/imprint-storyroom) · 2027-01-01 · JavaScript · 0 stars
 - [flow-contour-type-desk](https://github.com/brajesh31-dev/flow-contour-type-desk) · 2027-01-01 · JavaScript · 0 stars

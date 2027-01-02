@@ -35,7 +35,7 @@ EXPLANATIONS = {
     "galaxy": "Repository stars rotate with colored language arms, and star size reflects GitHub stargazers.",
     "solar": "Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes.",
     "metro": "Trains travel along primary-language routes with repository stations and a shared profile interchange.",
-    "map": "Every eligible public repository is shown. Language clusters share routes and a common ownership spine; node size reflects stars. Compact inventories use the original drifting connection graph.",
+    "map": "An avatar-centered network highlights starred and newest repositories using language icons, star counts and genuine shared-language or topic links. The complete connected network below includes every eligible public repository in readable panels. Node size reflects stars.",
 }
 
 

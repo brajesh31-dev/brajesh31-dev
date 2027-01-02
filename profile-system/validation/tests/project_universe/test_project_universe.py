@@ -249,6 +249,31 @@ class ProjectUniverseTests(unittest.TestCase):
                     path.write_bytes(art)
                     validate_svg(path)
 
+    def test_published_network_featured_and_full_inventory_are_real(self):
+        snapshot=json.loads((SYSTEM / "data/public/project-universe.json").read_bytes())
+        limits=json.loads((SYSTEM / "config/layout/project-universe/limits.json").read_bytes())
+        selected=selections(snapshot,limits)
+        self.assertGreater(len(selected["map"]),10)
+        featured=project_map.featured(selected["map"])
+        expected=sorted(selected["map"], key=lambda r:(r["stars"],r["createdAt"],r["id"]),reverse=True)[:16]
+        self.assertEqual(featured,expected)
+        self.assertEqual(len(project_map.PANEL_SLOTS),project_map.PANEL_CAPACITY)
+        self.assertEqual(len(set(project_map.PANEL_SLOTS)),project_map.PANEL_CAPACITY)
+        self.assertEqual(len(set(project_map.FEATURE_SLOTS)),len(project_map.FEATURE_SLOTS))
+        expected_full=project_map.atlas_items(selected)
+        self.assertEqual({r["id"] for r in expected_full},{r["id"] for r in selected["map"]})
+        for theme in ("dark","light"):
+            root=validate_svg(SYSTEM/f"generated/project-universe/map/{theme}/visual.svg")
+            feature=[g for g in root.iter() if g.get("data-featured-repo") is not None]
+            full=[g for g in root.iter() if g.get("data-map-node") is not None]
+            self.assertEqual([int(g.get("data-featured-repo")) for g in feature],[r["id"] for r in expected])
+            self.assertEqual([int(g.get("data-map-node")) for g in full],list(range(len(expected_full))))
+            for g,repo in zip(full,expected_full,strict=True):
+                label=g.find("{http://www.w3.org/2000/svg}title").text
+                self.assertEqual(label,f'{repo["name"]} · {repo["language"] or "Unclassified"} · {repo["stars"]:,} stars')
+        self.assertLess(project_map.featured_radius(0),project_map.featured_radius(1))
+        self.assertLessEqual(project_map.featured_radius(1),project_map.featured_radius(10))
+
     def test_dense_map_and_missing_byte_planets_render_without_dummies(self):
         items=[dict(id=i, name="repo-with-long-name-"*4+str(i), language="Future Language",
                     stars=100000, topics=["technology"]) for i in range(10)]
