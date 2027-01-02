@@ -16,9 +16,9 @@ Brajesh’s public work includes applied machine learning, AI agents, full-stack
 
 ## Projects
 
-- [paper-tessera-assembly](<https://github.com/brajesh31-dev/paper-tessera-assembly>) · An original virtual paper assembly board with seven movable geometric pieces, rotation, overlap feedback and target-coverage receipts.
-- [lissajous-line-atelier](<https://github.com/brajesh31-dev/lissajous-line-atelier>) · An original silent mathematical art studio with interactive Lissajous curves, reversible composition controls and a native point probe.
-- [vanishing-point-atelier](<https://github.com/brajesh31-dev/vanishing-point-atelier>) · An original one-point perspective art studio with a live decorative geometry grid and reversible visual composition controls.
+- [Pneumonia-Classification-Using-VGG16-Transfer-Learning](<https://github.com/brajesh31-dev/Pneumonia-Classification-Using-VGG16-Transfer-Learning>) · Research-only VGG16 transfer-learning project for chest X-ray classification, with reproducible evaluation tools and a showcase of historical results. No live diagnosis or image uploads.
+- [Global-CO2-Emissions-Analytics-and-Visualization](<https://github.com/brajesh31-dev/Global-CO2-Emissions-Analytics-and-Visualization>) · Carbon Atlas: Python tools for analyzing annual CO₂ emissions per person, with data validation, coverage checks, regional comparisons and an interactive dashboard using fictional data.
+- [Portfolio-Genesis](<https://github.com/brajesh31-dev/Portfolio-Genesis>) · BrajeshFolio developer portfolio and selected projects by Brajesh Kumar
 
 See [achievements](achievements.md) and [published package statistics](engineering-impact.md).
 
