@@ -2,15 +2,51 @@
   "schemaVersion": 1,
   "developer": "Brajesh Kumar",
   "github": "brajesh31-dev",
-  "lastSuccessfulAt": "2027-01-01T19:53:14+00:00",
+  "lastSuccessfulAt": "2027-01-02T07:10:09+00:00",
   "selection": "Public owned non-forks, newest created first",
   "repositories": [
+    {
+      "id": 1520983532,
+      "name": "centroid-cloth-studio",
+      "url": "https://github.com/brajesh31-dev/centroid-cloth-studio",
+      "description": "Original abstract textile point study: discrete nearest-center assignment, integer centroid stepping, visible group costs and reversible synthetic clustering.",
+      "language": "HTML",
+      "createdAt": "2027-01-01T20:49:05+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1520969657,
+      "name": "seeded-mark-studio",
+      "url": "https://github.com/brajesh31-dev/seeded-mark-studio",
+      "description": "Original deterministic virtual print instrument: bounded seed recurrence, thirty-six SVG stamp cells, threshold and palette controls, reproducible sequence receipts.",
+      "language": "HTML",
+      "createdAt": "2027-01-01T20:32:42+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1520957158,
+      "name": "imprint-storyroom",
+      "url": "https://github.com/brajesh31-dev/imprint-storyroom",
+      "description": "Original illustrated branching editorial fiction: seven scenes, conditional imprint choices, three endings, route history and reachable-ending receipts.",
+      "language": "JavaScript",
+      "createdAt": "2027-01-01T20:18:04+00:00",
+      "stars": 0
+    },
+    {
+      "id": 1520944404,
+      "name": "flow-contour-type-desk",
+      "url": "https://github.com/brajesh31-dev/flow-contour-type-desk",
+      "description": "Original interactive CSS Shapes workbench: native float exclusion, contour silhouettes, measured line occupancy and independent chip geometry.",
+      "language": "HTML",
+      "createdAt": "2027-01-01T20:02:58+00:00",
+      "stars": 0
+    },
     {
       "id": 1520931307,
       "name": "logical-axis-specimen",
       "url": "https://github.com/brajesh31-dev/logical-axis-specimen",
       "description": "Original interactive CSS logical box specimen: native writing modes, asymmetric padding, measured physical geometry and an independent axis oracle.",
-      "language": "JavaScript",
+      "language": "HTML",
       "createdAt": "2027-01-01T19:48:00+00:00",
       "stars": 0
     },
@@ -19,7 +55,7 @@
       "name": "picture-variant-proof-studio",
       "url": "https://github.com/brajesh31-dev/picture-variant-proof-studio",
       "description": "An original responsive image proof studio using native picture source-media selection, reversible breakpoints and actual source receipts.",
-      "language": "JavaScript",
+      "language": "HTML",
       "createdAt": "2027-01-01T19:26:02+00:00",
       "stars": 0
     },
@@ -28,7 +64,7 @@
       "name": "editorial-proof-queue",
       "url": "https://github.com/brajesh31-dev/editorial-proof-queue",
       "description": "An original local fictional editorial proof board with four stages, dependency-gated moves, rejection witnesses and reversible task state.",
-      "language": "JavaScript",
+      "language": "HTML",
       "createdAt": "2027-01-01T19:10:18+00:00",
       "stars": 0
     },
@@ -37,7 +73,7 @@
       "name": "design-token-alias-desk",
       "url": "https://github.com/brajesh31-dev/design-token-alias-desk",
       "description": "An original local design-token workbench with controlled aliases, cycle detection, live CSS variable swatches and reversible editing.",
-      "language": "JavaScript",
+      "language": "HTML",
       "createdAt": "2027-01-01T18:55:55+00:00",
       "stars": 0
     },
@@ -57,42 +93,6 @@
       "description": "An original silent mathematical art studio with interactive Lissajous curves, reversible composition controls and a native point probe.",
       "language": "HTML",
       "createdAt": "2027-01-01T18:26:51+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1520843949,
-      "name": "vanishing-point-atelier",
-      "url": "https://github.com/brajesh31-dev/vanishing-point-atelier",
-      "description": "An original one-point perspective art studio with a live decorative geometry grid and reversible visual composition controls.",
-      "language": "HTML",
-      "createdAt": "2027-01-01T18:11:52+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1520829299,
-      "name": "byte-ribbon-encoding-desk",
-      "url": "https://github.com/brajesh31-dev/byte-ribbon-encoding-desk",
-      "description": "A local educational UTF-8 byte ribbon and Base64 grouping desk showing literal bits, padding and reversible specimen text.",
-      "language": "HTML",
-      "createdAt": "2027-01-01T17:56:45+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1520812431,
-      "name": "nested-specimen-json-viewer",
-      "url": "https://github.com/brajesh31-dev/nested-specimen-json-viewer",
-      "description": "A local JSON specimen cabinet with typed native tree branches, literal JSON Pointer lookup and reversible draft state.",
-      "language": "HTML",
-      "createdAt": "2027-01-01T17:39:27+00:00",
-      "stars": 0
-    },
-    {
-      "id": 1520797171,
-      "name": "delimited-ledger-workbench",
-      "url": "https://github.com/brajesh31-dev/delimited-ledger-workbench",
-      "description": "A local CSV specimen workbench with literal parsing, quoted fields, row-width receipts and a reversible table preview.",
-      "language": "HTML",
-      "createdAt": "2027-01-01T17:24:13+00:00",
       "stars": 0
     }
   ]
