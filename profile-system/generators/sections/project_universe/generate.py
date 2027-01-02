@@ -35,7 +35,7 @@ EXPLANATIONS = {
     "galaxy": "Repository stars rotate with colored language arms, and star size reflects GitHub stargazers.",
     "solar": "Language planets orbit the avatar, recent repositories appear as moons, and comets represent the latest pushes.",
     "metro": "Trains travel along primary-language routes with repository stations and a shared profile interchange.",
-    "map": "An avatar-centered network highlights starred and newest repositories using language icons, star counts and genuine shared-language or topic links. The complete connected network below includes every eligible public repository in readable panels. Node size reflects stars.",
+    "map": "One avatar-centered network of selected starred, recent and language-diverse repositories, using language icons, real star counts and genuine shared-language or topic links. The full inventory is available in the accompanying documentation.",
 }
 
 
@@ -81,7 +81,11 @@ def descriptions(key, data):
     if key == "solar":
         return EXPLANATIONS[key] + " Source-code bytes by language: " + ", ".join(
             f"{name} ({size:,} bytes)" for name, size in data["languages"])
-    if key in ("map", "metro") and len(data[key]) > 10:
+    if key == "map" and len(data[key]) > 10:
+        selected=map.featured(data[key])
+        languages=len({r["language"] for r in selected if r["language"]})
+        return EXPLANATIONS[key] + f" {len(selected)} selected repositories across {languages} primary languages, from {len(data[key]):,} eligible repositories."
+    if key == "metro" and len(data[key]) > 10:
         return EXPLANATIONS[key] + f" {len(data[key]):,} repositories; complete names and links in the accompanying documentation."
     return EXPLANATIONS[key] + " Repositories: " + ", ".join(r["name"] for r in repository_rows(key, data))
 

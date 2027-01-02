@@ -154,7 +154,7 @@ Trains travel along primary-language routes with repository stations and a share
 
 ## Project Map
 
-An avatar-centered network highlights starred and newest repositories using language icons, star counts and genuine shared-language or topic links. The complete connected network below includes every eligible public repository in readable panels. Node size reflects stars. 385 repositories; complete names and links in the accompanying documentation.
+One avatar-centered network of selected starred, recent and language-diverse repositories, using language icons, real star counts and genuine shared-language or topic links. The full inventory is available in the accompanying documentation. 20 selected repositories across 7 primary languages, from 385 eligible repositories.
 
 - [imprint-storyroom](https://github.com/brajesh31-dev/imprint-storyroom) · 2027-01-01 · JavaScript · 0 stars
 - [flow-contour-type-desk](https://github.com/brajesh31-dev/flow-contour-type-desk) · 2027-01-01 · JavaScript · 0 stars

@@ -1,7 +1,6 @@
 """Compact organically seeded network with synchronized links and packets."""
 import math
 import re
-from collections import defaultdict
 from html import escape
 from .canvas import ALIASES, luminance, rgb
 
@@ -131,19 +130,38 @@ def draw_reference(c,snapshot,data):
     c.text(1006,621,f'{len(items)} newest repositories',11,c.muted,"end",True)
 
 
-# Large inventories retain a full language atlas after an avatar-centred featured graph.
+# Large inventories use one curated avatar-centred network, never repeated panels.
 # Shared language is a bounded, visible edge; all cluster hubs share the profile spine.
 
 # Featured nodes preserve the readable network grammar on the much larger inventory.
 # Every featured node comes from the verified map selection, never from a sample fixture.
 FEATURE_SLOTS = ((300,166),(720,170),(126,314),(906,320),(198,480),(668,478),
                  (505,152),(876,201),(319,325),(704,327),(398,480),(843,490),
-                 (182,625),(392,615),(630,625),(855,615))
+                 (182,625),(392,615),(630,625),(855,615),
+                 (104,152),(945,137),(518,438),(518,544))
 FEATURE_HEIGHT = 766
 
 def featured(items):
-    # Stars lead; creation date and unique repository ID make ties deterministic.
-    return sorted(items,key=lambda r:(r.get("stars",0),r.get("createdAt",""),r["id"]),reverse=True)[:len(FEATURE_SLOTS)]
+    # Preserve actual starred projects, then represent every primary language
+    # where capacity permits; fill the remaining slots with newest repositories.
+    rank=lambda r:(r.get("stars",0),r.get("createdAt",""),r["id"])
+    ranked=sorted(items,key=rank,reverse=True)
+    cap=len(FEATURE_SLOTS)
+    chosen=[r for r in ranked if r.get("stars",0)>0][:6]
+    chosen_ids={r["id"] for r in chosen}
+    represented={r["language"] for r in chosen if r["language"]}
+    for r in ranked:
+        language=r["language"]
+        if len(chosen)>=cap:
+            break
+        if language and language not in represented and r["id"] not in chosen_ids:
+            chosen.append(r);chosen_ids.add(r["id"]);represented.add(language)
+    for r in ranked:
+        if len(chosen)>=cap:
+            break
+        if r["id"] not in chosen_ids:
+            chosen.append(r);chosen_ids.add(r["id"])
+    return chosen
 
 def featured_radius(stars):
     return 14 if stars == 0 else min(44,30+10*math.log2(stars+1))
@@ -174,6 +192,8 @@ def draw_featured(c,snapshot,data):
     c.title("P R O J E C T  M A P","Everything I build, and how it connects",
             "Size is stars. Lines join projects that share a language or meaningful topics.",c.green)
     items=featured(data["map"])
+    # Keep labels apart even when a future snapshot has more than six starred projects.
+    crowded=any(r["stars"]>0 for r in items[6:])
     positions=FEATURE_SLOTS[:len(items)]
     center=(520,326)
     # Preserve a muted ownership spine without implying technical similarity.
@@ -206,9 +226,9 @@ def draw_featured(c,snapshot,data):
     c.avatar_at(*center,43,c.blue)
     c.text(center[0],center[1]+65,"@"+snapshot["username"],13,c.ink,"middle",weight=700,outline=True)
     for i,(repo,(x,y)) in enumerate(zip(items,positions)):
-        radius=featured_radius(repo["stars"])
+        radius=min(20,featured_radius(repo["stars"])) if crowded else featured_radius(repo["stars"])
         color=c.paint(repo["language"])
-        c.add(f'<g data-featured-repo="{repo["id"]}"><title>{escape(repo["name"])} · {escape(repo["language"] or "Unclassified")} · {repo["stars"]:,} stars</title>')
+        c.add(f'<g data-map-node="{i}" data-featured-repo="{repo["id"]}"><title>{escape(repo["name"])} · {escape(repo["language"] or "Unclassified")} · {repo["stars"]:,} stars</title>')
         c.circle(x,y,radius+7,color,extra='fill-opacity=".16"')
         language_badge(c,x,y,repo["language"],radius)
         # Full name remains accessible in title and in the complete atlas below.
@@ -217,89 +237,14 @@ def draw_featured(c,snapshot,data):
         c.text(x,y+radius+35,f'★ {repo["stars"]:,}',11,c.muted,"middle",True,outline=True)
         c.add("</g>")
     c.path("M34 712H1006",c.wire,1,'stroke-opacity=".45"')
-    c.text(34,733,f'{len(items)} featured repositories · starred first, then newest',11,c.muted)
-    c.text(1006,733,f'{len(data["map"]):,} repositories in the complete atlas below',11,c.muted,"end")
+    c.text(34,733,f'{len(items)} selected repositories · {len({r["language"] for r in items if r["language"]})} languages',11,c.muted)
+    c.text(1006,733,f'{len(data["map"]):,} eligible repositories in linked inventory',11,c.muted,"end")
     c.text(34,751,"Muted spokes: account ownership · colored links: shared language or topics",11,c.muted)
 
-# Full atlas: each panel is an actual connected network; no tiny grid or
-# arbitrary label omission. The featured overview is deliberately repeated
-# only as a navigation preview; each actual map node occurs exactly once.
-PANEL_CAPACITY=24
-PANEL_HEIGHT=579
-ATLAS_HEADER=91
-PANEL_SLOTS=tuple((x+((r%2)*14-7 if col not in (0,4) else 0),
-                   55+r*103+((col%2)*5-2))
-                  for r in range(5) for col,x in enumerate((115,313,520,727,925))
-                  if (r,col)!=(2,2))
-
-def atlas_items(data):
-    return sorted(data["map"],key=lambda r:((r["language"] or "").casefold(),
-                  -r["stars"],r["name"].casefold(),r["id"]))
-
 def height(data):
-    if len(data["map"])<=10:
-        return 650
-    return FEATURE_HEIGHT+ATLAS_HEADER+PANEL_HEIGHT*math.ceil(len(data["map"])/PANEL_CAPACITY)+25
-
-def panel_radius(stars):
-    return min(28,14+8*math.log2(1+stars))
-
-def draw_panel(c,snapshot,items,start,number,total,y):
-    center=(520,y+261)
-    positions=[(x,y+dy) for x,dy in PANEL_SLOTS[:len(items)]]
-    # A panel boundary is a faint frame; it does not encode a fake relationship.
-    c.add(f'<rect x="21" y="{y-25}" width="998" height="{PANEL_HEIGHT-10}" rx="14" fill="none" stroke="{c.wire}" stroke-opacity=".32"/>')
-    c.text(40,y-4,f"NETWORK {number:02d} / {total:02d}",11,c.green,mono=True,weight=700)
-    c.text(998,y-4,f"{start+1:,}–{start+len(items):,} · {len(items)} repositories",11,c.muted,"end",True)
-    for i,(x,py) in enumerate(positions):
-        c.path(f"M{center[0]} {center[1]} Q{(x+center[0])/2:.1f} {(py+center[1])/2+(7 if i%2 else -7):.1f} {x} {py}",
-               c.wire,.9,'stroke-opacity=".28"')
-    packets=0
-    for i,repo in enumerate(items):
-        x,py=positions[i]
-        topics=meaningful_topics(repo.get("topics",[]))
-        related=[]
-        for j,other in enumerate(items[:i]):
-            same=bool(repo["language"] and repo["language"]==other["language"])
-            shared=topics & meaningful_topics(other.get("topics",[]))
-            if same or shared:
-                a,b=positions[j]
-                distance=math.hypot(a-x,b-py)
-                related.append((same,len(shared),-distance,j))
-        for same,_,_,j in sorted(related,reverse=True)[:2]:
-            a,b=positions[j]
-            distance=math.hypot(a-x,b-py) or 1
-            bend=(12 if (i+j)%2 else -12)
-            u=(x+a)/2-(b-py)*bend/distance
-            v=(py+b)/2+(a-x)*bend/distance
-            route=f"M{x} {py} Q{u:.1f} {v:.1f} {a} {b}"
-            color=c.paint(repo["language"]) if same else c.color(repo["language"])
-            c.path(route,color,1.2 if same else .85,'stroke-opacity=".40"' if same else 'stroke-opacity=".25"')
-            if packets<2 and (i+j)%8==0:
-                c.signal(route,color,6+i%4,-j*.4,2.1)
-                packets+=1
-    c.avatar_at(*center,24,c.blue)
-    c.text(center[0],center[1]+43,"@"+snapshot["username"],10,c.muted,"middle",outline=True)
-    for j,(repo,(x,py)) in enumerate(zip(items,positions)):
-        radius=panel_radius(repo["stars"])
-        color=c.paint(repo["language"])
-        c.add(f'<g data-map-node="{start+j}"><title>{escape(repo["name"])} · {escape(repo["language"] or "Unclassified")} · {repo["stars"]:,} stars</title>')
-        c.circle(x,py,radius+5,color,extra='fill-opacity=".12"')
-        language_badge(c,x,py,repo["language"],radius)
-        c.label(x,py+radius+17,repo["name"],max_chars=26,size=12,anchor="middle",fit=176,weight=700,outline=True)
-        c.text(x,py+radius+31,f'★ {repo["stars"]:,}',10,c.muted,"middle",True,outline=True)
-        c.add("</g>")
+    return 650 if len(data["map"])<=10 else FEATURE_HEIGHT
 
 def draw(c,snapshot,data):
     if len(data["map"])<=10:
         return draw_reference(c,snapshot,data)
-    draw_featured(c,snapshot,data)
-    c.text(34,FEATURE_HEIGHT+27,"COMPLETE REPOSITORY NETWORK",11,c.green,mono=True,weight=700)
-    c.text(34,FEATURE_HEIGHT+54,"Explore every repository",25,weight=700)
-    c.text(34,FEATURE_HEIGHT+74,"Full names appear in the linked inventory; the network keeps labels readable.",12,c.muted)
-    items=atlas_items(data)
-    total=math.ceil(len(items)/PANEL_CAPACITY)
-    for number,start in enumerate(range(0,len(items),PANEL_CAPACITY),1):
-        y=FEATURE_HEIGHT+ATLAS_HEADER+(number-1)*PANEL_HEIGHT+24
-        draw_panel(c,snapshot,items[start:start+PANEL_CAPACITY],start,number,total,y)
-    c.text(1005,c.height-10,f'{len(items):,} repositories · {total} networks · snapshot inventory',11,c.muted,"end",True)
+    return draw_featured(c,snapshot,data)

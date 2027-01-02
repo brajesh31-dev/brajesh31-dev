@@ -236,7 +236,7 @@ class ProjectUniverseTests(unittest.TestCase):
         self.assertEqual(len(selected["map"]),501)
         self.assertEqual(len(selected["metro"]),80)
         for theme in ("dark","light"):
-            for key,mod,marker,count in (("map",project_map,b'data-map-node=',501),("metro",metro,b'data-station="true"',80)):
+            for key,mod,marker,count in (("map",project_map,b'data-map-node=',20),("metro",metro,b'data-station="true"',80)):
                 chart=Canvas(key,theme,"",mod.height(selected),{})
                 mod.draw(chart,snapshot,selected)
                 art=chart.image("Expanded public inventory")
@@ -249,26 +249,31 @@ class ProjectUniverseTests(unittest.TestCase):
                     path.write_bytes(art)
                     validate_svg(path)
 
-    def test_published_network_featured_and_full_inventory_are_real(self):
+    def test_published_single_network_is_language_diverse_and_real(self):
         snapshot=json.loads((SYSTEM / "data/public/project-universe.json").read_bytes())
         limits=json.loads((SYSTEM / "config/layout/project-universe/limits.json").read_bytes())
         selected=selections(snapshot,limits)
         self.assertGreater(len(selected["map"]),10)
-        featured=project_map.featured(selected["map"])
-        expected=sorted(selected["map"], key=lambda r:(r["stars"],r["createdAt"],r["id"]),reverse=True)[:16]
-        self.assertEqual(featured,expected)
-        self.assertEqual(len(project_map.PANEL_SLOTS),project_map.PANEL_CAPACITY)
-        self.assertEqual(len(set(project_map.PANEL_SLOTS)),project_map.PANEL_CAPACITY)
-        self.assertEqual(len(set(project_map.FEATURE_SLOTS)),len(project_map.FEATURE_SLOTS))
-        expected_full=project_map.atlas_items(selected)
-        self.assertEqual({r["id"] for r in expected_full},{r["id"] for r in selected["map"]})
+        expected=project_map.featured(selected["map"])
+        self.assertEqual(len(expected),min(20,len(selected["map"])))
+        self.assertEqual(len({r["id"] for r in expected}),len(expected))
+        self.assertTrue({r["id"] for r in expected}<={r["id"] for r in selected["map"]})
+        ranked=sorted(selected["map"],key=lambda r:(r["stars"],r["createdAt"],r["id"]),reverse=True)
+        self.assertEqual(expected[:6],[r for r in ranked if r["stars"]>0][:6])
+        languages={r["language"] for r in selected["map"] if r["language"]}
+        if len(languages)<=len(expected)-6:
+            self.assertEqual({r["language"] for r in expected if r["language"]},languages)
+        self.assertEqual(len(set(project_map.FEATURE_SLOTS)),20)
         for theme in ("dark","light"):
             root=validate_svg(SYSTEM/f"generated/project-universe/map/{theme}/visual.svg")
             feature=[g for g in root.iter() if g.get("data-featured-repo") is not None]
             full=[g for g in root.iter() if g.get("data-map-node") is not None]
+            self.assertEqual(feature,full)
             self.assertEqual([int(g.get("data-featured-repo")) for g in feature],[r["id"] for r in expected])
-            self.assertEqual([int(g.get("data-map-node")) for g in full],list(range(len(expected_full))))
-            for g,repo in zip(full,expected_full,strict=True):
+            self.assertEqual([int(g.get("data-map-node")) for g in full],list(range(len(expected))))
+            self.assertEqual(root.get("viewBox"),"0 0 1040 766")
+            self.assertEqual(sum(g.get("id","").startswith("avatar-mask-") for g in root.iter()),1)
+            for g,repo in zip(full,expected,strict=True):
                 label=g.find("{http://www.w3.org/2000/svg}title").text
                 self.assertEqual(label,f'{repo["name"]} · {repo["language"] or "Unclassified"} · {repo["stars"]:,} stars')
         self.assertLess(project_map.featured_radius(0),project_map.featured_radius(1))
